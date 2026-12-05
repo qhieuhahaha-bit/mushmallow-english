@@ -44,8 +44,9 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
   }
 });
 
-test("landing page leads into the app", async ({ page }) => {
+test("landing page shows the slogan and leads into the app", async ({ page }) => {
   await page.goto("/");
+  await expect(page.getByText("Smooth and Sweet", { exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Vào học" }).click();
   await expect(page).toHaveURL(/\/dashboard$/);
 });

@@ -56,8 +56,8 @@ export default function HomePage() {
       <main className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <section className="grid items-center gap-10 py-10 md:grid-cols-[1.2fr_1fr] md:py-16">
           <div className="space-y-6">
-            <p className="inline-flex rounded-full bg-butter-soft px-3 py-1 text-sm font-medium text-butter-ink">
-              Học tiếng Anh nhẹ nhàng, chắc kiến thức
+            <p lang="en" className="inline-flex rounded-full bg-butter-soft px-3 py-1 text-sm font-medium text-butter-ink">
+              Smooth and Sweet
             </p>
             <h1 className="sr-only">Mushmallow English</h1>
             <p className="max-w-xl text-lg leading-relaxed text-muted-foreground">
