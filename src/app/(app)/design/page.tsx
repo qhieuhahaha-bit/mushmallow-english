@@ -83,7 +83,7 @@ export default function DesignPage() {
       <PageHeader
         eyebrow="Phase 1"
         title="Hệ thống thiết kế"
-        description="Pastel Vintage: nền kem, bốn gam pastel vàng, hồng, xanh dương, xanh lá, chữ nâu đậm dễ đọc. Mọi trang trong Mushmallow English dùng chung các thành phần dưới đây."
+        description="Pastel Vintage: nền xanh dương pastel, bốn gam pastel vàng, hồng, xanh dương, xanh lá, chữ nâu đậm dễ đọc. Mọi trang trong Mushmallow English dùng chung các thành phần dưới đây."
       />
 
       <Section id="colors" title="Màu sắc">

@@ -443,8 +443,8 @@ mushmallow-english/
 
 | Token | Light | Dark | Dùng cho |
 |---|---|---|---|
-| `cream` (nền) | `#FBF7EF` | `#1E1C1A` | Nền trang |
-| `paper` (thẻ) | `#FFFDF8` | `#272421` | Card, panel |
+| `background` (nền, xanh dương pastel) | `#EAF2FA` | `#161D26` | Nền trang (đổi từ màu kem theo yêu cầu, 05/12/2026) |
+| `card` (thẻ) | `#FFFFFF` | `#1F2833` | Card, panel |
 | `ink` (chữ) | `#2F2A26` | `#EDE6DA` | Chữ chính |
 | `butter` (vàng) | `#F6E3A1` | `#C9B26A` | Highlight, XP, streak |
 | `blush` (hồng) | `#F4C9CF` | `#C58C95` | Lỗi sai (nhẹ), Writing |

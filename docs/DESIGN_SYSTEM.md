@@ -4,6 +4,8 @@ Xem trực tiếp tại trang `/design` của ứng dụng.
 
 ## Màu
 
+Nền trang: xanh dương pastel (`#eaf2fa`), thẻ nội dung màu trắng; chế độ tối dùng nền xanh đen.
+
 Token định nghĩa trong `src/app/globals.css`, có bộ riêng cho chế độ tối.
 
 | Gam | Dùng cho | Lớp Tailwind |

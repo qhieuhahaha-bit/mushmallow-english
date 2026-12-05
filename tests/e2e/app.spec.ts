@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 const ROUTES: { path: string; heading: RegExp }[] = [
-  { path: "/", heading: /Từ lớp 6 đến IELTS 8\.5\+/ },
+  { path: "/", heading: /^Mushmallow English$/ },
   { path: "/dashboard", heading: /Chào mừng đến với Mushmallow English/ },
   { path: "/foundation", heading: /Tiếng Anh phổ thông lớp 6 – 12/ },
   { path: "/foundation/6", heading: /^Lớp 6$/ },

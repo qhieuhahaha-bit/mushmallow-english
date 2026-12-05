@@ -59,9 +59,7 @@ export default function HomePage() {
             <p className="inline-flex rounded-full bg-butter-soft px-3 py-1 text-sm font-medium text-butter-ink">
               Học tiếng Anh nhẹ nhàng, chắc kiến thức
             </p>
-            <h1 className="text-4xl leading-tight font-semibold sm:text-5xl">
-              Từ lớp 6 đến IELTS 8.5+, <span className="text-blush-ink">mềm như kẹo marshmallow</span>.
-            </h1>
+            <h1 className="sr-only">Mushmallow English</h1>
             <p className="max-w-xl text-lg leading-relaxed text-muted-foreground">
               Mushmallow English là nền tảng học tiếng Anh phổ thông và luyện thi IELTS với nội dung có hệ thống, ví dụ
               song ngữ, bài tập có giải thích và lộ trình rõ ràng.
