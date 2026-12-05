@@ -1,0 +1,52 @@
+name: Update Supabase database
+
+# Applies new migrations and re-seeds content/ whenever they change on main.
+# Needs one repository secret: SUPABASE_DB_URL (Supabase › Connect ›
+# Session pooler connection string, with the database password filled in).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "supabase/migrations/**"
+      - "content/**"
+      - "scripts/content-seed.mts"
+      - "src/lib/content/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-database
+  cancel-in-progress: false
+
+jobs:
+  migrate-and-seed:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+    steps:
+      - name: Check the secret is set
+        id: secret
+        run: |
+          if [ -z "$SUPABASE_DB_URL" ]; then
+            echo "::warning::SUPABASE_DB_URL is not set, so the database was not updated. See docs/SUPABASE_SETUP.md."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.secret.outputs.ok == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.secret.outputs.ok == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - name: Apply migrations
+        if: steps.secret.outputs.ok == 'true'
+        run: npx -y supabase@3.5.0 db push --remote="$SUPABASE_DB_URL" --yes
+      - name: Seed content
+        if: steps.secret.outputs.ok == 'true'
+        run: |
+          npm ci
+          DATABASE_URL="$SUPABASE_DB_URL" npm run content:seed

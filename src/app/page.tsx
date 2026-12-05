@@ -50,13 +50,21 @@ export default function HomePage() {
     <div className="min-h-dvh">
       <header className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Logo />
-        <ThemeToggle />
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
+          <Button variant="outline" size="sm" asChild>
+            <Link href="/login">Đăng nhập</Link>
+          </Button>
+        </div>
       </header>
 
       <main className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <section className="grid items-center gap-10 py-10 md:grid-cols-[1.2fr_1fr] md:py-16">
           <div className="space-y-6">
-            <p lang="en" className="inline-flex rounded-full bg-butter-soft px-3 py-1 text-sm font-medium text-butter-ink">
+            <p
+              lang="en"
+              className="inline-flex rounded-full bg-butter-soft px-3 py-1 text-sm font-medium text-butter-ink"
+            >
               Smooth and Sweet
             </p>
             <h1 className="sr-only">Mushmallow English</h1>
@@ -66,12 +74,12 @@ export default function HomePage() {
             </p>
             <div className="flex flex-wrap gap-3">
               <Button size="lg" asChild>
-                <Link href="/dashboard">
-                  Vào học <ArrowRight aria-hidden />
+                <Link href="/signup">
+                  Bắt đầu miễn phí <ArrowRight aria-hidden />
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <Link href="/design">Xem hệ thống thiết kế</Link>
+                <Link href="/foundation">Học thử không cần tài khoản</Link>
               </Button>
             </div>
           </div>

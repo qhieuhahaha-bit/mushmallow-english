@@ -8,4 +8,7 @@
 - Never show invented numbers as user data: use `value={null}` / empty states, or label samples as illustrations.
 - Page background is pastel blue (owner's choice); cards are white. Colours: use the pastel tokens (`butter`, `blush`, `sky`, `sage`, `lavender` with `-soft` / `-ink`) from `src/app/globals.css`; text on a `-soft` background uses the matching `-ink`.
 - shadcn's registry is not reachable from the cloud sandbox; UI primitives in `src/components/ui` are hand-written in shadcn style on `radix-ui`.
-- Before committing: `npm run check`, `npm run build`, `npm run test:e2e`.
+- Database: Supabase. Schema, RLS and search live in `supabase/migrations/*.sql` (never edit an applied migration; add a new one). `npm run db:test` applies them to a local PostgreSQL with a Supabase shim and runs the RLS tests (`PGHOST=/tmp PGPORT=54329` in the cloud sandbox). Learner tables are private per user; rows holding scores, XP or AI feedback are written by the server only; `answer_keys` are never readable from the browser.
+- Auth: `@supabase/ssr`. `src/proxy.ts` refreshes the session and guards personal routes (`src/lib/auth/routes.ts`); `src/lib/auth/dal.ts` is the only place that reads the current user. Session reads in pages sit inside `<Suspense>` (Cache Components). Setup steps for the owner: `docs/SUPABASE_SETUP.md`.
+- Content pipeline: `npm run content:validate`, `npm run content:seed` (needs `DATABASE_URL`). On `main`, `.github/workflows/database.yml` migrates and seeds using the `SUPABASE_DB_URL` secret.
+- Before committing: `npm run check`, `npm run build`, `npm run db:test`, `npm run test:e2e`.
