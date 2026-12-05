@@ -2,13 +2,14 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { BookOpenText, GraduationCap, Palette, Search } from "lucide-react";
+import { BookOpenText, GraduationCap, Library, Loader2, Palette, Search, Shapes, Tag } from "lucide-react";
 
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Kbd } from "@/components/ui/kbd";
 import { ALL_NAV_ITEMS, GRADES, IELTS_LEVELS } from "@/lib/navigation";
 import { matchesSearch } from "@/lib/search";
+import type { SearchHit } from "@/lib/search-results";
 import { cn } from "@/lib/utils";
 
 interface Entry {
@@ -18,6 +19,42 @@ interface Entry {
   href: string;
   keywords: string[];
   icon: typeof Search;
+}
+
+const HIT_ICON: Record<SearchHit["kind"], typeof Search> = {
+  word: Library,
+  lesson: Shapes,
+  topic: Tag,
+  prompt: GraduationCap,
+};
+
+/** Lessons and words from the database, fetched while the learner types. */
+function useContentSearch(query: string) {
+  const [state, setState] = useState<{ query: string; hits: SearchHit[]; failed: boolean }>({
+    query: "",
+    hits: [],
+    failed: false,
+  });
+  const q = query.trim();
+  useEffect(() => {
+    if (q.length < 2) return;
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`, { signal: controller.signal });
+        const body = (await res.json()) as { hits: SearchHit[] };
+        setState({ query: q, hits: res.ok ? body.hits : [], failed: !res.ok });
+      } catch (error) {
+        if ((error as Error).name !== "AbortError") setState({ query: q, hits: [], failed: true });
+      }
+    }, 250);
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [q]);
+  const current = q.length >= 2 && state.query === q;
+  return { hits: current ? state.hits : [], failed: current && state.failed, loading: q.length >= 2 && !current };
 }
 
 const ENTRIES: { heading: string; items: Entry[] }[] = [
@@ -66,7 +103,9 @@ const ENTRIES: { heading: string; items: Entry[] }[] = [
 
 export function CommandSearch() {
   const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState("");
   const router = useRouter();
+  const content = useContentSearch(query);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -115,9 +154,38 @@ export function CommandSearch() {
               matchesSearch([value, ...(keywords ?? [])].join(" "), search) ? 1 : 0
             }
           >
-            <CommandInput placeholder="Gõ tiếng Anh hoặc tiếng Việt, có dấu hoặc không dấu…" />
+            <CommandInput
+              value={query}
+              onValueChange={setQuery}
+              placeholder="Gõ tiếng Anh hoặc tiếng Việt, có dấu hoặc không dấu…"
+            />
             <CommandList>
-              <CommandEmpty>Không tìm thấy kết quả phù hợp.</CommandEmpty>
+              <CommandEmpty>{content.loading ? "Đang tìm…" : "Không tìm thấy kết quả phù hợp."}</CommandEmpty>
+              {content.hits.length > 0 && (
+                <CommandGroup heading="Bài học và từ vựng">
+                  {content.hits.map((hit) => {
+                    const Icon = HIT_ICON[hit.kind];
+                    return (
+                      <CommandItem
+                        key={hit.id}
+                        value={`${hit.id} ${hit.title}`}
+                        // Matched by the database (meaning, accents, word forms), so always keep it.
+                        keywords={[query]}
+                        onSelect={() => go(hit.href)}
+                      >
+                        <Icon aria-hidden />
+                        <span className="min-w-0 truncate">
+                          <span lang="en" className="font-medium">
+                            {hit.title}
+                          </span>
+                          {hit.subtitle && <span className="text-muted-foreground"> · {hit.subtitle}</span>}
+                        </span>
+                        <span className="ml-auto shrink-0 text-xs text-muted-foreground">{hit.hint}</span>
+                      </CommandItem>
+                    );
+                  })}
+                </CommandGroup>
+              )}
               {ENTRIES.map((group) => (
                 <CommandGroup key={group.heading} heading={group.heading}>
                   {group.items.map((item) => {
@@ -138,9 +206,11 @@ export function CommandSearch() {
                 </CommandGroup>
               ))}
             </CommandList>
-            <p className="border-t px-3 py-2 text-xs text-muted-foreground">
-              Hiện tại tìm theo trang và mục học. Tìm bài học, từ vựng và câu hỏi sẽ có khi nội dung được nạp (Phase
-              2–3).
+            <p className="flex items-center gap-2 border-t px-3 py-2 text-xs text-muted-foreground">
+              {content.loading && <Loader2 className="size-3.5 animate-spin" aria-hidden />}
+              {content.failed
+                ? "Không kết nối được máy chủ tìm kiếm; đang chỉ tìm theo tên trang."
+                : "Tìm trang, bài học và từ vựng (tiếng Anh hoặc nghĩa tiếng Việt)."}
             </p>
           </Command>
         </DialogContent>

@@ -1,19 +1,23 @@
 /**
- * Checks content files beyond their schema: duplicates across files and
- * details a schema cannot express. Pure function, so it is unit-tested and
- * shared by `npm run content:validate` and the seed script.
+ * Checks content files beyond their schema (duplicates across files, links
+ * between files, details a schema cannot express) and resolves them into one
+ * bundle that the seed script and the site both read. Pure: unit-tested and
+ * shared by `npm run content:validate`, `npm run content:seed` and the pages.
  */
-
-import { contentFileSchema, type Block, type ContentFile } from "./schema";
+import {
+  contentFileSchema,
+  type Block,
+  type ContentMeta,
+  type ExerciseFile,
+  type LessonFile,
+  type LevelCode,
+  type UnitsFile,
+  type VocabularyFile,
+} from "./schema";
 
 export interface RawContentFile {
   path: string;
   data: unknown;
-}
-
-export interface ValidatedContentFile {
-  path: string;
-  file: ContentFile;
 }
 
 export interface ContentProblem {
@@ -22,58 +26,121 @@ export interface ContentProblem {
   message: string;
 }
 
+export interface Topic {
+  slug: string;
+  titleEn: string;
+  titleVi: string;
+  textbookRef?: string;
+  position: number;
+  /** Unit number in the textbook, for Foundation. */
+  unit?: number;
+}
+
+type Placed<T> = T & { path: string; resolvedTopic: Topic | null };
+
+export interface ContentBundle {
+  units: Map<LevelCode, UnitsFile["units"]>;
+  lessons: Placed<LessonFile>[];
+  vocabulary: Placed<VocabularyFile>[];
+  exercises: Placed<ExerciseFile>[];
+}
+
 function checkBlocks(path: string, blocks: Block[], problems: ContentProblem[]) {
   blocks.forEach((block, i) => {
-    if (block.type === "example") {
-      for (const phrase of block.highlight) {
-        if (!block.en.includes(phrase)) {
-          problems.push({
-            path,
-            where: `blocks[${i}].highlight`,
-            message: `"${phrase}" không có trong câu ví dụ "${block.en}"`,
-          });
-        }
+    if (block.type !== "example") return;
+    for (const phrase of block.highlight) {
+      if (!block.en.includes(phrase)) {
+        problems.push({
+          path,
+          where: `blocks[${i}].highlight`,
+          message: `"${phrase}" không có trong câu ví dụ "${block.en}"`,
+        });
       }
-      for (const part of block.analysis) {
-        if (!block.en.includes(part.part)) {
-          problems.push({
-            path,
-            where: `blocks[${i}].analysis`,
-            message: `phần phân tích "${part.part}" không có trong câu ví dụ`,
-          });
-        }
+    }
+    for (const part of block.analysis) {
+      if (!block.en.includes(part.part)) {
+        problems.push({
+          path,
+          where: `blocks[${i}].analysis`,
+          message: `phần phân tích "${part.part}" không có trong câu ví dụ`,
+        });
       }
     }
   });
 }
 
-export function validateContent(raw: RawContentFile[]): { files: ValidatedContentFile[]; problems: ContentProblem[] } {
-  const problems: ContentProblem[] = [];
-  const files: ValidatedContentFile[] = [];
-  const lessonSlugs = new Map<string, string>();
-  const headwords = new Map<string, string>();
-  const topics = new Map<string, { path: string; titleEn: string }>();
+function needsSources(path: string, where: string, meta: ContentMeta, problems: ContentProblem[]) {
+  if (meta.reviewStatus === "approved" && meta.sources.length === 0) {
+    problems.push({ path, where, message: "nội dung đã duyệt cần ghi nguồn" });
+  }
+}
 
+export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle; problems: ContentProblem[] } {
+  const problems: ContentProblem[] = [];
+  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [] };
+  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile> }[] = [];
+
+  // Pass 1: parse everything and collect the unit lists.
   for (const { path, data } of raw) {
-    const parsed = contentFileSchema.safeParse(data);
-    if (!parsed.success) {
-      for (const issue of parsed.error.issues) {
+    const result = contentFileSchema.safeParse(data);
+    if (!result.success) {
+      for (const issue of result.error.issues) {
         problems.push({ path, where: issue.path.join(".") || "(file)", message: issue.message });
       }
       continue;
     }
-    const file = parsed.data;
-    files.push({ path, file });
+    const file = result.data;
+    if (file.kind === "units") {
+      if (bundle.units.has(file.level)) {
+        problems.push({ path, where: "level", message: `cấp độ ${file.level} đã có file danh sách unit khác` });
+        continue;
+      }
+      const numbers = new Set<number>();
+      for (const u of file.units) {
+        if (numbers.has(u.number)) problems.push({ path, where: "units", message: `unit ${u.number} bị lặp` });
+        numbers.add(u.number);
+      }
+      bundle.units.set(file.level, file.units);
+    } else {
+      parsed.push({ path, file });
+    }
+  }
 
-    if (file.topic) {
-      const seen = topics.get(file.topic.slug);
-      if (seen && seen.titleEn !== file.topic.titleEn) {
+  // Pass 2: resolve placement and check cross-file rules.
+  const topics = new Map<string, { path: string; titleEn: string }>();
+  const lessonSlugs = new Map<string, string>();
+  const exerciseSlugs = new Map<string, string>();
+  const questionKeys = new Map<string, string>();
+  const headwords = new Map<string, string>();
+
+  for (const { path, file } of parsed) {
+    let resolvedTopic: Topic | null = null;
+    if (file.unit !== undefined) {
+      const unit = bundle.units.get(file.level)?.find((u) => u.number === file.unit);
+      if (!unit) {
+        problems.push({
+          path,
+          where: "unit",
+          message: `không có unit ${file.unit} trong danh sách unit của ${file.level}`,
+        });
+        continue;
+      }
+      resolvedTopic = { ...unit, position: unit.number, unit: unit.number };
+    } else if (file.topic) {
+      resolvedTopic = file.topic;
+    }
+    if (file.unit !== undefined && file.topic) {
+      problems.push({ path, where: "topic", message: "chỉ dùng một trong hai: unit hoặc topic" });
+    }
+    if (resolvedTopic) {
+      const seen = topics.get(resolvedTopic.slug);
+      if (seen && seen.titleEn !== resolvedTopic.titleEn) {
         problems.push({
           path,
           where: "topic",
-          message: `chủ đề "${file.topic.slug}" có tên khác với file ${seen.path}`,
+          message: `chủ đề "${resolvedTopic.slug}" có tên khác với file ${seen.path}`,
         });
-      } else topics.set(file.topic.slug, { path, titleEn: file.topic.titleEn });
+      } else topics.set(resolvedTopic.slug, { path, titleEn: resolvedTopic.titleEn });
     }
 
     if (file.kind === "lesson") {
@@ -81,29 +148,66 @@ export function validateContent(raw: RawContentFile[]): { files: ValidatedConten
       if (dup) problems.push({ path, where: "slug", message: `slug "${file.slug}" trùng với file ${dup}` });
       else lessonSlugs.set(file.slug, path);
       checkBlocks(path, file.blocks, problems);
-    } else {
+      needsSources(path, "meta", file.meta, problems);
+      bundle.lessons.push({ ...file, path, resolvedTopic });
+    } else if (file.kind === "vocabulary") {
+      if (!resolvedTopic) {
+        problems.push({ path, where: "unit", message: "file từ vựng cần unit hoặc topic" });
+        continue;
+      }
       file.items.forEach((item, i) => {
         const key = `${item.type}|${item.headword.toLowerCase()}|${item.pos}`;
         const dup = headwords.get(key);
-        if (dup) {
-          problems.push({
-            path,
-            where: `items[${i}]`,
-            message: `"${item.headword}" (${item.pos}) đã có trong ${dup}`,
-          });
-        } else headwords.set(key, path);
-        if (item.meta.reviewStatus === "approved" && item.meta.sources.length === 0) {
-          problems.push({ path, where: `items[${i}].meta`, message: "nội dung đã duyệt cần ghi nguồn" });
+        if (dup)
+          problems.push({ path, where: `items[${i}]`, message: `"${item.headword}" (${item.pos}) đã có trong ${dup}` });
+        else headwords.set(key, path);
+        needsSources(path, `items[${i}].meta`, item.meta, problems);
+      });
+      bundle.vocabulary.push({ ...file, path, resolvedTopic });
+    } else {
+      const dup = exerciseSlugs.get(file.slug);
+      if (dup) problems.push({ path, where: "slug", message: `slug "${file.slug}" trùng với file ${dup}` });
+      else exerciseSlugs.set(file.slug, path);
+      file.questions.forEach((q, i) => {
+        const seen = questionKeys.get(q.key);
+        if (seen) problems.push({ path, where: `questions[${i}].key`, message: `mã câu "${q.key}" trùng với ${seen}` });
+        else questionKeys.set(q.key, path);
+        if (q.type === "sentence_transformation") {
+          for (const a of q.answer) {
+            if (!a.toLowerCase().startsWith(q.lead.toLowerCase())) {
+              problems.push({
+                path,
+                where: `questions[${i}].answer`,
+                message: `đáp án "${a}" không bắt đầu bằng "${q.lead}"`,
+              });
+            }
+          }
+        }
+        if (q.type === "odd_pronunciation" && !q.options.every((o) => /\[\[.+\]\]/.test(o))) {
+          problems.push({ path, where: `questions[${i}].options`, message: "đánh dấu phần cần so sánh bằng [[ ]]" });
         }
       });
-    }
-    if (file.kind === "lesson" && file.meta.reviewStatus === "approved" && file.meta.sources.length === 0) {
-      problems.push({ path, where: "meta", message: "nội dung đã duyệt cần ghi nguồn" });
+      needsSources(path, "meta", file.meta, problems);
+      bundle.exercises.push({ ...file, path, resolvedTopic });
     }
   }
-  return { files, problems };
+
+  for (const ex of bundle.exercises) {
+    if (ex.lessonSlug && !lessonSlugs.has(ex.lessonSlug)) {
+      problems.push({ path: ex.path, where: "lessonSlug", message: `không có bài học "${ex.lessonSlug}"` });
+    }
+  }
+  return { bundle, problems };
 }
 
 export function formatProblems(problems: ContentProblem[]): string {
   return problems.map((p) => `✗ ${p.path} › ${p.where}: ${p.message}`).join("\n");
+}
+
+export function countDrafts(bundle: ContentBundle): number {
+  return (
+    bundle.lessons.filter((l) => l.meta.reviewStatus !== "approved").length +
+    bundle.exercises.filter((e) => e.meta.reviewStatus !== "approved").length +
+    bundle.vocabulary.reduce((n, f) => n + f.items.filter((i) => i.meta.reviewStatus !== "approved").length, 0)
+  );
 }

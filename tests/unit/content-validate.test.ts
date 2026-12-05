@@ -40,7 +40,7 @@ describe("content validation", () => {
       { path: "b.json", data: vocab([word("word")]) },
     ]);
     expect(r.problems).toEqual([]);
-    expect(r.files).toHaveLength(2);
+    expect(r.bundle.lessons.length + r.bundle.vocabulary.length).toBe(2);
   });
 
   it("reports duplicates across files", () => {

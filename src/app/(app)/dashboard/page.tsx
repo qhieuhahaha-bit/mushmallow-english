@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowRight, BookCheck, Clock3, Flame, Library, Target, TrendingDown } from "lucide-react";
+import { ArrowRight, BookCheck, Clock3, ListChecks, Target, TrendingDown, TriangleAlert } from "lucide-react";
 
 import { Callout } from "@/components/content/callout";
 import { StatTile } from "@/components/dashboard/stat-tile";
@@ -11,6 +11,8 @@ import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { getCurrentUser, shortName } from "@/lib/auth/dal";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { exerciseHref } from "@/lib/content/repository";
+import { getLearnerStats } from "@/lib/learning/progress";
 
 export const metadata: Metadata = { title: "Bảng điều khiển" };
 
@@ -29,8 +31,9 @@ async function Welcome() {
   }
   return (
     <Callout tone="info" title={user ? `Chào ${shortName(user)}!` : "Bạn đang xem với tư cách khách"}>
-      Chưa có dữ liệu học tập nên các ô thống kê bên dưới đang trống (không hiển thị số liệu giả). Tiến độ bài học được
-      ghi lại từ Phase 3; thống kê chi tiết có ở Phase 8.
+      {user
+        ? "Số liệu bên dưới lấy từ bài học bạn đánh dấu đã học và bài tập bạn đã nộp. Thống kê chi tiết theo kỹ năng có ở Phase 8."
+        : "Đăng nhập để lưu tiến độ: các ô thống kê bên dưới chỉ hiện số liệu thật của bạn, không có số liệu mẫu."}
     </Callout>
   );
 }
@@ -54,12 +57,121 @@ async function DailyGoal() {
         </span>
         <div>
           <p className="font-semibold">Mục tiêu: {user.dailyGoalMinutes} phút mỗi ngày</p>
-          <p className="text-sm text-muted-foreground">Thời gian học hôm nay sẽ được tính từ Phase 3.</p>
+          <p className="text-sm text-muted-foreground">
+            Thời gian làm bài tập được ghi lại khi bạn nộp bài. Nhắc học mỗi ngày có ở Phase 8.
+          </p>
         </div>
       </div>
       <Button asChild variant="outline" size="sm" className="w-fit">
         <Link href="/settings">Đổi mục tiêu</Link>
       </Button>
+    </Card>
+  );
+}
+
+function StatsSkeleton() {
+  return (
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      {[0, 1, 2, 3].map((i) => (
+        <Skeleton key={i} className="h-[84px] w-full" />
+      ))}
+    </div>
+  );
+}
+
+function formatMinutes(seconds: number) {
+  const minutes = Math.round(seconds / 60);
+  return minutes < 60
+    ? { value: minutes, unit: "phút" }
+    : { value: (minutes / 60).toLocaleString("vi-VN", { maximumFractionDigits: 1 }), unit: "giờ" };
+}
+
+async function Stats() {
+  const stats = await getLearnerStats();
+  const time = stats && stats.studySeconds > 0 ? formatMinutes(stats.studySeconds) : null;
+  return (
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <StatTile icon={Clock3} label="Thời gian làm bài" value={time?.value ?? null} unit={time?.unit} tone="sky" />
+      <StatTile
+        icon={BookCheck}
+        label="Bài học đã học xong"
+        value={stats ? stats.lessonsCompleted : null}
+        unit={stats ? "bài" : undefined}
+        tone="sage"
+      />
+      <StatTile
+        icon={ListChecks}
+        label="Bài tập đã nộp"
+        value={stats ? stats.attempts : null}
+        unit={stats ? "lần" : undefined}
+        hint={
+          stats?.averageScore != null
+            ? `Điểm trung bình ${stats.averageScore.toLocaleString("vi-VN", { maximumFractionDigits: 1 })}/10`
+            : undefined
+        }
+        tone="lavender"
+      />
+      <StatTile
+        icon={TriangleAlert}
+        label="Câu sai cần ôn"
+        value={stats ? stats.openMistakes : null}
+        unit={stats ? "câu" : undefined}
+        tone="blush"
+      />
+    </div>
+  );
+}
+
+async function Recent() {
+  const stats = await getLearnerStats();
+  if (!stats || stats.recent.length === 0) {
+    return (
+      <EmptyState
+        icon={TrendingDown}
+        title="Chưa có bài làm nào"
+        description={
+          stats
+            ? "Làm một bài tập để xem điểm gần đây ở đây. Gợi ý chủ điểm còn yếu có ở Phase 8."
+            : "Đăng nhập rồi làm bài tập để xem điểm gần đây ở đây."
+        }
+        action={
+          <Button asChild variant="outline" size="sm">
+            <Link href="/foundation/6/exercises">Làm bài tập lớp 6</Link>
+          </Button>
+        }
+      />
+    );
+  }
+  return (
+    <Card className="gap-0 p-0">
+      <ul className="divide-y">
+        {stats.recent.map((a) => {
+          const href = exerciseHref(a.exerciseSlug);
+          return (
+            <li key={a.submittedAt} className="flex items-center justify-between gap-3 px-4 py-3">
+              <div className="min-w-0">
+                {href ? (
+                  <Link href={href} className="font-medium hover:underline">
+                    {a.title}
+                  </Link>
+                ) : (
+                  <span className="font-medium">{a.title}</span>
+                )}
+                <p className="text-xs text-muted-foreground">
+                  {new Date(a.submittedAt).toLocaleString("vi-VN", {
+                    dateStyle: "short",
+                    timeStyle: "short",
+                    timeZone: "Asia/Ho_Chi_Minh",
+                  })}
+                </p>
+              </div>
+              <span className="shrink-0 font-semibold tabular-nums">
+                {a.scaled == null ? "–" : `${a.scaled.toLocaleString("vi-VN", { maximumFractionDigits: 1 })}/10`}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
     </Card>
   );
 }
@@ -81,12 +193,9 @@ export default function DashboardPage() {
         <h2 id="stats" className="text-xl font-semibold">
           Tổng quan học tập
         </h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <StatTile icon={Clock3} label="Tổng thời gian học" value={null} tone="sky" />
-          <StatTile icon={BookCheck} label="Bài đã hoàn thành" value={null} tone="sage" />
-          <StatTile icon={Library} label="Từ vựng đã học" value={null} tone="lavender" />
-          <StatTile icon={Flame} label="Chuỗi ngày học" value={null} tone="butter" />
-        </div>
+        <Suspense fallback={<StatsSkeleton />}>
+          <Stats />
+        </Suspense>
       </section>
 
       <section aria-labelledby="start" className="space-y-3">
@@ -134,13 +243,11 @@ export default function DashboardPage() {
         </section>
         <section aria-labelledby="weak" className="space-y-3">
           <h2 id="weak" className="text-xl font-semibold">
-            Kiến thức cần ôn
+            Bài làm gần đây
           </h2>
-          <EmptyState
-            icon={TrendingDown}
-            title="Chưa có dữ liệu"
-            description="Khi làm bài tập và đề kiểm tra, hệ thống sẽ tìm ra chủ điểm còn yếu và gợi ý bài ôn (Phase 8)."
-          />
+          <Suspense fallback={<Skeleton className="h-40 w-full" />}>
+            <Recent />
+          </Suspense>
         </section>
       </div>
     </div>
