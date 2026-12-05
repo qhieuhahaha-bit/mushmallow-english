@@ -24,8 +24,8 @@ $$;
 grant usage on schema auth to anon, authenticated, service_role;
 grant execute on function auth.uid() to anon, authenticated, service_role;
 grant usage on schema public to service_role;
-alter default privileges in schema public grant all on tables to service_role;
-alter default privileges in schema public grant all on functions to service_role;
+-- New Supabase projects do not grant table privileges to service_role by
+-- default; the migrations must do it.
 -- Supabase also grants everything to anon/authenticated by default; the RLS
 -- migration must cope with that, so mimic it here.
 alter default privileges in schema public grant all on tables to anon, authenticated;

@@ -1,5 +1,7 @@
 # Kết nối Supabase (Phase 2)
 
+> Trạng thái 05/12/2026: project `mushmallow-english` đã được tạo; migration, nội dung mẫu và mục URL Configuration đã được cài qua Supabase Management API. Còn lại: biến môi trường trên Vercel (mục 3) và, khi cần, secret `SUPABASE_DB_URL` (mục 2) cho việc tự cập nhật từ GitHub.
+
 Supabase lưu tài khoản, tiến độ học và nội dung. Gói Free đủ dùng cho giai đoạn đầu. Làm 5 bước dưới đây một lần.
 
 ## 1. Tạo project
@@ -37,7 +39,7 @@ Mỗi khi gộp code vào `main`, workflow `Update Supabase database` tự chạ
 
 **Authentication › Sign In / Providers › Email**: giữ **Confirm email** đang bật.
 
-Không bắt buộc, nhưng nên làm: **Authentication › Emails › Templates**, ở mẫu *Confirm signup* đổi liên kết thành
+Khi đã nối dịch vụ gửi thư riêng (mục 5; gói Free không cho sửa mẫu thư khi dùng dịch vụ mặc định): **Authentication › Emails › Templates**, ở mẫu *Confirm signup* đổi liên kết thành
 `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email&next=/onboarding`
 và ở mẫu *Reset password* thành `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=recovery`.
 Nhờ vậy liên kết mở được cả khi đăng ký trên máy tính nhưng mở thư trên điện thoại.
