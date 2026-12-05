@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 
+import { SpeakButton } from "@/components/vocab/speak-button";
 import { Badge } from "@/components/ui/badge";
 
 export interface ExampleProps {
@@ -30,9 +31,12 @@ export function highlightPhrases(sentence: string, phrases: string[]): React.Rea
 export function ExampleCard({ en, vi, highlight = [], analysis = [], comment }: ExampleProps) {
   return (
     <div className="rounded-xl border bg-card p-4">
-      <p lang="en" className="text-[1.05rem] leading-relaxed font-medium">
-        {highlightPhrases(en, highlight)}
-      </p>
+      <div className="flex items-start gap-1">
+        <p lang="en" className="flex-1 text-[1.05rem] leading-relaxed font-medium">
+          {highlightPhrases(en, highlight)}
+        </p>
+        <SpeakButton text={en} label="Nghe câu" className="-mt-0.5 shrink-0" />
+      </div>
       <p lang="vi" className="mt-1 leading-relaxed text-muted-foreground">
         {vi}
       </p>

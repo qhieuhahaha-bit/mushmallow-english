@@ -102,7 +102,29 @@ export const videoBlock = z.object({
   channel: text,
 });
 
+/** A word or phrase learners can listen to. */
+const soundItem = z.object({ text, ipa: ipaText, vi: z.string().optional() });
+
+/** Words to listen to and repeat, e.g. the spellings of one sound. */
+export const soundsBlock = z.object({
+  type: z.literal("sounds"),
+  title: z.string().optional(),
+  /** The sound being practised, e.g. "/ɑː/"; shown as the group label. */
+  sound: z.string().optional(),
+  items: z.array(soundItem).min(1),
+});
+
+/** Pairs of words that differ by one sound: cart /kɑːt/ – cut /kʌt/. */
+export const minimalPairsBlock = z.object({
+  type: z.literal("minimal_pairs"),
+  title: z.string().optional(),
+  headers: z.tuple([text, text]),
+  pairs: z.array(z.tuple([soundItem, soundItem])).min(1),
+});
+
 export const blockSchema = z.discriminatedUnion("type", [
+  soundsBlock,
+  minimalPairsBlock,
   headingBlock,
   paragraphBlock,
   listBlock,
