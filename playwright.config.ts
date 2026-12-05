@@ -16,9 +16,16 @@ export default defineConfig({
     { name: "mobile", use: { ...devices["Pixel 7"] } },
   ],
   webServer: {
-    command: `npm run start -- -p ${PORT}`,
+    // Builds with Supabase "configured" but pointing at a port where nothing
+    // listens, so auth pages, redirects and error handling run for real
+    // without a network or a real project.
+    command: `npm run build && npm run start -- -p ${PORT}`,
     url: `http://localhost:${PORT}`,
-    reuseExistingServer: !process.env.CI,
-    timeout: 120_000,
+    reuseExistingServer: false,
+    timeout: 300_000,
+    env: {
+      NEXT_PUBLIC_SUPABASE_URL: "http://127.0.0.1:54399",
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: "sb_publishable_e2e_placeholder",
+    },
   },
 });

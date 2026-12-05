@@ -26,6 +26,10 @@ export type ContentMeta = z.infer<typeof contentMetaSchema>;
 /* -------------------------------- Blocks -------------------------------- */
 
 const text = z.string().min(1);
+/** IPA is written between slashes, as in the Cambridge and Oxford dictionaries: /ˈwɔːtə/. */
+export const ipaText = z
+  .string()
+  .regex(/^\/[^/]+\/$/, { message: "IPA phải nằm giữa hai dấu gạch chéo, ví dụ /ˈwɔːtə/" });
 
 export const headingBlock = z.object({
   type: z.literal("heading"),
@@ -126,7 +130,7 @@ export type Lesson = z.infer<typeof lessonSchema>;
 export const lexicalItemSchema = z.object({
   headword: text,
   type: z.enum(["word", "collocation", "phrasal_verb", "idiom"]),
-  ipa: z.object({ uk: text, us: z.string().optional() }),
+  ipa: z.object({ uk: ipaText, us: ipaText.optional() }),
   pos: text, // e.g. "n", "v", "adj", "phrasal verb"
   meaningVi: text,
   definitionEn: z.string().optional(),
@@ -141,7 +145,7 @@ export const lexicalItemSchema = z.object({
       z.object({
         form: text,
         pos: text,
-        ipa: text,
+        ipa: ipaText,
         meaningVi: text,
         exampleEn: z.string().optional(),
         exampleVi: z.string().optional(),
@@ -152,3 +156,74 @@ export const lexicalItemSchema = z.object({
   meta: contentMetaSchema,
 });
 export type LexicalItem = z.infer<typeof lexicalItemSchema>;
+
+/* ------------------------------ Content files ------------------------------ */
+// Every JSON file under content/ (except content/samples) is one of these.
+
+export const LEVEL_CODES = [
+  "g6",
+  "g7",
+  "g8",
+  "g9",
+  "g10",
+  "g11",
+  "g12",
+  "beginner",
+  "intermediate",
+  "upper-intermediate",
+  "advanced",
+] as const;
+export const levelCodeSchema = z.enum(LEVEL_CODES);
+export type LevelCode = z.infer<typeof levelCodeSchema>;
+
+export function programOfLevel(level: LevelCode): "foundation" | "ielts" {
+  return level.startsWith("g") ? "foundation" : "ielts";
+}
+
+export const LESSON_KINDS = [
+  "ipa",
+  "grammar",
+  "stress_rule",
+  "vocabulary",
+  "collocation",
+  "phrasal_verb",
+  "word_family",
+  "writing_guide",
+  "speaking_guide",
+  "reading_skill",
+  "listening_skill",
+] as const;
+
+const slug = z.string().regex(/^[a-z0-9-]+$/, { message: "slug chỉ gồm chữ thường, số và dấu gạch ngang" });
+
+export const topicRefSchema = z.object({
+  slug,
+  titleEn: text,
+  titleVi: text,
+  /** e.g. "Global Success 6 – Unit 1" */
+  textbookRef: z.string().optional(),
+  position: z.number().int().min(0).default(0),
+});
+
+export const lessonFileSchema = lessonSchema.extend({
+  kind: z.literal("lesson"),
+  level: levelCodeSchema,
+  lessonKind: z.enum(LESSON_KINDS),
+  topic: topicRefSchema.optional(),
+  position: z.number().int().min(0).default(0),
+  estMinutes: z.number().int().positive().optional(),
+  tags: z.array(text).default([]),
+});
+export type LessonFile = z.infer<typeof lessonFileSchema>;
+
+export const vocabularyFileSchema = z.object({
+  kind: z.literal("vocabulary"),
+  level: levelCodeSchema,
+  topic: topicRefSchema,
+  group: z.enum(["vocabulary", "collocation", "phrasal_verb", "idiom"]),
+  items: z.array(lexicalItemSchema).min(1),
+});
+export type VocabularyFile = z.infer<typeof vocabularyFileSchema>;
+
+export const contentFileSchema = z.discriminatedUnion("kind", [lessonFileSchema, vocabularyFileSchema]);
+export type ContentFile = z.infer<typeof contentFileSchema>;

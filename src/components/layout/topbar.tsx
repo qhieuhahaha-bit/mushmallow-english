@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { Suspense } from "react";
+
+import { UserMenu } from "@/components/auth/user-menu";
 
 import { CommandSearch } from "./command-search";
 import { LogoMark } from "./logo";
@@ -16,6 +19,9 @@ export function Topbar() {
         <CommandSearch />
       </div>
       <ThemeToggle />
+      <Suspense fallback={<span className="size-9 rounded-full bg-muted" aria-hidden />}>
+        <UserMenu />
+      </Suspense>
     </header>
   );
 }

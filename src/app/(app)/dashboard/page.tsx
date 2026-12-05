@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { ArrowRight, BookCheck, Clock3, Flame, Library, Target, TrendingDown } from "lucide-react";
 
 import { Callout } from "@/components/content/callout";
@@ -7,9 +8,61 @@ import { StatTile } from "@/components/dashboard/stat-tile";
 import { PageHeader } from "@/components/page-header";
 import { EmptyState } from "@/components/states/empty-state";
 import { Button } from "@/components/ui/button";
+import { Skeleton } from "@/components/ui/skeleton";
+import { getCurrentUser, shortName } from "@/lib/auth/dal";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata: Metadata = { title: "Bảng điều khiển" };
+
+async function Welcome() {
+  const user = await getCurrentUser();
+  if (user && !user.onboarded) {
+    return (
+      <Callout tone="tip" title={`Chào ${shortName(user)}!`}>
+        Bạn chưa chọn lộ trình học.{" "}
+        <Link href="/onboarding" className="font-medium underline underline-offset-4">
+          Thiết lập ngay
+        </Link>{" "}
+        để Mushmallow gợi ý bài học phù hợp.
+      </Callout>
+    );
+  }
+  return (
+    <Callout tone="info" title={user ? `Chào ${shortName(user)}!` : "Bạn đang xem với tư cách khách"}>
+      Chưa có dữ liệu học tập nên các ô thống kê bên dưới đang trống (không hiển thị số liệu giả). Tiến độ bài học được
+      ghi lại từ Phase 3; thống kê chi tiết có ở Phase 8.
+    </Callout>
+  );
+}
+
+async function DailyGoal() {
+  const user = await getCurrentUser();
+  if (!user) {
+    return (
+      <EmptyState
+        icon={Target}
+        title="Chưa đặt mục tiêu"
+        description="Đăng nhập để đặt số phút học mỗi ngày và theo dõi tiến độ tại đây."
+      />
+    );
+  }
+  return (
+    <Card className="gap-3">
+      <div className="flex items-center gap-3">
+        <span className="flex size-10 items-center justify-center rounded-full bg-butter-soft text-butter-ink">
+          <Target className="size-5" aria-hidden />
+        </span>
+        <div>
+          <p className="font-semibold">Mục tiêu: {user.dailyGoalMinutes} phút mỗi ngày</p>
+          <p className="text-sm text-muted-foreground">Thời gian học hôm nay sẽ được tính từ Phase 3.</p>
+        </div>
+      </div>
+      <Button asChild variant="outline" size="sm" className="w-fit">
+        <Link href="/settings">Đổi mục tiêu</Link>
+      </Button>
+    </Card>
+  );
+}
 
 export default function DashboardPage() {
   return (
@@ -20,10 +73,9 @@ export default function DashboardPage() {
         description="Theo dõi tiến độ, mục tiêu mỗi ngày và bài học tiếp theo ở đây."
       />
 
-      <Callout tone="info" title="Bạn đang dùng thử bản Phase 1">
-        Chưa có tài khoản và dữ liệu học tập, nên các ô thống kê bên dưới đang trống (không hiển thị số liệu giả). Đăng
-        nhập và lưu tiến độ sẽ có từ Phase 2; thống kê chi tiết có ở Phase 8.
-      </Callout>
+      <Suspense fallback={<Skeleton className="h-20 w-full" />}>
+        <Welcome />
+      </Suspense>
 
       <section aria-labelledby="stats" className="space-y-3">
         <h2 id="stats" className="text-xl font-semibold">
@@ -76,11 +128,9 @@ export default function DashboardPage() {
           <h2 id="goal" className="text-xl font-semibold">
             Mục tiêu hôm nay
           </h2>
-          <EmptyState
-            icon={Target}
-            title="Chưa đặt mục tiêu"
-            description="Sau khi đăng nhập (Phase 2), anh/chị đặt số phút học mỗi ngày và theo dõi tiến độ tại đây."
-          />
+          <Suspense fallback={<Skeleton className="h-40 w-full" />}>
+            <DailyGoal />
+          </Suspense>
         </section>
         <section aria-labelledby="weak" className="space-y-3">
           <h2 id="weak" className="text-xl font-semibold">
