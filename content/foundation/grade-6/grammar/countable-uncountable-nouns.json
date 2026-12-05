@@ -1,0 +1,202 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "grammar",
+  "unit": 5,
+  "position": 1,
+  "estMinutes": 20,
+  "tags": [
+    "countable",
+    "uncountable",
+    "danh từ",
+    "đếm được",
+    "much",
+    "many",
+    "some",
+    "any"
+  ],
+  "slug": "g6-countable-uncountable",
+  "titleEn": "Countable and Uncountable Nouns",
+  "titleVi": "Danh từ đếm được và không đếm được",
+  "summary": "Phân biệt danh từ đếm được và không đếm được, cách dùng a/an, some/any, many/much, a lot of và các lỗi thường gặp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 5: Natural Wonders of Viet Nam"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Định nghĩa"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Danh từ đếm được** (countable): đếm được bằng số, có số ít và số nhiều: *a cave, two islands, three mountains*.",
+        "**Danh từ không đếm được** (uncountable): không đếm trực tiếp được, chỉ có một dạng, không thêm -s: *water, sand, information, furniture, advice*."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Cách dùng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mục",
+        "Đếm được số ít",
+        "Đếm được số nhiều",
+        "Không đếm được"
+      ],
+      "rows": [
+        [
+          "Mạo từ",
+          "a / an / the",
+          "the / (không mạo từ)",
+          "the / (không mạo từ)"
+        ],
+        [
+          "Động từ",
+          "is / was",
+          "are / were",
+          "is / was"
+        ],
+        [
+          "Một ít (câu khẳng định)",
+          "–",
+          "some / a few",
+          "some / a little"
+        ],
+        [
+          "Nhiều",
+          "–",
+          "many / a lot of",
+          "much / a lot of"
+        ],
+        [
+          "Hỏi số lượng",
+          "–",
+          "How many …?",
+          "How much …?"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Ghi nhớ",
+      "text": "Muốn đếm danh từ không đếm được, dùng đơn vị: *a bottle of water, a piece of information, a bowl of rice, two kilos of sand*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Công thức"
+    },
+    {
+      "type": "formula",
+      "title": "Hỏi số lượng",
+      "rows": [
+        {
+          "label": "Đếm được",
+          "parts": [
+            "How many",
+            "N số nhiều",
+            "are there / do you have …?"
+          ],
+          "note": "How many islands are there in Ha Long Bay?"
+        },
+        {
+          "label": "Không đếm được",
+          "parts": [
+            "How much",
+            "N không đếm được",
+            "is there / do you need …?"
+          ],
+          "note": "How much water do we need?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Ví dụ và phân tích"
+    },
+    {
+      "type": "example",
+      "en": "There is a lot of sand on this beach.",
+      "vi": "Bãi biển này có rất nhiều cát.",
+      "highlight": [
+        "a lot of sand",
+        "is"
+      ],
+      "analysis": [],
+      "comment": "sand không đếm được → động từ \"is\", dùng \"a lot of\" (không dùng many)."
+    },
+    {
+      "type": "example",
+      "en": "How many caves did you visit?",
+      "vi": "Bạn đã thăm bao nhiêu hang động?",
+      "highlight": [
+        "How many caves"
+      ],
+      "analysis": [],
+      "comment": "cave đếm được → How many + danh từ số nhiều."
+    },
+    {
+      "type": "example",
+      "en": "Can you give me some information about Phong Nha?",
+      "vi": "Bạn cho mình ít thông tin về Phong Nha được không?",
+      "highlight": [
+        "some information"
+      ],
+      "analysis": [],
+      "comment": "information không đếm được, không thêm -s."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "We need many water.",
+      "right": "We need a lot of water. / We need much water.",
+      "explanation": "water không đếm được: dùng much hoặc a lot of."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Can you give me some advices?",
+      "right": "Can you give me some advice?",
+      "explanation": "advice không đếm được."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I have a good news.",
+      "right": "I have some good news. / I have a piece of good news.",
+      "explanation": "news không đếm được dù có -s; động từ đi kèm là \"is\"."
+    },
+    {
+      "type": "mistake",
+      "wrong": "How much islands are there?",
+      "right": "How many islands are there?",
+      "explanation": "island đếm được → How many."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 5** ở mục Bài tập."
+    }
+  ]
+}
