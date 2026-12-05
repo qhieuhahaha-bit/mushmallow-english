@@ -11,7 +11,7 @@
 
 | Hạng mục | Đề xuất |
 |---|---|
-| Frontend | Next.js 15 (App Router), TypeScript strict, Tailwind CSS v4, shadcn/ui, lucide-react |
+| Frontend | Next.js 16 (App Router, Cache Components), TypeScript strict, Tailwind CSS v4, shadcn/ui (viết tay theo mẫu shadcn trên Radix UI), lucide-react |
 | Backend | Next.js Route Handlers và Server Actions, chạy trên Vercel |
 | Cơ sở dữ liệu | Supabase: PostgreSQL, Auth, Storage, Row Level Security |
 | Nội dung học | Viết bằng file JSON/MDX có schema (Zod) trong thư mục `content/`, kiểm tra hợp lệ rồi nạp vào DB bằng script. Sau đó có trang Admin để sửa và duyệt. **Không viết nội dung trong component.** |
