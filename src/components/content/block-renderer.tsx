@@ -1,3 +1,4 @@
+import { MinimalPairsView, SoundsBlockView } from "@/components/audio/sound-blocks";
 import type { Block } from "@/lib/content/schema";
 
 import { Callout } from "./callout";
@@ -53,6 +54,10 @@ export function BlockView({ block }: { block: Block }) {
       return <MistakeBox wrong={block.wrong} right={block.right} explanation={block.explanation} />;
     case "table":
       return <DataTable caption={block.caption} headers={block.headers} rows={block.rows} />;
+    case "sounds":
+      return <SoundsBlockView block={block} />;
+    case "minimal_pairs":
+      return <MinimalPairsView block={block} />;
     case "video":
       return <VideoEmbed videoId={block.videoId} title={block.title} channel={block.channel} />;
   }

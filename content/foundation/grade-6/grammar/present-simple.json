@@ -1,21 +1,32 @@
 {
-  "$comment": "Bản nháp AI, chờ chủ dự án duyệt. Nội dung đầy đủ của bài sẽ được viết ở Phase 3.",
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
   "kind": "lesson",
   "level": "g6",
   "lessonKind": "grammar",
+  "unit": 1,
   "position": 1,
-  "estMinutes": 15,
-  "tags": ["present simple", "hiện tại đơn", "tenses"],
+  "estMinutes": 20,
+  "tags": [
+    "present simple",
+    "hiện tại đơn",
+    "tenses",
+    "thì",
+    "adverbs of frequency",
+    "trạng từ tần suất"
+  ],
   "slug": "g6-present-simple",
   "titleEn": "Present Simple",
   "titleVi": "Thì hiện tại đơn",
-  "summary": "Cách dùng, công thức, cách phát âm đuôi -s/-es và lỗi sai thường gặp của thì hiện tại đơn (bản nháp, sẽ được mở rộng ở Phase 3).",
+  "summary": "Diễn tả thói quen, sự thật và lịch trình. Công thức với động từ to be và động từ thường, cách thêm -s/-es, trạng từ tần suất và lỗi sai thường gặp.",
   "meta": {
     "reviewStatus": "ai_draft",
     "author": "Claude (bản nháp AI)",
     "sources": [
       {
         "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
       }
     ]
   },
@@ -23,38 +34,97 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "1. Cách dùng"
+      "text": "1. Định nghĩa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Thì hiện tại đơn (**Present Simple**) dùng để nói về những việc **lặp đi lặp lại**, **luôn đúng** hoặc **theo lịch cố định** ở hiện tại."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Cách dùng"
     },
     {
       "type": "list",
       "ordered": false,
       "items": [
-        "Diễn tả **thói quen**, hành động lặp lại: *I get up at 6 a.m. every day.*",
-        "Diễn tả **sự thật hiển nhiên**, chân lý: *The sun rises in the east.*",
-        "Diễn tả **lịch trình cố định** (tàu xe, thời khóa biểu): *The train leaves at 7:30.*"
+        "**Thói quen, hành động lặp lại**: *I get up at 6 a.m. every day.*",
+        "**Sự thật hiển nhiên, chân lý**: *The sun rises in the east.*",
+        "**Sở thích, trạng thái** (like, love, hate, want, know…): *She likes science.*",
+        "**Lịch trình, thời khoá biểu cố định**: *Our English lesson starts at 7.30.*"
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "2. Công thức với động từ thường"
+      "text": "3. Công thức"
     },
     {
       "type": "formula",
-      "title": "Present Simple: động từ thường",
+      "title": "Với động từ to be (am / is / are)",
       "rows": [
         {
           "label": "Khẳng định (+)",
-          "parts": ["S", "V / V-s/es", "O"],
+          "parts": [
+            "I",
+            "am",
+            "…"
+          ],
+          "note": "he / she / it / danh từ số ít đi với is; you / we / they / danh từ số nhiều đi với are."
+        },
+        {
+          "label": "Phủ định (−)",
+          "parts": [
+            "S",
+            "am / is / are + not",
+            "…"
+          ],
+          "note": "is not = isn't; are not = aren't; am not không viết tắt thành amn't."
+        },
+        {
+          "label": "Nghi vấn (?)",
+          "parts": [
+            "Am / Is / Are",
+            "S",
+            "…?"
+          ],
+          "note": "Trả lời ngắn: Yes, I am. / No, she isn't."
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Với động từ thường",
+      "rows": [
+        {
+          "label": "Khẳng định (+)",
+          "parts": [
+            "S",
+            "V / V-s/es",
+            "O"
+          ],
           "note": "Chủ ngữ he / she / it hoặc danh từ số ít thì thêm -s/-es vào động từ."
         },
         {
           "label": "Phủ định (−)",
-          "parts": ["S", "do / does + not", "V (nguyên mẫu)", "O"]
+          "parts": [
+            "S",
+            "do / does + not",
+            "V (nguyên mẫu)",
+            "O"
+          ],
+          "note": "do not = don't; does not = doesn't."
         },
         {
           "label": "Nghi vấn (?)",
-          "parts": ["Do / Does", "S", "V (nguyên mẫu)", "O ?"]
+          "parts": [
+            "Do / Does",
+            "S",
+            "V (nguyên mẫu)",
+            "O ?"
+          ],
+          "note": "Trả lời ngắn: Yes, he does. / No, they don't."
         }
       ]
     },
@@ -62,36 +132,152 @@
       "type": "callout",
       "tone": "remember",
       "title": "Ghi nhớ",
-      "text": "Khi đã có **does** thì động từ chính trở về **nguyên mẫu**: *She **doesn't** play* (không viết *plays*)."
+      "text": "Khi đã có **does** hoặc **doesn't** thì động từ chính trở về **nguyên mẫu**: *She **doesn't** play* (không viết *plays*)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Cách thêm -s/-es"
+    },
+    {
+      "type": "table",
+      "caption": "Quy tắc chính tả",
+      "headers": [
+        "Động từ kết thúc bằng",
+        "Cách thêm",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "-o, -s, -ss, -sh, -ch, -x, -z",
+          "thêm -es",
+          "go → goes, miss → misses, wash → washes, watch → watches, fix → fixes"
+        ],
+        [
+          "phụ âm + y",
+          "đổi y → i, thêm -es",
+          "study → studies, fly → flies"
+        ],
+        [
+          "nguyên âm + y",
+          "thêm -s",
+          "play → plays, buy → buys"
+        ],
+        [
+          "các trường hợp còn lại",
+          "thêm -s",
+          "read → reads, ride → rides"
+        ],
+        [
+          "have (đặc biệt)",
+          "đổi thành has",
+          "She has two brothers."
+        ]
+      ]
     },
     {
       "type": "table",
       "caption": "Cách phát âm đuôi -s/-es",
-      "headers": ["Âm cuối của động từ", "Phát âm", "Ví dụ"],
+      "headers": [
+        "Âm cuối của động từ",
+        "Phát âm",
+        "Ví dụ"
+      ],
       "rows": [
-        ["/p/, /t/, /k/, /f/, /θ/ (âm vô thanh)", "/s/", "stops, gets, works, laughs"],
-        ["/s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/", "/ɪz/", "misses, uses, washes, watches, changes"],
-        ["Các âm còn lại (nguyên âm, âm hữu thanh)", "/z/", "plays, goes, reads, lives"]
+        [
+          "/p/, /t/, /k/, /f/, /θ/ (âm vô thanh)",
+          "/s/",
+          "stops, gets, works, laughs"
+        ],
+        [
+          "/s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/",
+          "/ɪz/",
+          "misses, uses, washes, watches, changes"
+        ],
+        [
+          "Các âm còn lại (nguyên âm, âm hữu thanh)",
+          "/z/",
+          "plays, goes, reads, lives"
+        ]
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "3. Ví dụ và phân tích"
+      "text": "5. Dấu hiệu nhận biết"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Trạng từ tần suất: **always** (luôn luôn) > **usually** (thường xuyên) > **often** (thường) > **sometimes** (thỉnh thoảng) > **rarely** (hiếm khi) > **never** (không bao giờ).",
+        "Cụm chỉ tần suất: **every day / week / year**, **once / twice / three times a week**, **on Mondays**, **in the morning**."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Vị trí trạng từ tần suất",
+      "text": "Trạng từ tần suất đứng **sau động từ to be** nhưng **trước động từ thường**: *She is **always** late.* / *She **always** gets up early.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Ví dụ và phân tích"
     },
     {
       "type": "example",
       "en": "Water boils at 100 degrees Celsius.",
       "vi": "Nước sôi ở 100 độ C.",
-      "highlight": ["boils"],
+      "highlight": [
+        "boils"
+      ],
       "analysis": [],
       "comment": "Sự thật hiển nhiên. Chủ ngữ \"water\" là danh từ không đếm được (tính như số ít) nên động từ thêm -s."
     },
     {
       "type": "example",
+      "en": "We have English on Mondays and Wednesdays.",
+      "vi": "Chúng em học tiếng Anh vào thứ Hai và thứ Tư.",
+      "highlight": [
+        "have"
+      ],
+      "analysis": [],
+      "comment": "Thời khoá biểu lặp lại hằng tuần. Chủ ngữ \"we\" nên giữ nguyên \"have\"."
+    },
+    {
+      "type": "example",
+      "en": "How often does your brother do his homework?",
+      "vi": "Anh trai bạn làm bài tập về nhà thường xuyên như thế nào?",
+      "highlight": [
+        "does",
+        "do"
+      ],
+      "analysis": [
+        {
+          "part": "How often",
+          "role": "Từ để hỏi về tần suất"
+        },
+        {
+          "part": "does your brother",
+          "role": "Trợ động từ does + chủ ngữ số ít"
+        },
+        {
+          "part": "do his homework",
+          "role": "Động từ chính ở dạng nguyên mẫu"
+        }
+      ],
+      "comment": "Câu hỏi có từ để hỏi: Wh- + does + S + V (nguyên mẫu)?"
+    },
+    {
+      "type": "example",
       "en": "My brother usually walks to school, but today he is taking the bus because it is raining.",
       "vi": "Anh trai tôi thường đi bộ đến trường, nhưng hôm nay anh ấy đi xe buýt vì trời đang mưa.",
-      "highlight": ["usually walks", "is taking", "is raining"],
+      "highlight": [
+        "usually walks",
+        "is taking",
+        "is raining"
+      ],
       "analysis": [
         {
           "part": "My brother usually walks to school",
@@ -114,7 +300,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "4. Lỗi sai thường gặp"
+      "text": "7. Lỗi sai thường gặp"
     },
     {
       "type": "mistake",
@@ -127,6 +313,30 @@
       "wrong": "Does he plays football?",
       "right": "Does he play football?",
       "explanation": "Câu hỏi đã có \"does\" mang dấu hiệu ngôi thứ ba, nên động từ chính giữ nguyên mẫu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "My sister watchs TV every evening.",
+      "right": "My sister watches TV every evening.",
+      "explanation": "Động từ kết thúc bằng -ch thì thêm -es."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I am go to school by bike.",
+      "right": "I go to school by bike.",
+      "explanation": "Không dùng \"am / is / are\" cùng với động từ thường ở thì hiện tại đơn."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He gets always up early.",
+      "right": "He always gets up early.",
+      "explanation": "Trạng từ tần suất đứng trước động từ thường."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Luyện tập",
+      "text": "Làm bài tập **Thì hiện tại đơn và hiện tại tiếp diễn (Unit 1)** ở mục Bài tập để kiểm tra lại kiến thức."
     }
   ]
 }

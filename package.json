@@ -16,7 +16,8 @@
     "check": "npm run lint && npm run typecheck && npm run test && npm run content:validate",
     "content:validate": "tsx scripts/content-validate.mts",
     "content:seed": "tsx --env-file-if-exists=.env.local scripts/content-seed.mts",
-    "db:test": "scripts/db-test.sh"
+    "db:test": "scripts/db-test.sh",
+    "db:migrate:api": "tsx scripts/supabase-migrate.mts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

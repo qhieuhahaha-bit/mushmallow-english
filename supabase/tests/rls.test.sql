@@ -17,10 +17,14 @@ select id, 'grammar', 'present-simple', 'Present Simple', 'Thì hiện tại đ�
 from public.levels where code = 'g6';
 insert into public.exercises (id, slug, level_id, kind, title)
 select '20000000-0000-0000-0000-000000000001', 'ex-1', id, 'practice', 'Practice' from public.levels where code = 'g6';
-insert into public.questions (id, key, exercise_id, type, stem, skill_tags)
-values ('30000000-0000-0000-0000-000000000001', 'q1', '20000000-0000-0000-0000-000000000001', 'mcq', '{"text":"x"}', '{grammar.present_simple}');
-insert into public.answer_keys (question_id, accepted, explanation_vi)
-values ('30000000-0000-0000-0000-000000000001', '["a"]', 'vì…');
+insert into public.questions (id, key, exercise_id, position, type, stem, options, skill_tags) values
+  ('30000000-0000-0000-0000-000000000001', 'q1', '20000000-0000-0000-0000-000000000001', 0, 'mcq', '{"text":"She ___ to school."}',
+   '[{"id":"a","text":"goes"},{"id":"b","text":"go"}]', '{grammar.present_simple}'),
+  ('30000000-0000-0000-0000-000000000002', 'q2', '20000000-0000-0000-0000-000000000001', 1, 'gap_fill', '{"text":"He ___ like tea."}',
+   null, '{grammar.present_simple}');
+insert into public.answer_keys (question_id, accepted, explanation_vi) values
+  ('30000000-0000-0000-0000-000000000001', '{"kind":"choice","value":"a"}', 'Chủ ngữ số ít.'),
+  ('30000000-0000-0000-0000-000000000002', '{"kind":"text","values":["doesn''t","does not"]}', 'Phủ định với he.');
 insert into public.attempts (id, user_id, exercise_id, mode, raw_score)
 values ('40000000-0000-0000-0000-000000000001', '00000000-0000-0000-0000-00000000000a', '20000000-0000-0000-0000-000000000001', 'practice', 1);
 insert into public.attempt_answers (attempt_id, question_id, is_correct)
@@ -55,7 +59,7 @@ do $$ begin
   raise exception 'RLS TEST FAILED: guest read notebooks';
 exception when insufficient_privilege then raise notice 'ok - guest cannot read notebooks';
 end $$;
-select pg_temp.expect((select count(*) from public.questions) = 1, 'guest reads questions');
+select pg_temp.expect((select count(*) from public.questions) = 2, 'guest reads questions');
 do $$ begin
   perform 1 from public.answer_keys;
   raise exception 'RLS TEST FAILED: guest read answer_keys';
@@ -70,6 +74,19 @@ select pg_temp.expect((select count(*) from public.search_all('moi truong')) = 1
 select pg_temp.expect((select title from public.search_all('enviroment') limit 1) = 'environment', 'search forgives a typo');
 select pg_temp.expect((select kind from public.search_all('hien tai don') limit 1) = 'lesson', 'search finds a lesson in Vietnamese');
 select pg_temp.expect((select count(*) from public.search_all('   ')) = 0, 'empty search returns nothing');
+select pg_temp.expect(
+  (select (r ->> 'score')::numeric = 2 and (r ->> 'saved')::boolean = false
+   from (select public.grade_exercise('ex-1', '{"q1":"a","q2":"  Doesn’t. "}') as r) x),
+  'guest gets graded, nothing saved, text answers normalised');
+select pg_temp.expect(
+  (select r -> 'results' -> 1 ->> 'answer' = 'doesn''t' and r -> 'results' -> 0 ->> 'explanation' = 'Chủ ngữ số ít.'
+   from (select public.grade_exercise('ex-1', '{"q1":"b"}') as r) x),
+  'result shows the right answer and explanation after submitting');
+do $$ begin
+  perform public.grade_exercise('no-such-exercise', '{}');
+  raise exception 'RLS TEST FAILED: unknown exercise accepted';
+exception when no_data_found then raise notice 'ok - unknown exercise is rejected';
+end $$;
 select pg_temp.expect((select count(*) from public.search_all('a'' or 1=1 --')) >= 0, 'search tolerates punctuation');
 reset role;
 
@@ -90,6 +107,13 @@ insert into public.srs_cards (id, item_id) values ('50000000-0000-0000-0000-0000
 insert into public.review_logs (card_id, rating, state_before) values ('50000000-0000-0000-0000-000000000001', 3, 0);
 insert into public.writing_submissions (text) values ('My essay');
 select pg_temp.expect((select count(*) from public.attempts) = 1, 'A reads own attempt');
+select pg_temp.expect(
+  (select (r ->> 'saved')::boolean and (r ->> 'score')::numeric = 1 from (select public.grade_exercise('ex-1', '{"q1":"a","q2":"do not"}', 95) as r) x),
+  'A gets graded and the attempt is saved');
+select pg_temp.expect((select count(*) from public.attempts where scaled_score = 5 and time_spent_s = 95) = 1, 'A attempt has score 5/10 and time');
+select pg_temp.expect((select times_wrong from public.mistakes m join public.questions q on q.id = m.question_id where q.key = 'q2') = 1, 'wrong answer goes to the mistake notebook');
+select public.grade_exercise('ex-1', '{"q1":"a","q2":"doesn''t"}');
+select pg_temp.expect((select resolved_at is not null from public.mistakes) , 'answering right later resolves the mistake');
 select pg_temp.expect((select count(*) from public.user_skill_stats) = 1, 'A reads own skill stats');
 do $$ begin
   update public.user_stats set xp = 999999;
@@ -119,6 +143,7 @@ select pg_temp.expect((select count(*) from public.srs_cards) = 0, 'B cannot rea
 select pg_temp.expect((select count(*) from public.review_logs) = 0, 'B cannot read A review logs');
 select pg_temp.expect((select count(*) from public.writing_submissions) = 0, 'B cannot read A essays');
 select pg_temp.expect((select count(*) from public.attempts) = 0, 'B cannot read A attempts');
+select pg_temp.expect((select count(*) from public.mistakes) = 0, 'B cannot read A mistakes');
 select pg_temp.expect((select count(*) from public.attempt_answers) = 0, 'B cannot read A answers');
 select pg_temp.expect((select count(*) from public.user_skill_stats) = 0, 'B cannot read A skill stats');
 select pg_temp.expect((select count(*) from public.user_stats) = 1, 'B sees only own stats');
@@ -135,7 +160,7 @@ select pg_temp.expect((select count(*) from public.notebook_entries) = 1, 'B del
 set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000ed","role":"authenticated"}', true);
 insert into public.lexical_items (type, headword, pos, meaning_vi) values ('word', 'pollution', 'n', 'sự ô nhiễm');
-select pg_temp.expect((select count(*) from public.answer_keys) = 1, 'editor reads answer keys');
+select pg_temp.expect((select count(*) from public.answer_keys) = 2, 'editor reads answer keys');
 select pg_temp.expect((select count(*) from public.notebook_entries) = 0, 'editor cannot read learner notebooks');
 reset role;
 

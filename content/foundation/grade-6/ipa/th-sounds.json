@@ -1,0 +1,245 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "ipa",
+  "unit": 7,
+  "position": 7,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "phát âm",
+    "/θ/",
+    "/ð/",
+    "th"
+  ],
+  "slug": "g6-ipa-th",
+  "titleEn": "Sounds /θ/ and /ð/",
+  "titleVi": "Âm /θ/ và /ð/",
+  "summary": "Hai âm viết bằng chữ th: /θ/ không rung (think), /ð/ có rung (this). Đặt lưỡi giữa hai hàm răng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hai âm cần phân biệt"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm",
+        "Loại",
+        "Cách phát âm",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "/θ/",
+          "vô thanh (không rung)",
+          "Đặt đầu lưỡi giữa hai hàm răng, thổi hơi nhẹ ra",
+          "think, thanks, month"
+        ],
+        [
+          "/ð/",
+          "hữu thanh (có rung)",
+          "Lưỡi ở vị trí như /θ/ nhưng dây thanh rung",
+          "this, they, weather"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo luyện",
+      "text": "Đặt ngón tay trước môi: khi đọc đúng, đầu lưỡi chạm nhẹ vào ngón tay. Không đọc /θ/ thành \"th\" hay \"t\" tiếng Việt, không đọc /ð/ thành \"đ\" hay \"d\"."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Về âm thanh",
+      "text": "Bấm vào từ để nghe bằng giọng đọc có sẵn trên thiết bị."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Nghe và đọc theo"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "think",
+          "ipa": "/θɪŋk/"
+        },
+        {
+          "text": "thanks",
+          "ipa": "/θæŋks/"
+        },
+        {
+          "text": "Thursday",
+          "ipa": "/ˈθɜːzdeɪ/"
+        },
+        {
+          "text": "theatre",
+          "ipa": "/ˈθɪətə(r)/"
+        },
+        {
+          "text": "month",
+          "ipa": "/mʌnθ/"
+        },
+        {
+          "text": "both",
+          "ipa": "/bəʊθ/"
+        }
+      ],
+      "sound": "/θ/",
+      "title": "Không rung"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "this",
+          "ipa": "/ðɪs/"
+        },
+        {
+          "text": "they",
+          "ipa": "/ðeɪ/"
+        },
+        {
+          "text": "the",
+          "ipa": "/ðə/"
+        },
+        {
+          "text": "weather",
+          "ipa": "/ˈweðə(r)/"
+        },
+        {
+          "text": "brother",
+          "ipa": "/ˈbrʌðə(r)/"
+        },
+        {
+          "text": "together",
+          "ipa": "/təˈɡeðə(r)/"
+        }
+      ],
+      "sound": "/ð/",
+      "title": "Có rung"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Cặp từ tối thiểu"
+    },
+    {
+      "type": "minimal_pairs",
+      "headers": [
+        "/θ/",
+        "/t/"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "three",
+            "ipa": "/θriː/",
+            "vi": "số ba"
+          },
+          {
+            "text": "tree",
+            "ipa": "/triː/",
+            "vi": "cái cây"
+          }
+        ],
+        [
+          {
+            "text": "thank",
+            "ipa": "/θæŋk/",
+            "vi": "cảm ơn"
+          },
+          {
+            "text": "tank",
+            "ipa": "/tæŋk/",
+            "vi": "bể chứa"
+          }
+        ],
+        [
+          {
+            "text": "thick",
+            "ipa": "/θɪk/",
+            "vi": "dày"
+          },
+          {
+            "text": "tick",
+            "ipa": "/tɪk/",
+            "vi": "dấu tích"
+          }
+        ]
+      ],
+      "title": "Đừng đọc /θ/ thành /t/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Câu luyện tập"
+    },
+    {
+      "type": "example",
+      "en": "My brother thinks the weather programme is boring.",
+      "vi": "Anh em nghĩ chương trình thời tiết chán.",
+      "highlight": [
+        "brother",
+        "thinks",
+        "weather"
+      ],
+      "analysis": [],
+      "comment": "thinks có /θ/; brother, weather có /ð/."
+    },
+    {
+      "type": "example",
+      "en": "Thank you for watching this show together.",
+      "vi": "Cảm ơn vì đã cùng xem chương trình này.",
+      "highlight": [
+        "Thank",
+        "this",
+        "together"
+      ],
+      "analysis": [],
+      "comment": "Thank /θ/; this, together /ð/."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"three\" thành /triː/ (giống tree).",
+      "right": "three /θriː/",
+      "explanation": "Lưỡi phải đặt giữa răng."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"this\" thành /dɪs/ hoặc \"đít\".",
+      "right": "this /ðɪs/",
+      "explanation": "/ð/ cần lưỡi giữa răng và có rung."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc chữ th trong \"Thomas\", \"Thailand\" là /θ/.",
+      "right": "Thomas /ˈtɒməs/, Thailand /ˈtaɪlænd/",
+      "explanation": "Một số tên riêng có th đọc /t/."
+    }
+  ]
+}

@@ -61,9 +61,12 @@ export function WordCard({ item }: { item: LexicalItem }) {
         <ul className="space-y-3">
           {item.examples.map((ex) => (
             <li key={ex.en} className="border-l-2 border-sage pl-3">
-              <p lang="en" className="font-medium">
-                {ex.en}
-              </p>
+              <div className="flex items-start gap-1">
+                <p lang="en" className="flex-1 font-medium">
+                  {ex.en}
+                </p>
+                <SpeakButton text={ex.en} label="Nghe câu" className="-mt-0.5 shrink-0" />
+              </div>
               <p className="text-muted-foreground">{ex.vi}</p>
               {ex.analysisVi && <p className="mt-1 text-sm text-sage-ink">{ex.analysisVi}</p>}
             </li>

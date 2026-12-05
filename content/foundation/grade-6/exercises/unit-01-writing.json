@@ -1,0 +1,166 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 1,
+  "slug": "g6-u01-writing",
+  "title": "Word form, sắp xếp câu và viết lại câu",
+  "focus": "mixed",
+  "position": 4,
+  "instructions": "Viết dạng đúng của từ in hoa, sắp xếp các cụm từ thành câu hoàn chỉnh, hoặc viết lại câu sao cho nghĩa không đổi.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u01-w-01",
+      "type": "word_form",
+      "prompt": "The children are very ___ about their first day at school.",
+      "answer": [
+        "excited"
+      ],
+      "explanationVi": "Nói về cảm xúc của người thì dùng tính từ đuôi -ed: excited.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "word": "EXCITE"
+    },
+    {
+      "key": "g6-u01-w-02",
+      "type": "word_form",
+      "prompt": "Our art teacher is very ___. She always has new ideas.",
+      "answer": [
+        "creative"
+      ],
+      "explanationVi": "Sau \"very\" cần tính từ: create (v) → creative (adj).",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "word": "CREATE"
+    },
+    {
+      "key": "g6-u01-w-03",
+      "type": "word_form",
+      "prompt": "Marie Curie was a famous ___.",
+      "answer": [
+        "scientist"
+      ],
+      "explanationVi": "Sau \"a famous\" cần danh từ chỉ người: science → scientist.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "word": "SCIENCE"
+    },
+    {
+      "key": "g6-u01-w-04",
+      "type": "word_form",
+      "prompt": "This is an ___ school. Students come from many countries.",
+      "answer": [
+        "international"
+      ],
+      "explanationVi": "Sau \"an\" và trước danh từ \"school\" cần tính từ: nation → international (quốc tế).",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 3,
+      "word": "NATION"
+    },
+    {
+      "key": "g6-u01-w-05",
+      "type": "word_form",
+      "prompt": "My first day at the new school was really ___.",
+      "answer": [
+        "exciting"
+      ],
+      "explanationVi": "Nói về sự việc gây hào hứng thì dùng tính từ đuôi -ing: exciting.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 3,
+      "word": "EXCITE"
+    },
+    {
+      "key": "g6-u01-w-06",
+      "type": "sentence_order",
+      "prompt": "every day / walks / to school / my brother",
+      "answer": [
+        "My brother walks to school every day."
+      ],
+      "explanationVi": "Trật tự câu: chủ ngữ (My brother) + động từ (walks) + nơi chốn (to school) + thời gian (every day).",
+      "skillTags": [
+        "grammar.word_order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u01-w-07",
+      "type": "sentence_order",
+      "prompt": "are / in the library / the students / reading books",
+      "answer": [
+        "The students are reading books in the library.",
+        "In the library, the students are reading books."
+      ],
+      "explanationVi": "Hiện tại tiếp diễn: chủ ngữ + are + V-ing + tân ngữ + nơi chốn.",
+      "skillTags": [
+        "grammar.word_order",
+        "grammar.present_continuous"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u01-w-08",
+      "type": "sentence_order",
+      "prompt": "often / does / your class / have / how / English",
+      "answer": [
+        "How often does your class have English?"
+      ],
+      "explanationVi": "Câu hỏi tần suất: How often + does + chủ ngữ số ít + V nguyên mẫu?",
+      "skillTags": [
+        "grammar.word_order",
+        "grammar.present_simple"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-u01-w-09",
+      "type": "sentence_transformation",
+      "prompt": "My school has a big library.",
+      "lead": "There",
+      "answer": [
+        "There is a big library in my school.",
+        "There's a big library in my school.",
+        "There is a big library at my school.",
+        "There's a big library at my school."
+      ],
+      "explanationVi": "\"S + has + N\" có thể viết lại thành \"There is + N + in + nơi chốn\".",
+      "skillTags": [
+        "grammar.there_is"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u01-w-10",
+      "type": "sentence_transformation",
+      "prompt": "Nam rides his bike to school.",
+      "lead": "Nam goes",
+      "answer": [
+        "Nam goes to school by bike.",
+        "Nam goes to school by bicycle."
+      ],
+      "explanationVi": "\"ride a bike to …\" = \"go to … by bike\". Chủ ngữ số ít nên dùng \"goes\".",
+      "skillTags": [
+        "grammar.transport",
+        "grammar.present_simple"
+      ],
+      "difficulty": 2
+    }
+  ]
+}
