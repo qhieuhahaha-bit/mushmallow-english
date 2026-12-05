@@ -1,0 +1,202 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "grammar",
+  "unit": 2,
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "possessive",
+    "sở hữu cách",
+    "'s",
+    "whose"
+  ],
+  "slug": "g6-possessive-case",
+  "titleEn": "Possessive Case ('s)",
+  "titleVi": "Sở hữu cách",
+  "summary": "Dùng 's và s' để nói một vật thuộc về ai. Cách viết với danh từ số ít, số nhiều, tên riêng và lỗi sai thường gặp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Định nghĩa"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Sở hữu cách** (possessive case) cho biết một vật hay một người **thuộc về ai**. Ta thêm **'s** hoặc **'** vào sau danh từ chỉ người hoặc con vật: *my mother's room* (phòng của mẹ em)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Cách dùng"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Chỉ quyền sở hữu: *Lan's bike* (xe đạp của Lan).",
+        "Chỉ quan hệ gia đình, bạn bè: *my sister's friend* (bạn của chị em).",
+        "Thường dùng với **người và con vật**; với đồ vật thường dùng **of**: *the door of the house* (cửa của ngôi nhà)."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Công thức"
+    },
+    {
+      "type": "formula",
+      "title": "Sở hữu cách",
+      "rows": [
+        {
+          "label": "Danh từ số ít",
+          "parts": [
+            "Danh từ",
+            "'s",
+            "vật được sở hữu"
+          ],
+          "note": "my brother's bedroom, Nam's house"
+        },
+        {
+          "label": "Danh từ số nhiều có -s",
+          "parts": [
+            "Danh từ-s",
+            "'",
+            "vật được sở hữu"
+          ],
+          "note": "my parents' room, the students' books"
+        },
+        {
+          "label": "Danh từ số nhiều không có -s",
+          "parts": [
+            "Danh từ",
+            "'s",
+            "vật được sở hữu"
+          ],
+          "note": "the children's toys, men's clothes"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Ghi nhớ",
+      "text": "Câu hỏi về chủ sở hữu dùng **Whose**: *Whose bag is this?* – *It's **Mai's**.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Phân biệt 's"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu",
+        "'s nghĩa là",
+        "Giải thích"
+      ],
+      "rows": [
+        [
+          "Nam's room is big.",
+          "sở hữu",
+          "phòng của Nam"
+        ],
+        [
+          "Nam's in his room.",
+          "is",
+          "Nam đang ở trong phòng (Nam is)"
+        ],
+        [
+          "Nam's got a new lamp.",
+          "has",
+          "Nam có một cái đèn mới (Nam has got)"
+        ]
+      ],
+      "caption": "Ba nghĩa của 's"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Ví dụ và phân tích"
+    },
+    {
+      "type": "example",
+      "en": "My grandparents' house is in the countryside.",
+      "vi": "Nhà của ông bà em ở nông thôn.",
+      "highlight": [
+        "grandparents'"
+      ],
+      "analysis": [],
+      "comment": "\"grandparents\" là danh từ số nhiều đã có -s nên chỉ thêm dấu '."
+    },
+    {
+      "type": "example",
+      "en": "The children's bedroom is upstairs.",
+      "vi": "Phòng ngủ của bọn trẻ ở tầng trên.",
+      "highlight": [
+        "children's"
+      ],
+      "analysis": [],
+      "comment": "\"children\" là số nhiều bất quy tắc, không tận cùng bằng -s, nên thêm 's."
+    },
+    {
+      "type": "example",
+      "en": "Whose wardrobe is this? – It's my sister's.",
+      "vi": "Đây là tủ quần áo của ai? – Của chị em.",
+      "highlight": [
+        "Whose",
+        "sister's"
+      ],
+      "analysis": [],
+      "comment": "Có thể bỏ danh từ phía sau khi đã rõ: my sister's (wardrobe)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "This is the room of my brother.",
+      "right": "This is my brother's room.",
+      "explanation": "Với người, dùng sở hữu cách 's tự nhiên hơn \"of\"."
+    },
+    {
+      "type": "mistake",
+      "wrong": "my parent's car (khi nói xe của bố mẹ)",
+      "right": "my parents' car",
+      "explanation": "\"parents\" số nhiều có -s nên dấu ' đặt sau s."
+    },
+    {
+      "type": "mistake",
+      "wrong": "the childrens' toys",
+      "right": "the children's toys",
+      "explanation": "\"children\" đã là số nhiều, chỉ thêm 's."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Who's bag is this?",
+      "right": "Whose bag is this?",
+      "explanation": "\"Who's\" = who is; hỏi \"của ai\" phải dùng \"Whose\"."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 2** ở mục Bài tập."
+    }
+  ]
+}
