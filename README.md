@@ -12,7 +12,7 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-Không có biến môi trường thì trang vẫn chạy cho khách (chưa đăng nhập được). Để bật tài khoản, chép `.env.example` thành `.env.local` và điền thông tin Supabase theo [`docs/SUPABASE_SETUP.md`](docs/SUPABASE_SETUP.md).
+Địa chỉ và khoá công khai (publishable) của project Supabase đã có sẵn trong `src/lib/supabase/config.ts`, nên không cần biến môi trường để đăng nhập. Xem thêm [`docs/SUPABASE_SETUP.md`](docs/SUPABASE_SETUP.md).
 
 ## Lệnh thường dùng
 

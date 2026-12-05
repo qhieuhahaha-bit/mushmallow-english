@@ -102,3 +102,17 @@ describe("auth error messages", () => {
     expect(authErrorMessage({ code: "something_internal", message: "db exploded at 10.0.0.1" })).not.toMatch(/10\.0/);
   });
 });
+
+describe("supabase config", () => {
+  it("uses the project defaults unless a valid override is given", async () => {
+    const { resolveSupabaseConfig, DEFAULT_SUPABASE_CONFIG } = await import("@/lib/supabase/config");
+    expect(resolveSupabaseConfig(undefined, undefined)).toEqual(DEFAULT_SUPABASE_CONFIG);
+    expect(resolveSupabaseConfig("not a url", "sb_publishable_x")).toEqual(DEFAULT_SUPABASE_CONFIG);
+    expect(resolveSupabaseConfig("https://abc.supabase.co/", "sb_secret_x")).toEqual(DEFAULT_SUPABASE_CONFIG);
+    expect(resolveSupabaseConfig("http://127.0.0.1:54399", "sb_publishable_e2e")).toEqual({
+      url: "http://127.0.0.1:54399",
+      key: "sb_publishable_e2e",
+    });
+    expect(resolveSupabaseConfig("off", undefined)).toBeNull();
+  });
+});
