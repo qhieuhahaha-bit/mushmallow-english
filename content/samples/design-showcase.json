@@ -1,0 +1,172 @@
+{
+  "lesson": {
+    "slug": "present-simple-sample",
+    "titleEn": "Present Simple",
+    "titleVi": "Thì hiện tại đơn",
+    "summary": "Đoạn trích mẫu dùng để trình bày hệ thống thiết kế. Bài học đầy đủ sẽ có ở Phase 3.",
+    "meta": {
+      "reviewStatus": "ai_draft",
+      "author": "Claude (bản nháp AI)",
+      "sources": [{ "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6" }]
+    },
+    "blocks": [
+      { "type": "heading", "level": 2, "text": "1. Cách dùng" },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Diễn tả **thói quen**, hành động lặp lại: *I get up at 6 a.m. every day.*",
+          "Diễn tả **sự thật hiển nhiên**, chân lý: *The sun rises in the east.*",
+          "Diễn tả **lịch trình cố định** (tàu xe, thời khóa biểu): *The train leaves at 7:30.*"
+        ]
+      },
+      { "type": "heading", "level": 2, "text": "2. Công thức với động từ thường" },
+      {
+        "type": "formula",
+        "title": "Present Simple: động từ thường",
+        "rows": [
+          {
+            "label": "Khẳng định (+)",
+            "parts": ["S", "V / V-s/es", "O"],
+            "note": "Chủ ngữ he / she / it hoặc danh từ số ít thì thêm -s/-es vào động từ."
+          },
+          { "label": "Phủ định (−)", "parts": ["S", "do / does + not", "V (nguyên mẫu)", "O"] },
+          { "label": "Nghi vấn (?)", "parts": ["Do / Does", "S", "V (nguyên mẫu)", "O ?"] }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "remember",
+        "title": "Ghi nhớ",
+        "text": "Khi đã có **does** thì động từ chính trở về **nguyên mẫu**: *She **doesn't** play* (không viết *plays*)."
+      },
+      {
+        "type": "table",
+        "caption": "Cách phát âm đuôi -s/-es",
+        "headers": ["Âm cuối của động từ", "Phát âm", "Ví dụ"],
+        "rows": [
+          ["/p/, /t/, /k/, /f/, /θ/ (âm vô thanh)", "/s/", "stops, gets, works, laughs"],
+          ["/s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/", "/ɪz/", "misses, uses, washes, watches, changes"],
+          ["Các âm còn lại (nguyên âm, âm hữu thanh)", "/z/", "plays, goes, reads, lives"]
+        ]
+      },
+      { "type": "heading", "level": 2, "text": "3. Ví dụ và phân tích" },
+      {
+        "type": "example",
+        "en": "Water boils at 100 degrees Celsius.",
+        "vi": "Nước sôi ở 100 độ C.",
+        "highlight": ["boils"],
+        "analysis": [],
+        "comment": "Sự thật hiển nhiên. Chủ ngữ \"water\" là danh từ không đếm được (tính như số ít) nên động từ thêm -s."
+      },
+      {
+        "type": "example",
+        "en": "My brother usually walks to school, but today he is taking the bus because it is raining.",
+        "vi": "Anh trai tôi thường đi bộ đến trường, nhưng hôm nay anh ấy đi xe buýt vì trời đang mưa.",
+        "highlight": ["usually walks", "is taking", "is raining"],
+        "analysis": [
+          {
+            "part": "My brother usually walks to school",
+            "role": "Hiện tại đơn",
+            "note": "Thói quen; trạng từ tần suất \"usually\" là dấu hiệu nhận biết."
+          },
+          {
+            "part": "but today he is taking the bus",
+            "role": "Hiện tại tiếp diễn",
+            "note": "Hành động tạm thời, chỉ đúng \"hôm nay\", khác với thói quen."
+          },
+          {
+            "part": "because it is raining",
+            "role": "Mệnh đề chỉ lý do",
+            "note": "Việc đang xảy ra ngay lúc nói nên dùng tiếp diễn."
+          }
+        ],
+        "comment": "Câu phức: so sánh thói quen (hiện tại đơn) với việc tạm thời (hiện tại tiếp diễn)."
+      },
+      { "type": "heading", "level": 2, "text": "4. Lỗi sai thường gặp" },
+      {
+        "type": "mistake",
+        "wrong": "She don't like coffee.",
+        "right": "She doesn't like coffee.",
+        "explanation": "Chủ ngữ \"she\" là ngôi thứ ba số ít nên trợ động từ phải là \"does\", không phải \"do\"."
+      },
+      {
+        "type": "mistake",
+        "wrong": "Does he plays football?",
+        "right": "Does he play football?",
+        "explanation": "Câu hỏi đã có \"does\" mang dấu hiệu ngôi thứ ba, nên động từ chính giữ nguyên mẫu."
+      }
+    ]
+  },
+  "word": {
+    "headword": "environment",
+    "type": "word",
+    "ipa": { "uk": "/ɪnˈvaɪrənmənt/" },
+    "pos": "n",
+    "meaningVi": "môi trường",
+    "definitionEn": "the natural world, including the air, water and land, in which people, animals and plants live",
+    "usageVi": "Khi nói về môi trường tự nhiên nói chung, dùng \"the environment\" (có \"the\", không ở số nhiều). Nghĩa \"môi trường, hoàn cảnh\" cụ thể (môi trường học tập, làm việc) thì dùng như danh từ đếm được: a friendly environment.",
+    "cefr": "B1",
+    "examples": [
+      {
+        "en": "Plastic waste is harming the environment.",
+        "vi": "Rác thải nhựa đang gây hại cho môi trường.",
+        "analysisVi": "\"the environment\": môi trường tự nhiên nói chung, luôn đi với \"the\"."
+      },
+      {
+        "en": "Children learn best in a safe and friendly environment.",
+        "vi": "Trẻ em học tốt nhất trong một môi trường an toàn và thân thiện.",
+        "analysisVi": "Nghĩa \"hoàn cảnh, không gian\" nên dùng \"a ... environment\"."
+      }
+    ],
+    "collocations": [
+      "protect the environment",
+      "harm / damage the environment",
+      "the natural environment",
+      "a learning environment"
+    ],
+    "synonyms": [
+      { "text": "surroundings", "note": "gần nghĩa: cảnh vật, môi trường xung quanh một người hoặc một nơi" },
+      { "text": "nature", "note": "gần nghĩa: thiên nhiên" }
+    ],
+    "antonyms": [],
+    "family": [
+      {
+        "form": "environmental",
+        "pos": "adj",
+        "ipa": "/ɪnˌvaɪrənˈmentl/",
+        "meaningVi": "thuộc về môi trường",
+        "exampleEn": "environmental problems",
+        "exampleVi": "các vấn đề môi trường"
+      },
+      {
+        "form": "environmentally",
+        "pos": "adv",
+        "ipa": "/ɪnˌvaɪrənˈmentəli/",
+        "meaningVi": "về mặt môi trường",
+        "exampleEn": "environmentally friendly products",
+        "exampleVi": "sản phẩm thân thiện với môi trường"
+      },
+      {
+        "form": "environmentalist",
+        "pos": "n",
+        "ipa": "/ɪnˌvaɪrənˈmentəlɪst/",
+        "meaningVi": "nhà hoạt động (bảo vệ) môi trường",
+        "exampleEn": "Environmentalists are worried about the new airport.",
+        "exampleVi": "Các nhà bảo vệ môi trường lo ngại về sân bay mới."
+      }
+    ],
+    "commonMistakes": [
+      {
+        "wrong": "We must protect our environments.",
+        "right": "We must protect the environment.",
+        "explanation": "Môi trường tự nhiên nói chung không dùng ở số nhiều và thường đi với \"the\"."
+      }
+    ],
+    "meta": {
+      "reviewStatus": "ai_draft",
+      "author": "Claude (bản nháp AI)",
+      "sources": [{ "title": "Phiên âm cần đối chiếu Cambridge / Oxford Learner's Dictionary trước khi duyệt" }]
+    }
+  }
+}

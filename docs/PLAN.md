@@ -11,7 +11,7 @@
 
 | Hạng mục | Đề xuất |
 |---|---|
-| Frontend | Next.js 15 (App Router), TypeScript strict, Tailwind CSS v4, shadcn/ui, lucide-react |
+| Frontend | Next.js 16 (App Router, Cache Components), TypeScript strict, Tailwind CSS v4, shadcn/ui (viết tay theo mẫu shadcn trên Radix UI), lucide-react |
 | Backend | Next.js Route Handlers và Server Actions, chạy trên Vercel |
 | Cơ sở dữ liệu | Supabase: PostgreSQL, Auth, Storage, Row Level Security |
 | Nội dung học | Viết bằng file JSON/MDX có schema (Zod) trong thư mục `content/`, kiểm tra hợp lệ rồi nạp vào DB bằng script. Sau đó có trang Admin để sửa và duyệt. **Không viết nội dung trong component.** |
@@ -443,8 +443,8 @@ mushmallow-english/
 
 | Token | Light | Dark | Dùng cho |
 |---|---|---|---|
-| `cream` (nền) | `#FBF7EF` | `#1E1C1A` | Nền trang |
-| `paper` (thẻ) | `#FFFDF8` | `#272421` | Card, panel |
+| `background` (nền, xanh dương pastel) | `#EAF2FA` | `#161D26` | Nền trang (đổi từ màu kem theo yêu cầu, 05/12/2026) |
+| `card` (thẻ) | `#FFFFFF` | `#1F2833` | Card, panel |
 | `ink` (chữ) | `#2F2A26` | `#EDE6DA` | Chữ chính |
 | `butter` (vàng) | `#F6E3A1` | `#C9B26A` | Highlight, XP, streak |
 | `blush` (hồng) | `#F4C9CF` | `#C58C95` | Lỗi sai (nhẹ), Writing |

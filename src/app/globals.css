@@ -1,0 +1,201 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Dark mode is driven by the `.dark` class on <html> (set before paint by the theme script). */
+@custom-variant dark (&:where(.dark, .dark *));
+/* Desktop sidebar collapsed state, set on <html data-sidebar="collapsed"> before paint. */
+@custom-variant sidebar-collapsed (&:where([data-sidebar="collapsed"] *));
+
+/*
+ * Mushmallow English design tokens: "Pastel Vintage" on a pastel blue background.
+ * Each pastel has three roles:
+ *   --{hue}        mid pastel, for fills such as chips, bars and icons
+ *   --{hue}-soft   very light tint, for panel and callout backgrounds
+ *   --{hue}-ink    deep shade of the same hue, for text on the soft background (meets WCAG AA)
+ */
+:root {
+  --radius: 0.875rem;
+
+  --background: #eaf2fa; /* pastel blue */
+  --foreground: #2f2a26; /* ink */
+  --card: #ffffff;
+  --card-foreground: #2f2a26;
+  --popover: #ffffff;
+  --popover-foreground: #2f2a26;
+  --primary: #3a2f2b;
+  --primary-foreground: #ffffff;
+  --secondary: #e1ebf5;
+  --secondary-foreground: #3a2f2b;
+  --muted: #e3ecf5;
+  --muted-foreground: #5c6470;
+  --accent: #dbe7f3;
+  --accent-foreground: #3a2f2b;
+  --destructive: #b4413c;
+  --destructive-foreground: #ffffff;
+  --border: #d3e0ec;
+  --input: #c9d8e6;
+  --ring: #7fa8cf;
+
+  --butter: #f6e3a1;
+  --butter-soft: #fdf6dc;
+  --butter-ink: #6b5313;
+  --blush: #f4c9cf;
+  --blush-soft: #fcecee;
+  --blush-ink: #8a3343;
+  --sky: #bfd8ee;
+  --sky-soft: #dceaf7;
+  --sky-ink: #2b5375;
+  --sage: #cde3c8;
+  --sage-soft: #edf6eb;
+  --sage-ink: #35603a;
+  --lavender: #dcd3ee;
+  --lavender-soft: #f3f0fa;
+  --lavender-ink: #54447d;
+
+  --sidebar: #dfeaf6;
+  --sidebar-foreground: #2f2a26;
+  --sidebar-border: #cbdbea;
+  --sidebar-accent: #cfe0f1;
+  --sidebar-accent-foreground: #2f2a26;
+}
+
+.dark {
+  --background: #161d26;
+  --foreground: #e8edf3;
+  --card: #1f2833;
+  --card-foreground: #e8edf3;
+  --popover: #222c38;
+  --popover-foreground: #e8edf3;
+  --primary: #e6eef7;
+  --primary-foreground: #1a222c;
+  --secondary: #26313d;
+  --secondary-foreground: #e8edf3;
+  --muted: #25303c;
+  --muted-foreground: #a4b0bd;
+  --accent: #2b3744;
+  --accent-foreground: #e8edf3;
+  --destructive: #e07b74;
+  --destructive-foreground: #161d26;
+  --border: #2f3b48;
+  --input: #384654;
+  --ring: #7fa3c4;
+
+  --butter: #c9b26a;
+  --butter-soft: #35301f;
+  --butter-ink: #f3df9c;
+  --blush: #c58c95;
+  --blush-soft: #3a2a2d;
+  --blush-ink: #f4c6cd;
+  --sky: #7fa3c4;
+  --sky-soft: #24303b;
+  --sky-ink: #c3dcf1;
+  --sage: #8fb38a;
+  --sage-soft: #263228;
+  --sage-ink: #cbe5c5;
+  --lavender: #a497c4;
+  --lavender-soft: #2e2a39;
+  --lavender-ink: #dbd2f0;
+
+  --sidebar: #1a222c;
+  --sidebar-foreground: #e8edf3;
+  --sidebar-border: #2c3743;
+  --sidebar-accent: #26323f;
+  --sidebar-accent-foreground: #e8edf3;
+}
+
+@theme inline {
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+  --font-ipa: var(--font-noto), "Charis SIL", "Doulos SIL", "Lucida Sans Unicode", sans-serif;
+
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-butter: var(--butter);
+  --color-butter-soft: var(--butter-soft);
+  --color-butter-ink: var(--butter-ink);
+  --color-blush: var(--blush);
+  --color-blush-soft: var(--blush-soft);
+  --color-blush-ink: var(--blush-ink);
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
+  --color-sky-ink: var(--sky-ink);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-sage-ink: var(--sage-ink);
+  --color-lavender: var(--lavender);
+  --color-lavender-soft: var(--lavender-soft);
+  --color-lavender-ink: var(--lavender-ink);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    font-feature-settings: "kern";
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif tracking-tight;
+  }
+  ::selection {
+    background: var(--butter);
+    color: #2f2a26;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Long-form reading: comfortable measure and line height for lessons. */
+  .prose-lesson {
+    @apply max-w-[70ch] text-[1.0625rem] leading-[1.75];
+  }
+  .ipa {
+    @apply font-ipa whitespace-nowrap;
+    letter-spacing: 0.01em;
+  }
+}
