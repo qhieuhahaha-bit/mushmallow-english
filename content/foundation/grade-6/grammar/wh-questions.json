@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "grammar",
+  "unit": 7,
+  "position": 1,
+  "estMinutes": 20,
+  "tags": [
+    "wh-questions",
+    "câu hỏi",
+    "what",
+    "where",
+    "when",
+    "why",
+    "how often"
+  ],
+  "slug": "g6-wh-questions",
+  "titleEn": "Wh-questions",
+  "titleVi": "Câu hỏi với từ để hỏi (Wh-)",
+  "summary": "What, Who, Where, When, Why, How, How many, How often, What time…: công thức với to be và động từ thường, cách trả lời.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Định nghĩa"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Câu hỏi Wh-** bắt đầu bằng từ để hỏi (what, who, where…) và cần câu trả lời có thông tin, không trả lời Yes/No."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Các từ để hỏi thường gặp"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ để hỏi",
+        "Hỏi về",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "What",
+          "sự vật, sự việc",
+          "What is your favourite programme?"
+        ],
+        [
+          "Who",
+          "người",
+          "Who is your favourite character?"
+        ],
+        [
+          "Where",
+          "nơi chốn",
+          "Where do you watch TV?"
+        ],
+        [
+          "When",
+          "thời gian",
+          "When does the show start?"
+        ],
+        [
+          "What time",
+          "giờ",
+          "What time is the news on?"
+        ],
+        [
+          "Why",
+          "lý do",
+          "Why do you like cartoons? – Because they're funny."
+        ],
+        [
+          "How",
+          "cách thức, tình trạng",
+          "How do you find the film?"
+        ],
+        [
+          "How many",
+          "số lượng (đếm được)",
+          "How many channels are there?"
+        ],
+        [
+          "How often",
+          "mức độ thường xuyên",
+          "How often do you watch TV?"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Công thức"
+    },
+    {
+      "type": "formula",
+      "title": "Câu hỏi Wh-",
+      "rows": [
+        {
+          "label": "Với to be",
+          "parts": [
+            "Wh-",
+            "am / is / are",
+            "S",
+            "…?"
+          ],
+          "note": "Where is the remote control?"
+        },
+        {
+          "label": "Với động từ thường",
+          "parts": [
+            "Wh-",
+            "do / does",
+            "S",
+            "V nguyên mẫu",
+            "…?"
+          ],
+          "note": "What time does the film start?"
+        },
+        {
+          "label": "Hỏi chủ ngữ",
+          "parts": [
+            "Who / What",
+            "V(s/es)",
+            "…?"
+          ],
+          "note": "Who plays the main character? (không dùng does)"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Ghi nhớ",
+      "text": "Câu hỏi **Why** thường được trả lời bằng **Because …** (bởi vì)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Ví dụ và phân tích"
+    },
+    {
+      "type": "example",
+      "en": "How often do you watch cartoons? – Twice a week.",
+      "vi": "Bạn xem phim hoạt hình bao lâu một lần? – Hai lần một tuần.",
+      "highlight": [
+        "How often",
+        "do"
+      ],
+      "analysis": [],
+      "comment": "How often hỏi tần suất; trả lời bằng once/twice/three times a week…"
+    },
+    {
+      "type": "example",
+      "en": "Which channel is the game show on?",
+      "vi": "Chương trình trò chơi chiếu trên kênh nào?",
+      "highlight": [
+        "Which channel"
+      ],
+      "analysis": [
+        {
+          "part": "Which channel",
+          "role": "từ để hỏi + danh từ"
+        },
+        {
+          "part": "is",
+          "role": "to be"
+        },
+        {
+          "part": "the game show",
+          "role": "chủ ngữ"
+        },
+        {
+          "part": "on",
+          "role": "giới từ đi với channel"
+        }
+      ],
+      "comment": "Which dùng khi chọn trong một số lựa chọn có sẵn."
+    },
+    {
+      "type": "example",
+      "en": "Who watches the news in your family? – My dad does.",
+      "vi": "Ai trong nhà bạn xem thời sự? – Bố mình.",
+      "highlight": [
+        "Who watches"
+      ],
+      "analysis": [],
+      "comment": "Hỏi chủ ngữ: Who + V-s, không dùng does."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "What time the film starts?",
+      "right": "What time does the film start?",
+      "explanation": "Câu hỏi với động từ thường cần trợ động từ do/does."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Where you watch TV?",
+      "right": "Where do you watch TV?",
+      "explanation": "Thiếu trợ động từ do."
+    },
+    {
+      "type": "mistake",
+      "wrong": "How many time do you watch TV?",
+      "right": "How often do you watch TV? / How many times…?",
+      "explanation": "Hỏi tần suất dùng How often."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Who does like cartoons?",
+      "right": "Who likes cartoons?",
+      "explanation": "Hỏi chủ ngữ không dùng does."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 7** ở mục Bài tập."
+    }
+  ]
+}

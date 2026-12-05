@@ -1,0 +1,360 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "grammar",
+  "unit": 8,
+  "position": 1,
+  "estMinutes": 25,
+  "tags": [
+    "past simple",
+    "quá khứ đơn",
+    "was",
+    "were",
+    "irregular verbs",
+    "động từ bất quy tắc",
+    "-ed"
+  ],
+  "slug": "g6-past-simple",
+  "titleEn": "Past Simple",
+  "titleVi": "Thì quá khứ đơn",
+  "summary": "Diễn tả hành động đã xảy ra và kết thúc trong quá khứ. Was/were, động từ có quy tắc (-ed) và bất quy tắc, câu phủ định, câu hỏi.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Định nghĩa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Thì **quá khứ đơn** (Past Simple) diễn tả hành động **đã xảy ra và đã kết thúc** tại một thời điểm xác định trong quá khứ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Cách dùng"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Hành động đã kết thúc: *I **played** badminton yesterday.*",
+        "Chuỗi hành động nối tiếp trong quá khứ: *He **warmed up**, **ran** 5 km and **went** home.*",
+        "Thói quen trong quá khứ (nay không còn): *I **swam** every day when I was a child.*"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Công thức"
+    },
+    {
+      "type": "formula",
+      "title": "Với động từ to be",
+      "rows": [
+        {
+          "label": "Khẳng định (+)",
+          "parts": [
+            "I / He / She / It",
+            "was",
+            "…"
+          ],
+          "note": "I was at the stadium."
+        },
+        {
+          "label": "Khẳng định (+)",
+          "parts": [
+            "You / We / They",
+            "were",
+            "…"
+          ],
+          "note": "They were tired."
+        },
+        {
+          "label": "Phủ định (−)",
+          "parts": [
+            "S",
+            "wasn't / weren't",
+            "…"
+          ],
+          "note": "The match wasn't exciting."
+        },
+        {
+          "label": "Nghi vấn (?)",
+          "parts": [
+            "Was / Were",
+            "S",
+            "…?"
+          ],
+          "note": "Were you at the match?"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Với động từ thường",
+      "rows": [
+        {
+          "label": "Khẳng định (+)",
+          "parts": [
+            "S",
+            "V-ed / V cột 2",
+            "…"
+          ],
+          "note": "We won the match."
+        },
+        {
+          "label": "Phủ định (−)",
+          "parts": [
+            "S",
+            "didn't",
+            "V nguyên mẫu"
+          ],
+          "note": "She didn't play chess."
+        },
+        {
+          "label": "Nghi vấn (?)",
+          "parts": [
+            "Did",
+            "S",
+            "V nguyên mẫu",
+            "…?"
+          ],
+          "note": "Did you score a goal?"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Ghi nhớ",
+      "text": "Khi đã có **did / didn't**, động từ chính trở về **nguyên mẫu**: *Did you **win**?* (không viết *Did you won?*)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Cách thêm -ed"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Động từ",
+        "Cách thêm",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Hầu hết động từ",
+          "thêm -ed",
+          "play → played, watch → watched"
+        ],
+        [
+          "Tận cùng bằng -e",
+          "thêm -d",
+          "dance → danced, practise → practised"
+        ],
+        [
+          "Phụ âm + y",
+          "đổi y → i + -ed",
+          "study → studied, try → tried"
+        ],
+        [
+          "1 âm tiết, 1 nguyên âm + 1 phụ âm",
+          "gấp đôi phụ âm + -ed",
+          "stop → stopped, plan → planned"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm cuối của động từ",
+        "Đọc -ed",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "/t/, /d/",
+          "/ɪd/",
+          "wanted, needed, visited"
+        ],
+        [
+          "/p/, /k/, /f/, /s/, /ʃ/, /tʃ/ (vô thanh)",
+          "/t/",
+          "stopped, kicked, watched, washed"
+        ],
+        [
+          "các âm còn lại",
+          "/d/",
+          "played, cleaned, scored"
+        ]
+      ],
+      "caption": "Cách đọc đuôi -ed"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Nguyên mẫu",
+        "Quá khứ",
+        "Nghĩa"
+      ],
+      "rows": [
+        [
+          "go",
+          "went",
+          "đi"
+        ],
+        [
+          "do",
+          "did",
+          "làm"
+        ],
+        [
+          "have",
+          "had",
+          "có"
+        ],
+        [
+          "win",
+          "won",
+          "thắng"
+        ],
+        [
+          "swim",
+          "swam",
+          "bơi"
+        ],
+        [
+          "run",
+          "ran",
+          "chạy"
+        ],
+        [
+          "take",
+          "took",
+          "lấy, tham gia"
+        ],
+        [
+          "see",
+          "saw",
+          "nhìn thấy"
+        ],
+        [
+          "buy",
+          "bought",
+          "mua"
+        ],
+        [
+          "teach",
+          "taught",
+          "dạy"
+        ]
+      ],
+      "caption": "Một số động từ bất quy tắc"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Dấu hiệu nhận biết"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "yesterday, last week / month / year, … ago (two days ago), in + năm trong quá khứ (in 2020), when I was a child."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Ví dụ và phân tích"
+    },
+    {
+      "type": "example",
+      "en": "Our team won the volleyball match last Sunday.",
+      "vi": "Đội em thắng trận bóng chuyền Chủ nhật tuần trước.",
+      "highlight": [
+        "won",
+        "last Sunday"
+      ],
+      "analysis": [],
+      "comment": "win → won (bất quy tắc); dấu hiệu last Sunday."
+    },
+    {
+      "type": "example",
+      "en": "Did you go swimming yesterday? – No, I didn't.",
+      "vi": "Hôm qua bạn có đi bơi không? – Không.",
+      "highlight": [
+        "Did",
+        "go",
+        "didn't"
+      ],
+      "analysis": [],
+      "comment": "Câu hỏi: Did + S + V nguyên mẫu; trả lời ngắn No, I didn't."
+    },
+    {
+      "type": "example",
+      "en": "Pelé was a famous footballer. He scored over 1,000 goals.",
+      "vi": "Pelé là một cầu thủ nổi tiếng. Ông ghi hơn 1.000 bàn thắng.",
+      "highlight": [
+        "was",
+        "scored"
+      ],
+      "analysis": [],
+      "comment": "was (to be) và scored (có quy tắc, đọc /d/)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "I goed to the stadium.",
+      "right": "I went to the stadium.",
+      "explanation": "go là động từ bất quy tắc: went."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Did she won the race?",
+      "right": "Did she win the race?",
+      "explanation": "Sau did dùng V nguyên mẫu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "They was at the match.",
+      "right": "They were at the match.",
+      "explanation": "They đi với were."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He didn't played chess.",
+      "right": "He didn't play chess.",
+      "explanation": "Sau didn't dùng V nguyên mẫu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I stoped running.",
+      "right": "I stopped running.",
+      "explanation": "stop: gấp đôi p trước -ed."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 8** ở mục Bài tập."
+    }
+  ]
+}
