@@ -3,6 +3,7 @@
 import { z } from "zod";
 
 import { getCurrentUser } from "@/lib/auth/dal";
+import { getBundle } from "@/lib/content/repository";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 export interface GradedQuestion {
@@ -25,6 +26,8 @@ export type GradeResult =
       /** Estimated IELTS band, for reading and listening practice only. */
       band: number | null;
       skill: "reading" | "listening" | null;
+      /** True for a full IELTS test (40 questions), so the band needs no "short test" warning. */
+      fullTest?: boolean;
     }
   | { ok: false; message: string };
 
@@ -71,6 +74,52 @@ export async function gradeExercise(input: z.input<typeof gradeInput>): Promise<
     results: result.results,
     band: result.band == null ? null : Number(result.band),
     skill: result.skill ?? null,
+  };
+}
+
+const key = z.string().regex(/^[a-z0-9-]+$/);
+const testInput = z.object({
+  test: key,
+  responses: z.record(key, z.record(key, z.string().max(500))),
+  timeSpentS: z.number().int().min(0).max(86400).optional(),
+});
+
+/**
+ * Grades a full IELTS test part by part (each part is saved like a practice
+ * set), then estimates one band from the total score.
+ */
+export async function gradeTest(input: z.input<typeof testInput>): Promise<GradeResult> {
+  const parsed = testInput.safeParse(input);
+  if (!parsed.success) return { ok: false, message: "Bài làm không hợp lệ." };
+  const { test: slug, responses, timeSpentS } = parsed.data;
+  const test = getBundle().tests.find((t) => t.slug === slug);
+  if (!test) return { ok: false, message: "Không tìm thấy đề thi này." };
+
+  const share = timeSpentS === undefined ? undefined : Math.round(timeSpentS / test.parts.length);
+  const parts: Extract<GradeResult, { ok: true }>[] = [];
+  for (const part of test.parts) {
+    const res = await gradeExercise({ exercise: part, responses: responses[part] ?? {}, timeSpentS: share });
+    if (!res.ok) return res;
+    parts.push(res);
+  }
+  const score = parts.reduce((n, p) => n + p.score, 0);
+  const max = parts.reduce((n, p) => n + p.max, 0);
+
+  let band: number | null = null;
+  const supabase = await createSupabaseServerClient();
+  if (supabase) {
+    const { data } = await supabase.rpc("f_band_estimate", { p_skill: test.skill, p_score: score, p_max: max });
+    band = data == null ? null : Number(data);
+  }
+  return {
+    ok: true,
+    score,
+    max,
+    saved: parts.every((p) => p.saved),
+    results: parts.flatMap((p) => p.results),
+    band,
+    skill: test.skill,
+    fullTest: true,
   };
 }
 

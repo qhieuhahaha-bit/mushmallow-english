@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, ChevronLeft, Clock3, Headphones, ListChecks } from "lucide-react";
+import { ArrowRight, ChevronLeft, Clock3, Headphones, ListChecks, Timer } from "lucide-react";
 
 import { ReviewStatusBadge } from "@/components/content/review-status-badge";
 import { PageHeader } from "@/components/page-header";
 import { EmptyState } from "@/components/states/empty-state";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { IELTS_SKILL_CONTENT, ieltsLessons, ieltsPractice, ieltsTopics } from "@/lib/content/ielts";
+import {
+  IELTS_SKILL_CONTENT,
+  ieltsLessons,
+  ieltsPractice,
+  ieltsTests,
+  ieltsTopics,
+  partNumber,
+} from "@/lib/content/ielts";
 import { findIeltsLevel, IELTS_LEVELS, skillsForLevel, type IeltsLevel } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 
@@ -156,35 +163,109 @@ function Topics({ level }: { level: IeltsLevel }) {
 }
 
 function Practice({ level, skill, focus }: { level: IeltsLevel; skill: string; focus: "reading" | "listening" }) {
+  const tests = ieltsTests(level.slug, focus);
   const sets = ieltsPractice(level.slug, focus);
-  if (!sets.length) return <NotYet level={level} />;
+  if (!sets.length && !tests.length) return <NotYet level={level} />;
+  const word = focus === "listening" ? "Part" : "Passage";
+  const numbers = focus === "listening" ? [1, 2, 3, 4] : [1, 2, 3];
+  const Icon = focus === "listening" ? Headphones : ListChecks;
   return (
-    <ol className="grid gap-3 md:grid-cols-2">
-      {sets.map((e) => (
-        <li key={e.slug}>
-          <Link href={`/ielts/${level.slug}/${skill}/${e.slug}`} className={linkCard}>
-            <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-sky-soft text-sky-ink">
-              {focus === "listening" ? <Headphones className="size-4" aria-hidden /> : <ListChecks className="size-4" aria-hidden />}
-            </span>
-            <div className="min-w-0 flex-1 space-y-1">
-              <p lang="en" className="text-lg font-semibold">
-                {e.title}
-              </p>
-              <p className="text-sm text-muted-foreground">
-                {e.listening && `Section ${e.listening.section} · `}
-                {e.passage && `${e.passage.paragraphs.length} đoạn · `}
-                {e.questions.length} câu
-                {e.timeLimitMin && ` · ${e.timeLimitMin} phút`}
-                {e.resolvedTopic && ` · ${e.resolvedTopic.titleVi}`}
-              </p>
-              <div className="pt-1">
-                <ReviewStatusBadge status={e.meta.reviewStatus} />
-              </div>
+    <div className="space-y-10">
+      <section aria-labelledby="full-tests" className="space-y-3">
+        <div>
+          <h2 id="full-tests" className="text-xl font-semibold">
+            Full test
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            {focus === "listening"
+              ? "Đủ 4 part, 40 câu, một đồng hồ chung; chấm xong quy ra band."
+              : "Đủ 3 passage, 40 câu, 60 phút; chấm xong quy ra band."}
+          </p>
+        </div>
+        {tests.length ? (
+          <ol className="grid gap-3 md:grid-cols-2">
+            {tests.map((t) => (
+              <li key={t.slug}>
+                <Link href={`/ielts/${level.slug}/${skill}/${t.slug}`} className={linkCard}>
+                  <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-butter-soft text-butter-ink">
+                    <Timer className="size-4" aria-hidden />
+                  </span>
+                  <div className="min-w-0 flex-1 space-y-1">
+                    <p lang="en" className="text-lg font-semibold">
+                      {t.title}
+                    </p>
+                    <p className="text-sm text-muted-foreground">
+                      {t.partFiles.length} {word.toLowerCase()} ·{" "}
+                      {t.partFiles.reduce((n, e) => n + e.questions.length, 0)} câu · {t.timeLimitMin} phút
+                    </p>
+                    <div className="pt-1">
+                      <ReviewStatusBadge status={t.meta.reviewStatus} />
+                    </div>
+                  </div>
+                  <Arrow />
+                </Link>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <p className="rounded-xl border border-dashed bg-card/60 p-4 text-sm text-muted-foreground">
+            Đề full test của cấp này đang được biên soạn.
+          </p>
+        )}
+      </section>
+
+      <section aria-labelledby="by-part" className="space-y-4">
+        <div>
+          <h2 id="by-part" className="text-xl font-semibold">
+            Luyện từng {word.toLowerCase()}
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            Mỗi bài chỉ một {word.toLowerCase()}, để luyện riêng dạng bài của {word.toLowerCase()} đó.
+          </p>
+        </div>
+        {numbers.map((n) => {
+          const group = sets.filter((e) => partNumber(e) === n);
+          return (
+            <div key={n} className="space-y-2">
+              <h3 className="font-semibold">
+                {word} {n}
+              </h3>
+              {group.length ? (
+                <ol className="grid gap-3 md:grid-cols-2">
+                  {group.map((e) => (
+                    <li key={e.slug}>
+                      <Link href={`/ielts/${level.slug}/${skill}/${e.slug}`} className={linkCard}>
+                        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-sky-soft text-sky-ink">
+                          <Icon className="size-4" aria-hidden />
+                        </span>
+                        <div className="min-w-0 flex-1 space-y-1">
+                          <p lang="en" className="text-lg font-semibold">
+                            {e.title}
+                          </p>
+                          <p className="text-sm text-muted-foreground">
+                            {e.passage && `${e.passage.paragraphs.length} đoạn · `}
+                            {e.questions.length} câu
+                            {e.timeLimitMin && ` · ${e.timeLimitMin} phút`}
+                            {e.resolvedTopic && ` · ${e.resolvedTopic.titleVi}`}
+                          </p>
+                          <div className="pt-1">
+                            <ReviewStatusBadge status={e.meta.reviewStatus} />
+                          </div>
+                        </div>
+                        <Arrow />
+                      </Link>
+                    </li>
+                  ))}
+                </ol>
+              ) : (
+                <p className="rounded-xl border border-dashed bg-card/60 p-4 text-sm text-muted-foreground">
+                  Bài luyện {word} {n} đang được biên soạn.
+                </p>
+              )}
             </div>
-            <Arrow />
-          </Link>
-        </li>
-      ))}
-    </ol>
+          );
+        })}
+      </section>
+    </div>
   );
 }

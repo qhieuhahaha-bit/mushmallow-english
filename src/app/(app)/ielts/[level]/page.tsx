@@ -50,7 +50,9 @@ export default async function IeltsLevelPage(props: PageProps<"/ielts/[level]">)
                   "outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
                 )}
               >
-                <span className={cn("flex size-10 shrink-0 items-center justify-center rounded-lg", tone.soft, tone.ink)}>
+                <span
+                  className={cn("flex size-10 shrink-0 items-center justify-center rounded-lg", tone.soft, tone.ink)}
+                >
                   <Icon className="size-5" aria-hidden />
                 </span>
                 <div className="min-w-0 flex-1 space-y-0.5">

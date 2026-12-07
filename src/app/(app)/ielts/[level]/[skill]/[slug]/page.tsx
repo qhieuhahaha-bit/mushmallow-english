@@ -11,6 +11,7 @@ import { ExerciseRunner } from "@/components/exercise/exercise-runner";
 import { LessonProgressButton } from "@/components/foundation/lesson-progress";
 import { ListeningView } from "@/components/ielts/listening-view";
 import { ReadingView } from "@/components/ielts/reading-view";
+import { TestView } from "@/components/ielts/test-view";
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -24,7 +25,10 @@ import {
   ieltsLessonQuizzes,
   ieltsLessons,
   ieltsPractice,
+  ieltsTests,
   ieltsTopics,
+  partNumber,
+  type IeltsTest,
   type IeltsTopic,
 } from "@/lib/content/ielts";
 import { toPublicQuestion } from "@/lib/content/repository";
@@ -43,7 +47,7 @@ export function generateStaticParams() {
           ? ieltsLessons(level.slug, c.lessonKind).map((l) => l.slug)
           : c.kind === "topics"
             ? ieltsTopics(level.slug).map((t) => t.topic.slug)
-            : ieltsPractice(level.slug, c.focus).map((e) => e.slug);
+            : [...ieltsPractice(level.slug, c.focus), ...ieltsTests(level.slug, c.focus)].map((e) => e.slug);
       return slugs.map((slug) => ({ level: level.slug, skill: skill.slug, slug }));
     }),
   );
@@ -55,6 +59,7 @@ type Resolved = { level: IeltsLevel; skill: SectionDef } & (
   | { kind: "lesson"; lesson: Lesson; siblings: Lesson[] }
   | { kind: "topic"; topic: IeltsTopic }
   | { kind: "practice"; exercise: Practice }
+  | { kind: "test"; test: IeltsTest }
 );
 
 async function resolve(props: Props): Promise<Resolved | null> {
@@ -73,7 +78,9 @@ async function resolve(props: Props): Promise<Resolved | null> {
     return topic ? { level, skill, kind: "topic", topic } : null;
   }
   const exercise = ieltsPractice(level.slug, c.focus).find((e) => e.slug === params.slug);
-  return exercise ? { level, skill, kind: "practice", exercise } : null;
+  if (exercise) return { level, skill, kind: "practice", exercise };
+  const test = ieltsTests(level.slug, c.focus).find((t) => t.slug === params.slug);
+  return test ? { level, skill, kind: "test", test } : null;
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
@@ -82,6 +89,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const where = `IELTS ${r.level.title}`;
   if (r.kind === "lesson") return { title: `${r.lesson.titleEn} · ${where}`, description: r.lesson.summary };
   if (r.kind === "topic") return { title: `Từ vựng: ${r.topic.topic.titleEn} · ${where}` };
+  if (r.kind === "test") return { title: `${r.test.title} · ${where}` };
   return { title: `${r.exercise.title} · ${where}` };
 }
 
@@ -98,6 +106,7 @@ export default async function IeltsItemPage(props: Props) {
       {r.kind === "lesson" && <LessonView r={r} />}
       {r.kind === "topic" && <TopicView r={r} />}
       {r.kind === "practice" && <PracticeView r={r} />}
+      {r.kind === "test" && <FullTestView r={r} />}
     </div>
   );
 }
@@ -299,6 +308,43 @@ function PracticeView({ r }: { r: Extract<Resolved, { kind: "practice" }> }) {
       {exercise.listening && (
         <ListeningView slug={exercise.slug} listening={exercise.listening} questions={questions} />
       )}
+    </>
+  );
+}
+
+function FullTestView({ r }: { r: Extract<Resolved, { kind: "test" }> }) {
+  const { test, level } = r;
+  const total = test.partFiles.reduce((n, e) => n + e.questions.length, 0);
+  const sources = [...new Set(test.partFiles.flatMap((e) => e.meta.sources))];
+  return (
+    <>
+      <PageHeader
+        eyebrow={
+          <span className="flex flex-wrap items-center gap-2">
+            <Badge variant={level.tone}>IELTS {level.title}</Badge>
+            <Badge variant="butter">Full test</Badge>
+            <span>
+              {total} câu · {test.timeLimitMin} phút
+            </span>
+          </span>
+        }
+        title={test.title}
+        description={test.instructions}
+      />
+      <ContentProvenance meta={{ ...test.meta, sources: test.meta.sources.length ? test.meta.sources : sources }} />
+      <TestView
+        slug={test.slug}
+        skill={test.skill}
+        timeLimitMin={test.timeLimitMin}
+        parts={test.partFiles.map((e) => ({
+          slug: e.slug,
+          number: partNumber(e) ?? 0,
+          title: e.title,
+          questions: e.questions.map(toPublicQuestion),
+          passage: e.passage,
+          listening: e.listening,
+        }))}
+      />
     </>
   );
 }

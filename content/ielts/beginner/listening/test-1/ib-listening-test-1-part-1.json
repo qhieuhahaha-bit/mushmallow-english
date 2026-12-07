@@ -1,0 +1,380 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-listening-test-1-part-1",
+  "title": "Part 1: Joining a Cooking Class",
+  "focus": "listening",
+  "position": 11,
+  "instructions": "Một cuộc gọi đăng ký lớp nấu ăn ở trung tâm cộng đồng. Câu 1–10.",
+  "listening": {
+    "section": 1,
+    "contextVi": "Chị Anna gọi đến trung tâm cộng đồng Green Street để đăng ký một lớp nấu ăn.",
+    "speakers": [
+      {
+        "id": "reception",
+        "name": "Receptionist",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "anna",
+        "name": "Anna",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "reception",
+        "text": "Hello, Green Street Community Centre. How can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "anna",
+        "text": "Hi. I saw a poster about your cooking classes. I'd like to join one."
+      },
+      {
+        "id": "s3",
+        "speaker": "reception",
+        "text": "Of course. We have two classes at the moment: Italian cooking and Thai cooking. Which one are you interested in?"
+      },
+      {
+        "id": "s4",
+        "speaker": "anna",
+        "text": "I tried Italian food last year, so I think I'd like the Thai class this time."
+      },
+      {
+        "id": "s5",
+        "speaker": "reception",
+        "text": "Good choice. The Thai class is on Wednesday evenings."
+      },
+      {
+        "id": "s6",
+        "speaker": "anna",
+        "text": "Not on Tuesday? The poster said Tuesday."
+      },
+      {
+        "id": "s7",
+        "speaker": "reception",
+        "text": "It was Tuesday last term, but now it's Wednesday, from seven to nine o'clock."
+      },
+      {
+        "id": "s8",
+        "speaker": "anna",
+        "text": "That's fine. How long is the course?"
+      },
+      {
+        "id": "s9",
+        "speaker": "reception",
+        "text": "It's six weeks. The first class is on the 3rd of October."
+      },
+      {
+        "id": "s10",
+        "speaker": "anna",
+        "text": "And how much does it cost?"
+      },
+      {
+        "id": "s11",
+        "speaker": "reception",
+        "text": "The full course is 85 pounds. That includes all the food you cook."
+      },
+      {
+        "id": "s12",
+        "speaker": "anna",
+        "text": "Do I need to bring anything?"
+      },
+      {
+        "id": "s13",
+        "speaker": "reception",
+        "text": "Just an apron, please. We have all the knives and pans in the kitchen."
+      },
+      {
+        "id": "s14",
+        "speaker": "anna",
+        "text": "OK. Where is the class? In the main building?"
+      },
+      {
+        "id": "s15",
+        "speaker": "reception",
+        "text": "No, it's in the kitchen behind the sports hall. There's a sign on the door."
+      },
+      {
+        "id": "s16",
+        "speaker": "anna",
+        "text": "Great. Can I book now?"
+      },
+      {
+        "id": "s17",
+        "speaker": "reception",
+        "text": "Yes. What's your name, please?"
+      },
+      {
+        "id": "s18",
+        "speaker": "anna",
+        "text": "Anna Brennan. That's B-R-E-N-N-A-N."
+      },
+      {
+        "id": "s19",
+        "speaker": "reception",
+        "text": "And a phone number?"
+      },
+      {
+        "id": "s20",
+        "speaker": "anna",
+        "text": "It's 07723 418 950."
+      },
+      {
+        "id": "s21",
+        "speaker": "reception",
+        "text": "Thank you. How did you hear about the class? From the poster?"
+      },
+      {
+        "id": "s22",
+        "speaker": "anna",
+        "text": "Actually, my neighbour told me about it first. Then I saw the poster."
+      },
+      {
+        "id": "s23",
+        "speaker": "reception",
+        "text": "Lovely. One more thing: the teacher, Mr Chai, asks students to tell him about any food allergies."
+      },
+      {
+        "id": "s24",
+        "speaker": "anna",
+        "text": "Oh, I can't eat peanuts."
+      },
+      {
+        "id": "s25",
+        "speaker": "reception",
+        "text": "No problem. I'll write that down. Many Thai dishes use peanuts, so he'll make a different version for you."
+      },
+      {
+        "id": "s26",
+        "speaker": "anna",
+        "text": "Thank you. And can I pay on the first evening?"
+      },
+      {
+        "id": "s27",
+        "speaker": "reception",
+        "text": "I'm sorry, you need to pay before the first class. You can pay online or at this desk."
+      },
+      {
+        "id": "s28",
+        "speaker": "anna",
+        "text": "I'll pay online tonight, then. Thanks for your help."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-lt1-01",
+      "type": "form_completion",
+      "prompt": "Type of class: ___ cooking",
+      "answer": [
+        "Thai"
+      ],
+      "explanationVi": "Anna chọn lớp Thái. Bẫy: \"Italian\" được nhắc trước nhưng chị đã học năm ngoái.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 1,
+      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s4",
+        "quote": "I'd like the Thai class this time"
+      }
+    },
+    {
+      "key": "ib-lt1-02",
+      "type": "form_completion",
+      "prompt": "Day: ___ evenings",
+      "answer": [
+        "Wednesday"
+      ],
+      "explanationVi": "Bẫy: poster ghi Tuesday nhưng kỳ này đổi sang Wednesday.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s7",
+        "quote": "but now it's Wednesday"
+      }
+    },
+    {
+      "key": "ib-lt1-03",
+      "type": "form_completion",
+      "prompt": "Length of course: ___ weeks",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "explanationVi": "\"It's six weeks.\"",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s9",
+        "quote": "It's six weeks."
+      }
+    },
+    {
+      "key": "ib-lt1-04",
+      "type": "form_completion",
+      "prompt": "Cost: £___",
+      "answer": [
+        "85",
+        "eighty-five"
+      ],
+      "explanationVi": "\"The full course is 85 pounds.\"",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s11",
+        "quote": "The full course is 85 pounds."
+      }
+    },
+    {
+      "key": "ib-lt1-05",
+      "type": "form_completion",
+      "prompt": "Students must bring: an ___",
+      "answer": [
+        "apron"
+      ],
+      "explanationVi": "\"Just an apron, please.\" Dao và nồi chảo đã có sẵn.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s13",
+        "quote": "Just an apron, please."
+      }
+    },
+    {
+      "key": "ib-lt1-06",
+      "type": "form_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Brennan"
+      ],
+      "explanationVi": "Đánh vần B-R-E-N-N-A-N (hai chữ N ở giữa).",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s18",
+        "quote": "B-R-E-N-N-A-N"
+      }
+    },
+    {
+      "key": "ib-lt1-07",
+      "type": "mcq",
+      "prompt": "Where is the class?",
+      "answer": "in the kitchen behind the sports hall",
+      "explanationVi": "Bẫy: Anna đoán \"main building\" nhưng lễ tân nói \"No\".",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "options": [
+        "in the main building",
+        "in the sports hall",
+        "in the kitchen behind the sports hall"
+      ],
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "evidence": {
+        "ref": "s15",
+        "quote": "it's in the kitchen behind the sports hall"
+      }
+    },
+    {
+      "key": "ib-lt1-08",
+      "type": "mcq",
+      "prompt": "How did Anna first hear about the class?",
+      "answer": "from her neighbour",
+      "explanationVi": "\"my neighbour told me about it first\". Poster là nguồn thứ hai.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "options": [
+        "from a poster",
+        "from her neighbour",
+        "from the website"
+      ],
+      "evidence": {
+        "ref": "s22",
+        "quote": "my neighbour told me about it first"
+      }
+    },
+    {
+      "key": "ib-lt1-09",
+      "type": "mcq",
+      "prompt": "What food can Anna not eat?",
+      "answer": "peanuts",
+      "explanationVi": "\"I can't eat peanuts.\"",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "options": [
+        "fish",
+        "peanuts",
+        "eggs"
+      ],
+      "evidence": {
+        "ref": "s24",
+        "quote": "I can't eat peanuts."
+      }
+    },
+    {
+      "key": "ib-lt1-10",
+      "type": "mcq",
+      "prompt": "How will Anna pay?",
+      "answer": "online",
+      "explanationVi": "\"I'll pay online tonight\". Bẫy: không được trả vào buổi học đầu.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "online",
+        "at the desk",
+        "on the first evening"
+      ],
+      "evidence": {
+        "ref": "s28",
+        "quote": "I'll pay online tonight"
+      }
+    }
+  ]
+}

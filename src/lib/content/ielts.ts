@@ -57,11 +57,35 @@ export function ieltsTopics(level: LevelSlug): IeltsTopic[] {
     .sort((a, b) => a.topic.position - b.topic.position || a.topic.titleEn.localeCompare(b.topic.titleEn));
 }
 
-export function ieltsPractice(level: LevelSlug, focus: "reading" | "listening") {
-  return getBundle()
-    .exercises.filter((e) => e.level === level && e.focus === focus)
-    .sort((a, b) => a.position - b.position);
+type Focus = "reading" | "listening";
+type Exercise = ReturnType<typeof getBundle>["exercises"][number];
+
+/** Section (listening) or passage (reading) number of a practice set. */
+export function partNumber(e: Exercise): number | null {
+  return e.listening?.section ?? e.part ?? null;
 }
+
+function testPartSlugs(): Set<string> {
+  return new Set(getBundle().tests.flatMap((t) => t.parts));
+}
+
+/** Single-part practice sets of a level (parts of full tests are left out). */
+export function ieltsPractice(level: LevelSlug, focus: Focus) {
+  const inTests = testPartSlugs();
+  return getBundle()
+    .exercises.filter((e) => e.level === level && e.focus === focus && !inTests.has(e.slug))
+    .sort((a, b) => (partNumber(a) ?? 9) - (partNumber(b) ?? 9) || a.position - b.position);
+}
+
+/** Full tests of a level for one skill, with their parts in order. */
+export function ieltsTests(level: LevelSlug, skill: Focus) {
+  const { tests, exercises } = getBundle();
+  return tests
+    .filter((t) => t.level === level && t.skill === skill)
+    .sort((a, b) => a.position - b.position)
+    .map((t) => ({ ...t, partFiles: t.parts.map((slug) => exercises.find((e) => e.slug === slug)!) }));
+}
+export type IeltsTest = ReturnType<typeof ieltsTests>[number];
 
 /** Quizzes at the end of an IELTS lesson. */
 export function ieltsLessonQuizzes(slug: string) {
@@ -74,5 +98,5 @@ export function ieltsSkillCount(level: LevelSlug, skill: string): number {
   if (!c) return 0;
   if (c.kind === "lessons") return ieltsLessons(level, c.lessonKind).length;
   if (c.kind === "topics") return ieltsTopics(level).length;
-  return ieltsPractice(level, c.focus).length;
+  return ieltsPractice(level, c.focus).length + ieltsTests(level, c.focus).length;
 }

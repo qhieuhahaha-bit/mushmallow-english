@@ -1,0 +1,268 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-reading-test-1-passage-1",
+  "title": "Passage 1: The Story of the Bicycle",
+  "focus": "reading",
+  "position": 11,
+  "part": 1,
+  "instructions": "Passage 1 của Reading Test 1, câu 1–13. Có thể làm riêng passage này hoặc làm cả đề.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "The Story of the Bicycle",
+    "introVi": "Bài đọc 1 (khoảng 420 từ): lịch sử chiếc xe đạp.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Today there are more than one billion bicycles in the world. People ride them to work, to school and for fun. But the bicycle is not a very old invention. The first machine with two wheels was built in Germany only about two hundred years ago."
+      },
+      {
+        "label": "B",
+        "text": "In 1817, a German man called Karl Drais built a wooden machine with two wheels and a seat. It had no pedals. The rider sat on the seat and pushed the ground with his feet, like a child on a toy bike. Drais travelled about fourteen kilometres in one hour on his machine, which was faster than walking. People called it the 'running machine'."
+      },
+      {
+        "label": "C",
+        "text": "About fifty years later, in France, makers added pedals to the front wheel. Now riders did not need to touch the ground. However, these bicycles had metal wheels and no rubber, so they were very uncomfortable on the stone roads of the time. Their English nickname was the 'boneshaker'."
+      },
+      {
+        "label": "D",
+        "text": "In the 1870s, a new and strange design became popular in Britain. It had a very large front wheel and a very small back wheel. A bigger wheel meant that the bicycle went further with each turn of the pedals, so it was fast. But the seat was high above the ground and riders often fell off. Most riders were young men who wanted excitement."
+      },
+      {
+        "label": "E",
+        "text": "The real change came in 1885, when John Kemp Starley produced the 'safety bicycle'. Its two wheels were the same size, and a chain connected the pedals to the back wheel. A few years later, air-filled rubber tyres made riding much more comfortable. This design is very similar to the bicycles we use today."
+      },
+      {
+        "label": "F",
+        "text": "The safety bicycle changed society. It was cheap enough for ordinary workers, who could now live further from their factories. It also gave women more freedom. Many women began to travel alone for the first time, and clothes for women became simpler and more practical so that they could ride."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-rt1-01",
+      "type": "tfng",
+      "prompt": "The first two-wheeled machine was made in Germany.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A: \"The first machine with two wheels was built in Germany\".",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 1,
+      "group": "Questions 1–7: Do the following statements agree with the information in Reading Passage 1? Choose TRUE, FALSE or NOT GIVEN.",
+      "evidence": {
+        "ref": "A",
+        "quote": "The first machine with two wheels was built in Germany"
+      }
+    },
+    {
+      "key": "ib-rt1-02",
+      "type": "tfng",
+      "prompt": "Karl Drais's machine had pedals.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B nói rõ \"It had no pedals.\"",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "It had no pedals."
+      }
+    },
+    {
+      "key": "ib-rt1-03",
+      "type": "tfng",
+      "prompt": "Drais's machine was slower than walking.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: \"which was faster than walking\" — ngược với câu hỏi.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "which was faster than walking"
+      }
+    },
+    {
+      "key": "ib-rt1-04",
+      "type": "tfng",
+      "prompt": "Karl Drais sold many of his machines.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói Drais bán được bao nhiêu chiếc. Đừng dùng hiểu biết bên ngoài.",
+      "skillTags": [
+        "reading.tfng",
+        "reading.not_given"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-rt1-05",
+      "type": "tfng",
+      "prompt": "The 'boneshaker' was comfortable to ride.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn C: \"very uncomfortable\". Tên \"boneshaker\" (làm rung xương) cũng gợi ý điều đó.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "they were very uncomfortable on the stone roads of the time"
+      }
+    },
+    {
+      "key": "ib-rt1-06",
+      "type": "tfng",
+      "prompt": "Bicycles with a large front wheel were dangerous.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D: yên xe rất cao và \"riders often fell off\" = nguy hiểm (paraphrase).",
+      "skillTags": [
+        "reading.tfng",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "riders often fell off"
+      }
+    },
+    {
+      "key": "ib-rt1-07",
+      "type": "tfng",
+      "prompt": "Women were not allowed to ride the safety bicycle.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn F: xe đạp an toàn \"gave women more freedom\", nhiều phụ nữ bắt đầu tự đi xa.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "F",
+        "quote": "It also gave women more freedom."
+      }
+    },
+    {
+      "key": "ib-rt1-08",
+      "type": "sentence_completion",
+      "prompt": "People gave Drais's machine the name 'running ___'.",
+      "answer": [
+        "machine"
+      ],
+      "explanationVi": "Đoạn B: \"People called it the 'running machine'.\"",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 1,
+      "group": "Questions 8–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "People called it the 'running machine'."
+      }
+    },
+    {
+      "key": "ib-rt1-09",
+      "type": "sentence_completion",
+      "prompt": "In France, pedals were added to the ___ wheel.",
+      "answer": [
+        "front"
+      ],
+      "explanationVi": "Đoạn C: \"added pedals to the front wheel\".",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "makers added pedals to the front wheel"
+      }
+    },
+    {
+      "key": "ib-rt1-10",
+      "type": "sentence_completion",
+      "prompt": "Early French bicycles had wheels made of ___.",
+      "answer": [
+        "metal"
+      ],
+      "explanationVi": "Đoạn C: \"these bicycles had metal wheels\".",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "these bicycles had metal wheels"
+      }
+    },
+    {
+      "key": "ib-rt1-11",
+      "type": "sentence_completion",
+      "prompt": "On the safety bicycle, a ___ joined the pedals to the back wheel.",
+      "answer": [
+        "chain"
+      ],
+      "explanationVi": "Đoạn E: \"a chain connected the pedals to the back wheel\" (connected = joined).",
+      "skillTags": [
+        "reading.sentence_completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "a chain connected the pedals to the back wheel"
+      }
+    },
+    {
+      "key": "ib-rt1-12",
+      "type": "sentence_completion",
+      "prompt": "Riding became more comfortable when rubber ___ filled with air were added.",
+      "answer": [
+        "tyres",
+        "tires"
+      ],
+      "explanationVi": "Đoạn E: \"air-filled rubber tyres\". Chấp nhận cả cách viết Mỹ \"tires\".",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "air-filled rubber tyres made riding much more comfortable"
+      }
+    },
+    {
+      "key": "ib-rt1-13",
+      "type": "sentence_completion",
+      "prompt": "Because of the safety bicycle, workers could live further away from their ___.",
+      "answer": [
+        "factories"
+      ],
+      "explanationVi": "Đoạn F: \"could now live further from their factories\".",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "F",
+        "quote": "who could now live further from their factories"
+      }
+    }
+  ]
+}

@@ -14,7 +14,15 @@ import { cn } from "@/lib/utils";
 type Graded = Extract<GradeResult, { ok: true }>;
 
 /** Answers, grading and timing for one IELTS practice set. */
-export function usePractice(slug: string, questions: PublicQuestion[], onGraded?: (r: Graded | null) => void) {
+export type Grader = (responses: Record<string, string>, timeSpentS?: number) => Promise<GradeResult>;
+
+/** Grades one practice set in the database. */
+export const gradeSet =
+  (slug: string): Grader =>
+  (responses, timeSpentS) =>
+    gradeExercise({ exercise: slug, responses, timeSpentS });
+
+export function usePractice(questions: PublicQuestion[], grade: Grader, onGraded?: (r: Graded | null) => void) {
   const [responses, setResponses] = useState<Record<string, string>>({});
   const [result, setResult] = useState<GradeResult | null>(null);
   const [pending, startTransition] = useTransition();
@@ -33,7 +41,7 @@ export function usePractice(slug: string, questions: PublicQuestion[], onGraded?
     );
     const timeSpentS = startedAt.current ? Math.round((Date.now() - startedAt.current) / 1000) : undefined;
     startTransition(async () => {
-      const res = await gradeExercise({ exercise: slug, responses: payload, timeSpentS });
+      const res = await grade(payload, timeSpentS);
       setResult(res);
       if (res.ok) onGraded?.(res);
     });
@@ -88,91 +96,133 @@ export function QuestionPaper({
   onShowEvidence?: (e: Evidence) => void;
   evidenceLabel: string;
 }) {
-  const pathname = usePathname();
-  const { questions, responses, set, submit, retry, result, graded, pending, answered } = practice;
-  const locked = !!graded;
   const top = useRef<HTMLDivElement>(null);
-
   return (
     <div className="space-y-4">
-      <div ref={top} className="scroll-mt-24">
-        {result?.ok && <ScoreSummary result={result} loginHref={`/login?next=${encodeURIComponent(pathname)}`} />}
-      </div>
-      <div lang="en" data-highlightable className="space-y-4">
-        {questions.map((q, i) => {
-          const n = i + 1;
-          // "Which paragraph…" questions use the paragraph letters, so there is no list to show.
-          const lettersOnly = isChoice(q) && q.options.every((o) => o.text === letter(o.id));
-          const showList = isChoice(q) && isMatching(q) && !lettersOnly && !sameOptions(questions[i - 1], q);
-          const g = graded?.get(q.key) ?? null;
-          return (
-            <Fragment key={q.key}>
-              {q.group && (
-                <p className="rounded-lg bg-lavender-soft px-4 py-2 font-semibold text-lavender-ink">{q.group}</p>
-              )}
-              {showList && (
-                <div className="rounded-lg border bg-muted/30 px-4 py-3">
-                  <p className="mb-1 text-sm font-semibold">
-                    {q.type === "matching_headings" ? "List of Headings" : "List of options"}
-                  </p>
-                  <ul className="space-y-0.5">
-                    {q.options.map((o) => (
-                      <li key={o.id}>
-                        <span className="mr-2 inline-block min-w-6 font-semibold">{label(q, o.id)}</span>
-                        {o.text}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-              <div id={`paper-${q.key}`} className="scroll-mt-24">
-                <PaperQuestion
-                  question={q}
-                  ctx={{ n, value: responses[q.key] ?? "", set: (v) => set(q.key, v), locked, graded: g }}
-                />
-                {g && (
-                  <PaperFeedback
-                    graded={g}
-                    question={q}
-                    onShowEvidence={onShowEvidence}
-                    evidenceLabel={evidenceLabel}
-                  />
-                )}
-              </div>
-            </Fragment>
-          );
-        })}
-      </div>
+      <PracticeResult practice={practice} anchor={top} />
+      <PaperBody practice={practice} onShowEvidence={onShowEvidence} evidenceLabel={evidenceLabel} />
+      <SubmitBar practice={practice} anchor={top} />
+    </div>
+  );
+}
 
+/** Score card after grading (and the place the page scrolls to on submit). */
+export function PracticeResult({
+  practice,
+  anchor,
+}: {
+  practice: Practice;
+  anchor: React.RefObject<HTMLDivElement | null>;
+}) {
+  const pathname = usePathname();
+  const { result } = practice;
+  return (
+    <div ref={anchor} className="scroll-mt-24 space-y-3">
+      {result?.ok && <ScoreSummary result={result} loginHref={`/login?next=${encodeURIComponent(pathname)}`} />}
       {result && !result.ok && (
         <Callout tone="warning" title="Chưa chấm được bài">
           {result.message}
         </Callout>
       )}
+    </div>
+  );
+}
 
-      <div className="flex flex-wrap items-center justify-between gap-3 border-t pt-4">
-        <span className="text-sm text-muted-foreground" aria-live="polite">
-          {result?.ok
-            ? `Đúng ${result.results.filter((r) => r.correct).length}/${questions.length} câu`
-            : `Đã làm ${answered}/${questions.length} câu`}
-        </span>
-        {result?.ok ? (
-          <Button onClick={retry} variant="outline">
-            <RotateCcw aria-hidden /> Làm lại
-          </Button>
-        ) : (
-          <Button
-            onClick={() => {
-              submit();
-              window.setTimeout(() => top.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 400);
-            }}
-            disabled={pending || answered === 0}
-          >
-            {pending ? <Loader2 className="animate-spin" aria-hidden /> : <Send aria-hidden />}
-            {pending ? "Đang chấm…" : "Nộp bài"}
-          </Button>
-        )}
-      </div>
+/**
+ * Questions of the paper, numbered from `start` (a full test numbers 1–40
+ * across its parts). `questions` defaults to the whole set.
+ */
+export function PaperBody({
+  practice,
+  questions = practice.questions,
+  start = 1,
+  onShowEvidence,
+  evidenceLabel,
+}: {
+  practice: Practice;
+  questions?: PublicQuestion[];
+  start?: number;
+  onShowEvidence?: (e: Evidence) => void;
+  evidenceLabel: string;
+}) {
+  const { responses, set, graded } = practice;
+  const locked = !!graded;
+  return (
+    <div lang="en" data-highlightable className="space-y-4">
+      {questions.map((q, i) => {
+        const n = start + i;
+        // "Which paragraph…" questions use the paragraph letters, so there is no list to show.
+        const lettersOnly = isChoice(q) && q.options.every((o) => o.text === letter(o.id));
+        const showList = isChoice(q) && isMatching(q) && !lettersOnly && !sameOptions(questions[i - 1], q);
+        const g = graded?.get(q.key) ?? null;
+        return (
+          <Fragment key={q.key}>
+            {q.group && (
+              <p className="rounded-lg bg-lavender-soft px-4 py-2 font-semibold text-lavender-ink">{q.group}</p>
+            )}
+            {showList && (
+              <div className="rounded-lg border bg-muted/30 px-4 py-3">
+                <p className="mb-1 text-sm font-semibold">
+                  {q.type === "matching_headings" ? "List of Headings" : "List of options"}
+                </p>
+                <ul className="space-y-0.5">
+                  {q.options.map((o) => (
+                    <li key={o.id}>
+                      <span className="mr-2 inline-block min-w-6 font-semibold">{label(q, o.id)}</span>
+                      {o.text}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            <div id={`paper-${q.key}`} className="scroll-mt-24">
+              <PaperQuestion
+                question={q}
+                ctx={{ n, value: responses[q.key] ?? "", set: (v) => set(q.key, v), locked, graded: g }}
+              />
+              {g && (
+                <PaperFeedback graded={g} question={q} onShowEvidence={onShowEvidence} evidenceLabel={evidenceLabel} />
+              )}
+            </div>
+          </Fragment>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Answered count, then "Nộp bài" (or "Làm lại" once graded). */
+export function SubmitBar({
+  practice,
+  anchor,
+}: {
+  practice: Practice;
+  anchor: React.RefObject<HTMLDivElement | null>;
+}) {
+  const { questions, submit, retry, result, pending, answered } = practice;
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-3 border-t pt-4">
+      <span className="text-sm text-muted-foreground" aria-live="polite">
+        {result?.ok
+          ? `Đúng ${result.results.filter((r) => r.correct).length}/${questions.length} câu`
+          : `Đã làm ${answered}/${questions.length} câu`}
+      </span>
+      {result?.ok ? (
+        <Button onClick={retry} variant="outline">
+          <RotateCcw aria-hidden /> Làm lại
+        </Button>
+      ) : (
+        <Button
+          onClick={() => {
+            submit();
+            window.setTimeout(() => anchor.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 400);
+          }}
+          disabled={pending || answered === 0}
+        >
+          {pending ? <Loader2 className="animate-spin" aria-hidden /> : <Send aria-hidden />}
+          {pending ? "Đang chấm…" : "Nộp bài"}
+        </Button>
+      )}
     </div>
   );
 }

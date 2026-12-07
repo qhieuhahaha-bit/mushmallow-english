@@ -15,7 +15,6 @@ const topicId = (slug: string) => `(select id from public.topics where slug = ${
 const itemId = (program: string, type: string, headword: string, pos: string) =>
   `(select id from public.lexical_items where program = ${lit(program)} and type = ${lit(type)} and headword = ${lit(headword)} and pos = ${lit(pos)})`;
 
-
 function topicSql(topic: Topic, levelCode: string): string[] {
   return [
     `insert into public.topics (program_id, slug, title_en, title_vi, textbook_ref, position)
@@ -98,6 +97,11 @@ export function questionRow(q: Question) {
 }
 
 export function buildSeedSql(bundle: ContentBundle): string {
+  return buildSeedStatements(bundle).join("\n");
+}
+
+/** The seed as separate statements, in order, so a caller can send it in batches. */
+export function buildSeedStatements(bundle: ContentBundle): string[] {
   const sql: string[] = [];
   const seenTopics = new Set<string>();
   const addTopic = (topic: Topic | null, levelCode: string) => {
@@ -211,5 +215,5 @@ on conflict (question_id) do update set accepted = excluded.accepted, explanatio
     });
     sql.push(...metaSql("exercise", exId, ex.meta, ex.level));
   }
-  return sql.join("\n");
+  return sql;
 }

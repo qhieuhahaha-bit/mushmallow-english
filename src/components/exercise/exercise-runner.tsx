@@ -169,17 +169,31 @@ export function ScoreSummary({ result, loginHref }: { result: Extract<GradeResul
       )}
     >
       <div className="flex flex-wrap items-end gap-x-4 gap-y-1">
-        <p className="font-serif text-4xl font-semibold">{scaled.toLocaleString("vi-VN")}/10</p>
+        {result.fullTest && result.band !== null ? (
+          <p className="font-serif text-4xl font-semibold">
+            Band {result.band.toLocaleString("vi-VN", { minimumFractionDigits: 1 })}
+          </p>
+        ) : (
+          <p className="font-serif text-4xl font-semibold">{scaled.toLocaleString("vi-VN")}/10</p>
+        )}
         <p className="pb-1 text-foreground/80">
-          {result.max !== 10 && `${result.score}/${result.max} điểm · `}
+          {result.fullTest
+            ? `Đúng ${result.score}/${result.max} câu · `
+            : result.max !== 10 && `${result.score}/${result.max} điểm · `}
           {wrong === 0 ? "Chính xác tất cả, tuyệt vời!" : `${wrong} câu cần xem lại bên dưới`}
         </p>
       </div>
       {result.band !== null && (
         <p className="text-sm text-foreground/80">
-          <span className="font-semibold">Band ước lượng: {result.band.toLocaleString("vi-VN", { minimumFractionDigits: 1 })}</span>{" "}
-          (quy đổi từ tỉ lệ đúng theo bảng điểm {result.skill === "listening" ? "Listening" : "Academic Reading"} công bố
-          phổ biến, chỉ để tham khảo; bài ngắn nên sai số lớn).
+          {result.fullTest ? (
+            "Band "
+          ) : (
+            <span className="font-semibold">
+              Band ước lượng: {result.band.toLocaleString("vi-VN", { minimumFractionDigits: 1 })}{" "}
+            </span>
+          )}
+          (quy đổi từ tỉ lệ đúng theo bảng điểm {result.skill === "listening" ? "Listening" : "Academic Reading"} công
+          bố phổ biến, chỉ để tham khảo{result.fullTest ? "" : "; bài ngắn nên sai số lớn"}).
         </p>
       )}
       {result.saved ? (
@@ -286,7 +300,10 @@ function QuestionPrompt({ question: q, id }: { question: PublicQuestion; id: str
           </p>
           {q.wordLimit && (
             <p className="text-sm text-muted-foreground">
-              Giới hạn: <span lang="en" className="font-medium">{q.wordLimit}</span>
+              Giới hạn:{" "}
+              <span lang="en" className="font-medium">
+                {q.wordLimit}
+              </span>
             </p>
           )}
         </div>

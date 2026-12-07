@@ -32,6 +32,8 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner/speaking/ib-speaking-part-2-overview", heading: /Speaking Part 2/ },
   { path: "/ielts/beginner/vocabulary/ielts-technology", heading: /^Technology$/ },
   { path: "/ielts/advanced/listening", heading: /^Listening$/ },
+  { path: "/ielts/beginner/listening/ib-listening-test-1", heading: /^Listening Test 1$/ },
+  { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },
   { path: "/settings", heading: /Cài đặt/ },
@@ -315,6 +317,26 @@ test("IELTS reading is answered directly on the question paper", async ({ page }
   await page.getByLabel("Câu 9", { exact: true }).fill("water");
   await expect(page.getByText("Đã làm 1/13 câu")).toBeVisible();
   await expect(page.getByRole("button", { name: "Nộp bài" })).toBeEnabled();
+});
+
+test("IELTS skill pages separate full tests from single-part practice", async ({ page }) => {
+  await page.goto("/ielts/beginner/listening");
+  await expect(page.getByRole("heading", { name: "Full test" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Listening Test 1/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Luyện từng part" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Part 4", exact: true })).toBeVisible();
+});
+
+test("a full Reading test numbers questions 1–40 across its passages", async ({ page }) => {
+  await page.goto("/ielts/beginner/reading/ib-reading-test-1");
+  await expect(page.getByRole("heading", { name: "Passage 1 · Questions 1–13" })).toBeVisible();
+  await page.getByLabel("Câu 8", { exact: true }).fill("machine");
+  await page.getByRole("tab", { name: /Passage 3/ }).click();
+  await expect(page.getByRole("heading", { name: "Passage 3 · Questions 27–40" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Why Teenagers Need More Sleep" })).toBeVisible();
+  await expect(page.getByText("Đã làm 1/40 câu")).toBeVisible();
+  await page.getByRole("tab", { name: /Passage 1/ }).click();
+  await expect(page.getByLabel("Câu 8", { exact: true })).toHaveValue("machine");
 });
 
 test("learners can highlight theory text in a chosen colour", async ({ page }) => {

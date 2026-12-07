@@ -11,6 +11,7 @@ import {
   type ExerciseFile,
   type LessonFile,
   type LevelCode,
+  type TestFile,
   type UnitsFile,
   type VocabularyFile,
   programOfLevel,
@@ -44,6 +45,7 @@ export interface ContentBundle {
   lessons: Placed<LessonFile>[];
   vocabulary: Placed<VocabularyFile>[];
   exercises: Placed<ExerciseFile>[];
+  tests: (TestFile & { path: string })[];
 }
 
 function checkBlocks(path: string, blocks: Block[], problems: ContentProblem[]) {
@@ -78,8 +80,8 @@ function needsSources(path: string, where: string, meta: ContentMeta, problems: 
 
 export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle; problems: ContentProblem[] } {
   const problems: ContentProblem[] = [];
-  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [] };
-  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile> }[] = [];
+  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [] };
+  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile> }[] = [];
 
   // Pass 1: parse everything and collect the unit lists.
   for (const { path, data } of raw) {
@@ -102,6 +104,9 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
         numbers.add(u.number);
       }
       bundle.units.set(file.level, file.units);
+    } else if (file.kind === "test") {
+      needsSources(path, "meta", file.meta, problems);
+      bundle.tests.push({ ...file, path });
     } else {
       parsed.push({ path, file });
     }
@@ -245,7 +250,37 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
       problems.push({ path: ex.path, where: "lessonSlug", message: `không có bài học "${ex.lessonSlug}"` });
     }
   }
+  checkTests(bundle, problems);
   return { bundle, problems };
+}
+
+/** Full tests: parts exist, match the skill, are in order and belong to one test only. */
+function checkTests(bundle: ContentBundle, problems: ContentProblem[]) {
+  const usedBy = new Map<string, string>();
+  const slugs = new Set<string>();
+  for (const t of bundle.tests) {
+    if (slugs.has(t.slug) || bundle.exercises.some((e) => e.slug === t.slug)) {
+      problems.push({ path: t.path, where: "slug", message: `slug "${t.slug}" đã được dùng` });
+    }
+    slugs.add(t.slug);
+    let last = 0;
+    t.parts.forEach((slug, i) => {
+      const where = `parts[${i}]`;
+      const ex = bundle.exercises.find((e) => e.slug === slug);
+      if (!ex) return problems.push({ path: t.path, where, message: `không có bài "${slug}"` });
+      if (ex.level !== t.level) problems.push({ path: t.path, where, message: `"${slug}" thuộc cấp ${ex.level}` });
+      const source = t.skill === "listening" ? ex.listening : ex.passage;
+      if (ex.focus !== t.skill || !source) {
+        problems.push({ path: t.path, where, message: `"${slug}" không phải bài ${t.skill}` });
+      }
+      const n = t.skill === "listening" ? ex.listening?.section : ex.part;
+      if (!n || n <= last) problems.push({ path: t.path, where, message: `"${slug}" cần số phần lớn hơn phần trước` });
+      last = n ?? last;
+      const other = usedBy.get(slug);
+      if (other) problems.push({ path: t.path, where, message: `"${slug}" đã nằm trong đề ${other}` });
+      usedBy.set(slug, t.slug);
+    });
+  }
 }
 
 export function formatProblems(problems: ContentProblem[]): string {

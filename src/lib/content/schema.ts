@@ -420,6 +420,8 @@ export const exerciseFileSchema = z.object({
   position: z.number().int().min(0).default(0),
   /** Suggested time in minutes; the page shows a countdown. */
   timeLimitMin: z.number().int().positive().optional(),
+  /** IELTS reading: which passage of the test this practises (1–3). Listening uses listening.section. */
+  part: z.number().int().min(1).max(4).optional(),
   passage: passageSchema.optional(),
   listening: listeningSchema.optional(),
   meta: contentMetaSchema,
@@ -427,10 +429,30 @@ export const exerciseFileSchema = z.object({
 });
 export type ExerciseFile = z.infer<typeof exerciseFileSchema>;
 
+/**
+ * An IELTS full test: listening parts (Sections 1–4) or reading passages
+ * (1–3), each an exercise file, taken in one sitting with one timer. Parts of a
+ * test are not listed again under "practise one part".
+ */
+export const testFileSchema = z.object({
+  kind: z.literal("test"),
+  level: levelCodeSchema,
+  slug,
+  title: text,
+  skill: z.enum(["listening", "reading"]),
+  position: z.number().int().min(0).default(0),
+  instructions: z.string().optional(),
+  timeLimitMin: z.number().int().positive(),
+  parts: z.array(slug).min(1).max(4),
+  meta: contentMetaSchema,
+});
+export type TestFile = z.infer<typeof testFileSchema>;
+
 export const contentFileSchema = z.discriminatedUnion("kind", [
   unitsFileSchema,
   lessonFileSchema,
   vocabularyFileSchema,
   exerciseFileSchema,
+  testFileSchema,
 ]);
 export type ContentFile = z.infer<typeof contentFileSchema>;

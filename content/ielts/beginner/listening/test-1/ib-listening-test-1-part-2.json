@@ -1,0 +1,312 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-listening-test-1-part-2",
+  "title": "Part 2: Welcome to Riverside Park",
+  "focus": "listening",
+  "position": 12,
+  "instructions": "Một kiểm lâm giới thiệu công viên với du khách. Câu 11–20.",
+  "listening": {
+    "section": 2,
+    "contextVi": "Chị Helen, kiểm lâm của công viên Riverside, nói với một nhóm du khách trước khi họ bắt đầu tham quan.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Helen (park ranger)",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Good morning, everyone, and welcome to Riverside Park. My name is Helen and I'm one of the park rangers. Before you start your visit, I'd like to tell you a little about the park and what you can do today."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The park opened in 1985. Before that, the land was a large factory, and the river was very dirty. Now the water is clean and you can see fish and many kinds of birds."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "The park is open every day from eight in the morning until six in the evening. In summer we close later, at eight o'clock."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "Entry to the park is free, but the car park costs three pounds for the whole day. Most visitors come by bus, and the bus stop is right next to the main gate."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "Now, let me tell you about some of the places you can visit. Please look at the list on your sheet."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "First, the Visitor Centre. This is where we are now. Here you can buy maps and ask the rangers any questions."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "If you walk along the river, you'll come to the Bird Hide. It's a small wooden building where you can sit quietly and watch the birds without frightening them."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "Children love the Adventure Playground. It has rope bridges and a long slide. It's suitable for children aged five to twelve."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "Next to the lake there's the Boat House. You can hire a small boat there for half an hour. Life jackets are provided."
+      },
+      {
+        "id": "s10",
+        "speaker": "guide",
+        "text": "Finally, there's the Rose Garden, which has more than two hundred kinds of roses. It's a lovely place for a picnic, but please take your rubbish home with you."
+      },
+      {
+        "id": "s11",
+        "speaker": "guide",
+        "text": "Just a few more things. Dogs are welcome in the park, but they must stay on a lead near the lake. And please don't feed the ducks bread. It isn't good for them. You can buy special duck food at the Visitor Centre for one pound."
+      },
+      {
+        "id": "s12",
+        "speaker": "guide",
+        "text": "Today there's also a free guided walk at two o'clock. It starts at the Visitor Centre and takes about an hour. OK, enjoy your visit!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-lt1-11",
+      "type": "mcq",
+      "prompt": "What was on the land before the park opened?",
+      "answer": "a factory",
+      "explanationVi": "\"the land was a large factory\".",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "options": [
+        "a farm",
+        "a factory",
+        "a school"
+      ],
+      "group": "Questions 11–15: Choose the correct letter, A, B or C.",
+      "evidence": {
+        "ref": "s2",
+        "quote": "the land was a large factory"
+      }
+    },
+    {
+      "key": "ib-lt1-12",
+      "type": "mcq",
+      "prompt": "What time does the park close in summer?",
+      "answer": "8 p.m.",
+      "explanationVi": "Bình thường đóng lúc 6 giờ, nhưng mùa hè đóng lúc 8 giờ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "options": [
+        "6 p.m.",
+        "7 p.m.",
+        "8 p.m."
+      ],
+      "evidence": {
+        "ref": "s3",
+        "quote": "In summer we close later, at eight o'clock."
+      }
+    },
+    {
+      "key": "ib-lt1-13",
+      "type": "mcq",
+      "prompt": "What do visitors have to pay for?",
+      "answer": "the car park",
+      "explanationVi": "Vào cửa miễn phí, chỉ bãi đỗ xe mất 3 bảng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "entry to the park",
+        "the car park",
+        "the bus"
+      ],
+      "evidence": {
+        "ref": "s4",
+        "quote": "the car park costs three pounds for the whole day"
+      }
+    },
+    {
+      "key": "ib-lt1-14",
+      "type": "mcq",
+      "prompt": "Where must dogs stay on a lead?",
+      "answer": "near the lake",
+      "explanationVi": "\"they must stay on a lead near the lake\".",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "everywhere in the park",
+        "near the lake",
+        "in the Rose Garden"
+      ],
+      "evidence": {
+        "ref": "s11",
+        "quote": "they must stay on a lead near the lake"
+      }
+    },
+    {
+      "key": "ib-lt1-15",
+      "type": "mcq",
+      "prompt": "What does the guide say about the ducks?",
+      "answer": "Visitors should not give them bread.",
+      "explanationVi": "\"please don't feed the ducks bread\".",
+      "skillTags": [
+        "listening.mcq",
+        "listening.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Visitors should not give them bread.",
+        "Duck food is free.",
+        "Visitors cannot go near them."
+      ],
+      "evidence": {
+        "ref": "s11",
+        "quote": "please don't feed the ducks bread"
+      }
+    },
+    {
+      "key": "ib-lt1-16",
+      "type": "matching_features",
+      "prompt": "You can hire something here.",
+      "answer": "Boat House",
+      "explanationVi": "\"You can hire a small boat there\".",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 1,
+      "options": [
+        "Visitor Centre",
+        "Bird Hide",
+        "Adventure Playground",
+        "Boat House",
+        "Rose Garden"
+      ],
+      "group": "Questions 16–20: Which place in the park matches each description? Choose the correct letter, A–E.",
+      "evidence": {
+        "ref": "s9",
+        "quote": "You can hire a small boat there for half an hour."
+      }
+    },
+    {
+      "key": "ib-lt1-17",
+      "type": "matching_features",
+      "prompt": "You must keep quiet here.",
+      "answer": "Bird Hide",
+      "explanationVi": "\"sit quietly and watch the birds without frightening them\".",
+      "skillTags": [
+        "listening.matching",
+        "listening.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Visitor Centre",
+        "Bird Hide",
+        "Adventure Playground",
+        "Boat House",
+        "Rose Garden"
+      ],
+      "evidence": {
+        "ref": "s7",
+        "quote": "where you can sit quietly and watch the birds"
+      }
+    },
+    {
+      "key": "ib-lt1-18",
+      "type": "matching_features",
+      "prompt": "It is a good place to eat outside.",
+      "answer": "Rose Garden",
+      "explanationVi": "\"a lovely place for a picnic\" (picnic = ăn ngoài trời).",
+      "skillTags": [
+        "listening.matching",
+        "listening.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Visitor Centre",
+        "Bird Hide",
+        "Adventure Playground",
+        "Boat House",
+        "Rose Garden"
+      ],
+      "evidence": {
+        "ref": "s10",
+        "quote": "It's a lovely place for a picnic"
+      }
+    },
+    {
+      "key": "ib-lt1-19",
+      "type": "matching_features",
+      "prompt": "It has an age limit.",
+      "answer": "Adventure Playground",
+      "explanationVi": "\"suitable for children aged five to twelve\".",
+      "skillTags": [
+        "listening.matching",
+        "listening.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Visitor Centre",
+        "Bird Hide",
+        "Adventure Playground",
+        "Boat House",
+        "Rose Garden"
+      ],
+      "evidence": {
+        "ref": "s8",
+        "quote": "It's suitable for children aged five to twelve."
+      }
+    },
+    {
+      "key": "ib-lt1-20",
+      "type": "matching_features",
+      "prompt": "The guided walk begins here.",
+      "answer": "Visitor Centre",
+      "explanationVi": "\"It starts at the Visitor Centre\".",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 1,
+      "options": [
+        "Visitor Centre",
+        "Bird Hide",
+        "Adventure Playground",
+        "Boat House",
+        "Rose Garden"
+      ],
+      "evidence": {
+        "ref": "s12",
+        "quote": "It starts at the Visitor Centre"
+      }
+    }
+  ]
+}

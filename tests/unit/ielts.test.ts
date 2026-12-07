@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 
-import { ieltsLessons, ieltsPractice, ieltsSkillCount, ieltsTopics } from "@/lib/content/ielts";
+import { ieltsLessons, ieltsPractice, ieltsSkillCount, ieltsTests, ieltsTopics, partNumber } from "@/lib/content/ielts";
 import { getBundle, toPublicQuestion } from "@/lib/content/repository";
 import { questionSchema } from "@/lib/content/schema";
 import { validateContent } from "@/lib/content/validate";
@@ -45,7 +45,13 @@ describe("IELTS content", () => {
   });
 
   it("gives TRUE/FALSE/NOT GIVEN questions fixed options", () => {
-    const q = questionSchema.parse({ key: "k-1", type: "tfng", prompt: "Cats sleep.", answer: "TRUE", explanationVi: "x" });
+    const q = questionSchema.parse({
+      key: "k-1",
+      type: "tfng",
+      prompt: "Cats sleep.",
+      answer: "TRUE",
+      explanationVi: "x",
+    });
     const pub = toPublicQuestion(q);
     expect("options" in pub && pub.options.map((o) => o.text)).toEqual(["TRUE", "FALSE", "NOT GIVEN"]);
     expect(
@@ -56,7 +62,10 @@ describe("IELTS content", () => {
   it("checks that evidence points at real text", () => {
     const base = { type: "tfng", prompt: "Cats sleep.", answer: "TRUE", explanationVi: "x" };
     const ok = validateContent([
-      { path: "ok.json", data: readingFile([{ ...base, key: "k-1", evidence: { ref: "A", quote: "Cats sleep a lot." } }]) },
+      {
+        path: "ok.json",
+        data: readingFile([{ ...base, key: "k-1", evidence: { ref: "A", quote: "Cats sleep a lot." } }]),
+      },
     ]);
     expect(ok.problems).toEqual([]);
     const bad = validateContent([
@@ -72,7 +81,11 @@ describe("IELTS content", () => {
   });
 
   it("needs a passage for reading and known speakers for listening", () => {
-    const noPassage = { ...readingFile([]), passage: undefined, questions: [{ key: "k-1", type: "tfng", prompt: "x", answer: "TRUE", explanationVi: "x" }] };
+    const noPassage = {
+      ...readingFile([]),
+      passage: undefined,
+      questions: [{ key: "k-1", type: "tfng", prompt: "x", answer: "TRUE", explanationVi: "x" }],
+    };
     expect(validateContent([{ path: "a.json", data: noPassage }]).problems[0]?.where).toBe("passage");
 
     const listening = {
@@ -93,6 +106,58 @@ describe("IELTS content", () => {
     expect(validateContent([{ path: "l.json", data: listening }]).problems.map((p) => p.where)).toEqual([
       "listening.segments[0].speaker",
     ]);
+  });
+});
+
+describe("IELTS full tests", () => {
+  it("has a 40-question Listening test in 4 parts and a Reading test in 3 passages", () => {
+    for (const [skill, parts] of [
+      ["listening", [1, 2, 3, 4]],
+      ["reading", [1, 2, 3]],
+    ] as const) {
+      const [test] = ieltsTests("beginner", skill);
+      expect(test.partFiles.map(partNumber)).toEqual(parts);
+      expect(test.partFiles.reduce((n, e) => n + e.questions.length, 0)).toBe(40);
+      // Parts of a test are not listed again as single-part practice.
+      const single = ieltsPractice("beginner", skill).map((e) => e.slug);
+      expect(single.some((s) => test.parts.includes(s))).toBe(false);
+    }
+  });
+
+  it("checks that a test's parts exist, match its skill and come in order", () => {
+    const part = (slug: string, section: number) => ({
+      kind: "exercise",
+      level: "beginner",
+      slug,
+      title: "T",
+      focus: "listening",
+      meta,
+      listening: {
+        section,
+        contextVi: "x",
+        speakers: [{ id: "a", name: "A", gender: "female" }],
+        segments: [{ id: "s1", speaker: "a", text: "Hello." }],
+      },
+      questions: [{ key: `${slug}-1`, type: "short_answer", prompt: "___", answer: "hello", explanationVi: "x" }],
+    });
+    const test = (parts: string[]) => ({
+      kind: "test",
+      level: "beginner",
+      slug: "t-test",
+      title: "Test",
+      skill: "listening",
+      position: 1,
+      timeLimitMin: 30,
+      parts,
+      meta,
+    });
+    const files = [
+      { path: "p1.json", data: part("p1", 1) },
+      { path: "p2.json", data: part("p2", 2) },
+    ];
+    expect(validateContent([...files, { path: "t.json", data: test(["p1", "p2"]) }]).problems).toEqual([]);
+    const wrong = validateContent([...files, { path: "t.json", data: test(["p2", "p1", "nope"]) }]).problems;
+    expect(wrong.map((p) => p.where)).toEqual(["parts[1]", "parts[2]"]);
   });
 });
 
