@@ -1,0 +1,161 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 12,
+  "slug": "g6-u12-writing",
+  "title": "Dạng từ, sắp xếp câu và viết lại câu (Unit 12)",
+  "focus": "mixed",
+  "position": 4,
+  "instructions": "Viết dạng đúng của từ in hoa, sắp xếp các cụm từ thành câu hoàn chỉnh, hoặc viết lại câu sao cho nghĩa không đổi.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 12: Robots"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u12-w-01",
+      "type": "word_form",
+      "prompt": "The telephone is a great ___.",
+      "word": "INVENT",
+      "answer": [
+        "invention"
+      ],
+      "explanationVi": "Sau tính từ great cần danh từ: invention.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-02",
+      "type": "word_form",
+      "prompt": "Thomas Edison was a famous ___.",
+      "word": "INVENT",
+      "answer": [
+        "inventor"
+      ],
+      "explanationVi": "Chỉ người → inventor.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-03",
+      "type": "word_form",
+      "prompt": "Home robots are very ___.",
+      "word": "USE",
+      "answer": [
+        "useful"
+      ],
+      "explanationVi": "Sau very cần tính từ: useful.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-04",
+      "type": "word_form",
+      "prompt": "Robots have the ___ to work all day.",
+      "word": "ABLE",
+      "answer": [
+        "ability"
+      ],
+      "explanationVi": "Sau the cần danh từ: ability.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-05",
+      "type": "sentence_order",
+      "prompt": "is / the strongest / this robot / in the factory",
+      "answer": [
+        "This robot is the strongest in the factory."
+      ],
+      "explanationVi": "S + be + the + adj-est + in…",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-06",
+      "type": "sentence_order",
+      "prompt": "the most / is / it / useful / robot / in our house",
+      "answer": [
+        "It is the most useful robot in our house."
+      ],
+      "explanationVi": "the most + adj + N + in…",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-07",
+      "type": "sentence_order",
+      "prompt": "can / our robot / the dishes / do",
+      "answer": [
+        "Our robot can do the dishes."
+      ],
+      "explanationVi": "S + can + V + O.",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-08",
+      "type": "sentence_transformation",
+      "prompt": "No robot in the factory is stronger than Robo X.",
+      "lead": "Robo X is",
+      "answer": [
+        "Robo X is the strongest robot in the factory.",
+        "Robo X is the strongest in the factory."
+      ],
+      "explanationVi": "Không ai/cái gì hơn X → X là nhất.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-09",
+      "type": "sentence_transformation",
+      "prompt": "No student in my class is taller than Nam.",
+      "lead": "Nam is",
+      "answer": [
+        "Nam is the tallest student in my class.",
+        "Nam is the tallest in my class."
+      ],
+      "explanationVi": "Không ai cao hơn Nam → Nam cao nhất.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u12-w-10",
+      "type": "sentence_transformation",
+      "prompt": "This robot is more intelligent than all the other robots.",
+      "lead": "This robot is",
+      "answer": [
+        "This robot is the most intelligent robot.",
+        "This robot is the most intelligent."
+      ],
+      "explanationVi": "Hơn tất cả các cái còn lại → so sánh nhất.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 2
+    }
+  ]
+}
