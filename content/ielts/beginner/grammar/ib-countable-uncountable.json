@@ -1,0 +1,168 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "grammar",
+  "position": 5,
+  "estMinutes": 20,
+  "tags": [
+    "countable",
+    "uncountable",
+    "danh từ đếm được",
+    "much many",
+    "the number of"
+  ],
+  "slug": "ib-countable-uncountable",
+  "titleEn": "Countable and Uncountable Nouns",
+  "titleVi": "Danh từ đếm được và không đếm được",
+  "summary": "Phân biệt danh từ đếm được và không đếm được, cùng các từ chỉ số lượng (many, much, a few, a little, a lot of). Lỗi này rất phổ biến trong bài viết IELTS.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hai loại danh từ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đặc điểm",
+        "Đếm được",
+        "Không đếm được"
+      ],
+      "rows": [
+        [
+          "Ví dụ",
+          "a book, two students, many cars",
+          "information, advice, traffic, money, furniture"
+        ],
+        [
+          "Số nhiều",
+          "Có: books, students",
+          "Không: không nói *informations*"
+        ],
+        [
+          "a / an",
+          "Có: a car",
+          "Không: không nói *an advice*"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Những từ dễ nhầm",
+      "text": "Các từ sau **không đếm được** trong tiếng Anh dù tiếng Việt có thể đếm: *information, advice, news, equipment, furniture, homework, research, knowledge, luggage, traffic, accommodation*. Muốn đếm, dùng *a piece of*: *a piece of advice*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Từ chỉ số lượng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dùng với",
+        "Nhiều",
+        "Ít (đủ dùng)",
+        "Rất ít (gần như không)"
+      ],
+      "rows": [
+        [
+          "Đếm được",
+          "many, a lot of",
+          "a few",
+          "few"
+        ],
+        [
+          "Không đếm được",
+          "much, a lot of",
+          "a little",
+          "little"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "There is a lot of traffic in the morning.",
+      "vi": "Buổi sáng có rất nhiều xe cộ.",
+      "highlight": [
+        "a lot of traffic",
+        "is"
+      ],
+      "analysis": [],
+      "comment": "traffic không đếm được → động từ số ít is."
+    },
+    {
+      "type": "example",
+      "en": "Can you give me some advice?",
+      "vi": "Bạn cho tôi vài lời khuyên được không?",
+      "highlight": [
+        "some advice"
+      ],
+      "analysis": [],
+      "comment": "advice không đếm được: không có -s, không có an."
+    },
+    {
+      "type": "example",
+      "en": "Only a few students passed the exam.",
+      "vi": "Chỉ vài học sinh đỗ kỳ thi.",
+      "highlight": [
+        "a few students"
+      ],
+      "analysis": [],
+      "comment": "a few + danh từ đếm được số nhiều."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Trong IELTS"
+    },
+    {
+      "type": "paragraph",
+      "text": "Writing Task 1 hay dùng *the number of* (đếm được) và *the amount of* (không đếm được): *the number of tourists*, *the amount of water*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "I need some informations.",
+      "right": "I need some information.",
+      "explanation": "information không đếm được."
+    },
+    {
+      "type": "mistake",
+      "wrong": "There are many traffic in my city.",
+      "right": "There is a lot of traffic in my city.",
+      "explanation": "traffic không đếm được → a lot of / much + động từ số ít."
+    },
+    {
+      "type": "mistake",
+      "wrong": "the amount of people",
+      "right": "the number of people",
+      "explanation": "people đếm được → the number of."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Kiểm tra cuối bài",
+      "text": "Làm 8 câu bên dưới để kiểm tra."
+    }
+  ]
+}

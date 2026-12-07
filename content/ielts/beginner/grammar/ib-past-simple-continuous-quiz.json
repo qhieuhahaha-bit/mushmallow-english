@@ -1,0 +1,153 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-past-simple-continuous-quiz",
+  "title": "Kiểm tra: quá khứ đơn và quá khứ tiếp diễn",
+  "focus": "grammar",
+  "lessonSlug": "ib-past-simple-continuous",
+  "position": 2,
+  "instructions": "Chọn đáp án đúng hoặc điền dạng đúng của từ trong ngoặc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-g02-01",
+      "type": "mcq",
+      "prompt": "I ___ my grandparents last weekend.",
+      "answer": "visited",
+      "explanationVi": "last weekend → quá khứ đơn.",
+      "skillTags": [
+        "grammar.past_simple"
+      ],
+      "difficulty": 1,
+      "options": [
+        "visit",
+        "visited",
+        "was visiting",
+        "have visited"
+      ],
+      "group": "Choose the correct option to complete each sentence."
+    },
+    {
+      "key": "ib-g02-02",
+      "type": "mcq",
+      "prompt": "At 9 p.m. yesterday, we ___ a film.",
+      "answer": "were watching",
+      "explanationVi": "Một thời điểm cụ thể trong quá khứ, việc đang diễn ra → quá khứ tiếp diễn.",
+      "skillTags": [
+        "grammar.past_continuous"
+      ],
+      "difficulty": 1,
+      "options": [
+        "watched",
+        "were watching",
+        "watch",
+        "was watching"
+      ]
+    },
+    {
+      "key": "ib-g02-03",
+      "type": "mcq",
+      "prompt": "She ___ her phone while she was running for the bus.",
+      "answer": "dropped",
+      "explanationVi": "Việc ngắn chen vào việc dài (đang chạy) → quá khứ đơn.",
+      "skillTags": [
+        "grammar.past_simple"
+      ],
+      "difficulty": 2,
+      "options": [
+        "dropped",
+        "was dropping",
+        "drops",
+        "has dropped"
+      ]
+    },
+    {
+      "key": "ib-g02-04",
+      "type": "mcq",
+      "prompt": "When the teacher came in, the students ___.",
+      "answer": "were talking",
+      "explanationVi": "Học sinh đang nói chuyện lúc thầy vào → quá khứ tiếp diễn.",
+      "skillTags": [
+        "grammar.past_continuous"
+      ],
+      "difficulty": 2,
+      "options": [
+        "talked",
+        "were talking",
+        "talk",
+        "are talking"
+      ]
+    },
+    {
+      "key": "ib-g02-05",
+      "type": "mcq",
+      "prompt": "We didn't ___ the museum because it was closed.",
+      "answer": "visit",
+      "explanationVi": "Sau didn't dùng nguyên mẫu.",
+      "skillTags": [
+        "grammar.past_simple"
+      ],
+      "difficulty": 1,
+      "options": [
+        "visited",
+        "visit",
+        "visiting",
+        "visits"
+      ]
+    },
+    {
+      "key": "ib-g02-06",
+      "type": "gap_fill",
+      "prompt": "I ___ (buy) a new laptop two weeks ago.",
+      "answer": [
+        "bought"
+      ],
+      "explanationVi": "ago → quá khứ đơn; buy → bought (bất quy tắc).",
+      "skillTags": [
+        "grammar.past_simple"
+      ],
+      "difficulty": 1,
+      "group": "Complete each sentence with the correct form of the word in brackets."
+    },
+    {
+      "key": "ib-g02-07",
+      "type": "gap_fill",
+      "prompt": "It ___ (snow) when we arrived in Sapa.",
+      "answer": [
+        "was snowing"
+      ],
+      "explanationVi": "Bối cảnh đang diễn ra lúc ta đến → was snowing.",
+      "skillTags": [
+        "grammar.past_continuous"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-g02-08",
+      "type": "gap_fill",
+      "prompt": "While I ___ (cook), my brother set the table.",
+      "answer": [
+        "was cooking"
+      ],
+      "explanationVi": "while + việc dài → quá khứ tiếp diễn.",
+      "skillTags": [
+        "grammar.past_continuous"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -203,6 +203,10 @@ function WithGap({ text, ctx }: { text: string; ctx: Ctx }) {
       {parts.map((p, i) => (
         <Fragment key={i}>
           {p}
+          {/* One answer per question: any later gap is shown as a plain blank. */}
+          {i > 0 && i < parts.length - 1 && (
+            <span className="mx-1 inline-block w-12 border-b-2 border-foreground/50 align-baseline" aria-hidden />
+          )}
           {i === 0 && (
             <span className="mx-1 inline-flex items-center gap-1 align-middle font-semibold">
               ({ctx.n})
