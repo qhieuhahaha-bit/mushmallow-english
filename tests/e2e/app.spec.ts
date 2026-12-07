@@ -33,6 +33,8 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner/vocabulary/ielts-technology", heading: /^Technology$/ },
   { path: "/ielts/advanced/listening", heading: /^Listening$/ },
   { path: "/ielts/beginner/listening/ib-listening-test-1", heading: /^Listening Test 1$/ },
+  { path: "/ielts/beginner/listening/ib-listening-food-waste-project", heading: /^A Project on Food Waste$/ },
+  { path: "/ielts/beginner/listening/ib-listening-history-of-tea", heading: /^The History of Tea$/ },
   { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },

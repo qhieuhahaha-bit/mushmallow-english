@@ -147,6 +147,13 @@ describe("IELTS full tests", () => {
     }
   });
 
+  it("has single-part practice for every Listening part and Reading passage", () => {
+    const parts = (skill: "listening" | "reading") =>
+      [...new Set(ieltsPractice("beginner", skill).map(partNumber))].sort();
+    expect(parts("listening")).toEqual([1, 2, 3, 4]);
+    expect(parts("reading")).toEqual([1, 2, 3]);
+  });
+
   it("checks that a test's parts exist, match its skill and come in order", () => {
     const part = (slug: string, section: number) => ({
       kind: "exercise",
