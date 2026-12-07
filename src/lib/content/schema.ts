@@ -407,6 +407,44 @@ export const listeningSchema = z.object({
 });
 export type Listening = z.infer<typeof listeningSchema>;
 
+/** Where an example sits in the text: a paragraph letter or a listening segment id, and the exact words. */
+const quoteRef = z.object({ ref: z.string(), quote: text });
+
+/**
+ * Words and sentence patterns worth learning from an IELTS text, shown after
+ * the questions. Examples quote the text itself so learners can find them.
+ */
+export const studyNotesSchema = z.object({
+  vocab: z
+    .array(
+      z.object({
+        term: text,
+        pos: z.string().optional(),
+        ipa: z.string().optional(),
+        meaningVi: text,
+        /** How it is used, a collocation, or a trap. */
+        noteVi: z.string().optional(),
+        example: quoteRef,
+      }),
+    )
+    .default([]),
+  structures: z
+    .array(
+      z.object({
+        /** The pattern, e.g. "used to + V (bare)". */
+        pattern: text,
+        explanationVi: text,
+        example: quoteRef,
+        /** Another sentence of our own using the pattern. */
+        moreEn: z.string().optional(),
+        /** A common mistake with this pattern. */
+        mistakeVi: z.string().optional(),
+      }),
+    )
+    .default([]),
+});
+export type StudyNotes = z.infer<typeof studyNotesSchema>;
+
 export const exerciseFileSchema = z.object({
   kind: z.literal("exercise"),
   level: levelCodeSchema,
@@ -424,6 +462,8 @@ export const exerciseFileSchema = z.object({
   part: z.number().int().min(1).max(4).optional(),
   passage: passageSchema.optional(),
   listening: listeningSchema.optional(),
+  /** Vocabulary and structures from the passage or script (IELTS skills). */
+  study: studyNotesSchema.optional(),
   meta: contentMetaSchema,
   questions: z.array(questionSchema).min(1),
 });

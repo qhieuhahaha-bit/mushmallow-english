@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import type { PublicQuestion } from "@/lib/content/repository";
-import type { Listening, Passage } from "@/lib/content/schema";
+import type { Listening, Passage, StudyNotes as Notes } from "@/lib/content/schema";
 import { gradeTest } from "@/lib/learning/actions";
 import { cn } from "@/lib/utils";
 
@@ -13,6 +13,7 @@ import { Countdown } from "./countdown";
 import { ListeningPlayer } from "./listening-view";
 import { PaperBody, PracticeResult, SubmitBar, usePractice } from "./practice";
 import { type EvidenceHandle, PassagePanel } from "./reading-view";
+import { StudyNotes } from "./study-notes";
 
 export interface TestPart {
   slug: string;
@@ -21,6 +22,7 @@ export interface TestPart {
   questions: PublicQuestion[];
   passage?: Passage;
   listening?: Listening;
+  study?: Notes;
 }
 
 /**
@@ -140,6 +142,15 @@ export function TestView({
           <SubmitBar practice={practice} anchor={top} />
         </section>
       </div>
+      {part.study && (
+        <StudyNotes
+          key={part.slug}
+          notes={part.study}
+          graded={graded}
+          onShow={(e) => panel.current?.show(e)}
+          showLabel={skill === "listening" ? "Nghe đoạn này" : "Xem trong bài"}
+        />
+      )}
     </div>
   );
 }

@@ -144,6 +144,102 @@
       }
     ]
   },
+  "study": {
+    "vocab": [
+      {
+        "term": "book",
+        "pos": "v",
+        "ipa": "/bʊk/",
+        "meaningVi": "đặt (phòng, chỗ)",
+        "noteVi": "booked = đã có người đặt (s11).",
+        "example": {
+          "ref": "s2",
+          "quote": "I'd like to book a room for next month"
+        }
+      },
+      {
+        "term": "recommend",
+        "pos": "v",
+        "ipa": "/ˌrekəˈmend/",
+        "meaningVi": "giới thiệu, khuyên dùng",
+        "example": {
+          "ref": "s7",
+          "quote": "I'd recommend a family room."
+        }
+      },
+      {
+        "term": "special offer",
+        "pos": "n",
+        "ipa": "/ˈspeʃl ˈɒfə/",
+        "meaningVi": "ưu đãi đặc biệt",
+        "example": {
+          "ref": "s9",
+          "quote": "there's a special offer"
+        }
+      },
+      {
+        "term": "including",
+        "pos": "prep",
+        "ipa": "/ɪnˈkluːdɪŋ/",
+        "meaningVi": "bao gồm cả",
+        "example": {
+          "ref": "s9",
+          "quote": "including breakfast"
+        }
+      },
+      {
+        "term": "deposit",
+        "pos": "n",
+        "ipa": "/dɪˈpɒzɪt/",
+        "meaningVi": "tiền đặt cọc",
+        "example": {
+          "ref": "s19",
+          "quote": "We'll need a deposit of 50 pounds"
+        }
+      },
+      {
+        "term": "check in",
+        "pos": "phrasal verb",
+        "ipa": "/tʃek ɪn/",
+        "meaningVi": "nhận phòng, làm thủ tục",
+        "noteVi": "Danh từ viết check-in (s21: \"Check-in is from 3 p.m.\").",
+        "example": {
+          "ref": "s20",
+          "quote": "what time can we check in?"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "I'm afraid + S + V",
+        "explanationVi": "Cách báo tin không vui một cách lịch sự. Trong Listening, câu sau I'm afraid thường đổi đáp án.",
+        "example": {
+          "ref": "s11",
+          "quote": "I'm afraid all the sea view rooms are booked."
+        },
+        "moreEn": "I'm afraid the shop is closed."
+      },
+      {
+        "pattern": "normally…, but…",
+        "explanationVi": "Bẫy kinh điển: con số \"bình thường\" nói trước, con số đúng nói sau but.",
+        "example": {
+          "ref": "s9",
+          "quote": "It's normally 120 pounds a night, but in July there's a special offer"
+        },
+        "moreEn": "The museum is normally free, but today it costs two pounds."
+      },
+      {
+        "pattern": "If + S + V (hiện tại), S + can + V",
+        "explanationVi": "Câu điều kiện loại 1: nếu… thì có thể…",
+        "example": {
+          "ref": "s21",
+          "quote": "If you arrive early, you can leave your bags at reception"
+        },
+        "moreEn": "If it rains, we can stay inside.",
+        "mistakeVi": "Sau if dùng hiện tại đơn, không dùng will: sai \"If you will arrive\"."
+      }
+    ]
+  },
   "meta": {
     "reviewStatus": "ai_draft",
     "author": "Claude (bản nháp AI)",

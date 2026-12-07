@@ -339,6 +339,15 @@ test("a full Reading test numbers questions 1–40 across its passages", async (
   await expect(page.getByLabel("Câu 8", { exact: true })).toHaveValue("machine");
 });
 
+test("study notes stay folded until the learner opens them", async ({ page }) => {
+  await page.goto("/ielts/beginner/listening/ib-listening-hotel-booking");
+  const toggle = page.getByRole("button", { name: /Từ vựng & cấu trúc cần lưu ý/ });
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await toggle.click();
+  await expect(page.getByRole("heading", { name: "Cấu trúc câu & ngữ pháp" })).toBeVisible();
+  await expect(page.getByText("tiền đặt cọc")).toBeVisible();
+});
+
 test("learners can highlight theory text in a chosen colour", async ({ page }) => {
   await page.goto("/foundation/6/grammar/g6-present-simple");
   await page.getByRole("button", { name: /tô sáng/i }).click();

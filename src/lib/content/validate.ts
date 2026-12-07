@@ -209,6 +209,20 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
           problems.push({ path, where: `questions[${i}].options`, message: "đánh dấu phần cần so sánh bằng [[ ]]" });
         }
       });
+      if (file.study) {
+        const notes = [
+          ...file.study.vocab.map((v, i) => [`study.vocab[${i}]`, v.example] as const),
+          ...file.study.structures.map((st, i) => [`study.structures[${i}]`, st.example] as const),
+        ];
+        for (const [where, ex] of notes) {
+          const target = file.passage
+            ? file.passage.paragraphs.find((p) => p.label === ex.ref)
+            : file.listening?.segments.find((seg) => seg.id === ex.ref);
+          if (!target?.text.includes(ex.quote)) {
+            problems.push({ path, where, message: `ví dụ "${ex.quote}" không có trong đoạn ${ex.ref}` });
+          }
+        }
+      }
       if (file.focus === "reading" && !file.passage) {
         problems.push({ path, where: "passage", message: "bài Reading cần có passage" });
       }

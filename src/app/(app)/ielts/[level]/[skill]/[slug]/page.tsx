@@ -303,10 +303,16 @@ function PracticeView({ r }: { r: Extract<Resolved, { kind: "practice" }> }) {
           passage={exercise.passage}
           questions={questions}
           timeLimitMin={exercise.timeLimitMin}
+          study={exercise.study}
         />
       )}
       {exercise.listening && (
-        <ListeningView slug={exercise.slug} listening={exercise.listening} questions={questions} />
+        <ListeningView
+          slug={exercise.slug}
+          listening={exercise.listening}
+          questions={questions}
+          study={exercise.study}
+        />
       )}
     </>
   );
@@ -343,6 +349,7 @@ function FullTestView({ r }: { r: Extract<Resolved, { kind: "test" }> }) {
           questions: e.questions.map(toPublicQuestion),
           passage: e.passage,
           listening: e.listening,
+          study: e.study,
         }))}
       />
     </>

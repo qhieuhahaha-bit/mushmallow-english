@@ -4,11 +4,12 @@ import { type ReactNode, type Ref, useImperativeHandle, useRef, useState } from 
 
 import type { Evidence } from "@/components/exercise/exercise-runner";
 import type { PublicQuestion } from "@/lib/content/repository";
-import type { Passage } from "@/lib/content/schema";
+import type { Passage, StudyNotes as Notes } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
 
 import { Countdown } from "./countdown";
 import { gradeSet, QuestionPaper, usePractice } from "./practice";
+import { StudyNotes } from "./study-notes";
 
 /** Highlights `quote` inside `text` (first occurrence). */
 function WithQuote({ text, quote }: { text: string; quote: string | null }) {
@@ -94,11 +95,13 @@ export function ReadingView({
   passage,
   questions,
   timeLimitMin,
+  study,
 }: {
   slug: string;
   passage: Passage;
   questions: PublicQuestion[];
   timeLimitMin?: number;
+  study?: Notes;
 }) {
   const [graded, setGraded] = useState(false);
   const panel = useRef<EvidenceHandle>(null);
@@ -108,22 +111,27 @@ export function ReadingView({
   });
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
-      <PassagePanel
-        ref={panel}
-        passage={passage}
-        aside={timeLimitMin && <Countdown minutes={timeLimitMin} stopped={graded} />}
-      />
-      <section aria-labelledby="question-paper" className="min-w-0 space-y-4 rounded-xl border bg-card p-5">
-        <h2 id="question-paper" className="font-semibold">
-          Đề bài · Questions 1–{questions.length}
-        </h2>
-        <QuestionPaper
-          practice={practice}
-          onShowEvidence={(e) => panel.current?.show(e)}
-          evidenceLabel="Xem trong bài"
+    <>
+      <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
+        <PassagePanel
+          ref={panel}
+          passage={passage}
+          aside={timeLimitMin && <Countdown minutes={timeLimitMin} stopped={graded} />}
         />
-      </section>
-    </div>
+        <section aria-labelledby="question-paper" className="min-w-0 space-y-4 rounded-xl border bg-card p-5">
+          <h2 id="question-paper" className="font-semibold">
+            Đề bài · Questions 1–{questions.length}
+          </h2>
+          <QuestionPaper
+            practice={practice}
+            onShowEvidence={(e) => panel.current?.show(e)}
+            evidenceLabel="Xem trong bài"
+          />
+        </section>
+      </div>
+      {study && (
+        <StudyNotes notes={study} graded={graded} onShow={(e) => panel.current?.show(e)} showLabel="Xem trong bài" />
+      )}
+    </>
   );
 }

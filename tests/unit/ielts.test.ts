@@ -109,6 +109,29 @@ describe("IELTS content", () => {
   });
 });
 
+describe("IELTS study notes", () => {
+  it("every Beginner reading and listening set has vocabulary and structures", () => {
+    const sets = getBundle().exercises.filter((e) => e.level === "beginner" && (e.passage || e.listening));
+    for (const e of sets) {
+      expect(e.study?.vocab.length, e.slug).toBeGreaterThan(0);
+      expect(e.study?.structures.length, e.slug).toBeGreaterThan(0);
+    }
+  });
+
+  it("checks that examples are quoted from the text", () => {
+    const file = {
+      ...readingFile([{ key: "k-1", type: "tfng", prompt: "x", answer: "TRUE", explanationVi: "x" }]),
+      study: {
+        vocab: [{ term: "bark", meaningVi: "sủa", example: { ref: "A", quote: "Dogs bark." } }],
+        structures: [{ pattern: "x", explanationVi: "x", example: { ref: "A", quote: "Birds sing." } }],
+      },
+    };
+    expect(validateContent([{ path: "s.json", data: file }]).problems.map((p) => p.where)).toEqual([
+      "study.structures[0]",
+    ]);
+  });
+});
+
 describe("IELTS full tests", () => {
   it("has a 40-question Listening test in 4 parts and a Reading test in 3 passages", () => {
     for (const [skill, parts] of [

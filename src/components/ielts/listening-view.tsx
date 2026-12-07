@@ -9,12 +9,13 @@ import type { Evidence } from "@/components/exercise/exercise-runner";
 import { Button } from "@/components/ui/button";
 import { useSpeechSupported } from "@/components/vocab/speak-button";
 import type { PublicQuestion } from "@/lib/content/repository";
-import type { Listening } from "@/lib/content/schema";
+import type { Listening, StudyNotes as Notes } from "@/lib/content/schema";
 import { speak } from "@/lib/speech";
 import { cn } from "@/lib/utils";
 
 import { gradeSet, QuestionPaper, usePractice } from "./practice";
 import type { EvidenceHandle } from "./reading-view";
+import { StudyNotes } from "./study-notes";
 
 const SPEEDS = [0.75, 0.9, 1, 1.15] as const;
 /** Words per minute of the browser voice at rate 1, used to estimate timestamps. */
@@ -233,10 +234,12 @@ export function ListeningView({
   slug,
   listening,
   questions,
+  study,
 }: {
   slug: string;
   listening: Listening;
   questions: PublicQuestion[];
+  study?: Notes;
 }) {
   const [graded, setGraded] = useState(false);
   const player = useRef<EvidenceHandle>(null);
@@ -246,18 +249,23 @@ export function ListeningView({
   });
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
-      <ListeningPlayer ref={player} listening={listening} graded={graded} />
-      <section aria-labelledby="question-paper" className="min-w-0 space-y-4 rounded-xl border bg-card p-5">
-        <h2 id="question-paper" className="font-semibold">
-          Đề bài · Questions 1–{questions.length}
-        </h2>
-        <QuestionPaper
-          practice={practice}
-          onShowEvidence={(e) => player.current?.show(e)}
-          evidenceLabel="Nghe lại đoạn này"
-        />
-      </section>
-    </div>
+    <>
+      <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
+        <ListeningPlayer ref={player} listening={listening} graded={graded} />
+        <section aria-labelledby="question-paper" className="min-w-0 space-y-4 rounded-xl border bg-card p-5">
+          <h2 id="question-paper" className="font-semibold">
+            Đề bài · Questions 1–{questions.length}
+          </h2>
+          <QuestionPaper
+            practice={practice}
+            onShowEvidence={(e) => player.current?.show(e)}
+            evidenceLabel="Nghe lại đoạn này"
+          />
+        </section>
+      </div>
+      {study && (
+        <StudyNotes notes={study} graded={graded} onShow={(e) => player.current?.show(e)} showLabel="Nghe đoạn này" />
+      )}
+    </>
   );
 }
