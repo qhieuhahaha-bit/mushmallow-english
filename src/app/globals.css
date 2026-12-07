@@ -199,3 +199,9 @@
     letter-spacing: 0.01em;
   }
 }
+
+/* Learner highlights in IELTS practice (CSS Custom Highlight API). */
+::highlight(mm-learner) {
+  background-color: var(--butter);
+  color: inherit;
+}

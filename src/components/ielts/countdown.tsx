@@ -26,7 +26,11 @@ export function Countdown({ minutes, stopped }: { minutes: number; stopped: bool
     <span
       className={cn(
         "inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm font-medium tabular-nums",
-        over ? "border-blush bg-blush-soft text-blush-ink" : left <= 60 ? "border-butter bg-butter-soft text-butter-ink" : "bg-card",
+        over
+          ? "border-blush bg-blush-soft text-blush-ink"
+          : left <= 60
+            ? "border-butter bg-butter-soft text-butter-ink"
+            : "bg-card",
       )}
       role="timer"
       aria-label={over ? `Quá giờ gợi ý ${mmss(-left)}` : `Còn ${mmss(left)}`}

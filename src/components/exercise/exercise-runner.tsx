@@ -154,7 +154,7 @@ export function ExerciseRunner({
   );
 }
 
-function ScoreSummary({ result, loginHref }: { result: Extract<GradeResult, { ok: true }>; loginHref: string }) {
+export function ScoreSummary({ result, loginHref }: { result: Extract<GradeResult, { ok: true }>; loginHref: string }) {
   const scaled = result.max > 0 ? Math.round((100 * result.score) / result.max) / 10 : 0;
   const wrong = result.results.filter((r) => !r.correct).length;
   return (

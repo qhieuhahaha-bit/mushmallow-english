@@ -12,7 +12,7 @@
   "title": "Joining a Sports Centre",
   "focus": "listening",
   "position": 1,
-  "instructions": "Đọc câu hỏi, bấm “Phát bài nghe” rồi trả lời 9 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "instructions": "Đọc câu hỏi, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
   "timeLimitMin": 10,
   "listening": {
     "section": 1,
@@ -131,6 +131,16 @@
         "id": "s20",
         "speaker": "daniel",
         "text": "A photo. Okay, I'll remember that. Thanks very much."
+      },
+      {
+        "id": "s21",
+        "speaker": "receptionist",
+        "text": "You're welcome. And since you want to swim, the pool opens at half past six on weekdays."
+      },
+      {
+        "id": "s22",
+        "speaker": "daniel",
+        "text": "Half past six? Great, then I can swim before work."
       }
     ]
   },
@@ -326,6 +336,30 @@
       "evidence": {
         "ref": "s19",
         "quote": "please bring a photo for your membership card"
+      }
+    },
+    {
+      "key": "ib-l01-10",
+      "type": "sentence_completion",
+      "prompt": "On weekdays, the swimming pool opens at ___ a.m.",
+      "answer": [
+        "6.30",
+        "6:30",
+        "half past six",
+        "6.30am",
+        "6:30am"
+      ],
+      "explanationVi": "\"half past six\" = 6.30. Câu cuối Section 1 thường là một chi tiết nhỏ ở cuối cuộc hội thoại, đừng ngừng nghe sớm.",
+      "skillTags": [
+        "listening.completion",
+        "listening.time"
+      ],
+      "difficulty": 2,
+      "group": "Question 10: Complete the sentence. Write ONE WORD AND/OR A NUMBER.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s21",
+        "quote": "the pool opens at half past six on weekdays"
       }
     }
   ]

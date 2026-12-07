@@ -5,13 +5,16 @@ import { Eye, EyeOff, Pause, Play, RotateCcw } from "lucide-react";
 
 import { reportSpeechProblem } from "@/components/audio/speech-notice";
 import { Callout } from "@/components/content/callout";
-import { ExerciseRunner, type Evidence } from "@/components/exercise/exercise-runner";
+import type { Evidence } from "@/components/exercise/exercise-runner";
 import { Button } from "@/components/ui/button";
 import { useSpeechSupported } from "@/components/vocab/speak-button";
 import type { PublicQuestion } from "@/lib/content/repository";
 import type { Listening } from "@/lib/content/schema";
 import { speak } from "@/lib/speech";
 import { cn } from "@/lib/utils";
+
+import { HighlightProvider } from "./highlighter";
+import { AnswerSheet, QuestionPaper, usePractice } from "./practice";
 
 const SPEEDS = [0.75, 0.9, 1, 1.15] as const;
 /** Words per minute of the browser voice at rate 1, used to estimate timestamps. */
@@ -41,6 +44,10 @@ export function ListeningView({
   const [graded, setGraded] = useState(false);
   const [evidence, setEvidence] = useState<Evidence | null>(null);
   const run = useRef(0);
+  const practice = usePractice(slug, questions, (r) => {
+    setGraded(r !== null);
+    if (!r) setEvidence(null);
+  });
   const rows = useRef(new Map<string, HTMLElement>());
 
   const speakers = new Map(listening.speakers.map((s, i) => [s.id, { ...s, index: i }]));
@@ -97,139 +104,138 @@ export function ListeningView({
   };
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
-      <section
-        aria-label="Bài nghe"
-        className="space-y-4 rounded-xl border bg-card p-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto"
-      >
-        <p className="text-sm leading-relaxed text-muted-foreground">{listening.contextVi}</p>
+    <HighlightProvider>
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-start">
+        <div className="min-w-0 space-y-6">
+          <section aria-label="Bài nghe" className="space-y-4 rounded-xl border bg-card p-5">
+            <p className="text-sm leading-relaxed text-muted-foreground">{listening.contextVi}</p>
 
-        {!supported ? (
-          <Callout tone="warning" title="Thiết bị không đọc được">
-            Trình duyệt này không có giọng đọc. Hãy mở bằng Chrome, Edge hoặc Safari bản mới, hoặc bấm “Hiện transcript”
-            để luyện đọc thay vì nghe.
-          </Callout>
-        ) : (
-          <div className="flex flex-wrap items-center gap-2">
-            {playing ? (
-              <Button onClick={stop} variant="sky">
-                <Pause aria-hidden /> Tạm dừng
-              </Button>
+            {!supported ? (
+              <Callout tone="warning" title="Thiết bị không đọc được">
+                Trình duyệt này không có giọng đọc. Hãy mở bằng Chrome, Edge hoặc Safari bản mới, hoặc bấm “Hiện
+                transcript” để luyện đọc thay vì nghe.
+              </Callout>
             ) : (
-              <Button onClick={() => playFrom(current ?? 0)} variant="sky">
-                <Play aria-hidden /> {current === null ? "Phát bài nghe" : "Nghe tiếp"}
-              </Button>
-            )}
-            <Button
-              variant="outline"
-              onClick={() => {
-                stop();
-                setCurrent(null);
-                playFrom(0);
-              }}
-            >
-              <RotateCcw aria-hidden /> Từ đầu
-            </Button>
-            <label className="flex items-center gap-2 text-sm">
-              Tốc độ
-              <select
-                value={speed}
-                onChange={(e) => {
-                  stop();
-                  setSpeed(Number(e.target.value) as (typeof SPEEDS)[number]);
-                }}
-                className="h-9 rounded-md border bg-card px-2"
-              >
-                {SPEEDS.map((s) => (
-                  <option key={s} value={s}>
-                    {s}×
-                  </option>
-                ))}
-              </select>
-            </label>
-          </div>
-        )}
-        {current !== null && (
-          <p className="text-sm text-muted-foreground" aria-live="polite">
-            Đang phát đoạn {current + 1}/{segments.length} · khoảng {mmss(starts[current])}
-          </p>
-        )}
-
-        <div className="flex flex-wrap items-center justify-between gap-2 border-t pt-3">
-          <p className="text-sm font-semibold">Transcript</p>
-          <Button size="sm" variant="ghost" onClick={() => setShowTranscript((v) => !v)}>
-            {showTranscript ? <EyeOff aria-hidden /> : <Eye aria-hidden />}
-            {showTranscript ? "Ẩn transcript" : "Hiện transcript"}
-          </Button>
-        </div>
-        {!showTranscript && !graded && (
-          <p className="text-sm text-muted-foreground">
-            Nên nghe và làm bài trước, rồi mới xem transcript để đối chiếu.
-          </p>
-        )}
-        {showTranscript && (
-          <ol lang="en" className="space-y-2">
-            {segments.map((seg, i) => {
-              const who = speakers.get(seg.speaker)!;
-              const quote = evidence?.ref === seg.id ? evidence.quote : null;
-              const at = quote ? seg.text.indexOf(quote) : -1;
-              return (
-                <li
-                  key={seg.id}
-                  ref={(el) => {
-                    if (el) rows.current.set(seg.id, el);
+              <div className="flex flex-wrap items-center gap-2">
+                {playing ? (
+                  <Button onClick={stop} variant="sky">
+                    <Pause aria-hidden /> Tạm dừng
+                  </Button>
+                ) : (
+                  <Button onClick={() => playFrom(current ?? 0)} variant="sky">
+                    <Play aria-hidden /> {current === null ? "Phát bài nghe" : "Nghe tiếp"}
+                  </Button>
+                )}
+                <Button
+                  variant="outline"
+                  onClick={() => {
+                    stop();
+                    setCurrent(null);
+                    playFrom(0);
                   }}
-                  className={cn(
-                    "scroll-mt-24 rounded-lg px-2 py-1.5",
-                    current === i && "bg-sky-soft",
-                    quote && "ring-2 ring-butter",
-                  )}
                 >
-                  <button
-                    type="button"
-                    onClick={() => playFrom(i, true)}
-                    disabled={!supported}
-                    className="flex w-full gap-3 text-left outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
-                    aria-label={`Nghe đoạn ${i + 1}`}
+                  <RotateCcw aria-hidden /> Từ đầu
+                </Button>
+                <label className="flex items-center gap-2 text-sm">
+                  Tốc độ
+                  <select
+                    value={speed}
+                    onChange={(e) => {
+                      stop();
+                      setSpeed(Number(e.target.value) as (typeof SPEEDS)[number]);
+                    }}
+                    className="h-9 rounded-md border bg-card px-2"
                   >
-                    <span className="w-10 shrink-0 pt-0.5 text-xs text-muted-foreground tabular-nums">
-                      {mmss(starts[i])}
-                    </span>
-                    <span>
-                      <span className="font-semibold">{who.name}: </span>
-                      {at >= 0 && quote ? (
-                        <>
-                          {seg.text.slice(0, at)}
-                          <mark className="rounded bg-butter px-0.5 text-foreground">{quote}</mark>
-                          {seg.text.slice(at + quote.length)}
-                        </>
-                      ) : (
-                        seg.text
-                      )}
-                    </span>
-                  </button>
-                </li>
-              );
-            })}
-          </ol>
-        )}
-        <p className="text-xs text-muted-foreground">
-          Âm thanh do giọng đọc có sẵn của thiết bị tạo ra, nên chất lượng tuỳ máy. Mốc thời gian là ước lượng.
-        </p>
-      </section>
+                    {SPEEDS.map((s) => (
+                      <option key={s} value={s}>
+                        {s}×
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              </div>
+            )}
+            {current !== null && (
+              <p className="text-sm text-muted-foreground" aria-live="polite">
+                Đang phát đoạn {current + 1}/{segments.length} · khoảng {mmss(starts[current])}
+              </p>
+            )}
 
-      <section aria-label="Câu hỏi" className="min-w-0">
-        <ExerciseRunner
-          slug={slug}
-          questions={questions}
-          onGraded={(r) => {
-            setGraded(r !== null);
-            if (!r) setEvidence(null);
-          }}
-          onShowEvidence={showEvidence}
-          evidenceLabel="Nghe lại đoạn này"
-        />
-      </section>
-    </div>
+            <div className="flex flex-wrap items-center justify-between gap-2 border-t pt-3">
+              <p className="text-sm font-semibold">Transcript</p>
+              <Button size="sm" variant="ghost" onClick={() => setShowTranscript((v) => !v)}>
+                {showTranscript ? <EyeOff aria-hidden /> : <Eye aria-hidden />}
+                {showTranscript ? "Ẩn transcript" : "Hiện transcript"}
+              </Button>
+            </div>
+            {!showTranscript && !graded && (
+              <p className="text-sm text-muted-foreground">
+                Nên nghe và làm bài trước, rồi mới xem transcript để đối chiếu.
+              </p>
+            )}
+            {showTranscript && (
+              <ol lang="en" data-highlightable className="space-y-2">
+                {segments.map((seg, i) => {
+                  const who = speakers.get(seg.speaker)!;
+                  const quote = evidence?.ref === seg.id ? evidence.quote : null;
+                  const at = quote ? seg.text.indexOf(quote) : -1;
+                  return (
+                    <li
+                      key={seg.id}
+                      ref={(el) => {
+                        if (el) rows.current.set(seg.id, el);
+                      }}
+                      className={cn(
+                        "scroll-mt-24 rounded-lg px-2 py-1.5",
+                        current === i && "bg-sky-soft",
+                        quote && "ring-2 ring-butter",
+                      )}
+                    >
+                      <button
+                        type="button"
+                        onClick={() => playFrom(i, true)}
+                        disabled={!supported}
+                        className="flex w-full gap-3 text-left outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+                        aria-label={`Nghe đoạn ${i + 1}`}
+                      >
+                        <span className="w-10 shrink-0 pt-0.5 text-xs text-muted-foreground tabular-nums">
+                          {mmss(starts[i])}
+                        </span>
+                        <span>
+                          <span className="font-semibold">{who.name}: </span>
+                          {at >= 0 && quote ? (
+                            <>
+                              {seg.text.slice(0, at)}
+                              <mark className="rounded bg-butter px-0.5 text-foreground">{quote}</mark>
+                              {seg.text.slice(at + quote.length)}
+                            </>
+                          ) : (
+                            seg.text
+                          )}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+            )}
+            <p className="text-xs text-muted-foreground">
+              Âm thanh do giọng đọc có sẵn của thiết bị tạo ra, nên chất lượng tuỳ máy. Mốc thời gian là ước lượng.
+            </p>
+          </section>
+
+          <section aria-labelledby="question-paper" className="space-y-4 rounded-xl border bg-card p-5">
+            <h2 id="question-paper" className="font-semibold">
+              Đề bài · Questions 1–{questions.length}
+            </h2>
+            <QuestionPaper practice={practice} onShowEvidence={showEvidence} evidenceLabel="Nghe lại đoạn này" />
+          </section>
+        </div>
+
+        <div className="min-w-0 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+          <AnswerSheet practice={practice} />
+        </div>
+      </div>
+    </HighlightProvider>
   );
 }
