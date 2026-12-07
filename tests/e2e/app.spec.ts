@@ -312,9 +312,10 @@ test("IELTS reading is answered directly on the question paper", async ({ page }
   await expect(page.getByRole("button", { name: "Nộp bài" })).toBeEnabled();
 });
 
-test("learners can highlight theory text with the marker", async ({ page }) => {
+test("learners can highlight theory text in a chosen colour", async ({ page }) => {
   await page.goto("/foundation/6/grammar/g6-present-simple");
-  await page.getByRole("button", { name: /Bút tô sáng/ }).click();
+  await page.getByRole("button", { name: /tô sáng/i }).click();
+  await page.getByRole("radio", { name: "Xanh lá" }).click();
   await page.evaluate(() => {
     const p = document.querySelector("main h2 ~ p")!;
     const range = document.createRange();
@@ -323,7 +324,8 @@ test("learners can highlight theory text with the marker", async ({ page }) => {
     getSelection()!.addRange(range);
     document.dispatchEvent(new MouseEvent("mouseup", { bubbles: true }));
   });
-  await expect(page.getByRole("button", { name: "Xoá hết tô sáng" })).toBeVisible();
-  await page.getByRole("button", { name: "Xoá hết tô sáng" }).click();
-  await expect(page.getByRole("button", { name: "Xoá hết tô sáng" })).toHaveCount(0);
+  const clear = page.getByRole("button", { name: /Xoá hết/ });
+  await expect(clear).toHaveText(/\(1\)/);
+  await clear.click();
+  await expect(clear).toBeDisabled();
 });
