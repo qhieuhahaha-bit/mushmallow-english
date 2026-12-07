@@ -56,7 +56,7 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
     "/foundation/6/grammar/nope",
     // a real lesson under the wrong section
     "/foundation/6/ipa/g6-present-simple",
-    "/foundation/6/vocabulary/g6-u12-robots",
+    "/foundation/6/vocabulary/g6-u13-unknown",
   ]) {
     await page.goto(path);
     await expect(page.getByText("Không tìm thấy trang")).toBeVisible();
