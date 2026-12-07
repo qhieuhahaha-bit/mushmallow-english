@@ -1,0 +1,295 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-education",
+    "titleEn": "Education",
+    "titleVi": "Giáo dục",
+    "position": 3
+  },
+  "slug": "ib-reading-second-language",
+  "title": "Why Learn a Second Language?",
+  "focus": "reading",
+  "position": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Bài này có dạng Matching Information và YES/NO/NOT GIVEN.",
+  "timeLimitMin": 18,
+  "passage": {
+    "title": "Why Learn a Second Language?",
+    "introVi": "Bài đọc ngắn (khoảng 340 từ) về lý do mọi người học ngoại ngữ. Đoạn D và E có ý kiến riêng của tác giả.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Around the world, millions of people are learning a second language. Some study at school, some take evening classes, and many now use apps on their phones. But why do people spend so much time and money on learning another language?"
+      },
+      {
+        "label": "B",
+        "text": "The most common reason is work. In many countries, employers prefer to hire people who can speak English or another international language. A survey in one Asian city found that workers who spoke two languages earned around 20 percent more than those who spoke only one. For many young people, a second language is the key to a better job."
+      },
+      {
+        "label": "C",
+        "text": "Learning a language may also be good for the brain. Scientists have studied people who use two languages every day. These people are often better at doing two tasks at the same time, and they seem to find it easier to focus. Some researchers believe that speaking two languages may even protect older people from memory problems, although more studies are needed."
+      },
+      {
+        "label": "D",
+        "text": "Travel is another important reason. Tourists who know a little of the local language can ask for directions, order food and talk to local people. In my opinion, this makes a trip much more enjoyable, because you can understand the culture rather than just look at it."
+      },
+      {
+        "label": "E",
+        "text": "However, learning a language takes a long time. Most adult learners need several years to speak fluently, and many give up after a few months. Teachers say that the best way to succeed is to practise a little every day instead of studying for many hours once a week. I believe that anyone can learn a language if they are patient."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-r02-01",
+      "type": "matching_info",
+      "prompt": "a figure showing how much more some language learners earn",
+      "answer": "B",
+      "explanationVi": "Đoạn B có con số \"around 20 percent more\". Dạng câu này hỏi thông tin nằm ở đoạn nào, không phải ý chính của đoạn.",
+      "skillTags": [
+        "reading.matching_info"
+      ],
+      "difficulty": 2,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "group": "Questions 1–5: Which paragraph contains the following information? Write the correct letter, A–E. You may use any letter more than once.",
+      "evidence": {
+        "ref": "B",
+        "quote": "earned around 20 percent more than those who spoke only one"
+      }
+    },
+    {
+      "key": "ib-r02-02",
+      "type": "matching_info",
+      "prompt": "advice on how often to study",
+      "answer": "E",
+      "explanationVi": "Đoạn E: \"practise a little every day\".",
+      "skillTags": [
+        "reading.matching_info"
+      ],
+      "difficulty": 2,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "the best way to succeed is to practise a little every day"
+      }
+    },
+    {
+      "key": "ib-r02-03",
+      "type": "matching_info",
+      "prompt": "different ways people learn a language",
+      "answer": "A",
+      "explanationVi": "Đoạn A liệt kê: ở trường, lớp buổi tối, ứng dụng điện thoại.",
+      "skillTags": [
+        "reading.matching_info"
+      ],
+      "difficulty": 1,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "Some study at school, some take evening classes, and many now use apps on their phones."
+      }
+    },
+    {
+      "key": "ib-r02-04",
+      "type": "matching_info",
+      "prompt": "a possible benefit for older people",
+      "answer": "C",
+      "explanationVi": "Đoạn C: có thể bảo vệ người lớn tuổi khỏi các vấn đề trí nhớ.",
+      "skillTags": [
+        "reading.matching_info"
+      ],
+      "difficulty": 2,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "may even protect older people from memory problems"
+      }
+    },
+    {
+      "key": "ib-r02-05",
+      "type": "matching_info",
+      "prompt": "examples of things a tourist can do with some of the local language",
+      "answer": "D",
+      "explanationVi": "Đoạn D: hỏi đường, gọi món, nói chuyện với người địa phương.",
+      "skillTags": [
+        "reading.matching_info"
+      ],
+      "difficulty": 1,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "can ask for directions, order food and talk to local people"
+      }
+    },
+    {
+      "key": "ib-r02-06",
+      "type": "ynng",
+      "prompt": "Knowing some of the local language makes travelling more enjoyable.",
+      "answer": "YES",
+      "explanationVi": "Tác giả nói \"In my opinion, this makes a trip much more enjoyable\". YES/NO/NOT GIVEN hỏi ý kiến của tác giả, khác TRUE/FALSE hỏi thông tin.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 1,
+      "group": "Questions 6–9: Do the statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "evidence": {
+        "ref": "D",
+        "quote": "In my opinion, this makes a trip much more enjoyable"
+      }
+    },
+    {
+      "key": "ib-r02-07",
+      "type": "ynng",
+      "prompt": "Only young people are able to learn a new language.",
+      "answer": "NO",
+      "explanationVi": "Tác giả tin \"anyone can learn a language if they are patient\", trái với \"only young people\".",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "I believe that anyone can learn a language if they are patient."
+      }
+    },
+    {
+      "key": "ib-r02-08",
+      "type": "ynng",
+      "prompt": "Learning with a phone app is better than learning in a classroom.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài có nhắc ứng dụng và lớp học nhưng tác giả không so sánh cái nào tốt hơn.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-r02-09",
+      "type": "ynng",
+      "prompt": "Studying for many hours once a week is the best way to learn.",
+      "answer": "NO",
+      "explanationVi": "Đoạn E nói học một chút mỗi ngày tốt hơn \"instead of studying for many hours once a week\". (Đây là ý giáo viên mà tác giả dẫn lại và đồng tình.)",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "instead of studying for many hours once a week"
+      }
+    },
+    {
+      "key": "ib-r02-10",
+      "type": "summary_completion",
+      "prompt": "Many people learn a second language because employers want to ___ people who speak an international language.",
+      "answer": [
+        "hire"
+      ],
+      "explanationVi": "Đoạn B: \"employers prefer to hire people who can speak English\".",
+      "skillTags": [
+        "reading.summary"
+      ],
+      "difficulty": 2,
+      "group": "Questions 10–13: Complete the summary. Write ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "employers prefer to hire people who can speak English"
+      }
+    },
+    {
+      "key": "ib-r02-11",
+      "type": "summary_completion",
+      "prompt": "People who use two languages every day often find it easier to ___.",
+      "answer": [
+        "focus"
+      ],
+      "explanationVi": "Đoạn C: \"they seem to find it easier to focus\".",
+      "skillTags": [
+        "reading.summary"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "they seem to find it easier to focus"
+      }
+    },
+    {
+      "key": "ib-r02-12",
+      "type": "summary_completion",
+      "prompt": "Most adults need several ___ to speak a language fluently.",
+      "answer": [
+        "years"
+      ],
+      "explanationVi": "Đoạn E: \"Most adult learners need several years to speak fluently\".",
+      "skillTags": [
+        "reading.summary"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "Most adult learners need several years to speak fluently"
+      }
+    },
+    {
+      "key": "ib-r02-13",
+      "type": "summary_completion",
+      "prompt": "According to the writer, successful learners need to be ___.",
+      "answer": [
+        "patient"
+      ],
+      "explanationVi": "Đoạn E: \"anyone can learn a language if they are patient\".",
+      "skillTags": [
+        "reading.summary"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "if they are patient"
+      }
+    }
+  ]
+}

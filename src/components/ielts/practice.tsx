@@ -101,7 +101,9 @@ export function QuestionPaper({
       <div lang="en" data-highlightable className="space-y-4">
         {questions.map((q, i) => {
           const n = i + 1;
-          const showList = isChoice(q) && isMatching(q) && !sameOptions(questions[i - 1], q);
+          // "Which paragraph…" questions use the paragraph letters, so there is no list to show.
+          const lettersOnly = isChoice(q) && q.options.every((o) => o.text === letter(o.id));
+          const showList = isChoice(q) && isMatching(q) && !lettersOnly && !sameOptions(questions[i - 1], q);
           const g = graded?.get(q.key) ?? null;
           return (
             <Fragment key={q.key}>

@@ -1,0 +1,301 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-work",
+    "titleEn": "Work and Jobs",
+    "titleVi": "Công việc và nghề nghiệp",
+    "position": 4
+  },
+  "slug": "ib-reading-working-from-home",
+  "title": "Working from Home",
+  "focus": "reading",
+  "position": 3,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Bài này luyện dạng nối ý kiến với người nói (Matching Features).",
+  "timeLimitMin": 18,
+  "passage": {
+    "title": "Working from Home",
+    "introVi": "Bài đọc ngắn (khoảng 360 từ) về làm việc tại nhà, với ý kiến của ba người. Luyện dạng Matching Features.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Before 2020, only a small number of office workers did their jobs from home. Today, in many countries, working from home for at least part of the week is normal. Companies have found that many tasks, such as writing reports or answering emails, can be done just as well outside the office."
+      },
+      {
+        "label": "B",
+        "text": "Maria Lopez, a designer from Madrid, works at home three days a week. \"I save almost two hours a day because I don't travel to the office,\" she says. \"I use that time to exercise and to cook healthy meals.\" She also says that she can work more quietly at home, without colleagues stopping by her desk."
+      },
+      {
+        "label": "C",
+        "text": "Not everyone enjoys it, however. Tom Baker, a young sales assistant in London, lives in a small flat with two friends. \"I work at the kitchen table, and it's hard to concentrate,\" he explains. \"I also miss my colleagues. When I started this job, I learned a lot just by listening to the people around me.\" Tom now goes to the office whenever he can."
+      },
+      {
+        "label": "D",
+        "text": "Managers have mixed feelings too. Kenji Sato, who manages a team of twelve in Osaka, says that his staff finish their work on time at home. But he worries that new ideas often come from chatting over coffee. \"It is difficult to build a strong team on video calls,\" he says. His company now asks everyone to come in on Tuesdays and Thursdays."
+      },
+      {
+        "label": "E",
+        "text": "This mix of home and office work, often called hybrid working, is becoming the most popular choice. Surveys suggest that most workers who can work from home would like to do so for two or three days a week, but very few want to stay at home all the time."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-r03-01",
+      "type": "mcq",
+      "prompt": "According to paragraph A, which tasks can be done well at home?",
+      "answer": "writing reports and answering emails",
+      "explanationVi": "Đoạn A nêu ví dụ: viết báo cáo, trả lời email.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 1,
+      "options": [
+        "meeting customers",
+        "writing reports and answering emails",
+        "training new staff",
+        "making phone calls"
+      ],
+      "group": "Questions 1–4: Choose the correct letter, A, B, C or D.",
+      "evidence": {
+        "ref": "A",
+        "quote": "such as writing reports or answering emails"
+      }
+    },
+    {
+      "key": "ib-r03-02",
+      "type": "mcq",
+      "prompt": "What does Maria do with the time she saves?",
+      "answer": "She exercises and cooks.",
+      "explanationVi": "Maria: \"I use that time to exercise and to cook healthy meals.\"",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 1,
+      "options": [
+        "She works longer hours.",
+        "She exercises and cooks.",
+        "She sleeps more.",
+        "She visits friends."
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "I use that time to exercise and to cook healthy meals."
+      }
+    },
+    {
+      "key": "ib-r03-03",
+      "type": "mcq",
+      "prompt": "Why does Tom find it hard to concentrate?",
+      "answer": "He works at the kitchen table in a shared flat.",
+      "explanationVi": "Tom sống trong căn hộ nhỏ với hai người bạn và làm ở bàn bếp.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "His internet is slow.",
+        "He works at the kitchen table in a shared flat.",
+        "His manager calls him too often.",
+        "He has too much work."
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "I work at the kitchen table, and it's hard to concentrate"
+      }
+    },
+    {
+      "key": "ib-r03-04",
+      "type": "mcq",
+      "prompt": "What is hybrid working?",
+      "answer": "a mix of home and office work",
+      "explanationVi": "Đoạn E định nghĩa: \"This mix of home and office work, often called hybrid working\".",
+      "skillTags": [
+        "reading.mcq",
+        "reading.vocabulary"
+      ],
+      "difficulty": 1,
+      "options": [
+        "working only at home",
+        "working only in the office",
+        "a mix of home and office work",
+        "working at night"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "This mix of home and office work, often called hybrid working"
+      }
+    },
+    {
+      "key": "ib-r03-05",
+      "type": "tfng",
+      "prompt": "Before 2020, most office workers worked from home.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: \"only a small number of office workers\" làm ở nhà, trái với \"most\".",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 1,
+      "group": "Questions 5–8: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "evidence": {
+        "ref": "A",
+        "quote": "only a small number of office workers did their jobs from home"
+      }
+    },
+    {
+      "key": "ib-r03-06",
+      "type": "tfng",
+      "prompt": "Maria works at home every day.",
+      "answer": "FALSE",
+      "explanationVi": "Maria làm ở nhà ba ngày một tuần, không phải mỗi ngày.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "works at home three days a week"
+      }
+    },
+    {
+      "key": "ib-r03-07",
+      "type": "tfng",
+      "prompt": "Kenji's company pays for its workers' internet at home.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nhắc tiền internet.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-r03-08",
+      "type": "tfng",
+      "prompt": "Very few workers want to work from home all the time.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn E: \"very few want to stay at home all the time\".",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "E",
+        "quote": "very few want to stay at home all the time"
+      }
+    },
+    {
+      "key": "ib-r03-09",
+      "type": "matching_features",
+      "prompt": "Working at home lets me avoid interruptions.",
+      "answer": "Maria Lopez",
+      "explanationVi": "Maria: làm việc yên tĩnh hơn, không có đồng nghiệp ghé bàn (stopping by her desk = interruptions).",
+      "skillTags": [
+        "reading.matching_features",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Maria Lopez",
+        "Tom Baker",
+        "Kenji Sato"
+      ],
+      "group": "Questions 9–13: Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+      "evidence": {
+        "ref": "B",
+        "quote": "without colleagues stopping by her desk"
+      }
+    },
+    {
+      "key": "ib-r03-10",
+      "type": "matching_features",
+      "prompt": "Good ideas often come from informal conversations.",
+      "answer": "Kenji Sato",
+      "explanationVi": "Kenji: \"new ideas often come from chatting over coffee\" (chatting = informal conversations).",
+      "skillTags": [
+        "reading.matching_features",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Maria Lopez",
+        "Tom Baker",
+        "Kenji Sato"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "new ideas often come from chatting over coffee"
+      }
+    },
+    {
+      "key": "ib-r03-11",
+      "type": "matching_features",
+      "prompt": "I learned a lot from the people I worked with.",
+      "answer": "Tom Baker",
+      "explanationVi": "Tom: \"I learned a lot just by listening to the people around me.\"",
+      "skillTags": [
+        "reading.matching_features"
+      ],
+      "difficulty": 1,
+      "options": [
+        "Maria Lopez",
+        "Tom Baker",
+        "Kenji Sato"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "I learned a lot just by listening to the people around me"
+      }
+    },
+    {
+      "key": "ib-r03-12",
+      "type": "matching_features",
+      "prompt": "Travelling to work used to take a lot of my time.",
+      "answer": "Maria Lopez",
+      "explanationVi": "Maria tiết kiệm gần hai tiếng mỗi ngày vì không phải đi làm.",
+      "skillTags": [
+        "reading.matching_features"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Maria Lopez",
+        "Tom Baker",
+        "Kenji Sato"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "I save almost two hours a day because I don't travel to the office"
+      }
+    },
+    {
+      "key": "ib-r03-13",
+      "type": "matching_features",
+      "prompt": "It is hard to create good teamwork online.",
+      "answer": "Kenji Sato",
+      "explanationVi": "Kenji: \"It is difficult to build a strong team on video calls\".",
+      "skillTags": [
+        "reading.matching_features",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Maria Lopez",
+        "Tom Baker",
+        "Kenji Sato"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "It is difficult to build a strong team on video calls"
+      }
+    }
+  ]
+}
