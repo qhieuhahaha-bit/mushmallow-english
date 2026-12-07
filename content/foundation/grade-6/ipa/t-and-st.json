@@ -1,0 +1,257 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "ipa",
+  "unit": 5,
+  "position": 5,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "phát âm",
+    "/t/",
+    "/st/",
+    "consonant clusters",
+    "phụ âm"
+  ],
+  "slug": "g6-ipa-t-st",
+  "titleEn": "Sounds /t/ and /st/",
+  "titleVi": "Âm /t/ và cụm /st/",
+  "summary": "/t/ là âm bật hơi không rung; /st/ là cụm phụ âm, phải đọc rõ cả /s/ và /t/. Luyện ở đầu và cuối từ.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 5: Natural Wonders of Viet Nam"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hai âm cần phân biệt"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm",
+        "Cách phát âm",
+        "Lỗi hay gặp"
+      ],
+      "rows": [
+        [
+          "/t/",
+          "Đầu lưỡi chạm lợi trên rồi bật hơi ra, dây thanh không rung",
+          "Đọc thành \"th\" tiếng Việt hoặc nuốt âm ở cuối từ"
+        ],
+        [
+          "/st/",
+          "Đọc /s/ (xì hơi) rồi nối ngay sang /t/, không chen nguyên âm ở giữa",
+          "Đọc thành \"xơ-tờ\" hoặc bỏ mất /t/ ở cuối (fores' thay vì forest)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo luyện",
+      "text": "Với /st/ cuối từ (*forest, coast*), giữ hơi /s/ rồi chặn bằng đầu lưỡi để ra /t/. Với /st/ đầu từ (*stone, stay*), không thêm âm \"ơ\" trước /s/."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Về âm thanh",
+      "text": "Bấm vào từ để nghe bằng giọng đọc có sẵn trên thiết bị và chú ý âm cuối."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Nghe và đọc theo"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "travel",
+          "ipa": "/ˈtrævl/"
+        },
+        {
+          "text": "torch",
+          "ipa": "/tɔːtʃ/"
+        },
+        {
+          "text": "tent",
+          "ipa": "/tent/"
+        },
+        {
+          "text": "waterfall",
+          "ipa": "/ˈwɔːtəfɔːl/"
+        },
+        {
+          "text": "boat",
+          "ipa": "/bəʊt/"
+        },
+        {
+          "text": "night",
+          "ipa": "/naɪt/"
+        }
+      ],
+      "sound": "/t/",
+      "title": "Âm /t/ đầu, giữa và cuối từ"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "forest",
+          "ipa": "/ˈfɒrɪst/"
+        },
+        {
+          "text": "coast",
+          "ipa": "/kəʊst/"
+        },
+        {
+          "text": "best",
+          "ipa": "/best/"
+        },
+        {
+          "text": "stone",
+          "ipa": "/stəʊn/"
+        },
+        {
+          "text": "stay",
+          "ipa": "/steɪ/"
+        },
+        {
+          "text": "visitor",
+          "ipa": "/ˈvɪzɪtə(r)/",
+          "vi": "so sánh: không có /st/"
+        }
+      ],
+      "sound": "/st/",
+      "title": "Cụm /st/ đầu và cuối từ"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. So sánh"
+    },
+    {
+      "type": "minimal_pairs",
+      "headers": [
+        "/t/",
+        "/st/"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "coat",
+            "ipa": "/kəʊt/",
+            "vi": "áo khoác"
+          },
+          {
+            "text": "coast",
+            "ipa": "/kəʊst/",
+            "vi": "bờ biển"
+          }
+        ],
+        [
+          {
+            "text": "bet",
+            "ipa": "/bet/",
+            "vi": "cá cược"
+          },
+          {
+            "text": "best",
+            "ipa": "/best/",
+            "vi": "tốt nhất"
+          }
+        ],
+        [
+          {
+            "text": "tie",
+            "ipa": "/taɪ/",
+            "vi": "cà vạt"
+          },
+          {
+            "text": "sty",
+            "ipa": "/staɪ/",
+            "vi": "chuồng lợn"
+          }
+        ],
+        [
+          {
+            "text": "tea",
+            "ipa": "/tiː/",
+            "vi": "trà"
+          },
+          {
+            "text": "steep",
+            "ipa": "/stiːp/",
+            "vi": "dốc"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Câu luyện tập"
+    },
+    {
+      "type": "example",
+      "en": "The best place to stay is next to the forest.",
+      "vi": "Nơi tốt nhất để ở là cạnh khu rừng.",
+      "highlight": [
+        "best",
+        "stay",
+        "next",
+        "forest"
+      ],
+      "analysis": [],
+      "comment": "best, stay, next, forest đều có /st/."
+    },
+    {
+      "type": "example",
+      "en": "Take a torch and a tent on your trip.",
+      "vi": "Hãy mang đèn pin và lều trong chuyến đi.",
+      "highlight": [
+        "Take",
+        "torch",
+        "tent",
+        "trip"
+      ],
+      "analysis": [],
+      "comment": "Luyện /t/ bật hơi ở đầu từ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"forest\" thành /ˈfɒrɪs/.",
+      "right": "forest /ˈfɒrɪst/",
+      "explanation": "Không bỏ /t/ cuối từ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"stone\" thành /səˈtəʊn/.",
+      "right": "stone /stəʊn/",
+      "explanation": "Không chen nguyên âm giữa s và t."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc chữ t trong \"listen\", \"castle\".",
+      "right": "listen /ˈlɪsn/, castle /ˈkɑːsl/",
+      "explanation": "Trong -sten, -stle, chữ t là âm câm."
+    }
+  ]
+}

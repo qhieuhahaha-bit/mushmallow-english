@@ -102,7 +102,29 @@ export const videoBlock = z.object({
   channel: text,
 });
 
+/** A word or phrase learners can listen to. */
+const soundItem = z.object({ text, ipa: ipaText, vi: z.string().optional() });
+
+/** Words to listen to and repeat, e.g. the spellings of one sound. */
+export const soundsBlock = z.object({
+  type: z.literal("sounds"),
+  title: z.string().optional(),
+  /** The sound being practised, e.g. "/ɑː/"; shown as the group label. */
+  sound: z.string().optional(),
+  items: z.array(soundItem).min(1),
+});
+
+/** Pairs of words that differ by one sound: cart /kɑːt/ – cut /kʌt/. */
+export const minimalPairsBlock = z.object({
+  type: z.literal("minimal_pairs"),
+  title: z.string().optional(),
+  headers: z.tuple([text, text]),
+  pairs: z.array(z.tuple([soundItem, soundItem])).min(1),
+});
+
 export const blockSchema = z.discriminatedUnion("type", [
+  soundsBlock,
+  minimalPairsBlock,
   headingBlock,
   paragraphBlock,
   listBlock,
@@ -205,11 +227,35 @@ export const topicRefSchema = z.object({
   position: z.number().int().min(0).default(0),
 });
 
+/** Units of a grade, in textbook order. Lessons and word lists point at a unit by number. */
+export const unitsFileSchema = z.object({
+  kind: z.literal("units"),
+  level: levelCodeSchema,
+  units: z
+    .array(
+      z.object({
+        number: z.number().int().min(1),
+        slug,
+        titleEn: text,
+        titleVi: text,
+        textbookRef: z.string().optional(),
+      }),
+    )
+    .min(1),
+});
+export type UnitsFile = z.infer<typeof unitsFileSchema>;
+
+/** A file belongs to a unit (Foundation) or carries its own topic (IELTS). */
+const placement = {
+  unit: z.number().int().min(1).optional(),
+  topic: topicRefSchema.optional(),
+};
+
 export const lessonFileSchema = lessonSchema.extend({
   kind: z.literal("lesson"),
   level: levelCodeSchema,
   lessonKind: z.enum(LESSON_KINDS),
-  topic: topicRefSchema.optional(),
+  ...placement,
   position: z.number().int().min(0).default(0),
   estMinutes: z.number().int().positive().optional(),
   tags: z.array(text).default([]),
@@ -219,11 +265,88 @@ export type LessonFile = z.infer<typeof lessonFileSchema>;
 export const vocabularyFileSchema = z.object({
   kind: z.literal("vocabulary"),
   level: levelCodeSchema,
-  topic: topicRefSchema,
+  ...placement,
   group: z.enum(["vocabulary", "collocation", "phrasal_verb", "idiom"]),
   items: z.array(lexicalItemSchema).min(1),
 });
 export type VocabularyFile = z.infer<typeof vocabularyFileSchema>;
 
-export const contentFileSchema = z.discriminatedUnion("kind", [lessonFileSchema, vocabularyFileSchema]);
+/* -------------------------------- Exercises -------------------------------- */
+
+const questionBase = {
+  /** Stable id, unique across all content, e.g. "g6-u01-ps-01". */
+  key: slug,
+  explanationVi: text,
+  skillTags: z.array(text).default([]),
+  difficulty: z.number().int().min(1).max(4).default(1),
+  points: z.number().positive().default(1),
+};
+
+/** Text answers: every accepted wording, compared ignoring case, spacing and final punctuation. */
+const accepted = z.union([text, z.array(text).min(1)]).transform((v) => (Array.isArray(v) ? v : [v]));
+
+export const questionSchema = z.discriminatedUnion("type", [
+  z
+    .object({
+      ...questionBase,
+      type: z.enum(["mcq", "odd_pronunciation", "odd_stress", "error_identification"]),
+      /** For odd_pronunciation, mark the letters to compare with [[ ]]: "c[[a]]t". */
+      prompt: z.string().default(""),
+      options: z.array(text).min(2).max(5),
+      answer: text,
+    })
+    .refine((q) => q.options.includes(q.answer), {
+      message: "đáp án phải là một trong các lựa chọn",
+      path: ["answer"],
+    }),
+  z.object({
+    ...questionBase,
+    type: z.enum(["gap_fill", "word_form"]),
+    /** Use ___ for the gap. word_form puts the root word in `word`. */
+    prompt: text.refine((t) => t.includes("___"), { message: "câu hỏi cần có chỗ trống ___" }),
+    word: z.string().optional(),
+    answer: accepted,
+  }),
+  z.object({
+    ...questionBase,
+    type: z.literal("sentence_transformation"),
+    prompt: text,
+    /** The given start of the new sentence. Accepted answers are full sentences that begin with it. */
+    lead: text,
+    answer: accepted,
+  }),
+  z.object({
+    ...questionBase,
+    type: z.literal("sentence_order"),
+    /** Fragments separated by " / ". */
+    prompt: text.refine((t) => t.includes(" / "), { message: "các cụm từ cách nhau bởi ' / '" }),
+    answer: accepted,
+  }),
+]);
+export type Question = z.infer<typeof questionSchema>;
+
+export const EXERCISE_FOCUS = ["grammar", "vocabulary", "pronunciation", "stress", "word_form", "mixed"] as const;
+
+export const exerciseFileSchema = z.object({
+  kind: z.literal("exercise"),
+  level: levelCodeSchema,
+  ...placement,
+  slug,
+  title: text,
+  focus: z.enum(EXERCISE_FOCUS),
+  /** The lesson this practises; finishing it updates that lesson's progress. */
+  lessonSlug: slug.optional(),
+  instructions: z.string().optional(),
+  position: z.number().int().min(0).default(0),
+  meta: contentMetaSchema,
+  questions: z.array(questionSchema).min(1),
+});
+export type ExerciseFile = z.infer<typeof exerciseFileSchema>;
+
+export const contentFileSchema = z.discriminatedUnion("kind", [
+  unitsFileSchema,
+  lessonFileSchema,
+  vocabularyFileSchema,
+  exerciseFileSchema,
+]);
 export type ContentFile = z.infer<typeof contentFileSchema>;

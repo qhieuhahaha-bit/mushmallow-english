@@ -5,6 +5,17 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/foundation", heading: /Tiếng Anh phổ thông lớp 6 – 12/ },
   { path: "/foundation/6", heading: /^Lớp 6$/ },
   { path: "/foundation/12", heading: /^Lớp 12$/ },
+  { path: "/foundation/6/grammar", heading: /^Ngữ pháp$/ },
+  { path: "/foundation/6/grammar/g6-present-simple", heading: /^Present Simple$/ },
+  { path: "/foundation/6/ipa/g6-ipa-aa-uh", heading: /ɑː/ },
+  { path: "/foundation/6/vocabulary", heading: /^Từ vựng$/ },
+  { path: "/foundation/6/vocabulary/g6-u01-my-new-school", heading: /^My New School$/ },
+  { path: "/foundation/6/collocations/g6-u01-my-new-school", heading: /^My New School$/ },
+  { path: "/foundation/6/word-families", heading: /^Họ từ$/ },
+  { path: "/foundation/6/exercises", heading: /^Bài tập$/ },
+  { path: "/foundation/6/exercises/g6-u01-writing", heading: /Word form/ },
+  { path: "/foundation/6/tests", heading: /^Đề kiểm tra$/ },
+  { path: "/foundation/7/grammar", heading: /^Ngữ pháp$/ },
   { path: "/ielts", heading: /Luyện thi IELTS theo 4 cấp độ/ },
   { path: "/ielts/beginner", heading: /IELTS Beginner/ },
   { path: "/ielts/advanced", heading: /IELTS Advanced/ },
@@ -37,10 +48,73 @@ for (const { path, heading } of ROUTES) {
 }
 
 test("unknown grade and level return the not-found page", async ({ page }) => {
-  for (const path of ["/foundation/5", "/foundation/abc", "/ielts/expert"]) {
+  for (const path of [
+    "/foundation/5",
+    "/foundation/abc",
+    "/ielts/expert",
+    "/foundation/6/cooking",
+    "/foundation/6/grammar/nope",
+    // a real lesson under the wrong section
+    "/foundation/6/ipa/g6-present-simple",
+    "/foundation/6/vocabulary/g6-u13-unknown",
+  ]) {
     await page.goto(path);
     await expect(page.getByText("Không tìm thấy trang")).toBeVisible();
   }
+});
+
+test.describe("English Foundation", () => {
+  test("grade page leads to a lesson and its exercise", async ({ page }) => {
+    await page.goto("/foundation/6");
+    await page.getByRole("link", { name: /^Ngữ pháp/ }).click();
+    await page.getByRole("link", { name: /Present Simple/ }).click();
+    await expect(page.getByRole("heading", { level: 1, name: "Present Simple" })).toBeVisible();
+    await expect(page.getByText("Bản nháp AI, chưa kiểm duyệt").first()).toBeVisible();
+    await expect(page.getByText(/Đăng nhập.*để đánh dấu bài đã học/)).toBeVisible();
+    await page
+      .getByRole("link", { name: /Thì hiện tại/ })
+      .first()
+      .click();
+    await expect(page).toHaveURL(/\/foundation\/6\/exercises\//);
+  });
+
+  test("exercise page hides answers and builds sentences by clicking", async ({ page }) => {
+    const errors = collectErrors(page);
+    await page.goto("/foundation/6/exercises/g6-u01-writing");
+    const html = await page.content();
+    expect(html).not.toContain("explanationVi");
+    expect(html).not.toContain("Nói về cảm xúc của người");
+
+    const submit = page.getByRole("button", { name: "Nộp bài" });
+    await expect(submit).toBeDisabled();
+    await page.locator("input[lang=en]").first().fill("excited");
+    await expect(page.getByText("Đã làm 1/10 câu")).toBeVisible();
+
+    const order = page.getByRole("listitem").filter({ hasText: "Sắp xếp các cụm từ" }).first();
+    for (const f of ["my brother", "walks", "to school", "every day"]) {
+      await order.getByRole("button", { name: f, exact: true }).click();
+    }
+    await expect(page.getByText("Đã làm 2/10 câu")).toBeVisible();
+    await order.getByRole("button", { name: 'Bỏ "walks"' }).click();
+    await expect(page.getByText("Đã làm 2/10 câu")).toBeVisible();
+    await order.getByRole("button", { name: "Xếp lại" }).click();
+    await expect(page.getByText("Đã làm 1/10 câu")).toBeVisible();
+
+    // The test server has no database: the learner gets a clear message, not a crash.
+    await submit.click();
+    await expect(page.getByText("Chưa chấm được bài")).toBeVisible();
+    expect(errors.filter((e) => !e.includes("Failed to load resource"))).toEqual([]);
+  });
+
+  test("word cards and word families link to each other", async ({ page }) => {
+    await page.goto("/foundation/6/word-families");
+    await page
+      .getByRole("link", { name: /Unit 1: xem thẻ từ/ })
+      .first()
+      .click();
+    await expect(page).toHaveURL(/vocabulary\/g6-u01-my-new-school#word-/);
+    await expect(page.getByRole("heading", { level: 3, name: "compass" })).toBeVisible();
+  });
 });
 
 test("landing page shows the slogan and leads into the app", async ({ page }) => {
@@ -141,7 +215,16 @@ test.describe("mobile layout", () => {
   });
 
   test("pages do not scroll sideways", async ({ page }) => {
-    for (const path of ["/login", "/signup", "/design", "/foundation/6", "/ielts/beginner"]) {
+    for (const path of [
+      "/login",
+      "/signup",
+      "/design",
+      "/foundation/6",
+      "/ielts/beginner",
+      "/foundation/6/grammar/g6-present-simple",
+      "/foundation/6/vocabulary/g6-u01-my-new-school",
+      "/foundation/6/exercises/g6-u01-writing",
+    ]) {
       await page.goto(path);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       expect(overflow, path).toBeLessThanOrEqual(0);

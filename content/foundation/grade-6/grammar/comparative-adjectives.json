@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "grammar",
+  "unit": 4,
+  "position": 1,
+  "estMinutes": 20,
+  "tags": [
+    "comparative",
+    "so sánh hơn",
+    "adjectives",
+    "tính từ",
+    "than"
+  ],
+  "slug": "g6-comparative-adjectives",
+  "titleEn": "Comparative Adjectives",
+  "titleVi": "So sánh hơn của tính từ",
+  "summary": "So sánh hai người hoặc hai vật: tính từ ngắn thêm -er, tính từ dài dùng more, các dạng bất quy tắc và lỗi sai thường gặp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 4: My Neighbourhood"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Định nghĩa"
+    },
+    {
+      "type": "paragraph",
+      "text": "**So sánh hơn** (comparative) dùng để so sánh **hai** người, vật hoặc nơi chốn: *My street is **quieter than** your street.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Tính từ ngắn và tính từ dài"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Tính từ ngắn**: có 1 âm tiết (*tall, big, cheap*) và tính từ 2 âm tiết tận cùng bằng **-y** (*noisy, busy, happy*).",
+        "**Tính từ dài**: có từ 2 âm tiết trở lên, không tận cùng bằng -y (*modern, crowded, peaceful, convenient*)."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Công thức"
+    },
+    {
+      "type": "formula",
+      "title": "So sánh hơn",
+      "rows": [
+        {
+          "label": "Tính từ ngắn",
+          "parts": [
+            "S1",
+            "be",
+            "adj-er",
+            "than",
+            "S2"
+          ],
+          "note": "Ha Noi is bigger than Hue."
+        },
+        {
+          "label": "Tính từ dài",
+          "parts": [
+            "S1",
+            "be",
+            "more + adj",
+            "than",
+            "S2"
+          ],
+          "note": "My neighbourhood is more peaceful than the city centre."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Quy tắc",
+        "Cách thêm",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Hầu hết tính từ ngắn",
+          "thêm -er",
+          "tall → taller, cheap → cheaper"
+        ],
+        [
+          "Tận cùng bằng -e",
+          "thêm -r",
+          "nice → nicer, large → larger"
+        ],
+        [
+          "1 nguyên âm + 1 phụ âm",
+          "gấp đôi phụ âm + -er",
+          "big → bigger, hot → hotter, wet → wetter"
+        ],
+        [
+          "Tận cùng bằng phụ âm + y",
+          "đổi y → i + -er",
+          "noisy → noisier, busy → busier"
+        ]
+      ],
+      "caption": "Chính tả của -er"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tính từ",
+        "So sánh hơn"
+      ],
+      "rows": [
+        [
+          "good",
+          "better"
+        ],
+        [
+          "bad",
+          "worse"
+        ],
+        [
+          "far",
+          "farther / further"
+        ],
+        [
+          "many / much",
+          "more"
+        ],
+        [
+          "little",
+          "less"
+        ]
+      ],
+      "caption": "Bất quy tắc"
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo",
+      "text": "Muốn nhấn mạnh, thêm **much / far** trước dạng so sánh: *The city is **much** noisier than my village.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Ví dụ và phân tích"
+    },
+    {
+      "type": "example",
+      "en": "The streets in my town are narrower than the streets in Ho Chi Minh City.",
+      "vi": "Đường phố ở thị trấn em hẹp hơn đường phố ở TP. Hồ Chí Minh.",
+      "highlight": [
+        "narrower than"
+      ],
+      "analysis": [],
+      "comment": "narrow là tính từ 2 âm tiết nhưng có thể thêm -er (narrower) như clever, quiet; dạng more narrow ít dùng hơn."
+    },
+    {
+      "type": "example",
+      "en": "Living in the suburbs is more convenient than I thought.",
+      "vi": "Sống ở ngoại ô thuận tiện hơn em nghĩ.",
+      "highlight": [
+        "more convenient than"
+      ],
+      "analysis": [],
+      "comment": "convenient có 4 âm tiết → more convenient."
+    },
+    {
+      "type": "example",
+      "en": "Is your neighbourhood better or worse than before?",
+      "vi": "Khu phố của bạn tốt hơn hay tệ hơn trước đây?",
+      "highlight": [
+        "better",
+        "worse"
+      ],
+      "analysis": [],
+      "comment": "good → better, bad → worse là dạng bất quy tắc."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "My house is more big than yours.",
+      "right": "My house is bigger than yours.",
+      "explanation": "Tính từ ngắn thêm -er, không dùng more."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The city is more noisier than the countryside.",
+      "right": "The city is noisier than the countryside.",
+      "explanation": "Không dùng more cùng với -er."
+    },
+    {
+      "type": "mistake",
+      "wrong": "This street is gooder than that one.",
+      "right": "This street is better than that one.",
+      "explanation": "good là bất quy tắc: better."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She is taller then her sister.",
+      "right": "She is taller than her sister.",
+      "explanation": "So sánh dùng \"than\", không phải \"then\" (sau đó)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The market is busyer than the shop.",
+      "right": "The market is busier than the shop.",
+      "explanation": "Phụ âm + y → đổi y thành i rồi thêm -er."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 4** ở mục Bài tập."
+    }
+  ]
+}

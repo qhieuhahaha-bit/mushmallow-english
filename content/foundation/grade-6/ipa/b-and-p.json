@@ -1,0 +1,261 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "ipa",
+  "unit": 3,
+  "position": 3,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "phát âm",
+    "/b/",
+    "/p/",
+    "consonants",
+    "phụ âm"
+  ],
+  "slug": "g6-ipa-b-p",
+  "titleEn": "Sounds /b/ and /p/",
+  "titleVi": "Âm /b/ và /p/",
+  "summary": "/b/ là âm rung, /p/ là âm bật hơi không rung. Cách đặt môi, cách viết và cặp từ tối thiểu.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hai âm cần phân biệt"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm",
+        "Loại",
+        "Cách phát âm",
+        "Mẹo"
+      ],
+      "rows": [
+        [
+          "/b/",
+          "hữu thanh (rung)",
+          "Mím hai môi, tích hơi rồi mở môi, dây thanh rung",
+          "Gần \"b\" tiếng Việt"
+        ],
+        [
+          "/p/",
+          "vô thanh (không rung)",
+          "Mím hai môi rồi bật mạnh hơi ra, dây thanh không rung",
+          "Đặt tờ giấy trước miệng: đọc /p/ đầu từ thì giấy lay động"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo luyện",
+      "text": "Đặt tay lên cổ: đọc /b/ thấy rung, đọc /p/ không rung. Khi /p/ đứng đầu từ (pen, picnic), hơi bật ra rất mạnh."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Về âm thanh",
+      "text": "Bấm vào từ để nghe bằng giọng đọc có sẵn trên thiết bị. Chú ý luồng hơi ở âm /p/."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Nghe và đọc theo"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "blonde",
+          "ipa": "/blɒnd/"
+        },
+        {
+          "text": "brother",
+          "ipa": "/ˈbrʌðə(r)/"
+        },
+        {
+          "text": "birthday",
+          "ipa": "/ˈbɜːθdeɪ/"
+        },
+        {
+          "text": "library",
+          "ipa": "/ˈlaɪbrəri/"
+        },
+        {
+          "text": "job",
+          "ipa": "/dʒɒb/"
+        },
+        {
+          "text": "club",
+          "ipa": "/klʌb/"
+        }
+      ],
+      "sound": "/b/",
+      "title": "Cách viết: b, bb"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "picnic",
+          "ipa": "/ˈpɪknɪk/"
+        },
+        {
+          "text": "patient",
+          "ipa": "/ˈpeɪʃnt/"
+        },
+        {
+          "text": "personality",
+          "ipa": "/ˌpɜːsəˈnæləti/"
+        },
+        {
+          "text": "happy",
+          "ipa": "/ˈhæpi/"
+        },
+        {
+          "text": "sleep",
+          "ipa": "/sliːp/"
+        },
+        {
+          "text": "shop",
+          "ipa": "/ʃɒp/"
+        }
+      ],
+      "sound": "/p/",
+      "title": "Cách viết: p, pp"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Cặp từ tối thiểu"
+    },
+    {
+      "type": "minimal_pairs",
+      "headers": [
+        "/b/",
+        "/p/"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "bear",
+            "ipa": "/beə(r)/",
+            "vi": "con gấu"
+          },
+          {
+            "text": "pear",
+            "ipa": "/peə(r)/",
+            "vi": "quả lê"
+          }
+        ],
+        [
+          {
+            "text": "big",
+            "ipa": "/bɪɡ/",
+            "vi": "to"
+          },
+          {
+            "text": "pig",
+            "ipa": "/pɪɡ/",
+            "vi": "con lợn"
+          }
+        ],
+        [
+          {
+            "text": "cab",
+            "ipa": "/kæb/",
+            "vi": "xe taxi"
+          },
+          {
+            "text": "cap",
+            "ipa": "/kæp/",
+            "vi": "mũ lưỡi trai"
+          }
+        ],
+        [
+          {
+            "text": "bat",
+            "ipa": "/bæt/",
+            "vi": "con dơi"
+          },
+          {
+            "text": "pat",
+            "ipa": "/pæt/",
+            "vi": "vỗ nhẹ"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Câu luyện tập"
+    },
+    {
+      "type": "example",
+      "en": "My brother is having a big birthday picnic.",
+      "vi": "Anh trai em sắp tổ chức một buổi dã ngoại sinh nhật thật lớn.",
+      "highlight": [
+        "brother",
+        "big",
+        "birthday",
+        "picnic"
+      ],
+      "analysis": [],
+      "comment": "brother, big, birthday có /b/; picnic có /p/."
+    },
+    {
+      "type": "example",
+      "en": "Peter is patient and polite, but Bob is a bit bossy.",
+      "vi": "Peter kiên nhẫn và lịch sự, còn Bob hơi hống hách.",
+      "highlight": [
+        "Peter",
+        "patient",
+        "polite",
+        "Bob",
+        "bit",
+        "bossy"
+      ],
+      "analysis": [],
+      "comment": "Luyện xen kẽ /p/ (Peter, patient, polite) và /b/ (Bob, bit, bossy)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"pen\" giống \"ben\" (không bật hơi).",
+      "right": "pen /pen/ – bật hơi mạnh",
+      "explanation": "/p/ đầu từ cần bật hơi; nếu không người nghe dễ nghe thành /b/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Bỏ âm cuối: \"job\" đọc thành \"jo\".",
+      "right": "job /dʒɒb/",
+      "explanation": "Phải khép môi ở cuối từ để có âm /b/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc chữ b trong \"climb\" và \"comb\".",
+      "right": "climb /klaɪm/, comb /kəʊm/",
+      "explanation": "Chữ b sau m ở cuối từ là âm câm."
+    }
+  ]
+}

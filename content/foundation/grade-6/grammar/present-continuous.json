@@ -1,0 +1,292 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "grammar",
+  "unit": 1,
+  "position": 2,
+  "estMinutes": 20,
+  "tags": [
+    "present continuous",
+    "present progressive",
+    "hiện tại tiếp diễn",
+    "tenses",
+    "thì"
+  ],
+  "slug": "g6-present-continuous",
+  "titleEn": "Present Continuous",
+  "titleVi": "Thì hiện tại tiếp diễn",
+  "summary": "Diễn tả việc đang xảy ra lúc nói hoặc quanh thời điểm hiện tại. Công thức, quy tắc thêm -ing, động từ không dùng ở dạng tiếp diễn và so sánh với hiện tại đơn.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Định nghĩa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Thì hiện tại tiếp diễn (**Present Continuous**) dùng để nói về việc **đang diễn ra** ngay lúc nói hoặc trong khoảng thời gian hiện tại."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Cách dùng"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Hành động đang xảy ra lúc nói**: *Look! The students are playing football.*",
+        "**Việc tạm thời** quanh thời điểm hiện tại: *I am reading a good book this week.*",
+        "**Kế hoạch đã sắp xếp trong tương lai gần** (sẽ học kỹ ở Unit 3): *We are visiting our grandparents this weekend.*"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Công thức"
+    },
+    {
+      "type": "formula",
+      "title": "Present Continuous",
+      "rows": [
+        {
+          "label": "Khẳng định (+)",
+          "parts": [
+            "S",
+            "am / is / are",
+            "V-ing"
+          ],
+          "note": "I am; he / she / it is; you / we / they are."
+        },
+        {
+          "label": "Phủ định (−)",
+          "parts": [
+            "S",
+            "am / is / are + not",
+            "V-ing"
+          ],
+          "note": "isn't, aren't; I'm not."
+        },
+        {
+          "label": "Nghi vấn (?)",
+          "parts": [
+            "Am / Is / Are",
+            "S",
+            "V-ing ?"
+          ],
+          "note": "Trả lời ngắn: Yes, I am. / No, he isn't."
+        },
+        {
+          "label": "Câu hỏi Wh-",
+          "parts": [
+            "Wh-",
+            "am / is / are",
+            "S",
+            "V-ing ?"
+          ],
+          "note": "What are you doing?"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Cách thêm -ing"
+    },
+    {
+      "type": "table",
+      "caption": "Quy tắc chính tả",
+      "headers": [
+        "Động từ",
+        "Cách thêm",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "kết thúc bằng -e câm",
+          "bỏ e, thêm -ing",
+          "write → writing, ride → riding, have → having"
+        ],
+        [
+          "một âm tiết, kết thúc phụ âm – nguyên âm – phụ âm",
+          "gấp đôi phụ âm cuối",
+          "sit → sitting, swim → swimming, run → running"
+        ],
+        [
+          "kết thúc bằng -ie",
+          "đổi ie → y, thêm -ing",
+          "lie → lying, die → dying"
+        ],
+        [
+          "các trường hợp còn lại",
+          "thêm -ing",
+          "read → reading, play → playing, study → studying"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Dấu hiệu nhận biết"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**now, right now, at the moment, at present, today, this week**",
+        "Câu mệnh lệnh gây chú ý: **Look!**, **Listen!**, **Be quiet!**, **Hurry up!**"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "6. Động từ không dùng ở dạng tiếp diễn"
+    },
+    {
+      "type": "paragraph",
+      "text": "Các động từ chỉ **trạng thái, cảm xúc, nhận thức, sở hữu** thường không chia tiếp diễn: *like, love, hate, want, need, know, understand, remember, believe, belong, have (= sở hữu)*."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I am liking my new school.",
+      "right": "I like my new school.",
+      "explanation": "\"like\" là động từ chỉ cảm xúc, dùng hiện tại đơn."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Trường hợp đặc biệt: have",
+      "text": "\"have\" chỉ **sở hữu** thì không dùng tiếp diễn (*She has a new bike*), nhưng \"have\" trong cụm **have breakfast / have a lesson / have fun** thì dùng được: *They are having a maths lesson now.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. So sánh với hiện tại đơn"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Hiện tại đơn",
+        "Hiện tại tiếp diễn"
+      ],
+      "rows": [
+        [
+          "Thói quen, sự thật: I walk to school every day.",
+          "Đang xảy ra lúc nói: I am walking to school now."
+        ],
+        [
+          "Lâu dài: She lives in Ha Noi.",
+          "Tạm thời: She is staying with her aunt this week."
+        ],
+        [
+          "Dấu hiệu: always, usually, every day…",
+          "Dấu hiệu: now, at the moment, Look!…"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. Ví dụ và phân tích"
+    },
+    {
+      "type": "example",
+      "en": "Look! The students are planting trees in the schoolyard.",
+      "vi": "Nhìn kìa! Các bạn học sinh đang trồng cây ở sân trường.",
+      "highlight": [
+        "are planting"
+      ],
+      "analysis": [
+        {
+          "part": "Look!",
+          "role": "Dấu hiệu",
+          "note": "Câu mệnh lệnh gây chú ý, việc đang diễn ra trước mắt."
+        },
+        {
+          "part": "The students",
+          "role": "Chủ ngữ số nhiều",
+          "note": "Đi với are."
+        },
+        {
+          "part": "are planting trees",
+          "role": "are + V-ing"
+        }
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Mai isn't watching TV now. She is doing her homework.",
+      "vi": "Bây giờ Mai không xem TV. Bạn ấy đang làm bài tập về nhà.",
+      "highlight": [
+        "isn't watching",
+        "is doing"
+      ],
+      "analysis": [],
+      "comment": "Câu phủ định và khẳng định ở hiện tại tiếp diễn, dấu hiệu \"now\"."
+    },
+    {
+      "type": "example",
+      "en": "What are you reading at the moment?",
+      "vi": "Lúc này bạn đang đọc gì vậy?",
+      "highlight": [
+        "are you reading"
+      ],
+      "analysis": [
+        {
+          "part": "What",
+          "role": "Từ để hỏi"
+        },
+        {
+          "part": "are you",
+          "role": "Trợ động từ đảo lên trước chủ ngữ"
+        },
+        {
+          "part": "reading at the moment",
+          "role": "V-ing + dấu hiệu thời gian"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "9. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "She reading a book now.",
+      "right": "She is reading a book now.",
+      "explanation": "Thiếu động từ to be (is)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "They are swiming in the pool.",
+      "right": "They are swimming in the pool.",
+      "explanation": "\"swim\": phụ âm – nguyên âm – phụ âm nên gấp đôi m."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He is writeing a letter.",
+      "right": "He is writing a letter.",
+      "explanation": "Động từ kết thúc bằng -e câm thì bỏ e trước khi thêm -ing."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Luyện tập",
+      "text": "Làm bài tập **Thì hiện tại đơn và hiện tại tiếp diễn (Unit 1)** ở mục Bài tập."
+    }
+  ]
+}

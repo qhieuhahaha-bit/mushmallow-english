@@ -1,3 +1,4 @@
+import { SpeechNotice } from "@/components/audio/speech-notice";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
 import { AppSidebar } from "./app-sidebar";
@@ -25,6 +26,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </main>
       </div>
       <MobileNav />
+      <SpeechNotice />
     </TooltipProvider>
   );
 }

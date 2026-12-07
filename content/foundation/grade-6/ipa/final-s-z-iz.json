@@ -1,0 +1,280 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "ipa",
+  "unit": 2,
+  "position": 2,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "phát âm",
+    "ending s",
+    "đuôi s es",
+    "/s/",
+    "/z/",
+    "/ɪz/"
+  ],
+  "slug": "g6-ipa-final-s",
+  "titleEn": "Endings -s/-es: /s/, /z/ and /ɪz/",
+  "titleVi": "Cách đọc đuôi -s/-es: /s/, /z/, /ɪz/",
+  "summary": "Danh từ số nhiều và động từ ngôi thứ ba thêm -s/-es được đọc theo ba cách. Quy tắc dựa vào âm cuối của từ gốc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Ba cách đọc"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm cuối của từ gốc",
+        "Đọc đuôi -s/-es",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "/p/, /t/, /k/, /f/, /θ/ (vô thanh)",
+          "/s/",
+          "lamps, flats, desks, roofs, months"
+        ],
+        [
+          "/s/, /z/, /ʃ/, /tʃ/, /ʒ/, /dʒ/ (âm gió)",
+          "/ɪz/",
+          "houses, buses, dishes, watches, garages, fridges"
+        ],
+        [
+          "các âm còn lại (hữu thanh, nguyên âm)",
+          "/z/",
+          "beds, rooms, sofas, wardrobes, windows"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo nhớ",
+      "text": "Đặt tay lên cổ họng: âm cuối **không rung** (p, t, k, f) → đọc /s/. Âm cuối **rung** → /z/. Từ gốc tận cùng bằng âm **gió, xì** (s, z, sh, ch, ge, dge, x) → thêm một âm tiết /ɪz/."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Về âm thanh",
+      "text": "Bấm vào từ để nghe bằng giọng đọc có sẵn trên thiết bị. Hãy nghe kỹ âm cuối và đọc to theo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Nghe và đọc theo"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "lamps",
+          "ipa": "/læmps/"
+        },
+        {
+          "text": "desks",
+          "ipa": "/desks/"
+        },
+        {
+          "text": "flats",
+          "ipa": "/flæts/"
+        },
+        {
+          "text": "roofs",
+          "ipa": "/ruːfs/"
+        },
+        {
+          "text": "books",
+          "ipa": "/bʊks/"
+        },
+        {
+          "text": "months",
+          "ipa": "/mʌnθs/"
+        }
+      ],
+      "sound": "/s/",
+      "title": "Âm cuối vô thanh"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "beds",
+          "ipa": "/bedz/"
+        },
+        {
+          "text": "rooms",
+          "ipa": "/ruːmz/"
+        },
+        {
+          "text": "sofas",
+          "ipa": "/ˈsəʊfəz/"
+        },
+        {
+          "text": "wardrobes",
+          "ipa": "/ˈwɔːdrəʊbz/"
+        },
+        {
+          "text": "windows",
+          "ipa": "/ˈwɪndəʊz/"
+        },
+        {
+          "text": "chairs",
+          "ipa": "/tʃeəz/"
+        }
+      ],
+      "sound": "/z/",
+      "title": "Âm cuối hữu thanh"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "houses",
+          "ipa": "/ˈhaʊzɪz/"
+        },
+        {
+          "text": "buses",
+          "ipa": "/ˈbʌsɪz/"
+        },
+        {
+          "text": "dishes",
+          "ipa": "/ˈdɪʃɪz/"
+        },
+        {
+          "text": "watches",
+          "ipa": "/ˈwɒtʃɪz/"
+        },
+        {
+          "text": "fridges",
+          "ipa": "/ˈfrɪdʒɪz/"
+        },
+        {
+          "text": "boxes",
+          "ipa": "/ˈbɒksɪz/"
+        }
+      ],
+      "sound": "/ɪz/",
+      "title": "Âm cuối là âm gió"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. So sánh"
+    },
+    {
+      "type": "minimal_pairs",
+      "headers": [
+        "/s/",
+        "/z/"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "bats",
+            "ipa": "/bæts/",
+            "vi": "những con dơi"
+          },
+          {
+            "text": "bags",
+            "ipa": "/bæɡz/",
+            "vi": "những cái túi"
+          }
+        ],
+        [
+          {
+            "text": "caps",
+            "ipa": "/kæps/",
+            "vi": "mũ lưỡi trai"
+          },
+          {
+            "text": "cabs",
+            "ipa": "/kæbz/",
+            "vi": "xe taxi"
+          }
+        ],
+        [
+          {
+            "text": "backs",
+            "ipa": "/bæks/",
+            "vi": "những cái lưng"
+          },
+          {
+            "text": "bags",
+            "ipa": "/bæɡz/",
+            "vi": "những cái túi"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Câu luyện tập"
+    },
+    {
+      "type": "example",
+      "en": "There are two lamps, three beds and four boxes in the attic.",
+      "vi": "Trên gác mái có hai cái đèn, ba cái giường và bốn cái hộp.",
+      "highlight": [
+        "lamps",
+        "beds",
+        "boxes"
+      ],
+      "analysis": [],
+      "comment": "lamps /s/, beds /z/, boxes /ɪz/."
+    },
+    {
+      "type": "example",
+      "en": "My mum washes the dishes and my dad cleans the rooms.",
+      "vi": "Mẹ em rửa bát còn bố em lau dọn các phòng.",
+      "highlight": [
+        "washes",
+        "dishes",
+        "cleans",
+        "rooms"
+      ],
+      "analysis": [],
+      "comment": "washes, dishes /ɪz/; cleans, rooms /z/."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"houses\" là /ˈhaʊsɪz/ hoặc /haʊs/.",
+      "right": "houses /ˈhaʊzɪz/",
+      "explanation": "Số nhiều của house đổi âm /s/ thành /z/ rồi thêm /ɪz/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Bỏ không đọc âm cuối: \"beds\" đọc như \"bed\".",
+      "right": "beds /bedz/",
+      "explanation": "Người Việt hay nuốt âm cuối. Phải đọc rõ /z/ để người nghe biết là số nhiều."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"watches\" là /wɒtʃs/.",
+      "right": "watches /ˈwɒtʃɪz/",
+      "explanation": "Sau âm /tʃ/ phải thêm âm tiết /ɪz/."
+    }
+  ]
+}

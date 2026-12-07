@@ -1,0 +1,162 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 4,
+  "slug": "g6-u04-writing",
+  "title": "Dạng từ, sắp xếp câu và viết lại câu (Unit 4)",
+  "focus": "mixed",
+  "position": 4,
+  "instructions": "Viết dạng đúng của từ in hoa, sắp xếp các cụm từ thành câu hoàn chỉnh, hoặc viết lại câu sao cho nghĩa không đổi.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 4: My Neighbourhood"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u04-w-01",
+      "type": "word_form",
+      "prompt": "Air ___ is a big problem in many cities.",
+      "word": "POLLUTE",
+      "answer": [
+        "pollution"
+      ],
+      "explanationVi": "Cụm danh từ: air pollution (ô nhiễm không khí).",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-02",
+      "type": "word_form",
+      "prompt": "Please don't make so much ___. The baby is sleeping.",
+      "word": "NOISY",
+      "answer": [
+        "noise"
+      ],
+      "explanationVi": "Sau \"so much\" cần danh từ không đếm được: noise.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-03",
+      "type": "word_form",
+      "prompt": "It's ___ to live far from the bus stop.",
+      "word": "CONVENIENT",
+      "answer": [
+        "inconvenient"
+      ],
+      "explanationVi": "Sống xa bến xe buýt → bất tiện: inconvenient.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-04",
+      "type": "word_form",
+      "prompt": "Our ___ are very friendly. They often help us.",
+      "word": "NEIGHBOURHOOD",
+      "answer": [
+        "neighbours",
+        "neighbors"
+      ],
+      "explanationVi": "Người giúp đỡ → hàng xóm (số nhiều vì động từ \"are\").",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-05",
+      "type": "sentence_order",
+      "prompt": "is / than / my town / quieter / Ha Noi",
+      "answer": [
+        "My town is quieter than Ha Noi."
+      ],
+      "explanationVi": "S1 + be + adj-er + than + S2.",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-06",
+      "type": "sentence_order",
+      "prompt": "at the crossroads / left / turn",
+      "answer": [
+        "Turn left at the crossroads."
+      ],
+      "explanationVi": "Câu mệnh lệnh chỉ đường bắt đầu bằng động từ.",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-07",
+      "type": "sentence_order",
+      "prompt": "more / the city / exciting / is / than / the countryside",
+      "answer": [
+        "The city is more exciting than the countryside."
+      ],
+      "explanationVi": "exciting là tính từ dài → more exciting.",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-08",
+      "type": "sentence_transformation",
+      "prompt": "My street isn't as noisy as your street.",
+      "lead": "Your street",
+      "answer": [
+        "Your street is noisier than my street.",
+        "Your street is noisier than mine."
+      ],
+      "explanationVi": "Phố của tôi không ồn bằng → phố của bạn ồn hơn.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-u04-w-09",
+      "type": "sentence_transformation",
+      "prompt": "The countryside is more peaceful than the city.",
+      "lead": "The city",
+      "answer": [
+        "The city is less peaceful than the countryside.",
+        "The city is noisier than the countryside."
+      ],
+      "explanationVi": "Đảo vị trí: thành phố kém yên bình hơn (less peaceful).",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-u04-w-10",
+      "type": "sentence_transformation",
+      "prompt": "Hue is smaller than Ha Noi.",
+      "lead": "Ha Noi",
+      "answer": [
+        "Ha Noi is bigger than Hue.",
+        "Ha Noi is larger than Hue."
+      ],
+      "explanationVi": "Đảo vị trí: Hà Nội lớn hơn Huế (big → bigger).",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 2
+    }
+  ]
+}
