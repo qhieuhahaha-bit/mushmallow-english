@@ -302,11 +302,10 @@ test.describe("accounts", () => {
   });
 });
 
-test("IELTS reading shows the question paper apart from a numbered answer sheet", async ({ page }) => {
+test("IELTS reading is answered directly on the question paper", async ({ page }) => {
   await page.goto("/ielts/beginner/reading/ib-reading-green-roofs");
   const paper = page.getByRole("region", { name: /Đề bài · Questions 1–13/ });
   await expect(paper.getByText(/List of Headings/i)).toBeVisible();
-  // The answer sheet holds only numbers and boxes, not the question text.
   await expect(page.getByRole("radiogroup", { name: "Câu 5", exact: true })).toBeVisible();
   await page.getByLabel("Câu 9", { exact: true }).fill("water");
   await expect(page.getByText("Đã làm 1/13 câu")).toBeVisible();

@@ -7,7 +7,6 @@ import { usePathname } from "next/navigation";
 import { Callout } from "@/components/content/callout";
 import { ScoreSummary, type Evidence } from "@/components/exercise/exercise-runner";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import type { PublicQuestion } from "@/lib/content/repository";
 import { gradeExercise, type GradeResult, type GradedQuestion } from "@/lib/learning/actions";
 import { cn } from "@/lib/utils";
@@ -71,10 +70,14 @@ function sameOptions(a: PublicQuestion | undefined, b: PublicQuestion) {
 
 /* ------------------------------- Question paper ------------------------------ */
 
+type Ctx = { n: number; value: string; set: (v: string) => void; locked: boolean; graded: GradedQuestion | null };
+
 /**
- * The question paper: instructions, questions and options to read (and
- * highlight). Answers go on the answer sheet. After grading, each question
- * shows the answer, the explanation and where the evidence is.
+ * The question paper, laid out like the printed test (instructions, heading
+ * lists, numbered questions), with the answer boxes inside it: a box in each
+ * gap, a dropdown beside each matching question, buttons for TRUE/FALSE/NOT
+ * GIVEN and clickable options A–D. After grading each question shows the
+ * answer, the explanation and where the evidence is.
  */
 export function QuestionPaper({
   practice,
@@ -85,42 +88,89 @@ export function QuestionPaper({
   onShowEvidence?: (e: Evidence) => void;
   evidenceLabel: string;
 }) {
-  const { questions, graded } = practice;
+  const pathname = usePathname();
+  const { questions, responses, set, submit, retry, result, graded, pending, answered } = practice;
+  const locked = !!graded;
+  const top = useRef<HTMLDivElement>(null);
+
   return (
-    <div lang="en" data-highlightable className="space-y-4">
-      {questions.map((q, i) => {
-        const n = i + 1;
-        const showList = isChoice(q) && isMatching(q) && !sameOptions(questions[i - 1], q);
-        const g = graded?.get(q.key) ?? null;
-        return (
-          <Fragment key={q.key}>
-            {q.group && (
-              <p className="rounded-lg bg-lavender-soft px-4 py-2 font-semibold text-lavender-ink">{q.group}</p>
-            )}
-            {showList && (
-              <div className="rounded-lg border bg-muted/30 px-4 py-3">
-                <p className="mb-1 text-sm font-semibold">
-                  {q.type === "matching_headings" ? "List of Headings" : "List of options"}
-                </p>
-                <ul className="space-y-0.5">
-                  {q.options.map((o) => (
-                    <li key={o.id}>
-                      <span className="mr-2 inline-block min-w-6 font-semibold">{label(q, o.id)}</span>
-                      {o.text}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-            <div id={`paper-${q.key}`} className="scroll-mt-24">
-              <PaperQuestion question={q} n={n} />
-              {g && (
-                <PaperFeedback graded={g} question={q} onShowEvidence={onShowEvidence} evidenceLabel={evidenceLabel} />
+    <div className="space-y-4">
+      <div ref={top} className="scroll-mt-24">
+        {result?.ok && <ScoreSummary result={result} loginHref={`/login?next=${encodeURIComponent(pathname)}`} />}
+      </div>
+      <div lang="en" data-highlightable className="space-y-4">
+        {questions.map((q, i) => {
+          const n = i + 1;
+          const showList = isChoice(q) && isMatching(q) && !sameOptions(questions[i - 1], q);
+          const g = graded?.get(q.key) ?? null;
+          return (
+            <Fragment key={q.key}>
+              {q.group && (
+                <p className="rounded-lg bg-lavender-soft px-4 py-2 font-semibold text-lavender-ink">{q.group}</p>
               )}
-            </div>
-          </Fragment>
-        );
-      })}
+              {showList && (
+                <div className="rounded-lg border bg-muted/30 px-4 py-3">
+                  <p className="mb-1 text-sm font-semibold">
+                    {q.type === "matching_headings" ? "List of Headings" : "List of options"}
+                  </p>
+                  <ul className="space-y-0.5">
+                    {q.options.map((o) => (
+                      <li key={o.id}>
+                        <span className="mr-2 inline-block min-w-6 font-semibold">{label(q, o.id)}</span>
+                        {o.text}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              <div id={`paper-${q.key}`} className="scroll-mt-24">
+                <PaperQuestion
+                  question={q}
+                  ctx={{ n, value: responses[q.key] ?? "", set: (v) => set(q.key, v), locked, graded: g }}
+                />
+                {g && (
+                  <PaperFeedback
+                    graded={g}
+                    question={q}
+                    onShowEvidence={onShowEvidence}
+                    evidenceLabel={evidenceLabel}
+                  />
+                )}
+              </div>
+            </Fragment>
+          );
+        })}
+      </div>
+
+      {result && !result.ok && (
+        <Callout tone="warning" title="Chưa chấm được bài">
+          {result.message}
+        </Callout>
+      )}
+
+      <div className="flex flex-wrap items-center justify-between gap-3 border-t pt-4">
+        <span className="text-sm text-muted-foreground" aria-live="polite">
+          {result?.ok
+            ? `Đúng ${result.results.filter((r) => r.correct).length}/${questions.length} câu`
+            : `Đã làm ${answered}/${questions.length} câu`}
+        </span>
+        {result?.ok ? (
+          <Button onClick={retry} variant="outline">
+            <RotateCcw aria-hidden /> Làm lại
+          </Button>
+        ) : (
+          <Button
+            onClick={() => {
+              submit();
+              window.setTimeout(() => top.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 400);
+            }}
+            disabled={pending || answered === 0}
+          >
+            {pending ? <Loader2 className="animate-spin" aria-hidden /> : <Send aria-hidden />}
+            {pending ? "Đang chấm…" : "Nộp bài"}
+          </Button>
+        )}
+      </div>
     </div>
   );
 }
@@ -133,17 +183,45 @@ function Num({ n }: { n: number }) {
   );
 }
 
-/** "Plants give ___ back" → "Plants give (9) ________ back". */
-function WithGap({ text, n }: { text: string; n: number }) {
+function Mark({ graded }: { graded: GradedQuestion | null }) {
+  if (!graded) return null;
+  return graded.correct ? (
+    <CircleCheck className="ml-1 inline size-4 shrink-0 align-middle text-sage-ink" aria-label="Đúng" />
+  ) : (
+    <CircleX className="ml-1 inline size-4 shrink-0 align-middle text-blush-ink" aria-label="Sai" />
+  );
+}
+
+const stateBorder = (g: GradedQuestion | null) =>
+  g && (g.correct ? "border-sage bg-sage-soft/40" : "border-blush bg-blush-soft/40");
+
+/** "Plants give ___ back" → "Plants give (9) [box] back". */
+function WithGap({ text, ctx }: { text: string; ctx: Ctx }) {
   const parts = text.split(/_{3,}/);
   return (
     <>
       {parts.map((p, i) => (
         <Fragment key={i}>
           {p}
-          {i < parts.length - 1 && (
-            <span className="mx-1 inline-flex items-baseline gap-1 font-semibold">
-              ({n})<span className="inline-block w-16 border-b-2 border-foreground/50" aria-label="chỗ trống" />
+          {i === 0 && (
+            <span className="mx-1 inline-flex items-center gap-1 align-middle font-semibold">
+              ({ctx.n})
+              <input
+                lang="en"
+                aria-label={`Câu ${ctx.n}`}
+                value={ctx.value}
+                disabled={ctx.locked}
+                autoComplete="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                onChange={(e) => ctx.set(e.target.value)}
+                className={cn(
+                  "h-8 w-36 rounded-md border bg-card px-2 text-sm font-normal outline-none",
+                  "focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:opacity-90",
+                  stateBorder(ctx.graded),
+                )}
+              />
+              <Mark graded={ctx.graded} />
             </span>
           )}
         </Fragment>
@@ -152,47 +230,116 @@ function WithGap({ text, n }: { text: string; n: number }) {
   );
 }
 
-function PaperQuestion({ question: q, n }: { question: PublicQuestion; n: number }) {
+function PaperQuestion({ question: q, ctx }: { question: PublicQuestion; ctx: Ctx }) {
+  const { n, value, set, locked, graded: g } = ctx;
+
   if ("wordLimit" in q || q.type === "gap_fill" || q.type === "word_form") {
+    // A prompt without a gap ("What is…?") gets its box at the end.
+    const text = /_{3,}/.test(q.prompt) ? q.prompt : `${q.prompt} ___`;
     return (
-      <p className="leading-relaxed">
-        <WithGap text={q.prompt} n={n} />
+      <p className="leading-loose">
+        <WithGap text={text} ctx={ctx} />
       </p>
     );
   }
+
   if (isChoice(q) && isMatching(q)) {
     return (
-      <p className="flex items-center">
+      <p className="flex flex-wrap items-center gap-y-1">
         <Num n={n} />
-        {q.prompt}
-        <span className="ml-2 inline-block w-16 border-b-2 border-foreground/50" aria-hidden />
-      </p>
-    );
-  }
-  if (isChoice(q) && (q.type === "tfng" || q.type === "ynng")) {
-    return (
-      <p className="flex items-start leading-relaxed">
-        <Num n={n} />
-        <span>{q.prompt}</span>
-      </p>
-    );
-  }
-  return (
-    <div className="space-y-1.5">
-      <p className="flex items-start leading-relaxed">
-        <Num n={n} />
-        <span>{q.prompt}</span>
-      </p>
-      {isChoice(q) && (
-        <ul className="space-y-0.5 pl-9">
+        <span className="mr-2">{q.prompt}</span>
+        <select
+          aria-label={`Câu ${n}`}
+          value={value}
+          disabled={locked}
+          onChange={(e) => set(e.target.value)}
+          className={cn("h-8 w-24 rounded-md border bg-card px-2 text-sm", stateBorder(g))}
+        >
+          <option value="">–</option>
           {q.options.map((o) => (
-            <li key={o.id}>
-              <span className="mr-2 inline-block min-w-6 font-semibold">{label(q, o.id)}</span>
-              {o.text}
-            </li>
+            <option key={o.id} value={o.id}>
+              {label(q, o.id)}
+            </option>
           ))}
-        </ul>
-      )}
+        </select>
+        <Mark graded={g} />
+      </p>
+    );
+  }
+
+  if (isChoice(q)) {
+    const fixed = q.type === "tfng" || q.type === "ynng";
+    return (
+      <div className="space-y-2">
+        <p className="flex items-start leading-relaxed">
+          <Num n={n} />
+          <span>
+            {q.prompt}
+            <Mark graded={g} />
+          </span>
+        </p>
+        <div
+          role="radiogroup"
+          aria-label={`Câu ${n}`}
+          className={cn("pl-9", fixed ? "flex flex-wrap gap-2" : "space-y-1")}
+        >
+          {q.options.map((o) => {
+            const chosen = value === o.id;
+            const isAnswer = !!g && g.answer === o.text;
+            return (
+              <button
+                key={o.id}
+                type="button"
+                role="radio"
+                aria-checked={chosen}
+                disabled={locked}
+                onClick={() => set(o.id)}
+                className={cn(
+                  "rounded-md border text-left transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
+                  fixed ? "h-8 px-3 text-sm font-semibold" : "flex w-full items-start gap-2 px-3 py-1.5",
+                  !fixed && !chosen && !(locked && isAnswer) && "border-transparent",
+                  !locked && "hover:bg-accent",
+                  chosen && !locked && "border-sky bg-sky-soft",
+                  locked && isAnswer && "border-sage bg-sage-soft",
+                  locked && chosen && !isAnswer && "border-blush bg-blush-soft",
+                )}
+              >
+                {fixed ? (
+                  o.text
+                ) : (
+                  <>
+                    <span className="inline-block min-w-6 font-semibold">{label(q, o.id)}</span>
+                    <span>{o.text}</span>
+                  </>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
+  // Other written answers (rare in IELTS sets): prompt, then a box.
+  return (
+    <div className="space-y-2">
+      <p className="flex items-start leading-relaxed">
+        <Num n={n} />
+        <span>{q.prompt}</span>
+      </p>
+      <div className="flex items-center pl-9">
+        <input
+          lang="en"
+          aria-label={`Câu ${n}`}
+          value={value}
+          disabled={locked}
+          autoComplete="off"
+          spellCheck={false}
+          onChange={(e) => set(e.target.value)}
+          className={cn("h-8 w-full max-w-md rounded-md border bg-card px-2 text-sm", stateBorder(g))}
+        />
+        <Mark graded={g} />
+      </div>
     </div>
   );
 }
@@ -263,141 +410,5 @@ function PaperFeedback({
         </p>
       )}
     </div>
-  );
-}
-
-/* -------------------------------- Answer sheet ------------------------------- */
-
-const SHORT: Record<string, string> = { TRUE: "TRUE", FALSE: "FALSE", "NOT GIVEN": "NG", YES: "YES", NO: "NO" };
-
-/** Numbered answer boxes only, like the IELTS answer sheet. */
-export function AnswerSheet({ practice }: { practice: Practice }) {
-  const pathname = usePathname();
-  const { questions, responses, set, submit, retry, result, graded, pending, answered } = practice;
-  const locked = !!graded;
-
-  return (
-    <section aria-labelledby="answer-sheet" className="space-y-3 rounded-xl border bg-card p-4">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 id="answer-sheet" className="font-semibold">
-          Phiếu trả lời
-        </h2>
-        <span className="text-sm text-muted-foreground" aria-live="polite">
-          {result?.ok
-            ? `Đúng ${result.results.filter((r) => r.correct).length}/${questions.length} câu`
-            : `Đã làm ${answered}/${questions.length} câu`}
-        </span>
-      </div>
-
-      {result?.ok && <ScoreSummary result={result} loginHref={`/login?next=${encodeURIComponent(pathname)}`} />}
-
-      <ol className="grid gap-x-4 gap-y-2 sm:grid-cols-2">
-        {questions.map((q, i) => {
-          const n = i + 1;
-          const g = graded?.get(q.key) ?? null;
-          const value = responses[q.key] ?? "";
-          const name = `Câu ${n}`;
-          return (
-            <li key={q.key} className="flex items-center gap-2">
-              <a
-                href={`#paper-${q.key}`}
-                className="w-7 shrink-0 text-right text-sm font-semibold tabular-nums hover:underline"
-                title="Xem câu hỏi"
-              >
-                {n}
-              </a>
-              <div className="min-w-0 flex-1">
-                {isChoice(q) && !isMatching(q) ? (
-                  <div role="radiogroup" aria-label={name} className="flex flex-wrap gap-1">
-                    {q.options.map((o) => {
-                      const chosen = value === o.id;
-                      const isAnswer = g && g.answer === o.text;
-                      const text = q.type === "tfng" || q.type === "ynng" ? SHORT[o.text] : letter(o.id);
-                      return (
-                        <button
-                          key={o.id}
-                          type="button"
-                          role="radio"
-                          aria-checked={chosen}
-                          aria-label={q.type === "tfng" || q.type === "ynng" ? o.text : `${letter(o.id)}: ${o.text}`}
-                          title={o.text}
-                          disabled={locked}
-                          onClick={() => set(q.key, o.id)}
-                          className={cn(
-                            "h-8 min-w-8 rounded-md border px-2 text-xs font-semibold transition-colors",
-                            "outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
-                            !locked && "hover:bg-accent",
-                            chosen && !locked && "border-sky bg-sky-soft",
-                            locked && isAnswer && "border-sage bg-sage-soft",
-                            locked && chosen && !isAnswer && "border-blush bg-blush-soft",
-                          )}
-                        >
-                          {text}
-                        </button>
-                      );
-                    })}
-                  </div>
-                ) : isChoice(q) ? (
-                  <select
-                    aria-label={name}
-                    value={value}
-                    disabled={locked}
-                    onChange={(e) => set(q.key, e.target.value)}
-                    className={cn(
-                      "h-8 w-24 rounded-md border bg-card px-2 text-sm",
-                      g && (g.correct ? "border-sage" : "border-blush"),
-                    )}
-                  >
-                    <option value="">–</option>
-                    {q.options.map((o) => (
-                      <option key={o.id} value={o.id}>
-                        {label(q, o.id)}
-                      </option>
-                    ))}
-                  </select>
-                ) : (
-                  <Input
-                    lang="en"
-                    aria-label={name}
-                    value={value}
-                    disabled={locked}
-                    autoComplete="off"
-                    autoCapitalize="off"
-                    spellCheck={false}
-                    onChange={(e) => set(q.key, e.target.value)}
-                    className={cn("h-8 text-sm", g && (g.correct ? "border-sage" : "border-blush"))}
-                  />
-                )}
-              </div>
-              {g &&
-                (g.correct ? (
-                  <CircleCheck className="size-4 shrink-0 text-sage-ink" aria-label="Đúng" />
-                ) : (
-                  <CircleX className="size-4 shrink-0 text-blush-ink" aria-label="Sai" />
-                ))}
-            </li>
-          );
-        })}
-      </ol>
-
-      {result && !result.ok && (
-        <Callout tone="warning" title="Chưa chấm được bài">
-          {result.message}
-        </Callout>
-      )}
-
-      <div className="flex justify-end">
-        {result?.ok ? (
-          <Button onClick={retry} variant="outline">
-            <RotateCcw aria-hidden /> Làm lại
-          </Button>
-        ) : (
-          <Button onClick={submit} disabled={pending || answered === 0}>
-            {pending ? <Loader2 className="animate-spin" aria-hidden /> : <Send aria-hidden />}
-            {pending ? "Đang chấm…" : "Nộp bài"}
-          </Button>
-        )}
-      </div>
-    </section>
   );
 }

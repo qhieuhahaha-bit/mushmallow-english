@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 import { Countdown } from "./countdown";
 import { HighlightProvider } from "./highlighter";
-import { AnswerSheet, QuestionPaper, usePractice } from "./practice";
+import { QuestionPaper, usePractice } from "./practice";
 
 /** Highlights `quote` inside `text` (first occurrence). */
 function WithQuote({ text, quote }: { text: string; quote: string | null }) {
@@ -25,10 +25,10 @@ function WithQuote({ text, quote }: { text: string; quote: string | null }) {
 }
 
 /**
- * IELTS Reading practice laid out like the paper test: the passage, the
- * question paper (both can be highlighted) and a separate answer sheet with
- * numbered boxes. After grading, "Xem trong bài" marks the words that give
- * each answer.
+ * IELTS Reading practice laid out like the paper test: the passage beside the
+ * question paper, both of which can be highlighted. Answers are written
+ * straight on the paper. After grading, "Xem trong bài" marks the words that
+ * give each answer.
  */
 export function ReadingView({
   slug,
@@ -89,15 +89,12 @@ export function ReadingView({
           ))}
         </article>
 
-        <div className="min-w-0 space-y-6">
-          <section aria-labelledby="question-paper" className="space-y-4 rounded-xl border bg-card p-5">
-            <h2 id="question-paper" className="font-semibold">
-              Đề bài · Questions 1–{questions.length}
-            </h2>
-            <QuestionPaper practice={practice} onShowEvidence={show} evidenceLabel="Xem trong bài" />
-          </section>
-          <AnswerSheet practice={practice} />
-        </div>
+        <section aria-labelledby="question-paper" className="min-w-0 space-y-4 rounded-xl border bg-card p-5">
+          <h2 id="question-paper" className="font-semibold">
+            Đề bài · Questions 1–{questions.length}
+          </h2>
+          <QuestionPaper practice={practice} onShowEvidence={show} evidenceLabel="Xem trong bài" />
+        </section>
       </div>
     </HighlightProvider>
   );
