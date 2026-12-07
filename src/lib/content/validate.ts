@@ -212,6 +212,15 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
       if (file.focus === "reading" && !file.passage) {
         problems.push({ path, where: "passage", message: "bài Reading cần có passage" });
       }
+      // A real Reading test has 40 questions: 13, 13 and 14.
+      const expected = file.part ? (file.part === 3 ? 14 : 13) : null;
+      if (file.passage && expected && file.questions.length !== expected) {
+        problems.push({
+          path,
+          where: "questions",
+          message: `Passage ${file.part} cần ${expected} câu (đang có ${file.questions.length})`,
+        });
+      }
       if (file.focus === "listening" && !file.listening) {
         problems.push({ path, where: "listening", message: "bài Listening cần có listening" });
       }

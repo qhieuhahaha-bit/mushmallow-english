@@ -13,7 +13,7 @@
   "focus": "reading",
   "position": 3,
   "part": 3,
-  "instructions": "Đọc bài và trả lời 13 câu hỏi. Bài này luyện dạng nối ý kiến với người nói (Matching Features).",
+  "instructions": "Đọc bài và trả lời 14 câu hỏi. Bài này luyện dạng nối ý kiến với người nói (Matching Features).",
   "timeLimitMin": 18,
   "passage": {
     "title": "Working from Home",
@@ -210,7 +210,7 @@
         "Tom Baker",
         "Kenji Sato"
       ],
-      "group": "Questions 9–13: Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+      "group": "Questions 9–14: Match each statement with the correct person, A, B or C. You may use any letter more than once.",
       "evidence": {
         "ref": "B",
         "quote": "without colleagues stopping by her desk"
@@ -296,6 +296,27 @@
       "evidence": {
         "ref": "D",
         "quote": "It is difficult to build a strong team on video calls"
+      }
+    },
+    {
+      "key": "ib-r03-14",
+      "type": "matching_features",
+      "prompt": "My staff complete their work by the deadline when they are at home.",
+      "answer": "Kenji Sato",
+      "explanationVi": "Kenji: \"his staff finish their work on time at home\" (finish on time = complete by the deadline). Tom và Maria nói về bản thân, không nói về nhân viên.",
+      "skillTags": [
+        "reading.matching_features",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Maria Lopez",
+        "Tom Baker",
+        "Kenji Sato"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "his staff finish their work on time at home"
       }
     }
   ]
