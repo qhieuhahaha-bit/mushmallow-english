@@ -15,9 +15,9 @@ export interface FlashcardItem {
   example: { en: string; vi: string } | null;
 }
 
-export function flashcardFromItem(item: LexicalItem): FlashcardItem {
+export function flashcardFromItem(item: LexicalItem, program: WordRef["program"]): FlashcardItem {
   return {
-    ref: { type: item.type, headword: item.headword, pos: item.pos },
+    ref: { program, type: item.type, headword: item.headword, pos: item.pos },
     ipa: item.ipa.uk ?? null,
     meaningVi: item.meaningVi,
     definitionEn: item.definitionEn ?? null,
@@ -26,6 +26,7 @@ export function flashcardFromItem(item: LexicalItem): FlashcardItem {
 }
 
 type ItemRow = {
+  program: WordRef["program"];
   type: WordRef["type"];
   headword: string;
   pos: string;
@@ -35,12 +36,13 @@ type ItemRow = {
   lexical_examples: { en: string; vi: string; position: number }[];
 };
 
-const ITEM_COLUMNS = "type, headword, pos, ipa_uk, meaning_vi, definition_en, lexical_examples(en, vi, position)";
+const ITEM_COLUMNS =
+  "program, type, headword, pos, ipa_uk, meaning_vi, definition_en, lexical_examples(en, vi, position)";
 
 function fromRow(row: ItemRow): FlashcardItem {
   const example = [...(row.lexical_examples ?? [])].sort((a, b) => a.position - b.position)[0];
   return {
-    ref: { type: row.type, headword: row.headword, pos: row.pos },
+    ref: { program: row.program, type: row.type, headword: row.headword, pos: row.pos },
     ipa: row.ipa_uk,
     meaningVi: row.meaning_vi,
     definitionEn: row.definition_en,

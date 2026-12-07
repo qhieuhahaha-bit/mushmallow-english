@@ -8,6 +8,7 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { formatInterval, schedule, type SrsCardRow, type SrsRating } from "./srs";
 
 const wordRef = z.object({
+  program: z.enum(["foundation", "ielts"]),
   type: z.enum(["word", "collocation", "phrasal_verb", "idiom"]),
   headword: z.string().min(1).max(200),
   pos: z.string().min(1).max(40),
@@ -17,7 +18,11 @@ export type WordRef = z.infer<typeof wordRef>;
 type Fail = { ok: false; reason: "guest" | "missing" | "error"; message: string };
 const GUEST: Fail = { ok: false, reason: "guest", message: "Đăng nhập để lưu lịch ôn và sổ từ của bạn." };
 const MISSING: Fail = { ok: false, reason: "missing", message: "Từ này chưa có trên máy chủ. Vui lòng thử lại sau." };
-const ERROR: Fail = { ok: false, reason: "error", message: "Không lưu được lúc này. Bạn kiểm tra mạng rồi thử lại nhé." };
+const ERROR: Fail = {
+  ok: false,
+  reason: "error",
+  message: "Không lưu được lúc này. Bạn kiểm tra mạng rồi thử lại nhé.",
+};
 
 async function session() {
   const user = await getCurrentUser();
@@ -31,6 +36,7 @@ async function itemId(supabase: Session["supabase"], ref: WordRef): Promise<stri
   const { data } = await supabase
     .from("lexical_items")
     .select("id")
+    .eq("program", ref.program)
     .eq("type", ref.type)
     .eq("headword", ref.headword)
     .eq("pos", ref.pos)

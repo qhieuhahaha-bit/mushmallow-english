@@ -46,7 +46,11 @@ function toCard(row: SrsCardRow | null, now: Date): Card {
 }
 
 /** Next state of a card (a new one when `row` is null) after a rating. */
-export function schedule(row: SrsCardRow | null, rating: SrsRating, now = new Date()): SrsCardRow & { stateBefore: number } {
+export function schedule(
+  row: SrsCardRow | null,
+  rating: SrsRating,
+  now = new Date(),
+): SrsCardRow & { stateBefore: number } {
   const card = toCard(row, now);
   const { card: next } = scheduler.next(card, now, rating as Grade);
   return {

@@ -1,5 +1,5 @@
 {
-  "$comment": "Bản nháp AI, chờ chủ dự án duyệt. Chủ đề đầy đủ sẽ được viết ở Phase 4.",
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
   "kind": "vocabulary",
   "level": "beginner",
   "topic": {
@@ -19,7 +19,7 @@
       "pos": "n",
       "meaningVi": "môi trường",
       "definitionEn": "the natural world, including the air, water and land, in which people, animals and plants live",
-      "usageVi": "Khi nói về môi trường tự nhiên nói chung, dùng \"the environment\" (có \"the\", không ở số nhiều). Nghĩa \"môi trường, hoàn cảnh\" cụ thể (môi trường học tập, làm việc) thì dùng như danh từ đếm được: a friendly environment.",
+      "usageVi": "Khi nói về môi trường tự nhiên nói chung, dùng \"the environment\" (có \"the\", không ở số nhiều).",
       "cefr": "B1",
       "examples": [
         {
@@ -41,12 +41,12 @@
       ],
       "synonyms": [
         {
-          "text": "surroundings",
-          "note": "gần nghĩa: cảnh vật, môi trường xung quanh một người hoặc một nơi"
+          "text": "nature",
+          "note": "thiên nhiên"
         },
         {
-          "text": "nature",
-          "note": "gần nghĩa: thiên nhiên"
+          "text": "surroundings",
+          "note": "môi trường xung quanh"
         }
       ],
       "antonyms": [],
@@ -60,27 +60,17 @@
           "exampleVi": "các vấn đề môi trường"
         },
         {
-          "form": "environmentally",
-          "pos": "adv",
-          "ipa": "/ɪnˌvaɪrənˈmentəli/",
-          "meaningVi": "về mặt môi trường",
-          "exampleEn": "environmentally friendly products",
-          "exampleVi": "sản phẩm thân thiện với môi trường"
-        },
-        {
-          "form": "environmentalist",
-          "pos": "n",
-          "ipa": "/ɪnˌvaɪrənˈmentəlɪst/",
-          "meaningVi": "nhà hoạt động (bảo vệ) môi trường",
-          "exampleEn": "Environmentalists are worried about the new airport.",
-          "exampleVi": "Các nhà bảo vệ môi trường lo ngại về sân bay mới."
+          "form": "environmentally friendly",
+          "pos": "adj",
+          "ipa": "/ɪnˌvaɪrənˌmentəli ˈfrendli/",
+          "meaningVi": "thân thiện với môi trường"
         }
       ],
       "commonMistakes": [
         {
-          "wrong": "We must protect our environments.",
+          "wrong": "We must protect environment.",
           "right": "We must protect the environment.",
-          "explanation": "Môi trường tự nhiên nói chung không dùng ở số nhiều và thường đi với \"the\"."
+          "explanation": "Môi trường tự nhiên nói chung luôn có \"the\"."
         }
       ],
       "meta": {
@@ -88,7 +78,451 @@
         "author": "Claude (bản nháp AI)",
         "sources": [
           {
-            "title": "Phiên âm cần đối chiếu Cambridge / Oxford Learner's Dictionary trước khi duyệt"
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "air quality",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˌeə ˈkwɒləti/"
+      },
+      "pos": "n",
+      "meaningVi": "chất lượng không khí",
+      "definitionEn": "how clean or polluted the air is",
+      "cefr": "B2",
+      "examples": [
+        {
+          "en": "The air quality in Hanoi is often poor in winter.",
+          "vi": "Chất lượng không khí ở Hà Nội thường kém vào mùa đông."
+        }
+      ],
+      "collocations": [
+        "poor / good air quality",
+        "improve air quality"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "climate change",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˈklaɪmət tʃeɪndʒ/"
+      },
+      "pos": "n",
+      "meaningVi": "biến đổi khí hậu",
+      "definitionEn": "changes in the earth's weather, especially the increase in temperature, caused by human activity",
+      "cefr": "B1",
+      "examples": [
+        {
+          "en": "Climate change is making summers hotter.",
+          "vi": "Biến đổi khí hậu đang làm mùa hè nóng hơn."
+        }
+      ],
+      "collocations": [
+        "tackle / fight climate change",
+        "the effects of climate change"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "recycling",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˌriːˈsaɪklɪŋ/"
+      },
+      "pos": "n",
+      "meaningVi": "việc tái chế",
+      "definitionEn": "the process of treating things that have already been used so that they can be used again",
+      "usageVi": "Không đếm được. Động từ: recycle.",
+      "cefr": "B1",
+      "examples": [
+        {
+          "en": "Recycling helps to save natural resources.",
+          "vi": "Tái chế giúp tiết kiệm tài nguyên thiên nhiên."
+        }
+      ],
+      "collocations": [
+        "a recycling bin",
+        "recycling centre"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "landfill",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˈlændfɪl/"
+      },
+      "pos": "n",
+      "meaningVi": "bãi chôn lấp rác",
+      "definitionEn": "a place where large amounts of rubbish are buried under the ground",
+      "cefr": "B2",
+      "examples": [
+        {
+          "en": "Most plastic ends up in landfill.",
+          "vi": "Phần lớn nhựa cuối cùng bị đem chôn ở bãi rác.",
+          "analysisVi": "\"end up in landfill\": cuối cùng bị đưa ra bãi rác."
+        }
+      ],
+      "collocations": [
+        "a landfill site",
+        "end up in landfill"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "deforestation",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˌdiːˌfɒrɪˈsteɪʃn/"
+      },
+      "pos": "n",
+      "meaningVi": "nạn phá rừng",
+      "definitionEn": "the act of cutting down or burning the trees in an area",
+      "cefr": "B2",
+      "examples": [
+        {
+          "en": "Deforestation destroys the homes of many animals.",
+          "vi": "Phá rừng phá huỷ nơi sống của nhiều loài động vật."
+        }
+      ],
+      "collocations": [
+        "stop / prevent deforestation"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        {
+          "form": "forest",
+          "pos": "n",
+          "ipa": "/ˈfɒrɪst/",
+          "meaningVi": "rừng"
+        }
+      ],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "protect",
+      "type": "word",
+      "ipa": {
+        "uk": "/prəˈtekt/"
+      },
+      "pos": "v",
+      "meaningVi": "bảo vệ",
+      "definitionEn": "to keep somebody or something safe from harm",
+      "cefr": "A2",
+      "examples": [
+        {
+          "en": "We should protect wild animals and their homes.",
+          "vi": "Chúng ta nên bảo vệ động vật hoang dã và nơi sống của chúng."
+        }
+      ],
+      "collocations": [
+        "protect the environment",
+        "protect something from / against something"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        {
+          "form": "protection",
+          "pos": "n",
+          "ipa": "/prəˈtekʃn/",
+          "meaningVi": "sự bảo vệ"
+        }
+      ],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "cut down on",
+      "type": "phrasal_verb",
+      "ipa": {
+        "uk": "/ˌkʌt ˈdaʊn ɒn/"
+      },
+      "pos": "phrasal verb",
+      "meaningVi": "cắt giảm",
+      "definitionEn": "to use or do less of something",
+      "cefr": "B1",
+      "examples": [
+        {
+          "en": "We should cut down on plastic bags.",
+          "vi": "Chúng ta nên giảm dùng túi ni-lông."
+        }
+      ],
+      "collocations": [],
+      "synonyms": [
+        {
+          "text": "reduce",
+          "note": "giảm (trang trọng hơn)"
+        }
+      ],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "renewable energy",
+      "type": "word",
+      "ipa": {
+        "uk": "/rɪˌnjuːəbl ˈenədʒi/"
+      },
+      "pos": "n",
+      "meaningVi": "năng lượng tái tạo",
+      "definitionEn": "energy from the sun, wind, water, etc. that will not run out",
+      "cefr": "B2",
+      "examples": [
+        {
+          "en": "The government plans to invest more in renewable energy.",
+          "vi": "Chính phủ dự định đầu tư nhiều hơn vào năng lượng tái tạo."
+        }
+      ],
+      "collocations": [
+        "invest in renewable energy"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [
+        {
+          "form": "renewable",
+          "pos": "adj",
+          "ipa": "/rɪˈnjuːəbl/",
+          "meaningVi": "có thể tái tạo"
+        }
+      ],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "natural resources",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˌnætʃrəl rɪˈzɔːsɪz/"
+      },
+      "pos": "n",
+      "meaningVi": "tài nguyên thiên nhiên",
+      "definitionEn": "things such as water, forests, coal and oil that exist in nature and that people use",
+      "cefr": "B2",
+      "examples": [
+        {
+          "en": "Many countries are using up their natural resources.",
+          "vi": "Nhiều nước đang dùng cạn tài nguyên thiên nhiên."
+        }
+      ],
+      "collocations": [
+        "use up natural resources"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "wildlife",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˈwaɪldlaɪf/"
+      },
+      "pos": "n",
+      "meaningVi": "động vật hoang dã",
+      "definitionEn": "animals, birds and insects that live in natural conditions",
+      "usageVi": "Không đếm được.",
+      "cefr": "B1",
+      "examples": [
+        {
+          "en": "The forest is home to a lot of wildlife.",
+          "vi": "Khu rừng là nhà của nhiều động vật hoang dã."
+        }
+      ],
+      "collocations": [
+        "protect wildlife"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "global warming",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˌɡləʊbl ˈwɔːmɪŋ/"
+      },
+      "pos": "n",
+      "meaningVi": "sự nóng lên toàn cầu",
+      "definitionEn": "the increase in temperature of the earth's atmosphere",
+      "cefr": "B1",
+      "examples": [
+        {
+          "en": "Global warming is melting the ice in the Arctic.",
+          "vi": "Sự nóng lên toàn cầu đang làm tan băng ở Bắc Cực."
+        }
+      ],
+      "collocations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
+          }
+        ]
+      }
+    },
+    {
+      "headword": "traffic jam",
+      "type": "word",
+      "ipa": {
+        "uk": "/ˈtræfɪk dʒæm/"
+      },
+      "pos": "n",
+      "meaningVi": "tắc đường",
+      "definitionEn": "a long line of vehicles that cannot move or can only move slowly",
+      "cefr": "A2",
+      "examples": [
+        {
+          "en": "I was stuck in a traffic jam for an hour.",
+          "vi": "Tôi bị kẹt xe một tiếng đồng hồ."
+        }
+      ],
+      "collocations": [
+        "be stuck in a traffic jam"
+      ],
+      "synonyms": [
+        {
+          "text": "traffic congestion",
+          "note": "ùn tắc giao thông (trang trọng)"
+        }
+      ],
+      "antonyms": [],
+      "family": [],
+      "commonMistakes": [],
+      "meta": {
+        "reviewStatus": "ai_draft",
+        "author": "Claude (bản nháp AI)",
+        "sources": [
+          {
+            "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+            "url": "https://www.oxfordlearnersdictionaries.com/"
           }
         ]
       }

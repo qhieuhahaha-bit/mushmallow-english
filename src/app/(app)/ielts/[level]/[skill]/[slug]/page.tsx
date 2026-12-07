@@ -255,7 +255,7 @@ function TopicView({ r }: { r: Extract<Resolved, { kind: "topic" }> }) {
               <ul className="space-y-5">
                 {list.items.map((item) => (
                   <li key={item.headword} id={wordAnchor(item.headword)} className="scroll-mt-24">
-                    <WordCard item={item} />
+                    <WordCard item={item} program="ielts" />
                   </li>
                 ))}
               </ul>
@@ -263,7 +263,7 @@ function TopicView({ r }: { r: Extract<Resolved, { kind: "topic" }> }) {
           ))}
         </TabsContent>
         <TabsContent value="cards" className="mx-auto max-w-3xl">
-          <FlashcardDeck items={items.map(flashcardFromItem)} />
+          <FlashcardDeck items={items.map((i) => flashcardFromItem(i, "ielts"))} />
         </TabsContent>
       </Tabs>
     </>
@@ -296,7 +296,9 @@ function PracticeView({ r }: { r: Extract<Resolved, { kind: "practice" }> }) {
           timeLimitMin={exercise.timeLimitMin}
         />
       )}
-      {exercise.listening && <ListeningView slug={exercise.slug} listening={exercise.listening} questions={questions} />}
+      {exercise.listening && (
+        <ListeningView slug={exercise.slug} listening={exercise.listening} questions={questions} />
+      )}
     </>
   );
 }

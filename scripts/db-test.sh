@@ -25,6 +25,9 @@ begin
   if (select count(*) from public.lexical_items) < 1 then raise exception 'SEED TEST FAILED: no vocabulary'; end if;
   if (select count(*) from public.lexical_examples) <> (select count(distinct (item_id, position)) from public.lexical_examples)
     then raise exception 'SEED TEST FAILED: examples duplicated by re-seeding'; end if;
+  if (select count(*) from public.lexical_items where headword = 'invent' and type = 'word') <> 2
+    or (select count(distinct program) from public.lexical_items where headword = 'invent') <> 2
+    then raise exception 'SEED TEST FAILED: a word shared by both programs needs one row per program'; end if;
   if (select count(*) from public.content_meta where review_status = 'ai_draft') < 2 then raise exception 'SEED TEST FAILED: provenance missing'; end if;
   if not exists (select 1 from public.search_all('moi truong') where title = 'environment') then raise exception 'SEED TEST FAILED: search'; end if;
   if not exists (select 1 from public.search_all('hien tai don') where kind = 'lesson') then raise exception 'SEED TEST FAILED: lesson search'; end if;

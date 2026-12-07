@@ -13,6 +13,7 @@ import {
   type LevelCode,
   type UnitsFile,
   type VocabularyFile,
+  programOfLevel,
 } from "./schema";
 
 export interface RawContentFile {
@@ -156,7 +157,8 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
         continue;
       }
       file.items.forEach((item, i) => {
-        const key = `${item.type}|${item.headword.toLowerCase()}|${item.pos}`;
+        // A word may appear once per program (Foundation and IELTS each explain it their own way).
+        const key = `${programOfLevel(file.level)}|${item.type}|${item.headword.toLowerCase()}|${item.pos}`;
         const dup = headwords.get(key);
         if (dup)
           problems.push({ path, where: `items[${i}]`, message: `"${item.headword}" (${item.pos}) đã có trong ${dup}` });
@@ -191,7 +193,11 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
           if (!target) {
             problems.push({ path, where, message: `không có đoạn "${q.evidence.ref}" trong bài đọc / bài nghe` });
           } else if (!target.text.includes(q.evidence.quote)) {
-            problems.push({ path, where, message: `câu trích "${q.evidence.quote}" không có trong đoạn ${q.evidence.ref}` });
+            problems.push({
+              path,
+              where,
+              message: `câu trích "${q.evidence.quote}" không có trong đoạn ${q.evidence.ref}`,
+            });
           }
         }
         if (q.type === "odd_pronunciation" && !q.options.every((o) => /\[\[.+\]\]/.test(o))) {
@@ -218,9 +224,14 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
         const ids = new Set<string>();
         file.listening.segments.forEach((seg, i) => {
           if (!speakers.has(seg.speaker)) {
-            problems.push({ path, where: `listening.segments[${i}].speaker`, message: `không có người nói "${seg.speaker}"` });
+            problems.push({
+              path,
+              where: `listening.segments[${i}].speaker`,
+              message: `không có người nói "${seg.speaker}"`,
+            });
           }
-          if (ids.has(seg.id)) problems.push({ path, where: `listening.segments[${i}].id`, message: `mã đoạn "${seg.id}" bị lặp` });
+          if (ids.has(seg.id))
+            problems.push({ path, where: `listening.segments[${i}].id`, message: `mã đoạn "${seg.id}" bị lặp` });
           ids.add(seg.id);
         });
       }

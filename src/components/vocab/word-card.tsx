@@ -12,7 +12,8 @@ import { WordFamilyTable } from "./word-family-table";
 
 const POS_SHORT: Record<string, string> = { n: "noun", v: "verb", adj: "adjective", adv: "adverb" };
 
-export function WordCard({ item }: { item: LexicalItem }) {
+/** `program` tells which copy of the word to save: Foundation and IELTS each have their own. */
+export function WordCard({ item, program = "foundation" }: { item: LexicalItem; program?: "foundation" | "ielts" }) {
   return (
     <Card className="gap-5">
       <header className="flex flex-wrap items-start justify-between gap-3">
@@ -39,7 +40,7 @@ export function WordCard({ item }: { item: LexicalItem }) {
             )}
           </div>
         </div>
-        <SaveWordButton word={{ type: item.type, headword: item.headword, pos: item.pos }} />
+        <SaveWordButton word={{ program, type: item.type, headword: item.headword, pos: item.pos }} />
       </header>
 
       <section className="space-y-1">

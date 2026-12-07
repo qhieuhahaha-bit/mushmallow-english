@@ -12,8 +12,8 @@ const json = (v: unknown) => `${lit(JSON.stringify(v))}::jsonb`;
 const textArray = (a: string[]) => (a.length ? `array[${a.map(lit).join(", ")}]::text[]` : "'{}'::text[]");
 const level = (code: string) => `(select id from public.levels where code = ${lit(code)})`;
 const topicId = (slug: string) => `(select id from public.topics where slug = ${lit(slug)})`;
-const itemId = (type: string, headword: string, pos: string) =>
-  `(select id from public.lexical_items where type = ${lit(type)} and headword = ${lit(headword)} and pos = ${lit(pos)})`;
+const itemId = (program: string, type: string, headword: string, pos: string) =>
+  `(select id from public.lexical_items where program = ${lit(program)} and type = ${lit(type)} and headword = ${lit(headword)} and pos = ${lit(pos)})`;
 
 
 function topicSql(topic: Topic, levelCode: string): string[] {
@@ -127,12 +127,13 @@ on conflict (slug) do update set level_id = excluded.level_id, topic_id = exclud
   for (const file of bundle.vocabulary) {
     addTopic(file.resolvedTopic, file.level);
     const topic = file.resolvedTopic!;
+    const program = programOfLevel(file.level);
     file.items.forEach((item, position) => {
-      const id = itemId(item.type, item.headword, item.pos);
-      sql.push(`insert into public.lexical_items (type, headword, pos, ipa_uk, ipa_us, meaning_vi, definition_en, usage_vi, cefr, collocations, common_mistakes)
-values (${lit(item.type)}, ${lit(item.headword)}, ${lit(item.pos)}, ${lit(item.ipa.uk)}, ${lit(item.ipa.us)}, ${lit(item.meaningVi)},
+      const id = itemId(program, item.type, item.headword, item.pos);
+      sql.push(`insert into public.lexical_items (program, type, headword, pos, ipa_uk, ipa_us, meaning_vi, definition_en, usage_vi, cefr, collocations, common_mistakes)
+values (${lit(program)}, ${lit(item.type)}, ${lit(item.headword)}, ${lit(item.pos)}, ${lit(item.ipa.uk)}, ${lit(item.ipa.us)}, ${lit(item.meaningVi)},
   ${lit(item.definitionEn)}, ${lit(item.usageVi)}, ${lit(item.cefr)}, ${textArray(item.collocations)}, ${json(item.commonMistakes)})
-on conflict (type, headword, pos) do update set ipa_uk = excluded.ipa_uk, ipa_us = excluded.ipa_us, meaning_vi = excluded.meaning_vi,
+on conflict (program, type, headword, pos) do update set ipa_uk = excluded.ipa_uk, ipa_us = excluded.ipa_us, meaning_vi = excluded.meaning_vi,
   definition_en = excluded.definition_en, usage_vi = excluded.usage_vi, cefr = excluded.cefr,
   collocations = excluded.collocations, common_mistakes = excluded.common_mistakes;`);
       sql.push(`delete from public.lexical_examples where item_id = ${id};`);
@@ -153,9 +154,9 @@ on conflict (type, headword, pos) do update set ipa_uk = excluded.ipa_uk, ipa_us
         }
       }
       if (item.family.length) {
-        sql.push(`insert into public.word_families (root, level_id) values (${lit(item.headword)}, ${level(file.level)})
-on conflict (root) do update set level_id = coalesce(public.word_families.level_id, excluded.level_id);`);
-        const fam = `(select id from public.word_families where root = ${lit(item.headword)})`;
+        sql.push(`insert into public.word_families (program, root, level_id) values (${lit(program)}, ${lit(item.headword)}, ${level(file.level)})
+on conflict (program, root) do update set level_id = coalesce(public.word_families.level_id, excluded.level_id);`);
+        const fam = `(select id from public.word_families where program = ${lit(program)} and root = ${lit(item.headword)})`;
         sql.push(`delete from public.word_family_members where family_id = ${fam};`);
         item.family.forEach((m, i) =>
           sql.push(`insert into public.word_family_members (family_id, form, pos, ipa, meaning_vi, example_en, example_vi, position)
