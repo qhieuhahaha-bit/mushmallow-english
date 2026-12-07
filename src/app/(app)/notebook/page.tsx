@@ -1,9 +1,38 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { Suspense } from "react";
+import { NotebookPen } from "lucide-react";
 
 import { PageHeader } from "@/components/page-header";
-import { ComingSoon } from "@/components/states/coming-soon";
+import { EmptyState } from "@/components/states/empty-state";
+import { Button } from "@/components/ui/button";
+import { Skeleton } from "@/components/ui/skeleton";
+import { NotebookList } from "@/components/vocab/notebook-list";
+import { getNotebook } from "@/lib/learning/vocab";
 
 export const metadata: Metadata = { title: "Sổ từ vựng" };
+
+async function Entries() {
+  const entries = await getNotebook();
+  if (!entries) {
+    return <EmptyState icon={NotebookPen} title="Cần đăng nhập" description="Đăng nhập để xem sổ từ của bạn." />;
+  }
+  if (entries.length === 0) {
+    return (
+      <EmptyState
+        icon={NotebookPen}
+        title="Sổ từ đang trống"
+        description="Bấm “Lưu vào sổ” trên thẻ từ ở bất kỳ bài từ vựng nào để thêm từ vào đây."
+        action={
+          <Button asChild variant="sage">
+            <Link href="/ielts/beginner/vocabulary">Xem từ vựng IELTS</Link>
+          </Button>
+        }
+      />
+    );
+  }
+  return <NotebookList entries={entries} />;
+}
 
 export default function Page() {
   return (
@@ -11,16 +40,11 @@ export default function Page() {
       <PageHeader
         eyebrow="Cá nhân"
         title="Sổ từ vựng"
-        description="Lưu các từ, collocation và phrasal verb bạn muốn nhớ, kèm ghi chú riêng."
+        description="Các từ, collocation và phrasal verb bạn đã lưu, kèm ghi chú riêng. Ôn chúng bằng flashcard ngay trên trang này."
       />
-      <ComingSoon
-        phase={4}
-        features={[
-          "Thêm từ từ bất kỳ bài học nào",
-          "Ghi chú, gắn thẻ, lọc theo chủ đề",
-          "Ôn các từ trong sổ bằng flashcard",
-        ]}
-      />
+      <Suspense fallback={<Skeleton className="h-64 w-full" />}>
+        <Entries />
+      </Suspense>
     </div>
   );
 }

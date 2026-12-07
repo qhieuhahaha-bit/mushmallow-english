@@ -1,0 +1,78 @@
+import "server-only";
+
+import type { IeltsLevel } from "@/lib/navigation";
+
+import { getBundle } from "./repository";
+import type { LessonFile } from "./schema";
+import type { Topic } from "./validate";
+
+/** How each IELTS skill page finds its content. */
+export type IeltsSkillKind =
+  | { kind: "lessons"; lessonKind: LessonFile["lessonKind"] }
+  | { kind: "topics" }
+  | { kind: "practice"; focus: "reading" | "listening" };
+
+export const IELTS_SKILL_CONTENT: Record<string, IeltsSkillKind> = {
+  ipa: { kind: "lessons", lessonKind: "ipa" },
+  vocabulary: { kind: "topics" },
+  grammar: { kind: "lessons", lessonKind: "grammar" },
+  listening: { kind: "practice", focus: "listening" },
+  reading: { kind: "practice", focus: "reading" },
+  writing: { kind: "lessons", lessonKind: "writing_guide" },
+  speaking: { kind: "lessons", lessonKind: "speaking_guide" },
+};
+
+export const IELTS_SKILL_OF_LESSON_KIND: Record<string, string> = Object.fromEntries(
+  Object.entries(IELTS_SKILL_CONTENT).flatMap(([skill, c]) => (c.kind === "lessons" ? [[c.lessonKind, skill]] : [])),
+);
+
+type LevelSlug = IeltsLevel["slug"];
+
+export function ieltsLessons(level: LevelSlug, kind: LessonFile["lessonKind"]) {
+  return getBundle()
+    .lessons.filter((l) => l.level === level && l.lessonKind === kind)
+    .sort((a, b) => (a.resolvedTopic?.position ?? 0) - (b.resolvedTopic?.position ?? 0) || a.position - b.position);
+}
+
+export interface IeltsTopic {
+  topic: Topic;
+  /** Word lists of this topic, vocabulary first, then collocations, phrasal verbs, idioms. */
+  lists: ReturnType<typeof getBundle>["vocabulary"];
+  count: number;
+}
+
+const GROUP_ORDER = ["vocabulary", "collocation", "phrasal_verb", "idiom"];
+
+export function ieltsTopics(level: LevelSlug): IeltsTopic[] {
+  const byTopic = new Map<string, IeltsTopic>();
+  for (const f of getBundle().vocabulary) {
+    if (f.level !== level || !f.resolvedTopic) continue;
+    const t = byTopic.get(f.resolvedTopic.slug) ?? { topic: f.resolvedTopic, lists: [], count: 0 };
+    t.lists.push(f);
+    t.count += f.items.length;
+    byTopic.set(f.resolvedTopic.slug, t);
+  }
+  return [...byTopic.values()]
+    .map((t) => ({ ...t, lists: t.lists.sort((a, b) => GROUP_ORDER.indexOf(a.group) - GROUP_ORDER.indexOf(b.group)) }))
+    .sort((a, b) => a.topic.position - b.topic.position || a.topic.titleEn.localeCompare(b.topic.titleEn));
+}
+
+export function ieltsPractice(level: LevelSlug, focus: "reading" | "listening") {
+  return getBundle()
+    .exercises.filter((e) => e.level === level && e.focus === focus)
+    .sort((a, b) => a.position - b.position);
+}
+
+/** Quizzes at the end of an IELTS lesson. */
+export function ieltsLessonQuizzes(slug: string) {
+  return getBundle().exercises.filter((e) => e.lessonSlug === slug);
+}
+
+/** Number of items a skill page lists, for the level overview. */
+export function ieltsSkillCount(level: LevelSlug, skill: string): number {
+  const c = IELTS_SKILL_CONTENT[skill];
+  if (!c) return 0;
+  if (c.kind === "lessons") return ieltsLessons(level, c.lessonKind).length;
+  if (c.kind === "topics") return ieltsTopics(level).length;
+  return ieltsPractice(level, c.focus).length;
+}

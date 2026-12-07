@@ -183,10 +183,47 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
             }
           }
         }
+        if (q.evidence) {
+          const where = `questions[${i}].evidence`;
+          const target = file.passage
+            ? file.passage.paragraphs.find((p) => p.label === q.evidence!.ref)
+            : file.listening?.segments.find((s) => s.id === q.evidence!.ref);
+          if (!target) {
+            problems.push({ path, where, message: `không có đoạn "${q.evidence.ref}" trong bài đọc / bài nghe` });
+          } else if (!target.text.includes(q.evidence.quote)) {
+            problems.push({ path, where, message: `câu trích "${q.evidence.quote}" không có trong đoạn ${q.evidence.ref}` });
+          }
+        }
         if (q.type === "odd_pronunciation" && !q.options.every((o) => /\[\[.+\]\]/.test(o))) {
           problems.push({ path, where: `questions[${i}].options`, message: "đánh dấu phần cần so sánh bằng [[ ]]" });
         }
       });
+      if (file.focus === "reading" && !file.passage) {
+        problems.push({ path, where: "passage", message: "bài Reading cần có passage" });
+      }
+      if (file.focus === "listening" && !file.listening) {
+        problems.push({ path, where: "listening", message: "bài Listening cần có listening" });
+      }
+      if (file.passage && file.listening) {
+        problems.push({ path, where: "listening", message: "chỉ dùng một trong hai: passage hoặc listening" });
+      }
+      if (file.passage) {
+        const labels = file.passage.paragraphs.map((p) => p.label);
+        if (new Set(labels).size !== labels.length) {
+          problems.push({ path, where: "passage.paragraphs", message: "nhãn đoạn bị lặp" });
+        }
+      }
+      if (file.listening) {
+        const speakers = new Set(file.listening.speakers.map((s) => s.id));
+        const ids = new Set<string>();
+        file.listening.segments.forEach((seg, i) => {
+          if (!speakers.has(seg.speaker)) {
+            problems.push({ path, where: `listening.segments[${i}].speaker`, message: `không có người nói "${seg.speaker}"` });
+          }
+          if (ids.has(seg.id)) problems.push({ path, where: `listening.segments[${i}].id`, message: `mã đoạn "${seg.id}" bị lặp` });
+          ids.add(seg.id);
+        });
+      }
       needsSources(path, "meta", file.meta, problems);
       bundle.exercises.push({ ...file, path, resolvedTopic });
     }

@@ -27,7 +27,18 @@ const TYPE_LABEL: Record<PublicQuestion["type"], string> = {
   word_form: "Dạng đúng của từ",
   sentence_transformation: "Viết lại câu",
   sentence_order: "Sắp xếp câu",
+  tfng: "True / False / Not Given",
+  ynng: "Yes / No / Not Given",
+  matching_headings: "Nối tiêu đề",
+  matching_info: "Nối thông tin",
+  matching_features: "Nối đặc điểm",
+  sentence_completion: "Hoàn thành câu",
+  summary_completion: "Hoàn thành tóm tắt",
+  short_answer: "Trả lời ngắn",
+  form_completion: "Điền biểu mẫu",
 };
+
+export type Evidence = { ref: string; quote: string };
 
 function initialResponses(questions: PublicQuestion[]): Responses {
   return Object.fromEntries(
@@ -41,7 +52,21 @@ function isAnswered(q: PublicQuestion, value: string | undefined) {
   return true;
 }
 
-export function ExerciseRunner({ slug, questions }: { slug: string; questions: PublicQuestion[] }) {
+export function ExerciseRunner({
+  slug,
+  questions,
+  onGraded,
+  onShowEvidence,
+  evidenceLabel = "Xem trong bài",
+}: {
+  slug: string;
+  questions: PublicQuestion[];
+  /** Called with the result after grading, and with null on "Làm lại". */
+  onGraded?: (result: Extract<GradeResult, { ok: true }> | null) => void;
+  /** Shows where an answer is; the button appears only when this is given. */
+  onShowEvidence?: (evidence: Evidence) => void;
+  evidenceLabel?: string;
+}) {
   const pathname = usePathname();
   const [responses, setResponses] = useState<Responses>(() => initialResponses(questions));
   const [result, setResult] = useState<GradeResult | null>(null);
@@ -65,6 +90,7 @@ export function ExerciseRunner({ slug, questions }: { slug: string; questions: P
     startTransition(async () => {
       const res = await gradeExercise({ exercise: slug, responses: payload, timeSpentS });
       setResult(res);
+      if (res.ok) onGraded?.(res);
       if (res.ok) topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   };
@@ -72,6 +98,7 @@ export function ExerciseRunner({ slug, questions }: { slug: string; questions: P
   const retry = () => {
     setResponses(initialResponses(questions));
     setResult(null);
+    onGraded?.(null);
     startedAt.current = null;
     topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -83,13 +110,18 @@ export function ExerciseRunner({ slug, questions }: { slug: string; questions: P
 
       <ol className="space-y-4">
         {questions.map((q, i) => (
-          <li key={q.key}>
+          <li key={q.key} className="space-y-3">
+            {q.group && (
+              <p className="rounded-lg bg-lavender-soft px-4 py-2 text-sm font-medium text-lavender-ink">{q.group}</p>
+            )}
             <QuestionCard
               index={i + 1}
               question={q}
               value={responses[q.key] ?? ""}
               onChange={(v) => set(q.key, v)}
               graded={graded?.get(q.key) ?? null}
+              onShowEvidence={onShowEvidence}
+              evidenceLabel={evidenceLabel}
             />
           </li>
         ))}
@@ -143,6 +175,13 @@ function ScoreSummary({ result, loginHref }: { result: Extract<GradeResult, { ok
           {wrong === 0 ? "Chính xác tất cả, tuyệt vời!" : `${wrong} câu cần xem lại bên dưới`}
         </p>
       </div>
+      {result.band !== null && (
+        <p className="text-sm text-foreground/80">
+          <span className="font-semibold">Band ước lượng: {result.band.toLocaleString("vi-VN", { minimumFractionDigits: 1 })}</span>{" "}
+          (quy đổi từ tỉ lệ đúng theo bảng điểm {result.skill === "listening" ? "Listening" : "Academic Reading"} công bố
+          phổ biến, chỉ để tham khảo; bài ngắn nên sai số lớn).
+        </p>
+      )}
       {result.saved ? (
         <p className="text-sm text-foreground/80">Đã lưu kết quả. Câu sai được thêm vào Sổ lỗi sai để ôn lại.</p>
       ) : (
@@ -164,12 +203,16 @@ function QuestionCard({
   value,
   onChange,
   graded,
+  onShowEvidence,
+  evidenceLabel,
 }: {
   index: number;
   question: PublicQuestion;
   value: string;
   onChange: (value: string) => void;
   graded: GradedQuestion | null;
+  onShowEvidence?: (evidence: Evidence) => void;
+  evidenceLabel: string;
 }) {
   const locked = graded !== null;
   const labelId = `q-${q.key}`;
@@ -193,7 +236,9 @@ function QuestionCard({
 
       <QuestionInput question={q} value={value} onChange={onChange} locked={locked} labelId={labelId} graded={graded} />
 
-      {graded && <Feedback graded={graded} question={q} />}
+      {graded && (
+        <Feedback graded={graded} question={q} onShowEvidence={onShowEvidence} evidenceLabel={evidenceLabel} />
+      )}
     </Card>
   );
 }
@@ -229,6 +274,23 @@ function QuestionPrompt({ question: q, id }: { question: PublicQuestion; id: str
           </p>
         </div>
       );
+    case "sentence_completion":
+    case "summary_completion":
+    case "short_answer":
+    case "form_completion":
+    case "gap_fill":
+      return (
+        <div id={id} className="space-y-1">
+          <p lang="en" className="text-lg leading-relaxed font-medium">
+            <MarkedText text={q.prompt} />
+          </p>
+          {q.wordLimit && (
+            <p className="text-sm text-muted-foreground">
+              Giới hạn: <span lang="en" className="font-medium">{q.wordLimit}</span>
+            </p>
+          )}
+        </div>
+      );
     case "word_form":
       return (
         <p id={id} lang="en" className="text-lg leading-relaxed font-medium">
@@ -260,12 +322,40 @@ function QuestionInput({
   graded: GradedQuestion | null;
 }) {
   switch (q.type) {
+    case "matching_headings":
+    case "matching_info":
+    case "matching_features":
+      return (
+        <select
+          aria-labelledby={labelId}
+          value={value}
+          disabled={locked}
+          onChange={(e) => onChange(e.target.value)}
+          className={cn(
+            "h-11 w-full rounded-md border bg-card px-3 text-base outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
+            graded && (graded.correct ? "border-sage" : "border-blush"),
+          )}
+        >
+          <option value="">Chọn đáp án…</option>
+          {q.options.map((o) => (
+            <option key={o.id} value={o.id} lang="en">
+              {o.id.toUpperCase()}. {o.text}
+            </option>
+          ))}
+        </select>
+      );
     case "mcq":
     case "odd_pronunciation":
     case "odd_stress":
     case "error_identification":
+    case "tfng":
+    case "ynng":
       return (
-        <div role="radiogroup" aria-labelledby={labelId} className="grid gap-2 sm:grid-cols-2">
+        <div
+          role="radiogroup"
+          aria-labelledby={labelId}
+          className={cn("grid gap-2", q.type === "tfng" || q.type === "ynng" ? "sm:grid-cols-3" : "sm:grid-cols-2")}
+        >
           {q.options.map((o) => {
             const chosen = value === o.id;
             const isAnswer = graded && graded.answer === o.text;
@@ -306,6 +396,10 @@ function QuestionInput({
       );
     case "gap_fill":
     case "word_form":
+    case "sentence_completion":
+    case "summary_completion":
+    case "short_answer":
+    case "form_completion":
     case "sentence_transformation":
       return (
         <Input
@@ -397,7 +491,17 @@ function SentenceBuilder({
   );
 }
 
-function Feedback({ graded, question: q }: { graded: GradedQuestion; question: PublicQuestion }) {
+function Feedback({
+  graded,
+  question: q,
+  onShowEvidence,
+  evidenceLabel,
+}: {
+  graded: GradedQuestion;
+  question: PublicQuestion;
+  onShowEvidence?: (evidence: Evidence) => void;
+  evidenceLabel: string;
+}) {
   const givenText =
     graded.given && "options" in q
       ? (q.options.find((o) => o.id === graded.given)?.text ?? graded.given)
@@ -430,6 +534,25 @@ function Feedback({ graded, question: q }: { graded: GradedQuestion; question: P
         </p>
       )}
       <p className="text-foreground/90">{graded.explanation}</p>
+      {graded.evidence && (
+        <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <span className="font-semibold">Bằng chứng:</span>
+          <span lang="en" className="italic">
+            “{graded.evidence.quote}”
+          </span>
+          {onShowEvidence && (
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              className="h-7"
+              onClick={() => onShowEvidence(graded.evidence!)}
+            >
+              {evidenceLabel}
+            </Button>
+          )}
+        </p>
+      )}
     </div>
   );
 }

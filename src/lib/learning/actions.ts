@@ -11,10 +11,22 @@ export interface GradedQuestion {
   correct: boolean;
   answer: string | null;
   explanation: string;
+  /** Where the answer is: a paragraph label (reading) or segment id (listening). */
+  evidence?: { ref: string; quote: string } | null;
 }
 
 export type GradeResult =
-  { ok: true; score: number; max: number; saved: boolean; results: GradedQuestion[] } | { ok: false; message: string };
+  | {
+      ok: true;
+      score: number;
+      max: number;
+      saved: boolean;
+      results: GradedQuestion[];
+      /** Estimated IELTS band, for reading and listening practice only. */
+      band: number | null;
+      skill: "reading" | "listening" | null;
+    }
+  | { ok: false; message: string };
 
 const gradeInput = z.object({
   exercise: z.string().regex(/^[a-z0-9-]+$/),
@@ -43,13 +55,22 @@ export async function gradeExercise(input: z.input<typeof gradeInput>): Promise<
     if (error?.code === "P0002") return { ok: false, message: "Bài tập này chưa có trên máy chủ chấm bài." };
     return { ok: false, message: "Không chấm được bài lúc này. Bạn kiểm tra kết nối mạng rồi thử lại nhé." };
   }
-  const result = data as { score: number; max: number; saved: boolean; results: GradedQuestion[] };
+  const result = data as {
+    score: number;
+    max: number;
+    saved: boolean;
+    results: GradedQuestion[];
+    band?: number | null;
+    skill?: "reading" | "listening" | null;
+  };
   return {
     ok: true,
     score: Number(result.score),
     max: Number(result.max),
     saved: result.saved,
     results: result.results,
+    band: result.band == null ? null : Number(result.band),
+    skill: result.skill ?? null,
   };
 }
 

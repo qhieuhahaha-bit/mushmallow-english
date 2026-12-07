@@ -5,7 +5,7 @@ import { join } from "node:path";
 import type { Grade } from "@/lib/navigation";
 
 import { loadContentFiles } from "./load";
-import type { ExerciseFile, LessonFile, LexicalItem, Question, VocabularyFile } from "./schema";
+import { OPTION_IDS, type ExerciseFile, type LessonFile, type LexicalItem, type Question, type VocabularyFile } from "./schema";
 import { formatProblems, validateContent, type ContentBundle, type Topic } from "./validate";
 
 /**
@@ -110,42 +110,62 @@ export function exercisesForLesson(slug: string) {
 
 /* ------------------------- What the browser may see ------------------------ */
 
-export type PublicQuestion =
-  | {
-      key: string;
-      type: "mcq" | "odd_pronunciation" | "odd_stress" | "error_identification";
-      prompt: string;
-      options: { id: string; text: string }[];
-    }
-  | { key: string; type: "gap_fill" | "word_form"; prompt: string; word?: string }
-  | { key: string; type: "sentence_transformation"; prompt: string; lead: string }
-  | { key: string; type: "sentence_order"; prompt: string; fragments: string[] };
+type ChoiceType =
+  | "mcq"
+  | "odd_pronunciation"
+  | "odd_stress"
+  | "error_identification"
+  | "tfng"
+  | "ynng"
+  | "matching_headings"
+  | "matching_info"
+  | "matching_features";
+type GapType =
+  | "gap_fill"
+  | "word_form"
+  | "sentence_completion"
+  | "summary_completion"
+  | "short_answer"
+  | "form_completion";
 
-const OPTION_IDS = ["a", "b", "c", "d", "e"];
+export type PublicQuestion = { key: string; prompt: string; group?: string } & (
+  | { type: ChoiceType; options: { id: string; text: string }[] }
+  | { type: GapType; word?: string; wordLimit?: string }
+  | { type: "sentence_transformation"; lead: string }
+  | { type: "sentence_order"; fragments: string[] }
+);
 
-/** Strips answers and explanations: these stay on the server / in the database. */
+const choices = (texts: string[]) => texts.map((text, i) => ({ id: OPTION_IDS[i], text }));
+
+/** Strips answers, explanations and evidence: these stay on the server / in the database. */
 export function toPublicQuestion(q: Question): PublicQuestion {
+  const base = { key: q.key, prompt: q.prompt, ...(q.group ? { group: q.group } : {}) };
   switch (q.type) {
     case "mcq":
     case "odd_pronunciation":
     case "odd_stress":
     case "error_identification":
-      return {
-        key: q.key,
-        type: q.type,
-        prompt: q.prompt,
-        options: q.options.map((text, i) => ({ id: OPTION_IDS[i], text })),
-      };
+    case "matching_headings":
+    case "matching_info":
+    case "matching_features":
+      return { ...base, type: q.type, options: choices(q.options) };
+    case "tfng":
+      return { ...base, type: q.type, options: choices(["TRUE", "FALSE", "NOT GIVEN"]) };
+    case "ynng":
+      return { ...base, type: q.type, options: choices(["YES", "NO", "NOT GIVEN"]) };
     case "gap_fill":
     case "word_form":
-      return { key: q.key, type: q.type, prompt: q.prompt, word: q.word };
+    case "sentence_completion":
+    case "summary_completion":
+    case "short_answer":
+    case "form_completion":
+      return { ...base, type: q.type, word: q.word, wordLimit: q.wordLimit };
     case "sentence_transformation":
-      return { key: q.key, type: q.type, prompt: q.prompt, lead: q.lead };
+      return { ...base, type: q.type, lead: q.lead };
     case "sentence_order":
       return {
-        key: q.key,
+        ...base,
         type: q.type,
-        prompt: q.prompt,
         fragments: shuffleStable(
           q.prompt.split(" / ").map((f) => f.trim()),
           q.key,

@@ -1,0 +1,277 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-environment",
+    "titleEn": "Environment",
+    "titleVi": "Môi trường",
+    "position": 1
+  },
+  "slug": "ib-reading-green-roofs",
+  "title": "Gardens on the Roof",
+  "focus": "reading",
+  "position": 1,
+  "instructions": "Đọc bài và trả lời 12 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 15,
+  "passage": {
+    "title": "Gardens on the Roof",
+    "introVi": "Bài đọc ngắn (khoảng 330 từ) về mái nhà xanh trong thành phố, độ khó dành cho người mới bắt đầu.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In many big cities, there is very little space for parks. Buildings, roads and car parks cover most of the land. Because of this, some people are now looking up and using the roofs of buildings. A green roof is a roof that is covered with soil and plants. Some green roofs have only grass and small plants, while others have trees, vegetables and even small ponds."
+      },
+      {
+        "label": "B",
+        "text": "Green roofs help to keep cities cooler. In summer, dark roofs and roads take in heat from the sun, so the air in the city becomes very hot. Plants, however, use water and give it back into the air, and this cools the area around them. Some studies have found that streets with many green roofs can be a few degrees cooler on a hot day."
+      },
+      {
+        "label": "C",
+        "text": "Green roofs are also useful when it rains heavily. On a normal roof, rainwater runs straight into the drains, and sometimes the drains cannot take all the water at once. The soil on a green roof holds much of the rain, and the water then flows away slowly. This means that there is less flooding in the streets below."
+      },
+      {
+        "label": "D",
+        "text": "However, building a green roof is not cheap. The roof must be strong enough to carry the heavy soil and water, so older buildings often need extra work first. Green roofs also need care: someone has to water the plants in dry weather and remove weeds. For these reasons, many building owners still choose a normal roof."
+      },
+      {
+        "label": "E",
+        "text": "Even so, more and more cities are encouraging green roofs. Some city governments give money to people who build them, and in a few cities new buildings with flat roofs must have one. Many people believe that, in the future, cities will look much greener from the air than they do today."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-r01-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Cooling hot cities",
+      "explanationVi": "Đoạn B nói cây xanh làm mát không khí trong thành phố vào mùa hè.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "The cost and work of a green roof",
+        "Cooling hot cities",
+        "Plans for a greener future",
+        "Controlling rainwater",
+        "The history of roof gardens",
+        "Growing food for the family"
+      ],
+      "group": "Questions 1–4: Choose the correct heading for paragraphs B–E from the list. There are more headings than paragraphs.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Green roofs help to keep cities cooler."
+      }
+    },
+    {
+      "key": "ib-r01-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Controlling rainwater",
+      "explanationVi": "Đoạn C nói đất trên mái giữ nước mưa, giảm ngập.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "The cost and work of a green roof",
+        "Cooling hot cities",
+        "Plans for a greener future",
+        "Controlling rainwater",
+        "The history of roof gardens",
+        "Growing food for the family"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "Green roofs are also useful when it rains heavily."
+      }
+    },
+    {
+      "key": "ib-r01-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "The cost and work of a green roof",
+      "explanationVi": "Đoạn D nói mái xanh tốn kém (not cheap) và cần chăm sóc (need care).",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "The cost and work of a green roof",
+        "Cooling hot cities",
+        "Plans for a greener future",
+        "Controlling rainwater",
+        "The history of roof gardens",
+        "Growing food for the family"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "However, building a green roof is not cheap."
+      }
+    },
+    {
+      "key": "ib-r01-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Plans for a greener future",
+      "explanationVi": "Đoạn E nói các thành phố khuyến khích mái xanh và tương lai thành phố sẽ xanh hơn. Bẫy: \"Growing food\" không phải ý chính của đoạn nào.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "The cost and work of a green roof",
+        "Cooling hot cities",
+        "Plans for a greener future",
+        "Controlling rainwater",
+        "The history of roof gardens",
+        "Growing food for the family"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "in the future, cities will look much greener from the air than they do today"
+      }
+    },
+    {
+      "key": "ib-r01-05",
+      "type": "tfng",
+      "prompt": "Buildings, roads and car parks cover most of the land in many big cities.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A viết đúng ý này: \"cover most of the land\".",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 1,
+      "group": "Questions 5–8: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "evidence": {
+        "ref": "A",
+        "quote": "Buildings, roads and car parks cover most of the land."
+      }
+    },
+    {
+      "key": "ib-r01-06",
+      "type": "tfng",
+      "prompt": "Every green roof has trees on it.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A nói có mái chỉ có cỏ và cây nhỏ (only grass and small plants), nên \"every… has trees\" là sai.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "Some green roofs have only grass and small plants"
+      }
+    },
+    {
+      "key": "ib-r01-07",
+      "type": "tfng",
+      "prompt": "Green roofs are more popular in Asia than in Europe.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không so sánh châu Á và châu Âu. Không có thông tin → NOT GIVEN (đừng đoán theo hiểu biết riêng).",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-r01-08",
+      "type": "tfng",
+      "prompt": "Older buildings may need extra work before a green roof can be added.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D: \"older buildings often need extra work first\". \"may\" và \"often\" cùng ý: không phải lúc nào cũng vậy.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "older buildings often need extra work first"
+      }
+    },
+    {
+      "key": "ib-r01-09",
+      "type": "sentence_completion",
+      "prompt": "Plants cool the air because they give ___ back into the air.",
+      "answer": [
+        "water"
+      ],
+      "explanationVi": "Đoạn B: plants use water and give it back into the air; \"it\" = water.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Questions 9–12: Complete the sentences. Write ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "Plants, however, use water and give it back into the air"
+      }
+    },
+    {
+      "key": "ib-r01-10",
+      "type": "sentence_completion",
+      "prompt": "On a green roof, the ___ holds a lot of the rain.",
+      "answer": [
+        "soil"
+      ],
+      "explanationVi": "Đoạn C: \"The soil on a green roof holds much of the rain\".",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "The soil on a green roof holds much of the rain"
+      }
+    },
+    {
+      "key": "ib-r01-11",
+      "type": "sentence_completion",
+      "prompt": "With green roofs, there is less ___ in the streets when it rains heavily.",
+      "answer": [
+        "flooding"
+      ],
+      "explanationVi": "Đoạn C: \"there is less flooding in the streets below\". Chú ý viết đúng dạng flooding.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "there is less flooding in the streets below"
+      }
+    },
+    {
+      "key": "ib-r01-12",
+      "type": "sentence_completion",
+      "prompt": "Some city governments give ___ to people who build green roofs.",
+      "answer": [
+        "money"
+      ],
+      "explanationVi": "Đoạn E: \"Some city governments give money to people who build them\".",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "Some city governments give money to people who build them"
+      }
+    }
+  ]
+}

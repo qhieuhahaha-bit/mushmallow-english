@@ -273,6 +273,9 @@ export type VocabularyFile = z.infer<typeof vocabularyFileSchema>;
 
 /* -------------------------------- Exercises -------------------------------- */
 
+/** Ids given to answer options, in order. Shared by the seed and the pages so they always agree. */
+export const OPTION_IDS = "abcdefghijkl".split("");
+
 const questionBase = {
   /** Stable id, unique across all content, e.g. "g6-u01-ps-01". */
   key: slug,
@@ -280,6 +283,10 @@ const questionBase = {
   skillTags: z.array(text).default([]),
   difficulty: z.number().int().min(1).max(4).default(1),
   points: z.number().positive().default(1),
+  /** Instruction shown above the first question of a group, e.g. "Questions 1–5: TRUE / FALSE / NOT GIVEN". */
+  group: z.string().optional(),
+  /** Where the answer is in the passage (paragraph label) or listening script (segment id), and the words that give it. */
+  evidence: z.object({ ref: z.string().min(1), quote: text }).optional(),
 };
 
 /** Text answers: every accepted wording, compared ignoring case, spacing and final punctuation. */
@@ -299,12 +306,46 @@ export const questionSchema = z.discriminatedUnion("type", [
       message: "đáp án phải là một trong các lựa chọn",
       path: ["answer"],
     }),
+  z
+    .object({
+      ...questionBase,
+      type: z.enum(["tfng", "ynng"]),
+      /** The statement to judge against the passage. */
+      prompt: text,
+      answer: z.enum(["TRUE", "FALSE", "NOT GIVEN", "YES", "NO"]),
+    })
+    .refine((q) => (q.type === "tfng" ? !["YES", "NO"].includes(q.answer) : !["TRUE", "FALSE"].includes(q.answer)), {
+      message: "TRUE/FALSE/NOT GIVEN đi với tfng; YES/NO/NOT GIVEN đi với ynng",
+      path: ["answer"],
+    }),
+  z
+    .object({
+      ...questionBase,
+      type: z.enum(["matching_headings", "matching_info", "matching_features"]),
+      /** What to match, e.g. "Paragraph B". The options list is the same for the whole group. */
+      prompt: text,
+      options: z.array(text).min(2).max(12),
+      answer: text,
+    })
+    .refine((q) => q.options.includes(q.answer), {
+      message: "đáp án phải là một trong các lựa chọn",
+      path: ["answer"],
+    }),
   z.object({
     ...questionBase,
-    type: z.enum(["gap_fill", "word_form"]),
+    type: z.enum([
+      "gap_fill",
+      "word_form",
+      "sentence_completion",
+      "summary_completion",
+      "short_answer",
+      "form_completion",
+    ]),
     /** Use ___ for the gap. word_form puts the root word in `word`. */
     prompt: text.refine((t) => t.includes("___"), { message: "câu hỏi cần có chỗ trống ___" }),
     word: z.string().optional(),
+    /** IELTS word limit, e.g. "NO MORE THAN TWO WORDS AND/OR A NUMBER". */
+    wordLimit: z.string().optional(),
     answer: accepted,
   }),
   z.object({
@@ -325,7 +366,46 @@ export const questionSchema = z.discriminatedUnion("type", [
 ]);
 export type Question = z.infer<typeof questionSchema>;
 
-export const EXERCISE_FOCUS = ["grammar", "vocabulary", "pronunciation", "stress", "word_form", "mixed"] as const;
+export const EXERCISE_FOCUS = [
+  "grammar",
+  "vocabulary",
+  "pronunciation",
+  "stress",
+  "word_form",
+  "mixed",
+  "reading",
+  "listening",
+] as const;
+
+/** A reading passage. Paragraphs carry a letter so questions and evidence can point at them. */
+export const passageSchema = z.object({
+  title: text,
+  /** Short Vietnamese note on what the text is about, shown before reading. */
+  introVi: z.string().optional(),
+  paragraphs: z
+    .array(z.object({ label: z.string().regex(/^[A-Z]$/, { message: "nhãn đoạn là một chữ in hoa: A, B, C…" }), text }))
+    .min(1),
+});
+export type Passage = z.infer<typeof passageSchema>;
+
+/** A listening script read aloud by the browser, one segment per turn. */
+export const listeningSchema = z.object({
+  section: z.number().int().min(1).max(4),
+  /** Vietnamese description of the situation, as in the recording's introduction. */
+  contextVi: text,
+  speakers: z
+    .array(
+      z.object({
+        id: slug,
+        name: text,
+        gender: z.enum(["female", "male"]),
+        accent: z.enum(["en-GB", "en-US", "en-AU"]).default("en-GB"),
+      }),
+    )
+    .min(1),
+  segments: z.array(z.object({ id: slug, speaker: slug, text })).min(1),
+});
+export type Listening = z.infer<typeof listeningSchema>;
 
 export const exerciseFileSchema = z.object({
   kind: z.literal("exercise"),
@@ -338,6 +418,10 @@ export const exerciseFileSchema = z.object({
   lessonSlug: slug.optional(),
   instructions: z.string().optional(),
   position: z.number().int().min(0).default(0),
+  /** Suggested time in minutes; the page shows a countdown. */
+  timeLimitMin: z.number().int().positive().optional(),
+  passage: passageSchema.optional(),
+  listening: listeningSchema.optional(),
   meta: contentMetaSchema,
   questions: z.array(questionSchema).min(1),
 });

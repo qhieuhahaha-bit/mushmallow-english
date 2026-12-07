@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import type { LexicalItem } from "@/lib/content/schema";
 
+import { SaveWordButton } from "./save-word-button";
 import { SpeakButton } from "./speak-button";
 import { WordFamilyTable } from "./word-family-table";
 
@@ -38,6 +39,7 @@ export function WordCard({ item }: { item: LexicalItem }) {
             )}
           </div>
         </div>
+        <SaveWordButton word={{ type: item.type, headword: item.headword, pos: item.pos }} />
       </header>
 
       <section className="space-y-1">

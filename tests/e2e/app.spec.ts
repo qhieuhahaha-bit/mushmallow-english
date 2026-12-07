@@ -19,6 +19,14 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts", heading: /Luyện thi IELTS theo 4 cấp độ/ },
   { path: "/ielts/beginner", heading: /IELTS Beginner/ },
   { path: "/ielts/advanced", heading: /IELTS Advanced/ },
+  { path: "/ielts/beginner/reading", heading: /^Reading$/ },
+  { path: "/ielts/beginner/reading/ib-reading-green-roofs", heading: /^Gardens on the Roof$/ },
+  { path: "/ielts/beginner/listening/ib-listening-sports-centre", heading: /^Joining a Sports Centre$/ },
+  { path: "/ielts/beginner/vocabulary", heading: /^Từ vựng$/ },
+  { path: "/ielts/beginner/vocabulary/ielts-environment", heading: /^Environment$/ },
+  { path: "/ielts/beginner/grammar/ib-present-simple-continuous", heading: /Present Simple and Present Continuous/ },
+  { path: "/ielts/beginner/writing/ib-writing-task-2-overview", heading: /Writing Task 2/ },
+  { path: "/ielts/advanced/listening", heading: /^Listening$/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },
   { path: "/settings", heading: /Cài đặt/ },
@@ -57,6 +65,11 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
     // a real lesson under the wrong section
     "/foundation/6/ipa/g6-present-simple",
     "/foundation/6/vocabulary/g6-u13-unknown",
+    "/ielts/beginner/cooking",
+    "/ielts/beginner/reading/nope",
+    // a listening set under the reading section
+    "/ielts/beginner/reading/ib-listening-sports-centre",
+    "/ielts/advanced/ipa",
   ]) {
     await page.goto(path);
     await expect(page.getByText("Không tìm thấy trang")).toBeVisible();
