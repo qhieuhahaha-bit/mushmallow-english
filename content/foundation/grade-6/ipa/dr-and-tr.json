@@ -1,0 +1,243 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g6",
+  "lessonKind": "ipa",
+  "unit": 10,
+  "position": 10,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "phát âm",
+    "/dr/",
+    "/tr/",
+    "consonant clusters",
+    "cụm phụ âm"
+  ],
+  "slug": "g6-ipa-dr-tr",
+  "titleEn": "Sounds /dr/ and /tr/",
+  "titleVi": "Âm /dr/ và /tr/",
+  "summary": "Hai cụm phụ âm đầu: /dr/ (dream, dry) có rung dây thanh; /tr/ (tree, travel) không rung, bật hơi.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 10: Our Houses in the Future"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hai cụm âm cần phân biệt"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm",
+        "Cách phát âm",
+        "Mẹo"
+      ],
+      "rows": [
+        [
+          "/dr/",
+          "Đầu lưỡi chạm lợi trên như /d/, rồi cong lưỡi sang /r/ ngay. Dây thanh rung.",
+          "Nghe gần như \"đr\" liền một hơi, không chen \"ơ\"."
+        ],
+        [
+          "/tr/",
+          "Như /t/ nhưng bật hơi, rồi lướt sang /r/. Dây thanh không rung.",
+          "Nghe gần như \"tr\", không đọc thành \"tơ-r\"."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Chú ý",
+      "text": "Người Việt hay đọc **tr** tiếng Anh thành \"ch\" (như \"tre\"), hoặc chen âm \"ơ\" vào giữa (\"đơ-ream\"). Hãy đọc hai phụ âm liền nhau."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Về âm thanh",
+      "text": "Bấm vào từ để nghe bằng giọng đọc có sẵn trên thiết bị."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Nghe và đọc theo"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "dream",
+          "ipa": "/driːm/"
+        },
+        {
+          "text": "dry",
+          "ipa": "/draɪ/"
+        },
+        {
+          "text": "drive",
+          "ipa": "/draɪv/"
+        },
+        {
+          "text": "dress",
+          "ipa": "/dres/"
+        },
+        {
+          "text": "draw",
+          "ipa": "/drɔː/"
+        },
+        {
+          "text": "children",
+          "ipa": "/ˈtʃɪldrən/"
+        }
+      ],
+      "sound": "/dr/",
+      "title": "Cách viết: dr"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "tree",
+          "ipa": "/triː/"
+        },
+        {
+          "text": "train",
+          "ipa": "/treɪn/"
+        },
+        {
+          "text": "travel",
+          "ipa": "/ˈtrævl/"
+        },
+        {
+          "text": "trip",
+          "ipa": "/trɪp/"
+        },
+        {
+          "text": "try",
+          "ipa": "/traɪ/"
+        },
+        {
+          "text": "electric",
+          "ipa": "/ɪˈlektrɪk/"
+        }
+      ],
+      "sound": "/tr/",
+      "title": "Cách viết: tr"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Cặp từ tối thiểu"
+    },
+    {
+      "type": "minimal_pairs",
+      "headers": [
+        "/dr/",
+        "/tr/"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "dry",
+            "ipa": "/draɪ/",
+            "vi": "khô"
+          },
+          {
+            "text": "try",
+            "ipa": "/traɪ/",
+            "vi": "thử"
+          }
+        ],
+        [
+          {
+            "text": "drip",
+            "ipa": "/drɪp/",
+            "vi": "nhỏ giọt"
+          },
+          {
+            "text": "trip",
+            "ipa": "/trɪp/",
+            "vi": "chuyến đi"
+          }
+        ],
+        [
+          {
+            "text": "drain",
+            "ipa": "/dreɪn/",
+            "vi": "cống thoát nước"
+          },
+          {
+            "text": "train",
+            "ipa": "/treɪn/",
+            "vi": "tàu hoả"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Câu luyện tập"
+    },
+    {
+      "type": "example",
+      "en": "In my dream, I travel by train.",
+      "vi": "Trong giấc mơ, em đi du lịch bằng tàu hoả.",
+      "highlight": [
+        "dream",
+        "travel",
+        "train"
+      ],
+      "analysis": [],
+      "comment": "dream /dr/; travel, train /tr/."
+    },
+    {
+      "type": "example",
+      "en": "The children draw trees on the drive.",
+      "vi": "Bọn trẻ vẽ cây trên lối xe vào nhà.",
+      "highlight": [
+        "children",
+        "draw",
+        "trees",
+        "drive"
+      ],
+      "analysis": [],
+      "comment": "children, draw, drive /dr/; trees /tr/."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"tree\" giống \"chi\" tiếng Việt.",
+      "right": "tree /triː/",
+      "explanation": "Bắt đầu bằng /t/ rồi lướt sang /r/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"dream\" thành \"đơ-rim\".",
+      "right": "dream /driːm/",
+      "explanation": "Không chen nguyên âm giữa /d/ và /r/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc \"dry\" và \"try\" giống nhau.",
+      "right": "dry /draɪ/ – try /traɪ/",
+      "explanation": "/d/ rung dây thanh, /t/ không rung và bật hơi."
+    }
+  ]
+}
