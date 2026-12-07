@@ -311,7 +311,7 @@ export const IELTS_SKILLS: (SectionDef & { ipaOnly?: boolean })[] = [
     slug: "ipa",
     title: "Phát âm IPA",
     titleEn: "IPA",
-    description: "Quy tắc phát âm, video hướng dẫn, từ ví dụ",
+    description: "Khẩu hình, cặp từ tối thiểu, trọng âm, từ ví dụ có giọng đọc",
     icon: Volume2,
     tone: "sky",
     ipaOnly: true,
