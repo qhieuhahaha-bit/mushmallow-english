@@ -1,4 +1,5 @@
 import { SpeechNotice } from "@/components/audio/speech-notice";
+import { Highlighter } from "@/components/content/highlighter";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
 import { AppSidebar } from "./app-sidebar";
@@ -19,12 +20,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <Topbar />
         <main
           id="main"
+          data-highlightable
           tabIndex={-1}
           className="mx-auto w-full max-w-6xl px-4 pt-6 pb-28 outline-none sm:px-6 md:pb-12 lg:px-8"
         >
           {children}
         </main>
       </div>
+      <Highlighter />
       <MobileNav />
       <SpeechNotice />
     </TooltipProvider>

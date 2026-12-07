@@ -311,3 +311,19 @@ test("IELTS reading is answered directly on the question paper", async ({ page }
   await expect(page.getByText("Đã làm 1/13 câu")).toBeVisible();
   await expect(page.getByRole("button", { name: "Nộp bài" })).toBeEnabled();
 });
+
+test("learners can highlight theory text with the marker", async ({ page }) => {
+  await page.goto("/foundation/6/grammar/g6-present-simple");
+  await page.getByRole("button", { name: /Bút tô sáng/ }).click();
+  await page.evaluate(() => {
+    const p = document.querySelector("main h2 ~ p")!;
+    const range = document.createRange();
+    range.selectNodeContents(p);
+    getSelection()!.removeAllRanges();
+    getSelection()!.addRange(range);
+    document.dispatchEvent(new MouseEvent("mouseup", { bubbles: true }));
+  });
+  await expect(page.getByRole("button", { name: "Xoá hết tô sáng" })).toBeVisible();
+  await page.getByRole("button", { name: "Xoá hết tô sáng" }).click();
+  await expect(page.getByRole("button", { name: "Xoá hết tô sáng" })).toHaveCount(0);
+});

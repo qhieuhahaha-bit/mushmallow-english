@@ -8,7 +8,6 @@ import type { Passage } from "@/lib/content/schema";
 import { cn } from "@/lib/utils";
 
 import { Countdown } from "./countdown";
-import { HighlightProvider } from "./highlighter";
 import { QuestionPaper, usePractice } from "./practice";
 
 /** Highlights `quote` inside `text` (first occurrence). */
@@ -55,7 +54,7 @@ export function ReadingView({
   };
 
   return (
-    <HighlightProvider>
+    <>
       <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
         <article
           lang="en"
@@ -96,6 +95,6 @@ export function ReadingView({
           <QuestionPaper practice={practice} onShowEvidence={show} evidenceLabel="Xem trong bài" />
         </section>
       </div>
-    </HighlightProvider>
+    </>
   );
 }

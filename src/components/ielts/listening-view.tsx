@@ -13,7 +13,6 @@ import type { Listening } from "@/lib/content/schema";
 import { speak } from "@/lib/speech";
 import { cn } from "@/lib/utils";
 
-import { HighlightProvider } from "./highlighter";
 import { QuestionPaper, usePractice } from "./practice";
 
 const SPEEDS = [0.75, 0.9, 1, 1.15] as const;
@@ -104,7 +103,7 @@ export function ListeningView({
   };
 
   return (
-    <HighlightProvider>
+    <>
       <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
         <section
           aria-label="Bài nghe"
@@ -233,6 +232,6 @@ export function ListeningView({
           <QuestionPaper practice={practice} onShowEvidence={showEvidence} evidenceLabel="Nghe lại đoạn này" />
         </section>
       </div>
-    </HighlightProvider>
+    </>
   );
 }
