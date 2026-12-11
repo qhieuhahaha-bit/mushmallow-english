@@ -367,3 +367,42 @@ test("learners can highlight theory text in a chosen colour", async ({ page }) =
   await clear.click();
   await expect(clear).toBeDisabled();
 });
+
+test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
+  await page.goto("/tests");
+  await page.getByRole("link", { name: /Lớp 6/ }).click();
+  await expect(page).toHaveURL(/\/tests\/foundation\/6$/);
+  for (const name of ["Giữa kì 1", "Cuối kì 1", "Giữa kì 2", "Cuối kì 2", "Tổng quát"]) {
+    await expect(page.getByText(name, { exact: true }).first()).toBeVisible();
+  }
+  await page.goto("/tests/foundation/7");
+  await expect(page.getByText("Đề đang được biên soạn.").first()).toBeVisible();
+  await page.goto("/tests/ielts");
+  await expect(page.getByRole("link", { name: /Listening Test 1/ })).toBeVisible();
+  await page.goto("/foundation/6/tests");
+  await expect(page.getByRole("link", { name: /Đề kiểm tra giữa học kì 1/ })).toBeVisible();
+});
+
+test("a school test keeps answers and flags after a reload and asks before submitting", async ({ page }) => {
+  await page.goto("/tests/g6-midterm-1");
+  const q1 = page.getByRole("radio").first();
+  await q1.check();
+  const flag = page.getByRole("button", { name: "Đánh dấu câu 2 để xem lại" });
+  await flag.click();
+  await expect(page.getByText("Đã làm 1/40 · 1 đánh dấu")).toBeVisible();
+  await page.reload();
+  await expect(page.getByText("Đã khôi phục bài đang làm dở")).toBeVisible();
+  await expect(page.getByRole("radio").first()).toBeChecked();
+  await expect(flag).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("button", { name: "Nộp bài" }).click();
+  await expect(page.getByRole("button", { name: "Nộp luôn" })).toBeVisible();
+  await page.getByRole("button", { name: "Làm tiếp" }).click();
+  await expect(page.getByRole("button", { name: "Nộp luôn" })).toBeHidden();
+});
+
+test("personal test pages ask guests to sign in", async ({ page }) => {
+  await page.goto("/tests/history");
+  await expect(page).toHaveURL(/\/login\?next=%2Ftests%2Fhistory/);
+  await page.goto("/attempts?id=00000000-0000-0000-0000-000000000000");
+  await expect(page).toHaveURL(/\/login/);
+});

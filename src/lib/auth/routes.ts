@@ -3,7 +3,15 @@
  * vocabulary and tests; personal pages (progress, notebook, review queue)
  * need an account.
  */
-export const PROTECTED_PREFIXES = ["/dashboard", "/review", "/notebook", "/mistakes", "/onboarding"] as const;
+export const PROTECTED_PREFIXES = [
+  "/dashboard",
+  "/review",
+  "/notebook",
+  "/mistakes",
+  "/onboarding",
+  "/tests/history",
+  "/attempts",
+] as const;
 
 /** Pages that make no sense once signed in. */
 export const GUEST_ONLY_PATHS = ["/login", "/signup", "/forgot-password"] as const;

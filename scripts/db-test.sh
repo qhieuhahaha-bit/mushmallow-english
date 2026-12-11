@@ -47,6 +47,40 @@ begin
   if (select (public.grade_exercise('ib-present-simple-continuous-quiz', '{}') ->> 'band')) is not null
     then raise exception 'IELTS GRADING TEST FAILED: band on a grammar quiz'; end if;
   raise notice 'ok - IELTS practice grading returns evidence and band';
+  -- Test Center: whole tests graded as one attempt.
+  if (select count(*) from public.tests) < 7 or (select scoring from public.tests where slug = 'g6-midterm-1') <> 'scale_10'
+     or (select jsonb_array_length(blueprint -> 'parts') from public.tests where slug = 'ib-listening-test-1') <> 4
+    then raise exception 'SEED TEST FAILED: tests not seeded'; end if;
+  if not exists (
+    select 1 from (select public.grade_test('g6-midterm-1', '{"g6-gk1-01":"a","g6-gk1-05":"b","g6-gk1-06":"a"}') as r) x
+    where (r ->> 'score')::numeric = 2 and (r ->> 'max')::numeric = 40 and r ->> 'band' is null
+      and (r ->> 'saved')::boolean = false and jsonb_array_length(r -> 'results') = 40
+      and (r -> 'tags' -> 'grammar.present_simple' ->> 'correct')::int = 1
+  ) then raise exception 'TEST GRADING FAILED: school test'; end if;
+  if not exists (
+    select 1 from (select public.grade_test('ib-listening-test-1', '{}') as r) x
+    where (r ->> 'max')::numeric = 40 and r ->> 'skill' = 'listening' and (r -> 'bands' ->> 'listening') is not null
+  ) then raise exception 'TEST GRADING FAILED: IELTS band'; end if;
+  begin
+    perform public.grade_test('no-such-test', '{}');
+    raise exception 'TEST GRADING FAILED: unknown test accepted';
+  exception when no_data_found then null;
+  end;
+  -- A signed-in learner: one attempt with flags, answers and mistakes saved.
+  insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000c1', 'c1@example.test');
+  perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000c1","role":"authenticated"}', true);
+  if not (select (public.grade_test('g6-midterm-1', '{"g6-gk1-01":"a","g6-gk1-02":"b"}', 600, '{g6-gk1-02}') ->> 'saved')::boolean)
+    then raise exception 'TEST GRADING FAILED: attempt not saved'; end if;
+  if (select count(*) from public.attempts a join public.tests t on t.id = a.test_id
+      where t.slug = 'g6-midterm-1' and a.mode = 'exam' and a.time_spent_s = 600 and a.tag_breakdown ? 'pron.sound'
+        and a.scaled_score = 0.25) <> 1
+    or (select count(*) from public.attempt_answers where flagged) <> 1
+    or (select count(*) from public.attempt_answers aa join public.attempts a on a.id = aa.attempt_id
+        where a.user_id = '00000000-0000-0000-0000-0000000000c1') <> 40
+    or (select count(*) from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000c1') <> 1
+    then raise exception 'TEST GRADING FAILED: saved attempt is wrong'; end if;
+  perform set_config('request.jwt.claims', '', true);
+  raise notice 'ok - whole tests graded as one attempt with tags, flags and mistakes';
 end;
 $$;
 SQL
