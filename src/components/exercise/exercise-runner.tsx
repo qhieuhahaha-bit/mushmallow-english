@@ -192,8 +192,9 @@ export function ScoreSummary({ result, loginHref }: { result: Extract<GradeResul
               Band ước lượng: {result.band.toLocaleString("vi-VN", { minimumFractionDigits: 1 })}{" "}
             </span>
           )}
-          (quy đổi từ tỉ lệ đúng theo bảng điểm {result.skill === "listening" ? "Listening" : "Academic Reading"} công
-          bố phổ biến, chỉ để tham khảo{result.fullTest ? "" : "; bài ngắn nên sai số lớn"}).
+          {result.skill
+            ? `(quy đổi từ tỉ lệ đúng theo bảng điểm ${result.skill === "listening" ? "Listening" : "Academic Reading"} công bố phổ biến, chỉ để tham khảo${result.fullTest ? "" : "; bài ngắn nên sai số lớn"}).`
+            : "chung = trung bình band các kỹ năng, mỗi kỹ năng quy đổi theo bảng điểm công bố phổ biến. Đề rút gọn nên chỉ để tham khảo."}
         </p>
       )}
       {result.saved ? (

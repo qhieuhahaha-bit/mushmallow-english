@@ -18,6 +18,17 @@ describe("Test Center content", () => {
     }
   });
 
+  it("has an IELTS mini mock with Listening Parts 1–2 and Reading Passage 1", () => {
+    const mock = allTests().find((t) => t.testType === "ielts_mock");
+    expect(mock?.partFiles.map((e) => [e.focus, e.listening?.section ?? e.part])).toEqual([
+      ["listening", 1],
+      ["listening", 2],
+      ["reading", 1],
+    ]);
+    expect(mock?.questionCount).toBe(33);
+    expect(mock?.partFiles.every((e) => (e.study?.vocab.length ?? 0) >= 8)).toBe(true);
+  });
+
   it("uses each exercise in one test only, with unique question keys", () => {
     const parts = allTests().flatMap((t) => t.parts);
     expect(new Set(parts).size).toBe(parts.length);
@@ -29,7 +40,11 @@ describe("Test Center content", () => {
     const tags = new Set(
       allTests().flatMap((t) => t.partFiles.flatMap((e) => e.questions.flatMap((q) => q.skillTags))),
     );
-    for (const tag of tags) expect(tagLabel(tag), tag).not.toMatch(/^[a-z]+: /i);
+    for (const tag of tags) expect(tagLabel(tag), tag).not.toMatch(/^(grammar|vocab|reading|listening|pron|writing):/i);
+    // Listening and reading rows of the weakness map stay apart.
+    for (const kind of ["mcq", "completion", "paraphrase"]) {
+      expect(tagLabel(`listening.${kind}`)).not.toBe(tagLabel(`reading.${kind}`));
+    }
   });
 
   it("rejects IELTS test types on school levels and unit exercises as test parts", () => {

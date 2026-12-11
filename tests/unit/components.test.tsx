@@ -1,12 +1,15 @@
 import { render, screen } from "@testing-library/react";
 import { Library } from "lucide-react";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
 
 import { highlightPhrases } from "@/components/content/example-card";
 import { Formula } from "@/components/content/formula";
 import { MistakeBox } from "@/components/content/mistake-box";
 import { RichText } from "@/components/content/rich-text";
 import { StatTile } from "@/components/dashboard/stat-tile";
+import { TagBreakdown } from "@/components/exam/exam-parts";
 import { ComingSoon } from "@/components/states/coming-soon";
 
 describe("RichText", () => {
@@ -65,5 +68,23 @@ describe("ComingSoon", () => {
     render(<ComingSoon phase={5} features={["Đề giữa kì 1"]} />);
     expect(screen.getByText(/Phase 5: Test Center/)).toBeInTheDocument();
     expect(screen.getByText("Đề giữa kì 1")).toBeInTheDocument();
+  });
+});
+
+describe("TagBreakdown", () => {
+  it("merges tags with the same meaning and lists the weakest first", () => {
+    const { container } = render(
+      <TagBreakdown
+        tags={{
+          "grammar.possessive": { correct: 1, total: 2 },
+          "grammar.possessives": { correct: 0, total: 2 },
+          "vocab.signs": { correct: 0, total: 2 },
+        }}
+      />,
+    );
+    const rows = [...container.querySelectorAll("li")].map((li) => li.textContent);
+    expect(rows).toHaveLength(2);
+    expect(rows[0]).toMatch(/0\/2/);
+    expect(rows[1]).toMatch(/1\/4/);
   });
 });

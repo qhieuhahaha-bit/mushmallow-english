@@ -139,7 +139,14 @@ export function OfflineNotice({ waiting, restored }: { waiting: boolean; restore
 
 /** Weakness map: accuracy by skill tag, weakest first. */
 export function TagBreakdown({ tags }: { tags: Record<string, { correct: number; total: number }> }) {
-  const rows = Object.entries(tags)
+  // Tags that mean the same (e.g. grammar.possessive / grammar.possessives) share a label: one row each.
+  const byLabel = new Map<string, { correct: number; total: number }>();
+  for (const [tag, v] of Object.entries(tags)) {
+    const label = tagLabel(tag);
+    const row = byLabel.get(label) ?? { correct: 0, total: 0 };
+    byLabel.set(label, { correct: row.correct + v.correct, total: row.total + v.total });
+  }
+  const rows = [...byLabel]
     .map(([tag, v]) => ({ tag, ...v, pct: v.total ? Math.round((100 * v.correct) / v.total) : 0 }))
     .sort((a, b) => a.pct - b.pct || b.total - a.total);
   if (!rows.length) return null;
@@ -157,7 +164,7 @@ export function TagBreakdown({ tags }: { tags: Record<string, { correct: number;
         {rows.map((r) => (
           <li key={r.tag} className="space-y-1">
             <div className="flex justify-between gap-2 text-sm">
-              <span>{tagLabel(r.tag)}</span>
+              <span>{r.tag}</span>
               <span className="text-muted-foreground tabular-nums">
                 {r.correct}/{r.total}
               </span>
