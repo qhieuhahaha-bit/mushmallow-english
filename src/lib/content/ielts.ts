@@ -3,7 +3,7 @@ import "server-only";
 import type { IeltsLevel } from "@/lib/navigation";
 
 import { getBundle } from "./repository";
-import type { LessonFile } from "./schema";
+import { testSkill, type LessonFile } from "./schema";
 import type { Topic } from "./validate";
 
 /** How each IELTS skill page finds its content. */
@@ -81,7 +81,7 @@ export function ieltsPractice(level: LevelSlug, focus: Focus) {
 export function ieltsTests(level: LevelSlug, skill: Focus) {
   const { tests, exercises } = getBundle();
   return tests
-    .filter((t) => t.level === level && t.skill === skill)
+    .filter((t) => t.level === level && testSkill(t.testType) === skill)
     .sort((a, b) => a.position - b.position)
     .map((t) => ({ ...t, partFiles: t.parts.map((slug) => exercises.find((e) => e.slug === slug)!) }));
 }

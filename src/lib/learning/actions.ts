@@ -3,7 +3,6 @@
 import { z } from "zod";
 
 import { getCurrentUser } from "@/lib/auth/dal";
-import { getBundle } from "@/lib/content/repository";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 export interface GradedQuestion {
@@ -80,45 +79,66 @@ export async function gradeExercise(input: z.input<typeof gradeInput>): Promise<
 const key = z.string().regex(/^[a-z0-9-]+$/);
 const testInput = z.object({
   test: key,
-  responses: z.record(key, z.record(key, z.string().max(500))),
+  responses: z.record(key, z.string().max(500)),
   timeSpentS: z.number().int().min(0).max(86400).optional(),
+  flags: z.array(key).max(200).optional(),
 });
 
+export type TestGradeResult =
+  | (Extract<GradeResult, { ok: true }> & {
+      attempt: string | null;
+      /** Correct / total per skill tag, for the weakness map. */
+      tags: Record<string, { correct: number; total: number }>;
+      /** IELTS band per skill (a mock has two). */
+      bands: Record<string, number>;
+    })
+  | { ok: false; message: string; offline?: boolean };
+
 /**
- * Grades a full IELTS test part by part (each part is saved like a practice
- * set), then estimates one band from the total score.
+ * Grades a whole test in the database (grade_test): one attempt, a 10-point
+ * score or an IELTS band, and a breakdown by skill tag. Guests get the result
+ * without saving.
  */
-export async function gradeTest(input: z.input<typeof testInput>): Promise<GradeResult> {
+export async function gradeTest(input: z.input<typeof testInput>): Promise<TestGradeResult> {
   const parsed = testInput.safeParse(input);
   if (!parsed.success) return { ok: false, message: "Bài làm không hợp lệ." };
-  const { test: slug, responses, timeSpentS } = parsed.data;
-  const test = getBundle().tests.find((t) => t.slug === slug);
-  if (!test) return { ok: false, message: "Không tìm thấy đề thi này." };
 
-  const share = timeSpentS === undefined ? undefined : Math.round(timeSpentS / test.parts.length);
-  const parts: Extract<GradeResult, { ok: true }>[] = [];
-  for (const part of test.parts) {
-    const res = await gradeExercise({ exercise: part, responses: responses[part] ?? {}, timeSpentS: share });
-    if (!res.ok) return res;
-    parts.push(res);
-  }
-  const score = parts.reduce((n, p) => n + p.score, 0);
-  const max = parts.reduce((n, p) => n + p.max, 0);
-
-  let band: number | null = null;
   const supabase = await createSupabaseServerClient();
-  if (supabase) {
-    const { data } = await supabase.rpc("f_band_estimate", { p_skill: test.skill, p_score: score, p_max: max });
-    band = data == null ? null : Number(data);
+  if (!supabase) return { ok: false, message: "Chưa kết nối máy chủ chấm bài. Vui lòng thử lại sau." };
+
+  const { test, responses, timeSpentS, flags } = parsed.data;
+  const { data, error } = await supabase.rpc("grade_test", {
+    p_test: test,
+    p_responses: responses,
+    p_time_spent_s: timeSpentS ?? null,
+    p_flags: flags ?? [],
+  });
+  if (error || !data) {
+    if (error?.code === "P0002") return { ok: false, message: "Đề này chưa có trên máy chủ chấm bài." };
+    return { ok: false, message: "Không chấm được bài lúc này. Bài làm vẫn được giữ trên máy, bạn thử nộp lại nhé." };
   }
+  const r = data as {
+    attempt: string | null;
+    score: number;
+    max: number;
+    saved: boolean;
+    band: number | null;
+    bands: Record<string, number> | null;
+    skill: "reading" | "listening" | null;
+    tags: Record<string, { correct: number; total: number }> | null;
+    results: GradedQuestion[];
+  };
   return {
     ok: true,
-    score,
-    max,
-    saved: parts.every((p) => p.saved),
-    results: parts.flatMap((p) => p.results),
-    band,
-    skill: test.skill,
+    attempt: r.attempt,
+    score: Number(r.score),
+    max: Number(r.max),
+    saved: r.saved,
+    results: r.results,
+    band: r.band == null ? null : Number(r.band),
+    bands: Object.fromEntries(Object.entries(r.bands ?? {}).map(([k, v]) => [k, Number(v)])),
+    skill: r.skill ?? null,
+    tags: r.tags ?? {},
     fullTest: true,
   };
 }

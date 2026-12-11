@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import type { PublicQuestion } from "@/lib/content/repository";
 import { gradeExercise, type GradeResult, type GradedQuestion } from "@/lib/learning/actions";
 import { cn } from "@/lib/utils";
+import { FlagButton } from "@/components/exam/exam-parts";
 
 type Graded = Extract<GradeResult, { ok: true }>;
 
@@ -138,12 +139,17 @@ export function PaperBody({
   start = 1,
   onShowEvidence,
   evidenceLabel,
+  flags,
+  onFlag,
 }: {
   practice: Practice;
   questions?: PublicQuestion[];
   start?: number;
   onShowEvidence?: (e: Evidence) => void;
   evidenceLabel: string;
+  /** Exam mode: questions marked for review, and the toggle. */
+  flags?: string[];
+  onFlag?: (key: string) => void;
 }) {
   const { responses, set, graded } = practice;
   const locked = !!graded;
@@ -176,10 +182,17 @@ export function PaperBody({
               </div>
             )}
             <div id={`paper-${q.key}`} className="scroll-mt-24">
-              <PaperQuestion
-                question={q}
-                ctx={{ n, value: responses[q.key] ?? "", set: (v) => set(q.key, v), locked, graded: g }}
-              />
+              <div className="flex items-start gap-2">
+                <div className="min-w-0 flex-1">
+                  <PaperQuestion
+                    question={q}
+                    ctx={{ n, value: responses[q.key] ?? "", set: (v) => set(q.key, v), locked, graded: g }}
+                  />
+                </div>
+                {onFlag && !locked && (
+                  <FlagButton n={n} flagged={!!flags?.includes(q.key)} onToggle={() => onFlag(q.key)} />
+                )}
+              </div>
               {g && (
                 <PaperFeedback graded={g} question={q} onShowEvidence={onShowEvidence} evidenceLabel={evidenceLabel} />
               )}

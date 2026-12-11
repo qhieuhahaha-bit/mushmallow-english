@@ -1,0 +1,66 @@
+import { describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
+
+import { validateContent } from "@/lib/content/validate";
+import { allTests, FOUNDATION_TEST_TYPES, testsForLevel } from "@/lib/content/tests";
+import { tagLabel } from "@/lib/learning/tag-labels";
+
+const meta = { reviewStatus: "ai_draft", author: "test", sources: [] };
+
+describe("Test Center content", () => {
+  it("has every periodic test for grade 6, 40 questions each", () => {
+    const g6 = testsForLevel("g6");
+    expect(g6.map((t) => t.testType)).toEqual([...FOUNDATION_TEST_TYPES]);
+    for (const t of g6) {
+      expect(t.questionCount).toBe(40);
+      expect(t.units?.length).toBeGreaterThan(0);
+    }
+  });
+
+  it("uses each exercise in one test only, with unique question keys", () => {
+    const parts = allTests().flatMap((t) => t.parts);
+    expect(new Set(parts).size).toBe(parts.length);
+    const keys = allTests().flatMap((t) => t.partFiles.flatMap((e) => e.questions.map((q) => q.key)));
+    expect(new Set(keys).size).toBe(keys.length);
+  });
+
+  it("labels every skill tag used in tests in Vietnamese", () => {
+    const tags = new Set(
+      allTests().flatMap((t) => t.partFiles.flatMap((e) => e.questions.flatMap((q) => q.skillTags))),
+    );
+    for (const tag of tags) expect(tagLabel(tag), tag).not.toMatch(/^[a-z]+: /i);
+  });
+
+  it("rejects IELTS test types on school levels and unit exercises as test parts", () => {
+    const ex = (slug: string, unit?: number) => ({
+      kind: "exercise",
+      level: "g6",
+      ...(unit ? { unit } : {}),
+      slug,
+      title: "T",
+      focus: "grammar",
+      meta,
+      questions: [{ key: `${slug}-1`, type: "mcq", prompt: "x", options: ["a", "b"], answer: "a", explanationVi: "x" }],
+    });
+    const test = (testType: string, parts: string[]) => ({
+      kind: "test",
+      level: "g6",
+      slug: "t",
+      title: "T",
+      testType,
+      timeLimitMin: 45,
+      parts,
+      meta,
+    });
+    const units = { kind: "units", level: "g6", units: [{ number: 1, slug: "u1", titleEn: "U1", titleVi: "U1" }] };
+    const base = [
+      { path: "units.json", data: units },
+      { path: "a.json", data: ex("a") },
+      { path: "u.json", data: ex("u", 1) },
+    ];
+    expect(validateContent([...base, { path: "t.json", data: test("midterm_1", ["a"]) }]).problems).toEqual([]);
+    const bad = validateContent([...base, { path: "t.json", data: test("ielts_reading", ["a", "u"]) }]).problems;
+    expect(bad.map((p) => p.where)).toEqual(expect.arrayContaining(["testType", "parts[1]"]));
+  });
+});

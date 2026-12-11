@@ -6,6 +6,8 @@ import { ArrowRight, ChevronLeft, Clock3, ListChecks } from "lucide-react";
 import { ReviewStatusBadge } from "@/components/content/review-status-badge";
 import { PageHeader } from "@/components/page-header";
 import { ComingSoon } from "@/components/states/coming-soon";
+import { TestTypeGrid } from "@/components/exam/test-list";
+import { FOUNDATION_TEST_TYPES, testsForLevel } from "@/lib/content/tests";
 import { EmptyState } from "@/components/states/empty-state";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -261,17 +263,11 @@ export default async function SectionPage(props: PageProps<"/foundation/[grade]/
       {kind === "words" && <WordListUnits grade={grade} section={section.slug} />}
       {kind === "families" && <Families grade={grade} />}
       {kind === "exercises" && <ExerciseList grade={grade} />}
-      {kind === "later" && (
+      {section.slug === "tests" && <TestTypeGrid types={FOUNDATION_TEST_TYPES} tests={testsForLevel(`g${grade}`)} />}
+      {kind === "later" && section.slug !== "tests" && (
         <ComingSoon
           phase={LATER_PHASE[section.slug]}
-          features={
-            section.slug === "tests"
-              ? [
-                  "Đề giữa kì, cuối kì và đề tổng quát theo từng lớp",
-                  "Chấm điểm, giải thích từng câu, lưu vào sổ lỗi sai",
-                ]
-              : ["Trò chơi ôn từ vựng và ngữ pháp theo unit", "Tính điểm kinh nghiệm (XP) cho người đã đăng nhập"]
-          }
+          features={["Trò chơi ôn từ vựng và ngữ pháp theo unit", "Tính điểm kinh nghiệm (XP) cho người đã đăng nhập"]}
         />
       )}
     </div>

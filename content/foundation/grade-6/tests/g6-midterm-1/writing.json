@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-midterm-1-writing",
+  "title": "Viết",
+  "focus": "mixed",
+  "instructions": "Làm theo yêu cầu của từng nhóm câu. Viết đủ cả câu.",
+  "position": 4,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Sở GD&ĐT Hà Nội – cấu trúc đề tiếng Anh (trắc nghiệm nhiều lựa chọn), tham khảo dạng câu",
+        "url": "https://tienphong.vn/ha-noi-cong-bo-cau-truc-dinh-dang-de-minh-hoa-7-mon-thi-lop-10-nam-2025-post1668154.tpo"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-gk1-31",
+      "type": "sentence_order",
+      "prompt": "My sister / often / to school / rides / her bike",
+      "answer": [
+        "My sister often rides her bike to school.",
+        "My sister often rides her bike to school"
+      ],
+      "explanationVi": "Trạng từ tần suất often đứng trước động từ thường: often rides. Cụm to school đứng cuối.",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2,
+      "group": "Sắp xếp các cụm từ thành câu hoàn chỉnh"
+    },
+    {
+      "key": "g6-gk1-32",
+      "type": "sentence_order",
+      "prompt": "There / a lot of / are / books / in my classroom",
+      "answer": [
+        "There are a lot of books in my classroom."
+      ],
+      "explanationVi": "There are + danh từ số nhiều (a lot of books) + trạng ngữ nơi chốn.",
+      "skillTags": [
+        "writing.order"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-33",
+      "type": "word_form",
+      "prompt": "My classmates are very ___ and they always help me.",
+      "word": "FRIEND",
+      "answer": [
+        "friendly"
+      ],
+      "explanationVi": "Sau are very cần tính từ: friend → friendly (thân thiện).",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "group": "Viết dạng đúng của từ in hoa"
+    },
+    {
+      "key": "g6-gk1-34",
+      "type": "word_form",
+      "prompt": "Lan is a ___ girl. She can draw beautiful pictures.",
+      "word": "CREATE",
+      "answer": [
+        "creative"
+      ],
+      "explanationVi": "Trước danh từ girl cần tính từ: create → creative (sáng tạo).",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-35",
+      "type": "word_form",
+      "prompt": "There are two big ___ in my house.",
+      "word": "BEDROOM",
+      "answer": [
+        "bedrooms"
+      ],
+      "explanationVi": "Two + danh từ số nhiều → bedrooms.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-36",
+      "type": "word_form",
+      "prompt": "Our school has a ___ garden with many flowers.",
+      "word": "BEAUTY",
+      "answer": [
+        "beautiful"
+      ],
+      "explanationVi": "Trước danh từ garden cần tính từ: beauty → beautiful.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-37",
+      "type": "sentence_transformation",
+      "prompt": "The lamp is on the left of the computer.",
+      "lead": "The computer",
+      "answer": [
+        "The computer is on the right of the lamp.",
+        "The computer is to the right of the lamp."
+      ],
+      "explanationVi": "Đổi vị trí hai vật thì đổi left ↔ right: đèn ở bên trái máy tính = máy tính ở bên phải đèn.",
+      "skillTags": [
+        "grammar.preposition"
+      ],
+      "difficulty": 3,
+      "group": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng từ cho sẵn"
+    },
+    {
+      "key": "g6-gk1-38",
+      "type": "sentence_transformation",
+      "prompt": "My house has four rooms.",
+      "lead": "There",
+      "answer": [
+        "There are four rooms in my house."
+      ],
+      "explanationVi": "Have/has ↔ there is/are: My house has four rooms = There are four rooms in my house.",
+      "skillTags": [
+        "grammar.there_is"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-gk1-39",
+      "type": "sentence_transformation",
+      "prompt": "What is your favourite subject?",
+      "lead": "Which subject",
+      "answer": [
+        "Which subject do you like best?",
+        "Which subject do you like the most?"
+      ],
+      "explanationVi": "Favourite = like best/most: What is your favourite subject? = Which subject do you like best?",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-gk1-40",
+      "type": "sentence_transformation",
+      "prompt": "Mai has long black hair.",
+      "lead": "Mai's hair",
+      "answer": [
+        "Mai's hair is long and black."
+      ],
+      "explanationVi": "Have + tính từ + danh từ ↔ danh từ sở hữu + be + tính từ: Mai's hair is long and black.",
+      "skillTags": [
+        "grammar.possessive"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

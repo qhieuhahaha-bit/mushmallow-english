@@ -215,5 +215,13 @@ on conflict (question_id) do update set accepted = excluded.accepted, explanatio
     });
     sql.push(...metaSql("exercise", exId, ex.meta, ex.level));
   }
+  for (const t of bundle.tests) {
+    const program = programOfLevel(t.level);
+    sql.push(`insert into public.tests (slug, program_id, level_id, test_type, title, duration_min, blueprint, scoring)
+values (${lit(t.slug)}, (select id from public.programs where code = ${lit(program)}), ${level(t.level)}, ${lit(t.testType)},
+  ${lit(t.title)}, ${t.timeLimitMin}, ${json({ parts: t.parts, units: t.units ?? [] })}, ${lit(program === "ielts" ? "band" : "scale_10")})
+on conflict (slug) do update set program_id = excluded.program_id, level_id = excluded.level_id, test_type = excluded.test_type,
+  title = excluded.title, duration_min = excluded.duration_min, blueprint = excluded.blueprint, scoring = excluded.scoring;`);
+  }
   return sql;
 }
