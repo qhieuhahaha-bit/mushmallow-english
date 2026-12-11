@@ -199,3 +199,47 @@
     letter-spacing: 0.01em;
   }
 }
+
+/* Learner highlights anywhere in the page content (CSS Custom Highlight API).
+   Marker colours: brighter than the pastel tokens so they show on white cards;
+   in dark mode they turn translucent so light text stays readable. */
+:root {
+  --hl-yellow: #ffe46b;
+  --hl-green: #b5ec9e;
+  --hl-blue: #a9d6ff;
+  --hl-pink: #ffbfd3;
+  --hl-orange: #ffcc94;
+  --hl-purple: #d8c4ff;
+}
+.dark {
+  --hl-yellow: rgb(255 214 10 / 0.38);
+  --hl-green: rgb(110 220 90 / 0.34);
+  --hl-blue: rgb(90 170 255 / 0.4);
+  --hl-pink: rgb(255 110 160 / 0.38);
+  --hl-orange: rgb(255 150 50 / 0.38);
+  --hl-purple: rgb(170 130 255 / 0.42);
+}
+::highlight(mm-yellow) {
+  background-color: var(--hl-yellow);
+  color: inherit;
+}
+::highlight(mm-green) {
+  background-color: var(--hl-green);
+  color: inherit;
+}
+::highlight(mm-blue) {
+  background-color: var(--hl-blue);
+  color: inherit;
+}
+::highlight(mm-pink) {
+  background-color: var(--hl-pink);
+  color: inherit;
+}
+::highlight(mm-orange) {
+  background-color: var(--hl-orange);
+  color: inherit;
+}
+::highlight(mm-purple) {
+  background-color: var(--hl-purple);
+  color: inherit;
+}

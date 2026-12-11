@@ -19,6 +19,23 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts", heading: /Luyện thi IELTS theo 4 cấp độ/ },
   { path: "/ielts/beginner", heading: /IELTS Beginner/ },
   { path: "/ielts/advanced", heading: /IELTS Advanced/ },
+  { path: "/ielts/beginner/reading", heading: /^Reading$/ },
+  { path: "/ielts/beginner/reading/ib-reading-green-roofs", heading: /^Gardens on the Roof$/ },
+  { path: "/ielts/beginner/listening/ib-listening-sports-centre", heading: /^Joining a Sports Centre$/ },
+  { path: "/ielts/beginner/vocabulary", heading: /^Từ vựng$/ },
+  { path: "/ielts/beginner/vocabulary/ielts-environment", heading: /^Environment$/ },
+  { path: "/ielts/beginner/grammar/ib-present-simple-continuous", heading: /Present Simple and Present Continuous/ },
+  { path: "/ielts/beginner/writing/ib-writing-task-2-overview", heading: /Writing Task 2/ },
+  { path: "/ielts/beginner/ipa/ib-ipa-th", heading: /th Sounds/ },
+  { path: "/ielts/beginner/reading/ib-reading-working-from-home", heading: /^Working from Home$/ },
+  { path: "/ielts/beginner/listening/ib-listening-town-tour", heading: /Walking Tour of Oldbridge/ },
+  { path: "/ielts/beginner/speaking/ib-speaking-part-2-overview", heading: /Speaking Part 2/ },
+  { path: "/ielts/beginner/vocabulary/ielts-technology", heading: /^Technology$/ },
+  { path: "/ielts/advanced/listening", heading: /^Listening$/ },
+  { path: "/ielts/beginner/listening/ib-listening-test-1", heading: /^Listening Test 1$/ },
+  { path: "/ielts/beginner/listening/ib-listening-food-waste-project", heading: /^A Project on Food Waste$/ },
+  { path: "/ielts/beginner/listening/ib-listening-history-of-tea", heading: /^The History of Tea$/ },
+  { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },
   { path: "/settings", heading: /Cài đặt/ },
@@ -57,6 +74,11 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
     // a real lesson under the wrong section
     "/foundation/6/ipa/g6-present-simple",
     "/foundation/6/vocabulary/g6-u13-unknown",
+    "/ielts/beginner/cooking",
+    "/ielts/beginner/reading/nope",
+    // a listening set under the reading section
+    "/ielts/beginner/reading/ib-listening-sports-centre",
+    "/ielts/advanced/ipa",
   ]) {
     await page.goto(path);
     await expect(page.getByText("Không tìm thấy trang")).toBeVisible();
@@ -287,4 +309,61 @@ test.describe("accounts", () => {
     await expect(page).toHaveURL(/\/login\?error=link_invalid$/);
     await expect(page.getByText(/Liên kết đã hết hạn/)).toBeVisible();
   });
+});
+
+test("IELTS reading is answered directly on the question paper", async ({ page }) => {
+  await page.goto("/ielts/beginner/reading/ib-reading-green-roofs");
+  const paper = page.getByRole("region", { name: /Đề bài · Questions 1–13/ });
+  await expect(paper.getByText(/List of Headings/i)).toBeVisible();
+  await expect(page.getByRole("radiogroup", { name: "Câu 5", exact: true })).toBeVisible();
+  await page.getByLabel("Câu 9", { exact: true }).fill("water");
+  await expect(page.getByText("Đã làm 1/13 câu")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Nộp bài" })).toBeEnabled();
+});
+
+test("IELTS skill pages separate full tests from single-part practice", async ({ page }) => {
+  await page.goto("/ielts/beginner/listening");
+  await expect(page.getByRole("heading", { name: "Full test" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Listening Test 1/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Luyện từng part" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Part 4", exact: true })).toBeVisible();
+});
+
+test("a full Reading test numbers questions 1–40 across its passages", async ({ page }) => {
+  await page.goto("/ielts/beginner/reading/ib-reading-test-1");
+  await expect(page.getByRole("heading", { name: "Passage 1 · Questions 1–13" })).toBeVisible();
+  await page.getByLabel("Câu 8", { exact: true }).fill("machine");
+  await page.getByRole("tab", { name: /Passage 3/ }).click();
+  await expect(page.getByRole("heading", { name: "Passage 3 · Questions 27–40" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Why Teenagers Need More Sleep" })).toBeVisible();
+  await expect(page.getByText("Đã làm 1/40 câu")).toBeVisible();
+  await page.getByRole("tab", { name: /Passage 1/ }).click();
+  await expect(page.getByLabel("Câu 8", { exact: true })).toHaveValue("machine");
+});
+
+test("study notes stay folded until the learner opens them", async ({ page }) => {
+  await page.goto("/ielts/beginner/listening/ib-listening-hotel-booking");
+  const toggle = page.getByRole("button", { name: /Từ vựng & cấu trúc cần lưu ý/ });
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await toggle.click();
+  await expect(page.getByRole("heading", { name: "Cấu trúc câu & ngữ pháp" })).toBeVisible();
+  await expect(page.getByText("tiền đặt cọc")).toBeVisible();
+});
+
+test("learners can highlight theory text in a chosen colour", async ({ page }) => {
+  await page.goto("/foundation/6/grammar/g6-present-simple");
+  await page.getByRole("button", { name: /tô sáng/i }).click();
+  await page.getByRole("radio", { name: "Xanh lá" }).click();
+  await page.evaluate(() => {
+    const p = document.querySelector("main h2 ~ p")!;
+    const range = document.createRange();
+    range.selectNodeContents(p);
+    getSelection()!.removeAllRanges();
+    getSelection()!.addRange(range);
+    document.dispatchEvent(new MouseEvent("mouseup", { bubbles: true }));
+  });
+  const clear = page.getByRole("button", { name: /Xoá hết/ });
+  await expect(clear).toHaveText(/\(1\)/);
+  await clear.click();
+  await expect(clear).toBeDisabled();
 });

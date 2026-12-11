@@ -53,6 +53,16 @@ describe("content validation", () => {
     expect(r.problems.map((p) => p.path)).toEqual(["b.json", "d.json"]);
   });
 
+  it("lets a word appear once in each program", () => {
+    const foundation = { ...vocab([word("word")]), level: "g6", topic: undefined, unit: 1 };
+    const r = validateContent([
+      { path: "g6.json", data: foundation },
+      { path: "ielts.json", data: vocab([word("word")]) },
+      { path: "ielts-again.json", data: vocab([word("word")]) },
+    ]);
+    expect(r.problems.filter((p) => p.message.includes("đã có")).map((p) => p.path)).toEqual(["ielts-again.json"]);
+  });
+
   it("catches highlights that are not in the sentence", () => {
     const r = validateContent([
       {

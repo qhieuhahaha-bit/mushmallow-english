@@ -1,0 +1,492 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-hometown",
+    "titleEn": "Hometown and Places",
+    "titleVi": "Quê hương và nơi chốn",
+    "position": 10
+  },
+  "slug": "ib-listening-town-tour",
+  "title": "A Walking Tour of Oldbridge",
+  "focus": "listening",
+  "position": 3,
+  "instructions": "Section 2: một người nói (hướng dẫn viên) giới thiệu tour đi bộ. Đọc câu hỏi trước, rồi nghe và trả lời 10 câu.",
+  "timeLimitMin": 10,
+  "listening": {
+    "section": 2,
+    "contextVi": "Hướng dẫn viên Emma giới thiệu lộ trình tour đi bộ ở thị trấn Oldbridge. Section 2 chỉ có một người nói.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Emma (guide)",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Good morning, everyone, and welcome to Oldbridge. My name is Emma, and I'll be your guide for today's walking tour. The tour lasts about two hours, and we'll finish here at the tourist office at around twelve o'clock."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "Before we start, a few practical things. Please stay with the group, especially when we cross the main road. And if you need a toilet, there are public toilets next to the car park, just behind this building."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "Our first stop will be the old stone bridge, which gave the town its name. It was built more than six hundred years ago, in 1390, and it's still used by people walking and cycling. Cars, however, haven't been allowed on it since 1985."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "From the bridge, we'll walk up the hill to the castle. Only the walls remain today, but from the top you get the best view of the river valley. It's a great place for photos, so have your cameras ready."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "After the castle, we'll visit the market square. The market is open every Wednesday and Saturday, so you're lucky, because today is Saturday. Local farmers sell cheese, fruit and bread, and I really recommend trying the apple cake."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "Our last stop is the town museum. It used to be a school, and it's now full of objects from the town's history. Entry is usually five pounds, but with your tour ticket it's free. The museum shop sells postcards and books about the area."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "In the afternoon, you're free to explore on your own. If you'd like to go on a boat trip on the river, boats leave from the bridge every hour, and tickets cost eight pounds. You can buy them at the tourist office."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "Right, does anyone have any questions? No? Then let's go. Follow me, please."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "last",
+        "pos": "v",
+        "ipa": "/lɑːst/",
+        "meaningVi": "kéo dài (thời gian)",
+        "noteVi": "Động từ last khác tính từ last (cuối cùng).",
+        "example": {
+          "ref": "s1",
+          "quote": "The tour lasts about two hours"
+        }
+      },
+      {
+        "term": "practical",
+        "pos": "adj",
+        "ipa": "/ˈpræktɪkl/",
+        "meaningVi": "thực tế, thiết thực",
+        "example": {
+          "ref": "s2",
+          "quote": "a few practical things"
+        }
+      },
+      {
+        "term": "remain",
+        "pos": "v",
+        "ipa": "/rɪˈmeɪn/",
+        "meaningVi": "còn lại",
+        "example": {
+          "ref": "s4",
+          "quote": "Only the walls remain today"
+        }
+      },
+      {
+        "term": "view",
+        "pos": "n",
+        "ipa": "/vjuː/",
+        "meaningVi": "quang cảnh",
+        "example": {
+          "ref": "s4",
+          "quote": "you get the best view of the river valley"
+        }
+      },
+      {
+        "term": "local",
+        "pos": "adj",
+        "ipa": "/ˈləʊkl/",
+        "meaningVi": "địa phương",
+        "example": {
+          "ref": "s5",
+          "quote": "Local farmers sell cheese, fruit and bread"
+        }
+      },
+      {
+        "term": "explore",
+        "pos": "v",
+        "ipa": "/ɪkˈsplɔː/",
+        "meaningVi": "khám phá",
+        "noteVi": "on your own = một mình, tự mình.",
+        "example": {
+          "ref": "s7",
+          "quote": "you're free to explore on your own"
+        }
+      },
+      {
+        "term": "on your own",
+        "pos": "phrase",
+        "ipa": "/ɒn jɔːr əʊn/",
+        "meaningVi": "một mình, tự mình",
+        "noteVi": "Dễ nhầm với \"your own\" (của riêng bạn).",
+        "example": {
+          "ref": "s7",
+          "quote": "you're free to explore on your own"
+        }
+      },
+      {
+        "term": "valley",
+        "pos": "n",
+        "ipa": "/ˈvæli/",
+        "meaningVi": "thung lũng",
+        "example": {
+          "ref": "s4",
+          "quote": "the best view of the river valley"
+        }
+      },
+      {
+        "term": "objects",
+        "pos": "n",
+        "ipa": "/ˈɒbdʒɪkts/",
+        "meaningVi": "đồ vật, hiện vật",
+        "noteVi": "Danh từ object /ˈɒb-/ khác động từ object /əbˈdʒekt/ (phản đối).",
+        "example": {
+          "ref": "s6",
+          "quote": "full of objects from the town's history"
+        }
+      },
+      {
+        "term": "walking tour",
+        "pos": "n",
+        "ipa": "/ˈwɔːkɪŋ tʊə/",
+        "meaningVi": "chuyến tham quan đi bộ",
+        "noteVi": "Từ chủ đề du lịch, tham quan.",
+        "example": {
+          "ref": "s1",
+          "quote": "today's walking tour"
+        }
+      },
+      {
+        "term": "tourist office",
+        "pos": "n",
+        "ipa": "/ˈtʊərɪst ˈɒfɪs/",
+        "meaningVi": "văn phòng thông tin du lịch",
+        "noteVi": "Từ chủ đề du lịch, tham quan.",
+        "example": {
+          "ref": "s1",
+          "quote": "we'll finish here at the tourist office"
+        }
+      },
+      {
+        "term": "castle",
+        "pos": "n",
+        "ipa": "/ˈkɑːsl/",
+        "meaningVi": "lâu đài",
+        "noteVi": "Từ chủ đề du lịch, tham quan. Chữ t câm: /ˈkɑːsl/.",
+        "example": {
+          "ref": "s4",
+          "quote": "we'll walk up the hill to the castle"
+        }
+      },
+      {
+        "term": "market square",
+        "pos": "n",
+        "ipa": "/ˈmɑːkɪt skweə/",
+        "meaningVi": "quảng trường chợ",
+        "noteVi": "Từ chủ đề du lịch, tham quan.",
+        "example": {
+          "ref": "s5",
+          "quote": "we'll visit the market square"
+        }
+      },
+      {
+        "term": "boat trip",
+        "pos": "n",
+        "ipa": "/bəʊt trɪp/",
+        "meaningVi": "chuyến đi thuyền",
+        "noteVi": "Từ chủ đề du lịch, tham quan. go on a trip / a tour.",
+        "example": {
+          "ref": "s7",
+          "quote": "go on a boat trip on the river"
+        }
+      },
+      {
+        "term": "public toilets",
+        "pos": "n",
+        "ipa": "/ˈpʌblɪk ˈtɔɪləts/",
+        "meaningVi": "nhà vệ sinh công cộng",
+        "noteVi": "Từ chủ đề du lịch, tham quan.",
+        "example": {
+          "ref": "s2",
+          "quote": "there are public toilets next to the car park"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "haven't been allowed + since",
+        "explanationVi": "Hiện tại hoàn thành bị động: không được phép… kể từ (mốc thời gian).",
+        "example": {
+          "ref": "s3",
+          "quote": "Cars, however, haven't been allowed on it since 1985."
+        },
+        "moreEn": "Smoking hasn't been allowed here since 2010.",
+        "mistakeVi": "since + mốc thời gian (1985), for + khoảng thời gian (40 years)."
+      },
+      {
+        "pattern": "used to + V",
+        "explanationVi": "Đã từng (trong quá khứ, nay không còn).",
+        "example": {
+          "ref": "s6",
+          "quote": "It used to be a school"
+        },
+        "moreEn": "This café used to be a bank.",
+        "mistakeVi": "Sai: \"used to was\". Sau used to là động từ nguyên mẫu."
+      },
+      {
+        "pattern": "I really recommend + V-ing",
+        "explanationVi": "Khuyên nên làm gì. Sau recommend dùng V-ing (hoặc that + S + V).",
+        "example": {
+          "ref": "s5",
+          "quote": "I really recommend trying the apple cake"
+        },
+        "moreEn": "I recommend visiting the castle early.",
+        "mistakeVi": "Sai: \"recommend to try\"."
+      },
+      {
+        "pattern": "have + N + adj (have your cameras ready)",
+        "explanationVi": "Chuẩn bị sẵn cái gì ở trạng thái nào.",
+        "example": {
+          "ref": "s4",
+          "quote": "have your cameras ready"
+        },
+        "moreEn": "Have your tickets ready, please."
+      },
+      {
+        "pattern": ", which + V (mệnh đề quan hệ bổ sung)",
+        "explanationVi": "which sau dấu phẩy thêm thông tin cho cả danh từ đứng trước.",
+        "example": {
+          "ref": "s3",
+          "quote": "the old stone bridge, which gave the town its name"
+        },
+        "moreEn": "We visited Hoi An, which is famous for its lanterns.",
+        "mistakeVi": "Mệnh đề sau dấu phẩy không dùng that."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-l03-01",
+      "type": "mcq",
+      "prompt": "Where will the tour finish?",
+      "answer": "at the tourist office",
+      "explanationVi": "\"we'll finish here at the tourist office\".",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "options": [
+        "at the castle",
+        "at the tourist office",
+        "at the museum"
+      ],
+      "group": "Questions 1–4: Choose the correct letter, A, B or C.",
+      "evidence": {
+        "ref": "s1",
+        "quote": "we'll finish here at the tourist office"
+      }
+    },
+    {
+      "key": "ib-l03-02",
+      "type": "mcq",
+      "prompt": "Where are the public toilets?",
+      "answer": "next to the car park",
+      "explanationVi": "\"public toilets next to the car park, just behind this building\".",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "inside the tourist office",
+        "next to the car park",
+        "near the bridge"
+      ],
+      "evidence": {
+        "ref": "s2",
+        "quote": "there are public toilets next to the car park"
+      }
+    },
+    {
+      "key": "ib-l03-03",
+      "type": "mcq",
+      "prompt": "Who can use the bridge today?",
+      "answer": "people walking and cycling",
+      "explanationVi": "Cầu vẫn được người đi bộ và đi xe đạp dùng; ô tô bị cấm từ 1985.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "cars and buses",
+        "people walking and cycling",
+        "nobody"
+      ],
+      "evidence": {
+        "ref": "s3",
+        "quote": "it's still used by people walking and cycling"
+      }
+    },
+    {
+      "key": "ib-l03-04",
+      "type": "mcq",
+      "prompt": "Why does the guide suggest bringing cameras to the castle?",
+      "answer": "for the view of the valley",
+      "explanationVi": "Từ trên tường thành có \"the best view of the river valley\".",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "for the old walls",
+        "for the view of the valley",
+        "for the castle gardens"
+      ],
+      "evidence": {
+        "ref": "s4",
+        "quote": "you get the best view of the river valley"
+      }
+    },
+    {
+      "key": "ib-l03-05",
+      "type": "sentence_completion",
+      "prompt": "The bridge was built in ___.",
+      "answer": [
+        "1390"
+      ],
+      "explanationVi": "Bẫy: 1985 là năm cấm ô tô.",
+      "skillTags": [
+        "listening.notes",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "group": "Questions 5–10: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s3",
+        "quote": "in 1390"
+      }
+    },
+    {
+      "key": "ib-l03-06",
+      "type": "sentence_completion",
+      "prompt": "The market is open on Wednesday and ___.",
+      "answer": [
+        "Saturday",
+        "Saturdays"
+      ],
+      "explanationVi": "\"every Wednesday and Saturday\".",
+      "skillTags": [
+        "listening.notes"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s5",
+        "quote": "The market is open every Wednesday and Saturday"
+      }
+    },
+    {
+      "key": "ib-l03-07",
+      "type": "sentence_completion",
+      "prompt": "The guide recommends the apple ___.",
+      "answer": [
+        "cake"
+      ],
+      "explanationVi": "\"I really recommend trying the apple cake\".",
+      "skillTags": [
+        "listening.notes"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s5",
+        "quote": "I really recommend trying the apple cake"
+      }
+    },
+    {
+      "key": "ib-l03-08",
+      "type": "sentence_completion",
+      "prompt": "The museum building was once a ___.",
+      "answer": [
+        "school"
+      ],
+      "explanationVi": "\"It used to be a school\".",
+      "skillTags": [
+        "listening.notes"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s6",
+        "quote": "It used to be a school"
+      }
+    },
+    {
+      "key": "ib-l03-09",
+      "type": "sentence_completion",
+      "prompt": "With a tour ticket, entry to the museum is ___.",
+      "answer": [
+        "free"
+      ],
+      "explanationVi": "Bình thường 5 bảng nhưng có vé tour thì miễn phí. Bẫy: nghe thấy số 5 nhưng đó là giá vé thường.",
+      "skillTags": [
+        "listening.notes",
+        "listening.numbers"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s6",
+        "quote": "with your tour ticket it's free"
+      }
+    },
+    {
+      "key": "ib-l03-10",
+      "type": "sentence_completion",
+      "prompt": "A boat trip ticket costs £___.",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "explanationVi": "\"tickets cost eight pounds\".",
+      "skillTags": [
+        "listening.notes",
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s7",
+        "quote": "tickets cost eight pounds"
+      }
+    }
+  ]
+}

@@ -21,7 +21,8 @@ describe("content repository", () => {
       for (const q of e.questions) {
         const pub = JSON.stringify(toPublicQuestion(q));
         expect(pub).not.toContain("explanation");
-        expect(pub).not.toMatch(/"answer"/);
+        // Check field names, not text: an option may itself be the word "answer".
+        expect(Object.keys(toPublicQuestion(q))).not.toContain("answer");
       }
     }
   });

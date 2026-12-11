@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChevronLeft } from "lucide-react";
+import { ArrowRight, ChevronLeft } from "lucide-react";
 
 import { PageHeader } from "@/components/page-header";
-import { ComingSoon } from "@/components/states/coming-soon";
 import { TONE_CLASSES } from "@/components/tone";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ieltsSkillCount } from "@/lib/content/ielts";
 import { findIeltsLevel, IELTS_LEVELS, skillsForLevel } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 
@@ -40,31 +40,43 @@ export default async function IeltsLevelPage(props: PageProps<"/ielts/[level]">)
         {skillsForLevel(level).map((s) => {
           const tone = TONE_CLASSES[s.tone];
           const Icon = s.icon;
+          const count = ieltsSkillCount(level.slug, s.slug);
           return (
-            <li key={s.slug} className="flex items-start gap-3 rounded-xl border bg-card p-4">
-              <span className={cn("flex size-10 shrink-0 items-center justify-center rounded-lg", tone.soft, tone.ink)}>
-                <Icon className="size-5" aria-hidden />
-              </span>
-              <div className="min-w-0 space-y-0.5">
-                <p className="font-semibold">{s.title}</p>
-                <p className="pt-1 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
-              </div>
+            <li key={s.slug}>
+              <Link
+                href={`/ielts/${level.slug}/${s.slug}`}
+                className={cn(
+                  "group flex h-full items-start gap-3 rounded-xl border bg-card p-4 transition-shadow hover:shadow-md",
+                  "outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
+                )}
+              >
+                <span
+                  className={cn("flex size-10 shrink-0 items-center justify-center rounded-lg", tone.soft, tone.ink)}
+                >
+                  <Icon className="size-5" aria-hidden />
+                </span>
+                <div className="min-w-0 flex-1 space-y-0.5">
+                  <p className="font-semibold">{s.title}</p>
+                  <p className="pt-1 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
+                  <p className="pt-1">
+                    {count > 0 ? (
+                      <Badge variant="sage">
+                        {count} {s.slug === "vocabulary" ? "chủ đề" : "bài"}
+                      </Badge>
+                    ) : (
+                      <Badge variant="muted">Đang biên soạn</Badge>
+                    )}
+                  </p>
+                </div>
+                <ArrowRight
+                  className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5"
+                  aria-hidden
+                />
+              </Link>
             </li>
           );
         })}
       </ul>
-      <ComingSoon
-        phase={4}
-        features={[
-          level.slug === "beginner"
-            ? "Nội dung đầy đủ cấp Beginner (được ưu tiên trước)"
-            : `Nội dung cấp ${level.title} bổ sung theo từng đợt`,
-          "Từ vựng theo chủ đề, flashcard và ôn tập ngắt quãng",
-          "Bài Listening có audio, transcript và giải thích từng câu",
-          "Bài Reading có đồng hồ, chấm điểm, band ước lượng và tô sáng bằng chứng",
-          "Hướng dẫn Writing và Speaking (AI chữa bài ở Phase 7)",
-        ]}
-      />
     </div>
   );
 }

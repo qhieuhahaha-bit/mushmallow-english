@@ -1,0 +1,153 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-comparatives-superlatives-quiz",
+  "title": "Kiểm tra: so sánh hơn và so sánh nhất",
+  "focus": "grammar",
+  "lessonSlug": "ib-comparatives-superlatives",
+  "position": 4,
+  "instructions": "Chọn đáp án đúng hoặc điền dạng đúng của từ trong ngoặc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-g04-01",
+      "type": "mcq",
+      "prompt": "Travelling by train is ___ than travelling by bus.",
+      "answer": "more comfortable",
+      "explanationVi": "comfortable dài → more comfortable.",
+      "skillTags": [
+        "grammar.comparative"
+      ],
+      "difficulty": 1,
+      "options": [
+        "comfortabler",
+        "more comfortable",
+        "most comfortable",
+        "the more comfortable"
+      ],
+      "group": "Choose the correct option to complete each sentence."
+    },
+    {
+      "key": "ib-g04-02",
+      "type": "mcq",
+      "prompt": "This is ___ restaurant in our neighbourhood.",
+      "answer": "the best",
+      "explanationVi": "good → the best (so sánh nhất).",
+      "skillTags": [
+        "grammar.superlative"
+      ],
+      "difficulty": 1,
+      "options": [
+        "the better",
+        "the best",
+        "the goodest",
+        "best"
+      ]
+    },
+    {
+      "key": "ib-g04-03",
+      "type": "mcq",
+      "prompt": "Prices in 2023 were ___ higher than in 2022, only about 1%.",
+      "answer": "slightly",
+      "explanationVi": "Chênh lệch nhỏ (1%) → slightly.",
+      "skillTags": [
+        "grammar.comparative_degree"
+      ],
+      "difficulty": 2,
+      "options": [
+        "much",
+        "far",
+        "slightly",
+        "twice"
+      ]
+    },
+    {
+      "key": "ib-g04-04",
+      "type": "mcq",
+      "prompt": "A flat in the city centre costs three times ___ a flat in the suburbs.",
+      "answer": "as much as",
+      "explanationVi": "Gấp số lần: three times as much as.",
+      "skillTags": [
+        "grammar.as_as"
+      ],
+      "difficulty": 2,
+      "options": [
+        "more than",
+        "as much as",
+        "as much than",
+        "much as"
+      ]
+    },
+    {
+      "key": "ib-g04-05",
+      "type": "mcq",
+      "prompt": "My hometown is not as ___ as Hanoi.",
+      "answer": "busy",
+      "explanationVi": "not as + tính từ nguyên mẫu + as.",
+      "skillTags": [
+        "grammar.as_as"
+      ],
+      "difficulty": 1,
+      "options": [
+        "busy",
+        "busier",
+        "busiest",
+        "more busy"
+      ]
+    },
+    {
+      "key": "ib-g04-06",
+      "type": "gap_fill",
+      "prompt": "Summer in the south is ___ (hot) than in the north.",
+      "answer": [
+        "hotter"
+      ],
+      "explanationVi": "hot → hotter (gấp đôi t).",
+      "skillTags": [
+        "grammar.comparative"
+      ],
+      "difficulty": 1,
+      "group": "Complete each sentence with the correct form of the word in brackets."
+    },
+    {
+      "key": "ib-g04-07",
+      "type": "gap_fill",
+      "prompt": "It was the ___ (bad) day of my holiday.",
+      "answer": [
+        "worst"
+      ],
+      "explanationVi": "bad → the worst.",
+      "skillTags": [
+        "grammar.superlative"
+      ],
+      "difficulty": 1
+    },
+    {
+      "key": "ib-g04-08",
+      "type": "gap_fill",
+      "prompt": "Online courses are becoming ___ (popular) than before. (Write two words.)",
+      "answer": [
+        "more popular"
+      ],
+      "explanationVi": "popular 3 âm tiết → more popular.",
+      "skillTags": [
+        "grammar.comparative"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

@@ -3,7 +3,7 @@
  * upserts. Rows are matched by natural keys (slug, headword, question key),
  * so the script can be re-run and works the same on any database.
  */
-import { programOfLevel, type ContentMeta, type Question } from "../../src/lib/content/schema";
+import { OPTION_IDS, programOfLevel, type ContentMeta, type Question } from "../../src/lib/content/schema";
 import type { ContentBundle, Topic } from "../../src/lib/content/validate";
 
 const lit = (v: string | number | null | undefined): string =>
@@ -12,10 +12,8 @@ const json = (v: unknown) => `${lit(JSON.stringify(v))}::jsonb`;
 const textArray = (a: string[]) => (a.length ? `array[${a.map(lit).join(", ")}]::text[]` : "'{}'::text[]");
 const level = (code: string) => `(select id from public.levels where code = ${lit(code)})`;
 const topicId = (slug: string) => `(select id from public.topics where slug = ${lit(slug)})`;
-const itemId = (type: string, headword: string, pos: string) =>
-  `(select id from public.lexical_items where type = ${lit(type)} and headword = ${lit(headword)} and pos = ${lit(pos)})`;
-
-const OPTION_IDS = ["a", "b", "c", "d", "e"];
+const itemId = (program: string, type: string, headword: string, pos: string) =>
+  `(select id from public.lexical_items where program = ${lit(program)} and type = ${lit(type)} and headword = ${lit(headword)} and pos = ${lit(pos)})`;
 
 function topicSql(topic: Topic, levelCode: string): string[] {
   return [
@@ -59,9 +57,34 @@ export function questionRow(q: Question) {
         options: q.options.map((text, i) => ({ id: OPTION_IDS[i], text })),
         accepted: { kind: "choice", value: OPTION_IDS[q.options.indexOf(q.answer)] },
       };
+    case "tfng":
+    case "ynng": {
+      const labels = q.type === "tfng" ? ["TRUE", "FALSE", "NOT GIVEN"] : ["YES", "NO", "NOT GIVEN"];
+      return {
+        stem: { text: q.prompt },
+        options: labels.map((text, i) => ({ id: OPTION_IDS[i], text })),
+        accepted: { kind: "choice", value: OPTION_IDS[labels.indexOf(q.answer)] },
+      };
+    }
+    case "matching_headings":
+    case "matching_info":
+    case "matching_features":
+      return {
+        stem: { text: q.prompt },
+        options: q.options.map((text, i) => ({ id: OPTION_IDS[i], text })),
+        accepted: { kind: "choice", value: OPTION_IDS[q.options.indexOf(q.answer)] },
+      };
     case "gap_fill":
     case "word_form":
-      return { stem: { text: q.prompt, word: q.word ?? null }, options: null, accepted: { kind: "text", values: q.answer } };
+    case "sentence_completion":
+    case "summary_completion":
+    case "short_answer":
+    case "form_completion":
+      return {
+        stem: { text: q.prompt, word: q.word ?? null, wordLimit: q.wordLimit ?? null },
+        options: null,
+        accepted: { kind: "text", values: q.answer },
+      };
     case "sentence_transformation":
       return { stem: { text: q.prompt, lead: q.lead }, options: null, accepted: { kind: "text", values: q.answer } };
     case "sentence_order":
@@ -74,6 +97,11 @@ export function questionRow(q: Question) {
 }
 
 export function buildSeedSql(bundle: ContentBundle): string {
+  return buildSeedStatements(bundle).join("\n");
+}
+
+/** The seed as separate statements, in order, so a caller can send it in batches. */
+export function buildSeedStatements(bundle: ContentBundle): string[] {
   const sql: string[] = [];
   const seenTopics = new Set<string>();
   const addTopic = (topic: Topic | null, levelCode: string) => {
@@ -103,12 +131,13 @@ on conflict (slug) do update set level_id = excluded.level_id, topic_id = exclud
   for (const file of bundle.vocabulary) {
     addTopic(file.resolvedTopic, file.level);
     const topic = file.resolvedTopic!;
+    const program = programOfLevel(file.level);
     file.items.forEach((item, position) => {
-      const id = itemId(item.type, item.headword, item.pos);
-      sql.push(`insert into public.lexical_items (type, headword, pos, ipa_uk, ipa_us, meaning_vi, definition_en, usage_vi, cefr, collocations, common_mistakes)
-values (${lit(item.type)}, ${lit(item.headword)}, ${lit(item.pos)}, ${lit(item.ipa.uk)}, ${lit(item.ipa.us)}, ${lit(item.meaningVi)},
+      const id = itemId(program, item.type, item.headword, item.pos);
+      sql.push(`insert into public.lexical_items (program, type, headword, pos, ipa_uk, ipa_us, meaning_vi, definition_en, usage_vi, cefr, collocations, common_mistakes)
+values (${lit(program)}, ${lit(item.type)}, ${lit(item.headword)}, ${lit(item.pos)}, ${lit(item.ipa.uk)}, ${lit(item.ipa.us)}, ${lit(item.meaningVi)},
   ${lit(item.definitionEn)}, ${lit(item.usageVi)}, ${lit(item.cefr)}, ${textArray(item.collocations)}, ${json(item.commonMistakes)})
-on conflict (type, headword, pos) do update set ipa_uk = excluded.ipa_uk, ipa_us = excluded.ipa_us, meaning_vi = excluded.meaning_vi,
+on conflict (program, type, headword, pos) do update set ipa_uk = excluded.ipa_uk, ipa_us = excluded.ipa_us, meaning_vi = excluded.meaning_vi,
   definition_en = excluded.definition_en, usage_vi = excluded.usage_vi, cefr = excluded.cefr,
   collocations = excluded.collocations, common_mistakes = excluded.common_mistakes;`);
       sql.push(`delete from public.lexical_examples where item_id = ${id};`);
@@ -129,9 +158,9 @@ on conflict (type, headword, pos) do update set ipa_uk = excluded.ipa_uk, ipa_us
         }
       }
       if (item.family.length) {
-        sql.push(`insert into public.word_families (root, level_id) values (${lit(item.headword)}, ${level(file.level)})
-on conflict (root) do update set level_id = coalesce(public.word_families.level_id, excluded.level_id);`);
-        const fam = `(select id from public.word_families where root = ${lit(item.headword)})`;
+        sql.push(`insert into public.word_families (program, root, level_id) values (${lit(program)}, ${lit(item.headword)}, ${level(file.level)})
+on conflict (program, root) do update set level_id = coalesce(public.word_families.level_id, excluded.level_id);`);
+        const fam = `(select id from public.word_families where program = ${lit(program)} and root = ${lit(item.headword)})`;
         sql.push(`delete from public.word_family_members where family_id = ${fam};`);
         item.family.forEach((m, i) =>
           sql.push(`insert into public.word_family_members (family_id, form, pos, ipa, meaning_vi, example_en, example_vi, position)
@@ -148,11 +177,28 @@ on conflict (topic_id, item_id, level_id) do update set "group" = excluded."grou
   for (const ex of bundle.exercises) {
     addTopic(ex.resolvedTopic, ex.level);
     const exId = `(select id from public.exercises where slug = ${lit(ex.slug)})`;
-    sql.push(`insert into public.exercises (slug, lesson_id, level_id, kind, title, instructions, position)
+    let passageId = "null";
+    let scriptId = "null";
+    if (ex.passage) {
+      const words = ex.passage.paragraphs.reduce((n, p) => n + p.text.split(/\s+/).filter(Boolean).length, 0);
+      sql.push(`insert into public.passages (slug, title, body, word_count, topic_id, level_id)
+values (${lit(ex.slug)}, ${lit(ex.passage.title)}, ${json(ex.passage.paragraphs)}, ${words}, ${ex.resolvedTopic ? topicId(ex.resolvedTopic.slug) : "null"}, ${level(ex.level)})
+on conflict (slug) do update set title = excluded.title, body = excluded.body, word_count = excluded.word_count,
+  topic_id = excluded.topic_id, level_id = excluded.level_id;`);
+      passageId = `(select id from public.passages where slug = ${lit(ex.slug)})`;
+    }
+    if (ex.listening) {
+      sql.push(`insert into public.listening_scripts (slug, section_no, speakers, segments)
+values (${lit(ex.slug)}, ${ex.listening.section}, ${json(ex.listening.speakers)}, ${json(ex.listening.segments)})
+on conflict (slug) do update set section_no = excluded.section_no, speakers = excluded.speakers, segments = excluded.segments;`);
+      scriptId = `(select id from public.listening_scripts where slug = ${lit(ex.slug)})`;
+    }
+    sql.push(`insert into public.exercises (slug, lesson_id, level_id, kind, title, instructions, position, passage_id, listening_script_id)
 values (${lit(ex.slug)}, ${ex.lessonSlug ? `(select id from public.lessons where slug = ${lit(ex.lessonSlug)})` : "null"}, ${level(ex.level)},
-  'practice', ${lit(ex.title)}, ${lit(ex.instructions)}, ${ex.position})
+  'practice', ${lit(ex.title)}, ${lit(ex.instructions)}, ${ex.position}, ${passageId}, ${scriptId})
 on conflict (slug) do update set lesson_id = excluded.lesson_id, level_id = excluded.level_id, title = excluded.title,
-  instructions = excluded.instructions, position = excluded.position;`);
+  instructions = excluded.instructions, position = excluded.position, passage_id = excluded.passage_id,
+  listening_script_id = excluded.listening_script_id;`);
     // Questions removed from the file are removed from the exercise.
     sql.push(
       `delete from public.questions where exercise_id = ${exId} and key not in (${ex.questions.map((q) => lit(q.key)).join(", ")});`,
@@ -163,11 +209,11 @@ on conflict (slug) do update set lesson_id = excluded.lesson_id, level_id = excl
 values (${lit(q.key)}, ${exId}, ${position}, ${lit(q.type)}, ${json(row.stem)}, ${row.options ? json(row.options) : "null"}, ${q.points}, ${q.difficulty}, ${textArray(q.skillTags)})
 on conflict (key) do update set exercise_id = excluded.exercise_id, section_id = null, position = excluded.position, type = excluded.type,
   stem = excluded.stem, options = excluded.options, points = excluded.points, difficulty = excluded.difficulty, skill_tags = excluded.skill_tags;`);
-      sql.push(`insert into public.answer_keys (question_id, accepted, explanation_vi)
-values ((select id from public.questions where key = ${lit(q.key)}), ${json(row.accepted)}, ${lit(q.explanationVi)})
-on conflict (question_id) do update set accepted = excluded.accepted, explanation_vi = excluded.explanation_vi;`);
+      sql.push(`insert into public.answer_keys (question_id, accepted, explanation_vi, evidence)
+values ((select id from public.questions where key = ${lit(q.key)}), ${json(row.accepted)}, ${lit(q.explanationVi)}, ${q.evidence ? json(q.evidence) : "null"})
+on conflict (question_id) do update set accepted = excluded.accepted, explanation_vi = excluded.explanation_vi, evidence = excluded.evidence;`);
     });
     sql.push(...metaSql("exercise", exId, ex.meta, ex.level));
   }
-  return sql.join("\n");
+  return sql;
 }

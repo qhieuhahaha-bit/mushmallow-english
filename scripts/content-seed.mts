@@ -12,7 +12,7 @@ import pg from "pg";
 
 import { formatProblems, validateContent } from "../src/lib/content/validate";
 import { loadContentFiles } from "./lib/load-content.mts";
-import { buildSeedSql } from "./lib/seed-sql.mts";
+import { buildSeedStatements } from "./lib/seed-sql.mts";
 
 const { raw, unreadable } = loadContentFiles();
 const { bundle, problems } = validateContent(raw);
@@ -22,7 +22,8 @@ if (unreadable.length || problems.length) {
   process.exit(1);
 }
 
-const script = `begin;\n${buildSeedSql(bundle)}\ncommit;`;
+const statements = buildSeedStatements(bundle);
+const script = `begin;\n${statements.join("\n")}\ncommit;`;
 const summary = `${bundle.lessons.length} bài học, ${bundle.vocabulary.reduce((n, f) => n + f.items.length, 0)} mục từ, ${bundle.exercises.reduce((n, e) => n + e.questions.length, 0)} câu bài tập`;
 
 if (process.argv.includes("--print")) {
@@ -43,15 +44,35 @@ if (process.argv.includes("--print")) {
     await client.end();
   }
 } else if (process.env.SUPABASE_PROJECT_REF && process.env.SUPABASE_ACCESS_TOKEN) {
-  const res = await fetch(`https://api.supabase.com/v1/projects/${process.env.SUPABASE_PROJECT_REF}/database/query`, {
-    method: "POST",
-    headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ query: script }),
-  });
-  if (!res.ok) {
-    console.error(`Nạp dữ liệu thất bại (HTTP ${res.status}), không có thay đổi nào:`, (await res.text()).slice(0, 2000));
-    process.exitCode = 1;
-  } else console.log(`Đã nạp ${summary} qua Supabase Management API.`);
+  // The Management API refuses bodies over a few MB, so the seed goes in batches,
+  // each one a transaction. Batches run in order; a failure stops the rest.
+  const LIMIT = 1_500_000;
+  const batches: string[][] = [[]];
+  let size = 0;
+  for (const st of statements) {
+    if (size + st.length > LIMIT && batches.at(-1)!.length) {
+      batches.push([]);
+      size = 0;
+    }
+    batches.at(-1)!.push(st);
+    size += st.length + 1;
+  }
+  for (const [i, batch] of batches.entries()) {
+    const res = await fetch(`https://api.supabase.com/v1/projects/${process.env.SUPABASE_PROJECT_REF}/database/query`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${process.env.SUPABASE_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ query: `begin;\n${batch.join("\n")}\ncommit;` }),
+    });
+    if (!res.ok) {
+      console.error(
+        `Nạp lô ${i + 1}/${batches.length} thất bại (HTTP ${res.status}); ${i} lô trước đã nạp, lô này và các lô sau chưa nạp:`,
+        (await res.text()).slice(0, 2000),
+      );
+      process.exitCode = 1;
+      break;
+    }
+    if (i === batches.length - 1) console.log(`Đã nạp ${summary} qua Supabase Management API (${batches.length} lô).`);
+  }
 } else {
   console.error("Thiếu DATABASE_URL, hoặc SUPABASE_PROJECT_REF và SUPABASE_ACCESS_TOKEN.");
   process.exitCode = 1;

@@ -30,10 +30,14 @@ async function query<T = Record<string, unknown>>(sql: string): Promise<T[]> {
 const dir = join(import.meta.dirname, "..", "supabase", "migrations");
 await query(`create schema if not exists supabase_migrations;
 create table if not exists supabase_migrations.schema_migrations (version text primary key, statements text[], name text);`);
-const applied = new Set((await query<{ version: string }>("select version from supabase_migrations.schema_migrations")).map((r) => r.version));
+const applied = new Set(
+  (await query<{ version: string }>("select version from supabase_migrations.schema_migrations")).map((r) => r.version),
+);
 
 let count = 0;
-for (const file of readdirSync(dir).filter((f) => f.endsWith(".sql")).sort()) {
+for (const file of readdirSync(dir)
+  .filter((f) => f.endsWith(".sql"))
+  .sort()) {
   const [version, ...rest] = file.replace(/\.sql$/, "").split("_");
   if (applied.has(version)) continue;
   const sql = readFileSync(join(dir, file), "utf8");

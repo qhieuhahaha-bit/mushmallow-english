@@ -1,0 +1,485 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-food",
+    "titleEn": "Food and Cooking",
+    "titleVi": "Ăn uống và nấu nướng",
+    "position": 8
+  },
+  "slug": "ib-listening-history-of-tea",
+  "title": "The History of Tea",
+  "focus": "listening",
+  "position": 5,
+  "instructions": "Part 4: một bài giảng ngắn về lịch sử của trà. Đọc ghi chú trước, rồi nghe và điền 10 chỗ trống.",
+  "timeLimitMin": 10,
+  "listening": {
+    "section": 4,
+    "contextVi": "Một bài giảng ở trường đại học về nguồn gốc của trà và cách trà đến với các nước khác.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "Good morning. Today's talk is about one of the most popular drinks in the world: tea. After water, it is the drink that people have most often."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "According to an old Chinese story, tea was discovered almost five thousand years ago by an emperor. He was sitting under a tree while his servant boiled some water, and a few leaves fell into the pot. The emperor liked the taste, and that was the first cup of tea. Of course, we cannot be sure that this story is true."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "What we do know is that tea was grown in China for many centuries before it reached other countries. At first, people used it as a medicine, not as an everyday drink. Later, it became popular with ordinary people."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "Tea arrived in Japan around the ninth century. It was brought by Buddhist monks, who drank it to stay awake during long hours of study. Over time, the Japanese developed their own way of making and serving tea, called the tea ceremony."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "Tea did not reach Europe until the seventeenth century. Dutch traders brought it to Europe by ship, and at first it was so expensive that only rich people could buy it. They kept their tea in small wooden boxes with a lock."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "In Britain, tea became fashionable after a Portuguese princess married the English king in 1662. She loved tea and served it at court. Soon, tea was the favourite drink of the British, and they started the habit of adding milk."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Because the British wanted so much tea, they began to grow it in India in the nineteenth century. Today India is one of the largest producers of tea in the world, together with China and Kenya."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "Finally, a few words about types of tea. All real tea comes from the same plant. Green tea and black tea are different because of what happens to the leaves after they are picked. For black tea, the leaves are left in the air until they turn dark. For green tea, they are heated quickly, so they stay green."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-l05-01",
+      "type": "sentence_completion",
+      "prompt": "Tea is the most popular drink in the world after ___.",
+      "answer": [
+        "water"
+      ],
+      "explanationVi": "\"After water, it is the drink that people have most often.\"",
+      "skillTags": [
+        "listening.notes"
+      ],
+      "difficulty": 2,
+      "group": "Questions 1–10: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s1",
+        "quote": "After water, it is the drink that people have most often."
+      }
+    },
+    {
+      "key": "ib-l05-02",
+      "type": "sentence_completion",
+      "prompt": "In the story, some ___ fell into the emperor's pot of water.",
+      "answer": [
+        "leaves"
+      ],
+      "explanationVi": "\"a few leaves fell into the pot\". Số nhiều của leaf là leaves.",
+      "skillTags": [
+        "listening.notes",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s2",
+        "quote": "a few leaves fell into the pot"
+      }
+    },
+    {
+      "key": "ib-l05-03",
+      "type": "sentence_completion",
+      "prompt": "In China, tea was first used as a ___.",
+      "answer": [
+        "medicine"
+      ],
+      "explanationVi": "\"people used it as a medicine, not as an everyday drink\".",
+      "skillTags": [
+        "listening.notes",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s3",
+        "quote": "people used it as a medicine"
+      }
+    },
+    {
+      "key": "ib-l05-04",
+      "type": "sentence_completion",
+      "prompt": "Monks in Japan drank tea to stay ___ while they studied.",
+      "answer": [
+        "awake"
+      ],
+      "explanationVi": "\"drank it to stay awake during long hours of study\".",
+      "skillTags": [
+        "listening.notes"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s4",
+        "quote": "drank it to stay awake"
+      }
+    },
+    {
+      "key": "ib-l05-05",
+      "type": "sentence_completion",
+      "prompt": "The Japanese way of making and serving tea is called the tea ___.",
+      "answer": [
+        "ceremony"
+      ],
+      "explanationVi": "\"called the tea ceremony\". Chính tả: c-e-r-e-m-o-n-y.",
+      "skillTags": [
+        "listening.notes",
+        "listening.spelling"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s4",
+        "quote": "called the tea ceremony"
+      }
+    },
+    {
+      "key": "ib-l05-06",
+      "type": "sentence_completion",
+      "prompt": "Tea was brought to Europe by ___ traders.",
+      "answer": [
+        "Dutch"
+      ],
+      "explanationVi": "\"Dutch traders brought it to Europe\". Bẫy: Portuguese xuất hiện ở đoạn sau, nói về công chúa.",
+      "skillTags": [
+        "listening.notes",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s5",
+        "quote": "Dutch traders brought it to Europe by ship"
+      }
+    },
+    {
+      "key": "ib-l05-07",
+      "type": "sentence_completion",
+      "prompt": "Rich people kept their tea in wooden boxes with a ___.",
+      "answer": [
+        "lock"
+      ],
+      "explanationVi": "\"small wooden boxes with a lock\" (vì trà rất đắt).",
+      "skillTags": [
+        "listening.notes"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s5",
+        "quote": "small wooden boxes with a lock"
+      }
+    },
+    {
+      "key": "ib-l05-08",
+      "type": "sentence_completion",
+      "prompt": "Tea became fashionable in Britain after a royal wedding in ___.",
+      "answer": [
+        "1662"
+      ],
+      "explanationVi": "\"married the English king in 1662\". Đọc năm: sixteen sixty-two.",
+      "skillTags": [
+        "listening.notes",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s6",
+        "quote": "married the English king in 1662"
+      }
+    },
+    {
+      "key": "ib-l05-09",
+      "type": "sentence_completion",
+      "prompt": "The British started growing tea in ___.",
+      "answer": [
+        "India"
+      ],
+      "explanationVi": "\"they began to grow it in India\". China và Kenya được nhắc là các nước sản xuất lớn khác.",
+      "skillTags": [
+        "listening.notes",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s7",
+        "quote": "they began to grow it in India"
+      }
+    },
+    {
+      "key": "ib-l05-10",
+      "type": "sentence_completion",
+      "prompt": "Leaves for green tea are ___ quickly, so they stay green.",
+      "answer": [
+        "heated"
+      ],
+      "explanationVi": "\"they are heated quickly, so they stay green\". Trà đen thì để lá ngoài không khí đến khi sẫm màu.",
+      "skillTags": [
+        "listening.notes"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s8",
+        "quote": "they are heated quickly, so they stay green"
+      }
+    }
+  ],
+  "study": {
+    "vocab": [
+      {
+        "term": "discover",
+        "pos": "v",
+        "ipa": "/dɪˈskʌvə/",
+        "meaningVi": "phát hiện ra",
+        "noteVi": "discover (tìm ra cái đã có) khác invent (sáng chế ra cái mới).",
+        "example": {
+          "ref": "s2",
+          "quote": "tea was discovered almost five thousand years ago"
+        }
+      },
+      {
+        "term": "taste",
+        "pos": "n",
+        "ipa": "/teɪst/",
+        "meaningVi": "vị",
+        "example": {
+          "ref": "s2",
+          "quote": "The emperor liked the taste"
+        }
+      },
+      {
+        "term": "century",
+        "pos": "n",
+        "ipa": "/ˈsentʃəri/",
+        "meaningVi": "thế kỷ",
+        "noteVi": "Số nhiều: centuries. the ninth century = thế kỷ thứ 9.",
+        "example": {
+          "ref": "s3",
+          "quote": "for many centuries"
+        }
+      },
+      {
+        "term": "popular with",
+        "pos": "adj",
+        "ipa": "/ˈpɒpjələ wɪð/",
+        "meaningVi": "được ưa chuộng bởi",
+        "noteVi": "Đi với with, không phải \"popular for people\".",
+        "example": {
+          "ref": "s3",
+          "quote": "it became popular with ordinary people"
+        }
+      },
+      {
+        "term": "habit",
+        "pos": "n",
+        "ipa": "/ˈhæbɪt/",
+        "meaningVi": "thói quen",
+        "noteVi": "the habit of + V-ing.",
+        "example": {
+          "ref": "s6",
+          "quote": "they started the habit of adding milk"
+        }
+      },
+      {
+        "term": "emperor",
+        "pos": "n",
+        "ipa": "/ˈempərə/",
+        "meaningVi": "hoàng đế",
+        "noteVi": "Từ chủ đề lịch sử.",
+        "example": {
+          "ref": "s2",
+          "quote": "by an emperor"
+        }
+      },
+      {
+        "term": "servant",
+        "pos": "n",
+        "ipa": "/ˈsɜːvənt/",
+        "meaningVi": "người hầu",
+        "noteVi": "Từ chủ đề lịch sử.",
+        "example": {
+          "ref": "s2",
+          "quote": "his servant boiled some water"
+        }
+      },
+      {
+        "term": "monk",
+        "pos": "n",
+        "ipa": "/mʌŋk/",
+        "meaningVi": "nhà sư",
+        "noteVi": "Từ chủ đề lịch sử, tôn giáo. Phát âm /mʌŋk/ (như monkey).",
+        "example": {
+          "ref": "s4",
+          "quote": "Buddhist monks"
+        }
+      },
+      {
+        "term": "trader",
+        "pos": "n",
+        "ipa": "/ˈtreɪdə/",
+        "meaningVi": "thương nhân",
+        "noteVi": "Từ chủ đề lịch sử, thương mại. trade (v, n) = buôn bán.",
+        "example": {
+          "ref": "s5",
+          "quote": "Dutch traders"
+        }
+      },
+      {
+        "term": "court",
+        "pos": "n",
+        "ipa": "/kɔːt/",
+        "meaningVi": "triều đình",
+        "noteVi": "Nghĩa quen là \"toà án\" hoặc \"sân (tennis)\"; at court ở đây = trong cung đình.",
+        "example": {
+          "ref": "s6",
+          "quote": "served it at court"
+        }
+      },
+      {
+        "term": "fashionable",
+        "pos": "adj",
+        "ipa": "/ˈfæʃnəbl/",
+        "meaningVi": "hợp thời, thịnh hành",
+        "example": {
+          "ref": "s6",
+          "quote": "tea became fashionable"
+        }
+      },
+      {
+        "term": "producer",
+        "pos": "n",
+        "ipa": "/prəˈdjuːsə/",
+        "meaningVi": "nước, nơi sản xuất",
+        "noteVi": "Từ chủ đề nông nghiệp, kinh tế. one of the + so sánh nhất + N số nhiều.",
+        "example": {
+          "ref": "s7",
+          "quote": "one of the largest producers of tea in the world"
+        }
+      },
+      {
+        "term": "pick",
+        "pos": "v",
+        "ipa": "/pɪk/",
+        "meaningVi": "hái (lá, quả)",
+        "noteVi": "Từ chủ đề nông nghiệp. pick tea / pick fruit.",
+        "example": {
+          "ref": "s8",
+          "quote": "after they are picked"
+        }
+      },
+      {
+        "term": "Dutch",
+        "pos": "adj",
+        "ipa": "/dʌtʃ/",
+        "meaningVi": "thuộc Hà Lan",
+        "noteVi": "Dễ nhầm: Dutch là Hà Lan (Netherlands), không phải Đức (German, Deutsch).",
+        "example": {
+          "ref": "s5",
+          "quote": "Dutch traders"
+        }
+      },
+      {
+        "term": "boil",
+        "pos": "v",
+        "ipa": "/bɔɪl/",
+        "meaningVi": "đun sôi",
+        "noteVi": "Từ chủ đề nấu ăn.",
+        "example": {
+          "ref": "s2",
+          "quote": "boiled some water"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "not … until + mốc thời gian",
+        "explanationVi": "Mãi đến … mới …: việc chỉ xảy ra từ mốc đó.",
+        "example": {
+          "ref": "s5",
+          "quote": "Tea did not reach Europe until the seventeenth century."
+        },
+        "moreEn": "I didn't learn to swim until I was ten.",
+        "mistakeVi": "Không hiểu là \"không đến châu Âu cho tới thế kỷ 17 rồi thôi\": nghĩa là đến thế kỷ 17 mới đến."
+      },
+      {
+        "pattern": "so + adj + that + S + V",
+        "explanationVi": "Quá … đến nỗi …",
+        "example": {
+          "ref": "s5",
+          "quote": "it was so expensive that only rich people could buy it"
+        },
+        "moreEn": "The test was so hard that nobody finished it.",
+        "mistakeVi": "so + tính từ; such + (a) + danh từ: such an expensive drink."
+      },
+      {
+        "pattern": "was + V3 + by (bị động quá khứ)",
+        "explanationVi": "Bị động quá khứ, by + người thực hiện. Rất hay gặp trong bài nói về lịch sử.",
+        "example": {
+          "ref": "s4",
+          "quote": "It was brought by Buddhist monks"
+        },
+        "moreEn": "The bridge was built by the Romans."
+      },
+      {
+        "pattern": "What we do know is that …",
+        "explanationVi": "Câu nhấn mạnh: \"Điều chúng ta thật sự biết là…\". Dùng do để nhấn mạnh, tương phản với câu chuyện chưa chắc thật trước đó.",
+        "example": {
+          "ref": "s3",
+          "quote": "What we do know is that tea was grown in China"
+        },
+        "moreEn": "What I really need is more time."
+      },
+      {
+        "pattern": "are left … until they + V",
+        "explanationVi": "Bị động + until: được để như vậy cho đến khi.",
+        "example": {
+          "ref": "s8",
+          "quote": "the leaves are left in the air until they turn dark"
+        },
+        "moreEn": "The bread is left in the oven until it turns brown."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-present-simple-continuous-quiz",
+  "title": "Kiểm tra: hiện tại đơn và hiện tại tiếp diễn",
+  "focus": "grammar",
+  "lessonSlug": "ib-present-simple-continuous",
+  "position": 1,
+  "instructions": "Chọn đáp án đúng hoặc chia động từ trong ngoặc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today: Present simple, Present continuous",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-g01-01",
+      "type": "mcq",
+      "prompt": "My sister ___ in a bank. She has worked there for five years.",
+      "answer": "works",
+      "explanationVi": "Công việc ổn định → hiện tại đơn; chủ ngữ số ít → works.",
+      "skillTags": [
+        "grammar.present_simple"
+      ],
+      "difficulty": 1,
+      "options": [
+        "work",
+        "works",
+        "is working",
+        "are working"
+      ],
+      "group": "Choose the correct option to complete each sentence."
+    },
+    {
+      "key": "ib-g01-02",
+      "type": "mcq",
+      "prompt": "Be quiet, please. The baby ___.",
+      "answer": "is sleeping",
+      "explanationVi": "Đang diễn ra lúc nói → hiện tại tiếp diễn.",
+      "skillTags": [
+        "grammar.present_continuous"
+      ],
+      "difficulty": 1,
+      "options": [
+        "sleeps",
+        "sleep",
+        "is sleeping",
+        "are sleeping"
+      ]
+    },
+    {
+      "key": "ib-g01-03",
+      "type": "mcq",
+      "prompt": "These days, more and more people ___ online.",
+      "answer": "are shopping",
+      "explanationVi": "\"These days\" + xu hướng đang thay đổi → tiếp diễn.",
+      "skillTags": [
+        "grammar.present_continuous"
+      ],
+      "difficulty": 2,
+      "options": [
+        "shop",
+        "shops",
+        "are shopping",
+        "is shopping"
+      ]
+    },
+    {
+      "key": "ib-g01-04",
+      "type": "mcq",
+      "prompt": "I ___ what you mean.",
+      "answer": "understand",
+      "explanationVi": "understand là động từ trạng thái, không dùng tiếp diễn.",
+      "skillTags": [
+        "grammar.stative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "understand",
+        "am understanding",
+        "understands",
+        "are understanding"
+      ]
+    },
+    {
+      "key": "ib-g01-05",
+      "type": "mcq",
+      "prompt": "Water ___ at 100 degrees Celsius.",
+      "answer": "boils",
+      "explanationVi": "Sự thật khoa học → hiện tại đơn.",
+      "skillTags": [
+        "grammar.present_simple"
+      ],
+      "difficulty": 1,
+      "options": [
+        "boil",
+        "boils",
+        "is boiling",
+        "are boiling"
+      ]
+    },
+    {
+      "key": "ib-g01-06",
+      "type": "gap_fill",
+      "prompt": "How often ___ you go swimming? (do / are)",
+      "answer": [
+        "do"
+      ],
+      "explanationVi": "Câu hỏi về tần suất với hiện tại đơn: How often do you + V?",
+      "skillTags": [
+        "grammar.present_simple"
+      ],
+      "difficulty": 1
+    },
+    {
+      "key": "ib-g01-07",
+      "type": "gap_fill",
+      "prompt": "I ___ (stay) with my aunt this month because my flat is being repaired.",
+      "answer": [
+        "am staying",
+        "'m staying"
+      ],
+      "explanationVi": "Tình huống tạm thời (this month) → am staying.",
+      "skillTags": [
+        "grammar.present_continuous"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-g01-08",
+      "type": "gap_fill",
+      "prompt": "She ___ (not / like) noisy places.",
+      "answer": [
+        "doesn't like",
+        "does not like"
+      ],
+      "explanationVi": "like là động từ trạng thái; phủ định ngôi thứ ba số ít: doesn't like.",
+      "skillTags": [
+        "grammar.present_simple",
+        "grammar.stative"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

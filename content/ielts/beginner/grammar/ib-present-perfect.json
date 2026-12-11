@@ -1,0 +1,179 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "grammar",
+  "position": 3,
+  "estMinutes": 25,
+  "tags": [
+    "present perfect",
+    "past simple",
+    "hiện tại hoàn thành",
+    "for since"
+  ],
+  "slug": "ib-present-perfect",
+  "titleEn": "Present Perfect and Past Simple",
+  "titleVi": "Hiện tại hoàn thành và quá khứ đơn",
+  "summary": "Hiện tại hoàn thành nối quá khứ với hiện tại: kinh nghiệm, việc kéo dài đến nay, thay đổi gần đây. Quá khứ đơn dùng khi thời điểm đã rõ và đã kết thúc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Cấu trúc"
+    },
+    {
+      "type": "formula",
+      "title": "Present Perfect",
+      "rows": [
+        {
+          "label": "Khẳng định",
+          "parts": [
+            "S",
+            "have / has",
+            "V3 (past participle)"
+          ]
+        },
+        {
+          "label": "Phủ định",
+          "parts": [
+            "S",
+            "haven't / hasn't",
+            "V3"
+          ]
+        },
+        {
+          "label": "Nghi vấn",
+          "parts": [
+            "Have / Has",
+            "S",
+            "V3 ?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Khi nào dùng?"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Kinh nghiệm** đến nay (không nói khi nào): *I've been to Singapore twice.*",
+        "**Việc bắt đầu trong quá khứ và còn kéo dài**: *I've lived here for ten years / since 2015.*",
+        "**Thay đổi so với trước**, kết quả còn thấy: *My hometown has changed a lot.*"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Hiện tại hoàn thành hay quá khứ đơn?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Present Perfect",
+        "Past Simple"
+      ],
+      "rows": [
+        [
+          "Thời gian chưa kết thúc hoặc không nêu: ever, never, already, yet, so far, recently, this year",
+          "Thời gian đã kết thúc, nêu rõ: yesterday, last year, in 2010, ... ago"
+        ],
+        [
+          "I've visited three countries so far.",
+          "I visited Thailand in 2022."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "I have studied English for six years.",
+      "vi": "Tôi đã học tiếng Anh được sáu năm (và vẫn đang học).",
+      "highlight": [
+        "have studied",
+        "for six years"
+      ],
+      "analysis": [],
+      "comment": "for + khoảng thời gian; việc còn tiếp diễn đến nay."
+    },
+    {
+      "type": "example",
+      "en": "I started learning English when I was ten.",
+      "vi": "Tôi bắt đầu học tiếng Anh năm mười tuổi.",
+      "highlight": [
+        "started"
+      ],
+      "analysis": [],
+      "comment": "Thời điểm đã kết thúc (when I was ten) → quá khứ đơn."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Trong IELTS",
+      "text": "Câu hỏi Speaking *How long have you lived in your hometown?* cần trả lời bằng hiện tại hoàn thành: *I've lived there all my life / since I was born.* Khi mô tả thay đổi: *Life in my city has become much busier.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. for và since"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "for + khoảng thời gian",
+        "since + mốc thời gian"
+      ],
+      "rows": [
+        [
+          "for three years, for a long time",
+          "since 2020, since I was a child, since Monday"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "I have visited Da Lat last year.",
+      "right": "I visited Da Lat last year.",
+      "explanation": "Có mốc đã kết thúc (last year) → quá khứ đơn."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I live here since 2018.",
+      "right": "I have lived here since 2018.",
+      "explanation": "since + việc kéo dài đến nay → hiện tại hoàn thành."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She has went abroad.",
+      "right": "She has gone abroad.",
+      "explanation": "Sau has dùng V3: go → gone."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Kiểm tra cuối bài",
+      "text": "Làm 8 câu bên dưới để kiểm tra."
+    }
+  ]
+}

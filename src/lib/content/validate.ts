@@ -11,8 +11,10 @@ import {
   type ExerciseFile,
   type LessonFile,
   type LevelCode,
+  type TestFile,
   type UnitsFile,
   type VocabularyFile,
+  programOfLevel,
 } from "./schema";
 
 export interface RawContentFile {
@@ -43,6 +45,7 @@ export interface ContentBundle {
   lessons: Placed<LessonFile>[];
   vocabulary: Placed<VocabularyFile>[];
   exercises: Placed<ExerciseFile>[];
+  tests: (TestFile & { path: string })[];
 }
 
 function checkBlocks(path: string, blocks: Block[], problems: ContentProblem[]) {
@@ -77,8 +80,8 @@ function needsSources(path: string, where: string, meta: ContentMeta, problems: 
 
 export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle; problems: ContentProblem[] } {
   const problems: ContentProblem[] = [];
-  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [] };
-  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile> }[] = [];
+  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [] };
+  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile> }[] = [];
 
   // Pass 1: parse everything and collect the unit lists.
   for (const { path, data } of raw) {
@@ -101,6 +104,9 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
         numbers.add(u.number);
       }
       bundle.units.set(file.level, file.units);
+    } else if (file.kind === "test") {
+      needsSources(path, "meta", file.meta, problems);
+      bundle.tests.push({ ...file, path });
     } else {
       parsed.push({ path, file });
     }
@@ -156,7 +162,8 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
         continue;
       }
       file.items.forEach((item, i) => {
-        const key = `${item.type}|${item.headword.toLowerCase()}|${item.pos}`;
+        // A word may appear once per program (Foundation and IELTS each explain it their own way).
+        const key = `${programOfLevel(file.level)}|${item.type}|${item.headword.toLowerCase()}|${item.pos}`;
         const dup = headwords.get(key);
         if (dup)
           problems.push({ path, where: `items[${i}]`, message: `"${item.headword}" (${item.pos}) đã có trong ${dup}` });
@@ -183,10 +190,79 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
             }
           }
         }
+        if (q.evidence) {
+          const where = `questions[${i}].evidence`;
+          const target = file.passage
+            ? file.passage.paragraphs.find((p) => p.label === q.evidence!.ref)
+            : file.listening?.segments.find((s) => s.id === q.evidence!.ref);
+          if (!target) {
+            problems.push({ path, where, message: `không có đoạn "${q.evidence.ref}" trong bài đọc / bài nghe` });
+          } else if (!target.text.includes(q.evidence.quote)) {
+            problems.push({
+              path,
+              where,
+              message: `câu trích "${q.evidence.quote}" không có trong đoạn ${q.evidence.ref}`,
+            });
+          }
+        }
         if (q.type === "odd_pronunciation" && !q.options.every((o) => /\[\[.+\]\]/.test(o))) {
           problems.push({ path, where: `questions[${i}].options`, message: "đánh dấu phần cần so sánh bằng [[ ]]" });
         }
       });
+      if (file.study) {
+        const notes = [
+          ...file.study.vocab.map((v, i) => [`study.vocab[${i}]`, v.example] as const),
+          ...file.study.structures.map((st, i) => [`study.structures[${i}]`, st.example] as const),
+        ];
+        for (const [where, ex] of notes) {
+          const target = file.passage
+            ? file.passage.paragraphs.find((p) => p.label === ex.ref)
+            : file.listening?.segments.find((seg) => seg.id === ex.ref);
+          if (!target?.text.includes(ex.quote)) {
+            problems.push({ path, where, message: `ví dụ "${ex.quote}" không có trong đoạn ${ex.ref}` });
+          }
+        }
+      }
+      if (file.focus === "reading" && !file.passage) {
+        problems.push({ path, where: "passage", message: "bài Reading cần có passage" });
+      }
+      // A real Reading test has 40 questions: 13, 13 and 14.
+      const expected = file.part ? (file.part === 3 ? 14 : 13) : null;
+      if (file.passage && expected && file.questions.length !== expected) {
+        problems.push({
+          path,
+          where: "questions",
+          message: `Passage ${file.part} cần ${expected} câu (đang có ${file.questions.length})`,
+        });
+      }
+      if (file.focus === "listening" && !file.listening) {
+        problems.push({ path, where: "listening", message: "bài Listening cần có listening" });
+      }
+      if (file.passage && file.listening) {
+        problems.push({ path, where: "listening", message: "chỉ dùng một trong hai: passage hoặc listening" });
+      }
+      if (file.passage) {
+        const labels = file.passage.paragraphs.map((p) => p.label);
+        if (new Set(labels).size !== labels.length) {
+          problems.push({ path, where: "passage.paragraphs", message: "nhãn đoạn bị lặp" });
+        }
+      }
+      if (file.listening) {
+        const speakers = new Set(file.listening.speakers.map((s) => s.id));
+        const ids = new Set<string>();
+        file.listening.segments.forEach((seg, i) => {
+          if (!speakers.has(seg.speaker)) {
+            problems.push({
+              path,
+              where: `listening.segments[${i}].speaker`,
+              message: `không có người nói "${seg.speaker}"`,
+            });
+          }
+          if (ids.has(seg.id))
+            problems.push({ path, where: `listening.segments[${i}].id`, message: `mã đoạn "${seg.id}" bị lặp` });
+          ids.add(seg.id);
+        });
+      }
       needsSources(path, "meta", file.meta, problems);
       bundle.exercises.push({ ...file, path, resolvedTopic });
     }
@@ -197,7 +273,37 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
       problems.push({ path: ex.path, where: "lessonSlug", message: `không có bài học "${ex.lessonSlug}"` });
     }
   }
+  checkTests(bundle, problems);
   return { bundle, problems };
+}
+
+/** Full tests: parts exist, match the skill, are in order and belong to one test only. */
+function checkTests(bundle: ContentBundle, problems: ContentProblem[]) {
+  const usedBy = new Map<string, string>();
+  const slugs = new Set<string>();
+  for (const t of bundle.tests) {
+    if (slugs.has(t.slug) || bundle.exercises.some((e) => e.slug === t.slug)) {
+      problems.push({ path: t.path, where: "slug", message: `slug "${t.slug}" đã được dùng` });
+    }
+    slugs.add(t.slug);
+    let last = 0;
+    t.parts.forEach((slug, i) => {
+      const where = `parts[${i}]`;
+      const ex = bundle.exercises.find((e) => e.slug === slug);
+      if (!ex) return problems.push({ path: t.path, where, message: `không có bài "${slug}"` });
+      if (ex.level !== t.level) problems.push({ path: t.path, where, message: `"${slug}" thuộc cấp ${ex.level}` });
+      const source = t.skill === "listening" ? ex.listening : ex.passage;
+      if (ex.focus !== t.skill || !source) {
+        problems.push({ path: t.path, where, message: `"${slug}" không phải bài ${t.skill}` });
+      }
+      const n = t.skill === "listening" ? ex.listening?.section : ex.part;
+      if (!n || n <= last) problems.push({ path: t.path, where, message: `"${slug}" cần số phần lớn hơn phần trước` });
+      last = n ?? last;
+      const other = usedBy.get(slug);
+      if (other) problems.push({ path: t.path, where, message: `"${slug}" đã nằm trong đề ${other}` });
+      usedBy.set(slug, t.slug);
+    });
+  }
 }
 
 export function formatProblems(problems: ContentProblem[]): string {

@@ -1,0 +1,572 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-travel",
+    "titleEn": "Travel and Holidays",
+    "titleVi": "Du lịch và kỳ nghỉ",
+    "position": 7
+  },
+  "slug": "ib-listening-hotel-booking",
+  "title": "Booking a Hotel Room",
+  "focus": "listening",
+  "position": 2,
+  "instructions": "Section 1: một cuộc gọi đặt phòng khách sạn. Đọc câu hỏi trước, rồi nghe và trả lời 10 câu.",
+  "timeLimitMin": 10,
+  "listening": {
+    "section": 1,
+    "contextVi": "Chị Sarah gọi điện đến khách sạn Seaview để đặt phòng cho gia đình vào tháng Bảy.",
+    "speakers": [
+      {
+        "id": "clerk",
+        "name": "Hotel clerk",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "sarah",
+        "name": "Sarah",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "clerk",
+        "text": "Good afternoon, Seaview Hotel. This is Mark speaking."
+      },
+      {
+        "id": "s2",
+        "speaker": "sarah",
+        "text": "Hello. I'd like to book a room for next month, please."
+      },
+      {
+        "id": "s3",
+        "speaker": "clerk",
+        "text": "Certainly. What dates are you looking at?"
+      },
+      {
+        "id": "s4",
+        "speaker": "sarah",
+        "text": "We'd like to arrive on the 14th of July and stay for four nights."
+      },
+      {
+        "id": "s5",
+        "speaker": "clerk",
+        "text": "So that's four nights, leaving on the 18th. How many people?"
+      },
+      {
+        "id": "s6",
+        "speaker": "sarah",
+        "text": "Two adults and one child. My daughter is eight."
+      },
+      {
+        "id": "s7",
+        "speaker": "clerk",
+        "text": "Then I'd recommend a family room. It has a double bed and a single bed."
+      },
+      {
+        "id": "s8",
+        "speaker": "sarah",
+        "text": "That sounds perfect. How much is it?"
+      },
+      {
+        "id": "s9",
+        "speaker": "clerk",
+        "text": "It's normally 120 pounds a night, but in July there's a special offer, so it's 95 pounds a night, including breakfast."
+      },
+      {
+        "id": "s10",
+        "speaker": "sarah",
+        "text": "Great. Is it possible to have a room with a sea view?"
+      },
+      {
+        "id": "s11",
+        "speaker": "clerk",
+        "text": "I'm afraid all the sea view rooms are booked. But I can give you a room with a garden view on the second floor."
+      },
+      {
+        "id": "s12",
+        "speaker": "sarah",
+        "text": "That's fine. Oh, and is there parking at the hotel?"
+      },
+      {
+        "id": "s13",
+        "speaker": "clerk",
+        "text": "Yes, we have a car park behind the hotel. It's free for guests."
+      },
+      {
+        "id": "s14",
+        "speaker": "sarah",
+        "text": "Wonderful."
+      },
+      {
+        "id": "s15",
+        "speaker": "clerk",
+        "text": "Can I take your name, please?"
+      },
+      {
+        "id": "s16",
+        "speaker": "sarah",
+        "text": "Yes, Sarah Whitfield. That's W-H-I-T-F-I-E-L-D."
+      },
+      {
+        "id": "s17",
+        "speaker": "clerk",
+        "text": "Thank you, Mrs Whitfield. And an email address?"
+      },
+      {
+        "id": "s18",
+        "speaker": "sarah",
+        "text": "It's sarah.w@mailnet.com."
+      },
+      {
+        "id": "s19",
+        "speaker": "clerk",
+        "text": "Lovely. We'll need a deposit of 50 pounds to hold the room. You can pay that by card now."
+      },
+      {
+        "id": "s20",
+        "speaker": "sarah",
+        "text": "OK. And what time can we check in?"
+      },
+      {
+        "id": "s21",
+        "speaker": "clerk",
+        "text": "Check-in is from 3 p.m. If you arrive early, you can leave your bags at reception and go to the beach."
+      },
+      {
+        "id": "s22",
+        "speaker": "sarah",
+        "text": "Perfect. Thank you very much."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "book",
+        "pos": "v",
+        "ipa": "/bʊk/",
+        "meaningVi": "đặt (phòng, chỗ)",
+        "noteVi": "booked = đã có người đặt (s11).",
+        "example": {
+          "ref": "s2",
+          "quote": "I'd like to book a room for next month"
+        }
+      },
+      {
+        "term": "recommend",
+        "pos": "v",
+        "ipa": "/ˌrekəˈmend/",
+        "meaningVi": "giới thiệu, khuyên dùng",
+        "example": {
+          "ref": "s7",
+          "quote": "I'd recommend a family room."
+        }
+      },
+      {
+        "term": "special offer",
+        "pos": "n",
+        "ipa": "/ˈspeʃl ˈɒfə/",
+        "meaningVi": "ưu đãi đặc biệt",
+        "example": {
+          "ref": "s9",
+          "quote": "there's a special offer"
+        }
+      },
+      {
+        "term": "including",
+        "pos": "prep",
+        "ipa": "/ɪnˈkluːdɪŋ/",
+        "meaningVi": "bao gồm cả",
+        "example": {
+          "ref": "s9",
+          "quote": "including breakfast"
+        }
+      },
+      {
+        "term": "deposit",
+        "pos": "n",
+        "ipa": "/dɪˈpɒzɪt/",
+        "meaningVi": "tiền đặt cọc",
+        "example": {
+          "ref": "s19",
+          "quote": "We'll need a deposit of 50 pounds"
+        }
+      },
+      {
+        "term": "check in",
+        "pos": "phrasal verb",
+        "ipa": "/tʃek ɪn/",
+        "meaningVi": "nhận phòng, làm thủ tục",
+        "noteVi": "Danh từ viết check-in (s21: \"Check-in is from 3 p.m.\").",
+        "example": {
+          "ref": "s20",
+          "quote": "what time can we check in?"
+        }
+      },
+      {
+        "term": "look at",
+        "pos": "phrasal verb",
+        "ipa": "/lʊk æt/",
+        "meaningVi": "đang tính đến, cân nhắc",
+        "noteVi": "Không phải \"nhìn vào\": lễ tân hỏi khách định đặt ngày nào.",
+        "example": {
+          "ref": "s3",
+          "quote": "What dates are you looking at?"
+        }
+      },
+      {
+        "term": "hold",
+        "pos": "v",
+        "ipa": "/həʊld/",
+        "meaningVi": "giữ (chỗ, phòng)",
+        "noteVi": "hold a room / hold a table = giữ chỗ cho ai.",
+        "example": {
+          "ref": "s19",
+          "quote": "to hold the room"
+        }
+      },
+      {
+        "term": "leave",
+        "pos": "v",
+        "ipa": "/liːv/",
+        "meaningVi": "rời đi (trả phòng)",
+        "noteVi": "Ngày leave là ngày đi, không phải ngày đến: bẫy điền ngày ở Part 1.",
+        "example": {
+          "ref": "s5",
+          "quote": "leaving on the 18th"
+        }
+      },
+      {
+        "term": "certainly",
+        "pos": "adv",
+        "ipa": "/ˈsɜːtnli/",
+        "meaningVi": "dĩ nhiên, vâng (đồng ý lịch sự)",
+        "noteVi": "Trong hội thoại dịch vụ, Certainly = \"Vâng, được ạ\", không phải \"chắc chắn\".",
+        "example": {
+          "ref": "s3",
+          "quote": "Certainly."
+        }
+      },
+      {
+        "term": "family room",
+        "pos": "n",
+        "ipa": "/ˈfæməli ruːm/",
+        "meaningVi": "phòng gia đình",
+        "noteVi": "Từ chủ đề du lịch, khách sạn.",
+        "example": {
+          "ref": "s7",
+          "quote": "I'd recommend a family room."
+        }
+      },
+      {
+        "term": "double bed",
+        "pos": "n",
+        "ipa": "/ˈdʌbl bed/",
+        "meaningVi": "giường đôi",
+        "noteVi": "Từ chủ đề du lịch, khách sạn. single bed = giường đơn; double room / single room / twin room (hai giường đơn).",
+        "example": {
+          "ref": "s7",
+          "quote": "It has a double bed and a single bed."
+        }
+      },
+      {
+        "term": "sea view",
+        "pos": "n",
+        "ipa": "/siː vjuː/",
+        "meaningVi": "hướng nhìn ra biển",
+        "noteVi": "Từ chủ đề du lịch, khách sạn.",
+        "example": {
+          "ref": "s10",
+          "quote": "a room with a sea view"
+        }
+      },
+      {
+        "term": "reception",
+        "pos": "n",
+        "ipa": "/rɪˈsepʃn/",
+        "meaningVi": "quầy lễ tân",
+        "noteVi": "Từ chủ đề du lịch, khách sạn.",
+        "example": {
+          "ref": "s21",
+          "quote": "you can leave your bags at reception"
+        }
+      },
+      {
+        "term": "car park",
+        "pos": "n",
+        "ipa": "/kɑː pɑːk/",
+        "meaningVi": "bãi đỗ xe",
+        "noteVi": "Từ chủ đề du lịch, khách sạn. Anh-Mỹ: parking lot.",
+        "example": {
+          "ref": "s13",
+          "quote": "we have a car park behind the hotel"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "I'm afraid + S + V",
+        "explanationVi": "Cách báo tin không vui một cách lịch sự. Trong Listening, câu sau I'm afraid thường đổi đáp án.",
+        "example": {
+          "ref": "s11",
+          "quote": "I'm afraid all the sea view rooms are booked."
+        },
+        "moreEn": "I'm afraid the shop is closed."
+      },
+      {
+        "pattern": "normally…, but…",
+        "explanationVi": "Bẫy kinh điển: con số \"bình thường\" nói trước, con số đúng nói sau but.",
+        "example": {
+          "ref": "s9",
+          "quote": "It's normally 120 pounds a night, but in July there's a special offer"
+        },
+        "moreEn": "The museum is normally free, but today it costs two pounds."
+      },
+      {
+        "pattern": "If + S + V (hiện tại), S + can + V",
+        "explanationVi": "Câu điều kiện loại 1: nếu… thì có thể…",
+        "example": {
+          "ref": "s21",
+          "quote": "If you arrive early, you can leave your bags at reception"
+        },
+        "moreEn": "If it rains, we can stay inside.",
+        "mistakeVi": "Sau if dùng hiện tại đơn, không dùng will: sai \"If you will arrive\"."
+      },
+      {
+        "pattern": "Is it possible to + V?",
+        "explanationVi": "Hỏi lịch sự xem có thể làm gì không.",
+        "example": {
+          "ref": "s10",
+          "quote": "Is it possible to have a room with a sea view?"
+        },
+        "moreEn": "Is it possible to change my booking?"
+      },
+      {
+        "pattern": "N, V-ing… (rút gọn mệnh đề)",
+        "explanationVi": "\"four nights, leaving on the 18th\" = four nights, and you will leave on the 18th.",
+        "example": {
+          "ref": "s5",
+          "quote": "So that's four nights, leaving on the 18th."
+        },
+        "moreEn": "We arrived at noon, feeling very tired."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-l02-01",
+      "type": "form_completion",
+      "prompt": "Arrival date: ___ July",
+      "answer": [
+        "14th",
+        "14",
+        "the 14th",
+        "fourteenth"
+      ],
+      "explanationVi": "Sarah đến ngày 14 tháng 7. Bẫy: 18 là ngày rời đi.",
+      "skillTags": [
+        "listening.form",
+        "listening.dates"
+      ],
+      "difficulty": 1,
+      "group": "Questions 1–6: Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s4",
+        "quote": "We'd like to arrive on the 14th of July"
+      }
+    },
+    {
+      "key": "ib-l02-02",
+      "type": "form_completion",
+      "prompt": "Number of nights: ___",
+      "answer": [
+        "4",
+        "four"
+      ],
+      "explanationVi": "\"stay for four nights\".",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s4",
+        "quote": "stay for four nights"
+      }
+    },
+    {
+      "key": "ib-l02-03",
+      "type": "form_completion",
+      "prompt": "Type of room: ___ room",
+      "answer": [
+        "family"
+      ],
+      "explanationVi": "Lễ tân đề nghị \"a family room\" và Sarah đồng ý.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s7",
+        "quote": "I'd recommend a family room"
+      }
+    },
+    {
+      "key": "ib-l02-04",
+      "type": "form_completion",
+      "prompt": "Price per night: £___",
+      "answer": [
+        "95",
+        "ninety-five"
+      ],
+      "explanationVi": "Bẫy: giá thường 120 nhưng tháng 7 có ưu đãi còn 95.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s9",
+        "quote": "so it's 95 pounds a night"
+      }
+    },
+    {
+      "key": "ib-l02-05",
+      "type": "form_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Whitfield"
+      ],
+      "explanationVi": "Đánh vần W-H-I-T-F-I-E-L-D.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s16",
+        "quote": "W-H-I-T-F-I-E-L-D"
+      }
+    },
+    {
+      "key": "ib-l02-06",
+      "type": "form_completion",
+      "prompt": "Deposit: £___",
+      "answer": [
+        "50",
+        "fifty"
+      ],
+      "explanationVi": "\"a deposit of 50 pounds\".",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "evidence": {
+        "ref": "s19",
+        "quote": "We'll need a deposit of 50 pounds"
+      }
+    },
+    {
+      "key": "ib-l02-07",
+      "type": "mcq",
+      "prompt": "What view will Sarah's room have?",
+      "answer": "a garden view",
+      "explanationVi": "Phòng nhìn ra biển đã hết, lễ tân cho phòng nhìn ra vườn. Bẫy: \"sea view\" được nhắc trước.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a sea view",
+        "a garden view",
+        "a city view"
+      ],
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "evidence": {
+        "ref": "s11",
+        "quote": "I can give you a room with a garden view"
+      }
+    },
+    {
+      "key": "ib-l02-08",
+      "type": "mcq",
+      "prompt": "What does the clerk say about parking?",
+      "answer": "It is free for guests.",
+      "explanationVi": "\"It's free for guests.\"",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "options": [
+        "There is no car park.",
+        "It costs extra.",
+        "It is free for guests."
+      ],
+      "evidence": {
+        "ref": "s13",
+        "quote": "It's free for guests."
+      }
+    },
+    {
+      "key": "ib-l02-09",
+      "type": "mcq",
+      "prompt": "What is included in the price?",
+      "answer": "breakfast",
+      "explanationVi": "\"95 pounds a night, including breakfast\".",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "dinner",
+        "breakfast",
+        "parking and dinner"
+      ],
+      "evidence": {
+        "ref": "s9",
+        "quote": "including breakfast"
+      }
+    },
+    {
+      "key": "ib-l02-10",
+      "type": "mcq",
+      "prompt": "What can guests do if they arrive before 3 p.m.?",
+      "answer": "leave their bags at reception",
+      "explanationVi": "\"you can leave your bags at reception\". Bẫy: không được nhận phòng sớm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "check in early",
+        "leave their bags at reception",
+        "have lunch at the hotel"
+      ],
+      "evidence": {
+        "ref": "s21",
+        "quote": "you can leave your bags at reception"
+      }
+    }
+  ]
+}
