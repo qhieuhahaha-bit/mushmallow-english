@@ -175,7 +175,7 @@ describe("IELTS full tests", () => {
       level: "beginner",
       slug: "t-test",
       title: "Test",
-      skill: "listening",
+      testType: "ielts_listening",
       position: 1,
       timeLimitMin: 30,
       parts,

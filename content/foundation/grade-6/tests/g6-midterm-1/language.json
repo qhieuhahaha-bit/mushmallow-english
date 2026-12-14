@@ -1,0 +1,311 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-midterm-1-language",
+  "title": "Từ vựng, ngữ pháp và giao tiếp",
+  "focus": "mixed",
+  "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu.",
+  "position": 1,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Sở GD&ĐT Hà Nội – cấu trúc đề tiếng Anh (trắc nghiệm nhiều lựa chọn), tham khảo dạng câu",
+        "url": "https://tienphong.vn/ha-noi-cong-bo-cau-truc-dinh-dang-de-minh-hoa-7-mon-thi-lop-10-nam-2025-post1668154.tpo"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-gk1-05",
+      "type": "mcq",
+      "prompt": "My brother ___ football every Sunday afternoon.",
+      "options": [
+        "play",
+        "plays",
+        "is playing",
+        "playing"
+      ],
+      "answer": "plays",
+      "explanationVi": "Thói quen lặp lại (every Sunday) → hiện tại đơn; chủ ngữ ngôi 3 số ít my brother → plays.",
+      "skillTags": [
+        "grammar.present_simple"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-06",
+      "type": "mcq",
+      "prompt": "Look! The students ___ in the school garden now.",
+      "options": [
+        "plant trees",
+        "planted trees",
+        "are planting trees",
+        "plants trees"
+      ],
+      "answer": "are planting trees",
+      "explanationVi": "Look! và now báo hành động đang diễn ra → hiện tại tiếp diễn are planting.",
+      "skillTags": [
+        "grammar.present_continuous"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-07",
+      "type": "mcq",
+      "prompt": "We ___ maths on Mondays and Wednesdays.",
+      "options": [
+        "do",
+        "play",
+        "have",
+        "make"
+      ],
+      "answer": "have",
+      "explanationVi": "Collocation: have + môn học (have maths/English) nghĩa là có tiết học. Do homework, play sports.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-08",
+      "type": "mcq",
+      "prompt": "She always ___ her homework before dinner.",
+      "options": [
+        "does",
+        "makes",
+        "studies",
+        "has"
+      ],
+      "answer": "does",
+      "explanationVi": "Do homework là cụm cố định; không dùng make homework.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-09",
+      "type": "mcq",
+      "prompt": "There ___ a sofa and two armchairs in the living room.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "am"
+      ],
+      "answer": "is",
+      "explanationVi": "Với chủ ngữ liệt kê sau there, động từ chia theo danh từ đứng ngay sau: a sofa → there is.",
+      "skillTags": [
+        "grammar.there_is"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-10",
+      "type": "mcq",
+      "prompt": "The cat is sleeping ___ the bed. You can only see its tail.",
+      "options": [
+        "on",
+        "under",
+        "next",
+        "between"
+      ],
+      "answer": "under",
+      "explanationVi": "Chỉ thấy đuôi → con mèo nằm dưới gầm giường: under. Next phải đi với to; between cần hai vật.",
+      "skillTags": [
+        "grammar.preposition"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-11",
+      "type": "mcq",
+      "prompt": "This is ___ bedroom. It's my sister's room.",
+      "options": [
+        "Mai",
+        "Mai's",
+        "Mais'",
+        "of Mai"
+      ],
+      "answer": "Mai's",
+      "explanationVi": "Sở hữu cách với danh từ chỉ người số ít: Mai's bedroom.",
+      "skillTags": [
+        "grammar.possessive"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-12",
+      "type": "mcq",
+      "prompt": "My best friend is very ___. She always makes us laugh.",
+      "options": [
+        "shy",
+        "funny",
+        "boring",
+        "serious"
+      ],
+      "answer": "funny",
+      "explanationVi": "Makes us laugh (làm chúng tôi cười) → funny (vui tính).",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-13",
+      "type": "mcq",
+      "prompt": "Minh is ___. He often helps his classmates with their homework.",
+      "options": [
+        "kind",
+        "clever",
+        "lazy",
+        "confident"
+      ],
+      "answer": "kind",
+      "explanationVi": "Hay giúp đỡ bạn → kind (tốt bụng). Clever là thông minh, không nói về việc giúp người khác.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-14",
+      "type": "mcq",
+      "prompt": "I ___ my grandparents this weekend. I've already bought the bus ticket.",
+      "options": [
+        "visit",
+        "visits",
+        "am visiting",
+        "visited"
+      ],
+      "answer": "am visiting",
+      "explanationVi": "Kế hoạch đã sắp xếp trong tương lai gần (đã mua vé) → hiện tại tiếp diễn: am visiting.",
+      "skillTags": [
+        "grammar.present_continuous_future"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-15",
+      "type": "mcq",
+      "prompt": "___ does your new school have? – It has 30 classrooms.",
+      "options": [
+        "How much classrooms",
+        "How many classrooms",
+        "What classrooms",
+        "How classrooms"
+      ],
+      "answer": "How many classrooms",
+      "explanationVi": "Hỏi số lượng danh từ đếm được số nhiều → How many + N(s).",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-16",
+      "type": "mcq",
+      "prompt": "My house is ___ than my uncle's house, but it has a bigger garden.",
+      "options": [
+        "small",
+        "smallest",
+        "smaller",
+        "more small"
+      ],
+      "answer": "smaller",
+      "explanationVi": "Có than → so sánh hơn; tính từ ngắn small → smaller.",
+      "skillTags": [
+        "grammar.comparative"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-17",
+      "type": "mcq",
+      "prompt": "Sign: “QUIET PLEASE – EXAM IN PROGRESS”. What does it mean?",
+      "options": [
+        "You can talk loudly here.",
+        "Students are having a test, so don't make noise.",
+        "The exam is finished.",
+        "You must take an exam here."
+      ],
+      "answer": "Students are having a test, so don't make noise.",
+      "explanationVi": "In progress = đang diễn ra; quiet please = xin giữ trật tự → học sinh đang làm bài thi, đừng gây ồn.",
+      "skillTags": [
+        "vocab.signs"
+      ],
+      "difficulty": 2,
+      "group": "Chọn câu đúng nghĩa với biển báo"
+    },
+    {
+      "key": "g6-gk1-18",
+      "type": "mcq",
+      "prompt": "Sign in a school library: “NO FOOD OR DRINKS”. What does it mean?",
+      "options": [
+        "You can have lunch in the library.",
+        "You mustn't eat or drink in the library.",
+        "The library sells food and drinks.",
+        "There is no water in the library."
+      ],
+      "answer": "You mustn't eat or drink in the library.",
+      "explanationVi": "NO + danh từ trên biển báo = cấm. Không được ăn uống trong thư viện.",
+      "skillTags": [
+        "vocab.signs"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-19",
+      "type": "mcq",
+      "prompt": "Lan: “Would you like to come to my house this Saturday?” – Mai: “___”",
+      "options": [
+        "Yes, I do.",
+        "I'd love to. Thanks!",
+        "No, I wouldn't like.",
+        "You're welcome."
+      ],
+      "answer": "I'd love to. Thanks!",
+      "explanationVi": "Lời mời Would you like…? đáp bằng I'd love to (đồng ý) hoặc I'm sorry, I can't (từ chối). Không đáp Yes, I do.",
+      "skillTags": [
+        "vocab.expression"
+      ],
+      "difficulty": 2,
+      "group": "Chọn câu đáp lại phù hợp"
+    },
+    {
+      "key": "g6-gk1-20",
+      "type": "mcq",
+      "prompt": "Nam: “Your new school bag is really nice!” – Hoa: “___”",
+      "options": [
+        "Thank you.",
+        "Yes, please.",
+        "Not at all.",
+        "Never mind."
+      ],
+      "answer": "Thank you.",
+      "explanationVi": "Đáp lại lời khen bằng Thank you. Not at all đáp lại lời cảm ơn; Never mind đáp lời xin lỗi.",
+      "skillTags": [
+        "vocab.expression"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -469,21 +469,41 @@ export const exerciseFileSchema = z.object({
 });
 export type ExerciseFile = z.infer<typeof exerciseFileSchema>;
 
+export const TEST_TYPES = [
+  "midterm_1",
+  "final_1",
+  "midterm_2",
+  "final_2",
+  "comprehensive",
+  "ielts_listening",
+  "ielts_reading",
+  "ielts_mock",
+] as const;
+export type TestType = (typeof TEST_TYPES)[number];
+
+/** The skill of a single-skill IELTS test, whose parts are numbered Part 1–4 / Passage 1–3. */
+export function testSkill(type: TestType): "listening" | "reading" | null {
+  return type === "ielts_listening" ? "listening" : type === "ielts_reading" ? "reading" : null;
+}
+
 /**
- * An IELTS full test: listening parts (Sections 1–4) or reading passages
- * (1–3), each an exercise file, taken in one sitting with one timer. Parts of a
- * test are not listed again under "practise one part".
+ * A test taken in one sitting with one timer: a Foundation periodic test
+ * (sections of a grade's content) or an IELTS test (Listening parts, Reading
+ * passages, or a mini mock with both). Each part is an exercise file; parts of
+ * a test are not listed again as practice.
  */
 export const testFileSchema = z.object({
   kind: z.literal("test"),
   level: levelCodeSchema,
   slug,
   title: text,
-  skill: z.enum(["listening", "reading"]),
+  testType: z.enum(TEST_TYPES),
   position: z.number().int().min(0).default(0),
   instructions: z.string().optional(),
   timeLimitMin: z.number().int().positive(),
-  parts: z.array(slug).min(1).max(4),
+  /** Foundation: the textbook units the test covers. */
+  units: z.array(z.number().int().positive()).optional(),
+  parts: z.array(slug).min(1).max(12),
   meta: contentMetaSchema,
 });
 export type TestFile = z.infer<typeof testFileSchema>;

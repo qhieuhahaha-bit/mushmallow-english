@@ -15,6 +15,7 @@ import {
   type UnitsFile,
   type VocabularyFile,
   programOfLevel,
+  testSkill,
 } from "./schema";
 
 export interface RawContentFile {
@@ -81,7 +82,8 @@ function needsSources(path: string, where: string, meta: ContentMeta, problems: 
 export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle; problems: ContentProblem[] } {
   const problems: ContentProblem[] = [];
   const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [] };
-  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile> }[] = [];
+  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile> }[] =
+    [];
 
   // Pass 1: parse everything and collect the unit lists.
   for (const { path, data } of raw) {
@@ -277,7 +279,7 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
   return { bundle, problems };
 }
 
-/** Full tests: parts exist, match the skill, are in order and belong to one test only. */
+/** Tests: parts exist, are on the test's level, belong to one test only and suit its type. */
 function checkTests(bundle: ContentBundle, problems: ContentProblem[]) {
   const usedBy = new Map<string, string>();
   const slugs = new Set<string>();
@@ -286,19 +288,32 @@ function checkTests(bundle: ContentBundle, problems: ContentProblem[]) {
       problems.push({ path: t.path, where: "slug", message: `slug "${t.slug}" đã được dùng` });
     }
     slugs.add(t.slug);
+    const ielts = t.testType.startsWith("ielts_");
+    if (ielts !== (programOfLevel(t.level) === "ielts")) {
+      problems.push({ path: t.path, where: "testType", message: `loại đề ${t.testType} không hợp với cấp ${t.level}` });
+    }
+    const skill = testSkill(t.testType);
     let last = 0;
     t.parts.forEach((slug, i) => {
       const where = `parts[${i}]`;
       const ex = bundle.exercises.find((e) => e.slug === slug);
       if (!ex) return problems.push({ path: t.path, where, message: `không có bài "${slug}"` });
       if (ex.level !== t.level) problems.push({ path: t.path, where, message: `"${slug}" thuộc cấp ${ex.level}` });
-      const source = t.skill === "listening" ? ex.listening : ex.passage;
-      if (ex.focus !== t.skill || !source) {
-        problems.push({ path: t.path, where, message: `"${slug}" không phải bài ${t.skill}` });
+      if (ex.lessonSlug || ex.resolvedTopic?.unit) {
+        problems.push({ path: t.path, where, message: `"${slug}" đang là bài luyện của một bài học hoặc unit` });
       }
-      const n = t.skill === "listening" ? ex.listening?.section : ex.part;
-      if (!n || n <= last) problems.push({ path: t.path, where, message: `"${slug}" cần số phần lớn hơn phần trước` });
-      last = n ?? last;
+      if (skill) {
+        const source = skill === "listening" ? ex.listening : ex.passage;
+        if (ex.focus !== skill || !source) {
+          problems.push({ path: t.path, where, message: `"${slug}" không phải bài ${skill}` });
+        }
+        const n = skill === "listening" ? ex.listening?.section : ex.part;
+        if (!n || n <= last)
+          problems.push({ path: t.path, where, message: `"${slug}" cần số phần lớn hơn phần trước` });
+        last = n ?? last;
+      } else if (t.testType === "ielts_mock" && !ex.listening && !ex.passage) {
+        problems.push({ path: t.path, where, message: `"${slug}" cần là bài Listening hoặc Reading` });
+      }
       const other = usedBy.get(slug);
       if (other) problems.push({ path: t.path, where, message: `"${slug}" đã nằm trong đề ${other}` });
       usedBy.set(slug, t.slug);

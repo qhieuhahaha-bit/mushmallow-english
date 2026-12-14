@@ -1,0 +1,140 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-midterm-1-reading",
+  "title": "Đọc hiểu",
+  "focus": "reading",
+  "instructions": "Đọc đoạn văn rồi chọn câu trả lời đúng.",
+  "position": 3,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Sở GD&ĐT Hà Nội – cấu trúc đề tiếng Anh (trắc nghiệm nhiều lựa chọn), tham khảo dạng câu",
+        "url": "https://tienphong.vn/ha-noi-cong-bo-cau-truc-dinh-dang-de-minh-hoa-7-mon-thi-lop-10-nam-2025-post1668154.tpo"
+      }
+    ]
+  },
+  "passage": {
+    "title": "Phong's house",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Phong lives with his parents and his younger sister in a town house in Ha Noi. The house has three floors. On the first floor, there is a living room and a kitchen. Phong's family usually has dinner together in the kitchen."
+      },
+      {
+        "label": "B",
+        "text": "Phong's bedroom is on the second floor, next to his sister's room. In his room, there is a bed, a desk and a big bookshelf full of comic books. There is a poster of his favourite football team on the wall above the bed."
+      },
+      {
+        "label": "C",
+        "text": "Phong's favourite place is the small garden on the top floor. His mother grows vegetables and flowers there. In the evening, Phong likes reading books in the garden because it is quiet and cool."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-gk1-26",
+      "type": "mcq",
+      "prompt": "How many people are there in Phong's family?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": "Four",
+      "explanationVi": "Phong sống cùng bố mẹ và em gái → Phong, bố, mẹ, em gái = 4 người (đoạn A).",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Đọc đoạn văn và trả lời câu hỏi"
+    },
+    {
+      "key": "g6-gk1-27",
+      "type": "mcq",
+      "prompt": "Where does Phong's family usually have dinner?",
+      "options": [
+        "In the living room",
+        "In the kitchen",
+        "In the garden",
+        "In Phong's bedroom"
+      ],
+      "answer": "In the kitchen",
+      "explanationVi": "Đoạn A: “Phong's family usually has dinner together in the kitchen.”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-28",
+      "type": "mcq",
+      "prompt": "What is on the wall above Phong's bed?",
+      "options": [
+        "A bookshelf",
+        "A clock",
+        "A poster",
+        "A picture of his family"
+      ],
+      "answer": "A poster",
+      "explanationVi": "Đoạn B: “There is a poster of his favourite football team on the wall above the bed.”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-29",
+      "type": "mcq",
+      "prompt": "Who grows vegetables in the garden?",
+      "options": [
+        "Phong",
+        "Phong's father",
+        "Phong's mother",
+        "Phong's sister"
+      ],
+      "answer": "Phong's mother",
+      "explanationVi": "Đoạn C: “His mother grows vegetables and flowers there.”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g6-gk1-30",
+      "type": "mcq",
+      "prompt": "Why does Phong like reading in the garden?",
+      "options": [
+        "It is big and sunny.",
+        "It is quiet and cool.",
+        "His sister reads there too.",
+        "There is a bookshelf there."
+      ],
+      "answer": "It is quiet and cool.",
+      "explanationVi": "Đoạn C: “…because it is quiet and cool.”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

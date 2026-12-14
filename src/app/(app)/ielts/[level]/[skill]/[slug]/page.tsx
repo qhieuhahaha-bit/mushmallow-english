@@ -11,7 +11,7 @@ import { ExerciseRunner } from "@/components/exercise/exercise-runner";
 import { LessonProgressButton } from "@/components/foundation/lesson-progress";
 import { ListeningView } from "@/components/ielts/listening-view";
 import { ReadingView } from "@/components/ielts/reading-view";
-import { TestView } from "@/components/ielts/test-view";
+import { TestPage } from "@/components/exam/test-page";
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -27,11 +27,11 @@ import {
   ieltsPractice,
   ieltsTests,
   ieltsTopics,
-  partNumber,
   type IeltsTest,
   type IeltsTopic,
 } from "@/lib/content/ielts";
 import { toPublicQuestion } from "@/lib/content/repository";
+import { findTest } from "@/lib/content/tests";
 import { getLessonStatus } from "@/lib/learning/progress";
 import { flashcardFromItem } from "@/lib/learning/vocab";
 import { findIeltsLevel, IELTS_LEVELS, skillsForLevel, type IeltsLevel, type SectionDef } from "@/lib/navigation";
@@ -319,39 +319,5 @@ function PracticeView({ r }: { r: Extract<Resolved, { kind: "practice" }> }) {
 }
 
 function FullTestView({ r }: { r: Extract<Resolved, { kind: "test" }> }) {
-  const { test, level } = r;
-  const total = test.partFiles.reduce((n, e) => n + e.questions.length, 0);
-  const sources = [...new Set(test.partFiles.flatMap((e) => e.meta.sources))];
-  return (
-    <>
-      <PageHeader
-        eyebrow={
-          <span className="flex flex-wrap items-center gap-2">
-            <Badge variant={level.tone}>IELTS {level.title}</Badge>
-            <Badge variant="butter">Full test</Badge>
-            <span>
-              {total} câu · {test.timeLimitMin} phút
-            </span>
-          </span>
-        }
-        title={test.title}
-        description={test.instructions}
-      />
-      <ContentProvenance meta={{ ...test.meta, sources: test.meta.sources.length ? test.meta.sources : sources }} />
-      <TestView
-        slug={test.slug}
-        skill={test.skill}
-        timeLimitMin={test.timeLimitMin}
-        parts={test.partFiles.map((e) => ({
-          slug: e.slug,
-          number: partNumber(e) ?? 0,
-          title: e.title,
-          questions: e.questions.map(toPublicQuestion),
-          passage: e.passage,
-          listening: e.listening,
-          study: e.study,
-        }))}
-      />
-    </>
-  );
+  return <TestPage test={findTest(r.test.slug)!} levelLabel={`IELTS ${r.level.title}`} />;
 }

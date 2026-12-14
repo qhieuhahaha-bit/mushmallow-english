@@ -40,13 +40,13 @@ const TYPE_LABEL: Record<PublicQuestion["type"], string> = {
 
 export type Evidence = { ref: string; quote: string };
 
-function initialResponses(questions: PublicQuestion[]): Responses {
+export function initialResponses(questions: PublicQuestion[]): Responses {
   return Object.fromEntries(
     questions.flatMap((q) => (q.type === "sentence_transformation" ? [[q.key, `${q.lead} `]] : [])),
   );
 }
 
-function isAnswered(q: PublicQuestion, value: string | undefined) {
+export function isAnswered(q: PublicQuestion, value: string | undefined) {
   if (!value?.trim()) return false;
   if (q.type === "sentence_transformation") return value.trim() !== q.lead.trim();
   return true;
@@ -192,8 +192,9 @@ export function ScoreSummary({ result, loginHref }: { result: Extract<GradeResul
               Band ước lượng: {result.band.toLocaleString("vi-VN", { minimumFractionDigits: 1 })}{" "}
             </span>
           )}
-          (quy đổi từ tỉ lệ đúng theo bảng điểm {result.skill === "listening" ? "Listening" : "Academic Reading"} công
-          bố phổ biến, chỉ để tham khảo{result.fullTest ? "" : "; bài ngắn nên sai số lớn"}).
+          {result.skill
+            ? `(quy đổi từ tỉ lệ đúng theo bảng điểm ${result.skill === "listening" ? "Listening" : "Academic Reading"} công bố phổ biến, chỉ để tham khảo${result.fullTest ? "" : "; bài ngắn nên sai số lớn"}).`
+            : "chung = trung bình band các kỹ năng, mỗi kỹ năng quy đổi theo bảng điểm công bố phổ biến. Đề rút gọn nên chỉ để tham khảo."}
         </p>
       )}
       {result.saved ? (
@@ -211,7 +212,7 @@ export function ScoreSummary({ result, loginHref }: { result: Extract<GradeResul
   );
 }
 
-function QuestionCard({
+export function QuestionCard({
   index,
   question: q,
   value,
