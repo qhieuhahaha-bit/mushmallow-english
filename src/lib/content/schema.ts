@@ -508,11 +508,44 @@ export const testFileSchema = z.object({
 });
 export type TestFile = z.infer<typeof testFileSchema>;
 
+/**
+ * An IELTS Writing or Speaking prompt the learner answers and the AI marks.
+ * Writing task 1 may carry a table of data; speaking part 2 a cue card.
+ */
+export const promptFileSchema = z.object({
+  kind: z.literal("prompt"),
+  level: levelCodeSchema,
+  slug,
+  skill: z.enum(["writing", "speaking"]),
+  /** "task1", "task2" for writing; "part1", "part2", "part3" for speaking. */
+  task: z.enum(["task1", "task2", "part1", "part2", "part3"]),
+  title: text,
+  position: z.number().int().min(0).default(0),
+  /** The question as the learner reads it. */
+  text,
+  /** Writing task 1: the data to describe, as a table. */
+  visual: z
+    .object({
+      caption: text,
+      headers: z.array(text).min(2),
+      rows: z.array(z.array(text).min(2)).min(1),
+    })
+    .optional(),
+  /** Speaking part 2: "You should say" points. */
+  cueCard: z.array(text).optional(),
+  /** Suggested length: words for writing, seconds for speaking. */
+  target: z.object({ min: z.number().int().positive(), max: z.number().int().positive() }),
+  timeLimitMin: z.number().int().positive().optional(),
+  meta: contentMetaSchema,
+});
+export type PromptFile = z.infer<typeof promptFileSchema>;
+
 export const contentFileSchema = z.discriminatedUnion("kind", [
   unitsFileSchema,
   lessonFileSchema,
   vocabularyFileSchema,
   exerciseFileSchema,
   testFileSchema,
+  promptFileSchema,
 ]);
 export type ContentFile = z.infer<typeof contentFileSchema>;

@@ -1,0 +1,59 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "beginner",
+  "slug": "ib-wp-t1-student-transport",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: How students travel",
+  "position": 2,
+  "text": "The table shows how students in one school travelled to school in 2010 and in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Percentage of students using each kind of transport",
+    "headers": [
+      "Transport",
+      "2010",
+      "2020"
+    ],
+    "rows": [
+      [
+        "Walking",
+        "35",
+        "20"
+      ],
+      [
+        "Bicycle",
+        "25",
+        "30"
+      ],
+      [
+        "Bus",
+        "30",
+        "35"
+      ],
+      [
+        "Car",
+        "10",
+        "15"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

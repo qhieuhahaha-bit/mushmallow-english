@@ -16,6 +16,7 @@ import {
   ieltsTopics,
   partNumber,
 } from "@/lib/content/ielts";
+import { promptsFor } from "@/lib/content/prompts";
 import { findIeltsLevel, IELTS_LEVELS, skillsForLevel, type IeltsLevel } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 
@@ -85,6 +86,7 @@ export default async function IeltsSkillPage(props: Props) {
         title={skill.title}
         description={skill.description}
       />
+      {(skill.slug === "writing" || skill.slug === "speaking") && <Prompts level={level} skill={skill.slug} />}
       {content.kind === "lessons" && <Lessons level={level} skill={skill.slug} kind={content.lessonKind} />}
       {content.kind === "topics" && <Topics level={level} />}
       {content.kind === "practice" && <Practice level={level} skill={skill.slug} focus={content.focus} />}
@@ -267,5 +269,40 @@ function Practice({ level, skill, focus }: { level: IeltsLevel; skill: string; f
         })}
       </section>
     </div>
+  );
+}
+
+function Prompts({ level, skill }: { level: IeltsLevel; skill: "writing" | "speaking" }) {
+  const prompts = promptsFor(level.slug, skill);
+  if (!prompts.length) return null;
+  return (
+    <section aria-labelledby="ai-practice" className="space-y-3">
+      <div>
+        <h2 id="ai-practice" className="text-xl font-semibold">
+          Luyện đề và nhờ AI chữa bài
+        </h2>
+        <p className="text-sm text-muted-foreground">
+          Chọn một đề, làm bài, AI trả band ước lượng và sửa lỗi bằng tiếng Việt. Cần đăng nhập.
+        </p>
+      </div>
+      <ol className="grid gap-3 md:grid-cols-2">
+        {prompts.map((p) => (
+          <li key={p.slug}>
+            <Link href={`/ielts/${level.slug}/${skill}/${p.slug}`} className={linkCard}>
+              <div className="min-w-0 flex-1 space-y-1">
+                <p lang="en" className="text-lg font-semibold">
+                  {p.title}
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  {p.task.replace("task", "Task ").replace("part", "Part ")} · {p.target.min}–{p.target.max} từ
+                </p>
+                <ReviewStatusBadge status={p.meta.reviewStatus} />
+              </div>
+              <Arrow />
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }

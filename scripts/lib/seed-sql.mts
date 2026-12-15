@@ -223,5 +223,11 @@ values (${lit(t.slug)}, (select id from public.programs where code = ${lit(progr
 on conflict (slug) do update set program_id = excluded.program_id, level_id = excluded.level_id, test_type = excluded.test_type,
   title = excluded.title, duration_min = excluded.duration_min, blueprint = excluded.blueprint, scoring = excluded.scoring;`);
   }
+  for (const pr of bundle.prompts) {
+    sql.push(`insert into public.prompts (slug, skill, task, level_id, text, visual, cue_card)
+values (${lit(pr.slug)}, ${lit(pr.skill)}, ${lit(pr.task)}, ${level(pr.level)}, ${lit(pr.text)}, ${pr.visual ? json(pr.visual) : "null"}, ${pr.cueCard ? json(pr.cueCard) : "null"})
+on conflict (slug) do update set skill = excluded.skill, task = excluded.task, level_id = excluded.level_id, text = excluded.text,
+  visual = excluded.visual, cue_card = excluded.cue_card;`);
+  }
   return sql;
 }
