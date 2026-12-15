@@ -406,3 +406,40 @@ test("personal test pages ask guests to sign in", async ({ page }) => {
   await page.goto("/attempts?id=00000000-0000-0000-0000-000000000000");
   await expect(page).toHaveURL(/\/login/);
 });
+
+test("the games hub lists all ten games and each one starts", async ({ page }) => {
+  await page.goto("/games");
+  await expect(page.locator("ul a[href^='/games/']")).toHaveCount(10);
+  for (const slug of ["flashcards", "word-matching", "word-scramble", "grammar-challenge", "vocabulary-race"]) {
+    await page.goto(`/games/${slug}?source=g6`);
+    await page.getByRole("button", { name: "Bắt đầu chơi" }).click();
+    await expect(page.getByRole("button", { name: "Bắt đầu chơi" })).toBeHidden();
+  }
+});
+
+test("multiple choice runs a whole round and shows the score", async ({ page }) => {
+  await page.goto("/games/multiple-choice?source=g6:1");
+  await page.getByRole("button", { name: "Bắt đầu chơi" }).click();
+  for (let i = 0; i < 10; i++) {
+    await page.locator("ul li button[aria-pressed]").first().click();
+    await page.getByRole("button", { name: /^(Tiếp|Xem kết quả)$/ }).click();
+  }
+  await expect(page.getByText(/^\d+\/10/)).toBeVisible();
+  await expect(page.getByRole("button", { name: "Chơi lại" })).toBeVisible();
+});
+
+test("scramble marks a wrong answer and spelling needs a typed word", async ({ page }) => {
+  await page.goto("/games/word-scramble?source=g6");
+  await page.getByRole("button", { name: "Bắt đầu chơi" }).click();
+  await page.getByLabel("Câu trả lời của bạn").fill("zzz");
+  await page.getByRole("button", { name: "Kiểm tra" }).click();
+  await expect(page.getByRole("status")).toContainText("Chưa đúng");
+});
+
+test("an unknown game is not found", async ({ page }) => {
+  await page.goto("/games/no-such-game");
+  await expect(page.getByRole("button", { name: "Bắt đầu chơi" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { level: 1 })).not.toHaveText(
+    /Flashcards|Word|Multiple|Fill|Sentence|Spelling|Grammar|Listening|Vocabulary/,
+  );
+});

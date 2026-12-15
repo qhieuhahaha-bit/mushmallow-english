@@ -16,7 +16,8 @@ import {
   unitsOf,
   wordListsFor,
 } from "@/lib/content/repository";
-import { LATER_PHASE, parseGrade } from "@/lib/foundation";
+import { parseGrade } from "@/lib/foundation";
+import { testsForLevel } from "@/lib/content/tests";
 import { FOUNDATION_SECTIONS, GRADES, gradeStage, type Grade } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 
@@ -46,6 +47,11 @@ function sectionCount(grade: Grade, slug: string): string | null {
     const list = exercisesFor(grade);
     return list.length ? `${list.length} bài · ${list.reduce((s, e) => s + e.questions.length, 0)} câu` : null;
   }
+  if (slug === "tests") {
+    const n = testsForLevel(`g${grade}`).length;
+    return n ? `${n} đề` : null;
+  }
+  if (slug === "games") return wordListsFor(grade, "vocabulary").length ? "10 trò chơi" : null;
   return null;
 }
 
@@ -80,7 +86,6 @@ export default async function GradePage(props: PageProps<"/foundation/[grade]">)
             const tone = TONE_CLASSES[s.tone];
             const Icon = s.icon;
             const count = sectionCount(grade, s.slug);
-            const later = LATER_PHASE[s.slug];
             return (
               <li key={s.slug}>
                 <Link
@@ -102,13 +107,7 @@ export default async function GradePage(props: PageProps<"/foundation/[grade]">)
                     </p>
                     <p className="pt-1 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
                     <div className="pt-2">
-                      {later ? (
-                        <Badge variant="muted">Mở ở Phase {later}</Badge>
-                      ) : count ? (
-                        <Badge variant="sage">{count}</Badge>
-                      ) : (
-                        <Badge variant="muted">Đang biên soạn</Badge>
-                      )}
+                      {count ? <Badge variant="sage">{count}</Badge> : <Badge variant="muted">Đang biên soạn</Badge>}
                     </div>
                   </div>
                   <ArrowRight

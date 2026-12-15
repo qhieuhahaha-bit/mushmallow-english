@@ -113,7 +113,10 @@ export function FlashcardDeck({ items, emptyText }: { items: FlashcardItem[]; em
         <Callout tone={message.tone} title={message.tone === "info" ? "Bạn đang học thử" : "Chưa lưu được"}>
           {message.text}{" "}
           {message.tone === "info" && (
-            <Link href={`/login?next=${encodeURIComponent(pathname)}`} className="font-medium underline underline-offset-4">
+            <Link
+              href={`/login?next=${encodeURIComponent(pathname)}`}
+              className="font-medium underline underline-offset-4"
+            >
               Đăng nhập
             </Link>
           )}

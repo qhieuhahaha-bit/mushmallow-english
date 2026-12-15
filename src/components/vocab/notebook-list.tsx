@@ -33,8 +33,7 @@ export function NotebookList({ entries: initial }: { entries: NotebookEntry[] })
       (e) =>
         e.item &&
         (type === "all" || e.item.ref.type === type) &&
-        (!q ||
-          normalizeForSearch(`${e.item.ref.headword} ${e.item.meaningVi} ${e.note ?? ""}`).includes(q)),
+        (!q || normalizeForSearch(`${e.item.ref.headword} ${e.item.meaningVi} ${e.note ?? ""}`).includes(q)),
     );
   }, [entries, query, type]);
 
@@ -44,7 +43,10 @@ export function NotebookList({ entries: initial }: { entries: NotebookEntry[] })
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
         <div className="relative min-w-56 flex-1">
-          <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+          <Search
+            className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
+            aria-hidden
+          />
           <Input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -132,7 +134,13 @@ function EntryCard({ entry, onRemoved }: { entry: NotebookEntry; onRemoved: () =
             <SpeakButton text={item.ref.headword} />
           </p>
         </div>
-        <Button size="icon" variant="ghost" onClick={remove} disabled={pending} aria-label={`Xoá “${item.ref.headword}” khỏi sổ`}>
+        <Button
+          size="icon"
+          variant="ghost"
+          onClick={remove}
+          disabled={pending}
+          aria-label={`Xoá “${item.ref.headword}” khỏi sổ`}
+        >
           {pending ? <Loader2 className="animate-spin" aria-hidden /> : <Trash2 aria-hidden />}
         </Button>
       </div>

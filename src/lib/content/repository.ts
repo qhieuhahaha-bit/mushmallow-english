@@ -5,7 +5,14 @@ import { join } from "node:path";
 import type { Grade } from "@/lib/navigation";
 
 import { loadContentFiles } from "./load";
-import { OPTION_IDS, type ExerciseFile, type LessonFile, type LexicalItem, type Question, type VocabularyFile } from "./schema";
+import {
+  OPTION_IDS,
+  type ExerciseFile,
+  type LessonFile,
+  type LexicalItem,
+  type Question,
+  type VocabularyFile,
+} from "./schema";
 import { formatProblems, validateContent, type ContentBundle, type Topic } from "./validate";
 
 /**
@@ -121,12 +128,7 @@ type ChoiceType =
   | "matching_info"
   | "matching_features";
 type GapType =
-  | "gap_fill"
-  | "word_form"
-  | "sentence_completion"
-  | "summary_completion"
-  | "short_answer"
-  | "form_completion";
+  "gap_fill" | "word_form" | "sentence_completion" | "summary_completion" | "short_answer" | "form_completion";
 
 export type PublicQuestion = { key: string; prompt: string; group?: string } & (
   | { type: ChoiceType; options: { id: string; text: string }[] }

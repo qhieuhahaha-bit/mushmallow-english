@@ -36,7 +36,10 @@ export function SaveWordButton({ word }: { word: WordRef }) {
         <span role="status" className="max-w-56 text-right text-xs text-muted-foreground">
           {state.guest ? (
             <>
-              <Link href={`/login?next=${encodeURIComponent(pathname)}`} className="font-medium underline underline-offset-4">
+              <Link
+                href={`/login?next=${encodeURIComponent(pathname)}`}
+                className="font-medium underline underline-offset-4"
+              >
                 Đăng nhập
               </Link>{" "}
               để lưu từ vào sổ.

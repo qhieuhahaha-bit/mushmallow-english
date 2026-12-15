@@ -19,9 +19,6 @@ export function sectionKind(slug: string): SectionKind {
   return "later";
 }
 
-/** The phase that builds the sections not done in Phase 3. */
-export const LATER_PHASE: Record<string, number> = { tests: 5, games: 6 };
-
 export const FOCUS_LABEL: Record<string, string> = {
   grammar: "Ngữ pháp",
   vocabulary: "Từ vựng",
