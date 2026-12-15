@@ -439,7 +439,5 @@ test("scramble marks a wrong answer and spelling needs a typed word", async ({ p
 test("an unknown game is not found", async ({ page }) => {
   await page.goto("/games/no-such-game");
   await expect(page.getByRole("button", { name: "Bắt đầu chơi" })).toHaveCount(0);
-  await expect(page.getByRole("heading", { level: 1 })).not.toHaveText(
-    /Flashcards|Word|Multiple|Fill|Sentence|Spelling|Grammar|Listening|Vocabulary/,
-  );
+  await expect(page.getByText(/Không tìm thấy|không tồn tại|404/i).first()).toBeVisible();
 });
