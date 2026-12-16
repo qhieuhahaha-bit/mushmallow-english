@@ -12,6 +12,7 @@ import {
   type LessonFile,
   type LevelCode,
   type TestFile,
+  type PromptFile,
   type UnitsFile,
   type VocabularyFile,
   programOfLevel,
@@ -47,6 +48,7 @@ export interface ContentBundle {
   vocabulary: Placed<VocabularyFile>[];
   exercises: Placed<ExerciseFile>[];
   tests: (TestFile & { path: string })[];
+  prompts: (PromptFile & { path: string })[];
 }
 
 function checkBlocks(path: string, blocks: Block[], problems: ContentProblem[]) {
@@ -81,8 +83,8 @@ function needsSources(path: string, where: string, meta: ContentMeta, problems: 
 
 export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle; problems: ContentProblem[] } {
   const problems: ContentProblem[] = [];
-  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [] };
-  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile> }[] =
+  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [], prompts: [] };
+  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile | PromptFile> }[] =
     [];
 
   // Pass 1: parse everything and collect the unit lists.
@@ -109,6 +111,24 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
     } else if (file.kind === "test") {
       needsSources(path, "meta", file.meta, problems);
       bundle.tests.push({ ...file, path });
+    } else if (file.kind === "prompt") {
+      needsSources(path, "meta", file.meta, problems);
+      if (programOfLevel(file.level) !== "ielts") {
+        problems.push({ path, where: "level", message: "đề viết và nói hiện chỉ dành cho IELTS" });
+      }
+      const okTask = file.skill === "writing" ? ["task1", "task2"] : ["part1", "part2", "part3"];
+      if (!okTask.includes(file.task)) {
+        problems.push({ path, where: "task", message: `${file.skill} chỉ có ${okTask.join(", ")}` });
+      }
+      if (file.target.min > file.target.max) problems.push({ path, where: "target", message: "min lớn hơn max" });
+      if (file.cueCard && file.task !== "part2") problems.push({ path, where: "cueCard", message: "cue card chỉ dùng cho part2" });
+      if (file.visual && file.task !== "task1") problems.push({ path, where: "visual", message: "bảng số liệu chỉ dùng cho task1" });
+      file.visual?.rows.forEach((r, i) => {
+        if (r.length !== file.visual!.headers.length) {
+          problems.push({ path, where: `visual.rows[${i}]`, message: "số ô không khớp số cột" });
+        }
+      });
+      bundle.prompts.push({ ...file, path });
     } else {
       parsed.push({ path, file });
     }
@@ -276,6 +296,11 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
     }
   }
   checkTests(bundle, problems);
+  const promptSlugs = new Set<string>();
+  for (const pr of bundle.prompts) {
+    if (promptSlugs.has(pr.slug)) problems.push({ path: pr.path, where: "slug", message: `slug "${pr.slug}" đã được dùng` });
+    promptSlugs.add(pr.slug);
+  }
   return { bundle, problems };
 }
 

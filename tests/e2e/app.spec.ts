@@ -441,3 +441,19 @@ test("an unknown game is not found", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Bắt đầu chơi" })).toHaveCount(0);
   await expect(page.getByText(/Không tìm thấy|không tồn tại|404/i).first()).toBeVisible();
 });
+
+test("writing practice lists prompts and a guest is asked to sign in", async ({ page }) => {
+  await page.goto("/ielts/beginner/writing");
+  await page.getByRole("link", { name: /Task 2|homework/i }).first().click();
+  await expect(page.getByRole("button", { name: "Gửi cho AI chấm" })).toBeDisabled();
+  await page.getByLabel("Bài viết của bạn").fill(Array(40).fill("word").join(" "));
+  await page.getByRole("button", { name: "Gửi cho AI chấm" }).click();
+  await expect(page.getByRole("alert").filter({ hasText: "Bạn cần đăng nhập" })).toBeVisible();
+  await expect(page.locator("#main").getByRole("link", { name: "Đăng nhập" })).toBeVisible();
+});
+
+test("a speaking prompt shows the cue card and the pronunciation note", async ({ page }) => {
+  await page.goto("/ielts/beginner/speaking/ib-sp-p2-a-teacher");
+  await expect(page.getByRole("button", { name: "Gửi cho AI chấm" })).toBeVisible();
+  await expect(page.getByText("Phát âm chưa được đánh giá")).toBeVisible();
+});

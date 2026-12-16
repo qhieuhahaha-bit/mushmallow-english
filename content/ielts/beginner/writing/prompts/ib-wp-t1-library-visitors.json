@@ -1,0 +1,70 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "beginner",
+  "slug": "ib-wp-t1-library-visitors",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Library visitors",
+  "position": 1,
+  "text": "The table shows how many people visited a town library each day of one week.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Visitors to Riverton Library, one week in May",
+    "headers": [
+      "Day",
+      "Morning",
+      "Afternoon",
+      "Evening"
+    ],
+    "rows": [
+      [
+        "Monday",
+        "45",
+        "80",
+        "30"
+      ],
+      [
+        "Wednesday",
+        "50",
+        "95",
+        "40"
+      ],
+      [
+        "Friday",
+        "60",
+        "120",
+        "75"
+      ],
+      [
+        "Saturday",
+        "130",
+        "150",
+        "20"
+      ],
+      [
+        "Sunday",
+        "0",
+        "110",
+        "0"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

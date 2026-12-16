@@ -108,6 +108,33 @@ begin
     then raise exception 'GAME TEST FAILED: daily cap or level'; end if;
   perform set_config('request.jwt.claims', '{}', true);
   raise notice 'ok - games credit XP, level and streak with caps';
+  -- AI feedback: quota, refund, and saving a submission with its marking.
+  insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000f1', 'f1@example.test');
+  perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000f1","role":"authenticated"}', true);
+  if not (public.use_ai_quota('writing', 2) ->> 'allowed')::boolean then raise exception 'AI TEST FAILED: first slot'; end if;
+  if not (public.use_ai_quota('writing', 2) ->> 'allowed')::boolean then raise exception 'AI TEST FAILED: second slot'; end if;
+  if (public.use_ai_quota('writing', 2) ->> 'allowed')::boolean then raise exception 'AI TEST FAILED: limit not enforced'; end if;
+  perform public.refund_ai_quota('writing');
+  if not (public.use_ai_quota('writing', 2) ->> 'allowed')::boolean then raise exception 'AI TEST FAILED: refund'; end if;
+  if (public.use_ai_quota('speaking', 1) ->> 'allowed')::boolean is not true then raise exception 'AI TEST FAILED: features are separate'; end if;
+  perform public.add_ai_tokens('writing', 1200, 800);
+  if (select input_tokens + output_tokens from public.ai_usage where feature = 'writing' and user_id = '00000000-0000-0000-0000-0000000000f1') <> 2000
+    then raise exception 'AI TEST FAILED: tokens'; end if;
+  if public.save_writing_submission('ib-wp-t2-homework', 'I think homework is good for students.', '{"overall":4}', 'test-model', 600) is null
+    then raise exception 'AI TEST FAILED: save writing'; end if;
+  if (select word_count from public.writing_submissions where user_id = '00000000-0000-0000-0000-0000000000f1') <> 7
+     or (select prompt_id from public.writing_submissions where user_id = '00000000-0000-0000-0000-0000000000f1') is null
+    then raise exception 'AI TEST FAILED: writing row'; end if;
+  perform public.save_speaking_submission('no-such-prompt', 'I live in Hanoi.', '{"overall":4}');
+  if (select count(*) from public.speaking_submissions where user_id = '00000000-0000-0000-0000-0000000000f1' and prompt_id is null) <> 1
+    then raise exception 'AI TEST FAILED: speaking row'; end if;
+  perform set_config('request.jwt.claims', '{}', true);
+  begin
+    perform public.use_ai_quota('writing', 5);
+    raise exception 'AI TEST FAILED: guest allowed';
+  exception when sqlstate '28000' then null;
+  end;
+  raise notice 'ok - AI quota, refund and submissions';
 end;
 $$;
 SQL

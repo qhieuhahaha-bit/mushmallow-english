@@ -31,6 +31,8 @@ import {
   type IeltsTopic,
 } from "@/lib/content/ielts";
 import { toPublicQuestion } from "@/lib/content/repository";
+import { findPrompt, promptsFor } from "@/lib/content/prompts";
+import { PromptView } from "@/components/ai/prompt-view";
 import { findTest } from "@/lib/content/tests";
 import { getLessonStatus } from "@/lib/learning/progress";
 import { flashcardFromItem } from "@/lib/learning/vocab";
@@ -44,7 +46,10 @@ export function generateStaticParams() {
       const c = IELTS_SKILL_CONTENT[skill.slug];
       const slugs =
         c.kind === "lessons"
-          ? ieltsLessons(level.slug, c.lessonKind).map((l) => l.slug)
+          ? [
+              ...ieltsLessons(level.slug, c.lessonKind).map((l) => l.slug),
+              ...(skill.slug === "writing" || skill.slug === "speaking" ? promptsFor(level.slug, skill.slug).map((p) => p.slug) : []),
+            ]
           : c.kind === "topics"
             ? ieltsTopics(level.slug).map((t) => t.topic.slug)
             : [...ieltsPractice(level.slug, c.focus), ...ieltsTests(level.slug, c.focus)].map((e) => e.slug);
@@ -60,6 +65,7 @@ type Resolved = { level: IeltsLevel; skill: SectionDef } & (
   | { kind: "topic"; topic: IeltsTopic }
   | { kind: "practice"; exercise: Practice }
   | { kind: "test"; test: IeltsTest }
+  | { kind: "prompt"; prompt: NonNullable<ReturnType<typeof findPrompt>> }
 );
 
 async function resolve(props: Props): Promise<Resolved | null> {
@@ -71,6 +77,8 @@ async function resolve(props: Props): Promise<Resolved | null> {
   if (c.kind === "lessons") {
     const siblings = ieltsLessons(level.slug, c.lessonKind);
     const lesson = siblings.find((l) => l.slug === params.slug);
+    const prompt = findPrompt(params.slug);
+    if (!lesson && prompt && prompt.level === level.slug && prompt.skill === skill.slug) return { level, skill, kind: "prompt", prompt };
     return lesson ? { level, skill, kind: "lesson", lesson, siblings } : null;
   }
   if (c.kind === "topics") {
@@ -90,6 +98,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   if (r.kind === "lesson") return { title: `${r.lesson.titleEn} · ${where}`, description: r.lesson.summary };
   if (r.kind === "topic") return { title: `Từ vựng: ${r.topic.topic.titleEn} · ${where}` };
   if (r.kind === "test") return { title: `${r.test.title} · ${where}` };
+  if (r.kind === "prompt") return { title: `${r.prompt.title} · ${where}` };
   return { title: `${r.exercise.title} · ${where}` };
 }
 
@@ -107,6 +116,7 @@ export default async function IeltsItemPage(props: Props) {
       {r.kind === "topic" && <TopicView r={r} />}
       {r.kind === "practice" && <PracticeView r={r} />}
       {r.kind === "test" && <FullTestView r={r} />}
+      {r.kind === "prompt" && <PromptView prompt={r.prompt} levelLabel={`IELTS ${r.level.title}`} tone={r.level.tone} />}
     </div>
   );
 }
