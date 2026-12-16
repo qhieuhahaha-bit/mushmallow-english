@@ -79,8 +79,35 @@ begin
         where a.user_id = '00000000-0000-0000-0000-0000000000c1') <> 40
     or (select count(*) from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000c1') <> 1
     then raise exception 'TEST GRADING FAILED: saved attempt is wrong'; end if;
-  perform set_config('request.jwt.claims', '', true);
+  perform set_config('request.jwt.claims', '{}', true);
   raise notice 'ok - whole tests graded as one attempt with tags, flags and mistakes';
+  -- Learning Games: XP is computed by the server, capped, and credited to user_stats.
+  if (public.finish_game('word-matching', 'g6', 8, 10, 60) ->> 'saved')::boolean
+     or (public.finish_game('word-matching', 'g6', 5, 5) ->> 'xp')::int <> 15
+     or (public.finish_game('word-matching', 'g6', 999, 10) ->> 'xp')::int <> 25
+    then raise exception 'GAME TEST FAILED: guest result'; end if;
+  begin
+    perform public.finish_game('no-such-game', 'g6', 1, 1);
+    raise exception 'GAME TEST FAILED: unknown game accepted';
+  exception when no_data_found then null;
+  end;
+  insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000d1', 'd1@example.test');
+  perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000d1","role":"authenticated"}', true);
+  if (public.finish_game('multiple-choice', 'g6', 7, 10, 90) ->> 'xp')::int <> 14 then raise exception 'GAME TEST FAILED: xp'; end if;
+  if (select xp from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 14
+     or (select streak_current from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 1
+     or (select count(*) from public.game_sessions where user_id = '00000000-0000-0000-0000-0000000000d1' and xp_earned = 14 and accuracy = 70) <> 1
+    then raise exception 'GAME TEST FAILED: XP not credited'; end if;
+  -- A second game the same day keeps the streak at 1; the daily cap stops XP at 400.
+  perform public.finish_game('multiple-choice', 'g6', 5, 5);
+  if (select streak_current from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 1
+    then raise exception 'GAME TEST FAILED: streak counted twice in a day'; end if;
+  for i in 1..30 loop perform public.finish_game('vocabulary-race', 'g6', 30, 30); end loop;
+  if (select xp from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 400
+     or (select level from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 5
+    then raise exception 'GAME TEST FAILED: daily cap or level'; end if;
+  perform set_config('request.jwt.claims', '{}', true);
+  raise notice 'ok - games credit XP, level and streak with caps';
 end;
 $$;
 SQL

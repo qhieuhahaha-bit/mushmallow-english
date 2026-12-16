@@ -5,8 +5,9 @@ import { ArrowRight, ChevronLeft, Clock3, ListChecks } from "lucide-react";
 
 import { ReviewStatusBadge } from "@/components/content/review-status-badge";
 import { PageHeader } from "@/components/page-header";
-import { ComingSoon } from "@/components/states/coming-soon";
 import { TestTypeGrid } from "@/components/exam/test-list";
+import { GameCard } from "@/components/games/game-card";
+import { GAMES } from "@/lib/games/types";
 import { FOUNDATION_TEST_TYPES, testsForLevel } from "@/lib/content/tests";
 import { EmptyState } from "@/components/states/empty-state";
 import { Badge } from "@/components/ui/badge";
@@ -22,7 +23,7 @@ import {
   wordListsFor,
 } from "@/lib/content/repository";
 import { wordAnchor } from "@/lib/anchors";
-import { findSection, FOCUS_LABEL, LATER_PHASE, parseGrade, sectionKind } from "@/lib/foundation";
+import { findSection, FOCUS_LABEL, parseGrade, sectionKind } from "@/lib/foundation";
 import { FOUNDATION_SECTIONS, GRADES, type Grade } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 
@@ -264,11 +265,14 @@ export default async function SectionPage(props: PageProps<"/foundation/[grade]/
       {kind === "families" && <Families grade={grade} />}
       {kind === "exercises" && <ExerciseList grade={grade} />}
       {section.slug === "tests" && <TestTypeGrid types={FOUNDATION_TEST_TYPES} tests={testsForLevel(`g${grade}`)} />}
-      {kind === "later" && section.slug !== "tests" && (
-        <ComingSoon
-          phase={LATER_PHASE[section.slug]}
-          features={["Trò chơi ôn từ vựng và ngữ pháp theo unit", "Tính điểm kinh nghiệm (XP) cho người đã đăng nhập"]}
-        />
+      {section.slug === "games" && (
+        <ul className="grid gap-3 md:grid-cols-2">
+          {GAMES.map((g) => (
+            <li key={g.slug}>
+              <GameCard game={g} href={`/games/${g.slug}?source=g${grade}`} />
+            </li>
+          ))}
+        </ul>
       )}
     </div>
   );
