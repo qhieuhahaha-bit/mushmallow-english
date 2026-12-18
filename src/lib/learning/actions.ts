@@ -169,3 +169,28 @@ export async function setLessonCompleted(slug: string, completed: boolean): Prom
   if (error) return { ok: false, message: "Không lưu được tiến độ. Vui lòng thử lại." };
   return { ok: true, status };
 }
+
+const reviewInput = z.object({ question: key, response: z.string().max(500) });
+
+export type ReviewResult =
+  | { ok: true; graded: GradedQuestion; streak: number; resolved: boolean; nextReviewAt: string | null }
+  | { ok: false; message: string };
+
+/** Re-answers one question from the mistake notebook; the database schedules the next review. */
+export async function reviewMistake(input: z.input<typeof reviewInput>): Promise<ReviewResult> {
+  const parsed = reviewInput.safeParse(input);
+  if (!parsed.success) return { ok: false, message: "Câu trả lời không hợp lệ." };
+  const user = await getCurrentUser();
+  const supabase = await createSupabaseServerClient();
+  if (!user || !supabase) return { ok: false, message: "Bạn cần đăng nhập để ôn sổ lỗi sai." };
+  const { data, error } = await supabase.rpc("review_mistake", { p_question: parsed.data.question, p_response: parsed.data.response });
+  if (error || !data) return { ok: false, message: "Không chấm được lúc này. Bạn thử lại sau nhé." };
+  const r = data as { key: string; given: string | null; correct: boolean; answer: string | null; explanation: string; streak: number; resolved: boolean; nextReviewAt: string | null };
+  return {
+    ok: true,
+    graded: { key: r.key, given: r.given, correct: r.correct, answer: r.answer, explanation: r.explanation },
+    streak: r.streak,
+    resolved: r.resolved,
+    nextReviewAt: r.nextReviewAt,
+  };
+}

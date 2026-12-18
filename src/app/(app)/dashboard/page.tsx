@@ -13,6 +13,8 @@ import { getCurrentUser, shortName } from "@/lib/auth/dal";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { exerciseHref } from "@/lib/content/repository";
 import { getLearnerStats } from "@/lib/learning/progress";
+import { getAnalytics } from "@/lib/learning/mistakes";
+import { tagLabel } from "@/lib/learning/tag-labels";
 
 export const metadata: Metadata = { title: "Bảng điều khiển" };
 
@@ -32,15 +34,15 @@ async function Welcome() {
   return (
     <Callout tone="info" title={user ? `Chào ${shortName(user)}!` : "Bạn đang xem với tư cách khách"}>
       {user
-        ? "Số liệu bên dưới lấy từ bài học bạn đánh dấu đã học và bài tập bạn đã nộp. Thống kê chi tiết theo kỹ năng có ở Phase 8."
+        ? "Số liệu bên dưới lấy từ bài học bạn đánh dấu đã học và bài tập bạn đã nộp."
         : "Đăng nhập để lưu tiến độ: các ô thống kê bên dưới chỉ hiện số liệu thật của bạn, không có số liệu mẫu."}
     </Callout>
   );
 }
 
 async function DailyGoal() {
-  const user = await getCurrentUser();
-  if (!user) {
+  const [user, a] = await Promise.all([getCurrentUser(), getAnalytics()]);
+  if (!user || !a) {
     return (
       <EmptyState
         icon={Target}
@@ -49,22 +51,112 @@ async function DailyGoal() {
       />
     );
   }
+  const pct = Math.min(100, Math.round((100 * a.todayMinutes) / Math.max(a.targetMinutes, 1)));
+  const max = Math.max(...a.week.map((d) => d.minutes), a.targetMinutes);
   return (
-    <Card className="gap-3">
+    <Card className="gap-4">
       <div className="flex items-center gap-3">
         <span className="flex size-10 items-center justify-center rounded-full bg-butter-soft text-butter-ink">
           <Target className="size-5" aria-hidden />
         </span>
         <div>
-          <p className="font-semibold">Mục tiêu: {user.dailyGoalMinutes} phút mỗi ngày</p>
+          <p className="font-semibold">
+            Hôm nay: {a.todayMinutes}/{a.targetMinutes} phút
+            {pct >= 100 && " · Đạt mục tiêu!"}
+          </p>
           <p className="text-sm text-muted-foreground">
-            Thời gian làm bài tập được ghi lại khi bạn nộp bài. Nhắc học mỗi ngày có ở Phase 8.
+            Tính từ bài tập, đề kiểm tra và trò chơi bạn đã hoàn thành.
           </p>
         </div>
       </div>
+      <div
+        role="progressbar"
+        aria-label="Tiến độ mục tiêu hôm nay"
+        aria-valuenow={pct}
+        aria-valuemin={0}
+        aria-valuemax={100}
+        className="h-2 overflow-hidden rounded-full bg-muted"
+      >
+        <div className="h-full rounded-full bg-butter-ink/70" style={{ width: `${pct}%` }} />
+      </div>
+      <ul aria-label="Số phút học 7 ngày gần nhất" className="flex h-20 items-end gap-2">
+        {a.week.map((d) => (
+          <li key={d.day} className="flex flex-1 flex-col items-center gap-1">
+            <div
+              className="w-full rounded-t bg-sky-ink/60"
+              style={{ height: `${Math.max(4, (60 * d.minutes) / max)}px` }}
+              title={`${d.day}: ${d.minutes} phút`}
+            />
+            <span className="text-[10px] text-muted-foreground">{d.day.slice(8)}</span>
+          </li>
+        ))}
+      </ul>
       <Button asChild variant="outline" size="sm" className="w-fit">
         <Link href="/settings">Đổi mục tiêu</Link>
       </Button>
+    </Card>
+  );
+}
+
+async function Focus() {
+  const a = await getAnalytics();
+  if (!a) {
+    return (
+      <EmptyState
+        icon={TrendingDown}
+        title="Chưa có gợi ý"
+        description="Đăng nhập và làm vài bài tập, Mushmallow sẽ chỉ ra chủ điểm còn yếu và gợi ý bài tiếp theo."
+      />
+    );
+  }
+  return (
+    <Card className="gap-4">
+      <div className="flex flex-wrap gap-2 text-sm">
+        <Button asChild variant={a.dueMistakes ? "default" : "outline"} size="sm">
+          <Link href="/mistakes">Sổ lỗi sai: {a.dueMistakes} câu đến hạn</Link>
+        </Button>
+        <Button asChild variant={a.dueCards ? "default" : "outline"} size="sm">
+          <Link href="/review">Flashcard: {a.dueCards} thẻ đến hạn</Link>
+        </Button>
+      </div>
+      {a.weak.length === 0 ? (
+        <p className="text-sm text-muted-foreground">
+          Chưa phát hiện chủ điểm yếu. Cần ít nhất 3 câu mỗi chủ điểm để đánh giá; làm thêm bài tập nhé.
+        </p>
+      ) : (
+        <>
+          <div>
+            <h3 className="font-semibold">Chủ điểm còn yếu</h3>
+            <ul className="mt-2 space-y-1 text-sm">
+              {a.weak.slice(0, 5).map((w) => (
+                <li key={w.tag} className="flex justify-between gap-3">
+                  <span>{tagLabel(w.tag)}</span>
+                  <span className="tabular-nums text-muted-foreground">
+                    {w.correct}/{w.answered} đúng ({w.accuracy}%)
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-semibold">Nên làm tiếp</h3>
+            {a.recommendations.length === 0 ? (
+              <p className="mt-1 text-sm text-muted-foreground">Bạn đã làm hết các bài luyện cho những chủ điểm này.</p>
+            ) : (
+              <ul className="mt-2 space-y-2 text-sm">
+                {a.recommendations.map((r) => (
+                  <li key={r.slug}>
+                    <Link href={exerciseHref(r.slug) ?? "/foundation"} className="font-medium underline underline-offset-4">
+                      {r.title}
+                    </Link>
+                    <span className="block text-muted-foreground">Luyện: {tagLabel(r.tag)} ({r.accuracy}%)</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </>
+      )}
     </Card>
   );
 }
@@ -131,7 +223,7 @@ async function Recent() {
         title="Chưa có bài làm nào"
         description={
           stats
-            ? "Làm một bài tập để xem điểm gần đây ở đây. Gợi ý chủ điểm còn yếu có ở Phase 8."
+            ? "Làm một bài tập để xem điểm gần đây ở đây."
             : "Đăng nhập rồi làm bài tập để xem điểm gần đây ở đây."
         }
         action={
@@ -230,6 +322,15 @@ export default function DashboardPage() {
             </Button>
           </Card>
         </div>
+      </section>
+
+      <section aria-labelledby="focus" className="space-y-3">
+        <h2 id="focus" className="text-xl font-semibold">
+          Nên ôn gì hôm nay
+        </h2>
+        <Suspense fallback={<Skeleton className="h-40 w-full" />}>
+          <Focus />
+        </Suspense>
       </section>
 
       <div className="grid gap-4 lg:grid-cols-2">

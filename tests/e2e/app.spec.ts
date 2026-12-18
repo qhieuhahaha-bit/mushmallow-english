@@ -457,3 +457,8 @@ test("a speaking prompt shows the cue card and the pronunciation note", async ({
   await expect(page.getByRole("button", { name: "Gửi cho AI chấm" })).toBeVisible();
   await expect(page.getByText("Phát âm chưa được đánh giá")).toBeVisible();
 });
+
+test("the mistake notebook is private: a guest is sent to sign in", async ({ page }) => {
+  await page.goto("/mistakes");
+  await expect(page).toHaveURL(/\/login\?next=%2Fmistakes/);
+});

@@ -135,6 +135,36 @@ begin
   exception when sqlstate '28000' then null;
   end;
   raise notice 'ok - AI quota, refund and submissions';
+  -- Mistake notebook: a wrong answer is saved, two correct reviews close it, a wrong one reopens it.
+  insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000a1', 'a1@example.test');
+  perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}', true);
+  perform public.grade_exercise('ib-reading-green-roofs', '{"ib-r01-10":"wrong"}');
+  if (select count(*) from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1' and resolved_at is null) <> 1
+    then raise exception 'MISTAKE TEST FAILED: not saved'; end if;
+  if (public.review_mistake('ib-r01-10', 'nope') ->> 'correct')::boolean
+    then raise exception 'MISTAKE TEST FAILED: wrong accepted'; end if;
+  if (select times_wrong from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') <> 2
+    then raise exception 'MISTAKE TEST FAILED: wrong review'; end if;
+  if not (public.review_mistake('ib-r01-10', ' Soil ') ->> 'correct')::boolean
+    then raise exception 'MISTAKE TEST FAILED: correct rejected'; end if;
+  if (select streak from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') <> 1
+    or (select resolved_at from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') is not null
+    or (select next_review_at from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') < now() + interval '2 days'
+    then raise exception 'MISTAKE TEST FAILED: first correct'; end if;
+  if (public.review_mistake('ib-r01-10', 'soil') ->> 'resolved')::boolean is not true
+    then raise exception 'MISTAKE TEST FAILED: resolved flag'; end if;
+  if (select resolved_at from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') is null
+    then raise exception 'MISTAKE TEST FAILED: not resolved'; end if;
+  perform public.grade_exercise('ib-reading-green-roofs', '{"ib-r01-10":"wrong"}');
+  if (select resolved_at is not null or streak <> 0 from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1')
+    then raise exception 'MISTAKE TEST FAILED: not reopened'; end if;
+  perform set_config('request.jwt.claims', '{}', true);
+  begin
+    perform public.review_mistake('ib-r01-10', 'soil');
+    raise exception 'MISTAKE TEST FAILED: guest allowed';
+  exception when sqlstate '28000' then null;
+  end;
+  raise notice 'ok - mistake review schedule';
 end;
 $$;
 SQL
