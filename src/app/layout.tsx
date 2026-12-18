@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro, Lora, Noto_Sans } from "next/font/google";
 
+import { RegisterServiceWorker } from "@/components/pwa/register-sw";
 import { PREPAINT_SCRIPT } from "@/lib/theme";
 
 import "./globals.css";
@@ -34,6 +35,8 @@ export const metadata: Metadata = {
   description:
     "Nền tảng học tiếng Anh phổ thông lớp 6–12 và luyện thi IELTS từ mất gốc đến 8.5+: phát âm IPA, ngữ pháp, từ vựng, đề kiểm tra, trò chơi ôn tập.",
   applicationName: "Mushmallow English",
+  appleWebApp: { capable: true, title: "Mushmallow", statusBarStyle: "default" },
+  icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
@@ -49,7 +52,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: PREPAINT_SCRIPT }} />
       </head>
-      <body className="min-h-dvh">{children}</body>
+      <body className="min-h-dvh">
+        {children}
+        <RegisterServiceWorker />
+      </body>
     </html>
   );
 }
