@@ -102,7 +102,7 @@ describe("game sources", () => {
       const p = getGamePool(id);
       for (const g of GAMES) expect(canPlay(g.slug, p), `${id} ${g.slug}`).toBe(true);
     }
-    expect(sources.find((x) => x.id === "g7")!.words).toBe(0);
+    expect(sources.find((x) => x.id === "g8")!.words).toBe(0);
   });
 
   it("narrows to one unit and keeps test questions out of the grammar game", () => {
