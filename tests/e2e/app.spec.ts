@@ -375,7 +375,7 @@ test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
   for (const name of ["Giữa kì 1", "Cuối kì 1", "Giữa kì 2", "Cuối kì 2", "Tổng quát"]) {
     await expect(page.getByText(name, { exact: true }).first()).toBeVisible();
   }
-  await page.goto("/tests/foundation/7");
+  await page.goto("/tests/foundation/8");
   await expect(page.getByText("Đề đang được biên soạn.").first()).toBeVisible();
   await page.goto("/tests/ielts");
   await expect(page.getByRole("link", { name: /Listening Test 1/ })).toBeVisible();
@@ -461,4 +461,11 @@ test("a speaking prompt shows the cue card and the pronunciation note", async ({
 test("the mistake notebook is private: a guest is sent to sign in", async ({ page }) => {
   await page.goto("/mistakes");
   await expect(page).toHaveURL(/\/login\?next=%2Fmistakes/);
+});
+
+test("grade 7 has its five tests and one opens with 40 questions", async ({ page }) => {
+  await page.goto("/tests/foundation/7");
+  await expect(page.getByRole("link", { name: /Lớp 7/ }).first()).toBeVisible();
+  await page.getByRole("link", { name: /giữa học kì 1/i }).first().click();
+  await expect(page.getByText(/40 câu/).first()).toBeVisible();
 });
