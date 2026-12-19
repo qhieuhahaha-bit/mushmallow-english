@@ -1,0 +1,341 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-economy",
+    "titleEn": "Economy and Globalisation",
+    "titleVi": "Kinh tế và toàn cầu hoá",
+    "position": 2
+  },
+  "slug": "iu-listening-cashless-lecture",
+  "title": "A Lecture on Cashless Societies",
+  "focus": "listening",
+  "position": 2,
+  "instructions": "Section 4: một bài giảng. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về lịch sử tiền giấy và xu hướng xã hội không tiền mặt.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "Today's lecture is about the history of paper money and why some economists believe we are moving towards a cashless society."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "Early forms of money were objects with real value, such as shells, salt and metal coins. The first paper notes appeared in China over a thousand years ago, when merchants found heavy coins difficult to carry over long distances."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "In Europe, paper money developed more slowly. In the seventeenth century, goldsmiths began to issue receipts for gold that people had left with them, and these receipts gradually began to circulate as money."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "Today, in some countries, fewer than one in five purchases is made with cash. Sweden is often cited as the leading example, where many shops no longer accept notes and coins at all."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "Supporters of cashless payment point to three advantages. First, it is convenient, since customers can pay with a single tap. Second, it makes it harder to hide illegal income. Third, it reduces the cost of printing and transporting cash."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "However, there are serious objections. Elderly people and those on low incomes may find digital payment difficult or may not have a bank account at all. In addition, a power failure or a technical fault can make it impossible to buy anything."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "There are also concerns about privacy. Every card transaction creates a record, which companies can use to analyse customers' habits, and which may be shared with third parties."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "For these reasons, some governments have introduced laws requiring shops to accept cash. Most experts predict that cash will not disappear entirely, but that its role will continue to shrink over the next few decades."
+      },
+      {
+        "id": "s9",
+        "speaker": "lecturer",
+        "text": "For your assignment, choose one country and write a report of fifteen hundred words on its payment habits. Thank you."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "circulate",
+        "pos": "v",
+        "ipa": "/ˈsɜːkjəleɪt/",
+        "meaningVi": "lưu thông",
+        "example": {
+          "ref": "s3",
+          "quote": "circulate as money"
+        }
+      },
+      {
+        "term": "transaction",
+        "pos": "n",
+        "ipa": "/trænˈzækʃn/",
+        "meaningVi": "giao dịch",
+        "example": {
+          "ref": "s7",
+          "quote": "Every card transaction"
+        }
+      },
+      {
+        "term": "objection",
+        "pos": "n",
+        "ipa": "/əbˈdʒekʃn/",
+        "meaningVi": "sự phản đối",
+        "example": {
+          "ref": "s6",
+          "quote": "serious objections"
+        }
+      },
+      {
+        "term": "shrink",
+        "pos": "v",
+        "ipa": "/ʃrɪŋk/",
+        "meaningVi": "thu hẹp",
+        "example": {
+          "ref": "s8",
+          "quote": "continue to shrink"
+        }
+      },
+      {
+        "term": "cashless",
+        "pos": "adj",
+        "ipa": "/ˈkæʃləs/",
+        "meaningVi": "không dùng tiền mặt",
+        "example": {
+          "ref": "s1",
+          "quote": "a cashless society"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-lcashless-lecture-01",
+      "type": "sentence_completion",
+      "prompt": "Early money included shells, salt and metal ___.",
+      "answer": [
+        "coins"
+      ],
+      "explanationVi": "shells, salt and metal coins.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "shells, salt and metal coins"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lcashless-lecture-02",
+      "type": "sentence_completion",
+      "prompt": "The first paper notes appeared in ___.",
+      "answer": [
+        "China"
+      ],
+      "explanationVi": "in China over a thousand years ago.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "The first paper notes appeared in China"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lcashless-lecture-03",
+      "type": "sentence_completion",
+      "prompt": "In the seventeenth century, ___ issued receipts for gold.",
+      "answer": [
+        "goldsmiths"
+      ],
+      "explanationVi": "goldsmiths began to issue receipts.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "goldsmiths began to issue receipts for gold"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lcashless-lecture-04",
+      "type": "sentence_completion",
+      "prompt": "In some countries, fewer than one in ___ purchases is made with cash.",
+      "answer": [
+        "5",
+        "five"
+      ],
+      "explanationVi": "fewer than one in five.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "fewer than one in five purchases"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lcashless-lecture-05",
+      "type": "sentence_completion",
+      "prompt": "___ is often cited as the leading example of a cashless society.",
+      "answer": [
+        "Sweden"
+      ],
+      "explanationVi": "Sweden.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Sweden is often cited as the leading example"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lcashless-lecture-06",
+      "type": "mcq",
+      "prompt": "Which is NOT mentioned as an advantage of cashless payment?",
+      "answer": "It protects personal privacy.",
+      "explanationVi": "Quyền riêng tư là mối lo ngại, không phải lợi thế.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "concerns about privacy"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "It is convenient.",
+        "It makes it harder to hide illegal income.",
+        "It protects personal privacy."
+      ]
+    },
+    {
+      "key": "iu-lcashless-lecture-07",
+      "type": "mcq",
+      "prompt": "Who may find digital payment difficult?",
+      "answer": "elderly people and people on low incomes",
+      "explanationVi": "Người cao tuổi và thu nhập thấp.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Elderly people and those on low incomes"
+      },
+      "options": [
+        "young people",
+        "elderly people and people on low incomes",
+        "business owners"
+      ]
+    },
+    {
+      "key": "iu-lcashless-lecture-08",
+      "type": "mcq",
+      "prompt": "What problem can a power failure cause?",
+      "answer": "It becomes impossible to buy anything.",
+      "explanationVi": "Không thể mua gì.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "it impossible to buy anything"
+      },
+      "options": [
+        "Prices rise.",
+        "It becomes impossible to buy anything.",
+        "Cards stop working permanently."
+      ]
+    },
+    {
+      "key": "iu-lcashless-lecture-09",
+      "type": "mcq",
+      "prompt": "What have some governments done to protect cash?",
+      "answer": "required shops to accept cash",
+      "explanationVi": "Yêu cầu cửa hàng nhận tiền mặt.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "laws requiring shops to accept cash"
+      },
+      "options": [
+        "banned cards",
+        "required shops to accept cash",
+        "printed more notes"
+      ]
+    },
+    {
+      "key": "iu-lcashless-lecture-10",
+      "type": "mcq",
+      "prompt": "What do most experts predict about cash?",
+      "answer": "Its role will shrink but it will not disappear.",
+      "explanationVi": "Dự đoán: vai trò thu hẹp.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "cash will not disappear entirely"
+      },
+      "options": [
+        "It will disappear soon.",
+        "Its role will shrink but it will not disappear.",
+        "Its role will grow."
+      ]
+    }
+  ]
+}

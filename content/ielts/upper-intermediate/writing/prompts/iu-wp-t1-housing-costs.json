@@ -1,0 +1,59 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "upper-intermediate",
+  "slug": "iu-wp-t1-housing-costs",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Spending on housing",
+  "position": 2,
+  "text": "The table shows the percentage of average household income spent on housing in four cities in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Housing costs as a percentage of household income",
+    "headers": [
+      "City",
+      "2000",
+      "2020"
+    ],
+    "rows": [
+      [
+        "Alton",
+        "22",
+        "31"
+      ],
+      [
+        "Brecon",
+        "28",
+        "27"
+      ],
+      [
+        "Carlow",
+        "35",
+        "52"
+      ],
+      [
+        "Dunmore",
+        "19",
+        "24"
+      ]
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
