@@ -523,3 +523,9 @@ test("IELTS Upper-Intermediate listening, writing and speaking pages open", asyn
   await page.goto("/ielts/upper-intermediate/speaking/iu-speaking-part-3-discussion");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Speaking Part 3");
 });
+
+test("IELTS Upper-Intermediate full tests are listed", async ({ page }) => {
+  await page.goto("/tests/ielts");
+  await expect(page.getByRole("link", { name: /Listening Test 1 \(Upper-Intermediate\)/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Mini Mock Test 1 \(Upper-Intermediate\)/ })).toBeVisible();
+});

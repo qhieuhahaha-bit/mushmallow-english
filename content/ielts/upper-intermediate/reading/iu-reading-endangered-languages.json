@@ -1,0 +1,368 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-language",
+    "titleEn": "Language and Communication",
+    "titleVi": "Ngôn ngữ và giao tiếp",
+    "position": 10
+  },
+  "slug": "iu-reading-endangered-languages",
+  "title": "Languages at Risk",
+  "focus": "reading",
+  "position": 2,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Languages at Risk",
+    "introVi": "Bài đọc khoảng 358 từ. Độ khó khá cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Of the roughly seven thousand languages spoken in the world today, linguists estimate that about half are likely to disappear by the end of the century. Languages usually die out not through sudden catastrophe but through a gradual shift: parents stop speaking the language at home, children grow up using a dominant language at school, and eventually nobody remains who can speak the older tongue fluently."
+      },
+      {
+        "label": "B",
+        "text": "The causes are largely economic. Speakers often perceive a global or national language as the key to education, employment and social status, and so they encourage their children to learn it in preference to their own. Urban migration accelerates this process, since young people who leave remote villages for cities rarely have the opportunity to use their native language in daily life."
+      },
+      {
+        "label": "C",
+        "text": "Some researchers argue that losing a language is not merely a cultural loss but a scientific one. Each language encodes knowledge about the local environment, such as the names and uses of plants, that may never have been recorded elsewhere. When the last fluent speaker dies, this knowledge frequently disappears with them."
+      },
+      {
+        "label": "D",
+        "text": "Others, however, question whether intervention is either possible or desirable. They point out that languages have always been born, changed and died, and that communities themselves must choose how to use their language. Attempts by governments to impose preservation from above have sometimes produced resentment rather than enthusiasm."
+      },
+      {
+        "label": "E",
+        "text": "Yet there are notable success stories. In New Zealand, immersion schools called kohanga reo, run by Maori communities since the 1980s, have helped to raise the number of children who speak Maori. In Wales, Welsh is now taught in all schools, and its use in public life has expanded. Both cases show that revival is more likely where speakers lead the effort and where the language is visible in education, media and daily life."
+      },
+      {
+        "label": "F",
+        "text": "Technology offers further possibilities. Online dictionaries, mobile apps and social media allow speakers of small languages to communicate across great distances, while speech recognition software is gradually being adapted for languages with few written resources. Whether such tools will be sufficient remains uncertain, but they at least give communities new ways to pass their languages on."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "dominant",
+        "pos": "adj",
+        "ipa": "/ˈdɒmɪnənt/",
+        "meaningVi": "chiếm ưu thế",
+        "example": {
+          "ref": "A",
+          "quote": "a dominant language"
+        }
+      },
+      {
+        "term": "perceive",
+        "pos": "v",
+        "ipa": "/pəˈsiːv/",
+        "meaningVi": "nhận thức, cho rằng",
+        "example": {
+          "ref": "B",
+          "quote": "Speakers often perceive"
+        }
+      },
+      {
+        "term": "accelerate",
+        "pos": "v",
+        "ipa": "/əkˈseləreɪt/",
+        "meaningVi": "thúc đẩy nhanh",
+        "example": {
+          "ref": "B",
+          "quote": "accelerates this process"
+        }
+      },
+      {
+        "term": "encode",
+        "pos": "v",
+        "ipa": "/ɪnˈkəʊd/",
+        "meaningVi": "mã hoá, chứa đựng",
+        "example": {
+          "ref": "C",
+          "quote": "Each language encodes knowledge"
+        }
+      },
+      {
+        "term": "resentment",
+        "pos": "n",
+        "ipa": "/rɪˈzentmənt/",
+        "meaningVi": "sự bất bình",
+        "example": {
+          "ref": "D",
+          "quote": "resentment rather than enthusiasm"
+        }
+      },
+      {
+        "term": "revival",
+        "pos": "n",
+        "ipa": "/rɪˈvaɪvl/",
+        "meaningVi": "sự hồi sinh",
+        "example": {
+          "ref": "E",
+          "quote": "revival is more likely"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "not ... but ...",
+        "explanationVi": "Không phải A mà là B; dùng để đính chính.",
+        "example": {
+          "ref": "A",
+          "quote": "not through sudden catastrophe but through a gradual shift"
+        },
+        "moreEn": "It is not the size but the quality that matters.",
+        "mistakeVi": "Hai vế nên cùng dạng ngữ pháp."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Các ước tính chung (khoảng 7.000 ngôn ngữ, một nửa có nguy cơ biến mất) và ví dụ New Zealand/Wales cần người duyệt đối chiếu nguồn."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-r02-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "How a language gradually dies",
+      "explanationVi": "Đoạn A mô tả quá trình ngôn ngữ mất dần.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Technology as a tool for survival",
+        "Economic reasons for language loss",
+        "Successful revival projects",
+        "How a language gradually dies",
+        "A scientific argument for preservation",
+        "Doubts about intervention",
+        "The history of writing systems"
+      ],
+      "group": "Questions 1–6: The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "iu-r02-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Economic reasons for language loss",
+      "explanationVi": "Đoạn B: nguyên nhân kinh tế.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Technology as a tool for survival",
+        "Economic reasons for language loss",
+        "Successful revival projects",
+        "How a language gradually dies",
+        "A scientific argument for preservation",
+        "Doubts about intervention",
+        "The history of writing systems"
+      ]
+    },
+    {
+      "key": "iu-r02-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "A scientific argument for preservation",
+      "explanationVi": "Đoạn C: mất tri thức về môi trường.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Technology as a tool for survival",
+        "Economic reasons for language loss",
+        "Successful revival projects",
+        "How a language gradually dies",
+        "A scientific argument for preservation",
+        "Doubts about intervention",
+        "The history of writing systems"
+      ]
+    },
+    {
+      "key": "iu-r02-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Doubts about intervention",
+      "explanationVi": "Đoạn D: nghi ngờ việc can thiệp.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Technology as a tool for survival",
+        "Economic reasons for language loss",
+        "Successful revival projects",
+        "How a language gradually dies",
+        "A scientific argument for preservation",
+        "Doubts about intervention",
+        "The history of writing systems"
+      ]
+    },
+    {
+      "key": "iu-r02-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Successful revival projects",
+      "explanationVi": "Đoạn E: New Zealand và Wales.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Technology as a tool for survival",
+        "Economic reasons for language loss",
+        "Successful revival projects",
+        "How a language gradually dies",
+        "A scientific argument for preservation",
+        "Doubts about intervention",
+        "The history of writing systems"
+      ]
+    },
+    {
+      "key": "iu-r02-06",
+      "type": "matching_headings",
+      "prompt": "Paragraph F",
+      "answer": "Technology as a tool for survival",
+      "explanationVi": "Đoạn F: công nghệ.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Technology as a tool for survival",
+        "Economic reasons for language loss",
+        "Successful revival projects",
+        "How a language gradually dies",
+        "A scientific argument for preservation",
+        "Doubts about intervention",
+        "The history of writing systems"
+      ]
+    },
+    {
+      "key": "iu-r02-07",
+      "type": "tfng",
+      "prompt": "Languages usually disappear because of a sudden disaster.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: không phải thảm hoạ đột ngột mà là chuyển dịch dần.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "not through sudden catastrophe but through a gradual shift"
+      },
+      "group": "Questions 7–10: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "iu-r02-08",
+      "type": "tfng",
+      "prompt": "Young people moving to cities often have fewer chances to use their native language.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B: urban migration.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "rarely have the opportunity to use their native language in daily life"
+      }
+    },
+    {
+      "key": "iu-r02-09",
+      "type": "tfng",
+      "prompt": "Every government attempt to preserve a language has failed.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn D: 'sometimes' produced resentment — không phải mọi nỗ lực.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "have sometimes produced resentment"
+      }
+    },
+    {
+      "key": "iu-r02-10",
+      "type": "tfng",
+      "prompt": "Welsh is taught in schools in Scotland.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài chỉ nói Wales.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "iu-r02-11",
+      "type": "sentence_completion",
+      "prompt": "Each language encodes knowledge about the local ___.",
+      "answer": [
+        "environment"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "knowledge about the local environment"
+      },
+      "group": "Questions 11–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "iu-r02-12",
+      "type": "sentence_completion",
+      "prompt": "Maori immersion schools are called kohanga ___.",
+      "answer": [
+        "reo"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "kohanga reo"
+      }
+    },
+    {
+      "key": "iu-r02-13",
+      "type": "sentence_completion",
+      "prompt": "Speech recognition software is being adapted for languages with few written ___.",
+      "answer": [
+        "resources"
+      ],
+      "explanationVi": "Đoạn F.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "F",
+        "quote": "few written resources"
+      }
+    }
+  ]
+}

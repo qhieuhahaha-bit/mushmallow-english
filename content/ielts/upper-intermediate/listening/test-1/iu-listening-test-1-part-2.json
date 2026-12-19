@@ -1,0 +1,343 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-environment",
+    "titleEn": "Environment",
+    "titleVi": "Môi trường",
+    "position": 1
+  },
+  "slug": "iu-listening-test-1-part-2",
+  "title": "Part 2: A Talk at a Nature Reserve",
+  "focus": "listening",
+  "position": 12,
+  "instructions": "Part 2 của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: hướng dẫn viên giới thiệu khu bảo tồn thiên nhiên cho khách tham quan.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Good afternoon, and welcome to Blackwater Nature Reserve. I'm going to give you some background before you set off."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The reserve covers about four hundred hectares and was established in nineteen sixty-eight to protect the wetland, which is home to over two hundred species of birds."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "There are three marked trails. The red trail is the shortest, at two kilometres, and it is suitable for wheelchairs. The blue trail takes about two hours and passes through the woodland. The yellow trail is the longest and the most demanding, as it climbs to the viewpoint on Heron Hill."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "At the moment, part of the blue trail is closed because the path has been damaged by flooding. Repairs should be finished by the end of next month, but until then, walkers can follow a diversion marked by wooden posts."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "If you're hoping to see otters, your best chance is at dawn or dusk, near the east lake. Please stay on the path and keep your voices low, as otters are very shy."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "We have two bird hides. The larger one is beside the main lake and holds up to twenty people. The smaller hide is near the car park and is reserved for photographers; you need to book it in advance."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Please do not feed the birds, and take all rubbish home with you, as there are no bins on the trails. Dogs are not permitted anywhere in the reserve, except for guide dogs."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "The visitor centre has a café, and it also sells maps for two pounds. It opens at nine and closes at four thirty in winter, but at six during the summer months."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "If you need help at any time, please call the number on the back of your map. Have a lovely visit."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "establish",
+        "pos": "v",
+        "ipa": "/ɪˈstæblɪʃ/",
+        "meaningVi": "thành lập",
+        "example": {
+          "ref": "s2",
+          "quote": "established in nineteen sixty-eight"
+        }
+      },
+      {
+        "term": "wetland",
+        "pos": "n",
+        "ipa": "/ˈwetlənd/",
+        "meaningVi": "đất ngập nước",
+        "example": {
+          "ref": "s2",
+          "quote": "protect the wetland"
+        }
+      },
+      {
+        "term": "demanding",
+        "pos": "adj",
+        "ipa": "/dɪˈmɑːndɪŋ/",
+        "meaningVi": "đòi hỏi nhiều sức",
+        "example": {
+          "ref": "s3",
+          "quote": "the most demanding"
+        }
+      },
+      {
+        "term": "diversion",
+        "pos": "n",
+        "ipa": "/daɪˈvɜːʃn/",
+        "meaningVi": "lối đi vòng",
+        "example": {
+          "ref": "s4",
+          "quote": "follow a diversion"
+        }
+      },
+      {
+        "term": "hide",
+        "pos": "n",
+        "ipa": "/haɪd/",
+        "meaningVi": "chòi quan sát chim",
+        "example": {
+          "ref": "s6",
+          "quote": "two bird hides"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t1-iu-lnature-reserve-01",
+      "type": "sentence_completion",
+      "prompt": "The reserve was established in ___.",
+      "answer": [
+        "1968",
+        "nineteen sixty-eight"
+      ],
+      "explanationVi": "nineteen sixty-eight.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "established in nineteen sixty-eight"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t1-iu-lnature-reserve-02",
+      "type": "sentence_completion",
+      "prompt": "It protects a ___ that is home to over 200 bird species.",
+      "answer": [
+        "wetland"
+      ],
+      "explanationVi": "to protect the wetland.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "to protect the wetland"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-iu-lnature-reserve-03",
+      "type": "sentence_completion",
+      "prompt": "The red trail is ___ kilometres long.",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "explanationVi": "two kilometres.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "at two kilometres"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-iu-lnature-reserve-04",
+      "type": "sentence_completion",
+      "prompt": "The yellow trail climbs to the viewpoint on ___ Hill.",
+      "answer": [
+        "Heron"
+      ],
+      "explanationVi": "Heron Hill.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "viewpoint on Heron Hill"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-iu-lnature-reserve-05",
+      "type": "sentence_completion",
+      "prompt": "Repairs to the blue trail should finish by the end of next ___.",
+      "answer": [
+        "month"
+      ],
+      "explanationVi": "the end of next month.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "by the end of next month"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-iu-lnature-reserve-06",
+      "type": "mcq",
+      "prompt": "Which trail is suitable for wheelchairs?",
+      "answer": "the red trail",
+      "explanationVi": "Đường đỏ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "it is suitable for wheelchairs"
+      },
+      "group": "Questions 16–20: Choose the correct letter, A, B or C.",
+      "options": [
+        "the red trail",
+        "the blue trail",
+        "the yellow trail"
+      ]
+    },
+    {
+      "key": "t1-iu-lnature-reserve-07",
+      "type": "mcq",
+      "prompt": "When is the best time to see otters?",
+      "answer": "at dawn or dusk",
+      "explanationVi": "Bình minh hoặc hoàng hôn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "at dawn or dusk"
+      },
+      "options": [
+        "at midday",
+        "at dawn or dusk",
+        "at night"
+      ]
+    },
+    {
+      "key": "t1-iu-lnature-reserve-08",
+      "type": "mcq",
+      "prompt": "Who is the smaller bird hide reserved for?",
+      "answer": "photographers",
+      "explanationVi": "Dành cho nhiếp ảnh gia.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "reserved for photographers"
+      },
+      "options": [
+        "children",
+        "photographers",
+        "school groups"
+      ]
+    },
+    {
+      "key": "t1-iu-lnature-reserve-09",
+      "type": "mcq",
+      "prompt": "Why should visitors take their rubbish home?",
+      "answer": "There are no bins on the trails.",
+      "explanationVi": "Không có thùng rác.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "there are no bins on the trails"
+      },
+      "options": [
+        "There are no bins on the trails.",
+        "It is a fine.",
+        "Birds may eat it."
+      ]
+    },
+    {
+      "key": "t1-iu-lnature-reserve-10",
+      "type": "mcq",
+      "prompt": "What time does the visitor centre close in summer?",
+      "answer": "6 p.m.",
+      "explanationVi": "Mùa hè đóng cửa lúc sáu giờ; 4.30 là mùa đông.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "at six during the summer months"
+      },
+      "options": [
+        "4.30 p.m.",
+        "6 p.m.",
+        "9 p.m."
+      ]
+    }
+  ]
+}

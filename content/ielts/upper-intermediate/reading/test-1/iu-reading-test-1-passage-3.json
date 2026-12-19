@@ -1,0 +1,386 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-psychology",
+    "titleEn": "Psychology and Behaviour",
+    "titleVi": "Tâm lý và hành vi",
+    "position": 7
+  },
+  "slug": "iu-reading-test-1-passage-3",
+  "title": "Passage 3: Sleep and the Memory",
+  "focus": "reading",
+  "position": 13,
+  "part": 3,
+  "instructions": "Passage 3 của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Sleep and the Memory",
+    "introVi": "Bài đọc khoảng 320 từ. Độ khó khá cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Few people question the importance of a good night's sleep, yet scientists have only recently begun to understand how closely sleep is linked to memory. During waking hours, the brain absorbs enormous quantities of information, but much of it is fragile. Research suggests that sleep, rather than being a period of inactivity, is when the brain strengthens some memories and discards others."
+      },
+      {
+        "label": "B",
+        "text": "The process is known as consolidation. In one widely cited study, volunteers learned a list of word pairs in the evening. Half were allowed to sleep, while the others stayed awake for the same period. When tested the next day, those who had slept remembered significantly more pairs than those who had not."
+      },
+      {
+        "label": "C",
+        "text": "Different stages of sleep appear to serve different purposes. Deep, slow-wave sleep, which occurs mainly in the first half of the night, seems to be especially important for facts and events. Rapid eye movement, or REM, sleep, which is more frequent towards morning, is thought to support creative thinking and emotional memory."
+      },
+      {
+        "label": "D",
+        "text": "These findings have practical implications for students. Many young people sacrifice sleep to study late, believing that extra hours will improve their results. However, the evidence indicates that this strategy is often counterproductive: the additional material learned is less likely to be retained, and fatigue reduces concentration the following day."
+      },
+      {
+        "label": "E",
+        "text": "Naps may also help. Short sleeps of around twenty minutes have been shown to improve alertness, while longer naps that include deep sleep can improve memory. Nevertheless, napping late in the afternoon may make it harder to fall asleep at night, so researchers advise people to nap early if they nap at all."
+      },
+      {
+        "label": "F",
+        "text": "Despite this progress, many questions remain unanswered. Scientists do not yet know exactly how the brain decides which memories to keep, nor whether it is possible to improve memory consolidation artificially. Until more is understood, the simplest advice remains the most reliable: protect your sleep, especially before an important exam."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "fragile",
+        "pos": "adj",
+        "ipa": "/ˈfrædʒaɪl/",
+        "meaningVi": "mong manh",
+        "example": {
+          "ref": "A",
+          "quote": "much of it is fragile"
+        }
+      },
+      {
+        "term": "consolidation",
+        "pos": "n",
+        "ipa": "/kənˌsɒlɪˈdeɪʃn/",
+        "meaningVi": "sự củng cố",
+        "example": {
+          "ref": "B",
+          "quote": "consolidation"
+        }
+      },
+      {
+        "term": "sacrifice",
+        "pos": "v",
+        "ipa": "/ˈsækrɪfaɪs/",
+        "meaningVi": "hy sinh",
+        "example": {
+          "ref": "D",
+          "quote": "sacrifice sleep"
+        }
+      },
+      {
+        "term": "retain",
+        "pos": "v",
+        "ipa": "/rɪˈteɪn/",
+        "meaningVi": "giữ lại, ghi nhớ",
+        "example": {
+          "ref": "D",
+          "quote": "less likely to be retained"
+        }
+      },
+      {
+        "term": "alertness",
+        "pos": "n",
+        "ipa": "/əˈlɜːtnəs/",
+        "meaningVi": "sự tỉnh táo",
+        "example": {
+          "ref": "E",
+          "quote": "improve alertness"
+        }
+      },
+      {
+        "term": "artificially",
+        "pos": "adv",
+        "ipa": "/ˌɑːtɪˈfɪʃəli/",
+        "meaningVi": "một cách nhân tạo",
+        "example": {
+          "ref": "F",
+          "quote": "improve memory consolidation artificially"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "rather than + V-ing/N",
+        "explanationVi": "Thay vì; đối lập hai khái niệm.",
+        "example": {
+          "ref": "A",
+          "quote": "rather than being a period of inactivity"
+        },
+        "moreEn": "He chose to walk rather than take the bus.",
+        "mistakeVi": "Hai vế nên cùng dạng."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Nội dung mô tả khái quát nghiên cứu về giấc ngủ và trí nhớ; người duyệt nên đối chiếu nguồn khoa học nếu dùng chính thức."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t1-iu-r03-01",
+      "type": "tfng",
+      "prompt": "Sleep is a period when the brain is completely inactive.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: không phải thời kỳ không hoạt động.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "rather than being a period of inactivity"
+      },
+      "group": "Questions 27–31: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "t1-iu-r03-02",
+      "type": "tfng",
+      "prompt": "In the study, all volunteers were allowed to sleep.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: một nửa được ngủ, nửa còn lại thức.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "Half were allowed to sleep"
+      }
+    },
+    {
+      "key": "t1-iu-r03-03",
+      "type": "tfng",
+      "prompt": "Slow-wave sleep occurs mainly in the first half of the night.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "mainly in the first half of the night"
+      }
+    },
+    {
+      "key": "t1-iu-r03-04",
+      "type": "tfng",
+      "prompt": "Students who sleep less always get lower grades.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài nói chiến lược thường phản tác dụng, không nói 'always' hay điểm số cụ thể.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t1-iu-r03-05",
+      "type": "tfng",
+      "prompt": "Short naps of about twenty minutes can improve alertness.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "E",
+        "quote": "around twenty minutes have been shown to improve alertness"
+      }
+    },
+    {
+      "key": "t1-iu-r03-06",
+      "type": "sentence_completion",
+      "prompt": "Sleep strengthens some memories and ___ others.",
+      "answer": [
+        "discards"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "strengthens some memories and discards others"
+      },
+      "group": "Questions 32–35: Complete the notes. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "t1-iu-r03-07",
+      "type": "sentence_completion",
+      "prompt": "The process by which memories are strengthened is called ___.",
+      "answer": [
+        "consolidation"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "The process is known as consolidation"
+      }
+    },
+    {
+      "key": "t1-iu-r03-08",
+      "type": "sentence_completion",
+      "prompt": "REM sleep is thought to support creative thinking and ___ memory.",
+      "answer": [
+        "emotional"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "creative thinking and emotional memory"
+      }
+    },
+    {
+      "key": "t1-iu-r03-09",
+      "type": "sentence_completion",
+      "prompt": "Late studying is often ___ because fatigue reduces concentration.",
+      "answer": [
+        "counterproductive"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "often counterproductive"
+      }
+    },
+    {
+      "key": "t1-iu-r03-10",
+      "type": "mcq",
+      "prompt": "What is the main point of paragraph A?",
+      "answer": "Sleep has a role in memory.",
+      "explanationVi": "Đoạn A nối giấc ngủ với trí nhớ.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Sleep has a role in memory.",
+        "Memory is not important.",
+        "People sleep too much.",
+        "Information is easy to remember."
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "how closely sleep is linked to memory"
+      },
+      "group": "Questions 36–40: Choose the correct letter."
+    },
+    {
+      "key": "t1-iu-r03-11",
+      "type": "mcq",
+      "prompt": "What did the word-pair study show?",
+      "answer": "Sleepers remembered more pairs.",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Sleepers remembered more pairs.",
+        "Everyone remembered equally.",
+        "Those awake remembered more.",
+        "Word pairs are difficult."
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "those who had slept remembered significantly more pairs"
+      }
+    },
+    {
+      "key": "t1-iu-r03-12",
+      "type": "mcq",
+      "prompt": "According to paragraph D, studying late is",
+      "answer": "often counterproductive",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "a reliable strategy",
+        "often counterproductive",
+        "necessary for good grades",
+        "recommended by scientists"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "this strategy is often counterproductive"
+      }
+    },
+    {
+      "key": "t1-iu-r03-13",
+      "type": "mcq",
+      "prompt": "What do researchers advise about napping?",
+      "answer": "Nap early if at all.",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Nap late in the afternoon.",
+        "Never nap.",
+        "Nap early if at all.",
+        "Nap for two hours."
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "nap early if they nap at all"
+      }
+    },
+    {
+      "key": "t1-iu-r03-14",
+      "type": "mcq",
+      "prompt": "Which question is still unanswered according to paragraph F?",
+      "answer": "How the brain decides which memories to keep",
+      "explanationVi": "Đoạn F.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why people sleep at night",
+        "How the brain decides which memories to keep",
+        "Whether sleep is necessary",
+        "How long adults should sleep"
+      ],
+      "evidence": {
+        "ref": "F",
+        "quote": "exactly how the brain decides which memories to keep"
+      }
+    }
+  ]
+}

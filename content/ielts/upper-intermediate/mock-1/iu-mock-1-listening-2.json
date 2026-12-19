@@ -1,0 +1,328 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-travel-intermediate",
+    "titleEn": "Travel and Tourism",
+    "titleVi": "Du lịch",
+    "position": 8
+  },
+  "slug": "iu-mock-1-listening-2",
+  "title": "Mock Listening Part 2: A Bike-Sharing Scheme",
+  "focus": "listening",
+  "position": 21,
+  "instructions": "Part 2 của mini mock, câu 11–20. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: bài nói về chương trình xe đạp công cộng của thành phố.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Host",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Good evening, everyone, and thank you for coming to tonight's talk about the city bike-sharing scheme."
+      },
+      {
+        "id": "s2",
+        "speaker": "host",
+        "text": "The scheme was launched two years ago with five hundred bikes at fifty stations. Today there are twelve hundred bikes at one hundred and twenty stations, and more than eighty thousand people have registered."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "The first thirty minutes of every journey are free. After that, the cost is one pound for each additional half hour, and an annual pass costs thirty-five pounds."
+      },
+      {
+        "id": "s4",
+        "speaker": "host",
+        "text": "The most popular stations are near the university and the central railway station. Surveys show that the average journey lasts eighteen minutes, and that most users take the bikes to work."
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "However, there have been some problems. About one in twenty bikes is damaged each month, mostly because of careless use, and repairs cost the council over ninety thousand pounds last year."
+      },
+      {
+        "id": "s6",
+        "speaker": "host",
+        "text": "In addition, in the evening, many stations in the city centre become empty, while those in the suburbs are full. To solve this, staff now move bikes by van, which is costly, so we are testing financial rewards for users who return bikes to emptier stations."
+      },
+      {
+        "id": "s7",
+        "speaker": "host",
+        "text": "Safety is another concern. Although helmets are not compulsory, the council recommends them, and next month it will launch a campaign with free helmets for students."
+      },
+      {
+        "id": "s8",
+        "speaker": "host",
+        "text": "Looking ahead, the scheme will introduce electric bikes in spring, which will make hilly areas more accessible. A new mobile app will also show which stations have bikes available."
+      },
+      {
+        "id": "s9",
+        "speaker": "host",
+        "text": "Now, I'd be glad to take your questions."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "launch",
+        "pos": "v",
+        "ipa": "/lɔːntʃ/",
+        "meaningVi": "khởi động, ra mắt",
+        "example": {
+          "ref": "s2",
+          "quote": "was launched"
+        }
+      },
+      {
+        "term": "compulsory",
+        "pos": "adj",
+        "ipa": "/kəmˈpʌlsəri/",
+        "meaningVi": "bắt buộc",
+        "example": {
+          "ref": "s7",
+          "quote": "not compulsory"
+        }
+      },
+      {
+        "term": "accessible",
+        "pos": "adj",
+        "ipa": "/əkˈsesəbl/",
+        "meaningVi": "dễ tiếp cận",
+        "example": {
+          "ref": "s8",
+          "quote": "more accessible"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-lmock-1-2-01",
+      "type": "sentence_completion",
+      "prompt": "The scheme began ___ years ago.",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "explanationVi": "two years ago.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "launched two years ago"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-lmock-1-2-02",
+      "type": "sentence_completion",
+      "prompt": "There are now ___ stations.",
+      "answer": [
+        "120",
+        "one hundred and twenty",
+        "a hundred and twenty"
+      ],
+      "explanationVi": "one hundred and twenty stations.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "one hundred and twenty stations"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-2-03",
+      "type": "sentence_completion",
+      "prompt": "An annual pass costs £___.",
+      "answer": [
+        "35",
+        "thirty-five",
+        "thirty five"
+      ],
+      "explanationVi": "thirty-five pounds.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "an annual pass costs thirty-five pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-2-04",
+      "type": "sentence_completion",
+      "prompt": "The average journey lasts ___ minutes.",
+      "answer": [
+        "18",
+        "eighteen"
+      ],
+      "explanationVi": "eighteen minutes.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "lasts eighteen minutes"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-2-05",
+      "type": "sentence_completion",
+      "prompt": "Most users take the bikes to ___.",
+      "answer": [
+        "work"
+      ],
+      "explanationVi": "to work.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "most users take the bikes to work"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-2-06",
+      "type": "mcq",
+      "prompt": "What is the main cause of damage to bikes?",
+      "answer": "careless use",
+      "explanationVi": "Sử dụng bất cẩn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "mostly because of careless use"
+      },
+      "group": "Questions 16–20: Choose the correct letter, A, B or C.",
+      "options": [
+        "bad weather",
+        "careless use",
+        "theft"
+      ]
+    },
+    {
+      "key": "iu-lmock-1-2-07",
+      "type": "mcq",
+      "prompt": "Why do city centre stations become empty in the evening?",
+      "answer": "Bikes are taken to the suburbs.",
+      "explanationVi": "Người dùng đi về ngoại ô nên trạm ở đó đầy.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "many stations in the city centre become empty, while those in the suburbs are full"
+      },
+      "options": [
+        "Bikes are taken to the suburbs.",
+        "Bikes are repaired.",
+        "People take them home."
+      ]
+    },
+    {
+      "key": "iu-lmock-1-2-08",
+      "type": "mcq",
+      "prompt": "What is the council testing to balance the stations?",
+      "answer": "financial rewards",
+      "explanationVi": "Thưởng cho người trả xe ở trạm vắng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "financial rewards for users"
+      },
+      "options": [
+        "new stations",
+        "financial rewards",
+        "higher prices"
+      ]
+    },
+    {
+      "key": "iu-lmock-1-2-09",
+      "type": "mcq",
+      "prompt": "What will the council give students next month?",
+      "answer": "free helmets",
+      "explanationVi": "Mũ bảo hiểm miễn phí.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "free helmets for students"
+      },
+      "options": [
+        "free helmets",
+        "free passes",
+        "free repairs"
+      ]
+    },
+    {
+      "key": "iu-lmock-1-2-10",
+      "type": "mcq",
+      "prompt": "What will be introduced in spring?",
+      "answer": "electric bikes",
+      "explanationVi": "Xe đạp điện.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "introduce electric bikes in spring"
+      },
+      "options": [
+        "electric bikes",
+        "a new app only",
+        "night buses"
+      ]
+    }
+  ]
+}
