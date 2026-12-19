@@ -1,0 +1,373 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-housing",
+    "titleEn": "Housing and Buildings",
+    "titleVi": "Nhà ở và công trình",
+    "position": 5
+  },
+  "slug": "iu-mock-1-listening-1",
+  "title": "Mock Listening Part 1: Renting a Flat",
+  "focus": "listening",
+  "position": 20,
+  "instructions": "Part 1 của mini mock, câu 1–10. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: Sam hỏi thông tin thuê căn hộ qua điện thoại.",
+    "speakers": [
+      {
+        "id": "agent",
+        "name": "Agent",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "agent",
+        "text": "Good afternoon, Parkside Lettings."
+      },
+      {
+        "id": "s2",
+        "speaker": "sam",
+        "text": "Hi, I saw an advert for a two-bedroom flat on Mill Lane and I'd like some more details."
+      },
+      {
+        "id": "s3",
+        "speaker": "agent",
+        "text": "Yes, that one is still available. Could I take your name?"
+      },
+      {
+        "id": "s4",
+        "speaker": "sam",
+        "text": "Sam Whitaker. That's W-H-I-T-A-K-E-R."
+      },
+      {
+        "id": "s5",
+        "speaker": "agent",
+        "text": "Thank you. The rent is nine hundred and fifty pounds a month, and a deposit of one month's rent is required."
+      },
+      {
+        "id": "s6",
+        "speaker": "sam",
+        "text": "Are bills included?"
+      },
+      {
+        "id": "s7",
+        "speaker": "agent",
+        "text": "Water is included, but you'd pay for electricity and internet yourself. The flat is on the third floor, and there's a lift."
+      },
+      {
+        "id": "s8",
+        "speaker": "sam",
+        "text": "Is it furnished?"
+      },
+      {
+        "id": "s9",
+        "speaker": "agent",
+        "text": "Partly. The kitchen has a fridge and a cooker, and the living room has a sofa, but the bedrooms are empty."
+      },
+      {
+        "id": "s10",
+        "speaker": "sam",
+        "text": "That's fine. Is it near public transport?"
+      },
+      {
+        "id": "s11",
+        "speaker": "agent",
+        "text": "Yes, the bus stop is a two-minute walk away, and the railway station is about fifteen minutes on foot."
+      },
+      {
+        "id": "s12",
+        "speaker": "sam",
+        "text": "Great. Can I arrange a viewing?"
+      },
+      {
+        "id": "s13",
+        "speaker": "agent",
+        "text": "Of course. We have a slot on Thursday at eleven thirty, or on Saturday at ten."
+      },
+      {
+        "id": "s14",
+        "speaker": "sam",
+        "text": "Saturday at ten would be better for me."
+      },
+      {
+        "id": "s15",
+        "speaker": "agent",
+        "text": "I'll put you down. Could I have a contact number?"
+      },
+      {
+        "id": "s16",
+        "speaker": "sam",
+        "text": "Yes, it's oh seven eight, double two, five, nine, six, one."
+      },
+      {
+        "id": "s17",
+        "speaker": "agent",
+        "text": "Thank you. And please bring some identification to the viewing."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "deposit",
+        "pos": "n",
+        "ipa": "/dɪˈpɒzɪt/",
+        "meaningVi": "tiền đặt cọc",
+        "example": {
+          "ref": "s5",
+          "quote": "a deposit"
+        }
+      },
+      {
+        "term": "furnished",
+        "pos": "adj",
+        "ipa": "/ˈfɜːnɪʃt/",
+        "meaningVi": "có đồ nội thất",
+        "example": {
+          "ref": "s8",
+          "quote": "Is it furnished"
+        }
+      },
+      {
+        "term": "viewing",
+        "pos": "n",
+        "ipa": "/ˈvjuːɪŋ/",
+        "meaningVi": "buổi xem nhà",
+        "example": {
+          "ref": "s12",
+          "quote": "arrange a viewing"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-lmock-1-1-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Whitaker"
+      ],
+      "explanationVi": "W-H-I-T-A-K-E-R.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "That's W-H-I-T-A-K-E-R"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-lmock-1-1-02",
+      "type": "sentence_completion",
+      "prompt": "Street: ___ Lane",
+      "answer": [
+        "Mill"
+      ],
+      "explanationVi": "Mill Lane.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "flat on Mill Lane"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-1-03",
+      "type": "sentence_completion",
+      "prompt": "Monthly rent: £___",
+      "answer": [
+        "950",
+        "nine hundred and fifty",
+        "nine hundred fifty"
+      ],
+      "explanationVi": "nine hundred and fifty pounds.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "nine hundred and fifty pounds a month"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-1-04",
+      "type": "sentence_completion",
+      "prompt": "Deposit: ___ month's rent",
+      "answer": [
+        "one",
+        "1"
+      ],
+      "explanationVi": "one month's rent.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "a deposit of one month's rent"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-1-05",
+      "type": "sentence_completion",
+      "prompt": "Floor: the ___ floor",
+      "answer": [
+        "third",
+        "3rd",
+        "3"
+      ],
+      "explanationVi": "third floor.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "on the third floor"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-1-06",
+      "type": "sentence_completion",
+      "prompt": "Nearest bus stop: ___ minutes' walk",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "explanationVi": "two-minute walk.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "a two-minute walk away"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lmock-1-1-07",
+      "type": "mcq",
+      "prompt": "What is included in the rent?",
+      "answer": "water",
+      "explanationVi": "Chỉ có nước.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Water is included"
+      },
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "water",
+        "electricity",
+        "internet"
+      ]
+    },
+    {
+      "key": "iu-lmock-1-1-08",
+      "type": "mcq",
+      "prompt": "What furniture is in the living room?",
+      "answer": "a sofa",
+      "explanationVi": "Phòng khách có ghế sofa.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "the living room has a sofa"
+      },
+      "options": [
+        "a table",
+        "a sofa",
+        "a bed"
+      ]
+    },
+    {
+      "key": "iu-lmock-1-1-09",
+      "type": "mcq",
+      "prompt": "When will Sam view the flat?",
+      "answer": "Saturday at 10",
+      "explanationVi": "Sam chọn thứ Bảy lúc 10 giờ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s14",
+        "quote": "Saturday at ten would be better for me"
+      },
+      "options": [
+        "Thursday at 11.30",
+        "Saturday at 10",
+        "Saturday at 11.30"
+      ]
+    },
+    {
+      "key": "iu-lmock-1-1-10",
+      "type": "mcq",
+      "prompt": "What should Sam bring to the viewing?",
+      "answer": "identification",
+      "explanationVi": "Mang giấy tờ tuỳ thân.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s17",
+        "quote": "please bring some identification to the viewing"
+      },
+      "options": [
+        "a deposit",
+        "identification",
+        "a reference letter"
+      ]
+    }
+  ]
+}
