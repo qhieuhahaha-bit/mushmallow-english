@@ -53,9 +53,9 @@ function NotYet({ grade }: { grade: Grade }) {
     <EmptyState
       title="Mục này đang được biên soạn"
       description={
-        grade === 6
-          ? "Nội dung lớp 6 được thêm theo từng unit. Bạn có thể xem các mục khác trong lúc chờ."
-          : `Lớp ${grade} được biên soạn sau khi hoàn thành lớp 6.`
+        grade <= 7
+          ? `Nội dung lớp ${grade} được thêm theo từng đợt. Bạn có thể xem các mục khác trong lúc chờ.`
+          : `Lớp ${grade} được biên soạn sau khi hoàn thành lớp 7.`
       }
       action={
         <Button asChild variant="outline">

@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
+import { exercisesFor } from "@/lib/content/repository";
 import { GRADES, gradeStage } from "@/lib/navigation";
 import { cn } from "@/lib/utils";
 
@@ -47,7 +48,9 @@ export default function FoundationPage() {
                     <span className="text-sm font-medium text-muted-foreground">Grade {grade}</span>
                     <p className="font-serif text-3xl font-semibold">Lớp {grade}</p>
                     {grade === 6 ? (
-                      <Badge variant="butter">Đang biên soạn trước</Badge>
+                      <Badge variant="sage">Có nội dung</Badge>
+                    ) : exercisesFor(grade).length > 0 ? (
+                      <Badge variant="butter">Đang biên soạn (bản nháp)</Badge>
                     ) : (
                       <Badge variant="muted">Chưa có nội dung</Badge>
                     )}
