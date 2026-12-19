@@ -1,0 +1,337 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-travel-intermediate",
+    "titleEn": "Travel and Tourism",
+    "titleVi": "Du lịch",
+    "position": 8
+  },
+  "slug": "ii-mock-1-listening-2",
+  "title": "Mock Listening Part 2: A Museum Visit",
+  "focus": "listening",
+  "position": 21,
+  "instructions": "Part 2 của mini mock, câu 11–20. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: hướng dẫn viên giới thiệu bảo tàng hàng hải cho khách tham quan.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome to the Harbour Maritime Museum. Before you begin your visit, let me tell you about the layout of the building."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The museum is on three floors. On the ground floor, you will find the ticket office, the café and the gift shop. The main exhibition about the history of the port is on the first floor."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "On the second floor, there is a special exhibition about shipwrecks, which finishes at the end of November. It is very popular with school groups, so I recommend visiting in the afternoon, when it is quieter."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "Next to the main exhibition, there is a hands-on room for children, where they can try tying knots and steering a model ship. Children under five must be accompanied by an adult."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "We have a number of guided tours. The short tour lasts forty minutes and starts every hour on the hour. The long tour takes ninety minutes, and you need to book it at the ticket office at least a day in advance."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "Audio guides are available in six languages, including Spanish and Japanese. They cost three pounds, but you get a discount if you show a student card."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "If you would like to see the old lighthouse, which is part of the museum, you should walk along the harbour wall for about ten minutes. Please wear comfortable shoes, and take care if it is windy."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "Photography is allowed in most galleries, but please do not use a flash in the shipwreck exhibition, as it may damage the objects."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "The museum closes at five thirty, and the last entry is at four thirty. Enjoy your visit!"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "exhibition",
+        "pos": "n",
+        "ipa": "/ˌeksɪˈbɪʃn/",
+        "meaningVi": "triển lãm",
+        "example": {
+          "ref": "s2",
+          "quote": "The main exhibition"
+        }
+      },
+      {
+        "term": "hands-on",
+        "pos": "adj",
+        "ipa": "/ˌhændz ˈɒn/",
+        "meaningVi": "thực hành, trực tiếp",
+        "example": {
+          "ref": "s4",
+          "quote": "a hands-on room"
+        }
+      },
+      {
+        "term": "accompany",
+        "pos": "v",
+        "ipa": "/əˈkʌmpəni/",
+        "meaningVi": "đi cùng",
+        "example": {
+          "ref": "s4",
+          "quote": "accompanied by an adult"
+        }
+      },
+      {
+        "term": "in advance",
+        "pos": "phrase",
+        "ipa": "/ɪn ədˈvɑːns/",
+        "meaningVi": "trước",
+        "example": {
+          "ref": "s5",
+          "quote": "a day in advance"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lmock-1-2-01",
+      "type": "mcq",
+      "prompt": "Where is the main exhibition?",
+      "answer": "on the first floor",
+      "explanationVi": "main exhibition ... on the first floor.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "The main exhibition about the history of the port is on the first floor"
+      },
+      "group": "Questions 11–14: Choose the correct letter, A, B or C.",
+      "options": [
+        "on the ground floor",
+        "on the first floor",
+        "on the second floor"
+      ]
+    },
+    {
+      "key": "ii-lmock-1-2-02",
+      "type": "mcq",
+      "prompt": "Why does the guide recommend visiting the shipwreck exhibition in the afternoon?",
+      "answer": "It is quieter.",
+      "explanationVi": "afternoon, when it is quieter.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "when it is quieter"
+      },
+      "options": [
+        "It is cheaper.",
+        "It is quieter.",
+        "It is open longer."
+      ]
+    },
+    {
+      "key": "ii-lmock-1-2-03",
+      "type": "mcq",
+      "prompt": "How long does the short tour last?",
+      "answer": "40 minutes",
+      "explanationVi": "The short tour lasts forty minutes. Bẫy: 90 phút là tour dài.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "The short tour lasts forty minutes"
+      },
+      "options": [
+        "30 minutes",
+        "40 minutes",
+        "90 minutes"
+      ]
+    },
+    {
+      "key": "ii-lmock-1-2-04",
+      "type": "mcq",
+      "prompt": "What must visitors do to join the long tour?",
+      "answer": "book in advance",
+      "explanationVi": "book it at the ticket office at least a day in advance.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "you need to book it at the ticket office at least a day in advance"
+      },
+      "options": [
+        "pay by card",
+        "book in advance",
+        "bring a guide book"
+      ]
+    },
+    {
+      "key": "ii-lmock-1-2-05",
+      "type": "sentence_completion",
+      "prompt": "The shipwreck exhibition finishes at the end of ___.",
+      "answer": [
+        "November"
+      ],
+      "explanationVi": "the end of November.",
+      "skillTags": [
+        "listening.completion",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "finishes at the end of November"
+      },
+      "group": "Questions 15–20: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-2-06",
+      "type": "sentence_completion",
+      "prompt": "Children under ___ must be with an adult.",
+      "answer": [
+        "5",
+        "five"
+      ],
+      "explanationVi": "under five.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Children under five must be accompanied by an adult"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-2-07",
+      "type": "sentence_completion",
+      "prompt": "Audio guides cost £___.",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "explanationVi": "three pounds.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "They cost three pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-2-08",
+      "type": "sentence_completion",
+      "prompt": "Students can get a ___ on audio guides.",
+      "answer": [
+        "discount"
+      ],
+      "explanationVi": "a discount if you show a student card.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "you get a discount if you show a student card"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-2-09",
+      "type": "sentence_completion",
+      "prompt": "Do not use a ___ in the shipwreck exhibition.",
+      "answer": [
+        "flash"
+      ],
+      "explanationVi": "do not use a flash.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "please do not use a flash"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-2-10",
+      "type": "sentence_completion",
+      "prompt": "The last entry is at ___ p.m.",
+      "answer": [
+        "4.30",
+        "4:30",
+        "half past four",
+        "4.30pm",
+        "4:30pm"
+      ],
+      "explanationVi": "last entry is at four thirty.",
+      "skillTags": [
+        "listening.completion",
+        "listening.time"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "the last entry is at four thirty"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    }
+  ]
+}
