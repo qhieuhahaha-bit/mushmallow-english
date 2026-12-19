@@ -3,7 +3,7 @@
   "level": "g7",
   "unit": 6,
   "slug": "g7-u06-grammar",
-  "title": "Ngữ pháp Unit 6: Thì hiện tại tiếp diễn",
+  "title": "Ngữ pháp Unit 6: Câu bị động, would like và giới từ",
   "focus": "grammar",
   "position": 1,
   "instructions": "Chọn đáp án đúng.",
@@ -15,7 +15,11 @@
         "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
       },
       {
-        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 6: A Visit to a School (cần đối chiếu chủ điểm ngữ pháp của unit với sách)"
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 6: A Visit to a School"
+      },
+      {
+        "title": "VietJack – Ngữ pháp Tiếng Anh 7 Global Success, Unit {u} (đối chiếu điểm ngữ pháp từng unit)",
+        "url": "https://vietjack.com/"
       }
     ]
   },
@@ -23,128 +27,128 @@
     {
       "key": "g7-u06-g-01",
       "type": "mcq",
-      "prompt": "Look! The students ___ in the library.",
+      "prompt": "English ___ in all classes at our school.",
       "options": [
-        "are studying",
-        "study",
-        "studies"
+        "teaches",
+        "is taught",
+        "teach"
       ],
-      "answer": "are studying",
-      "explanationVi": "Look! → hành động đang diễn ra.",
+      "answer": "is taught",
+      "explanationVi": "Bị động hiện tại đơn.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u06-g-02",
       "type": "mcq",
-      "prompt": "My teacher ___ to the guide now.",
+      "prompt": "The new gym ___ last year.",
       "options": [
-        "talks",
-        "is talking",
-        "talk"
+        "was built",
+        "built",
+        "is built"
       ],
-      "answer": "is talking",
-      "explanationVi": "now → hiện tại tiếp diễn.",
+      "answer": "was built",
+      "explanationVi": "last year → was + V3.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u06-g-03",
       "type": "mcq",
-      "prompt": "___ they visiting the laboratory?",
+      "prompt": "A new library ___ next year.",
       "options": [
-        "Do",
-        "Are",
-        "Is"
+        "will build",
+        "will be built",
+        "is built"
       ],
-      "answer": "Are",
-      "explanationVi": "They + are → Are they ...?",
+      "answer": "will be built",
+      "explanationVi": "Tương lai đơn bị động.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u06-g-04",
       "type": "mcq",
-      "prompt": "I ___ lunch at the moment.",
+      "prompt": "I would like ___ a drink.",
       "options": [
-        "am having",
         "have",
-        "has"
+        "to having",
+        "a"
       ],
-      "answer": "am having",
-      "explanationVi": "at the moment → hiện tại tiếp diễn; I + am.",
+      "answer": "a",
+      "explanationVi": "would like + danh từ.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u06-g-05",
       "type": "mcq",
-      "prompt": "We ___ football. It's raining.",
+      "prompt": "Would you like ___ some tea?",
       "options": [
-        "aren't playing",
-        "don't play",
-        "isn't playing"
+        "having",
+        "to have",
+        "have"
       ],
-      "answer": "aren't playing",
-      "explanationVi": "Phủ định với we: aren't + V-ing.",
+      "answer": "to have",
+      "explanationVi": "would like + to V.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u06-g-06",
       "type": "mcq",
-      "prompt": "She ___ a book right now.",
+      "prompt": "School starts ___ 7 a.m.",
       "options": [
-        "reads",
-        "is reading",
-        "reading"
+        "in",
+        "on",
+        "at"
       ],
-      "answer": "is reading",
-      "explanationVi": "right now → is reading.",
+      "answer": "at",
+      "explanationVi": "at + giờ.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u06-g-07",
       "type": "mcq",
-      "prompt": "What ___ the children doing?",
+      "prompt": "My birthday is ___ May.",
       "options": [
-        "is",
-        "are",
-        "do"
+        "on",
+        "in",
+        "at"
       ],
-      "answer": "are",
-      "explanationVi": "children là số nhiều → are.",
+      "answer": "in",
+      "explanationVi": "in + tháng.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u06-g-08",
       "type": "mcq",
-      "prompt": "He ___ his bike to school today.",
+      "prompt": "The mouse was chased ___ the cat.",
       "options": [
-        "is riding",
-        "rides",
-        "ride"
+        "with",
+        "by",
+        "from"
       ],
-      "answer": "is riding",
-      "explanationVi": "today (đang diễn ra hôm nay) → is riding.",
+      "answer": "by",
+      "explanationVi": "by + tác nhân.",
       "skillTags": [
-        "grammar.present_continuous"
+        "grammar.passive_voice"
       ],
       "difficulty": 2
     }

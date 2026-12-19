@@ -3,7 +3,7 @@
   "level": "g7",
   "unit": 5,
   "slug": "g7-u05-grammar",
-  "title": "Ngữ pháp Unit 5: Từ chỉ số lượng",
+  "title": "Ngữ pháp Unit 5: Danh từ đếm được/không đếm được và lượng từ",
   "focus": "grammar",
   "position": 1,
   "instructions": "Chọn đáp án đúng.",
@@ -15,7 +15,11 @@
         "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
       },
       {
-        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 5: Food and Drink (cần đối chiếu chủ điểm ngữ pháp của unit với sách)"
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 5: Food and Drink"
+      },
+      {
+        "title": "VietJack – Ngữ pháp Tiếng Anh 7 Global Success, Unit {u} (đối chiếu điểm ngữ pháp từng unit)",
+        "url": "https://vietjack.com/"
       }
     ]
   },
@@ -23,128 +27,128 @@
     {
       "key": "g7-u05-g-01",
       "type": "mcq",
-      "prompt": "We have ___ apples in the fridge.",
+      "prompt": "___ rice do we need?",
       "options": [
-        "some",
-        "much",
-        "a"
+        "How many",
+        "How much",
+        "How"
       ],
-      "answer": "some",
-      "explanationVi": "apples đếm được số nhiều, câu khẳng định → some.",
+      "answer": "How much",
+      "explanationVi": "rice không đếm được.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u05-g-02",
       "type": "mcq",
-      "prompt": "Is there ___ milk left?",
+      "prompt": "___ bananas are there on the table?",
       "options": [
-        "some",
-        "any",
-        "many"
+        "How much",
+        "How many",
+        "What"
       ],
-      "answer": "any",
-      "explanationVi": "Câu nghi vấn dùng any.",
+      "answer": "How many",
+      "explanationVi": "bananas đếm được số nhiều.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u05-g-03",
       "type": "mcq",
-      "prompt": "How ___ eggs do you need?",
+      "prompt": "There is ___ orange juice in the glass.",
       "options": [
-        "much",
-        "many",
-        "some"
+        "some",
+        "an",
+        "many"
       ],
-      "answer": "many",
-      "explanationVi": "eggs đếm được → How many.",
+      "answer": "some",
+      "explanationVi": "Khẳng định, danh từ không đếm được.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u05-g-04",
       "type": "mcq",
-      "prompt": "There isn't ___ bread. Let's buy some.",
+      "prompt": "Are there ___ tomatoes in the kitchen?",
       "options": [
-        "much",
-        "many",
-        "a few"
+        "some",
+        "any",
+        "much"
       ],
-      "answer": "much",
-      "explanationVi": "bread không đếm được → much.",
+      "answer": "any",
+      "explanationVi": "Câu hỏi dùng any.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u05-g-05",
       "type": "mcq",
-      "prompt": "She puts ___ sugar in her tea.",
+      "prompt": "She doesn't eat ___ meat.",
       "options": [
-        "a lot of",
-        "many",
-        "a"
+        "some",
+        "any",
+        "an"
       ],
-      "answer": "a lot of",
-      "explanationVi": "a lot of dùng được với danh từ không đếm được.",
+      "answer": "any",
+      "explanationVi": "Câu phủ định dùng any.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u05-g-06",
       "type": "mcq",
-      "prompt": "I don't have ___ vegetables.",
+      "prompt": "We eat ___ vegetables every day.",
       "options": [
-        "some",
-        "any",
-        "a"
+        "a lot of",
+        "how much",
+        "any"
       ],
-      "answer": "any",
-      "explanationVi": "Câu phủ định dùng any.",
+      "answer": "a lot of",
+      "explanationVi": "Khẳng định, nhiều.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u05-g-07",
       "type": "mcq",
-      "prompt": "How ___ rice do we need?",
+      "prompt": "I'd like ___ egg for breakfast.",
       "options": [
-        "many",
-        "much",
-        "few"
+        "a",
+        "an",
+        "some of"
       ],
-      "answer": "much",
-      "explanationVi": "rice không đếm được → How much.",
+      "answer": "an",
+      "explanationVi": "egg bắt đầu bằng nguyên âm → an.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u05-g-08",
       "type": "mcq",
-      "prompt": "Would you like ___ juice?",
+      "prompt": "Which noun is uncountable?",
       "options": [
-        "some",
-        "any",
-        "many"
+        "apple",
+        "bread",
+        "sandwich"
       ],
-      "answer": "some",
-      "explanationVi": "Lời mời dùng some.",
+      "answer": "bread",
+      "explanationVi": "bread không đếm được.",
       "skillTags": [
-        "grammar.quantifiers"
+        "grammar.countable_quantifiers"
       ],
       "difficulty": 2
     }
