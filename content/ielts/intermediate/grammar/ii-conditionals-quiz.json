@@ -1,0 +1,156 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-conditionals-quiz",
+  "title": "Kiểm tra: Câu điều kiện loại 0, 1, 2, 3",
+  "focus": "grammar",
+  "lessonSlug": "ii-conditionals",
+  "position": 2,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-g02-01",
+      "type": "mcq",
+      "prompt": "If you ___ water to 100°C, it boils.",
+      "answer": "heat",
+      "explanationVi": "Loại 0: hiện tại đơn.",
+      "skillTags": [
+        "grammar.zero"
+      ],
+      "difficulty": 2,
+      "options": [
+        "heat",
+        "will heat",
+        "heated",
+        "would heat"
+      ]
+    },
+    {
+      "key": "ii-g02-02",
+      "type": "mcq",
+      "prompt": "If it ___ tomorrow, we will cancel the trip.",
+      "answer": "rains",
+      "explanationVi": "Loại 1: if + hiện tại đơn.",
+      "skillTags": [
+        "grammar.first"
+      ],
+      "difficulty": 2,
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "would rain"
+      ]
+    },
+    {
+      "key": "ii-g02-03",
+      "type": "mcq",
+      "prompt": "If I ___ rich, I would buy a house by the sea.",
+      "answer": "were",
+      "explanationVi": "Loại 2: quá khứ đơn (were cho mọi ngôi).",
+      "skillTags": [
+        "grammar.second"
+      ],
+      "difficulty": 2,
+      "options": [
+        "am",
+        "were",
+        "will be",
+        "had been"
+      ]
+    },
+    {
+      "key": "ii-g02-04",
+      "type": "mcq",
+      "prompt": "If she ___ harder, she would have passed the exam.",
+      "answer": "had studied",
+      "explanationVi": "Loại 3.",
+      "skillTags": [
+        "grammar.third"
+      ],
+      "difficulty": 2,
+      "options": [
+        "studied",
+        "had studied",
+        "would study",
+        "studies"
+      ]
+    },
+    {
+      "key": "ii-g02-05",
+      "type": "mcq",
+      "prompt": "What ___ you do if you lost your passport abroad?",
+      "answer": "would",
+      "explanationVi": "Loại 2: would + V.",
+      "skillTags": [
+        "grammar.second"
+      ],
+      "difficulty": 2,
+      "options": [
+        "will",
+        "would",
+        "did",
+        "have"
+      ]
+    },
+    {
+      "key": "ii-g02-06",
+      "type": "mcq",
+      "prompt": "I ___ you if I had your number.",
+      "answer": "would call",
+      "explanationVi": "Loại 2.",
+      "skillTags": [
+        "grammar.second"
+      ],
+      "difficulty": 2,
+      "options": [
+        "will call",
+        "would call",
+        "would have called",
+        "call"
+      ]
+    },
+    {
+      "key": "ii-g02-07",
+      "type": "gap_fill",
+      "prompt": "If we ___ (leave) now, we will catch the train. Write one word.",
+      "answer": [
+        "leave"
+      ],
+      "explanationVi": "Loại 1: hiện tại đơn.",
+      "skillTags": [
+        "grammar.first"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ii-g02-08",
+      "type": "gap_fill",
+      "prompt": "If he had left earlier, he ___ (not / miss) the bus. Write two or three words.",
+      "answer": [
+        "wouldn't have missed",
+        "would not have missed"
+      ],
+      "explanationVi": "Loại 3: would not have + V3.",
+      "skillTags": [
+        "grammar.third"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

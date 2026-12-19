@@ -480,3 +480,12 @@ test("grade 7 can be opened from the Foundation page and its sections have conte
     await expect(page.getByText(/Mục này đang được biên soạn/)).toHaveCount(0);
   }
 });
+
+test("IELTS Intermediate opens its first lessons", async ({ page }) => {
+  await page.goto("/ielts/intermediate/grammar");
+  await expect(page.getByRole("link", { name: /Mệnh đề quan hệ/ }).first()).toBeVisible();
+  await page.goto("/ielts/intermediate/grammar/ii-conditionals");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Conditionals");
+  await page.goto("/ielts/intermediate/reading/ii-reading-podcasts");
+  await expect(page.getByRole("heading", { name: "The Rise of Podcasts" }).first()).toBeVisible();
+});

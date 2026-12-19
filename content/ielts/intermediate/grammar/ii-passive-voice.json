@@ -1,0 +1,114 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "grammar",
+  "position": 3,
+  "estMinutes": 20,
+  "tags": [
+    "passive",
+    "bị động",
+    "writing task 1",
+    "process"
+  ],
+  "slug": "ii-passive-voice",
+  "titleEn": "The Passive Voice",
+  "titleVi": "Câu bị động trong mọi thì",
+  "summary": "Câu bị động dùng khi quan trọng là hành động hoặc đối tượng, rất thường gặp trong Writing Task 1 (quy trình) và văn học thuật.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hình thức"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Thì",
+        "Bị động",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Hiện tại đơn",
+          "am/is/are + V3",
+          "Rice is grown in many countries."
+        ],
+        [
+          "Quá khứ đơn",
+          "was/were + V3",
+          "The bridge was built in 1990."
+        ],
+        [
+          "Hiện tại hoàn thành",
+          "have/has been + V3",
+          "Many trees have been planted."
+        ],
+        [
+          "Tương lai",
+          "will be + V3",
+          "More jobs will be created."
+        ],
+        [
+          "Động từ khuyết thiếu",
+          "modal + be + V3",
+          "Waste should be recycled."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "First, the sugar cane is cut and taken to the factory.",
+      "vi": "Đầu tiên, mía được cắt và đưa đến nhà máy.",
+      "highlight": [
+        "is cut",
+        "taken"
+      ],
+      "analysis": [],
+      "comment": "Mô tả quy trình (Writing Task 1): người làm không quan trọng nên dùng bị động."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Khi nào dùng bị động",
+      "text": "Dùng khi không biết hoặc không cần nói ai làm, hoặc khi muốn nhấn vào đối tượng. Chỉ thêm *by + người* khi thông tin đó quan trọng."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The report is write by him.",
+      "right": "The report is written by him.",
+      "explanation": "Bị động dùng V3 (written)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Many houses destroyed by the storm.",
+      "right": "Many houses were destroyed by the storm.",
+      "explanation": "Thiếu động từ to be."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The accident was happened yesterday.",
+      "right": "The accident happened yesterday.",
+      "explanation": "happen là nội động từ, không có bị động."
+    }
+  ]
+}
