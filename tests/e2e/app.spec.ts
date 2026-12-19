@@ -514,3 +514,12 @@ test("IELTS Upper-Intermediate opens its first lessons and keeps IPA hidden", as
   await page.goto("/ielts/upper-intermediate/reading/iu-reading-vertical-farming");
   await expect(page.getByRole("heading", { name: "Farming in the Sky" }).first()).toBeVisible();
 });
+
+test("IELTS Upper-Intermediate listening, writing and speaking pages open", async ({ page }) => {
+  await page.goto("/ielts/upper-intermediate/listening/iu-listening-research-seminar");
+  await expect(page.getByRole("heading", { name: "A Research Proposal Seminar" }).first()).toBeVisible();
+  await page.goto("/ielts/upper-intermediate/writing/iu-wp-t2-cashless");
+  await expect(page.getByRole("heading", { name: /cashless/i }).first()).toBeVisible();
+  await page.goto("/ielts/upper-intermediate/speaking/iu-speaking-part-3-discussion");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Speaking Part 3");
+});

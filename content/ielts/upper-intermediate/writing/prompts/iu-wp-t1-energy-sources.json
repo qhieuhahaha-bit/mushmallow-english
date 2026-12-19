@@ -1,0 +1,64 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "upper-intermediate",
+  "slug": "iu-wp-t1-energy-sources",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Electricity generation by source",
+  "position": 1,
+  "text": "The table shows the sources of electricity generation in one country in 1990, 2005 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Electricity generation by source (%)",
+    "headers": [
+      "Source",
+      "1990",
+      "2005",
+      "2020"
+    ],
+    "rows": [
+      [
+        "Coal",
+        "62",
+        "48",
+        "21"
+      ],
+      [
+        "Gas",
+        "18",
+        "30",
+        "34"
+      ],
+      [
+        "Nuclear",
+        "15",
+        "14",
+        "10"
+      ],
+      [
+        "Renewables",
+        "5",
+        "8",
+        "35"
+      ]
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
