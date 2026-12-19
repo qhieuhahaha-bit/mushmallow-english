@@ -1,0 +1,154 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 8,
+  "estMinutes": 20,
+  "tags": [
+    "articles",
+    "determiners",
+    "every each",
+    "zero article"
+  ],
+  "slug": "iu-determiners",
+  "titleEn": "Articles and Determiners",
+  "titleVi": "Mạo từ và từ hạn định: a, the, some, any, each, every, either",
+  "summary": "Dùng mạo từ và từ hạn định chính xác để tránh mất điểm Grammatical Accuracy.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Quy tắc mạo từ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Trường hợp",
+        "Dùng",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Nhắc lần đầu",
+          "a / an",
+          "I read an article about sleep."
+        ],
+        [
+          "Nhắc lại, đã xác định",
+          "the",
+          "The article was interesting."
+        ],
+        [
+          "Nói chung, danh từ số nhiều/không đếm được",
+          "không mạo từ",
+          "Education is important. Students need support."
+        ],
+        [
+          "Duy nhất",
+          "the",
+          "the sun, the government, the internet"
+        ],
+        [
+          "Quốc gia số nhiều, dãy núi, đại dương",
+          "the",
+          "the Netherlands, the Alps, the Pacific"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Các từ hạn định hay nhầm"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ",
+        "Dùng với",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "every",
+          "danh từ đếm được số ít (cả nhóm)",
+          "Every student passed."
+        ],
+        [
+          "each",
+          "danh từ số ít (từng cá nhân)",
+          "Each student received a certificate."
+        ],
+        [
+          "both / either / neither",
+          "hai đối tượng",
+          "Neither answer is correct."
+        ],
+        [
+          "a few / few",
+          "đếm được (a few: một vài; few: hầu như không)",
+          "Few people know the answer."
+        ],
+        [
+          "a little / little",
+          "không đếm được",
+          "There is little evidence."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The number of students studying abroad has grown, and many of them return with new skills.",
+      "vi": "Số sinh viên du học đã tăng và nhiều người trong số đó trở về với kỹ năng mới.",
+      "highlight": [
+        "The number of",
+        "many of them"
+      ],
+      "analysis": [],
+      "comment": "The number of + số nhiều + động từ số ít."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "A number of / The number of",
+      "text": "*A number of students are late.* (nhiều sinh viên; động từ số nhiều). *The number of students is rising.* (con số; động từ số ít)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The education is important.",
+      "right": "Education is important.",
+      "explanation": "Nói chung, không dùng the."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Every students must attend.",
+      "right": "Every student must attend.",
+      "explanation": "every + danh từ số ít."
+    },
+    {
+      "type": "mistake",
+      "wrong": "There is a few evidence.",
+      "right": "There is little evidence.",
+      "explanation": "evidence không đếm được."
+    }
+  ]
+}

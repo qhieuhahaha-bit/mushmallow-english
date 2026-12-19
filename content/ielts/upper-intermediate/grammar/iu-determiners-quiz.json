@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "slug": "iu-determiners-quiz",
+  "title": "Kiểm tra: Mạo từ và từ hạn định: a, the, some, any, each, every, either",
+  "focus": "grammar",
+  "lessonSlug": "iu-determiners",
+  "position": 8,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-g08-01",
+      "type": "mcq",
+      "prompt": "___ education is a basic human right.",
+      "answer": "(no article)",
+      "explanationVi": "Danh từ chung không dùng mạo từ.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "The",
+        "A",
+        "An",
+        "(no article)"
+      ]
+    },
+    {
+      "key": "iu-g08-02",
+      "type": "mcq",
+      "prompt": "We visited ___ Netherlands last summer.",
+      "answer": "the",
+      "explanationVi": "the Netherlands.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a",
+        "the",
+        "an",
+        "(no article)"
+      ]
+    },
+    {
+      "key": "iu-g08-03",
+      "type": "mcq",
+      "prompt": "___ student in the class received a certificate.",
+      "answer": "Every",
+      "explanationVi": "every + số ít.",
+      "skillTags": [
+        "grammar.determiners"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Every",
+        "All",
+        "Both",
+        "Many"
+      ]
+    },
+    {
+      "key": "iu-g08-04",
+      "type": "mcq",
+      "prompt": "There is ___ evidence to support this claim.",
+      "answer": "little",
+      "explanationVi": "evidence không đếm được.",
+      "skillTags": [
+        "grammar.determiners"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a few",
+        "few",
+        "little",
+        "many"
+      ]
+    },
+    {
+      "key": "iu-g08-05",
+      "type": "mcq",
+      "prompt": "The number of cars ___ rising.",
+      "answer": "is",
+      "explanationVi": "The number of + động từ số ít.",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "options": [
+        "are",
+        "is",
+        "have been",
+        "were"
+      ]
+    },
+    {
+      "key": "iu-g08-06",
+      "type": "mcq",
+      "prompt": "A number of problems ___ been reported.",
+      "answer": "have",
+      "explanationVi": "A number of + động từ số nhiều.",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "options": [
+        "has",
+        "have",
+        "is",
+        "was"
+      ]
+    },
+    {
+      "key": "iu-g08-07",
+      "type": "gap_fill",
+      "prompt": "I bought a book yesterday. ___ book was about history. Write one word.",
+      "answer": [
+        "The"
+      ],
+      "explanationVi": "Nhắc lại → the.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "iu-g08-08",
+      "type": "gap_fill",
+      "prompt": "___ students were late for class. (a small number) Write two words.",
+      "answer": [
+        "A few"
+      ],
+      "explanationVi": "đếm được, một vài.",
+      "skillTags": [
+        "grammar.determiners"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

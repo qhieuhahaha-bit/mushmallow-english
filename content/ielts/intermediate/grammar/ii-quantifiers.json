@@ -1,0 +1,131 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "grammar",
+  "position": 9,
+  "estMinutes": 20,
+  "tags": [
+    "quantifiers",
+    "much many",
+    "enough",
+    "too",
+    "lượng từ"
+  ],
+  "slug": "ii-quantifiers",
+  "titleEn": "Quantifiers and Determiners",
+  "titleVi": "Lượng từ: much, many, a few, a little, enough, too",
+  "summary": "Chọn đúng lượng từ cho danh từ đếm được/không đếm được để mô tả số lượng trong Writing Task 1 và Speaking.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Đếm được và không đếm được"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Lượng từ",
+        "Đếm được",
+        "Không đếm được"
+      ],
+      "rows": [
+        [
+          "nhiều",
+          "many",
+          "much"
+        ],
+        [
+          "một vài / một ít",
+          "a few",
+          "a little"
+        ],
+        [
+          "hầu như không",
+          "few",
+          "little"
+        ],
+        [
+          "ít hơn",
+          "fewer",
+          "less"
+        ],
+        [
+          "nhiều hơn",
+          "more",
+          "more"
+        ],
+        [
+          "đủ / quá",
+          "enough, too many",
+          "enough, too much"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "There are too many cars in the city centre, and not enough parking spaces.",
+      "vi": "Có quá nhiều ô tô ở trung tâm và không đủ chỗ đỗ.",
+      "highlight": [
+        "too many",
+        "enough"
+      ],
+      "analysis": [],
+      "comment": "cars đếm được → too many."
+    },
+    {
+      "type": "example",
+      "en": "I have a little free time at weekends, so I can read a few chapters.",
+      "vi": "Cuối tuần tôi có chút thời gian rảnh nên đọc được vài chương.",
+      "highlight": [
+        "a little",
+        "a few"
+      ],
+      "analysis": [],
+      "comment": "time không đếm được; chapters đếm được."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Trong Writing Task 1",
+      "text": "Dùng *a large number of / a small number of* cho đếm được; *a large amount of / a small amount of* cho không đếm được."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "There are less people than before.",
+      "right": "There are fewer people than before.",
+      "explanation": "people đếm được → fewer."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I don't have many money.",
+      "right": "I don't have much money.",
+      "explanation": "money không đếm được."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He has too much friends.",
+      "right": "He has too many friends.",
+      "explanation": "friends đếm được."
+    }
+  ]
+}

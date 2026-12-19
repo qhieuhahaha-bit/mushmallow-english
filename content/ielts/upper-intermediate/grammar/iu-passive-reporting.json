@@ -1,0 +1,110 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 7,
+  "estMinutes": 20,
+  "tags": [
+    "passive reporting",
+    "it is said that",
+    "khách quan"
+  ],
+  "slug": "iu-passive-reporting",
+  "titleEn": "Passive Reporting Structures",
+  "titleVi": "Bị động với động từ tường thuật: it is said that…",
+  "summary": "Cấu trúc 'It is believed that...' và 'He is said to...' giúp văn phong khách quan và học thuật.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hai khuôn mẫu"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mẫu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "It + be + V3 + that + S + V",
+          "It is believed that sleep improves memory."
+        ],
+        [
+          "S + be + V3 + to V",
+          "Sleep is believed to improve memory."
+        ],
+        [
+          "S + be + V3 + to have V3 (quá khứ)",
+          "The tower is said to have been built in 1889."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Động từ hay dùng: **say, believe, think, know, report, expect, consider, estimate**.",
+        "Dùng để nêu ý kiến chung mà không cần nêu rõ ai nói."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "It is estimated that over 200 million people are affected by the disease.",
+      "vi": "Ước tính hơn 200 triệu người bị ảnh hưởng bởi căn bệnh.",
+      "highlight": [
+        "It is estimated that"
+      ],
+      "analysis": [],
+      "comment": "Cách dẫn số liệu khách quan."
+    },
+    {
+      "type": "example",
+      "en": "The writer is considered to be one of the most influential of his generation.",
+      "vi": "Nhà văn được coi là một trong những người có ảnh hưởng nhất thế hệ của ông.",
+      "highlight": [
+        "is considered to be"
+      ],
+      "analysis": [],
+      "comment": "S + be + V3 + to V."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "It is said that he to be rich.",
+      "right": "It is said that he is rich. / He is said to be rich.",
+      "explanation": "Chọn một trong hai mẫu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "They are believed that the plan will fail.",
+      "right": "It is believed that the plan will fail.",
+      "explanation": "Mẫu với that dùng chủ ngữ giả It."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The bridge is said to be built in 1890.",
+      "right": "The bridge is said to have been built in 1890.",
+      "explanation": "Hành động trong quá khứ dùng to have been + V3."
+    }
+  ]
+}

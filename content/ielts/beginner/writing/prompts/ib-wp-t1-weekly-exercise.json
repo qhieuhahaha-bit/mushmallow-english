@@ -1,0 +1,64 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "beginner",
+  "slug": "ib-wp-t1-weekly-exercise",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Exercise per week",
+  "position": 6,
+  "text": "The table shows how many hours per week four students spent on three activities.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Hours per week",
+    "headers": [
+      "Student",
+      "Sport",
+      "Study",
+      "Social media"
+    ],
+    "rows": [
+      [
+        "An",
+        "6",
+        "20",
+        "5"
+      ],
+      [
+        "Binh",
+        "3",
+        "25",
+        "10"
+      ],
+      [
+        "Chi",
+        "8",
+        "18",
+        "4"
+      ],
+      [
+        "Duc",
+        "2",
+        "28",
+        "12"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
