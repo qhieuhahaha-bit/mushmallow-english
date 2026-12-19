@@ -1,0 +1,341 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-health",
+    "titleEn": "Health",
+    "titleVi": "Sức khoẻ",
+    "position": 6
+  },
+  "slug": "ii-reading-walking",
+  "title": "Walking for Health",
+  "focus": "reading",
+  "position": 5,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Walking for Health",
+    "introVi": "Bài đọc khoảng 268 từ. Độ khó trung cấp.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Walking is one of the simplest forms of exercise, yet many people in modern cities walk very little. They drive to work, take lifts instead of stairs and spend most of the day sitting. Doctors now warn that long periods of sitting may be harmful even for people who exercise regularly."
+      },
+      {
+        "label": "B",
+        "text": "Researchers who followed more than ten thousand adults for several years found that those who sat for over eight hours a day had a higher risk of heart disease. The risk was lower for people who took short breaks to stand or walk every hour, which suggests that how we sit matters as well as how much we exercise."
+      },
+      {
+        "label": "C",
+        "text": "Walking has other benefits. It is free, needs no special equipment and can be done at any age. Studies show that a brisk thirty-minute walk on most days can lower blood pressure, strengthen bones and improve mood. Many people also report that walking helps them think more clearly."
+      },
+      {
+        "label": "D",
+        "text": "Some employers are therefore trying to encourage movement at work. They provide desks that can be raised so employees can stand, hold walking meetings, or place printers at the far end of the office so that people have to walk to collect documents. Early results suggest that workers who move more also feel less tired in the afternoon."
+      },
+      {
+        "label": "E",
+        "text": "Experts say that the best way to start is to set a modest goal, such as an extra ten minutes a day, and gradually increase it. Using a step counter can help, but it is not essential. The most important thing, they argue, is to find a routine that you can keep."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "brisk",
+        "pos": "adj",
+        "ipa": "/brɪsk/",
+        "meaningVi": "nhanh, mạnh",
+        "example": {
+          "ref": "C",
+          "quote": "a brisk thirty-minute walk"
+        }
+      },
+      {
+        "term": "equipment",
+        "pos": "n",
+        "ipa": "/ɪˈkwɪpmənt/",
+        "meaningVi": "trang thiết bị",
+        "example": {
+          "ref": "C",
+          "quote": "special equipment"
+        }
+      },
+      {
+        "term": "modest",
+        "pos": "adj",
+        "ipa": "/ˈmɒdɪst/",
+        "meaningVi": "vừa phải",
+        "example": {
+          "ref": "E",
+          "quote": "a modest goal"
+        }
+      },
+      {
+        "term": "gradually",
+        "pos": "adv",
+        "ipa": "/ˈɡrædʒuəli/",
+        "meaningVi": "dần dần",
+        "example": {
+          "ref": "E",
+          "quote": "gradually increase it"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "those who + V",
+        "explanationVi": "Những người mà...; dùng để chỉ một nhóm người.",
+        "example": {
+          "ref": "B",
+          "quote": "those who sat for over eight hours a day"
+        },
+        "moreEn": "Those who study regularly usually do well.",
+        "mistakeVi": "Động từ sau those who chia số nhiều."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Thông tin sức khoẻ mang tính khái quát; người duyệt nên đối chiếu nguồn y khoa trước khi dùng chính thức."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-r05-01",
+      "type": "tfng",
+      "prompt": "Sitting for long periods may be harmful even for people who exercise.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "may be harmful even for people who exercise regularly"
+      },
+      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ii-r05-02",
+      "type": "tfng",
+      "prompt": "The study followed adults for one week.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: nhiều năm.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "for several years"
+      }
+    },
+    {
+      "key": "ii-r05-03",
+      "type": "tfng",
+      "prompt": "Short breaks every hour were linked to a lower risk.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The risk was lower for people who took short breaks"
+      }
+    },
+    {
+      "key": "ii-r05-04",
+      "type": "tfng",
+      "prompt": "Walking is expensive because it needs special equipment.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn C: miễn phí, không cần dụng cụ.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "needs no special equipment"
+      }
+    },
+    {
+      "key": "ii-r05-05",
+      "type": "tfng",
+      "prompt": "Everyone should walk ten thousand steps a day.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nêu con số bước chân.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "ii-r05-06",
+      "type": "sentence_completion",
+      "prompt": "A brisk thirty-minute walk can lower blood ___.",
+      "answer": [
+        "pressure"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "lower blood pressure"
+      },
+      "group": "Questions 6–9: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ii-r05-07",
+      "type": "sentence_completion",
+      "prompt": "Some employers provide desks that can be ___ so employees can stand.",
+      "answer": [
+        "raised"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "desks that can be raised"
+      }
+    },
+    {
+      "key": "ii-r05-08",
+      "type": "sentence_completion",
+      "prompt": "Workers who move more feel less ___ in the afternoon.",
+      "answer": [
+        "tired"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "feel less tired in the afternoon"
+      }
+    },
+    {
+      "key": "ii-r05-09",
+      "type": "sentence_completion",
+      "prompt": "Experts recommend setting a ___ goal at first.",
+      "answer": [
+        "modest"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "set a modest goal"
+      }
+    },
+    {
+      "key": "ii-r05-10",
+      "type": "mcq",
+      "prompt": "What is the main idea of paragraph B?",
+      "answer": "How we sit matters as well as how much we exercise.",
+      "explanationVi": "Đoạn B kết luận như vậy.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "How we sit matters as well as how much we exercise.",
+        "Exercise is unnecessary.",
+        "Heart disease is rare.",
+        "Adults should sit more."
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "how we sit matters as well as how much we exercise"
+      },
+      "group": "Questions 10–13: Choose the correct letter."
+    },
+    {
+      "key": "ii-r05-11",
+      "type": "mcq",
+      "prompt": "According to paragraph C, walking",
+      "answer": "is free",
+      "explanationVi": "Đoạn C: miễn phí.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "needs a special place",
+        "is free",
+        "is only for young people",
+        "is difficult"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "It is free"
+      }
+    },
+    {
+      "key": "ii-r05-12",
+      "type": "mcq",
+      "prompt": "What do some employers do to encourage movement?",
+      "answer": "hold walking meetings",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "pay bonuses",
+        "hold walking meetings",
+        "close the office early",
+        "ban lifts"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "hold walking meetings"
+      }
+    },
+    {
+      "key": "ii-r05-13",
+      "type": "mcq",
+      "prompt": "What is the most important thing, according to experts?",
+      "answer": "finding a routine you can keep",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "buying a step counter",
+        "finding a routine you can keep",
+        "walking faster",
+        "walking alone"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "find a routine that you can keep"
+      }
+    }
+  ]
+}

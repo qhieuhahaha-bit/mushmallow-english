@@ -1,0 +1,347 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-shopping",
+    "titleEn": "Shopping and Money",
+    "titleVi": "Mua sắm và tiền bạc",
+    "position": 3
+  },
+  "slug": "ii-reading-fast-fashion",
+  "title": "The Price of Cheap Clothes",
+  "focus": "reading",
+  "position": 4,
+  "part": 1,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "The Price of Cheap Clothes",
+    "introVi": "Bài đọc khoảng 241 từ. Độ khó trung cấp.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Twenty years ago, most clothes shops changed their collections only a few times a year. Today, some companies introduce hundreds of new styles every week. This business model, known as fast fashion, depends on making cheap clothes quickly so that customers can follow the latest trends without spending much."
+      },
+      {
+        "label": "B",
+        "text": "The attraction for shoppers is obvious. A jacket that looks like one from a famous designer can be bought for the price of a lunch, and many people buy new outfits every month. As a result, the average person now buys far more clothing than in the past, but wears each item only a few times."
+      },
+      {
+        "label": "C",
+        "text": "However, there are hidden costs. Producing clothes uses large amounts of water and energy, and the dyes used in factories can pollute rivers. In addition, many garments are made in countries where workers are paid very low wages and sometimes work in unsafe buildings."
+      },
+      {
+        "label": "D",
+        "text": "The problem does not end when the clothes are sold. In many countries, millions of tonnes of textiles are thrown away every year, and since many modern fabrics contain plastic, they do not break down easily in landfill sites. Only a small proportion of used clothes is recycled."
+      },
+      {
+        "label": "E",
+        "text": "Some shoppers are therefore changing their habits. They buy second-hand clothes in charity shops or online, swap clothes with friends, or choose fewer but better-quality items. A few companies have also started to offer repair services, hoping that customers will keep their clothes longer."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "trend",
+        "pos": "n",
+        "ipa": "/trend/",
+        "meaningVi": "xu hướng",
+        "example": {
+          "ref": "A",
+          "quote": "the latest trends"
+        }
+      },
+      {
+        "term": "garment",
+        "pos": "n",
+        "ipa": "/ˈɡɑːmənt/",
+        "meaningVi": "quần áo, trang phục",
+        "example": {
+          "ref": "C",
+          "quote": "many garments"
+        }
+      },
+      {
+        "term": "wage",
+        "pos": "n",
+        "ipa": "/weɪdʒ/",
+        "meaningVi": "tiền lương",
+        "example": {
+          "ref": "C",
+          "quote": "very low wages"
+        }
+      },
+      {
+        "term": "landfill",
+        "pos": "n",
+        "ipa": "/ˈlændfɪl/",
+        "meaningVi": "bãi chôn lấp rác",
+        "example": {
+          "ref": "D",
+          "quote": "landfill sites"
+        }
+      },
+      {
+        "term": "swap",
+        "pos": "v",
+        "ipa": "/swɒp/",
+        "meaningVi": "trao đổi",
+        "example": {
+          "ref": "E",
+          "quote": "swap clothes with friends"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "not only ... but also / As a result",
+        "explanationVi": "Từ nối chỉ kết quả: As a result, + mệnh đề.",
+        "example": {
+          "ref": "B",
+          "quote": "As a result, the average person now buys far more clothing"
+        },
+        "moreEn": "It rained all day. As a result, the match was cancelled.",
+        "mistakeVi": "Sau As a result có dấu phẩy."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Thông tin chung về thời trang nhanh, người duyệt nên đối chiếu nguồn."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-r04-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "A new way of selling clothes",
+      "explanationVi": "Đoạn A giới thiệu mô hình thời trang nhanh.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 3,
+      "options": [
+        "How shoppers are responding",
+        "Why people like cheap clothes",
+        "A new way of selling clothes",
+        "Environmental and human costs",
+        "Where unwanted clothes end up",
+        "The history of designer clothes"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ii-r04-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Why people like cheap clothes",
+      "explanationVi": "Đoạn B: sức hấp dẫn của quần áo rẻ.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 3,
+      "options": [
+        "How shoppers are responding",
+        "Why people like cheap clothes",
+        "A new way of selling clothes",
+        "Environmental and human costs",
+        "Where unwanted clothes end up",
+        "The history of designer clothes"
+      ]
+    },
+    {
+      "key": "ii-r04-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Environmental and human costs",
+      "explanationVi": "Đoạn C: chi phí ẩn.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 3,
+      "options": [
+        "How shoppers are responding",
+        "Why people like cheap clothes",
+        "A new way of selling clothes",
+        "Environmental and human costs",
+        "Where unwanted clothes end up",
+        "The history of designer clothes"
+      ]
+    },
+    {
+      "key": "ii-r04-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Where unwanted clothes end up",
+      "explanationVi": "Đoạn D: rác thải dệt may.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 3,
+      "options": [
+        "How shoppers are responding",
+        "Why people like cheap clothes",
+        "A new way of selling clothes",
+        "Environmental and human costs",
+        "Where unwanted clothes end up",
+        "The history of designer clothes"
+      ]
+    },
+    {
+      "key": "ii-r04-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "How shoppers are responding",
+      "explanationVi": "Đoạn E: thay đổi thói quen.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 3,
+      "options": [
+        "How shoppers are responding",
+        "Why people like cheap clothes",
+        "A new way of selling clothes",
+        "Environmental and human costs",
+        "Where unwanted clothes end up",
+        "The history of designer clothes"
+      ]
+    },
+    {
+      "key": "ii-r04-06",
+      "type": "tfng",
+      "prompt": "Some companies introduce hundreds of new styles every week.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "hundreds of new styles every week"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ii-r04-07",
+      "type": "tfng",
+      "prompt": "People wear each item many times before buying new ones.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: chỉ mặc vài lần.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "wears each item only a few times"
+      }
+    },
+    {
+      "key": "ii-r04-08",
+      "type": "tfng",
+      "prompt": "Most used clothes are recycled.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn D: chỉ một phần nhỏ.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Only a small proportion of used clothes is recycled"
+      }
+    },
+    {
+      "key": "ii-r04-09",
+      "type": "tfng",
+      "prompt": "Fast fashion is more popular in Europe than in Asia.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không so sánh.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "ii-r04-10",
+      "type": "sentence_completion",
+      "prompt": "Dyes used in factories can pollute ___.",
+      "answer": [
+        "rivers"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "can pollute rivers"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ii-r04-11",
+      "type": "sentence_completion",
+      "prompt": "Many modern fabrics contain ___.",
+      "answer": [
+        "plastic"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "many modern fabrics contain plastic"
+      }
+    },
+    {
+      "key": "ii-r04-12",
+      "type": "sentence_completion",
+      "prompt": "Some shoppers buy second-hand clothes in ___ shops.",
+      "answer": [
+        "charity"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "charity shops"
+      }
+    },
+    {
+      "key": "ii-r04-13",
+      "type": "sentence_completion",
+      "prompt": "A few companies offer ___ services.",
+      "answer": [
+        "repair"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "offer repair services"
+      }
+    }
+  ]
+}
