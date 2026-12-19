@@ -1,0 +1,59 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "intermediate",
+  "slug": "ii-wp-t1-cinema-visits",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Cinema visits and streaming",
+  "position": 2,
+  "text": "The table shows the average number of films watched per person each year at the cinema and through streaming services in four years.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Films watched per person per year",
+    "headers": [
+      "Year",
+      "Cinema",
+      "Streaming"
+    ],
+    "rows": [
+      [
+        "2005",
+        "4.2",
+        "0.0"
+      ],
+      [
+        "2010",
+        "3.8",
+        "0.6"
+      ],
+      [
+        "2015",
+        "3.1",
+        "3.5"
+      ],
+      [
+        "2020",
+        "1.5",
+        "9.2"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "intermediate",
+  "slug": "ii-wp-t1-internet-use",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Internet use by age group",
+  "position": 1,
+  "text": "The table shows the percentage of people in one country who used the internet every day in three age groups in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Daily internet users (%), by age group",
+    "headers": [
+      "Age group",
+      "2010",
+      "2020"
+    ],
+    "rows": [
+      [
+        "16–24",
+        "65",
+        "95"
+      ],
+      [
+        "25–54",
+        "45",
+        "88"
+      ],
+      [
+        "55 and over",
+        "12",
+        "55"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
