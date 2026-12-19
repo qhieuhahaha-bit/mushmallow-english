@@ -1,0 +1,156 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-relative-clauses-quiz",
+  "title": "Kiểm tra: Mệnh đề quan hệ: who, which, that, whose, where",
+  "focus": "grammar",
+  "lessonSlug": "ii-relative-clauses",
+  "position": 1,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-g01-01",
+      "type": "mcq",
+      "prompt": "The man ___ lives next door is a doctor.",
+      "answer": "who",
+      "explanationVi": "Thay cho người, làm chủ ngữ.",
+      "skillTags": [
+        "grammar.who_which"
+      ],
+      "difficulty": 2,
+      "options": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ]
+    },
+    {
+      "key": "ii-g01-02",
+      "type": "mcq",
+      "prompt": "This is the book ___ I told you about.",
+      "answer": "which",
+      "explanationVi": "Thay cho vật.",
+      "skillTags": [
+        "grammar.who_which"
+      ],
+      "difficulty": 2,
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ]
+    },
+    {
+      "key": "ii-g01-03",
+      "type": "mcq",
+      "prompt": "She is a student ___ parents live abroad.",
+      "answer": "whose",
+      "explanationVi": "Chỉ sở hữu: parents của student.",
+      "skillTags": [
+        "grammar.whose"
+      ],
+      "difficulty": 2,
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "that"
+      ]
+    },
+    {
+      "key": "ii-g01-04",
+      "type": "mcq",
+      "prompt": "That is the café ___ we first met.",
+      "answer": "where",
+      "explanationVi": "Thay cho nơi chốn.",
+      "skillTags": [
+        "grammar.where"
+      ],
+      "difficulty": 2,
+      "options": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ]
+    },
+    {
+      "key": "ii-g01-05",
+      "type": "mcq",
+      "prompt": "My sister, ___ is a dentist, lives in Hue.",
+      "answer": "who",
+      "explanationVi": "Mệnh đề không xác định, không dùng that.",
+      "skillTags": [
+        "grammar.non_defining"
+      ],
+      "difficulty": 2,
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whose"
+      ]
+    },
+    {
+      "key": "ii-g01-06",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "answer": "The film that I saw was great.",
+      "explanationVi": "Không lặp đại từ it; vật dùng that/which.",
+      "skillTags": [
+        "grammar.errors"
+      ],
+      "difficulty": 2,
+      "options": [
+        "The film that I saw it was great.",
+        "The film that I saw was great.",
+        "The film what I saw was great.",
+        "The film who I saw was great."
+      ]
+    },
+    {
+      "key": "ii-g01-07",
+      "type": "gap_fill",
+      "prompt": "The company ___ I work for is very large. (which / who) Write one word.",
+      "answer": [
+        "which",
+        "that"
+      ],
+      "explanationVi": "Vật dùng which hoặc that.",
+      "skillTags": [
+        "grammar.who_which"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ii-g01-08",
+      "type": "gap_fill",
+      "prompt": "I know a man ___ car was stolen. Write one word.",
+      "answer": [
+        "whose"
+      ],
+      "explanationVi": "Sở hữu → whose.",
+      "skillTags": [
+        "grammar.whose"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

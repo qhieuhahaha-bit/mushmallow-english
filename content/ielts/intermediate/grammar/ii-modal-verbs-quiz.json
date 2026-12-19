@@ -1,0 +1,157 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-modal-verbs-quiz",
+  "title": "Kiểm tra: Động từ khuyết thiếu: must, have to, should, may, might",
+  "focus": "grammar",
+  "lessonSlug": "ii-modal-verbs",
+  "position": 4,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-g04-01",
+      "type": "mcq",
+      "prompt": "You ___ wear a seat belt. It's the law.",
+      "answer": "must",
+      "explanationVi": "Bắt buộc.",
+      "skillTags": [
+        "grammar.modal_must"
+      ],
+      "difficulty": 2,
+      "options": [
+        "must",
+        "might",
+        "don't have to",
+        "could"
+      ]
+    },
+    {
+      "key": "ii-g04-02",
+      "type": "mcq",
+      "prompt": "You ___ bring a pen; I'll lend you one.",
+      "answer": "don't have to",
+      "explanationVi": "Không cần thiết.",
+      "skillTags": [
+        "grammar.modal_must"
+      ],
+      "difficulty": 2,
+      "options": [
+        "mustn't",
+        "don't have to",
+        "shouldn't",
+        "can't"
+      ]
+    },
+    {
+      "key": "ii-g04-03",
+      "type": "mcq",
+      "prompt": "Students ___ talk in the exam room.",
+      "answer": "mustn't",
+      "explanationVi": "Cấm.",
+      "skillTags": [
+        "grammar.modal_must"
+      ],
+      "difficulty": 2,
+      "options": [
+        "mustn't",
+        "don't have to",
+        "might",
+        "may be"
+      ]
+    },
+    {
+      "key": "ii-g04-04",
+      "type": "mcq",
+      "prompt": "You look tired. You ___ get some rest.",
+      "answer": "should",
+      "explanationVi": "Lời khuyên.",
+      "skillTags": [
+        "grammar.modal_should"
+      ],
+      "difficulty": 2,
+      "options": [
+        "should",
+        "must not",
+        "can't",
+        "are"
+      ]
+    },
+    {
+      "key": "ii-g04-05",
+      "type": "mcq",
+      "prompt": "I'm not sure, but it ___ snow tonight.",
+      "answer": "might",
+      "explanationVi": "Khả năng.",
+      "skillTags": [
+        "grammar.modal_possibility"
+      ],
+      "difficulty": 2,
+      "options": [
+        "must",
+        "might",
+        "has to",
+        "should"
+      ]
+    },
+    {
+      "key": "ii-g04-06",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "answer": "He can speak French.",
+      "explanationVi": "can + V nguyên mẫu, không -s, không to.",
+      "skillTags": [
+        "grammar.errors"
+      ],
+      "difficulty": 2,
+      "options": [
+        "He cans speak French.",
+        "He can speaks French.",
+        "He can speak French.",
+        "He can to speak French."
+      ]
+    },
+    {
+      "key": "ii-g04-07",
+      "type": "gap_fill",
+      "prompt": "We ___ (not / have to) wear uniforms at the weekend. Write three words.",
+      "answer": [
+        "don't have to",
+        "do not have to"
+      ],
+      "explanationVi": "Không bắt buộc.",
+      "skillTags": [
+        "grammar.modal_must"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ii-g04-08",
+      "type": "gap_fill",
+      "prompt": "People ___ (should / use) public transport more. Write two words.",
+      "answer": [
+        "should use more",
+        "should use"
+      ],
+      "explanationVi": "Lời khuyên: should + V.",
+      "skillTags": [
+        "grammar.modal_should"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "grammar",
+  "position": 1,
+  "estMinutes": 20,
+  "tags": [
+    "relative clauses",
+    "who which that",
+    "mệnh đề quan hệ",
+    "writing task 2"
+  ],
+  "slug": "ii-relative-clauses",
+  "titleEn": "Relative Clauses",
+  "titleVi": "Mệnh đề quan hệ: who, which, that, whose, where",
+  "summary": "Dùng mệnh đề quan hệ để gộp ý và mô tả chi tiết trong Writing Task 2 và Speaking Part 2, tránh câu ngắn rời rạc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Các đại từ quan hệ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ",
+        "Thay cho",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "who",
+          "người",
+          "The teacher who taught me was very kind."
+        ],
+        [
+          "which",
+          "vật, sự việc",
+          "The book which I borrowed was useful."
+        ],
+        [
+          "that",
+          "người hoặc vật (mệnh đề xác định)",
+          "The city that I visited was crowded."
+        ],
+        [
+          "whose",
+          "sở hữu",
+          "A student whose English is good can apply."
+        ],
+        [
+          "where",
+          "nơi chốn",
+          "This is the town where I grew up."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Xác định và không xác định"
+    },
+    {
+      "type": "example",
+      "en": "The woman who lives next door is a nurse.",
+      "vi": "Người phụ nữ sống cạnh nhà là một y tá.",
+      "highlight": [
+        "who lives next door"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề xác định: cần thiết để biết nói về ai, không có dấu phẩy."
+    },
+    {
+      "type": "example",
+      "en": "My brother, who lives in Hanoi, works for a bank.",
+      "vi": "Anh tôi, người sống ở Hà Nội, làm cho một ngân hàng.",
+      "highlight": [
+        "who lives in Hanoi"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề không xác định: thông tin thêm, có dấu phẩy, không dùng that."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Trong Writing Task 2",
+      "text": "Dùng mệnh đề quan hệ để nối ý: *Governments should invest in public transport, which reduces traffic and pollution.* (which sau dấu phẩy bổ nghĩa cho cả mệnh đề trước)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The man who he called me is my uncle.",
+      "right": "The man who called me is my uncle.",
+      "explanation": "who đã là chủ ngữ của mệnh đề quan hệ nên không thêm he."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The book, that I read, was boring.",
+      "right": "The book, which I read, was boring.",
+      "explanation": "Mệnh đề không xác định (có dấu phẩy) không dùng that."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The place where I went there was nice.",
+      "right": "The place where I went was nice.",
+      "explanation": "where đã thay cho nơi chốn, không thêm there."
+    }
+  ]
+}
