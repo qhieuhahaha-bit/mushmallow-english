@@ -1,0 +1,372 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-environment",
+    "titleEn": "Environment",
+    "titleVi": "Môi trường",
+    "position": 1
+  },
+  "slug": "iu-reading-heat-islands",
+  "title": "Cities That Get Too Hot",
+  "focus": "reading",
+  "position": 5,
+  "part": 3,
+  "instructions": "Đọc bài và trả lời 14 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Cities That Get Too Hot",
+    "introVi": "Bài đọc khoảng 258 từ. Độ khó khá cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On a summer afternoon, the centre of a large city can be several degrees hotter than the surrounding countryside. This phenomenon, known as the urban heat island effect, occurs because buildings, roads and pavements absorb heat during the day and release it slowly at night, while the lack of vegetation reduces natural cooling."
+      },
+      {
+        "label": "B",
+        "text": "The consequences go beyond discomfort. Higher temperatures increase the demand for air conditioning, which raises electricity consumption and, if the power comes from fossil fuels, carbon emissions. Heatwaves are also a serious risk for elderly people, and hospital admissions typically rise when nights remain hot."
+      },
+      {
+        "label": "C",
+        "text": "Planners have identified several remedies. Planting trees provides shade and cools the air as water evaporates from leaves. Green roofs and walls serve a similar purpose, while light-coloured paving and roofing materials reflect more sunlight than dark ones. In some cities, regulations now require new buildings to include such features."
+      },
+      {
+        "label": "D",
+        "text": "These measures are not without difficulties. Trees need water and space, both of which are scarce in crowded districts, and the benefits take years to appear. Reflective surfaces can cause glare, and retrofitting older buildings is expensive. Moreover, the poorest neighbourhoods, which often have the fewest trees, may be the last to receive investment."
+      },
+      {
+        "label": "E",
+        "text": "Even so, evidence is accumulating that modest changes can have a measurable effect. A study in one southern city found that streets with mature trees were up to five degrees cooler than similar streets without them. Many experts therefore argue that cooling cities should be treated as an essential part of adapting to a warmer climate."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "phenomenon",
+        "pos": "n",
+        "ipa": "/fəˈnɒmɪnən/",
+        "meaningVi": "hiện tượng",
+        "example": {
+          "ref": "A",
+          "quote": "This phenomenon"
+        }
+      },
+      {
+        "term": "vegetation",
+        "pos": "n",
+        "ipa": "/ˌvedʒəˈteɪʃn/",
+        "meaningVi": "thảm thực vật",
+        "example": {
+          "ref": "A",
+          "quote": "the lack of vegetation"
+        }
+      },
+      {
+        "term": "evaporate",
+        "pos": "v",
+        "ipa": "/ɪˈvæpəreɪt/",
+        "meaningVi": "bay hơi",
+        "example": {
+          "ref": "C",
+          "quote": "water evaporates"
+        }
+      },
+      {
+        "term": "glare",
+        "pos": "n",
+        "ipa": "/ɡleə/",
+        "meaningVi": "ánh chói",
+        "example": {
+          "ref": "D",
+          "quote": "cause glare"
+        }
+      },
+      {
+        "term": "accumulate",
+        "pos": "v",
+        "ipa": "/əˈkjuːmjəleɪt/",
+        "meaningVi": "tích luỹ",
+        "example": {
+          "ref": "E",
+          "quote": "evidence is accumulating"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Not without + N",
+        "explanationVi": "Phủ định kép tạo nghĩa 'có kèm theo': not without difficulties = có nhiều khó khăn.",
+        "example": {
+          "ref": "D",
+          "quote": "not without difficulties"
+        },
+        "moreEn": "The plan is not without risk.",
+        "mistakeVi": "Đừng hiểu thành 'không có'."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Mức chênh nhiệt độ trong ví dụ chỉ mang tính minh hoạ, người duyệt nên đối chiếu nguồn."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-r05-01",
+      "type": "tfng",
+      "prompt": "City centres can be hotter than the countryside around them.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "several degrees hotter than the surrounding countryside"
+      },
+      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "iu-r05-02",
+      "type": "tfng",
+      "prompt": "Buildings and roads release heat quickly after sunset.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: giải phóng chậm.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "release it slowly at night"
+      }
+    },
+    {
+      "key": "iu-r05-03",
+      "type": "tfng",
+      "prompt": "Hospital admissions typically rise when nights remain hot.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "hospital admissions typically rise when nights remain hot"
+      }
+    },
+    {
+      "key": "iu-r05-04",
+      "type": "tfng",
+      "prompt": "Green roofs are cheaper than planting trees.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không so sánh chi phí.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "iu-r05-05",
+      "type": "tfng",
+      "prompt": "Light-coloured materials reflect more sunlight than dark ones.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "reflect more sunlight than dark ones"
+      }
+    },
+    {
+      "key": "iu-r05-06",
+      "type": "sentence_completion",
+      "prompt": "Trees cool the air as water evaporates from ___.",
+      "answer": [
+        "leaves"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "evaporates from leaves"
+      },
+      "group": "Questions 6–9: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "iu-r05-07",
+      "type": "sentence_completion",
+      "prompt": "Reflective surfaces can cause ___.",
+      "answer": [
+        "glare"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "Reflective surfaces can cause glare"
+      }
+    },
+    {
+      "key": "iu-r05-08",
+      "type": "sentence_completion",
+      "prompt": "Retrofitting older buildings is ___.",
+      "answer": [
+        "expensive"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "retrofitting older buildings is expensive"
+      }
+    },
+    {
+      "key": "iu-r05-09",
+      "type": "sentence_completion",
+      "prompt": "Cooling cities should be treated as part of adapting to a warmer ___.",
+      "answer": [
+        "climate"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "a warmer climate"
+      }
+    },
+    {
+      "key": "iu-r05-10",
+      "type": "mcq",
+      "prompt": "What causes the urban heat island effect, according to paragraph A?",
+      "answer": "buildings and roads absorbing heat and little vegetation",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "too much rain",
+        "buildings and roads absorbing heat and little vegetation",
+        "car exhaust only",
+        "strong winds"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "absorb heat during the day"
+      },
+      "group": "Questions 10–14: Choose the correct letter."
+    },
+    {
+      "key": "iu-r05-11",
+      "type": "mcq",
+      "prompt": "Why does paragraph B mention air conditioning?",
+      "answer": "It increases electricity use.",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "It increases electricity use.",
+        "It is cheap.",
+        "It reduces heat for everyone.",
+        "It is banned."
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "raises electricity consumption"
+      }
+    },
+    {
+      "key": "iu-r05-12",
+      "type": "mcq",
+      "prompt": "What do some regulations now require?",
+      "answer": "new buildings to include cooling features",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "new buildings to include cooling features",
+        "fewer roads",
+        "higher electricity prices",
+        "less air conditioning"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "require new buildings to include such features"
+      }
+    },
+    {
+      "key": "iu-r05-13",
+      "type": "mcq",
+      "prompt": "What is a problem with planting trees in crowded districts?",
+      "answer": "They need water and space.",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "They need water and space.",
+        "They cause pollution.",
+        "They are unpopular.",
+        "They grow too quickly."
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "Trees need water and space"
+      }
+    },
+    {
+      "key": "iu-r05-14",
+      "type": "mcq",
+      "prompt": "What did the study mentioned in paragraph E find?",
+      "answer": "Streets with mature trees were cooler.",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Streets with mature trees were cooler.",
+        "Trees had no effect.",
+        "Reflective roofs were best.",
+        "Green walls were too expensive."
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "streets with mature trees were up to five degrees cooler"
+      }
+    }
+  ]
+}
