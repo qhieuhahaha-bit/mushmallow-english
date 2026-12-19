@@ -1,0 +1,368 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-weather",
+    "titleEn": "Weather and Natural Disasters",
+    "titleVi": "Thời tiết và thiên tai",
+    "position": 6
+  },
+  "slug": "ii-reading-living-with-floods",
+  "title": "Living with Floods",
+  "focus": "reading",
+  "position": 2,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Living with Floods",
+    "introVi": "Bài đọc khoảng 315 từ về cách cư dân đồng bằng sông Cửu Long thích nghi với lũ, độ khó trung cấp.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Mekong Delta in southern Vietnam is home to more than seventeen million people, and for centuries its residents have lived with water. Every year, between September and November, the river rises and spreads across the fields. In the past, this annual flood was welcomed because it carried rich soil to the farmland and brought fish into the rice paddies."
+      },
+      {
+        "label": "B",
+        "text": "In recent decades, however, the pattern has become less predictable. Dams built upstream hold back water and mud, while heavy rainfall in the mountains sometimes sends sudden surges downstream. At the same time, the land itself is slowly sinking, partly because farmers and factories pump large amounts of water from under the ground. Scientists estimate that some areas are sinking by two centimetres a year."
+      },
+      {
+        "label": "C",
+        "text": "Governments have responded in several ways. One approach is to build higher walls, known as dykes, around towns and rice fields. These have protected many homes, but they are expensive to maintain, and they can make flooding worse in places that have no protection, because the water is pushed towards them. Engineers therefore warn that dykes alone cannot solve the problem."
+      },
+      {
+        "label": "D",
+        "text": "Some communities are trying a different idea: working with the water rather than against it. In one province, farmers have replaced a third rice crop with fish and shrimp farming during the wettest months. Houses are built on tall posts, and schools keep boats ready in case roads become impassable. These changes cost little and fit local traditions, yet they require people to accept that the floods will continue."
+      },
+      {
+        "label": "E",
+        "text": "Experts agree that no single solution will work everywhere. Rising sea levels may make the situation worse in the future, so planners are now combining strong defences, careful use of groundwater and flexible farming. Many believe that the most successful areas will be those where residents are involved in every decision, because they understand the water better than anyone else."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "predictable",
+        "pos": "adj",
+        "ipa": "/prɪˈdɪktəbl/",
+        "meaningVi": "có thể dự đoán",
+        "example": {
+          "ref": "B",
+          "quote": "less predictable"
+        }
+      },
+      {
+        "term": "surge",
+        "pos": "n",
+        "ipa": "/sɜːdʒ/",
+        "meaningVi": "đợt dâng đột ngột",
+        "example": {
+          "ref": "B",
+          "quote": "sudden surges downstream"
+        }
+      },
+      {
+        "term": "dyke",
+        "pos": "n",
+        "ipa": "/daɪk/",
+        "meaningVi": "đê",
+        "example": {
+          "ref": "C",
+          "quote": "higher walls, known as dykes"
+        }
+      },
+      {
+        "term": "maintain",
+        "pos": "v",
+        "ipa": "/meɪnˈteɪn/",
+        "meaningVi": "duy trì, bảo dưỡng",
+        "example": {
+          "ref": "C",
+          "quote": "expensive to maintain"
+        }
+      },
+      {
+        "term": "impassable",
+        "pos": "adj",
+        "ipa": "/ɪmˈpɑːsəbl/",
+        "meaningVi": "không thể đi qua",
+        "example": {
+          "ref": "D",
+          "quote": "roads become impassable"
+        }
+      },
+      {
+        "term": "flexible",
+        "pos": "adj",
+        "ipa": "/ˈfleksəbl/",
+        "meaningVi": "linh hoạt",
+        "example": {
+          "ref": "E",
+          "quote": "flexible farming"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "working with X rather than against X",
+        "explanationVi": "rather than + V-ing/danh từ: thay vì.",
+        "example": {
+          "ref": "D",
+          "quote": "working with the water rather than against it"
+        },
+        "moreEn": "She chose to walk rather than take a taxi.",
+        "mistakeVi": "Sau rather than dùng cùng dạng với vế trước."
+      },
+      {
+        "pattern": "so + mệnh đề / therefore",
+        "explanationVi": "Therefore nối kết quả logic giữa hai câu.",
+        "example": {
+          "ref": "C",
+          "quote": "Engineers therefore warn that dykes alone cannot solve the problem"
+        },
+        "moreEn": "The road was closed; therefore, we took the train.",
+        "mistakeVi": "Therefore thường có dấu phẩy sau nó."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thật); thông tin chung về đồng bằng sông Cửu Long cần được người duyệt kiểm lại"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-r02-01",
+      "type": "tfng",
+      "prompt": "In the past, people in the Mekong Delta disliked the annual flood.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: lũ hằng năm từng được chào đón (welcomed).",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "evidence": {
+        "ref": "A",
+        "quote": "this annual flood was welcomed"
+      }
+    },
+    {
+      "key": "ii-r02-02",
+      "type": "tfng",
+      "prompt": "Pumping groundwater is one reason the land is sinking.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B: partly because farmers and factories pump large amounts of water.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "partly because farmers and factories pump large amounts of water from under the ground"
+      }
+    },
+    {
+      "key": "ii-r02-03",
+      "type": "tfng",
+      "prompt": "Dykes always make flooding better for everyone.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn C: có thể làm lũ tệ hơn ở nơi không được bảo vệ.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "they can make flooding worse in places that have no protection"
+      }
+    },
+    {
+      "key": "ii-r02-04",
+      "type": "tfng",
+      "prompt": "The government plans to move people away from the delta.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nhắc đến việc di dời dân.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "ii-r02-05",
+      "type": "tfng",
+      "prompt": "Houses built on tall posts are expensive to construct.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn D: các thay đổi này tốn ít chi phí (cost little).",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "These changes cost little"
+      }
+    },
+    {
+      "key": "ii-r02-06",
+      "type": "sentence_completion",
+      "prompt": "Dams upstream hold back water and ___.",
+      "answer": [
+        "mud"
+      ],
+      "explanationVi": "Đoạn B: hold back water and mud.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "hold back water and mud"
+      },
+      "group": "Questions 6–9: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ii-r02-07",
+      "type": "sentence_completion",
+      "prompt": "Some areas are sinking by two ___ a year.",
+      "answer": [
+        "centimetres",
+        "centimeters"
+      ],
+      "explanationVi": "Đoạn B: two centimetres a year.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "two centimetres a year"
+      }
+    },
+    {
+      "key": "ii-r02-08",
+      "type": "sentence_completion",
+      "prompt": "In one province, farmers replaced a third rice crop with fish and ___ farming.",
+      "answer": [
+        "shrimp"
+      ],
+      "explanationVi": "Đoạn D: fish and shrimp farming.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "fish and shrimp farming"
+      }
+    },
+    {
+      "key": "ii-r02-09",
+      "type": "sentence_completion",
+      "prompt": "Schools keep ___ ready in case roads become impassable.",
+      "answer": [
+        "boats"
+      ],
+      "explanationVi": "Đoạn D: schools keep boats ready.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "schools keep boats ready"
+      }
+    },
+    {
+      "key": "ii-r02-10",
+      "type": "mcq",
+      "prompt": "Why do engineers say dykes alone cannot solve the problem?",
+      "answer": "They push water towards unprotected areas and cost a lot.",
+      "explanationVi": "Đoạn C: đắt để duy trì và đẩy nước sang nơi không có đê.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "They are too low.",
+        "They push water towards unprotected areas and cost a lot.",
+        "They are not popular with farmers.",
+        "They were built by foreign companies."
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "they are expensive to maintain"
+      },
+      "group": "Questions 10–13: Choose the correct letter."
+    },
+    {
+      "key": "ii-r02-11",
+      "type": "mcq",
+      "prompt": "What does the writer say about the changes in paragraph D?",
+      "answer": "They are cheap and match local traditions.",
+      "explanationVi": "Đoạn D: cost little and fit local traditions.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "They need new technology.",
+        "They are cheap and match local traditions.",
+        "They have failed in most places.",
+        "They are only used in cities."
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "fit local traditions"
+      }
+    },
+    {
+      "key": "ii-r02-12",
+      "type": "mcq",
+      "prompt": "What do experts agree on, according to paragraph E?",
+      "answer": "No single solution will work everywhere.",
+      "explanationVi": "Đoạn E: no single solution will work everywhere.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "Dykes will end flooding.",
+        "One solution will work everywhere.",
+        "No single solution will work everywhere.",
+        "Floods will stop soon."
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "no single solution will work everywhere"
+      }
+    },
+    {
+      "key": "ii-r02-13",
+      "type": "mcq",
+      "prompt": "What is the main idea of the passage?",
+      "answer": "People are learning to live with changing floods in different ways.",
+      "explanationVi": "Bài mô tả thay đổi của lũ và các cách ứng phó khác nhau.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "Floods can be completely prevented.",
+        "People are learning to live with changing floods in different ways.",
+        "The Mekong Delta is no longer suitable for farming.",
+        "Dams are the main cause of all floods."
+      ]
+    }
+  ]
+}
