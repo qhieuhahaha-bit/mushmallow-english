@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "slug": "iu-participle-clauses-quiz",
+  "title": "Kiểm tra: Mệnh đề phân từ và rút gọn mệnh đề quan hệ",
+  "focus": "grammar",
+  "lessonSlug": "iu-participle-clauses",
+  "position": 1,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-g01-01",
+      "type": "mcq",
+      "prompt": "The students ___ in the library are preparing for IELTS.",
+      "answer": "studying",
+      "explanationVi": "Chủ động rút gọn → V-ing.",
+      "skillTags": [
+        "grammar.reduced_relative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "study",
+        "studying",
+        "studied",
+        "to study"
+      ]
+    },
+    {
+      "key": "iu-g01-02",
+      "type": "mcq",
+      "prompt": "The report ___ by the committee was published last week.",
+      "answer": "written",
+      "explanationVi": "Bị động rút gọn → V3.",
+      "skillTags": [
+        "grammar.reduced_relative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "writing",
+        "written",
+        "wrote",
+        "to write"
+      ]
+    },
+    {
+      "key": "iu-g01-03",
+      "type": "mcq",
+      "prompt": "___ the instructions, she began the experiment.",
+      "answer": "Having read",
+      "explanationVi": "Hành động xảy ra trước.",
+      "skillTags": [
+        "grammar.participle_clause"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Read",
+        "Having read",
+        "Being read",
+        "To have read"
+      ]
+    },
+    {
+      "key": "iu-g01-04",
+      "type": "mcq",
+      "prompt": "___ in 1990, the museum attracts thousands of visitors.",
+      "answer": "Built",
+      "explanationVi": "Bị động: bảo tàng được xây dựng.",
+      "skillTags": [
+        "grammar.participle_clause"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Building",
+        "Built",
+        "Having built",
+        "Being build"
+      ]
+    },
+    {
+      "key": "iu-g01-05",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "answer": "Walking home, I got caught in the rain.",
+      "explanationVi": "Cùng chủ ngữ.",
+      "skillTags": [
+        "grammar.dangling"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Walking home, the rain started.",
+        "Walking home, I got caught in the rain.",
+        "Walked home, I got caught in the rain.",
+        "Walking home, got caught in the rain."
+      ]
+    },
+    {
+      "key": "iu-g01-06",
+      "type": "mcq",
+      "prompt": "Cities ___ rapidly often struggle with housing.",
+      "answer": "growing",
+      "explanationVi": "Chủ động → V-ing.",
+      "skillTags": [
+        "grammar.reduced_relative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "grow",
+        "growing",
+        "grown",
+        "to grow"
+      ]
+    },
+    {
+      "key": "iu-g01-07",
+      "type": "gap_fill",
+      "prompt": "___ (finish) the essay, he checked his spelling. Write two words.",
+      "answer": [
+        "Having finished"
+      ],
+      "explanationVi": "Hoàn thành trước → having + V3.",
+      "skillTags": [
+        "grammar.participle_clause"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "iu-g01-08",
+      "type": "gap_fill",
+      "prompt": "The food ___ (serve) at the party was delicious. Write one word.",
+      "answer": [
+        "served"
+      ],
+      "explanationVi": "Bị động → V3.",
+      "skillTags": [
+        "grammar.reduced_relative"
+      ],
+      "difficulty": 2
+    }
+  ]
+}
