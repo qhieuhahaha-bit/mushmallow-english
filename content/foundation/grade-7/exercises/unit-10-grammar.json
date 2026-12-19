@@ -3,7 +3,7 @@
   "level": "g7",
   "unit": 10,
   "slug": "g7-u10-grammar",
-  "title": "Ngữ pháp Unit 10: Thì tương lai đơn với will",
+  "title": "Ngữ pháp Unit 10: Tương lai tiếp diễn và bị động tương lai đơn",
   "focus": "grammar",
   "position": 1,
   "instructions": "Chọn đáp án đúng.",
@@ -15,7 +15,11 @@
         "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
       },
       {
-        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 10: Energy Sources (cần đối chiếu chủ điểm ngữ pháp của unit với sách)"
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 10: Energy Sources"
+      },
+      {
+        "title": "VietJack – Ngữ pháp Tiếng Anh 7 Global Success, Unit {u} (đối chiếu điểm ngữ pháp từng unit)",
+        "url": "https://vietjack.com/"
       }
     ]
   },
@@ -23,128 +27,128 @@
     {
       "key": "g7-u10-g-01",
       "type": "mcq",
-      "prompt": "In the future, we ___ more solar panels.",
+      "prompt": "At 9 p.m. tonight, I ___ my homework.",
       "options": [
-        "will use",
-        "uses",
-        "using"
+        "will do",
+        "will be doing",
+        "do"
       ],
-      "answer": "will use",
-      "explanationVi": "in the future → will + V.",
+      "answer": "will be doing",
+      "explanationVi": "Đang diễn ra ở thời điểm tương lai.",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u10-g-02",
       "type": "mcq",
-      "prompt": "I think it ___ rain tomorrow.",
+      "prompt": "This time next week, they ___ in Da Nang.",
       "options": [
-        "will",
-        "wills",
-        "is"
+        "will be staying",
+        "are stay",
+        "stayed"
       ],
-      "answer": "will",
-      "explanationVi": "Dự đoán → will.",
+      "answer": "will be staying",
+      "explanationVi": "will be + V-ing.",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u10-g-03",
       "type": "mcq",
-      "prompt": "Coal ___ run out one day.",
+      "prompt": "More trees ___ next month.",
       "options": [
-        "will",
-        "wills",
-        "is going"
+        "will plant",
+        "will be planted",
+        "are planting"
       ],
-      "answer": "will",
-      "explanationVi": "will + run out.",
+      "answer": "will be planted",
+      "explanationVi": "Bị động tương lai đơn.",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u10-g-04",
       "type": "mcq",
-      "prompt": "___ people use more wind power?",
+      "prompt": "Solar energy ___ more widely in the future.",
       "options": [
-        "Do",
-        "Will",
-        "Does"
+        "will use",
+        "will be used",
+        "used"
       ],
-      "answer": "Will",
-      "explanationVi": "Câu hỏi tương lai dùng Will.",
+      "answer": "will be used",
+      "explanationVi": "Bị động.",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u10-g-05",
       "type": "mcq",
-      "prompt": "We ___ waste energy any more.",
+      "prompt": "___ you be using the computer at 7?",
       "options": [
-        "won't",
-        "don't will",
-        "willn't"
+        "Do",
+        "Will",
+        "Are"
       ],
-      "answer": "won't",
-      "explanationVi": "Phủ định → won't.",
+      "answer": "Will",
+      "explanationVi": "Will + S + be + V-ing?",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u10-g-06",
       "type": "mcq",
-      "prompt": "It's dark here. I ___ the light.",
+      "prompt": "The old lamps ___ by LED lamps.",
       "options": [
-        "will turn on",
-        "turn on",
-        "am turn on"
+        "will replace",
+        "will be replaced",
+        "are replaced"
       ],
-      "answer": "will turn on",
-      "explanationVi": "Quyết định ngay lúc nói → will.",
+      "answer": "will be replaced",
+      "explanationVi": "Bị động.",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u10-g-07",
       "type": "mcq",
-      "prompt": "He ___ help us tomorrow.",
+      "prompt": "We ___ be using coal in 2050.",
       "options": [
-        "will to help",
-        "will help",
-        "helps will"
+        "won't",
+        "aren't",
+        "didn't"
       ],
-      "answer": "will help",
-      "explanationVi": "will + V.",
+      "answer": "won't",
+      "explanationVi": "Phủ định tương lai tiếp diễn.",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u10-g-08",
       "type": "mcq",
-      "prompt": "What ___ the world look like in 2050?",
+      "prompt": "Which sentence is passive?",
       "options": [
-        "will",
-        "does",
-        "is"
+        "They will build a dam.",
+        "A dam will be built.",
+        "A dam will be building."
       ],
-      "answer": "will",
-      "explanationVi": "Hỏi về tương lai → will.",
+      "answer": "A dam will be built.",
+      "explanationVi": "will be + V3.",
       "skillTags": [
-        "grammar.will_future"
+        "grammar.future_cont_passive"
       ],
       "difficulty": 2
     }

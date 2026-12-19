@@ -3,7 +3,7 @@
   "level": "g7",
   "unit": 12,
   "slug": "g7-u12-grammar",
-  "title": "Ngữ pháp Unit 12: Câu hỏi với từ để hỏi (Wh-)",
+  "title": "Ngữ pháp Unit 12: Lượng từ so sánh, câu hỏi đuôi và mạo từ",
   "focus": "grammar",
   "position": 1,
   "instructions": "Chọn đáp án đúng.",
@@ -15,7 +15,11 @@
         "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
       },
       {
-        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 12: English-Speaking Countries (cần đối chiếu chủ điểm ngữ pháp của unit với sách)"
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 12: English-Speaking Countries"
+      },
+      {
+        "title": "VietJack – Ngữ pháp Tiếng Anh 7 Global Success, Unit {u} (đối chiếu điểm ngữ pháp từng unit)",
+        "url": "https://vietjack.com/"
       }
     ]
   },
@@ -23,128 +27,128 @@
     {
       "key": "g7-u12-g-01",
       "type": "mcq",
-      "prompt": "___ is the capital of New Zealand? Wellington.",
+      "prompt": "There are ___ cars in this city than before.",
       "options": [
-        "What",
-        "Who",
-        "How"
+        "less",
+        "fewer",
+        "little"
       ],
-      "answer": "What",
-      "explanationVi": "Hỏi về cái gì.",
+      "answer": "fewer",
+      "explanationVi": "cars đếm được.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u12-g-02",
       "type": "mcq",
-      "prompt": "___ do they speak English? In Canada.",
+      "prompt": "We should produce ___ rubbish.",
       "options": [
-        "Where",
-        "When",
-        "Why"
+        "less",
+        "fewer",
+        "a few"
       ],
-      "answer": "Where",
-      "explanationVi": "Câu trả lời là nơi chốn.",
+      "answer": "less",
+      "explanationVi": "rubbish không đếm được.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u12-g-03",
       "type": "mcq",
-      "prompt": "___ does he live? He lives in London.",
+      "prompt": "Australia is big, ___ it?",
       "options": [
-        "Where",
-        "Who",
-        "How many"
+        "isn't",
+        "is",
+        "doesn't"
       ],
-      "answer": "Where",
-      "explanationVi": "Hỏi nơi ở.",
+      "answer": "isn't",
+      "explanationVi": "Khẳng định → đuôi phủ định.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u12-g-04",
       "type": "mcq",
-      "prompt": "___ people live in Australia? About 26 million.",
+      "prompt": "They don't speak French, ___?",
       "options": [
-        "How much",
-        "How many",
-        "What"
+        "don't they",
+        "do they",
+        "are they"
       ],
-      "answer": "How many",
-      "explanationVi": "people đếm được.",
+      "answer": "do they",
+      "explanationVi": "Phủ định → đuôi khẳng định.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u12-g-05",
       "type": "mcq",
-      "prompt": "___ is this tourist? He is from Ireland.",
+      "prompt": "London is ___ capital of the UK.",
       "options": [
-        "Who",
-        "Where",
-        "When"
+        "a",
+        "an",
+        "the"
       ],
-      "answer": "Who",
-      "explanationVi": "Hỏi về người.",
+      "answer": "the",
+      "explanationVi": "Duy nhất → the.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u12-g-06",
       "type": "mcq",
-      "prompt": "___ do you like London? Because it is a lively city.",
+      "prompt": "I'd like ___ orange.",
       "options": [
-        "Why",
-        "When",
-        "Which"
+        "a",
+        "an",
+        "the"
       ],
-      "answer": "Why",
-      "explanationVi": "Câu trả lời nêu lí do.",
+      "answer": "an",
+      "explanationVi": "orange bắt đầu bằng nguyên âm.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u12-g-07",
       "type": "mcq",
-      "prompt": "___ is the flag of Canada? It is red and white.",
+      "prompt": "New Zealand has ___ people than Australia.",
       "options": [
-        "What",
-        "How many",
-        "Who"
+        "fewer",
+        "less",
+        "much"
       ],
-      "answer": "What",
-      "explanationVi": "Hỏi về cái gì (câu trả lời mô tả lá cờ).",
+      "answer": "fewer",
+      "explanationVi": "people đếm được.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     },
     {
       "key": "g7-u12-g-08",
       "type": "mcq",
-      "prompt": "___ does a kangaroo eat? Grass.",
+      "prompt": "She can swim, ___ she?",
       "options": [
-        "What",
-        "Where",
-        "How"
+        "can't",
+        "isn't",
+        "doesn't"
       ],
-      "answer": "What",
-      "explanationVi": "Hỏi về cái gì.",
+      "answer": "can't",
+      "explanationVi": "Khẳng định với can → can't.",
       "skillTags": [
-        "grammar.wh_questions"
+        "grammar.more_less_tag_articles"
       ],
       "difficulty": 2
     }

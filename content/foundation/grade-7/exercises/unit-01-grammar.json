@@ -3,7 +3,7 @@
   "level": "g7",
   "unit": 1,
   "slug": "g7-u01-grammar",
-  "title": "Ngữ pháp Unit 1: Thì hiện tại đơn",
+  "title": "Ngữ pháp Unit 1: Hiện tại đơn và tương lai đơn",
   "focus": "grammar",
   "position": 1,
   "instructions": "Chọn đáp án đúng.",
@@ -15,7 +15,11 @@
         "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
       },
       {
-        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: Hobbies (cần đối chiếu chủ điểm ngữ pháp của unit với sách)"
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies"
+      },
+      {
+        "title": "VietJack – Ngữ pháp Tiếng Anh 7 Global Success, Unit {u} (đối chiếu điểm ngữ pháp từng unit)",
+        "url": "https://vietjack.com/"
       }
     ]
   },
@@ -23,14 +27,14 @@
     {
       "key": "g7-u01-g-01",
       "type": "mcq",
-      "prompt": "My brother ___ model cars.",
+      "prompt": "My sister ___ in a choir on Saturdays.",
       "options": [
-        "collect",
-        "collects",
-        "collecting"
+        "sing",
+        "sings",
+        "singing"
       ],
-      "answer": "collects",
-      "explanationVi": "He/my brother là ngôi ba số ít nên động từ thêm -s.",
+      "answer": "sings",
+      "explanationVi": "Thói quen, chủ ngữ ngôi ba số ít → sings.",
       "skillTags": [
         "grammar.present_simple"
       ],
@@ -39,14 +43,14 @@
     {
       "key": "g7-u01-g-02",
       "type": "mcq",
-      "prompt": "They ___ gardening at the weekend.",
+      "prompt": "They ___ like playing chess.",
       "options": [
-        "enjoys",
-        "enjoy",
-        "enjoying"
+        "don't",
+        "doesn't",
+        "won't"
       ],
-      "answer": "enjoy",
-      "explanationVi": "Chủ ngữ they dùng động từ nguyên mẫu.",
+      "answer": "don't",
+      "explanationVi": "Hiện tại đơn, chủ ngữ they → don't.",
       "skillTags": [
         "grammar.present_simple"
       ],
@@ -55,14 +59,14 @@
     {
       "key": "g7-u01-g-03",
       "type": "mcq",
-      "prompt": "She doesn't ___ ice-skating.",
+      "prompt": "___ your brother enjoy skateboarding?",
       "options": [
-        "likes",
-        "like",
-        "liking"
+        "Do",
+        "Does",
+        "Will"
       ],
-      "answer": "like",
-      "explanationVi": "Sau doesn't dùng động từ nguyên mẫu.",
+      "answer": "Does",
+      "explanationVi": "Chủ ngữ ngôi ba số ít → Does.",
       "skillTags": [
         "grammar.present_simple"
       ],
@@ -71,14 +75,14 @@
     {
       "key": "g7-u01-g-04",
       "type": "mcq",
-      "prompt": "I love ___ photos of animals.",
+      "prompt": "I love ___ pictures of birds.",
       "options": [
         "take",
         "to takes",
         "taking"
       ],
       "answer": "taking",
-      "explanationVi": "Sau love dùng V-ing.",
+      "explanationVi": "love + V-ing.",
       "skillTags": [
         "grammar.present_simple"
       ],
@@ -87,14 +91,14 @@
     {
       "key": "g7-u01-g-05",
       "type": "mcq",
-      "prompt": "___ your father like fishing?",
+      "prompt": "I think she ___ the contest tomorrow.",
       "options": [
-        "Do",
-        "Does",
-        "Is"
+        "win",
+        "will win",
+        "wins"
       ],
-      "answer": "Does",
-      "explanationVi": "Chủ ngữ your father (ngôi ba số ít) → Does.",
+      "answer": "will win",
+      "explanationVi": "Dự đoán tương lai: will + V.",
       "skillTags": [
         "grammar.present_simple"
       ],
@@ -103,14 +107,14 @@
     {
       "key": "g7-u01-g-06",
       "type": "mcq",
-      "prompt": "Mai ___ carving wood.",
+      "prompt": "We ___ go camping next weekend.",
       "options": [
-        "hate",
-        "hates",
-        "hating"
+        "will",
+        "are",
+        "did"
       ],
-      "answer": "hates",
-      "explanationVi": "Ngôi ba số ít thêm -s.",
+      "answer": "will",
+      "explanationVi": "Dự định tương lai dùng will + V.",
       "skillTags": [
         "grammar.present_simple"
       ],
@@ -119,14 +123,14 @@
     {
       "key": "g7-u01-g-07",
       "type": "mcq",
-      "prompt": "We ___ go mountain climbing in winter.",
+      "prompt": "He ___ come to the party. He is ill.",
       "options": [
-        "don't",
+        "won't",
         "doesn't",
         "isn't"
       ],
-      "answer": "don't",
-      "explanationVi": "Chủ ngữ we → don't.",
+      "answer": "won't",
+      "explanationVi": "Phủ định tương lai: won't + V.",
       "skillTags": [
         "grammar.present_simple"
       ],
@@ -135,14 +139,14 @@
     {
       "key": "g7-u01-g-08",
       "type": "mcq",
-      "prompt": "What do you like ___ in your free time?",
+      "prompt": "___ you join the club next year?",
       "options": [
-        "do",
-        "doing",
-        "does"
+        "Do",
+        "Will",
+        "Are"
       ],
-      "answer": "doing",
-      "explanationVi": "like + V-ing.",
+      "answer": "Will",
+      "explanationVi": "Câu hỏi tương lai: Will + S + V?",
       "skillTags": [
         "grammar.present_simple"
       ],
