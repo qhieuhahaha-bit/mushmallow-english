@@ -469,3 +469,14 @@ test("grade 7 has its five tests and one opens with 40 questions", async ({ page
   await page.getByRole("link", { name: /giữa học kì 1/i }).first().click();
   await expect(page.getByText(/40 câu/).first()).toBeVisible();
 });
+
+test("grade 7 can be opened from the Foundation page and its sections have content", async ({ page }) => {
+  await page.goto("/foundation");
+  await page.getByRole("link", { name: /Lớp 7/ }).click();
+  await expect(page).toHaveURL(/\/foundation\/7$/);
+  await expect(page.getByRole("heading", { name: "Chủ đề theo sách (12 unit)" })).toBeVisible();
+  for (const section of ["vocabulary", "grammar", "exercises", "tests"]) {
+    await page.goto(`/foundation/7/${section}`);
+    await expect(page.getByText(/Mục này đang được biên soạn/)).toHaveCount(0);
+  }
+});
