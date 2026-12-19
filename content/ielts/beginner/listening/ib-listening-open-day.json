@@ -1,0 +1,361 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-education",
+    "titleEn": "Education",
+    "titleVi": "Giáo dục",
+    "position": 1
+  },
+  "slug": "ib-listening-open-day",
+  "title": "A School Open Day",
+  "focus": "listening",
+  "position": 7,
+  "instructions": "Section 2: một bài độc thoại. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: thầy Brown giới thiệu trường học cho phụ huynh trong ngày hội mở cửa.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Mr Brown",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Hello, everyone, and welcome to Greenfield School's open day. I'm Mr Brown, and I will tell you a little about the school."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The school has about six hundred students, aged eleven to sixteen. It was built in nineteen seventy-five, but the library was opened only three years ago."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "Lessons start at eight forty-five and finish at three fifteen. There is a break at ten thirty and lunch at twelve thirty."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "Students study twelve subjects, including English, maths, science and art. After lessons, they can join clubs such as chess, drama, football and music."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "The sports hall is on the right of the main entrance, and the science laboratories are on the second floor. The canteen is in the basement."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "Students wear a green and grey uniform. You can buy it at the school shop, which is open on Wednesdays from two until four."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Many students come by bus, and there is a bicycle shed near the gate. Parents may park in the car park, but only until nine o'clock."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "If you want to apply, please fill in the form and return it before the end of March. The school will send you a letter in April."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "Now, please follow me, and we will start with the library."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "break",
+        "pos": "n",
+        "ipa": "/breɪk/",
+        "meaningVi": "giờ giải lao",
+        "example": {
+          "ref": "s3",
+          "quote": "a break"
+        }
+      },
+      {
+        "term": "club",
+        "pos": "n",
+        "ipa": "/klʌb/",
+        "meaningVi": "câu lạc bộ",
+        "example": {
+          "ref": "s4",
+          "quote": "clubs such as chess"
+        }
+      },
+      {
+        "term": "apply",
+        "pos": "v",
+        "ipa": "/əˈplaɪ/",
+        "meaningVi": "nộp đơn",
+        "example": {
+          "ref": "s8",
+          "quote": "If you want to apply"
+        }
+      },
+      {
+        "term": "basement",
+        "pos": "n",
+        "ipa": "/ˈbeɪsmənt/",
+        "meaningVi": "tầng hầm",
+        "example": {
+          "ref": "s5",
+          "quote": "in the basement"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + was/were + V3",
+        "explanationVi": "Câu bị động quá khứ khi nói về thời điểm xây dựng.",
+        "example": {
+          "ref": "s2",
+          "quote": "It was built in nineteen seventy-five"
+        },
+        "moreEn": "The library was opened in 2021.",
+        "mistakeVi": "Dùng V3 (built), không dùng V-ing."
+      },
+      {
+        "pattern": "can + V (khả năng/được phép)",
+        "explanationVi": "Nói điều học sinh được làm.",
+        "example": {
+          "ref": "s4",
+          "quote": "they can join clubs such as chess"
+        },
+        "moreEn": "You can borrow two books.",
+        "mistakeVi": "Sau can dùng động từ nguyên mẫu không to."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-lopen-day-01",
+      "type": "sentence_completion",
+      "prompt": "The school has about ___ students.",
+      "answer": [
+        "600",
+        "six hundred"
+      ],
+      "explanationVi": "six hundred.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "about six hundred students"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ib-lopen-day-02",
+      "type": "sentence_completion",
+      "prompt": "The school was built in ___.",
+      "answer": [
+        "1975",
+        "nineteen seventy-five"
+      ],
+      "explanationVi": "nineteen seventy-five.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "built in nineteen seventy-five"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lopen-day-03",
+      "type": "sentence_completion",
+      "prompt": "Lessons finish at ___ p.m.",
+      "answer": [
+        "3.15",
+        "3:15",
+        "three fifteen",
+        "quarter past three"
+      ],
+      "explanationVi": "three fifteen.",
+      "skillTags": [
+        "listening.completion",
+        "listening.time"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "finish at three fifteen"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lopen-day-04",
+      "type": "sentence_completion",
+      "prompt": "Students study ___ subjects.",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "explanationVi": "twelve subjects.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "study twelve subjects"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lopen-day-05",
+      "type": "sentence_completion",
+      "prompt": "The school shop is open on ___.",
+      "answer": [
+        "Wednesdays",
+        "Wednesday"
+      ],
+      "explanationVi": "on Wednesdays.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "open on Wednesdays"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lopen-day-06",
+      "type": "mcq",
+      "prompt": "Where is the canteen?",
+      "answer": "in the basement",
+      "explanationVi": "Căng-tin ở tầng hầm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "The canteen is in the basement"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "in the basement",
+        "on the second floor",
+        "next to the gym"
+      ]
+    },
+    {
+      "key": "ib-lopen-day-07",
+      "type": "mcq",
+      "prompt": "What colour is the uniform?",
+      "answer": "green and grey",
+      "explanationVi": "Xanh lá và xám.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "a green and grey uniform"
+      },
+      "options": [
+        "blue and white",
+        "green and grey",
+        "black and red"
+      ]
+    },
+    {
+      "key": "ib-lopen-day-08",
+      "type": "mcq",
+      "prompt": "Parents may park until",
+      "answer": "9 o'clock",
+      "explanationVi": "Đỗ xe đến chín giờ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.time"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "only until nine o'clock"
+      },
+      "options": [
+        "8 o'clock",
+        "9 o'clock",
+        "10 o'clock"
+      ]
+    },
+    {
+      "key": "ib-lopen-day-09",
+      "type": "mcq",
+      "prompt": "When must the form be returned?",
+      "answer": "before the end of March",
+      "explanationVi": "Trước cuối tháng Ba.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "before the end of March"
+      },
+      "options": [
+        "before the end of March",
+        "in April",
+        "next week"
+      ]
+    },
+    {
+      "key": "ib-lopen-day-10",
+      "type": "mcq",
+      "prompt": "What will the group see first?",
+      "answer": "the library",
+      "explanationVi": "Thư viện.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "start with the library"
+      },
+      "options": [
+        "the library",
+        "the canteen",
+        "the sports hall"
+      ]
+    }
+  ]
+}

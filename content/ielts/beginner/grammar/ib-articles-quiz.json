@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-articles-quiz",
+  "title": "Kiểm tra: Mạo từ a, an, the",
+  "focus": "grammar",
+  "lessonSlug": "ib-articles",
+  "position": 8,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-g08-01",
+      "type": "mcq",
+      "prompt": "I saw ___ elephant at the zoo.",
+      "answer": "an",
+      "explanationVi": "elephant bắt đầu bằng nguyên âm.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ]
+    },
+    {
+      "key": "ib-g08-02",
+      "type": "mcq",
+      "prompt": "She plays ___ guitar very well.",
+      "answer": "the",
+      "explanationVi": "Nhạc cụ dùng the.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a",
+        "an",
+        "the",
+        "(no article)"
+      ]
+    },
+    {
+      "key": "ib-g08-03",
+      "type": "mcq",
+      "prompt": "___ moon goes around the Earth.",
+      "answer": "The",
+      "explanationVi": "Duy nhất.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "A",
+        "An",
+        "The",
+        "(no article)"
+      ]
+    },
+    {
+      "key": "ib-g08-04",
+      "type": "mcq",
+      "prompt": "I love ___ pizza.",
+      "answer": "(no article)",
+      "explanationVi": "Nói chung.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a",
+        "an",
+        "the",
+        "(no article)"
+      ]
+    },
+    {
+      "key": "ib-g08-05",
+      "type": "mcq",
+      "prompt": "He has ___ university degree.",
+      "answer": "a",
+      "explanationVi": "university đọc /juː/ nên dùng a.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ]
+    },
+    {
+      "key": "ib-g08-06",
+      "type": "mcq",
+      "prompt": "We have ___ hour for lunch.",
+      "answer": "an",
+      "explanationVi": "hour đọc /aʊə/.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a",
+        "an",
+        "the",
+        "(no article)"
+      ]
+    },
+    {
+      "key": "ib-g08-07",
+      "type": "gap_fill",
+      "prompt": "I have a cat. ___ cat is white. Write one word.",
+      "answer": [
+        "The"
+      ],
+      "explanationVi": "Nhắc lại → The.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-g08-08",
+      "type": "gap_fill",
+      "prompt": "She goes to ___ every day by bus. (the place where students study) Write one word.",
+      "answer": [
+        "school"
+      ],
+      "explanationVi": "Cụm cố định go to school.",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

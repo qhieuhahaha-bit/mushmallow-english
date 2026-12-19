@@ -1,0 +1,112 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "grammar",
+  "position": 10,
+  "estMinutes": 20,
+  "tags": [
+    "can",
+    "must",
+    "should",
+    "have to",
+    "động từ khuyết thiếu"
+  ],
+  "slug": "ib-modals-basic",
+  "titleEn": "Can, Must, Should and Have To",
+  "titleVi": "Can, must, should và have to",
+  "summary": "Dùng khả năng, nghĩa vụ và lời khuyên khi nói về quy tắc và kế hoạch.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Chức năng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Động từ",
+        "Ý nghĩa",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "can / can't",
+          "khả năng, xin phép",
+          "I can swim. Can I use your pen?"
+        ],
+        [
+          "must / mustn't",
+          "bắt buộc / cấm",
+          "You must wear a helmet. You mustn't smoke here."
+        ],
+        [
+          "have to / don't have to",
+          "phải / không cần phải",
+          "I have to get up early. You don't have to pay."
+        ],
+        [
+          "should / shouldn't",
+          "nên / không nên",
+          "You should drink more water."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Sau modal dùng **động từ nguyên mẫu không to**: *She can swim.*",
+        "Modal không thêm -s và không dùng do/does để tạo câu phủ định hay câu hỏi."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "You should eat more fruit, and you mustn't forget to wash your hands.",
+      "vi": "Bạn nên ăn nhiều trái cây hơn và đừng quên rửa tay.",
+      "highlight": [
+        "should eat",
+        "mustn't forget"
+      ],
+      "analysis": [],
+      "comment": "Lời khuyên và điều cấm."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "She cans speak English.",
+      "right": "She can speak English.",
+      "explanation": "Modal không thêm -s."
+    },
+    {
+      "type": "mistake",
+      "wrong": "You must to go.",
+      "right": "You must go.",
+      "explanation": "Sau modal không có to."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Do you can swim?",
+      "right": "Can you swim?",
+      "explanation": "Với can đảo lên trước chủ ngữ."
+    }
+  ]
+}

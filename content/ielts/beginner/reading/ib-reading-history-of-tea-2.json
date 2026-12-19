@@ -1,0 +1,347 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-food",
+    "titleEn": "Food and Cooking",
+    "titleVi": "Ăn uống và nấu nướng",
+    "position": 8
+  },
+  "slug": "ib-reading-history-of-tea-2",
+  "title": "The Story of Tea",
+  "focus": "reading",
+  "position": 4,
+  "part": 1,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "The Story of Tea",
+    "introVi": "Bài đọc khoảng 248 từ. Độ khó dành cho người mới bắt đầu.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Tea is the second most popular drink in the world after water. According to a famous Chinese story, tea was discovered about five thousand years ago, when some leaves from a wild tree fell into a pot of hot water that the emperor was boiling. The emperor liked the smell and tasted the drink, and soon he was drinking it every day."
+      },
+      {
+        "label": "B",
+        "text": "For many centuries, tea was grown only in China and was used as a medicine. Later, Buddhist monks carried tea seeds to Japan, where a special ceremony developed. In this ceremony, the host prepares the tea slowly and carefully, and the guests drink it quietly."
+      },
+      {
+        "label": "C",
+        "text": "Tea reached Europe in the seventeenth century, brought by traders on ships. At first it was very expensive, so only rich families could buy it. In Britain, however, tea became so popular that by the nineteenth century almost everyone drank it, usually with milk and sugar."
+      },
+      {
+        "label": "D",
+        "text": "Today, tea is grown in many countries, including India, Kenya and Vietnam. There are four main types: black, green, white and oolong. They all come from the same plant, but the way the leaves are dried is different. Many people also drink herbal teas, although these are made from flowers or fruit, not from tea leaves."
+      },
+      {
+        "label": "E",
+        "text": "Scientists say that green tea may be good for health, because it contains substances that protect the body. However, drinking too much tea, especially late at night, can make it difficult to sleep, because tea contains a little caffeine."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "emperor",
+        "pos": "n",
+        "ipa": "/ˈempərə/",
+        "meaningVi": "hoàng đế",
+        "example": {
+          "ref": "A",
+          "quote": "the emperor"
+        }
+      },
+      {
+        "term": "ceremony",
+        "pos": "n",
+        "ipa": "/ˈserəməni/",
+        "meaningVi": "nghi lễ",
+        "example": {
+          "ref": "B",
+          "quote": "a special ceremony"
+        }
+      },
+      {
+        "term": "trader",
+        "pos": "n",
+        "ipa": "/ˈtreɪdə/",
+        "meaningVi": "thương nhân",
+        "example": {
+          "ref": "C",
+          "quote": "brought by traders"
+        }
+      },
+      {
+        "term": "herbal",
+        "pos": "adj",
+        "ipa": "/ˈhɜːbl/",
+        "meaningVi": "(thuộc) thảo mộc",
+        "example": {
+          "ref": "D",
+          "quote": "Many people also drink herbal teas"
+        }
+      },
+      {
+        "term": "caffeine",
+        "pos": "n",
+        "ipa": "/ˈkæfiːn/",
+        "meaningVi": "caffeine",
+        "example": {
+          "ref": "E",
+          "quote": "a little caffeine"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "so + adj + that ...",
+        "explanationVi": "Quá... đến nỗi...",
+        "example": {
+          "ref": "C",
+          "quote": "tea became so popular that by the nineteenth century almost everyone drank it"
+        },
+        "moreEn": "The test was so difficult that nobody finished.",
+        "mistakeVi": "so + adj + that, không dùng very."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Truyền thuyết và mốc lịch sử mang tính khái quát; người duyệt nên đối chiếu nguồn."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-r04-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "A legend about the first cup",
+      "explanationVi": "Đoạn A kể truyền thuyết.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Tea comes to Europe",
+        "A legend about the first cup",
+        "Types of tea and where it is grown",
+        "Tea and Japanese culture",
+        "Tea and health",
+        "Why tea is expensive"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ib-r04-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Tea and Japanese culture",
+      "explanationVi": "Đoạn B nói về trà ở Nhật.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Tea comes to Europe",
+        "A legend about the first cup",
+        "Types of tea and where it is grown",
+        "Tea and Japanese culture",
+        "Tea and health",
+        "Why tea is expensive"
+      ]
+    },
+    {
+      "key": "ib-r04-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Tea comes to Europe",
+      "explanationVi": "Đoạn C: trà đến châu Âu.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Tea comes to Europe",
+        "A legend about the first cup",
+        "Types of tea and where it is grown",
+        "Tea and Japanese culture",
+        "Tea and health",
+        "Why tea is expensive"
+      ]
+    },
+    {
+      "key": "ib-r04-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Types of tea and where it is grown",
+      "explanationVi": "Đoạn D: các loại trà.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Tea comes to Europe",
+        "A legend about the first cup",
+        "Types of tea and where it is grown",
+        "Tea and Japanese culture",
+        "Tea and health",
+        "Why tea is expensive"
+      ]
+    },
+    {
+      "key": "ib-r04-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Tea and health",
+      "explanationVi": "Đoạn E: sức khoẻ.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Tea comes to Europe",
+        "A legend about the first cup",
+        "Types of tea and where it is grown",
+        "Tea and Japanese culture",
+        "Tea and health",
+        "Why tea is expensive"
+      ]
+    },
+    {
+      "key": "ib-r04-06",
+      "type": "tfng",
+      "prompt": "Tea was first used as a medicine in China.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "used as a medicine"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ib-r04-07",
+      "type": "tfng",
+      "prompt": "In Britain, tea was always cheap.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn C: ban đầu rất đắt.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "it was very expensive"
+      }
+    },
+    {
+      "key": "ib-r04-08",
+      "type": "tfng",
+      "prompt": "Green tea comes from a different plant from black tea.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn D: cùng một cây.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "They all come from the same plant"
+      }
+    },
+    {
+      "key": "ib-r04-09",
+      "type": "tfng",
+      "prompt": "Most people in Vietnam prefer green tea.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-r04-10",
+      "type": "sentence_completion",
+      "prompt": "Tea is the second most popular ___ in the world.",
+      "answer": [
+        "drink"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "the second most popular drink"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ib-r04-11",
+      "type": "sentence_completion",
+      "prompt": "Buddhist ___ carried tea seeds to Japan.",
+      "answer": [
+        "monks"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "Buddhist monks"
+      }
+    },
+    {
+      "key": "ib-r04-12",
+      "type": "sentence_completion",
+      "prompt": "Tea reached Europe in the seventeenth ___.",
+      "answer": [
+        "century"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "seventeenth century"
+      }
+    },
+    {
+      "key": "ib-r04-13",
+      "type": "sentence_completion",
+      "prompt": "Drinking too much tea can make it difficult to ___.",
+      "answer": [
+        "sleep"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "difficult to sleep"
+      }
+    }
+  ]
+}
