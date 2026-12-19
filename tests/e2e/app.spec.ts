@@ -507,3 +507,10 @@ test("IELTS Intermediate second batch opens", async ({ page }) => {
   await page.goto("/ielts/intermediate/reading/ii-reading-living-with-floods");
   await expect(page.getByRole("heading", { name: "Living with Floods" }).first()).toBeVisible();
 });
+
+test("IELTS Upper-Intermediate opens its first lessons and keeps IPA hidden", async ({ page }) => {
+  await page.goto("/ielts/upper-intermediate/grammar/iu-hedging");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hedging");
+  await page.goto("/ielts/upper-intermediate/reading/iu-reading-vertical-farming");
+  await expect(page.getByRole("heading", { name: "Farming in the Sky" }).first()).toBeVisible();
+});

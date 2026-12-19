@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "slug": "iu-mixed-conditionals-quiz",
+  "title": "Kiểm tra: Câu điều kiện hỗn hợp và các từ thay if",
+  "focus": "grammar",
+  "lessonSlug": "iu-mixed-conditionals",
+  "position": 3,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-g03-01",
+      "type": "mcq",
+      "prompt": "If I ___ harder at school, I would have a better job now.",
+      "answer": "had studied",
+      "explanationVi": "Quá khứ → hiện tại.",
+      "skillTags": [
+        "grammar.mixed"
+      ],
+      "difficulty": 2,
+      "options": [
+        "studied",
+        "had studied",
+        "would study",
+        "study"
+      ]
+    },
+    {
+      "key": "iu-g03-02",
+      "type": "mcq",
+      "prompt": "If she ___ more careful, she wouldn't have lost the keys.",
+      "answer": "were",
+      "explanationVi": "Hiện tại → quá khứ.",
+      "skillTags": [
+        "grammar.mixed"
+      ],
+      "difficulty": 2,
+      "options": [
+        "is",
+        "were",
+        "had been",
+        "would be"
+      ]
+    },
+    {
+      "key": "iu-g03-03",
+      "type": "mcq",
+      "prompt": "___ you hurry, you will miss the train.",
+      "answer": "Unless",
+      "explanationVi": "Nghĩa: nếu không.",
+      "skillTags": [
+        "grammar.alternatives"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Unless",
+        "If",
+        "In case",
+        "Provided"
+      ]
+    },
+    {
+      "key": "iu-g03-04",
+      "type": "mcq",
+      "prompt": "You can use my car ___ you drive carefully.",
+      "answer": "as long as",
+      "explanationVi": "Miễn là.",
+      "skillTags": [
+        "grammar.alternatives"
+      ],
+      "difficulty": 2,
+      "options": [
+        "unless",
+        "as long as",
+        "otherwise",
+        "although"
+      ]
+    },
+    {
+      "key": "iu-g03-05",
+      "type": "mcq",
+      "prompt": "Take your passport ___ they ask for identification.",
+      "answer": "in case",
+      "explanationVi": "Phòng khi.",
+      "skillTags": [
+        "grammar.alternatives"
+      ],
+      "difficulty": 2,
+      "options": [
+        "in case",
+        "unless",
+        "although",
+        "so that"
+      ]
+    },
+    {
+      "key": "iu-g03-06",
+      "type": "mcq",
+      "prompt": "Which is correct?",
+      "answer": "Unless you study, you will fail.",
+      "explanationVi": "unless + khẳng định.",
+      "skillTags": [
+        "grammar.errors"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Unless you don't study, you will fail.",
+        "Unless you study, you will fail.",
+        "If you won't study, you will fail.",
+        "Unless you will study, you fail."
+      ]
+    },
+    {
+      "key": "iu-g03-07",
+      "type": "gap_fill",
+      "prompt": "If we had left earlier, we ___ be here now. Write one word.",
+      "answer": [
+        "would"
+      ],
+      "explanationVi": "Hỗn hợp.",
+      "skillTags": [
+        "grammar.mixed"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "iu-g03-08",
+      "type": "gap_fill",
+      "prompt": "___ you leave now, you will be late. (= If you do not leave now, you will be late.) Write one word.",
+      "answer": [
+        "Unless"
+      ],
+      "explanationVi": "Chỉ unless đúng nghĩa 'nếu không'.",
+      "skillTags": [
+        "grammar.alternatives"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

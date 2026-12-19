@@ -1,0 +1,143 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 3,
+  "estMinutes": 20,
+  "tags": [
+    "mixed conditionals",
+    "unless",
+    "provided that",
+    "điều kiện"
+  ],
+  "slug": "iu-mixed-conditionals",
+  "titleEn": "Mixed Conditionals and Alternatives to If",
+  "titleVi": "Câu điều kiện hỗn hợp và các từ thay if",
+  "summary": "Kết hợp quá khứ và hiện tại trong điều kiện, và dùng unless, provided that, as long as để đa dạng cấu trúc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Điều kiện hỗn hợp"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Loại",
+        "Cấu trúc",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Quá khứ → hiện tại",
+          "If + had V3, would + V",
+          "If I had studied medicine, I would be a doctor now."
+        ],
+        [
+          "Hiện tại → quá khứ",
+          "If + V2, would have V3",
+          "If she were more careful, she would not have made that mistake."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Từ thay thế if"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ",
+        "Nghĩa",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "unless",
+          "nếu không (= if ... not)",
+          "Unless we act now, the damage will be permanent."
+        ],
+        [
+          "provided / providing that",
+          "với điều kiện là",
+          "You can go out provided that you finish your homework."
+        ],
+        [
+          "as long as",
+          "miễn là",
+          "You can borrow it as long as you return it."
+        ],
+        [
+          "otherwise",
+          "nếu không thì",
+          "Hurry up; otherwise, we will be late."
+        ],
+        [
+          "in case",
+          "phòng khi",
+          "Take an umbrella in case it rains."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "If governments had invested earlier in renewable energy, we would not be so dependent on oil today.",
+      "vi": "Nếu chính phủ đầu tư sớm hơn vào năng lượng tái tạo, ngày nay chúng ta đã không phụ thuộc vào dầu mỏ đến vậy.",
+      "highlight": [
+        "had invested",
+        "would not be"
+      ],
+      "analysis": [],
+      "comment": "Hỗn hợp: quá khứ → hiện tại."
+    },
+    {
+      "type": "example",
+      "en": "Unless public transport improves, congestion will get worse.",
+      "vi": "Nếu giao thông công cộng không được cải thiện, tình trạng tắc nghẽn sẽ xấu đi.",
+      "highlight": [
+        "Unless public transport improves"
+      ],
+      "analysis": [],
+      "comment": "unless = if ... not."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Unless you don't hurry, you will be late.",
+      "right": "Unless you hurry, you will be late.",
+      "explanation": "unless đã mang nghĩa phủ định."
+    },
+    {
+      "type": "mistake",
+      "wrong": "If I would have more money, I would travel.",
+      "right": "If I had more money, I would travel.",
+      "explanation": "Không dùng would trong mệnh đề if."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Take a coat in case it will rain.",
+      "right": "Take a coat in case it rains.",
+      "explanation": "Sau in case dùng hiện tại đơn."
+    }
+  ]
+}
