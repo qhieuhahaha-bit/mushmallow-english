@@ -380,6 +380,7 @@ test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
   await page.goto("/tests/ielts");
   await expect(page.getByRole("link", { name: /Listening Test 1/ }).first()).toBeVisible();
   await expect(page.getByRole("link", { name: /Listening Test 1 \(Intermediate\)/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Mini Mock Test 1 \(Intermediate\)/ })).toBeVisible();
   await page.goto("/foundation/6/tests");
   await expect(page.getByRole("link", { name: /Đề kiểm tra giữa học kì 1/ })).toBeVisible();
 });

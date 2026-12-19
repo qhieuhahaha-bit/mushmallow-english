@@ -1,0 +1,387 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-education",
+    "titleEn": "Education",
+    "titleVi": "Giáo dục",
+    "position": 1
+  },
+  "slug": "ii-mock-1-listening-1",
+  "title": "Mock Listening Part 1: Joining a Library",
+  "focus": "listening",
+  "position": 20,
+  "instructions": "Part 1 của mini mock, câu 1–10. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: Tom gọi điện để đăng ký thẻ thư viện.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Librarian",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "tom",
+        "name": "Tom",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Good morning, Elmwood Library. How can I help?"
+      },
+      {
+        "id": "s2",
+        "speaker": "tom",
+        "text": "Hello. I'd like to join the library, please. I've just moved to the area."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Of course. Can I take your name?"
+      },
+      {
+        "id": "s4",
+        "speaker": "tom",
+        "text": "Yes, it's Tom Hargreaves. H-A-R-G-R-E-A-V-E-S."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "Thank you, Mr Hargreaves. And your address?"
+      },
+      {
+        "id": "s6",
+        "speaker": "tom",
+        "text": "It's flat fourteen, Orchard Road."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "Is that O-R-C-H-A-R-D? Lovely. And your date of birth?"
+      },
+      {
+        "id": "s8",
+        "speaker": "tom",
+        "text": "The third of May, nineteen ninety-four."
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "Great. Membership is free for residents, and you can borrow up to eight books at a time."
+      },
+      {
+        "id": "s10",
+        "speaker": "tom",
+        "text": "How long can I keep them?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "Three weeks. If you're late, there's a fine of twenty pence per day for each book."
+      },
+      {
+        "id": "s12",
+        "speaker": "tom",
+        "text": "OK. And do you have any study rooms? I'm preparing for an exam."
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Yes, there are six rooms on the second floor. You can book one for up to two hours, but you must do it online."
+      },
+      {
+        "id": "s14",
+        "speaker": "tom",
+        "text": "That's very useful. What time does the library close?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "On weekdays we close at eight in the evening, but on Saturdays we close at five. We're closed on Sundays."
+      },
+      {
+        "id": "s16",
+        "speaker": "tom",
+        "text": "Thanks. Will I get my card today?"
+      },
+      {
+        "id": "s17",
+        "speaker": "staff",
+        "text": "You'll receive it by post within five working days. In the meantime, you can use your email to log in to our website."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "resident",
+        "pos": "n",
+        "ipa": "/ˈrezɪdənt/",
+        "meaningVi": "cư dân",
+        "example": {
+          "ref": "s9",
+          "quote": "free for residents"
+        }
+      },
+      {
+        "term": "borrow",
+        "pos": "v",
+        "ipa": "/ˈbɒrəʊ/",
+        "meaningVi": "mượn",
+        "example": {
+          "ref": "s9",
+          "quote": "you can borrow up to eight books"
+        }
+      },
+      {
+        "term": "fine",
+        "pos": "n",
+        "ipa": "/faɪn/",
+        "meaningVi": "tiền phạt",
+        "example": {
+          "ref": "s11",
+          "quote": "a fine of twenty pence"
+        }
+      },
+      {
+        "term": "in the meantime",
+        "pos": "phrase",
+        "ipa": "/ɪn ðə ˈmiːntaɪm/",
+        "meaningVi": "trong lúc đó",
+        "example": {
+          "ref": "s17",
+          "quote": "In the meantime"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lmock-1-1-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Hargreaves"
+      ],
+      "explanationVi": "H-A-R-G-R-E-A-V-E-S.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "it's Tom Hargreaves"
+      },
+      "group": "Questions 1–6: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-1-02",
+      "type": "sentence_completion",
+      "prompt": "Street: ___ Road",
+      "answer": [
+        "Orchard"
+      ],
+      "explanationVi": "Orchard Road.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "flat fourteen, Orchard Road"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-1-03",
+      "type": "sentence_completion",
+      "prompt": "Flat number: ___",
+      "answer": [
+        "14",
+        "fourteen"
+      ],
+      "explanationVi": "flat fourteen.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "flat fourteen"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-1-04",
+      "type": "sentence_completion",
+      "prompt": "Date of birth: ___ May 1994",
+      "answer": [
+        "3",
+        "3rd",
+        "third",
+        "the third",
+        "the 3rd"
+      ],
+      "explanationVi": "the third of May.",
+      "skillTags": [
+        "listening.form",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "The third of May"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-1-05",
+      "type": "sentence_completion",
+      "prompt": "Maximum number of books: ___",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "explanationVi": "up to eight books.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "up to eight books at a time"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-1-06",
+      "type": "sentence_completion",
+      "prompt": "Loan period: ___ weeks",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "explanationVi": "Three weeks.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "Three weeks"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmock-1-1-07",
+      "type": "mcq",
+      "prompt": "How much is the late fine for each book per day?",
+      "answer": "20p",
+      "explanationVi": "twenty pence per day.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "a fine of twenty pence per day"
+      },
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "10p",
+        "20p",
+        "50p"
+      ]
+    },
+    {
+      "key": "ii-lmock-1-1-08",
+      "type": "mcq",
+      "prompt": "How can Tom book a study room?",
+      "answer": "online",
+      "explanationVi": "you must do it online.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "you must do it online"
+      },
+      "options": [
+        "at the desk",
+        "by phone",
+        "online"
+      ]
+    },
+    {
+      "key": "ii-lmock-1-1-09",
+      "type": "mcq",
+      "prompt": "What time does the library close on Saturdays?",
+      "answer": "5 p.m.",
+      "explanationVi": "Saturdays we close at five. Bẫy: 8 p.m. là ngày thường.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "on Saturdays we close at five"
+      },
+      "options": [
+        "5 p.m.",
+        "6 p.m.",
+        "8 p.m."
+      ]
+    },
+    {
+      "key": "ii-lmock-1-1-10",
+      "type": "mcq",
+      "prompt": "When will Tom get his card?",
+      "answer": "within five working days",
+      "explanationVi": "by post within five working days.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s17",
+        "quote": "within five working days"
+      },
+      "options": [
+        "today",
+        "within five working days",
+        "next month"
+      ]
+    }
+  ]
+}
