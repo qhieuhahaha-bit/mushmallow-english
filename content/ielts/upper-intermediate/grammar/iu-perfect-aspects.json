@@ -1,0 +1,132 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 5,
+  "estMinutes": 20,
+  "tags": [
+    "present perfect continuous",
+    "past perfect",
+    "since for",
+    "thì hoàn thành"
+  ],
+  "slug": "iu-perfect-aspects",
+  "titleEn": "Perfect Tenses and Perfect Continuous",
+  "titleVi": "Các thì hoàn thành và hoàn thành tiếp diễn",
+  "summary": "Phân biệt hiện tại hoàn thành, quá khứ hoàn thành và dạng tiếp diễn để nói chính xác về thời gian trong Speaking và Writing.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. So sánh các thì"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Thì",
+        "Cấu trúc",
+        "Ý nghĩa",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Present perfect",
+          "have/has + V3",
+          "Liên quan hiện tại; trải nghiệm",
+          "I have lived here since 2018."
+        ],
+        [
+          "Present perfect continuous",
+          "have/has been + V-ing",
+          "Nhấn mạnh quá trình kéo dài đến nay",
+          "I have been studying for two hours."
+        ],
+        [
+          "Past perfect",
+          "had + V3",
+          "Xảy ra trước một mốc quá khứ",
+          "By the time we arrived, the film had started."
+        ],
+        [
+          "Past perfect continuous",
+          "had been + V-ing",
+          "Quá trình kéo dài trước mốc quá khứ",
+          "She had been working for hours when he called."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Since, for, already, yet"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**since + mốc thời gian** (since 2020, since Monday); **for + khoảng thời gian** (for three years).",
+        "**already** (rồi) trong câu khẳng định; **yet** (chưa/chưa?) trong câu phủ định và nghi vấn.",
+        "Dạng tiếp diễn nhấn quá trình; dạng đơn nhấn kết quả: *I have written three essays.* / *I have been writing all morning.*"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Pollution levels have been rising steadily since the 1990s.",
+      "vi": "Mức ô nhiễm tăng đều đặn từ thập niên 1990.",
+      "highlight": [
+        "have been rising",
+        "since the 1990s"
+      ],
+      "analysis": [],
+      "comment": "Quá trình kéo dài đến hiện tại."
+    },
+    {
+      "type": "example",
+      "en": "By the time the survey was published, the company had already changed its policy.",
+      "vi": "Khi khảo sát được công bố, công ty đã thay đổi chính sách rồi.",
+      "highlight": [
+        "had already changed"
+      ],
+      "analysis": [],
+      "comment": "Hành động trước mốc quá khứ → past perfect."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "I am living here since 2015.",
+      "right": "I have lived here since 2015.",
+      "explanation": "since đi với hiện tại hoàn thành."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "Có mốc xác định trong quá khứ → quá khứ đơn."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She has been knowing him for years.",
+      "right": "She has known him for years.",
+      "explanation": "Động từ trạng thái (know) không dùng tiếp diễn."
+    }
+  ]
+}

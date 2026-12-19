@@ -1,0 +1,156 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "slug": "iu-perfect-aspects-quiz",
+  "title": "Kiểm tra: Các thì hoàn thành và hoàn thành tiếp diễn",
+  "focus": "grammar",
+  "lessonSlug": "iu-perfect-aspects",
+  "position": 5,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-g05-01",
+      "type": "mcq",
+      "prompt": "I ___ English for six years.",
+      "answer": "have been learning",
+      "explanationVi": "Quá trình kéo dài đến nay.",
+      "skillTags": [
+        "grammar.pp_continuous"
+      ],
+      "difficulty": 2,
+      "options": [
+        "learn",
+        "am learning",
+        "have been learning",
+        "learned"
+      ]
+    },
+    {
+      "key": "iu-g05-02",
+      "type": "mcq",
+      "prompt": "When I arrived, the meeting ___ already ___.",
+      "answer": "had / started",
+      "explanationVi": "Trước mốc quá khứ.",
+      "skillTags": [
+        "grammar.past_perfect"
+      ],
+      "difficulty": 2,
+      "options": [
+        "has / started",
+        "had / started",
+        "was / starting",
+        "did / start"
+      ]
+    },
+    {
+      "key": "iu-g05-03",
+      "type": "mcq",
+      "prompt": "They have lived here ___ 2010.",
+      "answer": "since",
+      "explanationVi": "Mốc thời gian → since.",
+      "skillTags": [
+        "grammar.since_for"
+      ],
+      "difficulty": 2,
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ]
+    },
+    {
+      "key": "iu-g05-04",
+      "type": "mcq",
+      "prompt": "She has been working here ___ three years.",
+      "answer": "for",
+      "explanationVi": "Khoảng thời gian → for.",
+      "skillTags": [
+        "grammar.since_for"
+      ],
+      "difficulty": 2,
+      "options": [
+        "since",
+        "for",
+        "from",
+        "at"
+      ]
+    },
+    {
+      "key": "iu-g05-05",
+      "type": "mcq",
+      "prompt": "I ___ him yesterday.",
+      "answer": "saw",
+      "explanationVi": "yesterday → quá khứ đơn.",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "options": [
+        "have seen",
+        "saw",
+        "have been seeing",
+        "had seen"
+      ]
+    },
+    {
+      "key": "iu-g05-06",
+      "type": "mcq",
+      "prompt": "I'm tired because I ___ all day.",
+      "answer": "have been working",
+      "explanationVi": "Nhấn quá trình.",
+      "skillTags": [
+        "grammar.pp_continuous"
+      ],
+      "difficulty": 2,
+      "options": [
+        "have been working",
+        "work",
+        "worked",
+        "am working"
+      ]
+    },
+    {
+      "key": "iu-g05-07",
+      "type": "gap_fill",
+      "prompt": "She ___ (know) him since 2015. Write two words.",
+      "answer": [
+        "has known"
+      ],
+      "explanationVi": "know là động từ trạng thái.",
+      "skillTags": [
+        "grammar.state_verbs"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "iu-g05-08",
+      "type": "gap_fill",
+      "prompt": "He ___ (not / finish) the report yet. Write three words.",
+      "answer": [
+        "hasn't finished",
+        "has not finished"
+      ],
+      "explanationVi": "yet với phủ định.",
+      "skillTags": [
+        "grammar.yet"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-question-forms-quiz",
+  "title": "Kiểm tra: Câu hỏi và câu hỏi đuôi",
+  "focus": "grammar",
+  "lessonSlug": "ii-question-forms",
+  "position": 8,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-g08-01",
+      "type": "mcq",
+      "prompt": "___ do you usually study? — In the library.",
+      "answer": "Where",
+      "explanationVi": "Câu trả lời chỉ nơi chốn nên hỏi Where.",
+      "skillTags": [
+        "grammar.wh"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Where",
+        "Who",
+        "When",
+        "Why"
+      ]
+    },
+    {
+      "key": "ii-g08-02",
+      "type": "mcq",
+      "prompt": "Which question is correct?",
+      "answer": "What are you doing?",
+      "explanationVi": "Trợ động từ trước chủ ngữ.",
+      "skillTags": [
+        "grammar.wh"
+      ],
+      "difficulty": 2,
+      "options": [
+        "What you are doing?",
+        "What are you doing?",
+        "What do you doing?",
+        "What are doing you?"
+      ]
+    },
+    {
+      "key": "ii-g08-03",
+      "type": "mcq",
+      "prompt": "Could you tell me ___?",
+      "answer": "where the station is",
+      "explanationVi": "Câu hỏi gián tiếp.",
+      "skillTags": [
+        "grammar.indirect"
+      ],
+      "difficulty": 2,
+      "options": [
+        "where is the station",
+        "where the station is",
+        "where does the station is",
+        "the station where is"
+      ]
+    },
+    {
+      "key": "ii-g08-04",
+      "type": "mcq",
+      "prompt": "She likes jazz, ___?",
+      "answer": "doesn't she",
+      "explanationVi": "Khẳng định → đuôi phủ định.",
+      "skillTags": [
+        "grammar.tags"
+      ],
+      "difficulty": 2,
+      "options": [
+        "doesn't she",
+        "isn't she",
+        "does she",
+        "hasn't she"
+      ]
+    },
+    {
+      "key": "ii-g08-05",
+      "type": "mcq",
+      "prompt": "They haven't arrived, ___?",
+      "answer": "have they",
+      "explanationVi": "Phủ định → khẳng định.",
+      "skillTags": [
+        "grammar.tags"
+      ],
+      "difficulty": 2,
+      "options": [
+        "haven't they",
+        "have they",
+        "did they",
+        "do they"
+      ]
+    },
+    {
+      "key": "ii-g08-06",
+      "type": "mcq",
+      "prompt": "I'm late, ___?",
+      "answer": "aren't I",
+      "explanationVi": "Đặc biệt với I am.",
+      "skillTags": [
+        "grammar.tags"
+      ],
+      "difficulty": 2,
+      "options": [
+        "amn't I",
+        "aren't I",
+        "am not I",
+        "isn't I"
+      ]
+    },
+    {
+      "key": "ii-g08-07",
+      "type": "gap_fill",
+      "prompt": "You live near here, ___ you? Write two words.",
+      "answer": [
+        "don't"
+      ],
+      "explanationVi": "Đáp án là don't (don't you).",
+      "skillTags": [
+        "grammar.tags"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ii-g08-08",
+      "type": "gap_fill",
+      "prompt": "Who ___ (live) in that house? Write one word.",
+      "answer": [
+        "lives"
+      ],
+      "explanationVi": "Who là chủ ngữ nên không cần trợ động từ.",
+      "skillTags": [
+        "grammar.wh"
+      ],
+      "difficulty": 2
+    }
+  ]
+}
