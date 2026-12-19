@@ -1,0 +1,235 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "ipa",
+  "position": 2,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "-ed",
+    "-s",
+    "đuôi từ",
+    "phát âm"
+  ],
+  "slug": "ii-ipa-ed-s-endings",
+  "titleEn": "Pronouncing -ed and -s Endings",
+  "titleVi": "Đọc đuôi -ed và -s",
+  "summary": "Đuôi -ed đọc /t/, /d/ hoặc /ɪd/; đuôi -s/-es đọc /s/, /z/ hoặc /ɪz/ tuỳ âm cuối của động từ.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary và Oxford Learner's Dictionaries – phiên âm IPA Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Đuôi -ed"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm cuối của động từ",
+        "Đuôi -ed đọc là",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "vô thanh (trừ /t/): /p/, /k/, /f/, /s/, /ʃ/, /tʃ/",
+          "/t/",
+          "stopped, walked, washed"
+        ],
+        [
+          "hữu thanh (trừ /d/) và nguyên âm",
+          "/d/",
+          "played, cleaned, called"
+        ],
+        [
+          "/t/ hoặc /d/",
+          "/ɪd/",
+          "wanted, needed"
+        ]
+      ]
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "stopped",
+          "ipa": "/stɒpt/"
+        },
+        {
+          "text": "walked",
+          "ipa": "/wɔːkt/"
+        },
+        {
+          "text": "washed",
+          "ipa": "/wɒʃt/"
+        },
+        {
+          "text": "watched",
+          "ipa": "/wɒtʃt/"
+        }
+      ],
+      "sound": "/t/",
+      "title": "-ed đọc /t/"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "played",
+          "ipa": "/pleɪd/"
+        },
+        {
+          "text": "cleaned",
+          "ipa": "/kliːnd/"
+        },
+        {
+          "text": "called",
+          "ipa": "/kɔːld/"
+        },
+        {
+          "text": "opened",
+          "ipa": "/ˈəʊpənd/"
+        }
+      ],
+      "sound": "/d/",
+      "title": "-ed đọc /d/"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "wanted",
+          "ipa": "/wɒntɪd/"
+        },
+        {
+          "text": "needed",
+          "ipa": "/niːdɪd/"
+        },
+        {
+          "text": "decided",
+          "ipa": "/dɪˈsaɪdɪd/"
+        },
+        {
+          "text": "visited",
+          "ipa": "/ˈvɪzɪtɪd/"
+        }
+      ],
+      "sound": "/ɪd/",
+      "title": "-ed đọc /ɪd/"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Đuôi -s / -es"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Âm cuối",
+        "Đuôi đọc là",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "vô thanh: /p/, /t/, /k/, /f/",
+          "/s/",
+          "stops, writes, looks"
+        ],
+        [
+          "hữu thanh và nguyên âm",
+          "/z/",
+          "plays, reads, studies"
+        ],
+        [
+          "âm rít: /s/, /z/, /ʃ/, /tʃ/, /dʒ/",
+          "/ɪz/",
+          "passes, washes, changes"
+        ]
+      ]
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "stops",
+          "ipa": "/stɒps/"
+        },
+        {
+          "text": "writes",
+          "ipa": "/raɪts/"
+        },
+        {
+          "text": "looks",
+          "ipa": "/lʊks/"
+        }
+      ],
+      "sound": "/s/",
+      "title": "-s đọc /s/"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "plays",
+          "ipa": "/pleɪz/"
+        },
+        {
+          "text": "reads",
+          "ipa": "/riːdz/"
+        },
+        {
+          "text": "studies",
+          "ipa": "/ˈstʌdiz/"
+        }
+      ],
+      "sound": "/z/",
+      "title": "-s đọc /z/"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "passes",
+          "ipa": "/pɑːsɪz/"
+        },
+        {
+          "text": "washes",
+          "ipa": "/wɒʃɪz/"
+        },
+        {
+          "text": "changes",
+          "ipa": "/tʃeɪndʒɪz/"
+        }
+      ],
+      "sound": "/ɪz/",
+      "title": "-es đọc /ɪz/"
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Trong IELTS",
+      "text": "Bỏ qua đuôi -ed/-s làm câu mất thì hoặc số nhiều; giám khảo chấm Pronunciation và cả Grammar. Hãy đọc rõ đuôi, nhất là với /t/ và /ɪd/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "walked đọc là /wɔːkɪd/",
+      "right": "walked /wɔːkt/",
+      "explanation": "Âm cuối /k/ vô thanh nên -ed đọc /t/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "wanted đọc là /wɒntd/",
+      "right": "wanted /ˈwɒntɪd/",
+      "explanation": "Sau /t/ cần thêm /ɪ/."
+    }
+  ]
+}
