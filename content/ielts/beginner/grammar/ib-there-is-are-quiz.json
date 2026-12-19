@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-there-is-are-quiz",
+  "title": "Kiểm tra: There is / There are và mạo từ a, an, some, any",
+  "focus": "grammar",
+  "lessonSlug": "ib-there-is-are",
+  "position": 7,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-g07-01",
+      "type": "mcq",
+      "prompt": "___ a library near here.",
+      "answer": "There is",
+      "explanationVi": "Số ít.",
+      "skillTags": [
+        "grammar.there_is"
+      ],
+      "difficulty": 2,
+      "options": [
+        "There is",
+        "There are",
+        "It is",
+        "Is there"
+      ]
+    },
+    {
+      "key": "ib-g07-02",
+      "type": "mcq",
+      "prompt": "___ three bedrooms in my flat.",
+      "answer": "There are",
+      "explanationVi": "Số nhiều.",
+      "skillTags": [
+        "grammar.there_is"
+      ],
+      "difficulty": 2,
+      "options": [
+        "There is",
+        "There are",
+        "It has",
+        "They are"
+      ]
+    },
+    {
+      "key": "ib-g07-03",
+      "type": "mcq",
+      "prompt": "Are there ___ banks in your street?",
+      "answer": "any",
+      "explanationVi": "Câu hỏi dùng any.",
+      "skillTags": [
+        "grammar.some_any"
+      ],
+      "difficulty": 2,
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ]
+    },
+    {
+      "key": "ib-g07-04",
+      "type": "mcq",
+      "prompt": "There isn't ___ milk in the fridge.",
+      "answer": "any",
+      "explanationVi": "Phủ định.",
+      "skillTags": [
+        "grammar.some_any"
+      ],
+      "difficulty": 2,
+      "options": [
+        "some",
+        "any",
+        "a",
+        "many"
+      ]
+    },
+    {
+      "key": "ib-g07-05",
+      "type": "mcq",
+      "prompt": "There is ___ umbrella by the door.",
+      "answer": "an",
+      "explanationVi": "umbrella bắt đầu bằng nguyên âm.",
+      "skillTags": [
+        "grammar.some_any"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ]
+    },
+    {
+      "key": "ib-g07-06",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "answer": "There are two books.",
+      "explanationVi": "Số nhiều → are.",
+      "skillTags": [
+        "grammar.errors"
+      ],
+      "difficulty": 2,
+      "options": [
+        "There have two books.",
+        "There are two books.",
+        "There is two books.",
+        "Are two books."
+      ]
+    },
+    {
+      "key": "ib-g07-07",
+      "type": "gap_fill",
+      "prompt": "___ there any water? Write one word.",
+      "answer": [
+        "Is"
+      ],
+      "explanationVi": "water không đếm được → Is there any water.",
+      "skillTags": [
+        "grammar.there_is"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-g07-08",
+      "type": "gap_fill",
+      "prompt": "There ___ some apples on the table. Write one word.",
+      "answer": [
+        "are"
+      ],
+      "explanationVi": "apples số nhiều.",
+      "skillTags": [
+        "grammar.there_is"
+      ],
+      "difficulty": 2
+    }
+  ]
+}
