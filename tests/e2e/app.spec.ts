@@ -324,7 +324,7 @@ test("IELTS reading is answered directly on the question paper", async ({ page }
 test("IELTS skill pages separate full tests from single-part practice", async ({ page }) => {
   await page.goto("/ielts/beginner/listening");
   await expect(page.getByRole("heading", { name: "Full test" })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Listening Test 1/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Listening Test 1/ }).first()).toBeVisible();
   await expect(page.getByRole("heading", { name: "Luyện từng part" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Part 4", exact: true })).toBeVisible();
 });
@@ -378,7 +378,8 @@ test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
   await page.goto("/tests/foundation/8");
   await expect(page.getByText("Đề đang được biên soạn.").first()).toBeVisible();
   await page.goto("/tests/ielts");
-  await expect(page.getByRole("link", { name: /Listening Test 1/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Listening Test 1/ }).first()).toBeVisible();
+  await expect(page.getByRole("link", { name: /Listening Test 1 \(Intermediate\)/ })).toBeVisible();
   await page.goto("/foundation/6/tests");
   await expect(page.getByRole("link", { name: /Đề kiểm tra giữa học kì 1/ })).toBeVisible();
 });

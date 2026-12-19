@@ -1,0 +1,348 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-environment",
+    "titleEn": "Environment",
+    "titleVi": "Môi trường",
+    "position": 1
+  },
+  "slug": "ii-listening-honeybees-lecture",
+  "title": "A Lecture on Honeybees",
+  "focus": "listening",
+  "position": 4,
+  "instructions": "Section 4: một bài giảng. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng học thuật về loài ong mật.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "Good morning, everyone. Today I'd like to talk about honeybees and why scientists are so concerned about them."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "Honeybees live in colonies, and a single colony may contain as many as fifty thousand bees in summer. Only one of them is the queen, whose job is to lay eggs."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "Worker bees do almost everything else. In their first weeks, they clean the hive and feed the young. Later, they become foragers, and fly up to five kilometres to find flowers."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "When a forager finds good flowers, she returns and performs a dance. The direction of the dance shows the other bees where the flowers are, and the speed shows how far away they are."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "Bees matter to us because they pollinate crops. About one third of the food we eat depends on pollination, including apples, almonds and many kinds of berries."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "In recent years, however, the number of colonies has fallen in many countries. Researchers have identified three main causes: a tiny insect called the varroa mite, the use of certain chemicals on farms, and the loss of wild flowers."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "The varroa mite is considered the most serious threat, because it weakens the bees and spreads disease. Beekeepers now check their hives every two weeks and treat them with special strips."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "What can ordinary people do? First, plant flowers that bloom at different times of the year. Second, avoid using chemicals in the garden. And third, buy honey from local beekeepers."
+      },
+      {
+        "id": "s9",
+        "speaker": "lecturer",
+        "text": "For next week, please read the first chapter of your textbook and prepare three questions for discussion. Thank you."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "colony",
+        "pos": "n",
+        "ipa": "/ˈkɒləni/",
+        "meaningVi": "đàn, tổ",
+        "example": {
+          "ref": "s2",
+          "quote": "a single colony"
+        }
+      },
+      {
+        "term": "forager",
+        "pos": "n",
+        "ipa": "/ˈfɒrɪdʒə/",
+        "meaningVi": "ong thợ đi kiếm mật",
+        "example": {
+          "ref": "s3",
+          "quote": "they become foragers"
+        }
+      },
+      {
+        "term": "pollinate",
+        "pos": "v",
+        "ipa": "/ˈpɒləneɪt/",
+        "meaningVi": "thụ phấn",
+        "example": {
+          "ref": "s5",
+          "quote": "they pollinate crops"
+        }
+      },
+      {
+        "term": "threat",
+        "pos": "n",
+        "ipa": "/θret/",
+        "meaningVi": "mối đe doạ",
+        "example": {
+          "ref": "s7",
+          "quote": "the most serious threat"
+        }
+      },
+      {
+        "term": "bloom",
+        "pos": "v",
+        "ipa": "/bluːm/",
+        "meaningVi": "nở hoa",
+        "example": {
+          "ref": "s8",
+          "quote": "flowers that bloom"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lhoneybees-lecture-01",
+      "type": "sentence_completion",
+      "prompt": "A colony may contain as many as ___ bees in summer.",
+      "answer": [
+        "50000",
+        "50,000",
+        "fifty thousand"
+      ],
+      "explanationVi": "fifty thousand bees.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "as many as fifty thousand bees"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhoneybees-lecture-02",
+      "type": "sentence_completion",
+      "prompt": "The queen's job is to lay ___.",
+      "answer": [
+        "eggs"
+      ],
+      "explanationVi": "lay eggs.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "whose job is to lay eggs"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhoneybees-lecture-03",
+      "type": "sentence_completion",
+      "prompt": "Foragers can fly up to ___ kilometres to find flowers.",
+      "answer": [
+        "5",
+        "five"
+      ],
+      "explanationVi": "up to five kilometres.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "fly up to five kilometres"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhoneybees-lecture-04",
+      "type": "sentence_completion",
+      "prompt": "The ___ of the dance shows how far away the flowers are.",
+      "answer": [
+        "speed"
+      ],
+      "explanationVi": "Direction chỉ hướng; speed chỉ khoảng cách.",
+      "skillTags": [
+        "listening.completion",
+        "listening.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "the speed shows how far away they are"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhoneybees-lecture-05",
+      "type": "sentence_completion",
+      "prompt": "About one ___ of our food depends on pollination.",
+      "answer": [
+        "third",
+        "1/3"
+      ],
+      "explanationVi": "about one third.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "About one third of the food we eat"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhoneybees-lecture-06",
+      "type": "mcq",
+      "prompt": "How many main causes of falling bee numbers have researchers identified?",
+      "answer": "three",
+      "explanationVi": "three main causes.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "identified three main causes"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "two",
+        "three",
+        "four"
+      ]
+    },
+    {
+      "key": "ii-lhoneybees-lecture-07",
+      "type": "mcq",
+      "prompt": "Which cause does the lecturer consider the most serious?",
+      "answer": "the varroa mite",
+      "explanationVi": "Đây là mối đe doạ nghiêm trọng nhất.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "considered the most serious threat"
+      },
+      "options": [
+        "farm chemicals",
+        "loss of wild flowers",
+        "the varroa mite"
+      ]
+    },
+    {
+      "key": "ii-lhoneybees-lecture-08",
+      "type": "mcq",
+      "prompt": "How often do beekeepers check their hives now?",
+      "answer": "every two weeks",
+      "explanationVi": "check their hives every two weeks.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "check their hives every two weeks"
+      },
+      "options": [
+        "every week",
+        "every two weeks",
+        "every month"
+      ]
+    },
+    {
+      "key": "ii-lhoneybees-lecture-09",
+      "type": "mcq",
+      "prompt": "What does the lecturer suggest ordinary people should avoid?",
+      "answer": "using chemicals in the garden",
+      "explanationVi": "Avoid using chemicals.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "avoid using chemicals in the garden"
+      },
+      "options": [
+        "buying honey",
+        "planting flowers",
+        "using chemicals in the garden"
+      ]
+    },
+    {
+      "key": "ii-lhoneybees-lecture-10",
+      "type": "mcq",
+      "prompt": "What is the students' homework?",
+      "answer": "read a chapter and prepare questions",
+      "explanationVi": "Đọc chương 1 và chuẩn bị ba câu hỏi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "read the first chapter of your textbook and prepare three questions"
+      },
+      "options": [
+        "read a chapter and prepare questions",
+        "write an essay",
+        "visit a hive"
+      ]
+    }
+  ]
+}
