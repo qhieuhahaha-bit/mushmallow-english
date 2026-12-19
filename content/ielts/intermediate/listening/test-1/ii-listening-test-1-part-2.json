@@ -1,0 +1,354 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-environment",
+    "titleEn": "Environment",
+    "titleVi": "Môi trường",
+    "position": 1
+  },
+  "slug": "ii-listening-test-1-part-2",
+  "title": "Part 2: The Community Garden Tour",
+  "focus": "listening",
+  "position": 12,
+  "instructions": "Part 2 của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: một hướng dẫn viên giới thiệu vườn cộng đồng cho khách mới. Bạn có tấm bản đồ trong tay.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Helen",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Good morning, everyone, and welcome to the Riverside Community Garden. My name is Helen, and I'm going to spend the next few minutes explaining how the garden works before we walk round it."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The garden was started eight years ago on a piece of land that used to be a car park. A group of local residents wanted somewhere to grow vegetables, and the council agreed to rent them the land for a very small fee."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "Today we have about sixty members. Membership costs twenty-five pounds a year, and that pays for tools, seeds and water. Members can use their own small plot, but they must visit at least twice a month, otherwise the plot is given to someone on the waiting list."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "The garden is open every day from seven in the morning until sunset. However, the shop, where we sell vegetables and honey, is only open on Saturdays from ten o'clock until two."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "Now, a few rules. Please don't pick anything unless you are a member, and if you bring children, please make sure they stay on the paths. Dogs are welcome, but they must be kept on a lead because we have a small pond with ducks."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "If you look at the map in your hands, you will see the main entrance at the bottom. Straight ahead is the tool shed, and just beside it is the compost area. We make our own compost from garden waste and from fruit peel that members bring from home."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "On the left you can see the greenhouse. It is where we start most seeds in early spring, and it was paid for by a grant from a local bank. Beyond the greenhouse is the orchard, which has apple and pear trees. The children's area is on the right, next to the pond."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "We hold a workshop on the first Sunday of every month. Next week's workshop is about growing herbs, and in October we will learn how to make jam. These workshops are free for members, but visitors pay five pounds."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "Finally, if you would like to join, please speak to Peter at the information desk. He will give you a form, and you will need to bring one photograph. Right, if there are no questions, let's start with the greenhouse."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "resident",
+        "pos": "n",
+        "ipa": "/ˈrezɪdənt/",
+        "meaningVi": "cư dân",
+        "example": {
+          "ref": "s2",
+          "quote": "local residents"
+        }
+      },
+      {
+        "term": "plot",
+        "pos": "n",
+        "ipa": "/plɒt/",
+        "meaningVi": "mảnh đất nhỏ",
+        "example": {
+          "ref": "s3",
+          "quote": "use their own small plot"
+        }
+      },
+      {
+        "term": "waiting list",
+        "pos": "n",
+        "ipa": "/ˈweɪtɪŋ lɪst/",
+        "meaningVi": "danh sách chờ",
+        "example": {
+          "ref": "s3",
+          "quote": "given to someone on the waiting list"
+        }
+      },
+      {
+        "term": "compost",
+        "pos": "n",
+        "ipa": "/ˈkɒmpɒst/",
+        "meaningVi": "phân ủ",
+        "example": {
+          "ref": "s6",
+          "quote": "the compost area"
+        }
+      },
+      {
+        "term": "grant",
+        "pos": "n",
+        "ipa": "/ɡrɑːnt/",
+        "meaningVi": "khoản tài trợ",
+        "example": {
+          "ref": "s7",
+          "quote": "a grant from a local bank"
+        }
+      },
+      {
+        "term": "lead",
+        "pos": "n",
+        "ipa": "/liːd/",
+        "meaningVi": "dây dắt (chó)",
+        "example": {
+          "ref": "s5",
+          "quote": "kept on a lead"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t1-ii-lcommunity-garden-01",
+      "type": "sentence_completion",
+      "prompt": "The garden was built on land that used to be a ___.",
+      "answer": [
+        "car park"
+      ],
+      "explanationVi": "Đoạn đầu: used to be a car park.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "used to be a car park"
+      },
+      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-02",
+      "type": "sentence_completion",
+      "prompt": "Annual membership costs £___.",
+      "answer": [
+        "25",
+        "twenty-five",
+        "twenty five"
+      ],
+      "explanationVi": "twenty-five pounds a year.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "twenty-five pounds a year"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-03",
+      "type": "sentence_completion",
+      "prompt": "Members must visit at least ___ times a month.",
+      "answer": [
+        "2",
+        "two",
+        "twice"
+      ],
+      "explanationVi": "at least twice a month.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "at least twice a month"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-04",
+      "type": "sentence_completion",
+      "prompt": "The shop is open on ___ only.",
+      "answer": [
+        "Saturdays",
+        "Saturday"
+      ],
+      "explanationVi": "only open on Saturdays.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "only open on Saturdays"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-05",
+      "type": "sentence_completion",
+      "prompt": "Dogs must be kept on a ___.",
+      "answer": [
+        "lead",
+        "leash"
+      ],
+      "explanationVi": "must be kept on a lead.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "they must be kept on a lead"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-06",
+      "type": "mcq",
+      "prompt": "Why must dogs be kept on a lead?",
+      "answer": "because of the ducks",
+      "explanationVi": "Vì có ao nhỏ với vịt (small pond with ducks).",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "we have a small pond with ducks"
+      },
+      "group": "Questions 16–18: Choose the correct letter, A, B or C.",
+      "options": [
+        "because of the ducks",
+        "because of the children",
+        "because of the vegetables"
+      ]
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-07",
+      "type": "mcq",
+      "prompt": "The compost is made from garden waste and",
+      "answer": "fruit peel",
+      "explanationVi": "Bẫy: chỉ nhắc fruit peel từ nhà các thành viên.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "fruit peel that members bring from home"
+      },
+      "options": [
+        "fruit peel",
+        "paper",
+        "grass cut by the council"
+      ]
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-08",
+      "type": "mcq",
+      "prompt": "Who paid for the greenhouse?",
+      "answer": "a bank",
+      "explanationVi": "Greenhouse paid for by a grant from a local bank. Bẫy: council chỉ cho thuê đất.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "paid for by a grant from a local bank"
+      },
+      "options": [
+        "the council",
+        "a bank",
+        "the members"
+      ]
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-09",
+      "type": "sentence_completion",
+      "prompt": "Next week's workshop is about growing ___.",
+      "answer": [
+        "herbs"
+      ],
+      "explanationVi": "workshop about growing herbs.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "Next week's workshop is about growing herbs"
+      },
+      "group": "Questions 19–20: Complete the sentences. Write ONE WORD AND/OR A NUMBER.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-lcommunity-garden-10",
+      "type": "sentence_completion",
+      "prompt": "To join, you need to bring one ___.",
+      "answer": [
+        "photograph",
+        "photo"
+      ],
+      "explanationVi": "bring one photograph.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "you will need to bring one photograph"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    }
+  ]
+}

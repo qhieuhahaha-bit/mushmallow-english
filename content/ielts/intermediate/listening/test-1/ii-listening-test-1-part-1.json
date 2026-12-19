@@ -1,0 +1,389 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-education",
+    "titleEn": "Education",
+    "titleVi": "Giáo dục",
+    "position": 1
+  },
+  "slug": "ii-listening-test-1-part-1",
+  "title": "Part 1: Enrolling on a Language Course",
+  "focus": "listening",
+  "position": 11,
+  "instructions": "Part 1 của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: Kate gọi điện đăng ký khoá tiếng Tây Ban Nha buổi tối.",
+    "speakers": [
+      {
+        "id": "clerk",
+        "name": "Clerk",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "kate",
+        "name": "Kate",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "clerk",
+        "text": "Good afternoon, Lakeside Language School. Can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "kate",
+        "text": "Yes, hello. I'd like to enrol on an evening course, please. I want to improve my Spanish."
+      },
+      {
+        "id": "s3",
+        "speaker": "clerk",
+        "text": "Certainly. Let me take some details. Can I have your surname, please?"
+      },
+      {
+        "id": "s4",
+        "speaker": "kate",
+        "text": "It's Dalrymple. That's D-A-L-R-Y-M-P-L-E."
+      },
+      {
+        "id": "s5",
+        "speaker": "clerk",
+        "text": "Thank you. And what level of Spanish are you?"
+      },
+      {
+        "id": "s6",
+        "speaker": "kate",
+        "text": "I did a beginners' course two years ago, so I think I'm intermediate now."
+      },
+      {
+        "id": "s7",
+        "speaker": "clerk",
+        "text": "Then I'd suggest our Tuesday evening class. It runs from half past six until eight o'clock."
+      },
+      {
+        "id": "s8",
+        "speaker": "kate",
+        "text": "That's ideal. When does it begin?"
+      },
+      {
+        "id": "s9",
+        "speaker": "clerk",
+        "text": "The next course starts on the ninth of September and lasts for ten weeks."
+      },
+      {
+        "id": "s10",
+        "speaker": "kate",
+        "text": "How much does it cost?"
+      },
+      {
+        "id": "s11",
+        "speaker": "clerk",
+        "text": "It's two hundred and forty pounds, and that includes the books. If you pay before the end of August, there's a ten per cent discount."
+      },
+      {
+        "id": "s12",
+        "speaker": "kate",
+        "text": "Oh good, I'll pay by credit card then. Do I need to bring anything on the first night?"
+      },
+      {
+        "id": "s13",
+        "speaker": "clerk",
+        "text": "Just some identification. A passport or a driving licence is fine."
+      },
+      {
+        "id": "s14",
+        "speaker": "kate",
+        "text": "Great. And is there anywhere to park near the school?"
+      },
+      {
+        "id": "s15",
+        "speaker": "clerk",
+        "text": "There's a small car park behind the building, but it is often full, so I'd recommend using the bus. The number twelve stops right outside."
+      },
+      {
+        "id": "s16",
+        "speaker": "kate",
+        "text": "Thanks. My phone number is oh seven seven double nine, four six one three."
+      },
+      {
+        "id": "s17",
+        "speaker": "clerk",
+        "text": "Lovely. We'll send you an email to confirm. Thank you for calling."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "enrol",
+        "pos": "v",
+        "ipa": "/ɪnˈrəʊl/",
+        "meaningVi": "đăng ký học",
+        "example": {
+          "ref": "s2",
+          "quote": "enrol on an evening course"
+        }
+      },
+      {
+        "term": "identification",
+        "pos": "n",
+        "ipa": "/aɪˌdentɪfɪˈkeɪʃn/",
+        "meaningVi": "giấy tờ tuỳ thân",
+        "example": {
+          "ref": "s13",
+          "quote": "some identification"
+        }
+      },
+      {
+        "term": "discount",
+        "pos": "n",
+        "ipa": "/ˈdɪskaʊnt/",
+        "meaningVi": "giảm giá",
+        "example": {
+          "ref": "s11",
+          "quote": "a ten per cent discount"
+        }
+      },
+      {
+        "term": "confirm",
+        "pos": "v",
+        "ipa": "/kənˈfɜːm/",
+        "meaningVi": "xác nhận",
+        "example": {
+          "ref": "s17",
+          "quote": "to confirm"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t1-ii-llanguage-course-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Dalrymple"
+      ],
+      "explanationVi": "D-A-L-R-Y-M-P-L-E.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "It's Dalrymple"
+      },
+      "group": "Questions 1–6: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-llanguage-course-02",
+      "type": "sentence_completion",
+      "prompt": "Level of Spanish: ___",
+      "answer": [
+        "intermediate"
+      ],
+      "explanationVi": "Cô nói I think I'm intermediate now. Bẫy: beginners' course là khoá cũ.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I think I'm intermediate now"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-llanguage-course-03",
+      "type": "sentence_completion",
+      "prompt": "Class day: ___",
+      "answer": [
+        "Tuesday",
+        "Tuesdays"
+      ],
+      "explanationVi": "Tuesday evening class.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "our Tuesday evening class"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-llanguage-course-04",
+      "type": "sentence_completion",
+      "prompt": "Class finishes at: ___ p.m.",
+      "answer": [
+        "8",
+        "eight",
+        "8.00",
+        "8:00",
+        "8pm"
+      ],
+      "explanationVi": "until eight o'clock.",
+      "skillTags": [
+        "listening.form",
+        "listening.time"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "until eight o'clock"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-llanguage-course-05",
+      "type": "sentence_completion",
+      "prompt": "Start date: ___ September",
+      "answer": [
+        "9th",
+        "9",
+        "ninth",
+        "the 9th",
+        "the ninth"
+      ],
+      "explanationVi": "starts on the ninth of September.",
+      "skillTags": [
+        "listening.form",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "starts on the ninth of September"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-llanguage-course-06",
+      "type": "sentence_completion",
+      "prompt": "Cost of course: £___",
+      "answer": [
+        "240",
+        "two hundred and forty",
+        "two hundred forty"
+      ],
+      "explanationVi": "two hundred and forty pounds.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "two hundred and forty pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ii-llanguage-course-07",
+      "type": "mcq",
+      "prompt": "What discount can Kate get?",
+      "answer": "10%",
+      "explanationVi": "Trả trước cuối tháng Tám được giảm ten per cent.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "there's a ten per cent discount"
+      },
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "5%",
+        "10%",
+        "20%"
+      ]
+    },
+    {
+      "key": "t1-ii-llanguage-course-08",
+      "type": "mcq",
+      "prompt": "What does Kate need to bring on the first night?",
+      "answer": "identification",
+      "explanationVi": "Chỉ cần giấy tờ tuỳ thân.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "Just some identification"
+      },
+      "options": [
+        "a photo",
+        "identification",
+        "her books"
+      ]
+    },
+    {
+      "key": "t1-ii-llanguage-course-09",
+      "type": "mcq",
+      "prompt": "Why does the clerk suggest taking the bus?",
+      "answer": "The car park is often full.",
+      "explanationVi": "Car park behind the building is often full.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "it is often full"
+      },
+      "options": [
+        "The car park is often full.",
+        "The school has no car park.",
+        "Parking is expensive."
+      ]
+    },
+    {
+      "key": "t1-ii-llanguage-course-10",
+      "type": "mcq",
+      "prompt": "Which bus stops outside the school?",
+      "answer": "12",
+      "explanationVi": "Number twelve.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "The number twelve stops right outside"
+      },
+      "options": [
+        "10",
+        "12",
+        "21"
+      ]
+    }
+  ]
+}
