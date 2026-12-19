@@ -489,3 +489,12 @@ test("IELTS Intermediate opens its first lessons", async ({ page }) => {
   await page.goto("/ielts/intermediate/reading/ii-reading-podcasts");
   await expect(page.getByRole("heading", { name: "The Rise of Podcasts" }).first()).toBeVisible();
 });
+
+test("IELTS Intermediate listening and writing pages open", async ({ page }) => {
+  await page.goto("/ielts/intermediate/listening/ii-listening-community-garden");
+  await expect(page.getByRole("heading", { name: "The Community Garden Tour" }).first()).toBeVisible();
+  await page.goto("/ielts/intermediate/writing/ii-wp-t2-advertising");
+  await expect(page.getByRole("heading", { name: /Advertising/ }).first()).toBeVisible();
+  await page.goto("/ielts/intermediate/speaking/ii-speaking-part-2-structure");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Speaking Part 2");
+});
