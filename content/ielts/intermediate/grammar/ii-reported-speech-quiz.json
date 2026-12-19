@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-reported-speech-quiz",
+  "title": "Kiểm tra: Câu tường thuật",
+  "focus": "grammar",
+  "lessonSlug": "ii-reported-speech",
+  "position": 6,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-g06-01",
+      "type": "mcq",
+      "prompt": "\"I am tired,\" he said. → He said he ___ tired.",
+      "answer": "was",
+      "explanationVi": "Lùi am → was.",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "options": [
+        "is",
+        "was",
+        "has been",
+        "will be"
+      ]
+    },
+    {
+      "key": "ii-g06-02",
+      "type": "mcq",
+      "prompt": "\"We will win,\" they said. → They said they ___ win.",
+      "answer": "would",
+      "explanationVi": "will → would.",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "options": [
+        "will",
+        "would",
+        "can",
+        "did"
+      ]
+    },
+    {
+      "key": "ii-g06-03",
+      "type": "mcq",
+      "prompt": "\"I went to Paris,\" she said. → She said she ___ to Paris.",
+      "answer": "had gone",
+      "explanationVi": "Quá khứ đơn → quá khứ hoàn thành.",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "options": [
+        "went",
+        "had gone",
+        "has gone",
+        "goes"
+      ]
+    },
+    {
+      "key": "ii-g06-04",
+      "type": "mcq",
+      "prompt": "He ___ me that the train was late.",
+      "answer": "told",
+      "explanationVi": "tell + người.",
+      "skillTags": [
+        "grammar.say_tell"
+      ],
+      "difficulty": 2,
+      "options": [
+        "said",
+        "told",
+        "spoke",
+        "asked"
+      ]
+    },
+    {
+      "key": "ii-g06-05",
+      "type": "mcq",
+      "prompt": "\"Where do you live?\" she asked. → She asked me where I ___.",
+      "answer": "lived",
+      "explanationVi": "Trật tự khẳng định, lùi thì.",
+      "skillTags": [
+        "grammar.reported_question"
+      ],
+      "difficulty": 2,
+      "options": [
+        "live",
+        "lived",
+        "do live",
+        "did live"
+      ]
+    },
+    {
+      "key": "ii-g06-06",
+      "type": "mcq",
+      "prompt": "\"I'll call you tomorrow,\" he said. → He said he would call me ___.",
+      "answer": "the next day",
+      "explanationVi": "tomorrow → the next day.",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "options": [
+        "tomorrow",
+        "the next day",
+        "yesterday",
+        "the day before"
+      ]
+    },
+    {
+      "key": "ii-g06-07",
+      "type": "gap_fill",
+      "prompt": "\"I can swim,\" she said. → She said she ___ swim. Write one word.",
+      "answer": [
+        "could"
+      ],
+      "explanationVi": "can → could.",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ii-g06-08",
+      "type": "gap_fill",
+      "prompt": "\"I'm working,\" he said. → He said he ___ working. Write one word.",
+      "answer": [
+        "was"
+      ],
+      "explanationVi": "am → was.",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

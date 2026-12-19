@@ -498,3 +498,10 @@ test("IELTS Intermediate listening and writing pages open", async ({ page }) => 
   await page.goto("/ielts/intermediate/speaking/ii-speaking-part-2-structure");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Speaking Part 2");
 });
+
+test("IELTS Intermediate second batch opens", async ({ page }) => {
+  await page.goto("/ielts/intermediate/grammar/ii-reported-speech");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Reported Speech");
+  await page.goto("/ielts/intermediate/reading/ii-reading-living-with-floods");
+  await expect(page.getByRole("heading", { name: "Living with Floods" }).first()).toBeVisible();
+});
