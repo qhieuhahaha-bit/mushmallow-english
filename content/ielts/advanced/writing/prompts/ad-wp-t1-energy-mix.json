@@ -1,0 +1,64 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "advanced",
+  "slug": "ad-wp-t1-energy-mix",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Energy mix by country",
+  "position": 20,
+  "text": "The table shows the share of electricity generated from renewable sources in four countries in 2000, 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Renewable share of electricity (%)",
+    "headers": [
+      "Country",
+      "2000",
+      "2010",
+      "2020"
+    ],
+    "rows": [
+      [
+        "Country A",
+        "15",
+        "24",
+        "42"
+      ],
+      [
+        "Country B",
+        "8",
+        "12",
+        "18"
+      ],
+      [
+        "Country C",
+        "61",
+        "58",
+        "65"
+      ],
+      [
+        "Country D",
+        "3",
+        "14",
+        "33"
+      ]
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
