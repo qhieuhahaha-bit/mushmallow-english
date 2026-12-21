@@ -1,0 +1,352 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-history-a",
+    "titleEn": "Historical Analysis",
+    "titleVi": "Phân tích lịch sử",
+    "position": 15
+  },
+  "slug": "ad-reading-writing-history",
+  "title": "Writing History: Evidence and Interpretation",
+  "focus": "reading",
+  "position": 8,
+  "part": 1,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Writing History: Evidence and Interpretation",
+    "introVi": "Bài đọc khoảng 252 từ. Độ khó cao (C1).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "History is often imagined as a settled record of what happened, but historians know that the past does not speak for itself. Surviving documents are incomplete, written by particular people for particular purposes, and open to competing interpretations. Writing history therefore involves selection and judgement as well as research."
+      },
+      {
+        "label": "B",
+        "text": "Primary sources, such as letters, diaries and official records, are valued because they originate from the period under study. Yet they are not neutral. A diplomat's report may flatter its author; a newspaper may reflect the interests of its owner. Historians must ask who produced a document, for whom, and what might have been omitted."
+      },
+      {
+        "label": "C",
+        "text": "Hindsight poses a further difficulty. Knowing how events ended tempts us to see them as inevitable and to judge the people involved as foolish for failing to foresee the outcome. A careful historian tries to recover the uncertainty that contemporaries faced, when several futures still seemed possible."
+      },
+      {
+        "label": "D",
+        "text": "Debates about causation illustrate the problem. The outbreak of a major war, for instance, can be explained by long-term factors such as economic rivalry, by short-term triggers such as an assassination, or by the decisions of individual leaders. Historians differ not only in the evidence they favour but in what they accept as an explanation."
+      },
+      {
+        "label": "E",
+        "text": "Some critics conclude that history is merely opinion, but this goes too far. Interpretations can be tested against the sources, and arguments that ignore inconvenient evidence are rightly rejected. The discipline is better described as a disciplined conversation: conclusions are provisional, yet they are not arbitrary."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "omit",
+        "pos": "v",
+        "ipa": "/əˈmɪt/",
+        "meaningVi": "bỏ sót",
+        "example": {
+          "ref": "B",
+          "quote": "what might have been omitted"
+        }
+      },
+      {
+        "term": "inevitable",
+        "pos": "adj",
+        "ipa": "/ɪnˈevɪtəbl/",
+        "meaningVi": "không thể tránh",
+        "example": {
+          "ref": "C",
+          "quote": "as inevitable"
+        }
+      },
+      {
+        "term": "provisional",
+        "pos": "adj",
+        "ipa": "/prəˈvɪʒənl/",
+        "meaningVi": "tạm thời",
+        "example": {
+          "ref": "E",
+          "quote": "conclusions are provisional"
+        }
+      },
+      {
+        "term": "arbitrary",
+        "pos": "adj",
+        "ipa": "/ˈɑːbɪtrəri/",
+        "meaningVi": "tuỳ tiện",
+        "example": {
+          "ref": "E",
+          "quote": "not arbitrary"
+        }
+      },
+      {
+        "term": "foresee",
+        "pos": "v",
+        "ipa": "/fɔːˈsiː/",
+        "meaningVi": "lường trước",
+        "example": {
+          "ref": "C",
+          "quote": "failing to foresee the outcome"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "not only ... but (in) ...",
+        "explanationVi": "Nhấn mạnh hai khía cạnh.",
+        "example": {
+          "ref": "D",
+          "quote": "Historians differ not only in the evidence they favour but in what they accept as an explanation"
+        },
+        "moreEn": "They differ not only in method but in aims.",
+        "mistakeVi": "Hai thành phần sau not only và but phải song song."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; bàn về phương pháp sử học nói chung."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-r08-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "Why the past needs interpreting",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why the past needs interpreting",
+        "Why original documents still need scrutiny",
+        "The danger of judging with knowledge of the outcome",
+        "Disagreement over causes",
+        "Defending history as a discipline",
+        "The decline of written records",
+        "Why wars are inevitable"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ad-r08-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Why original documents still need scrutiny",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why the past needs interpreting",
+        "Why original documents still need scrutiny",
+        "The danger of judging with knowledge of the outcome",
+        "Disagreement over causes",
+        "Defending history as a discipline",
+        "The decline of written records",
+        "Why wars are inevitable"
+      ]
+    },
+    {
+      "key": "ad-r08-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "The danger of judging with knowledge of the outcome",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why the past needs interpreting",
+        "Why original documents still need scrutiny",
+        "The danger of judging with knowledge of the outcome",
+        "Disagreement over causes",
+        "Defending history as a discipline",
+        "The decline of written records",
+        "Why wars are inevitable"
+      ]
+    },
+    {
+      "key": "ad-r08-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Disagreement over causes",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why the past needs interpreting",
+        "Why original documents still need scrutiny",
+        "The danger of judging with knowledge of the outcome",
+        "Disagreement over causes",
+        "Defending history as a discipline",
+        "The decline of written records",
+        "Why wars are inevitable"
+      ]
+    },
+    {
+      "key": "ad-r08-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Defending history as a discipline",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why the past needs interpreting",
+        "Why original documents still need scrutiny",
+        "The danger of judging with knowledge of the outcome",
+        "Disagreement over causes",
+        "Defending history as a discipline",
+        "The decline of written records",
+        "Why wars are inevitable"
+      ]
+    },
+    {
+      "key": "ad-r08-06",
+      "type": "tfng",
+      "prompt": "Historians regard the past as speaking for itself.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: ngược lại.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "the past does not speak for itself"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ad-r08-07",
+      "type": "tfng",
+      "prompt": "Primary sources originate from the period under study.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "originate from the period under study"
+      }
+    },
+    {
+      "key": "ad-r08-08",
+      "type": "tfng",
+      "prompt": "A careful historian tries to recover the uncertainty that contemporaries faced.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "recover the uncertainty that contemporaries faced"
+      }
+    },
+    {
+      "key": "ad-r08-09",
+      "type": "tfng",
+      "prompt": "Most historians agree that one assassination caused the war.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nêu mức độ đồng thuận.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "ad-r08-10",
+      "type": "sentence_completion",
+      "prompt": "Surviving documents are ___.",
+      "answer": [
+        "incomplete"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "Surviving documents are incomplete"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ad-r08-11",
+      "type": "sentence_completion",
+      "prompt": "A diplomat's report may ___ its author.",
+      "answer": [
+        "flatter"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "may flatter its author"
+      }
+    },
+    {
+      "key": "ad-r08-12",
+      "type": "sentence_completion",
+      "prompt": "Hindsight tempts us to see events as ___.",
+      "answer": [
+        "inevitable"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "see them as inevitable"
+      }
+    },
+    {
+      "key": "ad-r08-13",
+      "type": "sentence_completion",
+      "prompt": "Conclusions in history are provisional, yet not ___.",
+      "answer": [
+        "arbitrary"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "not arbitrary"
+      }
+    }
+  ]
+}
