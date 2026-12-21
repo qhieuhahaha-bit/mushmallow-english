@@ -1,0 +1,352 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-science-a",
+    "titleEn": "Science, Ethics and Technology",
+    "titleVi": "Khoa học, đạo đức và công nghệ",
+    "position": 3
+  },
+  "slug": "ad-reading-sleep-memory",
+  "title": "Sleep and the Making of Memory",
+  "focus": "reading",
+  "position": 4,
+  "part": 1,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Sleep and the Making of Memory",
+    "introVi": "Bài đọc khoảng 396 từ. Độ khó cao (C1).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For most of the twentieth century, sleep was regarded as a period of passive rest, a nightly shutdown during which the brain simply idled. That view has been overturned. Recordings of brain activity show that the sleeping brain is far from idle: certain regions are, if anything, more coordinated at night than during the day. Researchers now argue that sleep is not merely a pause in mental life but an active process on which memory depends."
+      },
+      {
+        "label": "B",
+        "text": "The most widely cited account holds that sleep helps to consolidate memories, that is, to stabilise fragile new traces so that they last. During the day the hippocampus records experience quickly but holds it only temporarily. During deep sleep, it is proposed, these traces are replayed and gradually transferred to the cortex, where they become integrated with existing knowledge. Experiments support the idea: volunteers who sleep after learning a list of words generally recall more of them than those kept awake for the same interval."
+      },
+      {
+        "label": "C",
+        "text": "Yet the picture is more complicated than headlines suggest. Not every kind of memory appears to benefit equally. Learning a physical skill, such as a sequence of finger movements, often improves overnight without further practice, whereas the benefit for abstract facts is smaller and less consistent. Some researchers also question whether the effect reflects sleep itself or simply the absence of new input that might interfere with what has been learnt. Distinguishing between these explanations is difficult, because it is hard to design a control condition for sleep."
+      },
+      {
+        "label": "D",
+        "text": "A more recent line of work concerns forgetting. One influential proposal suggests that during sleep the brain weakens many of the connections formed during the day, preserving only the strongest. On this view, the purpose of sleep is partly to make room, preventing the brain from becoming saturated with trivial detail. Evidence is so far indirect, drawn largely from animal studies, and it remains unclear how far the findings apply to humans."
+      },
+      {
+        "label": "E",
+        "text": "Whatever the mechanism, the practical implications have attracted attention. Some schools have delayed start times for teenagers, whose body clocks shift later during adolescence, and report modest gains in attendance. Critics caution that such results may owe as much to other changes as to sleep. For now, the safest conclusion is a cautious one: adequate sleep seems to support learning, but the claim that a single night can transform performance goes well beyond the evidence."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "consolidate",
+        "pos": "v",
+        "ipa": "/kənˈsɒlɪdeɪt/",
+        "meaningVi": "củng cố",
+        "example": {
+          "ref": "B",
+          "quote": "to consolidate memories"
+        }
+      },
+      {
+        "term": "saturated",
+        "pos": "adj",
+        "ipa": "/ˈsætʃəreɪtɪd/",
+        "meaningVi": "bão hoà",
+        "example": {
+          "ref": "D",
+          "quote": "saturated with trivial detail"
+        }
+      },
+      {
+        "term": "trivial",
+        "pos": "adj",
+        "ipa": "/ˈtrɪviəl/",
+        "meaningVi": "vụn vặt",
+        "example": {
+          "ref": "D",
+          "quote": "trivial detail"
+        }
+      },
+      {
+        "term": "adolescence",
+        "pos": "n",
+        "ipa": "/ˌædəˈlesns/",
+        "meaningVi": "tuổi vị thành niên",
+        "example": {
+          "ref": "E",
+          "quote": "during adolescence"
+        }
+      },
+      {
+        "term": "interfere",
+        "pos": "v",
+        "ipa": "/ˌɪntəˈfɪə(r)/",
+        "meaningVi": "gây nhiễu",
+        "example": {
+          "ref": "C",
+          "quote": "might interfere with what has been learnt"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "whereas (đối lập)",
+        "explanationVi": "Nối hai vế tương phản trong một câu.",
+        "example": {
+          "ref": "C",
+          "quote": "often improves overnight without further practice, whereas the benefit for abstract facts is smaller"
+        },
+        "moreEn": "Skills improved, whereas facts did not.",
+        "mistakeVi": "Whereas không đi cùng 'but' trong cùng câu."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn, tóm lược chung các tranh luận khoa học về giấc ngủ; người duyệt nên đối chiếu tài liệu chuyên ngành nếu trích dẫn."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-r04-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "A change in how scientists view sleep",
+      "explanationVi": "Đoạn A: quan niệm về giấc ngủ đã đổi.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A change in how scientists view sleep",
+        "How memories may be stored for the long term",
+        "Why some findings are harder to interpret",
+        "The possible value of forgetting",
+        "A cautious view of educational claims",
+        "Sleep as a cause of illness",
+        "Why teenagers dislike early lessons"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ad-r04-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "How memories may be stored for the long term",
+      "explanationVi": "Đoạn B: củng cố trí nhớ khi ngủ sâu.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A change in how scientists view sleep",
+        "How memories may be stored for the long term",
+        "Why some findings are harder to interpret",
+        "The possible value of forgetting",
+        "A cautious view of educational claims",
+        "Sleep as a cause of illness",
+        "Why teenagers dislike early lessons"
+      ]
+    },
+    {
+      "key": "ad-r04-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Why some findings are harder to interpret",
+      "explanationVi": "Đoạn C: bức tranh phức tạp hơn.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A change in how scientists view sleep",
+        "How memories may be stored for the long term",
+        "Why some findings are harder to interpret",
+        "The possible value of forgetting",
+        "A cautious view of educational claims",
+        "Sleep as a cause of illness",
+        "Why teenagers dislike early lessons"
+      ]
+    },
+    {
+      "key": "ad-r04-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "The possible value of forgetting",
+      "explanationVi": "Đoạn D: quên có thể có lợi.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A change in how scientists view sleep",
+        "How memories may be stored for the long term",
+        "Why some findings are harder to interpret",
+        "The possible value of forgetting",
+        "A cautious view of educational claims",
+        "Sleep as a cause of illness",
+        "Why teenagers dislike early lessons"
+      ]
+    },
+    {
+      "key": "ad-r04-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "A cautious view of educational claims",
+      "explanationVi": "Đoạn E: thận trọng với tác động giáo dục.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A change in how scientists view sleep",
+        "How memories may be stored for the long term",
+        "Why some findings are harder to interpret",
+        "The possible value of forgetting",
+        "A cautious view of educational claims",
+        "Sleep as a cause of illness",
+        "Why teenagers dislike early lessons"
+      ]
+    },
+    {
+      "key": "ad-r04-06",
+      "type": "tfng",
+      "prompt": "The sleeping brain is less coordinated than the waking brain in every region.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: một số vùng phối hợp tốt hơn ban đêm.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "more coordinated at night than during the day"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ad-r04-07",
+      "type": "tfng",
+      "prompt": "Volunteers who slept after learning words generally remembered more of them.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "generally recall more of them than those kept awake"
+      }
+    },
+    {
+      "key": "ad-r04-08",
+      "type": "tfng",
+      "prompt": "Physical skills always improve more than abstract facts after sleep.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài nói 'thường', không khẳng định 'luôn luôn' và không so sánh tuyệt đối.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "ad-r04-09",
+      "type": "tfng",
+      "prompt": "Evidence for the forgetting proposal comes mainly from human studies.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn D: chủ yếu từ nghiên cứu trên động vật.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "drawn largely from animal studies"
+      }
+    },
+    {
+      "key": "ad-r04-10",
+      "type": "sentence_completion",
+      "prompt": "The hippocampus holds new experience only ___.",
+      "answer": [
+        "temporarily"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "holds it only temporarily"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ad-r04-11",
+      "type": "sentence_completion",
+      "prompt": "New traces become integrated with existing ___.",
+      "answer": [
+        "knowledge"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "integrated with existing knowledge"
+      }
+    },
+    {
+      "key": "ad-r04-12",
+      "type": "sentence_completion",
+      "prompt": "Designing a control condition for sleep is ___.",
+      "answer": [
+        "difficult"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "it is hard to design a control condition"
+      }
+    },
+    {
+      "key": "ad-r04-13",
+      "type": "sentence_completion",
+      "prompt": "Teenagers' body clocks shift ___ during adolescence.",
+      "answer": [
+        "later"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "shift later during adolescence"
+      }
+    }
+  ]
+}
