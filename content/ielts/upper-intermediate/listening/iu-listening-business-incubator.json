@@ -1,0 +1,322 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-startup-u",
+    "titleEn": "Business and Entrepreneurship",
+    "titleVi": "Kinh doanh và khởi nghiệp",
+    "position": 54
+  },
+  "slug": "iu-listening-business-incubator",
+  "title": "A Tour of a Business Incubator",
+  "focus": "listening",
+  "position": 7,
+  "instructions": "Section 2: một bài độc thoại. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: hướng dẫn viên giới thiệu một vườn ươm doanh nghiệp.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Priya",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome to the Eastgate Business Incubator. My name is Priya, and I will explain how the programme works."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The incubator was founded in 2015 and has supported more than one hundred and twenty new companies. About sixty per cent of them are still trading."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "Each company receives a desk in the shared office for up to eighteen months. Rent is low in the first year and rises gradually in the second."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "Every month, there is a workshop on a practical topic such as taxes, hiring, or marketing. Attendance is expected, but you can miss two workshops a year."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "Each company is also paired with a mentor, an experienced business owner who meets you once a fortnight. Mentors are volunteers, so there is no charge."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "To apply, you must submit a business plan of no more than ten pages and a short video presentation of three minutes. The deadline is the last Friday of each month."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Applicants are interviewed by a panel of four people. Successful applicants usually hear within a week."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "Finally, a reminder that the kitchen and meeting rooms are shared, so please book rooms through the website. Now let's walk round the offices."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "incubator",
+        "pos": "n",
+        "ipa": "/ˈɪŋkjubeɪtə(r)/",
+        "meaningVi": "vườn ươm doanh nghiệp",
+        "example": {
+          "ref": "s1",
+          "quote": "Business Incubator"
+        }
+      },
+      {
+        "term": "mentor",
+        "pos": "n",
+        "ipa": "/ˈmentɔː(r)/",
+        "meaningVi": "người cố vấn",
+        "example": {
+          "ref": "s5",
+          "quote": "paired with a mentor"
+        }
+      },
+      {
+        "term": "fortnight",
+        "pos": "n",
+        "ipa": "/ˈfɔːtnaɪt/",
+        "meaningVi": "hai tuần",
+        "example": {
+          "ref": "s5",
+          "quote": "once a fortnight"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-lbusiness-incubator-01",
+      "type": "sentence_completion",
+      "prompt": "The incubator was founded in ___.",
+      "answer": [
+        "2015"
+      ],
+      "explanationVi": "Năm 2015.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "founded in 2015"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-lbusiness-incubator-02",
+      "type": "sentence_completion",
+      "prompt": "It has supported more than ___ companies.",
+      "answer": [
+        "120",
+        "one hundred and twenty"
+      ],
+      "explanationVi": "Hơn 120.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "more than one hundred and twenty new companies"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lbusiness-incubator-03",
+      "type": "sentence_completion",
+      "prompt": "About ___ per cent are still trading.",
+      "answer": [
+        "60",
+        "sixty"
+      ],
+      "explanationVi": "Khoảng 60%.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "About sixty per cent"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lbusiness-incubator-04",
+      "type": "sentence_completion",
+      "prompt": "A company can stay for up to ___ months.",
+      "answer": [
+        "18",
+        "eighteen"
+      ],
+      "explanationVi": "Mười tám tháng.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "up to eighteen months"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lbusiness-incubator-05",
+      "type": "sentence_completion",
+      "prompt": "The business plan must be no more than ___ pages.",
+      "answer": [
+        "10",
+        "ten"
+      ],
+      "explanationVi": "Mười trang.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "no more than ten pages"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lbusiness-incubator-06",
+      "type": "mcq",
+      "prompt": "How often do mentors meet each company?",
+      "answer": "once a fortnight",
+      "explanationVi": "Hai tuần một lần.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "once a fortnight"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "weekly",
+        "once a fortnight",
+        "monthly"
+      ]
+    },
+    {
+      "key": "iu-lbusiness-incubator-07",
+      "type": "mcq",
+      "prompt": "Why is there no charge for mentors?",
+      "answer": "They are volunteers.",
+      "explanationVi": "Họ là tình nguyện viên.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Mentors are volunteers"
+      },
+      "options": [
+        "They are volunteers.",
+        "The government pays.",
+        "Companies pay later."
+      ]
+    },
+    {
+      "key": "iu-lbusiness-incubator-08",
+      "type": "mcq",
+      "prompt": "How long is the video presentation?",
+      "answer": "three minutes",
+      "explanationVi": "Ba phút.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "three minutes"
+      },
+      "options": [
+        "three minutes",
+        "five minutes",
+        "ten minutes"
+      ]
+    },
+    {
+      "key": "iu-lbusiness-incubator-09",
+      "type": "mcq",
+      "prompt": "Who interviews applicants?",
+      "answer": "a panel of four people",
+      "explanationVi": "Hội đồng bốn người.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "a panel of four people"
+      },
+      "options": [
+        "one manager",
+        "a panel of four people",
+        "a mentor"
+      ]
+    },
+    {
+      "key": "iu-lbusiness-incubator-10",
+      "type": "mcq",
+      "prompt": "How should rooms be booked?",
+      "answer": "through the website",
+      "explanationVi": "Qua website.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "through the website"
+      },
+      "options": [
+        "by phone",
+        "through the website",
+        "at reception"
+      ]
+    }
+  ]
+}
