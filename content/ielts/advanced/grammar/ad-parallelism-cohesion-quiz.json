@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-parallelism-cohesion-quiz",
+  "title": "Kiểm tra: Cấu trúc song song và liên kết câu",
+  "focus": "grammar",
+  "lessonSlug": "ad-parallelism-cohesion",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-g11-01",
+      "type": "mcq",
+      "prompt": "Which sentence is parallel?",
+      "answer": "She enjoys swimming, running and cycling.",
+      "explanationVi": "Cùng V-ing.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "options": [
+        "She enjoys swimming, to run and cycling.",
+        "She enjoys swimming, running and cycling.",
+        "She enjoys to swim, running and cycle.",
+        "She enjoys swimming, run and cycling."
+      ]
+    },
+    {
+      "key": "ad-g11-02",
+      "type": "mcq",
+      "prompt": "The plan is cheap, ___ and fair.",
+      "answer": "effective",
+      "explanationVi": "Cùng tính từ.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "options": [
+        "effective",
+        "effectively",
+        "effect",
+        "to be effective"
+      ]
+    },
+    {
+      "key": "ad-g11-03",
+      "type": "mcq",
+      "prompt": "Not only ___ the report, but he also presented it.",
+      "answer": "did he write",
+      "explanationVi": "Đảo ngữ.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "options": [
+        "he wrote",
+        "did he write",
+        "wrote he",
+        "he did write"
+      ]
+    },
+    {
+      "key": "ad-g11-04",
+      "type": "mcq",
+      "prompt": "Which word is the best connector of contrast?",
+      "answer": "nevertheless",
+      "explanationVi": "Nevertheless = tuy nhiên.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "options": [
+        "moreover",
+        "nevertheless",
+        "consequently",
+        "therefore"
+      ]
+    },
+    {
+      "key": "ad-g11-05",
+      "type": "mcq",
+      "prompt": "'Such a plan' in the second sentence refers to",
+      "answer": "a previous proposal",
+      "explanationVi": "Danh từ khái quát nối ý.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "options": [
+        "a previous proposal",
+        "the writer",
+        "the reader",
+        "nothing"
+      ]
+    },
+    {
+      "key": "ad-g11-06",
+      "type": "mcq",
+      "prompt": "Which is parallel?",
+      "answer": "reducing waste, improving recycling and saving energy",
+      "explanationVi": "Cùng V-ing.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "options": [
+        "to reduce waste, improving recycling and to save energy",
+        "reducing waste, improving recycling and saving energy",
+        "reduce waste, to improve recycling and saving energy",
+        "reducing waste, to improve recycling, save energy"
+      ]
+    },
+    {
+      "key": "ad-g11-07",
+      "type": "gap_fill",
+      "prompt": "She is intelligent, hardworking and ___ (creativity). Write the correct form.",
+      "answer": [
+        "creative"
+      ],
+      "explanationVi": "Tính từ.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ad-g11-08",
+      "type": "gap_fill",
+      "prompt": "The study was large, careful and ___ (rigour). Write the correct form.",
+      "answer": [
+        "rigorous"
+      ],
+      "explanationVi": "Tính từ.",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 10,
+  "estMinutes": 20,
+  "tags": [
+    "future",
+    "aspect"
+  ],
+  "slug": "iu-future-forms-advanced",
+  "titleEn": "Future Continuous, Future Perfect and Future in the Past",
+  "titleVi": "Tương lai tiếp diễn, tương lai hoàn thành và tương lai trong quá khứ",
+  "summary": "Will be + V-ing nói về việc đang diễn ra ở tương lai; will have + V3 nói về việc hoàn thành trước một mốc; was going to / would nói về tương lai trong quá khứ.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Ba dạng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dạng",
+        "Cấu trúc",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Future continuous",
+          "will be + V-ing",
+          "This time next week I'll be flying to Paris."
+        ],
+        [
+          "Future perfect",
+          "will have + V3",
+          "By 2030 the city will have built ten new schools."
+        ],
+        [
+          "Future in the past",
+          "was/were going to; would",
+          "I thought it would rain, so I took an umbrella."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "By the end of the year, the company will have doubled its profits.",
+      "vi": "Đến cuối năm công ty sẽ tăng gấp đôi lợi nhuận.",
+      "highlight": [
+        "will have doubled"
+      ],
+      "analysis": [],
+      "comment": "Hoàn thành trước một mốc tương lai."
+    },
+    {
+      "type": "example",
+      "en": "At nine tomorrow I will be giving a presentation.",
+      "vi": "Chín giờ sáng mai tôi sẽ đang thuyết trình.",
+      "highlight": [
+        "will be giving"
+      ],
+      "analysis": [],
+      "comment": "Hành động đang diễn ra tại thời điểm tương lai."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "By + mốc thời gian",
+      "text": "Dấu hiệu của future perfect là *by + thời điểm* hoặc *by the time*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "By 2030, he will finish the project.",
+      "right": "By 2030, he will have finished the project.",
+      "explanation": "By + mốc thường đi với future perfect."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I will be knowing the result.",
+      "right": "I will know the result.",
+      "explanation": "Động từ trạng thái không dùng tiếp diễn."
+    }
+  ]
+}

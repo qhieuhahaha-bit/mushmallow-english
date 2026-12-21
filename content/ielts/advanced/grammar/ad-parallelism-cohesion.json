@@ -1,0 +1,132 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 11,
+  "estMinutes": 20,
+  "tags": [
+    "parallelism",
+    "cohesion",
+    "advanced"
+  ],
+  "slug": "ad-parallelism-cohesion",
+  "titleEn": "Parallel Structure and Cohesion",
+  "titleVi": "Cấu trúc song song và liên kết câu",
+  "summary": "Các thành phần cùng chức năng phải cùng dạng. Kết hợp với đại từ, từ thay thế và từ nối giúp đoạn văn mạch lạc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Cấu trúc song song"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Sai",
+        "Đúng"
+      ],
+      "rows": [
+        [
+          "She likes reading, to swim and cooking.",
+          "She likes reading, swimming and cooking."
+        ],
+        [
+          "The policy is cheap, effective and it is fair.",
+          "The policy is cheap, effective and fair."
+        ],
+        [
+          "Not only did he write the report but also presented it.",
+          "Not only did he write the report but he also presented it."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Công cụ liên kết"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Công cụ",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Đại từ",
+          "The study found a link; it was surprising."
+        ],
+        [
+          "Danh từ khái quát",
+          "The proposal ... Such a plan ..."
+        ],
+        [
+          "Từ nối",
+          "moreover, nevertheless, consequently"
+        ],
+        [
+          "Lặp từ khoá có chủ ý",
+          "inequality ... this inequality"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The programme aims to reduce costs, improve quality and widen access.",
+      "vi": "Chương trình nhằm giảm chi phí, nâng chất lượng và mở rộng tiếp cận.",
+      "highlight": [
+        "reduce costs, improve quality and widen access"
+      ],
+      "analysis": [],
+      "comment": "Ba cụm động từ cùng dạng nguyên mẫu."
+    },
+    {
+      "type": "example",
+      "en": "Such reforms, however popular, rarely survive a change of government.",
+      "vi": "Những cải cách như vậy, dù được ủng hộ, hiếm khi tồn tại qua đổi chính phủ.",
+      "highlight": [
+        "Such reforms"
+      ],
+      "analysis": [],
+      "comment": "Dùng danh từ khái quát để nối ý."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Không lạm dụng từ nối",
+      "text": "Nhiều từ nối không làm bài mạch lạc hơn; hãy ưu tiên liên kết bằng nghĩa và tham chiếu."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "He enjoys hiking, to cycle and swimming.",
+      "right": "He enjoys hiking, cycling and swimming.",
+      "explanation": "Cùng dạng V-ing."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Firstly... Secondly... Thirdly... in every paragraph.",
+      "right": "Dùng đa dạng cách liên kết.",
+      "explanation": "Đơn điệu."
+    }
+  ]
+}
