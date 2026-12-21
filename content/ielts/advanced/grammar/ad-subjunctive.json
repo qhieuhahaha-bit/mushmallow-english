@@ -1,0 +1,130 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 3,
+  "estMinutes": 20,
+  "tags": [
+    "subjunctive",
+    "formal",
+    "advanced"
+  ],
+  "slug": "ad-subjunctive",
+  "titleEn": "The Subjunctive and Formal Structures",
+  "titleVi": "Thức giả định và cấu trúc trang trọng",
+  "summary": "Cấu trúc suggest/insist/recommend that + S + V nguyên mẫu và các cụm trang trọng giúp bài viết học thuật chính xác.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. that + S + V nguyên mẫu"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Động từ/tính từ",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "suggest / recommend / propose",
+          "The report recommends that the government invest more."
+        ],
+        [
+          "insist / demand / require",
+          "The law requires that every driver wear a seat belt."
+        ],
+        [
+          "essential / vital / important",
+          "It is essential that students be given feedback."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Điểm cần nhớ",
+      "text": "Động từ sau 'that' **không chia ngôi** (không thêm -s, không đổi thì): *that he study*, *that she be present*. Anh–Anh cũng chấp nhận *should + V*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. If it were not for / But for / Were it not for"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "If it were not for the subsidies, many farms would close."
+        ],
+        [
+          "But for her support, he would have failed."
+        ],
+        [
+          "Were it not for the delay, we would have won."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "It is vital that every school provide mental health support.",
+      "vi": "Điều thiết yếu là mọi trường học đều cung cấp hỗ trợ sức khoẻ tinh thần.",
+      "highlight": [
+        "that every school provide"
+      ],
+      "analysis": [],
+      "comment": "'provide' (không phải 'provides') sau 'it is vital that'."
+    },
+    {
+      "type": "example",
+      "en": "But for the sponsorship, the festival would have been cancelled.",
+      "vi": "Nếu không có tài trợ thì lễ hội đã bị huỷ.",
+      "highlight": [
+        "But for the sponsorship"
+      ],
+      "analysis": [],
+      "comment": "But for + danh từ = nếu không có."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The doctor suggested that he takes more exercise.",
+      "right": "The doctor suggested that he take more exercise.",
+      "explanation": "Sau suggest that dùng nguyên mẫu (hoặc should take)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She insisted that he is present.",
+      "right": "She insisted that he be present.",
+      "explanation": "Dùng 'be' sau insist that khi yêu cầu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "If it wouldn't be for you, I'd fail.",
+      "right": "If it were not for you, I would fail.",
+      "explanation": "Cấu trúc cố định: If it were not for."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-cleft-sentences-quiz",
+  "title": "Kiểm tra: Câu chẻ (cleft) và nhấn mạnh thông tin",
+  "focus": "grammar",
+  "lessonSlug": "ad-cleft-sentences",
+  "position": 2,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-g02-01",
+      "type": "mcq",
+      "prompt": "___ the manager who made the final decision.",
+      "answer": "It was",
+      "explanationVi": "It-cleft nhấn mạnh người.",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "options": [
+        "It was",
+        "What was",
+        "There was",
+        "That was"
+      ]
+    },
+    {
+      "key": "ad-g02-02",
+      "type": "mcq",
+      "prompt": "What worries parents most ___ the amount of screen time.",
+      "answer": "is",
+      "explanationVi": "Wh-cleft: What … is.",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "options": [
+        "are",
+        "is",
+        "be",
+        "were"
+      ]
+    },
+    {
+      "key": "ad-g02-03",
+      "type": "mcq",
+      "prompt": "It was last year ___ the company moved abroad.",
+      "answer": "that",
+      "explanationVi": "Cleft dùng 'that'.",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "options": [
+        "when",
+        "which",
+        "that",
+        "what"
+      ]
+    },
+    {
+      "key": "ad-g02-04",
+      "type": "mcq",
+      "prompt": "Which sentence emphasises the reason?",
+      "answer": "It was lack of money that stopped him.",
+      "explanationVi": "It-cleft nhấn mạnh nguyên nhân.",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Lack of money stopped him.",
+        "It was lack of money that stopped him.",
+        "He was stopped by lack of money.",
+        "Money lack stopped him."
+      ]
+    },
+    {
+      "key": "ad-g02-05",
+      "type": "mcq",
+      "prompt": "What the city needs ___ better public transport.",
+      "answer": "is",
+      "explanationVi": "What the city needs is + danh từ.",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "options": [
+        "are",
+        "is",
+        "have",
+        "do"
+      ]
+    },
+    {
+      "key": "ad-g02-06",
+      "type": "mcq",
+      "prompt": "It is ___ rather than salary that motivates most staff.",
+      "answer": "recognition",
+      "explanationVi": "Danh từ sau 'It is'.",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "options": [
+        "recognise",
+        "recognition",
+        "recognised",
+        "recognising"
+      ]
+    },
+    {
+      "key": "ad-g02-07",
+      "type": "gap_fill",
+      "prompt": "It is education ___ reduces crime. Write one word.",
+      "answer": [
+        "that"
+      ],
+      "explanationVi": "It is X that …",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ad-g02-08",
+      "type": "gap_fill",
+      "prompt": "___ (what / we / do) is invest in schools. Write three words.",
+      "answer": [
+        "What we do",
+        "What we should do"
+      ],
+      "explanationVi": "Wh-cleft: What we do is …",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 4,
+  "estMinutes": 20,
+  "tags": [
+    "ellipsis",
+    "substitution",
+    "cohesion",
+    "advanced"
+  ],
+  "slug": "ad-ellipsis-substitution",
+  "titleEn": "Ellipsis and Substitution",
+  "titleVi": "Tỉnh lược và thay thế để tránh lặp",
+  "summary": "Dùng ellipsis, do so, one/ones, so/not giúp câu mạch lạc, không lặp từ, thể hiện cohesion tốt.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Tỉnh lược (ellipsis)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu đầy đủ",
+        "Câu tỉnh lược"
+      ],
+      "rows": [
+        [
+          "She wanted to go and he wanted to go too.",
+          "She wanted to go and he did too."
+        ],
+        [
+          "Some people prefer trains and some people prefer cars.",
+          "Some people prefer trains and others cars."
+        ],
+        [
+          "I will help if you want me to help.",
+          "I will help if you want me to."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Thay thế (substitution)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ thay",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "do so",
+          "Applicants must register, and those who fail to do so will be refused."
+        ],
+        [
+          "one / ones",
+          "The old system was slow; the new one is faster."
+        ],
+        [
+          "so / not",
+          "Will prices rise? I think so. / I hope not."
+        ],
+        [
+          "the former / the latter",
+          "Cars and trains differ; the former are flexible, the latter reliable."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Students who wish to apply should do so before March.",
+      "vi": "Sinh viên muốn nộp đơn nên làm vậy trước tháng Ba.",
+      "highlight": [
+        "do so"
+      ],
+      "analysis": [],
+      "comment": "do so = apply (thay cả cụm động từ)."
+    },
+    {
+      "type": "example",
+      "en": "Some governments subsidise public transport; others do not.",
+      "vi": "Một số chính phủ trợ cấp giao thông công cộng; số khác thì không.",
+      "highlight": [
+        "others do not"
+      ],
+      "analysis": [],
+      "comment": "Tỉnh lược 'subsidise public transport' sau trợ động từ."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Cohesion",
+      "text": "Dùng *the former/the latter*, *do so*, *this/that* để liên kết đoạn văn thay vì lặp lại danh từ — tiêu chí **Coherence and Cohesion** rất thích điều này."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "I like the red car and she likes the blue car.",
+      "right": "I like the red car and she likes the blue one.",
+      "explanation": "Dùng 'one' thay danh từ đếm được đã nhắc."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He asked if I would come; I said so not.",
+      "right": "I said I would not. / I said not.",
+      "explanation": "Phủ định dùng 'not' sau động từ say/hope/think."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The latter are cars and trains.",
+      "right": "The former are cars; the latter are trains.",
+      "explanation": "Former/latter chỉ hai đối tượng."
+    }
+  ]
+}

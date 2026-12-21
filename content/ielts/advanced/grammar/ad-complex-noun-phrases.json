@@ -1,0 +1,112 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 5,
+  "estMinutes": 20,
+  "tags": [
+    "noun phrase",
+    "academic style",
+    "advanced"
+  ],
+  "slug": "ad-complex-noun-phrases",
+  "titleEn": "Complex Noun Phrases",
+  "titleVi": "Cụm danh từ phức: nén thông tin trong câu học thuật",
+  "summary": "Kết hợp tính từ, danh từ ghép, phân từ và cụm giới từ trước/sau danh từ để mang nhiều thông tin trong một câu.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Cấu trúc cụm danh từ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Thành phần",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Hạn định + tính từ + danh từ",
+          "a significant increase"
+        ],
+        [
+          "+ danh từ ghép",
+          "a significant increase in road traffic"
+        ],
+        [
+          "+ cụm phân từ",
+          "a significant increase in road traffic caused by cheaper cars"
+        ],
+        [
+          "+ mệnh đề quan hệ",
+          "… that has put pressure on city centres"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The rapid expansion of low-cost airlines has transformed international tourism.",
+      "vi": "Sự mở rộng nhanh của các hãng bay giá rẻ đã làm thay đổi du lịch quốc tế.",
+      "highlight": [
+        "The rapid expansion of low-cost airlines"
+      ],
+      "analysis": [],
+      "comment": "Cụm danh từ làm chủ ngữ: tính từ + danh từ + of + cụm danh từ."
+    },
+    {
+      "type": "example",
+      "en": "Increasing public awareness of plastic waste is driving demand for reusable products.",
+      "vi": "Nhận thức công chúng ngày càng tăng về rác thải nhựa đang thúc đẩy nhu cầu sản phẩm tái sử dụng.",
+      "highlight": [
+        "Increasing public awareness of plastic waste"
+      ],
+      "analysis": [],
+      "comment": "V-ing làm tính từ đứng trước danh từ."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Cách luyện",
+      "text": "Lấy một câu đơn giản rồi **nén** nó thành cụm danh từ: *Cities grow quickly, and this causes problems.* → *The rapid growth of cities causes problems.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The increase of the number of cars in the city.",
+      "right": "The increase in the number of cars in the city.",
+      "explanation": "increase in (số lượng) – dùng 'in' sau increase/decrease."
+    },
+    {
+      "type": "mistake",
+      "wrong": "A research about climate change.",
+      "right": "Research on climate change.",
+      "explanation": "'Research' không đếm được; dùng 'on'."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The informations of the study.",
+      "right": "The information in the study.",
+      "explanation": "'Information' không đếm được."
+    }
+  ]
+}
