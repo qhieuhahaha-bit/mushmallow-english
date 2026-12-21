@@ -19,7 +19,7 @@ describe("Test Center content", () => {
   });
 
   it("has an IELTS mini mock with Listening Parts 1–2 and Reading Passage 1", () => {
-    const mock = allTests().find((t) => t.testType === "ielts_mock");
+    const mock = allTests().find((t) => t.testType === "ielts_mock" && t.parts.every((p) => p.startsWith("ib-")));
     expect(mock?.partFiles.map((e) => [e.focus, e.listening?.section ?? e.part])).toEqual([
       ["listening", 1],
       ["listening", 2],

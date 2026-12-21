@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-causatives-advanced-passives-quiz",
+  "title": "Kiểm tra: Cấu trúc causative và bị động nâng cao",
+  "focus": "grammar",
+  "lessonSlug": "ad-causatives-advanced-passives",
+  "position": 8,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-g08-01",
+      "type": "mcq",
+      "prompt": "I need to ___ my passport renewed.",
+      "answer": "have",
+      "explanationVi": "Have + O + V3.",
+      "skillTags": [
+        "grammar.causative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "have",
+        "do",
+        "make",
+        "take"
+      ]
+    },
+    {
+      "key": "ad-g08-02",
+      "type": "mcq",
+      "prompt": "The teacher ___ the students stay after class.",
+      "answer": "made",
+      "explanationVi": "Make + O + V.",
+      "skillTags": [
+        "grammar.causative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "made",
+        "let to",
+        "got to",
+        "helped to"
+      ]
+    },
+    {
+      "key": "ad-g08-03",
+      "type": "mcq",
+      "prompt": "The painting is believed ___ stolen in 1998.",
+      "answer": "to have been",
+      "explanationVi": "Perfect infinitive passive.",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "options": [
+        "to be",
+        "to have been",
+        "being",
+        "to been"
+      ]
+    },
+    {
+      "key": "ad-g08-04",
+      "type": "mcq",
+      "prompt": "She dislikes ___ interrupted.",
+      "answer": "being",
+      "explanationVi": "Gerund passive.",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "options": [
+        "be",
+        "being",
+        "to be",
+        "been"
+      ]
+    },
+    {
+      "key": "ad-g08-05",
+      "type": "mcq",
+      "prompt": "Which is correct?",
+      "answer": "I had my hair cut yesterday.",
+      "explanationVi": "Causative.",
+      "skillTags": [
+        "grammar.causative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "I cut my hair yesterday by a barber.",
+        "I had my hair cut yesterday.",
+        "I had cut my hair yesterday by a barber.",
+        "I have my hair to cut."
+      ]
+    },
+    {
+      "key": "ad-g08-06",
+      "type": "mcq",
+      "prompt": "The new rules help students ___ their workload.",
+      "answer": "manage",
+      "explanationVi": "Help + (to) V.",
+      "skillTags": [
+        "grammar.causative"
+      ],
+      "difficulty": 2,
+      "options": [
+        "manage",
+        "to managing",
+        "managed",
+        "managing"
+      ]
+    },
+    {
+      "key": "ad-g08-07",
+      "type": "gap_fill",
+      "prompt": "They got the contract ___ (sign) yesterday. Write one word.",
+      "answer": [
+        "signed"
+      ],
+      "explanationVi": "Get + O + V3.",
+      "skillTags": [
+        "grammar.causative"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ad-g08-08",
+      "type": "gap_fill",
+      "prompt": "It is said that he ___ (leave) early. → He is said ___ (leave) early. Write three words.",
+      "answer": [
+        "to have left"
+      ],
+      "explanationVi": "Perfect infinitive.",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

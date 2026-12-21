@@ -1,0 +1,140 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 8,
+  "estMinutes": 20,
+  "tags": [
+    "causative",
+    "passive",
+    "advanced"
+  ],
+  "slug": "ad-causatives-advanced-passives",
+  "titleEn": "Causatives and Advanced Passives",
+  "titleVi": "Cấu trúc causative và bị động nâng cao",
+  "summary": "Have/get something done, make/let/help + O + V và các dạng bị động (being + V3, to be + V3) dùng để nói về việc ai đó làm hộ hoặc kết quả mà không nhắc người làm.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Causative"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cấu trúc",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "have + O + V3",
+          "I had my essay checked by a teacher."
+        ],
+        [
+          "get + O + V3",
+          "She got her laptop repaired."
+        ],
+        [
+          "make + O + V",
+          "The heat made us leave early."
+        ],
+        [
+          "let + O + V",
+          "They let visitors enter free."
+        ],
+        [
+          "help + O + (to) V",
+          "The app helps users (to) save money."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Bị động nâng cao"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dạng",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "being + V3",
+          "He dislikes being asked to repeat himself."
+        ],
+        [
+          "to have been + V3",
+          "The bridge is said to have been built in 1890."
+        ],
+        [
+          "get + V3 (không chính thức)",
+          "She got promoted last year."
+        ],
+        [
+          "bị động với reporting verb",
+          "It is believed that prices will rise."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The company is thought to have lost millions as a result of the cyberattack.",
+      "vi": "Công ty được cho là đã mất hàng triệu vì vụ tấn công mạng.",
+      "highlight": [
+        "is thought to have lost"
+      ],
+      "analysis": [],
+      "comment": "Bị động với reporting verb + perfect infinitive."
+    },
+    {
+      "type": "example",
+      "en": "Every candidate must have their identity checked before entering the hall.",
+      "vi": "Mọi thí sinh phải được kiểm tra danh tính trước khi vào phòng.",
+      "highlight": [
+        "have their identity checked"
+      ],
+      "analysis": [],
+      "comment": "Causative: have + O + V3 mang nghĩa bị động có sắp xếp."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "I had repaired my car.",
+      "right": "I had my car repaired.",
+      "explanation": "Đây là causative; thứ tự have + O + V3."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She made him to leave.",
+      "right": "She made him leave.",
+      "explanation": "Make + O + V nguyên mẫu (không to)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He is said to build the bridge in 1890.",
+      "right": "He is said to have built the bridge in 1890.",
+      "explanation": "Hành động xảy ra trước dùng perfect infinitive."
+    }
+  ]
+}
