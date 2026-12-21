@@ -1,0 +1,363 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-communication-i",
+    "titleEn": "Communication Skills",
+    "titleVi": "Kỹ năng giao tiếp",
+    "position": 53
+  },
+  "slug": "ii-listening-communication-course",
+  "title": "Enquiring About a Communication Course",
+  "focus": "listening",
+  "position": 7,
+  "instructions": "Section 1: một cuộc hội thoại đời thường. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: cuộc gọi hỏi về khoá học kỹ năng giao tiếp buổi tối.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "caller",
+        "name": "Daniel",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Hello, Brightside Language Centre."
+      },
+      {
+        "id": "s2",
+        "speaker": "caller",
+        "text": "Hello. I'd like to ask about your evening communication skills course."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Of course. May I have your name?"
+      },
+      {
+        "id": "s4",
+        "speaker": "caller",
+        "text": "Daniel Reeves. That's R-E-E-V-E-S."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "Thank you, Daniel. The course runs on Tuesdays and Thursdays from six thirty to eight thirty, for eight weeks."
+      },
+      {
+        "id": "s6",
+        "speaker": "caller",
+        "text": "When does the next course start?"
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "It starts on the third of June."
+      },
+      {
+        "id": "s8",
+        "speaker": "caller",
+        "text": "How much does it cost?"
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "The fee is two hundred and forty pounds, but there is a ten per cent discount if you register before the end of May."
+      },
+      {
+        "id": "s10",
+        "speaker": "caller",
+        "text": "That's good. What will we study?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "The first half is presentations and meetings; the second half is writing emails and reports."
+      },
+      {
+        "id": "s12",
+        "speaker": "caller",
+        "text": "Do I need to bring a laptop?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Yes, please bring one. There is free wifi in all classrooms."
+      },
+      {
+        "id": "s14",
+        "speaker": "caller",
+        "text": "And where is the centre exactly?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "On Park Road, opposite the library, a short walk from the bus station."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "fee",
+        "pos": "n",
+        "ipa": "/fiː/",
+        "meaningVi": "học phí",
+        "example": {
+          "ref": "s9",
+          "quote": "The fee is"
+        }
+      },
+      {
+        "term": "discount",
+        "pos": "n",
+        "ipa": "/ˈdɪskaʊnt/",
+        "meaningVi": "giảm giá",
+        "example": {
+          "ref": "s9",
+          "quote": "a ten per cent discount"
+        }
+      },
+      {
+        "term": "register",
+        "pos": "v",
+        "ipa": "/ˈredʒɪstə(r)/",
+        "meaningVi": "đăng ký",
+        "example": {
+          "ref": "s9",
+          "quote": "if you register before"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lcommunication-course-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Reeves"
+      ],
+      "explanationVi": "R-E-E-V-E-S.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "That's R-E-E-V-E-S"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ii-lcommunication-course-02",
+      "type": "sentence_completion",
+      "prompt": "Days: Tuesdays and ___",
+      "answer": [
+        "Thursdays"
+      ],
+      "explanationVi": "Thứ Năm.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Tuesdays and Thursdays"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lcommunication-course-03",
+      "type": "sentence_completion",
+      "prompt": "Course length: ___ weeks",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "explanationVi": "Tám tuần.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "for eight weeks"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lcommunication-course-04",
+      "type": "sentence_completion",
+      "prompt": "Start date: ___ June",
+      "answer": [
+        "3",
+        "3rd",
+        "third",
+        "the third"
+      ],
+      "explanationVi": "Mùng ba.",
+      "skillTags": [
+        "listening.form",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "the third of June"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lcommunication-course-05",
+      "type": "sentence_completion",
+      "prompt": "Fee: £___",
+      "answer": [
+        "240",
+        "two hundred and forty"
+      ],
+      "explanationVi": "240 bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "two hundred and forty pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lcommunication-course-06",
+      "type": "mcq",
+      "prompt": "When is the discount available?",
+      "answer": "before the end of May",
+      "explanationVi": "Trước cuối tháng Năm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "before the end of May"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "before the end of May",
+        "after the course starts",
+        "on Tuesdays only"
+      ]
+    },
+    {
+      "key": "ii-lcommunication-course-07",
+      "type": "mcq",
+      "prompt": "What is the discount?",
+      "answer": "10%",
+      "explanationVi": "Mười phần trăm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "ten per cent discount"
+      },
+      "options": [
+        "5%",
+        "10%",
+        "20%"
+      ]
+    },
+    {
+      "key": "ii-lcommunication-course-08",
+      "type": "mcq",
+      "prompt": "What is the second half of the course about?",
+      "answer": "writing emails and reports",
+      "explanationVi": "Viết email và báo cáo.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "writing emails and reports"
+      },
+      "options": [
+        "presentations",
+        "writing emails and reports",
+        "meetings"
+      ]
+    },
+    {
+      "key": "ii-lcommunication-course-09",
+      "type": "mcq",
+      "prompt": "What must students bring?",
+      "answer": "a laptop",
+      "explanationVi": "Laptop.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "please bring one"
+      },
+      "options": [
+        "a dictionary",
+        "a laptop",
+        "a notebook only"
+      ]
+    },
+    {
+      "key": "ii-lcommunication-course-10",
+      "type": "mcq",
+      "prompt": "Where is the centre?",
+      "answer": "opposite the library",
+      "explanationVi": "Đối diện thư viện.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "opposite the library"
+      },
+      "options": [
+        "opposite the library",
+        "next to the station",
+        "behind the park"
+      ]
+    }
+  ]
+}

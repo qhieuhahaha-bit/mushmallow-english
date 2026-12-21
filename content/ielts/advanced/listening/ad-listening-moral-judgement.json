@@ -1,0 +1,314 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-philosophy-a",
+    "titleEn": "Philosophy and Ethics",
+    "titleVi": "Triết học và đạo đức",
+    "position": 14
+  },
+  "slug": "ad-listening-moral-judgement",
+  "title": "A Lecture on Moral Judgement",
+  "focus": "listening",
+  "position": 9,
+  "instructions": "Section 4: một bài giảng học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về bài toán xe điện và phán đoán đạo đức.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "This afternoon's topic is the trolley problem and what experimental philosophy has taught us about moral judgement."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "The classic version was introduced in the nineteen sixties, and since then thousands of people in dozens of countries have been asked how they would respond."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "One large online study collected responses from several hundred thousand participants. It found that a clear majority would divert the trolley, but far fewer would push a person from a bridge."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "Interestingly, the proportion willing to divert varied between regions. Respondents in some countries were noticeably more reluctant to sacrifice one person for the greater good."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "Researchers using brain scans suggest that emotional regions are more active when people consider pushing someone, which may explain the stronger resistance."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "Philosophers disagree about what follows. Some say that emotion is a distraction from correct reasoning; others argue that emotion carries information about moral values that reasoning alone may miss."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Practical applications have emerged. Designers of autonomous vehicles must decide how a car should act in an unavoidable collision, and many researchers insist that such decisions cannot be left to engineers alone."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "For your essay, choose one real-world dilemma and analyse it from two ethical perspectives. The essay should be around fifteen hundred words and is due in three weeks."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "dilemma",
+        "pos": "n",
+        "ipa": "/dɪˈlemə/",
+        "meaningVi": "tình thế khó xử",
+        "example": {
+          "ref": "s8",
+          "quote": "one real-world dilemma"
+        }
+      },
+      {
+        "term": "collision",
+        "pos": "n",
+        "ipa": "/kəˈlɪʒn/",
+        "meaningVi": "va chạm",
+        "example": {
+          "ref": "s7",
+          "quote": "an unavoidable collision"
+        }
+      },
+      {
+        "term": "sacrifice",
+        "pos": "v",
+        "ipa": "/ˈsækrɪfaɪs/",
+        "meaningVi": "hy sinh",
+        "example": {
+          "ref": "s4",
+          "quote": "to sacrifice one person"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lmoral-judgement-01",
+      "type": "sentence_completion",
+      "prompt": "The classic version was introduced in the ___ sixties.",
+      "answer": [
+        "nineteen",
+        "1960s",
+        "1960"
+      ],
+      "explanationVi": "Những năm 1960.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "introduced in the nineteen sixties"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmoral-judgement-02",
+      "type": "sentence_completion",
+      "prompt": "One online study collected responses from several hundred thousand ___.",
+      "answer": [
+        "participants"
+      ],
+      "explanationVi": "Người tham gia.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "several hundred thousand participants"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmoral-judgement-03",
+      "type": "sentence_completion",
+      "prompt": "The proportion willing to divert varied between ___.",
+      "answer": [
+        "regions"
+      ],
+      "explanationVi": "Giữa các khu vực.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "varied between regions"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmoral-judgement-04",
+      "type": "sentence_completion",
+      "prompt": "Researchers used brain ___.",
+      "answer": [
+        "scans"
+      ],
+      "explanationVi": "Quét não.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "brain scans"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmoral-judgement-05",
+      "type": "sentence_completion",
+      "prompt": "The essay should be around fifteen ___ words.",
+      "answer": [
+        "hundred"
+      ],
+      "explanationVi": "Một nghìn năm trăm từ.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "fifteen hundred words"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmoral-judgement-06",
+      "type": "mcq",
+      "prompt": "What did the large study find?",
+      "answer": "A clear majority would divert it.",
+      "explanationVi": "Đa số sẽ chuyển hướng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "a clear majority would divert the trolley"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "Most would not divert the trolley.",
+        "A clear majority would divert it.",
+        "Everyone would push."
+      ]
+    },
+    {
+      "key": "ad-lmoral-judgement-07",
+      "type": "mcq",
+      "prompt": "What might explain the resistance to pushing?",
+      "answer": "more active emotional regions",
+      "explanationVi": "Vùng cảm xúc hoạt động mạnh.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "emotional regions are more active"
+      },
+      "options": [
+        "more active emotional regions",
+        "lack of time",
+        "misunderstanding of the problem"
+      ]
+    },
+    {
+      "key": "ad-lmoral-judgement-08",
+      "type": "mcq",
+      "prompt": "What do some philosophers say about emotion?",
+      "answer": "It carries information about values.",
+      "explanationVi": "Mang thông tin về giá trị.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "emotion carries information about moral values"
+      },
+      "options": [
+        "It carries information about values.",
+        "It is always misleading.",
+        "It is irrelevant."
+      ]
+    },
+    {
+      "key": "ad-lmoral-judgement-09",
+      "type": "mcq",
+      "prompt": "Who should decide how autonomous cars act in collisions?",
+      "answer": "engineers together with others",
+      "explanationVi": "Không thể chỉ để kỹ sư quyết định.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "cannot be left to engineers alone"
+      },
+      "options": [
+        "engineers alone",
+        "engineers together with others",
+        "passengers"
+      ]
+    },
+    {
+      "key": "ad-lmoral-judgement-10",
+      "type": "mcq",
+      "prompt": "How long do students have to write the essay?",
+      "answer": "three weeks",
+      "explanationVi": "Ba tuần.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "due in three weeks"
+      },
+      "options": [
+        "one week",
+        "three weeks",
+        "one month"
+      ]
+    }
+  ]
+}
