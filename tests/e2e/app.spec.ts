@@ -539,3 +539,16 @@ test("IELTS vocabulary topic splits words, collocations and phrasal verbs into t
   await page.getByRole("tab", { name: /^Phrasal verb \(/ }).click();
   await expect(page.getByText("set up").first()).toBeVisible();
 });
+
+test("IELTS Advanced pages open", async ({ page }) => {
+  await page.goto("/ielts/advanced/grammar/ad-inversion");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Inversion");
+  await page.goto("/ielts/advanced/reading/ad-reading-algorithms");
+  await expect(page.getByRole("heading", { name: /Algorithms and Fairness/ }).first()).toBeVisible();
+  await page.goto("/ielts/advanced/listening/ad-listening-austerity-lecture");
+  await expect(page.getByRole("heading", { name: /Austerity/ }).first()).toBeVisible();
+  await page.goto("/ielts/advanced/vocabulary/ielts-argument");
+  await expect(page.getByRole("tab", { name: /^Collocation \(/ })).toBeVisible();
+  await page.goto("/ielts/advanced/writing/ad-wp-t2-algorithms");
+  await expect(page.getByRole("heading", { name: /Automated decisions/ }).first()).toBeVisible();
+});

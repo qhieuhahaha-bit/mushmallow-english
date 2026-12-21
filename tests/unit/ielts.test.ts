@@ -29,7 +29,7 @@ describe("IELTS content", () => {
     expect(ieltsPractice("beginner", "listening").length).toBeGreaterThan(0);
     expect(ieltsLessons("beginner", "grammar").length).toBeGreaterThan(0);
     expect(ieltsTopics("beginner").map((t) => t.topic.slug)).toContain("ielts-environment");
-    expect(ieltsSkillCount("advanced", "reading")).toBe(0);
+    expect(ieltsSkillCount("advanced", "reading")).toBeGreaterThan(0);
   });
 
   it("never sends answers, explanations or evidence to the browser", () => {

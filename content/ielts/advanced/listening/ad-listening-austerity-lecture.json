@@ -1,0 +1,344 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-economy-a",
+    "titleEn": "Economics and Inequality",
+    "titleVi": "Kinh tế và bất bình đẳng",
+    "position": 4
+  },
+  "slug": "ad-listening-austerity-lecture",
+  "title": "A Lecture on Austerity",
+  "focus": "listening",
+  "position": 1,
+  "instructions": "Section 4: một bài giảng học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về chính sách thắt lưng buộc bụng và những tranh luận trong giới kinh tế.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "This afternoon I want to look at austerity, that is, the deliberate reduction of government spending to bring down a budget deficit, and at why economists remain so divided about it."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "The modern debate began after the financial crisis of 2008. Many governments had borrowed heavily to rescue their banks, and by 2010 several faced debts of more than ninety per cent of national income."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "Supporters of austerity argued that markets would lose confidence in countries that borrowed too much, pushing up interest rates and making the debt even harder to repay. They therefore favoured cutting public spending and raising some taxes."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "Critics replied that cutting spending during a downturn reduces demand, which slows growth and can make the deficit worse rather than better. They pointed to the countries in southern Europe, where unemployment among young people exceeded forty per cent."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "One influential study in 2010 appeared to show that growth fell sharply once debt passed ninety per cent. However, other researchers later found a calculation error in the spreadsheet, and the apparent threshold proved to be much weaker than first claimed."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "Evidence from different countries is therefore mixed. Where austerity was introduced gradually and when interest rates were low, the damage to growth was smaller. Where cuts were sudden and deep, recovery took far longer."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Another issue is who bears the cost. Reductions in public services, such as health and education, tend to affect poorer households more than wealthier ones, while the wealthy are more exposed to changes in the tax system."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "Most economists today accept that the timing and the composition of spending cuts matter as much as their size. Many now recommend protecting investment in infrastructure and training, while reducing less productive spending."
+      },
+      {
+        "id": "s9",
+        "speaker": "lecturer",
+        "text": "For next week, please read the two articles on the course website and prepare a short summary of the argument of each. We will compare them in the seminar. Thank you."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "deficit",
+        "pos": "n",
+        "ipa": "/ˈdefɪsɪt/",
+        "meaningVi": "thâm hụt",
+        "example": {
+          "ref": "s1",
+          "quote": "a budget deficit"
+        }
+      },
+      {
+        "term": "austerity",
+        "pos": "n",
+        "ipa": "/ɔːˈsterəti/",
+        "meaningVi": "thắt lưng buộc bụng",
+        "example": {
+          "ref": "s1",
+          "quote": "at austerity"
+        }
+      },
+      {
+        "term": "downturn",
+        "pos": "n",
+        "ipa": "/ˈdaʊntɜːn/",
+        "meaningVi": "suy giảm",
+        "example": {
+          "ref": "s4",
+          "quote": "during a downturn"
+        }
+      },
+      {
+        "term": "composition",
+        "pos": "n",
+        "ipa": "/ˌkɒmpəˈzɪʃn/",
+        "meaningVi": "cơ cấu",
+        "example": {
+          "ref": "s8",
+          "quote": "the composition of spending cuts"
+        }
+      },
+      {
+        "term": "infrastructure",
+        "pos": "n",
+        "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
+        "meaningVi": "hạ tầng",
+        "example": {
+          "ref": "s8",
+          "quote": "investment in infrastructure"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lausterity-lecture-01",
+      "type": "sentence_completion",
+      "prompt": "Austerity means reducing government ___ to bring down a deficit.",
+      "answer": [
+        "spending"
+      ],
+      "explanationVi": "reduction of government spending.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "reduction of government spending"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lausterity-lecture-02",
+      "type": "sentence_completion",
+      "prompt": "The modern debate began after the financial crisis of ___.",
+      "answer": [
+        "2008"
+      ],
+      "explanationVi": "financial crisis of 2008.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "financial crisis of 2008"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lausterity-lecture-03",
+      "type": "sentence_completion",
+      "prompt": "By 2010 several countries had debts of more than ___ per cent of national income.",
+      "answer": [
+        "90",
+        "ninety"
+      ],
+      "explanationVi": "more than ninety per cent.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "more than ninety per cent of national income"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lausterity-lecture-04",
+      "type": "sentence_completion",
+      "prompt": "Supporters feared that markets would lose ___ in countries that borrowed too much.",
+      "answer": [
+        "confidence"
+      ],
+      "explanationVi": "markets would lose confidence.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "markets would lose confidence"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lausterity-lecture-05",
+      "type": "sentence_completion",
+      "prompt": "In southern Europe, unemployment among young people exceeded ___ per cent.",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanationVi": "exceeded forty per cent.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "exceeded forty per cent"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lausterity-lecture-06",
+      "type": "mcq",
+      "prompt": "What did critics say about cutting spending during a downturn?",
+      "answer": "It reduces demand and can slow growth.",
+      "explanationVi": "Giảm cầu, làm chậm tăng trưởng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "cutting spending during a downturn reduces demand"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "It always reduces the deficit.",
+        "It reduces demand and can slow growth.",
+        "It increases confidence immediately."
+      ]
+    },
+    {
+      "key": "ad-lausterity-lecture-07",
+      "type": "mcq",
+      "prompt": "What was later found about the 2010 study?",
+      "answer": "It contained a calculation error.",
+      "explanationVi": "Lỗi tính toán trong bảng tính.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "a calculation error in the spreadsheet"
+      },
+      "options": [
+        "It had used too few countries.",
+        "It contained a calculation error.",
+        "It had been published twice."
+      ]
+    },
+    {
+      "key": "ad-lausterity-lecture-08",
+      "type": "mcq",
+      "prompt": "When was the damage to growth smaller?",
+      "answer": "when austerity was gradual and interest rates were low",
+      "explanationVi": "Cắt giảm dần, lãi suất thấp.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "introduced gradually and when interest rates were low"
+      },
+      "options": [
+        "when cuts were sudden",
+        "when austerity was gradual and interest rates were low",
+        "when taxes were cut"
+      ]
+    },
+    {
+      "key": "ad-lausterity-lecture-09",
+      "type": "mcq",
+      "prompt": "Who is affected more by cuts in public services?",
+      "answer": "poorer households",
+      "explanationVi": "Hộ nghèo chịu ảnh hưởng nhiều hơn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "affect poorer households more than wealthier ones"
+      },
+      "options": [
+        "wealthier households",
+        "poorer households",
+        "large companies"
+      ]
+    },
+    {
+      "key": "ad-lausterity-lecture-10",
+      "type": "mcq",
+      "prompt": "What do many economists now recommend?",
+      "answer": "protecting investment in infrastructure and training",
+      "explanationVi": "Bảo vệ đầu tư hạ tầng và đào tạo.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "protecting investment in infrastructure and training"
+      },
+      "options": [
+        "stopping all spending",
+        "protecting investment in infrastructure and training",
+        "raising all taxes"
+      ]
+    }
+  ]
+}
