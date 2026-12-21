@@ -1,0 +1,347 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-colours-shapes",
+    "titleEn": "Colours, Shapes and Sizes",
+    "titleVi": "Màu sắc, hình dạng và kích cỡ",
+    "position": 55
+  },
+  "slug": "ib-reading-colours-and-shapes",
+  "title": "Colours and Shapes Around Us",
+  "focus": "reading",
+  "position": 8,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Colours and Shapes Around Us",
+    "introVi": "Bài đọc khoảng 200 từ. Độ khó dành cho người mới bắt đầu.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Colours are all around us, and they can change how we feel. Many people say that blue is calm, red is exciting and yellow is cheerful. Shop owners, teachers and doctors often think carefully about the colours they use."
+      },
+      {
+        "label": "B",
+        "text": "In restaurants, warm colours such as red and orange are popular. Some studies suggest that they make people feel hungry. In hospitals, soft blue and green are more common, because they help patients to feel calm."
+      },
+      {
+        "label": "C",
+        "text": "Shapes also have meanings. A circle often feels friendly and safe because it has no sharp corners. A square feels strong and steady, while a triangle can look exciting because it points in one direction. Designers use these ideas when they draw logos."
+      },
+      {
+        "label": "D",
+        "text": "Size is important too. A huge picture on a wall makes a room feel grand, but a tiny picture can look neat and quiet. Small cups are used for strong coffee, and big bowls are used for soup."
+      },
+      {
+        "label": "E",
+        "text": "Colours and shapes can mean different things in different countries. For example, white is the colour of weddings in many places, but in some countries people wear white to sad events. If you travel, it is a good idea to learn about local customs."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "cheerful",
+        "pos": "adj",
+        "ipa": "/ˈtʃɪəfl/",
+        "meaningVi": "vui vẻ",
+        "example": {
+          "ref": "A",
+          "quote": "yellow is cheerful"
+        }
+      },
+      {
+        "term": "steady",
+        "pos": "adj",
+        "ipa": "/ˈstedi/",
+        "meaningVi": "vững chắc",
+        "example": {
+          "ref": "C",
+          "quote": "strong and steady"
+        }
+      },
+      {
+        "term": "logo",
+        "pos": "n",
+        "ipa": "/ˈləʊɡəʊ/",
+        "meaningVi": "biểu tượng",
+        "example": {
+          "ref": "C",
+          "quote": "when they draw logos"
+        }
+      },
+      {
+        "term": "grand",
+        "pos": "adj",
+        "ipa": "/ɡrænd/",
+        "meaningVi": "hoành tráng",
+        "example": {
+          "ref": "D",
+          "quote": "feel grand"
+        }
+      },
+      {
+        "term": "custom",
+        "pos": "n",
+        "ipa": "/ˈkʌstəm/",
+        "meaningVi": "phong tục",
+        "example": {
+          "ref": "E",
+          "quote": "local customs"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Some / Many people say ...",
+        "explanationVi": "Nêu ý kiến chung.",
+        "example": {
+          "ref": "A",
+          "quote": "Many people say that blue is calm"
+        },
+        "moreEn": "Some people say that cats are clever.",
+        "mistakeVi": "Many/Some + danh từ số nhiều."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; ý nghĩa màu sắc mang tính khái quát và khác nhau giữa các nền văn hoá."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-r08-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "How colours affect feelings",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "How colours affect feelings",
+        "Colours in restaurants and hospitals",
+        "What shapes can mean",
+        "Why size matters",
+        "Different meanings in different places",
+        "How to paint a room"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ib-r08-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Colours in restaurants and hospitals",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "How colours affect feelings",
+        "Colours in restaurants and hospitals",
+        "What shapes can mean",
+        "Why size matters",
+        "Different meanings in different places",
+        "How to paint a room"
+      ]
+    },
+    {
+      "key": "ib-r08-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "What shapes can mean",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "How colours affect feelings",
+        "Colours in restaurants and hospitals",
+        "What shapes can mean",
+        "Why size matters",
+        "Different meanings in different places",
+        "How to paint a room"
+      ]
+    },
+    {
+      "key": "ib-r08-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Why size matters",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "How colours affect feelings",
+        "Colours in restaurants and hospitals",
+        "What shapes can mean",
+        "Why size matters",
+        "Different meanings in different places",
+        "How to paint a room"
+      ]
+    },
+    {
+      "key": "ib-r08-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Different meanings in different places",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "How colours affect feelings",
+        "Colours in restaurants and hospitals",
+        "What shapes can mean",
+        "Why size matters",
+        "Different meanings in different places",
+        "How to paint a room"
+      ]
+    },
+    {
+      "key": "ib-r08-06",
+      "type": "tfng",
+      "prompt": "Many people say that blue is calm.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "blue is calm"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ib-r08-07",
+      "type": "tfng",
+      "prompt": "Hospitals often use bright red walls.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: dùng xanh nhạt và xanh lá.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "soft blue and green are more common"
+      }
+    },
+    {
+      "key": "ib-r08-08",
+      "type": "tfng",
+      "prompt": "A circle feels friendly because it has no sharp corners.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "has no sharp corners"
+      }
+    },
+    {
+      "key": "ib-r08-09",
+      "type": "tfng",
+      "prompt": "Green is the most popular colour in the world.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nêu màu phổ biến nhất.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-r08-10",
+      "type": "sentence_completion",
+      "prompt": "Warm colours may make people feel ___.",
+      "answer": [
+        "hungry"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "make people feel hungry"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ib-r08-11",
+      "type": "sentence_completion",
+      "prompt": "A ___ feels strong and steady.",
+      "answer": [
+        "square"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "A square feels strong and steady"
+      }
+    },
+    {
+      "key": "ib-r08-12",
+      "type": "sentence_completion",
+      "prompt": "A huge picture makes a room feel ___.",
+      "answer": [
+        "grand"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "feel grand"
+      }
+    },
+    {
+      "key": "ib-r08-13",
+      "type": "sentence_completion",
+      "prompt": "Learn about local ___ when you travel.",
+      "answer": [
+        "customs"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "learn about local customs"
+      }
+    }
+  ]
+}
