@@ -1,0 +1,365 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-tourism-u",
+    "titleEn": "Tourism and Travel Industry",
+    "titleVi": "Du lịch và ngành lữ hành",
+    "position": 46
+  },
+  "slug": "iu-listening-tourism-survey",
+  "title": "Planning a Survey on Tourism",
+  "focus": "listening",
+  "position": 5,
+  "instructions": "Section 3: một cuộc thảo luận học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: giảng viên và hai sinh viên lên kế hoạch khảo sát về du lịch.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Dr Moore",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "priya",
+        "name": "Priya",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "jack",
+        "name": "Jack",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "Let's talk about your survey on tourism in the old town. Priya, what is your main question?"
+      },
+      {
+        "id": "s2",
+        "speaker": "priya",
+        "text": "We want to find out whether residents think tourism has done more good than harm."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "Good. Who will you ask?"
+      },
+      {
+        "id": "s4",
+        "speaker": "jack",
+        "text": "We thought of asking shop owners, hotel staff and people who live in the centre. About fifty people altogether."
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "That is a reasonable number for a small project. But make sure you do not only ask people who work in tourism, because they may be biased."
+      },
+      {
+        "id": "s6",
+        "speaker": "priya",
+        "text": "That is a fair point. We could stand near the market and approach residents there."
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "Yes, and vary the day and time. Weekday mornings and Saturday afternoons would give you a wider range of people."
+      },
+      {
+        "id": "s8",
+        "speaker": "jack",
+        "text": "Should we use an online form or a paper questionnaire?"
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "Paper is better for older residents, who may not use computers. Keep it to one page and avoid questions with only yes or no as the answer."
+      },
+      {
+        "id": "s10",
+        "speaker": "priya",
+        "text": "What about the ethics side? Do we need permission?"
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "You must explain the purpose of the survey and tell people that their answers are anonymous. Use the consent form on the department website."
+      },
+      {
+        "id": "s12",
+        "speaker": "jack",
+        "text": "When do we need to hand in the plan?"
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "By the twelfth of November. Then you will have three weeks to collect the data, and the final report is due in January."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "questionnaire",
+        "pos": "n",
+        "ipa": "/ˌkwestʃəˈneə(r)/",
+        "meaningVi": "bảng câu hỏi",
+        "example": {
+          "ref": "s9",
+          "quote": "Paper is better for older residents"
+        }
+      },
+      {
+        "term": "anonymous",
+        "pos": "adj",
+        "ipa": "/əˈnɒnɪməs/",
+        "meaningVi": "ẩn danh",
+        "example": {
+          "ref": "s11",
+          "quote": "their answers are anonymous"
+        }
+      },
+      {
+        "term": "biased",
+        "pos": "adj",
+        "ipa": "/ˈbaɪəst/",
+        "meaningVi": "thiên lệch",
+        "example": {
+          "ref": "s5",
+          "quote": "they may be biased"
+        }
+      },
+      {
+        "term": "consent",
+        "pos": "n",
+        "ipa": "/kənˈsent/",
+        "meaningVi": "sự đồng ý",
+        "example": {
+          "ref": "s11",
+          "quote": "the consent form"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-ltourism-survey-01",
+      "type": "sentence_completion",
+      "prompt": "Priya wants to find out whether residents think tourism has done more ___ than harm.",
+      "answer": [
+        "good"
+      ],
+      "explanationVi": "more good than harm.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "more good than harm"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-ltourism-survey-02",
+      "type": "sentence_completion",
+      "prompt": "The students plan to ask about ___ people.",
+      "answer": [
+        "50",
+        "fifty"
+      ],
+      "explanationVi": "khoảng năm mươi người.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "About fifty people altogether"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltourism-survey-03",
+      "type": "sentence_completion",
+      "prompt": "People who work in tourism may be ___.",
+      "answer": [
+        "biased"
+      ],
+      "explanationVi": "có thể thiên lệch.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "they may be biased"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltourism-survey-04",
+      "type": "sentence_completion",
+      "prompt": "They will stand near the ___ to approach residents.",
+      "answer": [
+        "market"
+      ],
+      "explanationVi": "gần chợ.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "stand near the market"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltourism-survey-05",
+      "type": "sentence_completion",
+      "prompt": "The plan must be handed in by the ___ of November.",
+      "answer": [
+        "12th",
+        "twelfth",
+        "12"
+      ],
+      "explanationVi": "ngày mười hai.",
+      "skillTags": [
+        "listening.completion",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "By the twelfth of November"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltourism-survey-06",
+      "type": "mcq",
+      "prompt": "Why does the tutor suggest different days and times?",
+      "answer": "to reach a wider range of people",
+      "explanationVi": "Để có nhiều đối tượng hơn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "a wider range of people"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "to reduce costs",
+        "to reach a wider range of people",
+        "to avoid bad weather"
+      ]
+    },
+    {
+      "key": "iu-ltourism-survey-07",
+      "type": "mcq",
+      "prompt": "Why does the tutor prefer a paper questionnaire?",
+      "answer": "Older residents may not use computers.",
+      "explanationVi": "Người lớn tuổi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "older residents, who may not use computers"
+      },
+      "options": [
+        "It is cheaper.",
+        "Older residents may not use computers.",
+        "It is shorter."
+      ]
+    },
+    {
+      "key": "iu-ltourism-survey-08",
+      "type": "mcq",
+      "prompt": "What does the tutor say about the questions?",
+      "answer": "They should not only be yes or no.",
+      "explanationVi": "Tránh câu chỉ có/không.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "avoid questions with only yes or no as the answer"
+      },
+      "options": [
+        "They should all be yes or no.",
+        "They should not only be yes or no.",
+        "They should be very long."
+      ]
+    },
+    {
+      "key": "iu-ltourism-survey-09",
+      "type": "mcq",
+      "prompt": "What must the students tell the participants?",
+      "answer": "The answers are anonymous.",
+      "explanationVi": "Câu trả lời ẩn danh.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "their answers are anonymous"
+      },
+      "options": [
+        "The answers are anonymous.",
+        "The survey is paid.",
+        "The results are public names."
+      ]
+    },
+    {
+      "key": "iu-ltourism-survey-10",
+      "type": "mcq",
+      "prompt": "How long will they have to collect the data?",
+      "answer": "three weeks",
+      "explanationVi": "Ba tuần.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "three weeks to collect the data"
+      },
+      "options": [
+        "one week",
+        "three weeks",
+        "three months"
+      ]
+    }
+  ]
+}
