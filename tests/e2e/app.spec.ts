@@ -529,3 +529,13 @@ test("IELTS Upper-Intermediate full tests are listed", async ({ page }) => {
   await expect(page.getByRole("link", { name: /Listening Test 1 \(Upper-Intermediate\)/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Mini Mock Test 1 \(Upper-Intermediate\)/ })).toBeVisible();
 });
+
+test("IELTS vocabulary topic splits words, collocations and phrasal verbs into tabs", async ({ page }) => {
+  await page.goto("/ielts/beginner/vocabulary/ielts-work");
+  await expect(page.getByRole("tab", { name: /^Tất cả/ })).toBeVisible();
+  await expect(page.getByRole("tab", { name: /^Từ vựng \(/ })).toBeVisible();
+  await page.getByRole("tab", { name: /^Collocation \(/ }).click();
+  await expect(page.getByText("make a decision").first()).toBeVisible();
+  await page.getByRole("tab", { name: /^Phrasal verb \(/ }).click();
+  await expect(page.getByText("set up").first()).toBeVisible();
+});
