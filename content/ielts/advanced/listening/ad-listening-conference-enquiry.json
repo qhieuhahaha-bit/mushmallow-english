@@ -1,0 +1,365 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-diplomacy-a",
+    "titleEn": "Diplomacy and International Relations",
+    "titleVi": "Ngoại giao và quan hệ quốc tế",
+    "position": 11
+  },
+  "slug": "ad-listening-conference-enquiry",
+  "title": "Enquiring About a Conference Venue",
+  "focus": "listening",
+  "position": 8,
+  "instructions": "Section 1: một cuộc hội thoại đời thường. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: cuộc gọi hỏi thuê phòng hội nghị.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "client",
+        "name": "Dr Almeida",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Good morning, Harbour Conference Centre. How can I help?"
+      },
+      {
+        "id": "s2",
+        "speaker": "client",
+        "text": "Hello. I'd like to enquire about hiring a room for a two-day conference in September."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Certainly. May I take your name?"
+      },
+      {
+        "id": "s4",
+        "speaker": "client",
+        "text": "Dr Sophia Almeida. That's A-L-M-E-I-D-A."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "And roughly how many delegates are you expecting?"
+      },
+      {
+        "id": "s6",
+        "speaker": "client",
+        "text": "About one hundred and eighty, although we may have a few more."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "In that case our Atlantic Suite would be ideal. It seats two hundred and has built-in projection equipment."
+      },
+      {
+        "id": "s8",
+        "speaker": "client",
+        "text": "That sounds suitable. What would the cost be for two days?"
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "The hire charge is four thousand two hundred pounds, which includes technical support but not catering."
+      },
+      {
+        "id": "s10",
+        "speaker": "client",
+        "text": "Understood. Is there parking for delegates?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "There is an underground car park with three hundred spaces, at six pounds a day. Alternatively, the station is a ten-minute walk."
+      },
+      {
+        "id": "s12",
+        "speaker": "client",
+        "text": "Good. We would also need a quiet room for a registration desk."
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "The Cedar Room next to the entrance could serve that purpose at no extra cost."
+      },
+      {
+        "id": "s14",
+        "speaker": "client",
+        "text": "Excellent. Could you send the details to me by email?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "Of course. Please give me your address."
+      },
+      {
+        "id": "s16",
+        "speaker": "client",
+        "text": "It's s.almeida, all one word, at harbourresearch dot org."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "delegate",
+        "pos": "n",
+        "ipa": "/ˈdelɪɡət/",
+        "meaningVi": "đại biểu",
+        "example": {
+          "ref": "s5",
+          "quote": "delegates are you expecting"
+        }
+      },
+      {
+        "term": "catering",
+        "pos": "n",
+        "ipa": "/ˈkeɪtərɪŋ/",
+        "meaningVi": "dịch vụ ăn uống",
+        "example": {
+          "ref": "s9",
+          "quote": "but not catering"
+        }
+      },
+      {
+        "term": "projection",
+        "pos": "n",
+        "ipa": "/prəˈdʒekʃn/",
+        "meaningVi": "máy chiếu",
+        "example": {
+          "ref": "s7",
+          "quote": "projection equipment"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lconference-enquiry-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Almeida"
+      ],
+      "explanationVi": "A-L-M-E-I-D-A.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "That's A-L-M-E-I-D-A"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ad-lconference-enquiry-02",
+      "type": "sentence_completion",
+      "prompt": "Event: two-day conference in ___",
+      "answer": [
+        "September"
+      ],
+      "explanationVi": "Tháng Chín.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "in September"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lconference-enquiry-03",
+      "type": "sentence_completion",
+      "prompt": "Expected delegates: about ___",
+      "answer": [
+        "180",
+        "one hundred and eighty"
+      ],
+      "explanationVi": "khoảng 180.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "About one hundred and eighty"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lconference-enquiry-04",
+      "type": "sentence_completion",
+      "prompt": "Room: the ___ Suite",
+      "answer": [
+        "Atlantic"
+      ],
+      "explanationVi": "Atlantic Suite.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "our Atlantic Suite"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lconference-enquiry-05",
+      "type": "sentence_completion",
+      "prompt": "Hire charge: £___",
+      "answer": [
+        "4200",
+        "4,200",
+        "four thousand two hundred"
+      ],
+      "explanationVi": "4.200 bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "four thousand two hundred pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lconference-enquiry-06",
+      "type": "mcq",
+      "prompt": "What does the hire charge include?",
+      "answer": "technical support",
+      "explanationVi": "Gồm hỗ trợ kỹ thuật, không gồm ăn uống.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "includes technical support but not catering"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "catering",
+        "technical support",
+        "parking"
+      ]
+    },
+    {
+      "key": "ad-lconference-enquiry-07",
+      "type": "mcq",
+      "prompt": "How much is parking per day?",
+      "answer": "£6",
+      "explanationVi": "Sáu bảng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "six pounds a day"
+      },
+      "options": [
+        "£3",
+        "£6",
+        "£10"
+      ]
+    },
+    {
+      "key": "ad-lconference-enquiry-08",
+      "type": "mcq",
+      "prompt": "How far is the station?",
+      "answer": "a ten-minute walk",
+      "explanationVi": "Mười phút đi bộ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "a ten-minute walk"
+      },
+      "options": [
+        "a five-minute walk",
+        "a ten-minute walk",
+        "a bus ride"
+      ]
+    },
+    {
+      "key": "ad-lconference-enquiry-09",
+      "type": "mcq",
+      "prompt": "Which room can be used for registration?",
+      "answer": "the Cedar Room",
+      "explanationVi": "Phòng Cedar.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "The Cedar Room next to the entrance"
+      },
+      "options": [
+        "the Cedar Room",
+        "the Atlantic Suite",
+        "the car park"
+      ]
+    },
+    {
+      "key": "ad-lconference-enquiry-10",
+      "type": "mcq",
+      "prompt": "How will the details be sent?",
+      "answer": "by email",
+      "explanationVi": "Qua email.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s14",
+        "quote": "send the details to me by email"
+      },
+      "options": [
+        "by post",
+        "by email",
+        "by phone"
+      ]
+    }
+  ]
+}

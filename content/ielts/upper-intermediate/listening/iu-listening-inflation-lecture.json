@@ -1,0 +1,315 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-banking-u",
+    "titleEn": "Banking and Personal Finance",
+    "titleVi": "Ngân hàng và tài chính cá nhân",
+    "position": 51
+  },
+  "slug": "iu-listening-inflation-lecture",
+  "title": "A Lecture on Inflation",
+  "focus": "listening",
+  "position": 6,
+  "instructions": "Section 4: một bài giảng học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về lạm phát và chính sách của ngân hàng trung ương.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "Today I will explain why inflation matters for ordinary households, and why economists disagree about its causes."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "Inflation is a general rise in prices over time. If it runs at two per cent a year, a basket of goods that costs one hundred pounds today will cost about one hundred and two pounds next year."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "One cause is demand. When consumers and firms want to buy more than the economy can supply, sellers raise prices. This is often called demand-pull inflation."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "A second cause is cost. If the price of energy or raw materials rises, firms pass the higher costs on to customers. This is known as cost-push inflation."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "Central banks usually respond by raising interest rates. Higher rates make borrowing more expensive, which reduces spending and slows the rise in prices."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "However, this policy has a price. Higher rates also make mortgages more expensive and can increase unemployment, so central banks must balance competing risks."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Inflation does not affect everyone equally. People on fixed incomes, such as pensioners, are hit hardest, whereas borrowers may benefit because the real value of their debt falls."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "For next week, please read the chapter on monetary policy and prepare two questions for the seminar. Thank you."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "inflation",
+        "pos": "n",
+        "ipa": "/ɪnˈfleɪʃn/",
+        "meaningVi": "lạm phát",
+        "example": {
+          "ref": "s2",
+          "quote": "Inflation is a general rise"
+        }
+      },
+      {
+        "term": "pensioner",
+        "pos": "n",
+        "ipa": "/ˈpenʃənə(r)/",
+        "meaningVi": "người hưu trí",
+        "example": {
+          "ref": "s7",
+          "quote": "such as pensioners"
+        }
+      },
+      {
+        "term": "monetary",
+        "pos": "adj",
+        "ipa": "/ˈmʌnɪtri/",
+        "meaningVi": "thuộc tiền tệ",
+        "example": {
+          "ref": "s8",
+          "quote": "monetary policy"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-linflation-lecture-01",
+      "type": "sentence_completion",
+      "prompt": "Inflation is a general rise in ___ over time.",
+      "answer": [
+        "prices"
+      ],
+      "explanationVi": "giá cả.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a general rise in prices"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-linflation-lecture-02",
+      "type": "sentence_completion",
+      "prompt": "At two per cent inflation, a basket costing £100 will cost about £___ next year.",
+      "answer": [
+        "102",
+        "one hundred and two"
+      ],
+      "explanationVi": "khoảng 102 bảng.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "about one hundred and two pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-linflation-lecture-03",
+      "type": "sentence_completion",
+      "prompt": "Demand-pull inflation happens when consumers want to buy more than the economy can ___.",
+      "answer": [
+        "supply"
+      ],
+      "explanationVi": "cung ứng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "can supply"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-linflation-lecture-04",
+      "type": "sentence_completion",
+      "prompt": "Cost-push inflation happens when the price of energy or raw ___ rises.",
+      "answer": [
+        "materials"
+      ],
+      "explanationVi": "nguyên liệu.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "raw materials rises"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-linflation-lecture-05",
+      "type": "sentence_completion",
+      "prompt": "Higher rates make ___ more expensive.",
+      "answer": [
+        "borrowing"
+      ],
+      "explanationVi": "đi vay.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "make borrowing more expensive"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-linflation-lecture-06",
+      "type": "mcq",
+      "prompt": "How do central banks usually respond to inflation?",
+      "answer": "raise rates",
+      "explanationVi": "Tăng lãi suất.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "raising interest rates"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "lower rates",
+        "raise rates",
+        "print money"
+      ]
+    },
+    {
+      "key": "iu-linflation-lecture-07",
+      "type": "mcq",
+      "prompt": "What is a risk of higher interest rates?",
+      "answer": "more unemployment",
+      "explanationVi": "Có thể tăng thất nghiệp.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "increase unemployment"
+      },
+      "options": [
+        "more unemployment",
+        "lower prices",
+        "more imports"
+      ]
+    },
+    {
+      "key": "iu-linflation-lecture-08",
+      "type": "mcq",
+      "prompt": "Who is hit hardest by inflation?",
+      "answer": "people on fixed incomes",
+      "explanationVi": "Người có thu nhập cố định.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "People on fixed incomes"
+      },
+      "options": [
+        "borrowers",
+        "people on fixed incomes",
+        "firms"
+      ]
+    },
+    {
+      "key": "iu-linflation-lecture-09",
+      "type": "mcq",
+      "prompt": "Why may borrowers benefit?",
+      "answer": "The real value of their debt falls.",
+      "explanationVi": "Giá trị thực của nợ giảm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "the real value of their debt falls"
+      },
+      "options": [
+        "Rates fall.",
+        "The real value of their debt falls.",
+        "Prices stop rising."
+      ]
+    },
+    {
+      "key": "iu-linflation-lecture-10",
+      "type": "mcq",
+      "prompt": "What must students do for next week?",
+      "answer": "read a chapter and prepare two questions",
+      "explanationVi": "Đọc chương và chuẩn bị hai câu hỏi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "prepare two questions for the seminar"
+      },
+      "options": [
+        "write an essay",
+        "read a chapter and prepare two questions",
+        "submit a report"
+      ]
+    }
+  ]
+}

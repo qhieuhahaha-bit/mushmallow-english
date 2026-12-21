@@ -1,0 +1,332 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-feelings",
+    "titleEn": "Feelings and Moods",
+    "titleVi": "Cảm xúc",
+    "position": 42
+  },
+  "slug": "ib-listening-calm-workshop",
+  "title": "A Calm Minds Workshop",
+  "focus": "listening",
+  "position": 9,
+  "instructions": "Section 2: một bài độc thoại. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: người dẫn giới thiệu buổi hướng dẫn thư giãn ở trung tâm cộng đồng.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Laura",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Good afternoon, everyone, and welcome to the Calm Minds workshop at Eastfield Community Centre. My name is Laura."
+      },
+      {
+        "id": "s2",
+        "speaker": "host",
+        "text": "The workshop runs for one hour, from two o'clock until three o'clock, every Thursday for six weeks."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "Today we will learn three simple ways to feel calmer. First, we will practise slow breathing. Second, we will try a short walk in the garden. Third, we will talk in small groups."
+      },
+      {
+        "id": "s4",
+        "speaker": "host",
+        "text": "Please wear comfortable clothes and bring a bottle of water. We have mats for everyone, so you do not need to bring one."
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "The workshop costs eight pounds each week, but it is free for students. Please show your student card at the desk."
+      },
+      {
+        "id": "s6",
+        "speaker": "host",
+        "text": "The garden is behind the main building. If it rains, we will stay in Room Four, which is on the first floor."
+      },
+      {
+        "id": "s7",
+        "speaker": "host",
+        "text": "After the workshop there is a small cafe where you can buy tea and cake. It closes at four o'clock."
+      },
+      {
+        "id": "s8",
+        "speaker": "host",
+        "text": "If you have any questions, please ask me or telephone the centre on the number on your leaflet. Now, let's begin with breathing."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "workshop",
+        "pos": "n",
+        "ipa": "/ˈwɜːkʃɒp/",
+        "meaningVi": "buổi thực hành",
+        "example": {
+          "ref": "s1",
+          "quote": "the Calm Minds workshop"
+        }
+      },
+      {
+        "term": "comfortable",
+        "pos": "adj",
+        "ipa": "/ˈkʌmftəbl/",
+        "meaningVi": "thoải mái",
+        "example": {
+          "ref": "s4",
+          "quote": "comfortable clothes"
+        }
+      },
+      {
+        "term": "breathing",
+        "pos": "n",
+        "ipa": "/ˈbriːðɪŋ/",
+        "meaningVi": "hít thở",
+        "example": {
+          "ref": "s3",
+          "quote": "slow breathing"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "First, ... Second, ... Third, ...",
+        "explanationVi": "Liệt kê các bước theo thứ tự.",
+        "example": {
+          "ref": "s3",
+          "quote": "First, we will practise slow breathing"
+        },
+        "moreEn": "First, open the book. Second, read the text.",
+        "mistakeVi": "Sau First, Second có dấu phẩy."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-lcalm-workshop-01",
+      "type": "sentence_completion",
+      "prompt": "The workshop starts at ___ o'clock.",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "explanationVi": "Hai giờ.",
+      "skillTags": [
+        "listening.completion",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "from two o'clock"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ib-lcalm-workshop-02",
+      "type": "sentence_completion",
+      "prompt": "The workshop lasts ___ hour.",
+      "answer": [
+        "1",
+        "one"
+      ],
+      "explanationVi": "Một giờ.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "one hour"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lcalm-workshop-03",
+      "type": "sentence_completion",
+      "prompt": "The course runs for ___ weeks.",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "explanationVi": "Sáu tuần.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "for six weeks"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lcalm-workshop-04",
+      "type": "sentence_completion",
+      "prompt": "Please bring a bottle of ___.",
+      "answer": [
+        "water"
+      ],
+      "explanationVi": "Một chai nước.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "a bottle of water"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lcalm-workshop-05",
+      "type": "sentence_completion",
+      "prompt": "The workshop costs £___ each week.",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "explanationVi": "Tám bảng.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "eight pounds each week"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lcalm-workshop-06",
+      "type": "mcq",
+      "prompt": "What is the first thing they will learn?",
+      "answer": "slow breathing",
+      "explanationVi": "Hít thở chậm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "First, we will practise slow breathing"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "a walk",
+        "slow breathing",
+        "group talk"
+      ]
+    },
+    {
+      "key": "ib-lcalm-workshop-07",
+      "type": "mcq",
+      "prompt": "Who does not pay?",
+      "answer": "students",
+      "explanationVi": "Sinh viên miễn phí.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "free for students"
+      },
+      "options": [
+        "teachers",
+        "students",
+        "children only"
+      ]
+    },
+    {
+      "key": "ib-lcalm-workshop-08",
+      "type": "mcq",
+      "prompt": "Where is the garden?",
+      "answer": "behind the main building",
+      "explanationVi": "Sau toà nhà chính.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "behind the main building"
+      },
+      "options": [
+        "behind the main building",
+        "next to the cafe",
+        "on the first floor"
+      ]
+    },
+    {
+      "key": "ib-lcalm-workshop-09",
+      "type": "mcq",
+      "prompt": "Where will they go if it rains?",
+      "answer": "Room Four",
+      "explanationVi": "Phòng Bốn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "we will stay in Room Four"
+      },
+      "options": [
+        "the cafe",
+        "Room Four",
+        "the garden"
+      ]
+    },
+    {
+      "key": "ib-lcalm-workshop-10",
+      "type": "mcq",
+      "prompt": "When does the cafe close?",
+      "answer": "four o'clock",
+      "explanationVi": "Bốn giờ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "It closes at four o'clock"
+      },
+      "options": [
+        "three o'clock",
+        "four o'clock",
+        "five o'clock"
+      ]
+    }
+  ]
+}
