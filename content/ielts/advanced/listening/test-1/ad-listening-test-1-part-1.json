@@ -1,0 +1,377 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-science-a",
+    "titleEn": "Science, Ethics and Technology",
+    "titleVi": "Khoa học, đạo đức và công nghệ",
+    "position": 3
+  },
+  "slug": "ad-listening-test-1-part-1",
+  "title": "Part 1: Booking a Laboratory Visit",
+  "focus": "listening",
+  "position": 11,
+  "instructions": "Part 1 của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: thầy giáo đặt lịch tham quan phòng thí nghiệm cho cả lớp.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Receptionist",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "tom",
+        "name": "Tom",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Good morning, Riverside Science Centre, visitor bookings. How can I help?"
+      },
+      {
+        "id": "s2",
+        "speaker": "tom",
+        "text": "Hello. I'd like to book a school visit to the laboratory for my science class."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Certainly. Could I have your name, please?"
+      },
+      {
+        "id": "s4",
+        "speaker": "tom",
+        "text": "Tom Brennan. That's B-R-E-N-N-A-N."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "Thank you, Mr Brennan. How many students will be coming?"
+      },
+      {
+        "id": "s6",
+        "speaker": "tom",
+        "text": "Twenty-eight students, and three adults, including myself."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "And which date did you have in mind?"
+      },
+      {
+        "id": "s8",
+        "speaker": "tom",
+        "text": "We'd prefer Wednesday the fourteenth of March, if that is available."
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "I'm afraid the fourteenth is fully booked. We do have the following Tuesday, the twentieth, at ten thirty."
+      },
+      {
+        "id": "s10",
+        "speaker": "tom",
+        "text": "That would be fine. How long does the visit last?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "About two and a half hours, including a workshop on forensic chemistry and a guided tour of the research wing."
+      },
+      {
+        "id": "s12",
+        "speaker": "tom",
+        "text": "Is there a charge?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "It's six pounds fifty per student. Teachers are admitted free of charge. We also offer a packed lunch for an extra three pounds."
+      },
+      {
+        "id": "s14",
+        "speaker": "tom",
+        "text": "I think we'll bring our own lunch. Is there a place where the students can eat?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "Yes, there's a picnic area beside the car park, or the cafeteria if it rains."
+      },
+      {
+        "id": "s16",
+        "speaker": "tom",
+        "text": "Wonderful. And do we need to send anything in advance?"
+      },
+      {
+        "id": "s17",
+        "speaker": "staff",
+        "text": "Please email the list of student names and any allergies at least one week before the visit. The address is bookings, all one word, at riverside science dot org."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "forensic",
+        "pos": "adj",
+        "ipa": "/fəˈrensɪk/",
+        "meaningVi": "pháp y",
+        "example": {
+          "ref": "s11",
+          "quote": "forensic chemistry"
+        }
+      },
+      {
+        "term": "workshop",
+        "pos": "n",
+        "ipa": "/ˈwɜːkʃɒp/",
+        "meaningVi": "buổi thực hành",
+        "example": {
+          "ref": "s11",
+          "quote": "a workshop"
+        }
+      },
+      {
+        "term": "allergy",
+        "pos": "n",
+        "ipa": "/ˈælədʒi/",
+        "meaningVi": "dị ứng",
+        "example": {
+          "ref": "s17",
+          "quote": "any allergies"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t1-ad-llab-visit-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Brennan"
+      ],
+      "explanationVi": "B-R-E-N-N-A-N.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "That's B-R-E-N-N-A-N"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t1-ad-llab-visit-02",
+      "type": "sentence_completion",
+      "prompt": "Number of students: ___",
+      "answer": [
+        "28",
+        "twenty-eight",
+        "twenty eight"
+      ],
+      "explanationVi": "Hai mươi tám học sinh.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Twenty-eight students"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ad-llab-visit-03",
+      "type": "sentence_completion",
+      "prompt": "Visit date: Tuesday ___ March",
+      "answer": [
+        "20",
+        "20th",
+        "twentieth",
+        "the 20th",
+        "the twentieth"
+      ],
+      "explanationVi": "Bẫy: ngày 14 đã kín, ngày 20 mới đúng.",
+      "skillTags": [
+        "listening.form",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "the following Tuesday, the twentieth"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ad-llab-visit-04",
+      "type": "sentence_completion",
+      "prompt": "Start time: ___",
+      "answer": [
+        "10.30",
+        "ten thirty",
+        "10:30"
+      ],
+      "explanationVi": "Mười giờ ba mươi.",
+      "skillTags": [
+        "listening.form",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "at ten thirty"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ad-llab-visit-05",
+      "type": "sentence_completion",
+      "prompt": "Workshop topic: forensic ___",
+      "answer": [
+        "chemistry"
+      ],
+      "explanationVi": "forensic chemistry.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "forensic chemistry"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ad-llab-visit-06",
+      "type": "sentence_completion",
+      "prompt": "Price per student: £___",
+      "answer": [
+        "6.50",
+        "six pounds fifty",
+        "6.5"
+      ],
+      "explanationVi": "six pounds fifty.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "six pounds fifty per student"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "t1-ad-llab-visit-07",
+      "type": "mcq",
+      "prompt": "What will the class do about lunch?",
+      "answer": "bring their own",
+      "explanationVi": "Tom nói sẽ tự mang đồ ăn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s14",
+        "quote": "we'll bring our own lunch"
+      },
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "order the packed lunch",
+        "bring their own",
+        "eat in the cafeteria"
+      ]
+    },
+    {
+      "key": "t1-ad-llab-visit-08",
+      "type": "mcq",
+      "prompt": "Where is the picnic area?",
+      "answer": "beside the car park",
+      "explanationVi": "Khu dã ngoại cạnh bãi đỗ xe.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "beside the car park"
+      },
+      "options": [
+        "beside the car park",
+        "inside the research wing",
+        "next to the cafeteria"
+      ]
+    },
+    {
+      "key": "t1-ad-llab-visit-09",
+      "type": "mcq",
+      "prompt": "What must Tom send in advance?",
+      "answer": "a list of names and allergies",
+      "explanationVi": "Danh sách tên và dị ứng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s17",
+        "quote": "the list of student names and any allergies"
+      },
+      "options": [
+        "a payment",
+        "a list of names and allergies",
+        "a risk assessment"
+      ]
+    },
+    {
+      "key": "t1-ad-llab-visit-10",
+      "type": "sentence_completion",
+      "prompt": "Send the details at least ___ week before the visit.",
+      "answer": [
+        "1",
+        "one"
+      ],
+      "explanationVi": "at least one week.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s17",
+        "quote": "at least one week before"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    }
+  ]
+}

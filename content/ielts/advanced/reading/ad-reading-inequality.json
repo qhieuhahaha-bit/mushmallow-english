@@ -1,0 +1,370 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-economy-a",
+    "titleEn": "Economics and Inequality",
+    "titleVi": "Kinh tế và bất bình đẳng",
+    "position": 4
+  },
+  "slug": "ad-reading-inequality",
+  "title": "Explaining Inequality",
+  "focus": "reading",
+  "position": 3,
+  "part": 3,
+  "instructions": "Đọc bài và trả lời 14 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Explaining Inequality",
+    "introVi": "Bài đọc khoảng 393 từ. Độ khó cao (C1).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Few topics in economics generate as much heat as inequality. Between the 1980s and the 2010s, in many wealthy countries, the share of national income going to the top one per cent rose markedly, while the earnings of workers in the middle of the distribution grew only slowly. What is contested is not whether this happened, but why it happened, whether it matters, and what, if anything, should be done."
+      },
+      {
+        "label": "B",
+        "text": "One influential explanation emphasises technology. As computers took over routine tasks, the demand for highly skilled workers rose, and their wages with it, while many mid-level jobs in clerical work and manufacturing disappeared. On this account, inequality is largely a side effect of progress, and the best remedy is education: if enough people acquire advanced skills, the premium attached to them will shrink."
+      },
+      {
+        "label": "C",
+        "text": "A rival explanation points to institutions and policy. Over the same period, many governments weakened trade unions, cut top rates of income tax and deregulated finance, all of which, it is argued, tilted bargaining power towards owners and senior managers. Proponents note that countries exposed to the same technologies have experienced very different trends in inequality, which suggests that technology alone cannot be the whole story."
+      },
+      {
+        "label": "D",
+        "text": "Whether inequality is harmful in itself is disputed. Defenders argue that unequal rewards provide incentives for effort and innovation, and that what matters is opportunity rather than outcome. Critics respond that extreme inequality can undermine the very opportunities that defenders value: children from poorer families are less likely to attend good schools, to afford university or to benefit from useful social connections, so that advantage is passed from one generation to the next."
+      },
+      {
+        "label": "E",
+        "text": "There is also evidence, though it is contested, that very unequal societies are more prone to social problems, from poor health to lower trust. Sceptics counter that such correlations may reflect other differences between countries, and that international comparisons are notoriously difficult to interpret. As in many areas of social science, the data allow more than one reading."
+      },
+      {
+        "label": "F",
+        "text": "Policy proposals reflect these disagreements. Some economists advocate higher taxes on wealth and inheritance and a stronger welfare system; others prefer to focus on raising productivity and improving access to education, arguing that redistribution risks discouraging investment. A growing number suggest that these approaches are not mutually exclusive, and that the most promising strategy combines investment in skills with a fairer tax system."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "contested",
+        "pos": "adj",
+        "ipa": "/kənˈtestɪd/",
+        "meaningVi": "gây tranh cãi",
+        "example": {
+          "ref": "A",
+          "quote": "What is contested"
+        }
+      },
+      {
+        "term": "premium",
+        "pos": "n",
+        "ipa": "/ˈpriːmiəm/",
+        "meaningVi": "phần chênh lệch ưu đãi",
+        "example": {
+          "ref": "B",
+          "quote": "the premium attached to them"
+        }
+      },
+      {
+        "term": "tilt",
+        "pos": "v",
+        "ipa": "/tɪlt/",
+        "meaningVi": "nghiêng về",
+        "example": {
+          "ref": "C",
+          "quote": "tilted bargaining power"
+        }
+      },
+      {
+        "term": "incentive",
+        "pos": "n",
+        "ipa": "/ɪnˈsentɪv/",
+        "meaningVi": "động lực",
+        "example": {
+          "ref": "D",
+          "quote": "provide incentives"
+        }
+      },
+      {
+        "term": "redistribution",
+        "pos": "n",
+        "ipa": "/ˌriːdɪstrɪˈbjuːʃn/",
+        "meaningVi": "tái phân phối",
+        "example": {
+          "ref": "F",
+          "quote": "redistribution risks discouraging investment"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "not … but …",
+        "explanationVi": "Phủ định một ý để nêu ý đúng hơn.",
+        "example": {
+          "ref": "A",
+          "quote": "not whether this happened, but why it happened"
+        },
+        "moreEn": "It is not the price but the quality that matters.",
+        "mistakeVi": "Hai vế song song."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Các xu hướng nêu trong bài (phần thu nhập của nhóm 1%, vai trò công đoàn) mang tính khái quát, người duyệt nên đối chiếu nguồn nếu trích số liệu."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-r03-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "The changing pattern of income",
+      "explanationVi": "Đoạn A: mô tả sự thay đổi phân phối thu nhập.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why technology cannot be the full explanation",
+        "Changes in the labour market linked to technology",
+        "Disagreement over whether inequality matters",
+        "Arguments about whether the evidence is reliable",
+        "The changing pattern of income",
+        "Mixed policy approaches"
+      ],
+      "group": "Questions 1–6: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ad-r03-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Changes in the labour market linked to technology",
+      "explanationVi": "Đoạn B: công nghệ và thị trường lao động.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why technology cannot be the full explanation",
+        "Changes in the labour market linked to technology",
+        "Disagreement over whether inequality matters",
+        "Arguments about whether the evidence is reliable",
+        "The changing pattern of income",
+        "Mixed policy approaches"
+      ]
+    },
+    {
+      "key": "ad-r03-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Why technology cannot be the full explanation",
+      "explanationVi": "Đoạn C: giải thích bằng thể chế.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why technology cannot be the full explanation",
+        "Changes in the labour market linked to technology",
+        "Disagreement over whether inequality matters",
+        "Arguments about whether the evidence is reliable",
+        "The changing pattern of income",
+        "Mixed policy approaches"
+      ]
+    },
+    {
+      "key": "ad-r03-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Disagreement over whether inequality matters",
+      "explanationVi": "Đoạn D: tranh luận về tác hại.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why technology cannot be the full explanation",
+        "Changes in the labour market linked to technology",
+        "Disagreement over whether inequality matters",
+        "Arguments about whether the evidence is reliable",
+        "The changing pattern of income",
+        "Mixed policy approaches"
+      ]
+    },
+    {
+      "key": "ad-r03-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Arguments about whether the evidence is reliable",
+      "explanationVi": "Đoạn E: bằng chứng gây tranh cãi.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why technology cannot be the full explanation",
+        "Changes in the labour market linked to technology",
+        "Disagreement over whether inequality matters",
+        "Arguments about whether the evidence is reliable",
+        "The changing pattern of income",
+        "Mixed policy approaches"
+      ]
+    },
+    {
+      "key": "ad-r03-06",
+      "type": "matching_headings",
+      "prompt": "Paragraph F",
+      "answer": "Mixed policy approaches",
+      "explanationVi": "Đoạn F: các hướng chính sách.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Why technology cannot be the full explanation",
+        "Changes in the labour market linked to technology",
+        "Disagreement over whether inequality matters",
+        "Arguments about whether the evidence is reliable",
+        "The changing pattern of income",
+        "Mixed policy approaches"
+      ]
+    },
+    {
+      "key": "ad-r03-07",
+      "type": "tfng",
+      "prompt": "The top one per cent's share of income rose in many wealthy countries.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "the share of national income going to the top one per cent rose markedly"
+      },
+      "group": "Questions 7–10: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ad-r03-08",
+      "type": "tfng",
+      "prompt": "All economists agree that technology is the sole cause of inequality.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn C: có cách giải thích khác.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "technology alone cannot be the whole story"
+      }
+    },
+    {
+      "key": "ad-r03-09",
+      "type": "tfng",
+      "prompt": "Defenders of inequality say opportunity matters more than outcome.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "what matters is opportunity rather than outcome"
+      }
+    },
+    {
+      "key": "ad-r03-10",
+      "type": "tfng",
+      "prompt": "Inequality has risen faster in Europe than in North America.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không so sánh các khu vực.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "ad-r03-11",
+      "type": "sentence_completion",
+      "prompt": "Computers took over ___ tasks, reducing demand for mid-level jobs.",
+      "answer": [
+        "routine"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "took over routine tasks"
+      },
+      "group": "Questions 11–14: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ad-r03-12",
+      "type": "sentence_completion",
+      "prompt": "Governments weakened trade ___ during the period.",
+      "answer": [
+        "unions"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "weakened trade unions"
+      }
+    },
+    {
+      "key": "ad-r03-13",
+      "type": "sentence_completion",
+      "prompt": "Advantage may be passed from one ___ to the next.",
+      "answer": [
+        "generation"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "from one generation to the next"
+      }
+    },
+    {
+      "key": "ad-r03-14",
+      "type": "sentence_completion",
+      "prompt": "International comparisons are notoriously ___ to interpret.",
+      "answer": [
+        "difficult"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "notoriously difficult to interpret"
+      }
+    }
+  ]
+}

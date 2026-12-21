@@ -1,0 +1,357 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-science-a",
+    "titleEn": "Science, Ethics and Technology",
+    "titleVi": "Khoa học, đạo đức và công nghệ",
+    "position": 3
+  },
+  "slug": "ad-reading-test-1-passage-1",
+  "title": "Passage 1: Who Decides? Algorithms and Fairness",
+  "focus": "reading",
+  "position": 11,
+  "part": 1,
+  "instructions": "Passage 1 của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Who Decides? Algorithms and Fairness",
+    "introVi": "Bài đọc khoảng 345 từ. Độ khó cao (C1).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Decisions once made by clerks, loan officers and magistrates are increasingly delegated to algorithms. Banks use statistical models to judge whether an applicant is likely to repay a loan; some employers screen thousands of applications with software before a human reads a single one; and in a number of jurisdictions, risk scores inform decisions about bail. The appeal is obvious: machines are fast, consistent and, so the argument goes, free from the prejudices that colour human judgement."
+      },
+      {
+        "label": "B",
+        "text": "That last assumption, however, deserves scrutiny. An algorithm learns from historical data, and historical data reflect historical behaviour. If past hiring favoured certain groups, a model trained on those records may reproduce the pattern while appearing neutral. Because the calculation is hidden inside software, the bias can be more difficult to detect than the prejudice of an individual, and the sheer scale at which the system operates means that errors are replicated thousands of times before anyone notices."
+      },
+      {
+        "label": "C",
+        "text": "A second concern is opacity. Many modern systems, particularly those based on deep learning, arrive at conclusions through millions of internal parameters that even their designers struggle to interpret. When a person is refused a mortgage, the explanation 'the model predicted a high risk' is scarcely satisfactory. Legal scholars argue that fairness requires reasons that can be understood and, where necessary, challenged, and several regulators now demand that automated decisions affecting individuals be explainable."
+      },
+      {
+        "label": "D",
+        "text": "Defenders of automation respond that human decision-makers are neither transparent nor consistent. Research has shown that judges can be influenced by fatigue, and that interviewers tend to favour candidates who resemble themselves. A well-designed algorithm, they contend, can at least be audited, tested against benchmarks and corrected, which is more than can be said for the unconscious preferences of a tired official."
+      },
+      {
+        "label": "E",
+        "text": "Most specialists therefore advocate neither wholesale adoption nor outright prohibition, but a middle course: using algorithms to support rather than replace human judgement, publishing the criteria on which they operate, and testing them regularly for discriminatory outcomes. Whether such safeguards will be adopted as quickly as the technology itself spreads remains an open question."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "scrutiny",
+        "pos": "n",
+        "ipa": "/ˈskruːtəni/",
+        "meaningVi": "sự xem xét kỹ",
+        "example": {
+          "ref": "B",
+          "quote": "deserves scrutiny"
+        }
+      },
+      {
+        "term": "opacity",
+        "pos": "n",
+        "ipa": "/əʊˈpæsəti/",
+        "meaningVi": "sự thiếu minh bạch",
+        "example": {
+          "ref": "C",
+          "quote": "opacity"
+        }
+      },
+      {
+        "term": "explainable",
+        "pos": "adj",
+        "ipa": "/ɪkˈspleɪnəbl/",
+        "meaningVi": "có thể giải thích",
+        "example": {
+          "ref": "C",
+          "quote": "be explainable"
+        }
+      },
+      {
+        "term": "audit",
+        "pos": "v",
+        "ipa": "/ˈɔːdɪt/",
+        "meaningVi": "kiểm toán, kiểm tra",
+        "example": {
+          "ref": "D",
+          "quote": "can at least be audited"
+        }
+      },
+      {
+        "term": "discriminatory",
+        "pos": "adj",
+        "ipa": "/dɪˈskrɪmɪnətri/",
+        "meaningVi": "mang tính phân biệt",
+        "example": {
+          "ref": "E",
+          "quote": "discriminatory outcomes"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "so the argument goes",
+        "explanationVi": "Chèn lập luận của người khác với thái độ hơi dè dặt.",
+        "example": {
+          "ref": "A",
+          "quote": "so the argument goes"
+        },
+        "moreEn": "The scheme is cheaper, so the argument goes.",
+        "mistakeVi": "Không nhầm với khẳng định của chính tác giả."
+      },
+      {
+        "pattern": "neither … but …",
+        "explanationVi": "Phủ định hai cực để dẫn tới giải pháp trung dung.",
+        "example": {
+          "ref": "E",
+          "quote": "neither wholesale adoption nor outright prohibition, but a middle course"
+        },
+        "moreEn": "He wanted neither praise nor money, but respect.",
+        "mistakeVi": "Sau neither dùng nor, không dùng or."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; các ví dụ về ngân hàng, tuyển dụng, tư pháp là minh hoạ chung, người duyệt nên đối chiếu nguồn nếu trích số liệu."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t1-ad-r01-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "The attraction of automated decisions",
+      "explanationVi": "Đoạn A: sức hấp dẫn của việc giao quyết định cho thuật toán.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Hidden reasoning that is hard to explain",
+        "The attraction of automated decisions",
+        "Why machines are always more accurate",
+        "A balanced way forward",
+        "Human judgement is not perfect either",
+        "How past data can pass on bias"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "t1-ad-r01-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "How past data can pass on bias",
+      "explanationVi": "Đoạn B: dữ liệu quá khứ truyền lại thiên lệch.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Hidden reasoning that is hard to explain",
+        "The attraction of automated decisions",
+        "Why machines are always more accurate",
+        "A balanced way forward",
+        "Human judgement is not perfect either",
+        "How past data can pass on bias"
+      ]
+    },
+    {
+      "key": "t1-ad-r01-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Hidden reasoning that is hard to explain",
+      "explanationVi": "Đoạn C: tính không minh bạch.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Hidden reasoning that is hard to explain",
+        "The attraction of automated decisions",
+        "Why machines are always more accurate",
+        "A balanced way forward",
+        "Human judgement is not perfect either",
+        "How past data can pass on bias"
+      ]
+    },
+    {
+      "key": "t1-ad-r01-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Human judgement is not perfect either",
+      "explanationVi": "Đoạn D: người cũng không hoàn hảo.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Hidden reasoning that is hard to explain",
+        "The attraction of automated decisions",
+        "Why machines are always more accurate",
+        "A balanced way forward",
+        "Human judgement is not perfect either",
+        "How past data can pass on bias"
+      ]
+    },
+    {
+      "key": "t1-ad-r01-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "A balanced way forward",
+      "explanationVi": "Đoạn E: giải pháp trung dung.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Hidden reasoning that is hard to explain",
+        "The attraction of automated decisions",
+        "Why machines are always more accurate",
+        "A balanced way forward",
+        "Human judgement is not perfect either",
+        "How past data can pass on bias"
+      ]
+    },
+    {
+      "key": "t1-ad-r01-06",
+      "type": "tfng",
+      "prompt": "Some risk scores are used to inform decisions about bail.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "risk scores inform decisions about bail"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "t1-ad-r01-07",
+      "type": "tfng",
+      "prompt": "An algorithm trained on biased records may copy the bias.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "may reproduce the pattern while appearing neutral"
+      }
+    },
+    {
+      "key": "t1-ad-r01-08",
+      "type": "tfng",
+      "prompt": "All regulators have banned automated decisions about individuals.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn C: chỉ yêu cầu giải thích được.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "demand that automated decisions affecting individuals be explainable"
+      }
+    },
+    {
+      "key": "t1-ad-r01-09",
+      "type": "tfng",
+      "prompt": "Algorithms are cheaper than human decision-makers.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không đề cập chi phí.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t1-ad-r01-10",
+      "type": "sentence_completion",
+      "prompt": "Errors in a system that operates at scale may be ___ thousands of times.",
+      "answer": [
+        "replicated"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "replicated thousands of times"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "t1-ad-r01-11",
+      "type": "sentence_completion",
+      "prompt": "Many modern systems arrive at conclusions through millions of internal ___.",
+      "answer": [
+        "parameters"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "millions of internal parameters"
+      }
+    },
+    {
+      "key": "t1-ad-r01-12",
+      "type": "sentence_completion",
+      "prompt": "Research suggests that judges can be influenced by ___.",
+      "answer": [
+        "fatigue"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "influenced by fatigue"
+      }
+    },
+    {
+      "key": "t1-ad-r01-13",
+      "type": "sentence_completion",
+      "prompt": "Specialists advocate using algorithms to support rather than replace human ___.",
+      "answer": [
+        "judgement"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "support rather than replace human judgement"
+      }
+    }
+  ]
+}
