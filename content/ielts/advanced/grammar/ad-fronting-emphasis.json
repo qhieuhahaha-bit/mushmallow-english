@@ -1,0 +1,110 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 10,
+  "estMinutes": 20,
+  "tags": [
+    "fronting",
+    "emphasis",
+    "advanced"
+  ],
+  "slug": "ad-fronting-emphasis",
+  "titleEn": "Fronting and Emphasis",
+  "titleVi": "Đảo trật tự để nhấn mạnh (fronting)",
+  "summary": "Đưa thành phần quan trọng lên đầu câu giúp nhấn mạnh và tạo mạch lạc: tân ngữ, bổ ngữ, cụm giới từ hoặc phân từ.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Các dạng fronting"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dạng",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Tân ngữ lên đầu",
+          "Such behaviour we cannot tolerate."
+        ],
+        [
+          "Bổ ngữ lên đầu",
+          "Particularly worrying is the lack of data."
+        ],
+        [
+          "Cụm giới từ + đảo",
+          "On the hill stands an old church."
+        ],
+        [
+          "Phân từ lên đầu",
+          "Hidden among the papers was a letter."
+        ],
+        [
+          "So/Such + đảo",
+          "So rapid was the change that few noticed."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Particularly striking is the contrast between urban and rural incomes.",
+      "vi": "Đặc biệt nổi bật là sự tương phản giữa thu nhập thành thị và nông thôn.",
+      "highlight": [
+        "Particularly striking is"
+      ],
+      "analysis": [],
+      "comment": "Bổ ngữ lên đầu rồi đến động từ to be và chủ ngữ."
+    },
+    {
+      "type": "example",
+      "en": "So rapid was the decline that officials had no time to respond.",
+      "vi": "Sự suy giảm nhanh đến mức các quan chức không kịp phản ứng.",
+      "highlight": [
+        "So rapid was the decline"
+      ],
+      "analysis": [],
+      "comment": "So + adj + be + S + that."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Dùng có chừng mực",
+      "text": "Fronting nhấn mạnh nên chỉ dùng một hai lần trong bài viết; lạm dụng làm câu văn giả tạo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Particularly worrying the lack of data is.",
+      "right": "Particularly worrying is the lack of data.",
+      "explanation": "Phải đảo động từ to be trước chủ ngữ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "So rapid the change was that few noticed.",
+      "right": "So rapid was the change that few noticed.",
+      "explanation": "Sau So + adj phải đảo."
+    }
+  ]
+}
