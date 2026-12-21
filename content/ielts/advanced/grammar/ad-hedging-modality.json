@@ -1,0 +1,116 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 9,
+  "estMinutes": 20,
+  "tags": [
+    "hedging",
+    "modality",
+    "advanced"
+  ],
+  "slug": "ad-hedging-modality",
+  "titleEn": "Hedging and Modality in Academic Writing",
+  "titleVi": "Hedging và động từ tình thái trong văn viết học thuật",
+  "summary": "Hedging giúp bạn nêu nhận định thận trọng, đúng mức chắc chắn. Đây là dấu hiệu quan trọng của văn viết band 8 trở lên.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Công cụ hedging"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Loại",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Động từ tình thái",
+          "may, might, could, would"
+        ],
+        [
+          "Động từ làm giảm chắc chắn",
+          "seem, appear, tend, suggest, indicate"
+        ],
+        [
+          "Trạng từ",
+          "arguably, presumably, probably, possibly, largely"
+        ],
+        [
+          "Cụm danh từ/tính từ",
+          "a tendency to, it is likely that, there is some evidence that"
+        ],
+        [
+          "Giới hạn phạm vi",
+          "in many cases, to some extent, in general"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Sanctions appear to be more effective when many countries take part.",
+      "vi": "Trừng phạt dường như hiệu quả hơn khi nhiều nước tham gia.",
+      "highlight": [
+        "appear to be"
+      ],
+      "analysis": [],
+      "comment": "Dùng appear to thay cho khẳng định tuyệt đối."
+    },
+    {
+      "type": "example",
+      "en": "There is some evidence that unequal societies are more prone to social problems, although the causes remain disputed.",
+      "vi": "Có một số bằng chứng cho thấy xã hội bất bình đẳng dễ gặp vấn đề xã hội hơn, dù nguyên nhân còn tranh cãi.",
+      "highlight": [
+        "There is some evidence that"
+      ],
+      "analysis": [],
+      "comment": "Cụm danh từ hedging + nhượng bộ."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Đừng hedge quá mức",
+      "text": "Một câu chỉ cần một đến hai từ hedging. *It might possibly perhaps be* nghe lúng túng và làm giảm điểm."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Technology will destroy jobs.",
+      "right": "Technology may destroy some jobs.",
+      "explanation": "Khẳng định tuyệt đối thiếu bằng chứng."
+    },
+    {
+      "type": "mistake",
+      "wrong": "It seems to possibly suggest that...",
+      "right": "It seems to suggest that...",
+      "explanation": "Không chồng nhiều từ hedging."
+    },
+    {
+      "type": "mistake",
+      "wrong": "All experts agree that...",
+      "right": "Many experts agree that...",
+      "explanation": "Tránh khái quát tuyệt đối trừ khi có bằng chứng."
+    }
+  ]
+}
