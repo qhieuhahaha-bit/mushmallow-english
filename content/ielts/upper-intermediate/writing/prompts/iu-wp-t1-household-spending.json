@@ -1,0 +1,64 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "upper-intermediate",
+  "slug": "iu-wp-t1-household-spending",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Household spending",
+  "position": 20,
+  "text": "The table shows how an average household spent its income in 1990 and 2020 in one country.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "caption": "Share of household spending (%)",
+    "headers": [
+      "Category",
+      "1990",
+      "2020"
+    ],
+    "rows": [
+      [
+        "Housing",
+        "24",
+        "33"
+      ],
+      [
+        "Food",
+        "22",
+        "14"
+      ],
+      [
+        "Transport",
+        "15",
+        "16"
+      ],
+      [
+        "Leisure",
+        "9",
+        "15"
+      ],
+      [
+        "Other",
+        "30",
+        "22"
+      ]
+    ]
+  },
+  "target": {
+    "min": 160,
+    "max": 210
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "beginner",
+  "slug": "ib-wp-t1-weekend-activities",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Weekend activities",
+  "position": 20,
+  "text": "The table shows how many hours per weekend four students spend on different activities.\n\nWrite a short report describing the main points.\n\nWrite at least 100 words.",
+  "visual": {
+    "caption": "Hours per weekend",
+    "headers": [
+      "Student",
+      "Sport",
+      "Study",
+      "Games"
+    ],
+    "rows": [
+      [
+        "Anna",
+        "4",
+        "3",
+        "1"
+      ],
+      [
+        "Ben",
+        "2",
+        "5",
+        "3"
+      ],
+      [
+        "Chi",
+        "3",
+        "4",
+        "2"
+      ],
+      [
+        "Dan",
+        "6",
+        "1",
+        "5"
+      ]
+    ]
+  },
+  "target": {
+    "min": 100,
+    "max": 150
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
