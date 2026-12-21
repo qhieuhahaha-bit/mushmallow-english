@@ -1,0 +1,117 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "writing_guide",
+  "position": 2,
+  "estMinutes": 25,
+  "tags": [
+    "writing task 1",
+    "overview",
+    "data",
+    "band 8"
+  ],
+  "slug": "ad-writing-task-1-overview",
+  "titleEn": "Writing Task 1: Overview and Precise Data Language",
+  "titleVi": "Writing Task 1: overview và ngôn ngữ mô tả số liệu chính xác",
+  "summary": "Task 1 ở band 8 cần overview rõ, so sánh có chọn lọc và dùng nhiều cách diễn đạt số liệu mà không lặp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bố cục"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Mở bài:** diễn đạt lại đề (1 câu).",
+        "**Overview:** 2–3 xu hướng chính, không dùng số liệu cụ thể.",
+        "**Thân bài 1–2:** nhóm số liệu cùng đặc điểm, so sánh có chọn lọc."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Đa dạng cách diễn đạt"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ý",
+        "Cách nói"
+      ],
+      "rows": [
+        [
+          "tăng mạnh",
+          "rose sharply / climbed steeply / surged"
+        ],
+        [
+          "giảm nhẹ",
+          "dipped slightly / edged down / declined marginally"
+        ],
+        [
+          "ổn định",
+          "remained broadly stable / levelled off"
+        ],
+        [
+          "cao nhất",
+          "peaked at / reached a high of"
+        ],
+        [
+          "gấp đôi",
+          "doubled / was twice as high as"
+        ],
+        [
+          "tỷ lệ nhỏ",
+          "a mere 5% / a negligible proportion"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Overall, renewable sources overtook coal as the main source of electricity, whereas nuclear power remained marginal throughout the period.",
+      "vi": "Nhìn chung, năng lượng tái tạo đã vượt than để trở thành nguồn điện chính, trong khi điện hạt nhân vẫn ở mức nhỏ suốt giai đoạn.",
+      "highlight": [
+        "Overall",
+        "overtook",
+        "whereas"
+      ],
+      "analysis": [],
+      "comment": "Overview nêu xu hướng chính và một so sánh, không có số liệu."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Không đưa ý kiến",
+      "text": "Task 1 chỉ mô tả, không giải thích nguyên nhân hay nêu cảm nghĩ. Tránh *this is because...* nếu đề không cung cấp thông tin đó."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The graph shows the information about electricity.",
+      "right": "The table compares electricity generation by source in 1990, 2005 and 2020.",
+      "explanation": "Hãy nêu rõ đối tượng, đơn vị và mốc thời gian."
+    },
+    {
+      "type": "mistake",
+      "wrong": "It increased from 18% to 34% (listing every figure).",
+      "right": "Gas rose steadily to just over a third.",
+      "explanation": "Chọn lọc số liệu quan trọng, tránh liệt kê tất cả."
+    }
+  ]
+}
