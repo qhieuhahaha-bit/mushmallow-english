@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-ellipsis-substitution-quiz",
+  "title": "Kiểm tra: Tỉnh lược và thay thế để tránh lặp",
+  "focus": "grammar",
+  "lessonSlug": "ad-ellipsis-substitution",
+  "position": 4,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-g04-01",
+      "type": "mcq",
+      "prompt": "Some students study alone; ___ prefer groups.",
+      "answer": "others",
+      "explanationVi": "Others = một số người khác.",
+      "skillTags": [
+        "grammar.substitution"
+      ],
+      "difficulty": 2,
+      "options": [
+        "other",
+        "others",
+        "the others",
+        "another"
+      ]
+    },
+    {
+      "key": "ad-g04-02",
+      "type": "mcq",
+      "prompt": "The first plan failed, but the second ___ worked.",
+      "answer": "one",
+      "explanationVi": "One thay danh từ.",
+      "skillTags": [
+        "grammar.substitution"
+      ],
+      "difficulty": 2,
+      "options": [
+        "one",
+        "it",
+        "that",
+        "those"
+      ]
+    },
+    {
+      "key": "ad-g04-03",
+      "type": "mcq",
+      "prompt": "Will the tickets sell out? I ___ so.",
+      "answer": "hope",
+      "explanationVi": "I hope so.",
+      "skillTags": [
+        "grammar.substitution"
+      ],
+      "difficulty": 2,
+      "options": [
+        "hope not",
+        "hope",
+        "am hoping to",
+        "think not do"
+      ]
+    },
+    {
+      "key": "ad-g04-04",
+      "type": "mcq",
+      "prompt": "Employees must complete the form, and those who fail to ___ will be fined.",
+      "answer": "do so",
+      "explanationVi": "Do so thay cụm động từ.",
+      "skillTags": [
+        "grammar.substitution"
+      ],
+      "difficulty": 2,
+      "options": [
+        "do it",
+        "do so",
+        "do that",
+        "so do"
+      ]
+    },
+    {
+      "key": "ad-g04-05",
+      "type": "mcq",
+      "prompt": "I wanted to help and my brother ___ too.",
+      "answer": "did",
+      "explanationVi": "Tỉnh lược bằng did.",
+      "skillTags": [
+        "grammar.ellipsis"
+      ],
+      "difficulty": 2,
+      "options": [
+        "wanted",
+        "did",
+        "was",
+        "does"
+      ]
+    },
+    {
+      "key": "ad-g04-06",
+      "type": "mcq",
+      "prompt": "Public and private schools differ: ___ charge fees, the latter do not.",
+      "answer": "the former",
+      "explanationVi": "Cặp former/latter.",
+      "skillTags": [
+        "grammar.substitution"
+      ],
+      "difficulty": 2,
+      "options": [
+        "the former",
+        "the first",
+        "the one",
+        "former"
+      ]
+    },
+    {
+      "key": "ad-g04-07",
+      "type": "gap_fill",
+      "prompt": "Will it rain tomorrow? I hope ___. (negative) Write one word.",
+      "answer": [
+        "not"
+      ],
+      "explanationVi": "I hope not.",
+      "skillTags": [
+        "grammar.substitution"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ad-g04-08",
+      "type": "gap_fill",
+      "prompt": "She asked me to join but I didn't want ___. Write one word.",
+      "answer": [
+        "to"
+      ],
+      "explanationVi": "Ellipsis: want to (join).",
+      "skillTags": [
+        "grammar.ellipsis"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

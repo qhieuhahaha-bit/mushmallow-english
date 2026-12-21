@@ -1,0 +1,123 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 6,
+  "estMinutes": 20,
+  "tags": [
+    "discourse markers",
+    "stance",
+    "cohesion",
+    "advanced"
+  ],
+  "slug": "ad-discourse-markers",
+  "titleEn": "Advanced Discourse Markers and Stance",
+  "titleVi": "Từ nối nâng cao và thái độ của người viết",
+  "summary": "Từ nối ít gặp và trạng từ thái độ (arguably, admittedly, notably) giúp bài viết tinh tế và logic.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Chức năng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Chức năng",
+        "Từ nối nâng cao"
+      ],
+      "rows": [
+        [
+          "Nhượng bộ",
+          "admittedly, granted, that said, even so"
+        ],
+        [
+          "Bổ sung nhấn mạnh",
+          "moreover, furthermore, what is more, not to mention"
+        ],
+        [
+          "Kết quả",
+          "consequently, as a result, hence, thereby"
+        ],
+        [
+          "Đối lập mạnh",
+          "whereas, in contrast, nevertheless, nonetheless"
+        ],
+        [
+          "Thái độ",
+          "arguably, notably, undeniably, remarkably"
+        ],
+        [
+          "Tóm tắt",
+          "in essence, to sum up, all things considered"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Admittedly, remote work saves commuting time; that said, it can leave employees isolated.",
+      "vi": "Đành rằng làm việc từ xa tiết kiệm thời gian đi lại; tuy vậy, nó có thể khiến nhân viên bị cô lập.",
+      "highlight": [
+        "Admittedly",
+        "that said"
+      ],
+      "analysis": [],
+      "comment": "Admittedly (nhượng bộ) + that said (quay lại luận điểm)."
+    },
+    {
+      "type": "example",
+      "en": "The tax was cut; consequently, spending rose, thereby boosting growth.",
+      "vi": "Thuế được giảm; vì thế chi tiêu tăng, từ đó thúc đẩy tăng trưởng.",
+      "highlight": [
+        "consequently",
+        "thereby boosting growth"
+      ],
+      "analysis": [],
+      "comment": "thereby + V-ing nêu kết quả."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Dấu câu",
+      "text": "Trước *however, moreover, consequently* (đứng giữa hai mệnh đề độc lập) dùng **dấu chấm phẩy** hoặc dấu chấm; sau chúng dùng dấu phẩy."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The plan is cheap, however it is slow.",
+      "right": "The plan is cheap; however, it is slow.",
+      "explanation": "Không nối hai mệnh đề bằng 'however' sau dấu phẩy."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Arguably is the best option.",
+      "right": "Arguably, it is the best option.",
+      "explanation": "Arguably là trạng từ, cần chủ ngữ phía sau."
+    },
+    {
+      "type": "mistake",
+      "wrong": "In contrast to, the second group improved.",
+      "right": "In contrast, the second group improved.",
+      "explanation": "'In contrast to' cần danh từ; 'In contrast' đứng độc lập."
+    }
+  ]
+}

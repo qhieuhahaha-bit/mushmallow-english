@@ -1,0 +1,157 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-inversion-quiz",
+  "title": "Kiểm tra: Đảo ngữ để nhấn mạnh",
+  "focus": "grammar",
+  "lessonSlug": "ad-inversion",
+  "position": 1,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-g01-01",
+      "type": "mcq",
+      "prompt": "Rarely ___ such a talented speaker.",
+      "answer": "do we see",
+      "explanationVi": "Rarely đầu câu → do + chủ ngữ + V.",
+      "skillTags": [
+        "grammar.inversion"
+      ],
+      "difficulty": 2,
+      "options": [
+        "we see",
+        "do we see",
+        "we do see",
+        "see we"
+      ]
+    },
+    {
+      "key": "ad-g01-02",
+      "type": "mcq",
+      "prompt": "No sooner had the film started ___ the power went off.",
+      "answer": "than",
+      "explanationVi": "No sooner … than.",
+      "skillTags": [
+        "grammar.inversion"
+      ],
+      "difficulty": 2,
+      "options": [
+        "when",
+        "than",
+        "that",
+        "as"
+      ]
+    },
+    {
+      "key": "ad-g01-03",
+      "type": "mcq",
+      "prompt": "___ I known about the delay, I would have left earlier.",
+      "answer": "Had",
+      "explanationVi": "Đảo ngữ loại 3: Had + S + V3.",
+      "skillTags": [
+        "grammar.inversion_conditional"
+      ],
+      "difficulty": 2,
+      "options": [
+        "If",
+        "Had",
+        "Have",
+        "Should"
+      ]
+    },
+    {
+      "key": "ad-g01-04",
+      "type": "mcq",
+      "prompt": "Not only ___ late, but he also forgot the documents.",
+      "answer": "was he",
+      "explanationVi": "Đảo với be: Was he late.",
+      "skillTags": [
+        "grammar.inversion"
+      ],
+      "difficulty": 2,
+      "options": [
+        "he was",
+        "was he",
+        "did he",
+        "he did"
+      ]
+    },
+    {
+      "key": "ad-g01-05",
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "answer": "Seldom have I felt so proud.",
+      "explanationVi": "Seldom đầu câu → have + I.",
+      "skillTags": [
+        "grammar.inversion"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Seldom I have felt so proud.",
+        "Seldom have I felt so proud.",
+        "Seldom did I have felt so proud.",
+        "Seldom I felt have so proud."
+      ]
+    },
+    {
+      "key": "ad-g01-06",
+      "type": "mcq",
+      "prompt": "Only after the experiment ended ___ the results.",
+      "answer": "did they analyse",
+      "explanationVi": "Only after + mệnh đề → đảo ở mệnh đề chính.",
+      "skillTags": [
+        "grammar.inversion"
+      ],
+      "difficulty": 2,
+      "options": [
+        "they analysed",
+        "did they analyse",
+        "they did analyse",
+        "analysed they"
+      ]
+    },
+    {
+      "key": "ad-g01-07",
+      "type": "gap_fill",
+      "prompt": "Under no circumstances ___ (you / open) this door. Write three words.",
+      "answer": [
+        "should you open",
+        "must you open",
+        "can you open"
+      ],
+      "explanationVi": "Under no circumstances + trợ động từ + S + V.",
+      "skillTags": [
+        "grammar.inversion"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ad-g01-08",
+      "type": "gap_fill",
+      "prompt": "___ (should / you / need) any help, contact reception. Write three words.",
+      "answer": [
+        "Should you need"
+      ],
+      "explanationVi": "Đảo ngữ điều kiện loại 1: Should you need.",
+      "skillTags": [
+        "grammar.inversion_conditional"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

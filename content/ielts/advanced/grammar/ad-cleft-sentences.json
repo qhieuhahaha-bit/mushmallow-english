@@ -1,0 +1,139 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 2,
+  "estMinutes": 20,
+  "tags": [
+    "cleft",
+    "emphasis",
+    "focus",
+    "advanced"
+  ],
+  "slug": "ad-cleft-sentences",
+  "titleEn": "Cleft Sentences and Focus",
+  "titleVi": "Câu chẻ (cleft) và nhấn mạnh thông tin",
+  "summary": "Câu chẻ với It is … that và What … is giúp nhấn mạnh phần thông tin quan trọng, dùng nhiều trong lập luận Writing Task 2 và Speaking Part 3.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. It-cleft"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu thường",
+        "It-cleft",
+        "Nhấn mạnh"
+      ],
+      "rows": [
+        [
+          "Pollution causes most health problems.",
+          "It is pollution that causes most health problems.",
+          "tác nhân"
+        ],
+        [
+          "The government introduced the law in 2019.",
+          "It was the government that introduced the law.",
+          "chủ thể"
+        ],
+        [
+          "They introduced the law in 2019.",
+          "It was in 2019 that they introduced the law.",
+          "thời gian"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Wh-cleft (pseudo-cleft)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu thường",
+        "Wh-cleft"
+      ],
+      "rows": [
+        [
+          "We need more investment.",
+          "What we need is more investment."
+        ],
+        [
+          "She admired his honesty.",
+          "What she admired was his honesty."
+        ],
+        [
+          "Schools should teach critical thinking.",
+          "What schools should do is teach critical thinking."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "It is not the cost but the lack of time that discourages many people from exercising.",
+      "vi": "Không phải chi phí mà là việc thiếu thời gian khiến nhiều người nản tập thể dục.",
+      "highlight": [
+        "It is not the cost but the lack of time that"
+      ],
+      "analysis": [],
+      "comment": "It is not X but Y that … dùng để đính chính nguyên nhân."
+    },
+    {
+      "type": "example",
+      "en": "What many commuters want is a faster and cheaper service.",
+      "vi": "Điều nhiều người đi làm muốn là dịch vụ nhanh hơn và rẻ hơn.",
+      "highlight": [
+        "What many commuters want is"
+      ],
+      "analysis": [],
+      "comment": "Wh-cleft: What + S + V + is + danh từ / to V."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Dùng cho Task 2",
+      "text": "Mở đoạn bằng cleft để nêu quan điểm rõ ràng: *What concerns me most is …* hoặc *It is education, rather than punishment, that reduces crime.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "It is the high prices which is the problem.",
+      "right": "It is the high prices that are the problem.",
+      "explanation": "Động từ chia theo danh từ được nhấn mạnh."
+    },
+    {
+      "type": "mistake",
+      "wrong": "What I need are time.",
+      "right": "What I need is time.",
+      "explanation": "Sau 'What … is/are' chia theo danh từ phía sau, thường dùng 'is' với danh từ không đếm được."
+    },
+    {
+      "type": "mistake",
+      "wrong": "It was in 2019 when the law passed.",
+      "right": "It was in 2019 that the law was passed.",
+      "explanation": "Cleft dùng 'that', không dùng 'when'."
+    }
+  ]
+}

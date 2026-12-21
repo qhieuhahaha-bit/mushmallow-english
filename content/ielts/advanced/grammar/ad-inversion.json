@@ -1,0 +1,159 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 1,
+  "estMinutes": 20,
+  "tags": [
+    "inversion",
+    "emphasis",
+    "advanced"
+  ],
+  "slug": "ad-inversion",
+  "titleEn": "Inversion for Emphasis",
+  "titleVi": "Đảo ngữ để nhấn mạnh",
+  "summary": "Đưa trạng từ phủ định hoặc hạn chế lên đầu câu và đảo trợ động từ giúp câu trang trọng, nhấn mạnh, ghi điểm Grammatical Range.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Công thức"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mở đầu bằng",
+        "Câu đảo ngữ",
+        "Câu thường"
+      ],
+      "rows": [
+        [
+          "Never",
+          "Never have I seen such a crowd.",
+          "I have never seen such a crowd."
+        ],
+        [
+          "Rarely / Seldom",
+          "Rarely do students read the full report.",
+          "Students rarely read the full report."
+        ],
+        [
+          "Hardly … when",
+          "Hardly had she left when the phone rang.",
+          "She had hardly left when the phone rang."
+        ],
+        [
+          "No sooner … than",
+          "No sooner had he arrived than it began to rain.",
+          "As soon as he arrived, it began to rain."
+        ],
+        [
+          "Not only … but also",
+          "Not only did the plan fail, but it also cost millions.",
+          "The plan failed and cost millions."
+        ],
+        [
+          "Only after / only when",
+          "Only after the results came out did we understand.",
+          "We understood only after the results came out."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Quy tắc đảo",
+      "text": "Sau cụm phủ định/hạn chế ở đầu câu, **trợ động từ đứng trước chủ ngữ**: *do/does/did*, *have/has/had*, *can/will/would*… Nếu câu thường không có trợ động từ, thêm **do/does/did**."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Đảo ngữ trong câu điều kiện"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dạng thường",
+        "Dạng đảo ngữ"
+      ],
+      "rows": [
+        [
+          "If I had known, I would have called.",
+          "Had I known, I would have called."
+        ],
+        [
+          "If it were to rain, we would cancel.",
+          "Were it to rain, we would cancel."
+        ],
+        [
+          "If you should need help, call me.",
+          "Should you need help, call me."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Not only did the new policy reduce emissions, but it also created thousands of jobs.",
+      "vi": "Chính sách mới không chỉ giảm khí thải mà còn tạo hàng nghìn việc làm.",
+      "highlight": [
+        "Not only did the new policy reduce emissions"
+      ],
+      "analysis": [],
+      "comment": "Đảo ngữ sau 'Not only' (did + V nguyên mẫu), mệnh đề sau giữ trật tự thường."
+    },
+    {
+      "type": "example",
+      "en": "Under no circumstances should candidates leave the room during the test.",
+      "vi": "Trong mọi trường hợp, thí sinh không được rời phòng khi đang thi.",
+      "highlight": [
+        "Under no circumstances should candidates"
+      ],
+      "analysis": [],
+      "comment": "Cụm phủ định 'Under no circumstances' → should + chủ ngữ."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Đừng lạm dụng",
+      "text": "Trong Writing/Speaking, dùng **1–2 câu đảo ngữ** là đủ ấn tượng. Dùng quá nhiều làm bài cứng và thiếu tự nhiên."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Never I have seen such a mess.",
+      "right": "Never have I seen such a mess.",
+      "explanation": "Sau 'Never' phải đảo trợ động từ trước chủ ngữ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Not only the plan failed, but also it cost millions.",
+      "right": "Not only did the plan fail, but it also cost millions.",
+      "explanation": "'Not only' ở đầu câu cần đảo (did + chủ ngữ + V)."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Hardly she had left when it rained.",
+      "right": "Hardly had she left when it rained.",
+      "explanation": "Hardly + had + S + V3 … when."
+    }
+  ]
+}
