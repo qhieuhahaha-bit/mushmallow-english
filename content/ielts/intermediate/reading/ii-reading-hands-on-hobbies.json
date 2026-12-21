@@ -1,0 +1,357 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-hobbies-i",
+    "titleEn": "Hobbies and Crafts",
+    "titleVi": "Sở thích và thủ công",
+    "position": 50
+  },
+  "slug": "ii-reading-hands-on-hobbies",
+  "title": "The Return of Hands-On Hobbies",
+  "focus": "reading",
+  "position": 7,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "The Return of Hands-On Hobbies",
+    "introVi": "Bài đọc khoảng 246 từ. Độ khó trung bình.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Many people spend their evenings in front of a screen, but a growing number are rediscovering hobbies that use their hands. Knitting, pottery and woodwork classes are attracting new students, many of them young adults who have never made anything before. Teachers say that people are looking for a break from technology."
+      },
+      {
+        "label": "B",
+        "text": "The benefits of such hobbies are well known. Making something requires concentration, which leaves little room for worries. Researchers who have studied crafts report that people feel calmer and more satisfied after a session, although it is not clear whether the hobby itself or simply the break from work is responsible."
+      },
+      {
+        "label": "C",
+        "text": "Hobbies also bring people together. Many classes are small, and participants often become friends. In one pottery studio, members meet weekly to share tips, and several have started selling their work at local markets. For some, a pastime has even turned into a small business."
+      },
+      {
+        "label": "D",
+        "text": "There are, however, some obstacles. Equipment can be expensive, and classes are not always easy to find outside big cities. Others complain that they lack time, since a busy job leaves little energy at the end of the day. Teachers advise beginners to start with something simple and cheap before investing in tools."
+      },
+      {
+        "label": "E",
+        "text": "Experts suggest that the best hobby is the one you will actually continue. Rather than copying a friend, it is worth trying several activities and choosing the one that you enjoy most. A hobby should be a pleasure, not another task on a long list."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "concentration",
+        "pos": "n",
+        "ipa": "/ˌkɒnsnˈtreɪʃn/",
+        "meaningVi": "sự tập trung",
+        "example": {
+          "ref": "B",
+          "quote": "requires concentration"
+        }
+      },
+      {
+        "term": "obstacle",
+        "pos": "n",
+        "ipa": "/ˈɒbstəkl/",
+        "meaningVi": "trở ngại",
+        "example": {
+          "ref": "D",
+          "quote": "some obstacles"
+        }
+      },
+      {
+        "term": "pastime",
+        "pos": "n",
+        "ipa": "/ˈpɑːstaɪm/",
+        "meaningVi": "trò tiêu khiển",
+        "example": {
+          "ref": "C",
+          "quote": "a pastime"
+        }
+      },
+      {
+        "term": "participant",
+        "pos": "n",
+        "ipa": "/pɑːˈtɪsɪpənt/",
+        "meaningVi": "người tham gia",
+        "example": {
+          "ref": "C",
+          "quote": "participants often become friends"
+        }
+      },
+      {
+        "term": "rediscover",
+        "pos": "v",
+        "ipa": "/ˌriːdɪˈskʌvə(r)/",
+        "meaningVi": "tìm lại",
+        "example": {
+          "ref": "A",
+          "quote": "are rediscovering hobbies"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Rather than + V-ing",
+        "explanationVi": "Chọn cái này thay vì cái kia.",
+        "example": {
+          "ref": "E",
+          "quote": "Rather than copying a friend"
+        },
+        "moreEn": "Rather than complain, he acted.",
+        "mistakeVi": "Sau rather than dùng dạng cùng loại với vế trước."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; xu hướng mang tính khái quát, không trích số liệu."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-r07-01",
+      "type": "mcq",
+      "prompt": "What are teachers noticing about craft classes?",
+      "answer": "Young adults are joining",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "Fewer people attend",
+        "Young adults are joining",
+        "Only older people attend",
+        "Classes are closing"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "many of them young adults who have never made anything before"
+      },
+      "group": "Questions 1–5: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "ii-r07-02",
+      "type": "mcq",
+      "prompt": "Why does making something reduce worry?",
+      "answer": "It requires concentration",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "It requires concentration",
+        "It is very easy",
+        "It is done alone",
+        "It is expensive"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "requires concentration, which leaves little room for worries"
+      }
+    },
+    {
+      "key": "ii-r07-03",
+      "type": "mcq",
+      "prompt": "What happened to some members of the pottery studio?",
+      "answer": "They started selling their work",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "They left the class",
+        "They started selling their work",
+        "They moved away",
+        "They became teachers"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "several have started selling their work"
+      }
+    },
+    {
+      "key": "ii-r07-04",
+      "type": "mcq",
+      "prompt": "What do teachers advise beginners to do?",
+      "answer": "Start with something simple and cheap",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "Buy expensive tools",
+        "Start with something simple and cheap",
+        "Join several classes",
+        "Copy a friend"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "start with something simple and cheap"
+      }
+    },
+    {
+      "key": "ii-r07-05",
+      "type": "mcq",
+      "prompt": "According to experts, the best hobby is",
+      "answer": "the one you will continue",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "the cheapest one",
+        "the one you will continue",
+        "the one friends choose",
+        "the most difficult one"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "the one you will actually continue"
+      }
+    },
+    {
+      "key": "ii-r07-06",
+      "type": "tfng",
+      "prompt": "Craft classes are attracting new students.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "are attracting new students"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ii-r07-07",
+      "type": "tfng",
+      "prompt": "Researchers know exactly why crafts make people feel calmer.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: chưa rõ nguyên nhân.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "it is not clear whether the hobby itself"
+      }
+    },
+    {
+      "key": "ii-r07-08",
+      "type": "tfng",
+      "prompt": "Equipment for crafts can be expensive.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Equipment can be expensive"
+      }
+    },
+    {
+      "key": "ii-r07-09",
+      "type": "tfng",
+      "prompt": "Most craft teachers work in big cities.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói nơi làm việc của giáo viên.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "ii-r07-10",
+      "type": "sentence_completion",
+      "prompt": "Teachers say people want a break from ___.",
+      "answer": [
+        "technology"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "a break from technology"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ii-r07-11",
+      "type": "sentence_completion",
+      "prompt": "In one studio, members meet ___ to share tips.",
+      "answer": [
+        "weekly"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "meet weekly to share tips"
+      }
+    },
+    {
+      "key": "ii-r07-12",
+      "type": "sentence_completion",
+      "prompt": "A busy job leaves little ___ at the end of the day.",
+      "answer": [
+        "energy"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "leaves little energy"
+      }
+    },
+    {
+      "key": "ii-r07-13",
+      "type": "sentence_completion",
+      "prompt": "A hobby should be a pleasure, not another ___ on a long list.",
+      "answer": [
+        "task"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "not another task on a long list"
+      }
+    }
+  ]
+}
