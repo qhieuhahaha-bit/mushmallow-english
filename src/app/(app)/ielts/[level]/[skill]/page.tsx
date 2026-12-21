@@ -136,6 +136,13 @@ function Lessons({
   );
 }
 
+const GROUP_LABEL: Record<string, string> = {
+  vocabulary: "Từ vựng",
+  collocation: "Collocation",
+  phrasal_verb: "Phrasal verb",
+  idiom: "Thành ngữ",
+};
+
 function Topics({ level }: { level: IeltsLevel }) {
   const topics = ieltsTopics(level.slug);
   if (!topics.length) return <NotYet level={level} />;
@@ -152,8 +159,13 @@ function Topics({ level }: { level: IeltsLevel }) {
                 {t.topic.titleEn}
               </p>
               <p className="text-sm text-muted-foreground">{t.topic.titleVi}</p>
-              <p className="pt-1">
+              <p className="flex flex-wrap gap-1.5 pt-1">
                 <Badge variant="sage">{t.count} mục</Badge>
+                {t.lists.map((l) => (
+                  <Badge key={l.group} variant="outline">
+                    {GROUP_LABEL[l.group]} {l.items.length}
+                  </Badge>
+                ))}
               </p>
             </div>
             <Arrow />

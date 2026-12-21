@@ -216,6 +216,29 @@ const GROUP_TITLE: Record<string, string> = {
   idiom: "Thành ngữ",
 };
 
+function GroupSection({
+  list,
+  idPrefix = "",
+}: {
+  list: IeltsTopic["lists"][number];
+  idPrefix?: string;
+}) {
+  return (
+    <section aria-labelledby={`${idPrefix}group-${list.group}`} className="space-y-4">
+      <h2 id={`${idPrefix}group-${list.group}`} className="text-xl font-semibold">
+        {GROUP_TITLE[list.group]} ({list.items.length})
+      </h2>
+      <ul className="space-y-5">
+        {list.items.map((item) => (
+          <li key={item.headword} id={idPrefix ? undefined : wordAnchor(item.headword)} className="scroll-mt-24">
+            <WordCard item={item} program="ielts" />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 function TopicView({ r }: { r: Extract<Resolved, { kind: "topic" }> }) {
   const { topic, level } = r;
   const items = topic.lists.flatMap((l) => l.items);
@@ -244,16 +267,21 @@ function TopicView({ r }: { r: Extract<Resolved, { kind: "topic" }> }) {
           </span>
         </Callout>
       )}
-      <Tabs defaultValue="list" className="space-y-4">
-        <TabsList>
-          <TabsTrigger value="list">
-            <List aria-hidden /> Danh sách từ
+      <Tabs defaultValue="all" className="space-y-4">
+        <TabsList className="h-auto flex-wrap">
+          <TabsTrigger value="all">
+            <List aria-hidden /> Tất cả ({items.length})
           </TabsTrigger>
+          {topic.lists.map((list) => (
+            <TabsTrigger key={list.group} value={list.group}>
+              {GROUP_TITLE[list.group]} ({list.items.length})
+            </TabsTrigger>
+          ))}
           <TabsTrigger value="cards">
             <Layers aria-hidden /> Flashcard
           </TabsTrigger>
         </TabsList>
-        <TabsContent value="list" className="space-y-8">
+        <TabsContent value="all" className="space-y-8">
           <nav aria-label="Danh sách từ" className="flex flex-wrap gap-2">
             {items.map((item) => (
               <a
@@ -267,20 +295,14 @@ function TopicView({ r }: { r: Extract<Resolved, { kind: "topic" }> }) {
             ))}
           </nav>
           {topic.lists.map((list) => (
-            <section key={list.group} aria-labelledby={`group-${list.group}`} className="space-y-4">
-              <h2 id={`group-${list.group}`} className="text-xl font-semibold">
-                {GROUP_TITLE[list.group]} ({list.items.length})
-              </h2>
-              <ul className="space-y-5">
-                {list.items.map((item) => (
-                  <li key={item.headword} id={wordAnchor(item.headword)} className="scroll-mt-24">
-                    <WordCard item={item} program="ielts" />
-                  </li>
-                ))}
-              </ul>
-            </section>
+            <GroupSection key={list.group} list={list} />
           ))}
         </TabsContent>
+        {topic.lists.map((list) => (
+          <TabsContent key={list.group} value={list.group} className="space-y-8">
+            <GroupSection list={list} idPrefix="tab-" />
+          </TabsContent>
+        ))}
         <TabsContent value="cards" className="mx-auto max-w-3xl">
           <FlashcardDeck items={items.map((i) => flashcardFromItem(i, "ielts"))} />
         </TabsContent>
