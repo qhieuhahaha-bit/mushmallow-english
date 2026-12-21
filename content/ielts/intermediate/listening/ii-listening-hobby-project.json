@@ -1,0 +1,357 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-hobbies-i",
+    "titleEn": "Hobbies and Crafts",
+    "titleVi": "Sở thích và thủ công",
+    "position": 50
+  },
+  "slug": "ii-listening-hobby-project",
+  "title": "Planning a Project on Student Hobbies",
+  "focus": "listening",
+  "position": 6,
+  "instructions": "Section 3: một cuộc thảo luận học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: giảng viên và hai sinh viên bàn dự án về sở thích của sinh viên.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Mr Bell",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "nina",
+        "name": "Nina",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "omar",
+        "name": "Omar",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "Let's discuss your project on hobbies among students. Nina, what is your plan?"
+      },
+      {
+        "id": "s2",
+        "speaker": "nina",
+        "text": "We want to find out which hobbies are most popular on campus, and whether students have enough time for them."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "Good. How will you collect the answers?"
+      },
+      {
+        "id": "s4",
+        "speaker": "omar",
+        "text": "We thought of a short online survey, sent to about one hundred students."
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "One hundred is fine, but make sure you ask students from different faculties, not only from your own course."
+      },
+      {
+        "id": "s6",
+        "speaker": "nina",
+        "text": "Right. We could also interview two or three club leaders."
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "Yes, interviews will give you more detail. Record them only if the person agrees, and always ask permission first."
+      },
+      {
+        "id": "s8",
+        "speaker": "omar",
+        "text": "Should we include a section on cost?"
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "Definitely. Many students say that equipment is too expensive, so ask how much they spend each month."
+      },
+      {
+        "id": "s10",
+        "speaker": "nina",
+        "text": "How long should the report be?"
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "About two thousand words, with at least two charts. The deadline is the twenty-fifth of April."
+      },
+      {
+        "id": "s12",
+        "speaker": "omar",
+        "text": "And can we submit it online?"
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "Yes, upload it to the course page before noon."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "faculty",
+        "pos": "n",
+        "ipa": "/ˈfæklti/",
+        "meaningVi": "khoa",
+        "example": {
+          "ref": "s5",
+          "quote": "different faculties"
+        }
+      },
+      {
+        "term": "campus",
+        "pos": "n",
+        "ipa": "/ˈkæmpəs/",
+        "meaningVi": "khuôn viên trường",
+        "example": {
+          "ref": "s2",
+          "quote": "popular on campus"
+        }
+      },
+      {
+        "term": "deadline",
+        "pos": "n",
+        "ipa": "/ˈdedlaɪn/",
+        "meaningVi": "hạn chót",
+        "example": {
+          "ref": "s11",
+          "quote": "The deadline is"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lhobby-project-01",
+      "type": "sentence_completion",
+      "prompt": "The students will survey about ___ students.",
+      "answer": [
+        "100",
+        "one hundred"
+      ],
+      "explanationVi": "khoảng một trăm.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "about one hundred students"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ii-lhobby-project-02",
+      "type": "sentence_completion",
+      "prompt": "The students should ask people from different ___.",
+      "answer": [
+        "faculties"
+      ],
+      "explanationVi": "nhiều khoa khác nhau.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "different faculties"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhobby-project-03",
+      "type": "sentence_completion",
+      "prompt": "They may interview two or three club ___.",
+      "answer": [
+        "leaders"
+      ],
+      "explanationVi": "trưởng câu lạc bộ.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "two or three club leaders"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhobby-project-04",
+      "type": "sentence_completion",
+      "prompt": "The report should be about ___ words.",
+      "answer": [
+        "2000",
+        "two thousand"
+      ],
+      "explanationVi": "hai nghìn từ.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "About two thousand words"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhobby-project-05",
+      "type": "sentence_completion",
+      "prompt": "The deadline is the ___ of April.",
+      "answer": [
+        "25th",
+        "twenty-fifth",
+        "25"
+      ],
+      "explanationVi": "ngày 25.",
+      "skillTags": [
+        "listening.completion",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "the twenty-fifth of April"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lhobby-project-06",
+      "type": "mcq",
+      "prompt": "What is the main aim of the project?",
+      "answer": "to find which hobbies are popular",
+      "explanationVi": "Tìm sở thích phổ biến.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "which hobbies are most popular on campus"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "to start a new club",
+        "to find which hobbies are popular",
+        "to sell equipment"
+      ]
+    },
+    {
+      "key": "ii-lhobby-project-07",
+      "type": "mcq",
+      "prompt": "When should they record an interview?",
+      "answer": "only if the person agrees",
+      "explanationVi": "Chỉ khi người đó đồng ý.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "only if the person agrees"
+      },
+      "options": [
+        "always",
+        "only if the person agrees",
+        "never"
+      ]
+    },
+    {
+      "key": "ii-lhobby-project-08",
+      "type": "mcq",
+      "prompt": "Why does the tutor suggest asking about cost?",
+      "answer": "Equipment is often too expensive.",
+      "explanationVi": "Dụng cụ đắt.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "equipment is too expensive"
+      },
+      "options": [
+        "Equipment is often too expensive.",
+        "Clubs are free.",
+        "Prices have fallen."
+      ]
+    },
+    {
+      "key": "ii-lhobby-project-09",
+      "type": "mcq",
+      "prompt": "What must the report include?",
+      "answer": "at least two charts",
+      "explanationVi": "Ít nhất hai biểu đồ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "at least two charts"
+      },
+      "options": [
+        "at least two charts",
+        "a video",
+        "a poster"
+      ]
+    },
+    {
+      "key": "ii-lhobby-project-10",
+      "type": "mcq",
+      "prompt": "How must the report be submitted?",
+      "answer": "online before noon",
+      "explanationVi": "Tải lên trước trưa.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "upload it to the course page before noon"
+      },
+      "options": [
+        "on paper",
+        "online before noon",
+        "by email at night"
+      ]
+    }
+  ]
+}
