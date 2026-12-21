@@ -1,0 +1,370 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-argument",
+    "titleEn": "Argument and Analysis",
+    "titleVi": "Lập luận và phân tích",
+    "position": 1
+  },
+  "slug": "ad-mock-1-listening-1",
+  "title": "Mock Listening Part 1: Joining a Sports Centre",
+  "focus": "listening",
+  "position": 20,
+  "instructions": "Part 1 của mini mock: đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: Ana hỏi về gói thành viên của trung tâm thể thao.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Receptionist",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "ana",
+        "name": "Ana",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Good afternoon, Hillside Sports Centre. How can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "ana",
+        "text": "Hi, I'm interested in joining the gym, and I'd like to find out about the membership options."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Of course. Could I take your name?"
+      },
+      {
+        "id": "s4",
+        "speaker": "ana",
+        "text": "Ana Duarte. That's D-U-A-R-T-E."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "Thanks, Ms Duarte. We have two types of membership. The standard one costs thirty-eight pounds a month and includes the gym and the swimming pool."
+      },
+      {
+        "id": "s6",
+        "speaker": "ana",
+        "text": "And the other one?"
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "The premium membership is fifty-five pounds a month and also gives you access to all the classes, such as yoga and spinning."
+      },
+      {
+        "id": "s8",
+        "speaker": "ana",
+        "text": "I'll probably start with the standard one. Is there a joining fee?"
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "There is a one-off fee of twenty pounds, but it is waived if you sign up before the end of the month."
+      },
+      {
+        "id": "s10",
+        "speaker": "ana",
+        "text": "Great. What are the opening hours?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "We open at six in the morning on weekdays and close at ten at night. At weekends, we open at eight and close at six."
+      },
+      {
+        "id": "s12",
+        "speaker": "ana",
+        "text": "Is there a free induction session?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Yes, every new member gets a free forty-five minute session with a trainer. You need to book it at the front desk."
+      },
+      {
+        "id": "s14",
+        "speaker": "ana",
+        "text": "Can I sign up online?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "You can, through our website, or you can come in. Please bring a form of identification and proof of your address."
+      },
+      {
+        "id": "s16",
+        "speaker": "ana",
+        "text": "Thank you, I'll come in on Saturday morning."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "membership",
+        "pos": "n",
+        "ipa": "/ˈmembəʃɪp/",
+        "meaningVi": "tư cách thành viên",
+        "example": {
+          "ref": "s2",
+          "quote": "membership options"
+        }
+      },
+      {
+        "term": "induction",
+        "pos": "n",
+        "ipa": "/ɪnˈdʌkʃn/",
+        "meaningVi": "buổi hướng dẫn ban đầu",
+        "example": {
+          "ref": "s13",
+          "quote": "free forty-five minute session"
+        }
+      },
+      {
+        "term": "waived",
+        "pos": "adj",
+        "ipa": "/weɪvd/",
+        "meaningVi": "được miễn",
+        "example": {
+          "ref": "s9",
+          "quote": "it is waived"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lmock-1-1-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Duarte"
+      ],
+      "explanationVi": "D-U-A-R-T-E.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "That's D-U-A-R-T-E"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ad-lmock-1-1-02",
+      "type": "sentence_completion",
+      "prompt": "Standard membership: £___ a month",
+      "answer": [
+        "38",
+        "thirty-eight",
+        "thirty eight"
+      ],
+      "explanationVi": "ba mươi tám bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "thirty-eight pounds a month"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-1-03",
+      "type": "sentence_completion",
+      "prompt": "Premium membership: £___ a month",
+      "answer": [
+        "55",
+        "fifty-five",
+        "fifty five"
+      ],
+      "explanationVi": "năm mươi lăm bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "fifty-five pounds a month"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-1-04",
+      "type": "sentence_completion",
+      "prompt": "Joining fee: £___",
+      "answer": [
+        "20",
+        "twenty"
+      ],
+      "explanationVi": "hai mươi bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "a one-off fee of twenty pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-1-05",
+      "type": "sentence_completion",
+      "prompt": "Weekday opening time: ___ a.m.",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "explanationVi": "sáu giờ sáng.",
+      "skillTags": [
+        "listening.form",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "open at six in the morning on weekdays"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-1-06",
+      "type": "sentence_completion",
+      "prompt": "Weekend closing time: ___ p.m.",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "explanationVi": "Bẫy: 10 giờ là ngày thường; cuối tuần đóng cửa lúc 6.",
+      "skillTags": [
+        "listening.form",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "close at six"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-1-07",
+      "type": "mcq",
+      "prompt": "How long is the free induction session?",
+      "answer": "45 minutes",
+      "explanationVi": "Bốn mươi lăm phút.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "forty-five minute session"
+      },
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "30 minutes",
+        "45 minutes",
+        "60 minutes"
+      ]
+    },
+    {
+      "key": "ad-lmock-1-1-08",
+      "type": "mcq",
+      "prompt": "Where must the induction be booked?",
+      "answer": "at the front desk",
+      "explanationVi": "Đặt ở quầy lễ tân.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "book it at the front desk"
+      },
+      "options": [
+        "online",
+        "at the front desk",
+        "by phone"
+      ]
+    },
+    {
+      "key": "ad-lmock-1-1-09",
+      "type": "mcq",
+      "prompt": "Which membership includes classes?",
+      "answer": "premium",
+      "explanationVi": "Gói premium mới có lớp học.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "also gives you access to all the classes"
+      },
+      "options": [
+        "standard",
+        "premium",
+        "both"
+      ]
+    },
+    {
+      "key": "ad-lmock-1-1-10",
+      "type": "mcq",
+      "prompt": "When will Ana visit the centre?",
+      "answer": "Saturday morning",
+      "explanationVi": "Thứ Bảy buổi sáng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s16",
+        "quote": "I'll come in on Saturday morning"
+      },
+      "options": [
+        "Friday evening",
+        "Saturday morning",
+        "Sunday afternoon"
+      ]
+    }
+  ]
+}

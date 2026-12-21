@@ -552,3 +552,10 @@ test("IELTS Advanced pages open", async ({ page }) => {
   await page.goto("/ielts/advanced/writing/ad-wp-t2-algorithms");
   await expect(page.getByRole("heading", { name: /Automated decisions/ }).first()).toBeVisible();
 });
+
+test("IELTS Advanced full tests are listed", async ({ page }) => {
+  await page.goto("/tests/ielts");
+  await expect(page.getByRole("link", { name: /Listening Test 1 \(Advanced\)/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Reading Test 1 \(Advanced\)/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Mini Mock Test 1 \(Advanced\)/ })).toBeVisible();
+});

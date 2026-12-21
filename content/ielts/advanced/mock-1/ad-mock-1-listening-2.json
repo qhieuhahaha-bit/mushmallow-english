@@ -1,0 +1,328 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-language-a",
+    "titleEn": "Language, Culture and Identity",
+    "titleVi": "Ngôn ngữ, văn hoá và bản sắc",
+    "position": 5
+  },
+  "slug": "ad-mock-1-listening-2",
+  "title": "Mock Listening Part 2: A Harbour Festival",
+  "focus": "listening",
+  "position": 21,
+  "instructions": "Part 2 của mini mock: đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: giới thiệu lễ hội đèn lồng ở cảng thị trấn.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Host",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Good evening, everyone, and welcome to the talk on the Harbour Lights Festival, which takes place every November."
+      },
+      {
+        "id": "s2",
+        "speaker": "host",
+        "text": "The festival began thirty years ago as a small street party with about two hundred visitors. Last year it attracted more than sixty thousand people over three days."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "The main attraction is the parade of lanterns, which starts at seven o'clock on the Friday evening. More than four hundred lanterns are made by local schoolchildren."
+      },
+      {
+        "id": "s4",
+        "speaker": "host",
+        "text": "On Saturday, there is a food market in the old harbour, with stalls from fifteen different countries. Entry is free, though some tastings need a ticket."
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "The concert on Sunday is the only event that requires a booking, and tickets cost twelve pounds. It takes place in the town hall, which holds six hundred people."
+      },
+      {
+        "id": "s6",
+        "speaker": "host",
+        "text": "Parking is limited. We strongly encourage visitors to take the shuttle bus, which runs every ten minutes from the railway station."
+      },
+      {
+        "id": "s7",
+        "speaker": "host",
+        "text": "The festival is organised mainly by volunteers, and this year we need around eighty extra helpers, especially to guide visitors and to clean up after the events."
+      },
+      {
+        "id": "s8",
+        "speaker": "host",
+        "text": "If you'd like to volunteer, please register on our website before the end of September. In return, volunteers receive a free festival T-shirt and a meal voucher."
+      },
+      {
+        "id": "s9",
+        "speaker": "host",
+        "text": "Thank you, and I hope to see you all at the festival."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "parade",
+        "pos": "n",
+        "ipa": "/pəˈreɪd/",
+        "meaningVi": "cuộc diễu hành",
+        "example": {
+          "ref": "s3",
+          "quote": "the parade of lanterns"
+        }
+      },
+      {
+        "term": "stall",
+        "pos": "n",
+        "ipa": "/stɔːl/",
+        "meaningVi": "quầy hàng",
+        "example": {
+          "ref": "s4",
+          "quote": "stalls from fifteen different countries"
+        }
+      },
+      {
+        "term": "shuttle",
+        "pos": "n",
+        "ipa": "/ˈʃʌtl/",
+        "meaningVi": "xe đưa đón",
+        "example": {
+          "ref": "s6",
+          "quote": "the shuttle bus"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lmock-1-2-01",
+      "type": "sentence_completion",
+      "prompt": "The festival started ___ years ago.",
+      "answer": [
+        "30",
+        "thirty"
+      ],
+      "explanationVi": "ba mươi năm trước.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "began thirty years ago"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ad-lmock-1-2-02",
+      "type": "sentence_completion",
+      "prompt": "Last year there were more than ___ visitors.",
+      "answer": [
+        "60000",
+        "60,000",
+        "sixty thousand"
+      ],
+      "explanationVi": "sáu mươi nghìn.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "more than sixty thousand people"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-2-03",
+      "type": "sentence_completion",
+      "prompt": "The lantern parade starts at ___ p.m. on Friday.",
+      "answer": [
+        "7",
+        "seven"
+      ],
+      "explanationVi": "bảy giờ.",
+      "skillTags": [
+        "listening.completion",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "starts at seven o'clock"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-2-04",
+      "type": "sentence_completion",
+      "prompt": "Lanterns are made by local ___.",
+      "answer": [
+        "schoolchildren",
+        "children"
+      ],
+      "explanationVi": "học sinh địa phương.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "made by local schoolchildren"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-2-05",
+      "type": "sentence_completion",
+      "prompt": "The food market has stalls from ___ countries.",
+      "answer": [
+        "15",
+        "fifteen"
+      ],
+      "explanationVi": "mười lăm nước.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "fifteen different countries"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lmock-1-2-06",
+      "type": "mcq",
+      "prompt": "Which event needs a booking?",
+      "answer": "the Sunday concert",
+      "explanationVi": "Chỉ buổi hoà nhạc cần đặt vé.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the only event that requires a booking"
+      },
+      "group": "Questions 16–20: Choose the correct letter, A, B or C.",
+      "options": [
+        "the parade",
+        "the food market",
+        "the Sunday concert"
+      ]
+    },
+    {
+      "key": "ad-lmock-1-2-07",
+      "type": "mcq",
+      "prompt": "How much is a concert ticket?",
+      "answer": "£12",
+      "explanationVi": "Mười hai bảng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "tickets cost twelve pounds"
+      },
+      "options": [
+        "£10",
+        "£12",
+        "£20"
+      ]
+    },
+    {
+      "key": "ad-lmock-1-2-08",
+      "type": "mcq",
+      "prompt": "How often does the shuttle bus run?",
+      "answer": "every 10 minutes",
+      "explanationVi": "Mười phút một chuyến.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "every ten minutes"
+      },
+      "options": [
+        "every 5 minutes",
+        "every 10 minutes",
+        "every 20 minutes"
+      ]
+    },
+    {
+      "key": "ad-lmock-1-2-09",
+      "type": "mcq",
+      "prompt": "How many extra helpers are needed?",
+      "answer": "about 80",
+      "explanationVi": "Khoảng tám mươi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "around eighty extra helpers"
+      },
+      "options": [
+        "about 40",
+        "about 60",
+        "about 80"
+      ]
+    },
+    {
+      "key": "ad-lmock-1-2-10",
+      "type": "mcq",
+      "prompt": "What do volunteers receive?",
+      "answer": "a T-shirt and a meal voucher",
+      "explanationVi": "Áo và phiếu ăn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "a free festival T-shirt and a meal voucher"
+      },
+      "options": [
+        "a T-shirt and a meal voucher",
+        "a free ticket",
+        "a certificate"
+      ]
+    }
+  ]
+}
