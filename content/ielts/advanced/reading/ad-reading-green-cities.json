@@ -1,0 +1,357 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-economy-a",
+    "titleEn": "Economics and Inequality",
+    "titleVi": "Kinh tế và bất bình đẳng",
+    "position": 4
+  },
+  "slug": "ad-reading-green-cities",
+  "title": "Green Space in the Modern City",
+  "focus": "reading",
+  "position": 5,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Green Space in the Modern City",
+    "introVi": "Bài đọc khoảng 356 từ. Độ khó cao (C1).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Cities have long tried to bring nature indoors, from the parks of eighteenth-century capitals to the rooftop gardens now appearing on office towers. The enthusiasm is not merely aesthetic. A growing body of research suggests that urban green space can lower summer temperatures, absorb rainwater and improve the mental health of residents. Planners increasingly describe it as infrastructure, as essential as roads or drains, rather than as a luxury."
+      },
+      {
+        "label": "B",
+        "text": "The cooling effect is the best documented. Dark surfaces such as asphalt absorb heat and release it slowly, creating what is known as an urban heat island, in which a city can be several degrees warmer than the surrounding countryside. Trees help in two ways: their canopies provide shade, and the water they release into the air cools it as it evaporates. Studies in several cities find that streets with mature trees can be markedly cooler than comparable streets without them, though the size of the effect varies with climate."
+      },
+      {
+        "label": "C",
+        "text": "Flood management is a second benefit. Hard surfaces force rain to run quickly into drains, which can be overwhelmed by sudden storms. Soil and vegetation, by contrast, soak up water and release it slowly. Some cities have therefore replaced stretches of pavement with planted channels, a measure that is often cheaper than enlarging underground pipes. Engineers caution, however, that green solutions complement rather than replace conventional drainage when rainfall is extreme."
+      },
+      {
+        "label": "D",
+        "text": "The social benefits are harder to measure. Residents living near parks tend to report better wellbeing, but it is difficult to separate the influence of the park from that of income, since wealthier neighbourhoods usually have more green space to begin with. A further paradox has been noted: improving a neighbourhood's parks can raise property prices and push out the very residents who were meant to benefit, a process sometimes called green gentrification."
+      },
+      {
+        "label": "E",
+        "text": "None of this means that green space is a cure-all. Trees need water, maintenance and room for their roots, and poorly chosen species can die within years. The most successful schemes, researchers argue, involve local communities in planning and budget for upkeep from the start, rather than treating planting as a one-off event."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "aesthetic",
+        "pos": "adj",
+        "ipa": "/iːsˈθetɪk/",
+        "meaningVi": "thuộc thẩm mỹ",
+        "example": {
+          "ref": "A",
+          "quote": "not merely aesthetic"
+        }
+      },
+      {
+        "term": "canopy",
+        "pos": "n",
+        "ipa": "/ˈkænəpi/",
+        "meaningVi": "tán cây",
+        "example": {
+          "ref": "B",
+          "quote": "their canopies provide shade"
+        }
+      },
+      {
+        "term": "evaporate",
+        "pos": "v",
+        "ipa": "/ɪˈvæpəreɪt/",
+        "meaningVi": "bay hơi",
+        "example": {
+          "ref": "B",
+          "quote": "as it evaporates"
+        }
+      },
+      {
+        "term": "vegetation",
+        "pos": "n",
+        "ipa": "/ˌvedʒɪˈteɪʃn/",
+        "meaningVi": "thảm thực vật",
+        "example": {
+          "ref": "C",
+          "quote": "Soil and vegetation"
+        }
+      },
+      {
+        "term": "upkeep",
+        "pos": "n",
+        "ipa": "/ˈʌpkiːp/",
+        "meaningVi": "việc bảo dưỡng",
+        "example": {
+          "ref": "E",
+          "quote": "budget for upkeep"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "rather than (thay vì)",
+        "explanationVi": "Đối lập hai lựa chọn, ý chính đứng trước.",
+        "example": {
+          "ref": "A",
+          "quote": "as essential as roads or drains, rather than as a luxury"
+        },
+        "moreEn": "We chose to walk rather than drive.",
+        "mistakeVi": "Sau 'rather than' dùng cùng dạng từ với vế trước."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; mô tả chung về đảo nhiệt đô thị và quản lý lũ, không trích số liệu cụ thể."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-r05-01",
+      "type": "mcq",
+      "prompt": "Planners increasingly regard urban green space as",
+      "answer": "a form of infrastructure",
+      "explanationVi": "Đoạn A: được coi là hạ tầng.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "a luxury for the wealthy",
+        "a form of infrastructure",
+        "a purely decorative feature",
+        "a replacement for roads"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "as essential as roads or drains"
+      },
+      "group": "Questions 1–5: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "ad-r05-02",
+      "type": "mcq",
+      "prompt": "According to paragraph B, trees cool streets by",
+      "answer": "providing shade and releasing water vapour",
+      "explanationVi": "Đoạn B: bóng râm và hơi nước.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "blocking all wind",
+        "providing shade and releasing water vapour",
+        "absorbing heat from asphalt",
+        "reflecting sunlight upwards"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "their canopies provide shade, and the water they release into the air cools it as it evaporates"
+      }
+    },
+    {
+      "key": "ad-r05-03",
+      "type": "mcq",
+      "prompt": "The writer says that the cooling effect of trees",
+      "answer": "varies with climate",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "is identical in every climate",
+        "has never been measured",
+        "varies with climate",
+        "is smaller than in rural areas"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "the size of the effect varies with climate"
+      }
+    },
+    {
+      "key": "ad-r05-04",
+      "type": "mcq",
+      "prompt": "Engineers warn that green drainage solutions",
+      "answer": "do not fully replace conventional drainage in extreme rain",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "are always more costly",
+        "cannot work in cities",
+        "do not fully replace conventional drainage in extreme rain",
+        "should replace underground pipes"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "complement rather than replace conventional drainage when rainfall is extreme"
+      }
+    },
+    {
+      "key": "ad-r05-05",
+      "type": "mcq",
+      "prompt": "What is the 'paradox' described in paragraph D?",
+      "answer": "Better parks may displace the residents they were meant to help",
+      "explanationVi": "Đoạn D: green gentrification.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Parks reduce wellbeing",
+        "Better parks may displace the residents they were meant to help",
+        "Wealthy areas have no parks",
+        "Property prices fall near parks"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "push out the very residents who were meant to benefit"
+      }
+    },
+    {
+      "key": "ad-r05-06",
+      "type": "tfng",
+      "prompt": "Asphalt releases absorbed heat slowly.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "absorb heat and release it slowly"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ad-r05-07",
+      "type": "tfng",
+      "prompt": "Planted channels are always cheaper than enlarging pipes.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn C: 'often cheaper', không phải luôn luôn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "often cheaper than enlarging underground pipes"
+      }
+    },
+    {
+      "key": "ad-r05-08",
+      "type": "tfng",
+      "prompt": "Wealthier neighbourhoods usually have more green space.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "wealthier neighbourhoods usually have more green space to begin with"
+      }
+    },
+    {
+      "key": "ad-r05-09",
+      "type": "tfng",
+      "prompt": "Rooftop gardens reduce crime in office districts.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không đề cập tội phạm.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "ad-r05-10",
+      "type": "sentence_completion",
+      "prompt": "Dark surfaces help create an urban heat ___.",
+      "answer": [
+        "island"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "urban heat island"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ad-r05-11",
+      "type": "sentence_completion",
+      "prompt": "Hard surfaces force rain to run quickly into ___.",
+      "answer": [
+        "drains"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "run quickly into drains"
+      }
+    },
+    {
+      "key": "ad-r05-12",
+      "type": "sentence_completion",
+      "prompt": "Poorly chosen species can ___ within years.",
+      "answer": [
+        "die"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "poorly chosen species can die within years"
+      }
+    },
+    {
+      "key": "ad-r05-13",
+      "type": "sentence_completion",
+      "prompt": "Successful schemes budget for ___ from the start.",
+      "answer": [
+        "upkeep"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "budget for upkeep from the start"
+      }
+    }
+  ]
+}
