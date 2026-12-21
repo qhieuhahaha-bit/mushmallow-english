@@ -1,0 +1,121 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 9,
+  "estMinutes": 20,
+  "tags": [
+    "conditionals",
+    "linking",
+    "unless"
+  ],
+  "slug": "iu-alternatives-to-if",
+  "titleEn": "Alternatives to If in Conditionals",
+  "titleVi": "Các từ thay if: unless, provided that, as long as, otherwise",
+  "summary": "Unless, provided that, as long as, on condition that, otherwise và suppose giúp câu điều kiện đa dạng và chính xác hơn.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Các từ thay thế"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ",
+        "Nghĩa",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "unless",
+          "trừ khi (= if not)",
+          "We will go unless it rains."
+        ],
+        [
+          "provided that / providing",
+          "miễn là",
+          "You can borrow it provided that you return it."
+        ],
+        [
+          "as long as",
+          "miễn là, chừng nào",
+          "As long as you try, you will improve."
+        ],
+        [
+          "on condition that",
+          "với điều kiện",
+          "I will lend it on condition that you are careful."
+        ],
+        [
+          "otherwise",
+          "nếu không thì",
+          "Hurry up; otherwise we'll be late."
+        ],
+        [
+          "suppose / supposing",
+          "giả sử",
+          "Suppose you lost your job, what would you do?"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "You can use the library provided that you have a student card.",
+      "vi": "Bạn được dùng thư viện miễn là có thẻ sinh viên.",
+      "highlight": [
+        "provided that you have"
+      ],
+      "analysis": [],
+      "comment": "Provided that = only if."
+    },
+    {
+      "type": "example",
+      "en": "Unless the weather improves, the match will be cancelled.",
+      "vi": "Nếu thời tiết không khá hơn thì trận đấu sẽ bị huỷ.",
+      "highlight": [
+        "Unless the weather improves"
+      ],
+      "analysis": [],
+      "comment": "Unless = if ... not."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Cẩn thận với unless",
+      "text": "Sau *unless* không dùng phủ định: *Unless you don't go* là sai. Dùng *Unless you go.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Unless it doesn't rain, we will go.",
+      "right": "Unless it rains, we will go.",
+      "explanation": "Unless đã mang nghĩa phủ định."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Otherwise you hurry, you'll be late.",
+      "right": "Hurry; otherwise, you'll be late.",
+      "explanation": "Otherwise không đứng trước mệnh đề điều kiện."
+    }
+  ]
+}

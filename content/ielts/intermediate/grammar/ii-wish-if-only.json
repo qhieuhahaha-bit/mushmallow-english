@@ -1,0 +1,106 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "grammar",
+  "position": 11,
+  "estMinutes": 20,
+  "tags": [
+    "wish",
+    "if only",
+    "unreal"
+  ],
+  "slug": "ii-wish-if-only",
+  "titleEn": "Wish and If Only",
+  "titleVi": "Wish và If only: ước muốn ở hiện tại và quá khứ",
+  "summary": "Wish / if only diễn tả điều ước không có thật. Hiện tại dùng quá khứ đơn; quá khứ dùng quá khứ hoàn thành; mong ai đó thay đổi dùng would.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Ba cách dùng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ý nghĩa",
+        "Cấu trúc",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Ước về hiện tại",
+          "wish + past simple",
+          "I wish I had more time."
+        ],
+        [
+          "Ước về quá khứ",
+          "wish + past perfect",
+          "I wish I had studied harder."
+        ],
+        [
+          "Mong ai/cái gì thay đổi",
+          "wish + would + V",
+          "I wish it would stop raining."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "I wish I lived closer to the city centre.",
+      "vi": "Tôi ước mình sống gần trung tâm hơn.",
+      "highlight": [
+        "I wish I lived"
+      ],
+      "analysis": [],
+      "comment": "Hiện tại không có thật: dùng quá khứ đơn."
+    },
+    {
+      "type": "example",
+      "en": "If only I had left earlier, I wouldn't have missed the train.",
+      "vi": "Giá mà tôi đi sớm hơn thì đã không lỡ tàu.",
+      "highlight": [
+        "If only I had left"
+      ],
+      "analysis": [],
+      "comment": "Tiếc nuối về quá khứ."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Dùng were",
+      "text": "Với wish, nhiều người vẫn dùng *were* cho mọi chủ ngữ: *I wish I were taller.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "I wish I have a car.",
+      "right": "I wish I had a car.",
+      "explanation": "Sau wish về hiện tại dùng quá khứ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I wish he will come.",
+      "right": "I wish he would come.",
+      "explanation": "Dùng would, không dùng will."
+    }
+  ]
+}
