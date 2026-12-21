@@ -1,0 +1,352 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-banking-u",
+    "titleEn": "Banking and Personal Finance",
+    "titleVi": "Ngân hàng và tài chính cá nhân",
+    "position": 51
+  },
+  "slug": "iu-reading-money-skills",
+  "title": "Learning to Manage Money",
+  "focus": "reading",
+  "position": 7,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Learning to Manage Money",
+    "introVi": "Bài đọc khoảng 280 từ. Độ khó khá cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Surveys in many countries show that a large proportion of adults could not cover an unexpected expense of a few hundred pounds without borrowing. Yet financial planning is rarely taught in schools. As a result, many people reach adulthood without understanding concepts such as interest, inflation or the cost of credit."
+      },
+      {
+        "label": "B",
+        "text": "Interest works in two directions. When you save, a bank pays you for the use of your money; when you borrow, you pay the bank. The difference matters enormously over time. Money that earns interest grows steadily, while debt on a credit card, where rates can be very high, can double in a few years if only the minimum payment is made."
+      },
+      {
+        "label": "C",
+        "text": "Inflation complicates the picture. If prices rise by three per cent a year, money kept at home or in an account paying less than three per cent loses purchasing power, even though the number on the statement appears unchanged. For this reason, some advisers recommend that long-term savings be invested, accepting a degree of risk in exchange for a higher expected return."
+      },
+      {
+        "label": "D",
+        "text": "Not everyone agrees that education alone is the solution. Critics argue that for people on low incomes, the problem is not a lack of knowledge but a lack of money. Telling someone to save when they cannot meet basic bills, they say, misses the point. Supporters reply that knowledge helps people make the most of the little they have."
+      },
+      {
+        "label": "E",
+        "text": "A number of countries have therefore combined education with practical measures, such as automatic enrolment in pension schemes. Evidence suggests that when saving becomes the default, participation rises sharply. The approach respects individual choice, since people can opt out, while nudging them towards a sensible habit."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "proportion",
+        "pos": "n",
+        "ipa": "/prəˈpɔːʃn/",
+        "meaningVi": "tỷ lệ",
+        "example": {
+          "ref": "A",
+          "quote": "a large proportion of adults"
+        }
+      },
+      {
+        "term": "credit",
+        "pos": "n",
+        "ipa": "/ˈkredɪt/",
+        "meaningVi": "tín dụng",
+        "example": {
+          "ref": "A",
+          "quote": "the cost of credit"
+        }
+      },
+      {
+        "term": "enrolment",
+        "pos": "n",
+        "ipa": "/ɪnˈrəʊlmənt/",
+        "meaningVi": "việc ghi danh",
+        "example": {
+          "ref": "E",
+          "quote": "automatic enrolment"
+        }
+      },
+      {
+        "term": "nudge",
+        "pos": "v",
+        "ipa": "/nʌdʒ/",
+        "meaningVi": "thúc nhẹ",
+        "example": {
+          "ref": "E",
+          "quote": "nudging them towards"
+        }
+      },
+      {
+        "term": "participation",
+        "pos": "n",
+        "ipa": "/pɑːˌtɪsɪˈpeɪʃn/",
+        "meaningVi": "sự tham gia",
+        "example": {
+          "ref": "E",
+          "quote": "participation rises sharply"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "while (đối lập)",
+        "explanationVi": "Nối hai vế tương phản.",
+        "example": {
+          "ref": "B",
+          "quote": "Money that earns interest grows steadily, while debt on a credit card"
+        },
+        "moreEn": "Prices rose, while wages stayed flat.",
+        "mistakeVi": "While đứng giữa hoặc đầu câu, dùng dấu phẩy."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; ví dụ lãi suất và lạm phát chỉ minh hoạ, không phải lời khuyên tài chính."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-r07-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "A gap in what people are taught",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A gap in what people are taught",
+        "How interest helps and harms",
+        "How rising prices erode savings",
+        "Doubts about education as a cure",
+        "Using defaults to build habits",
+        "How banks decide who gets a loan",
+        "The history of money"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "iu-r07-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "How interest helps and harms",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A gap in what people are taught",
+        "How interest helps and harms",
+        "How rising prices erode savings",
+        "Doubts about education as a cure",
+        "Using defaults to build habits",
+        "How banks decide who gets a loan",
+        "The history of money"
+      ]
+    },
+    {
+      "key": "iu-r07-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "How rising prices erode savings",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A gap in what people are taught",
+        "How interest helps and harms",
+        "How rising prices erode savings",
+        "Doubts about education as a cure",
+        "Using defaults to build habits",
+        "How banks decide who gets a loan",
+        "The history of money"
+      ]
+    },
+    {
+      "key": "iu-r07-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Doubts about education as a cure",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A gap in what people are taught",
+        "How interest helps and harms",
+        "How rising prices erode savings",
+        "Doubts about education as a cure",
+        "Using defaults to build habits",
+        "How banks decide who gets a loan",
+        "The history of money"
+      ]
+    },
+    {
+      "key": "iu-r07-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Using defaults to build habits",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A gap in what people are taught",
+        "How interest helps and harms",
+        "How rising prices erode savings",
+        "Doubts about education as a cure",
+        "Using defaults to build habits",
+        "How banks decide who gets a loan",
+        "The history of money"
+      ]
+    },
+    {
+      "key": "iu-r07-06",
+      "type": "tfng",
+      "prompt": "Financial planning is regularly taught in schools.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A: hiếm khi được dạy.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "rarely taught in schools"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "iu-r07-07",
+      "type": "tfng",
+      "prompt": "Credit card debt can double in a few years if only the minimum is paid.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "can double in a few years"
+      }
+    },
+    {
+      "key": "iu-r07-08",
+      "type": "tfng",
+      "prompt": "Inflation makes savings worth less even when the statement number is unchanged.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "loses purchasing power, even though the number on the statement appears unchanged"
+      }
+    },
+    {
+      "key": "iu-r07-09",
+      "type": "tfng",
+      "prompt": "Automatic enrolment is compulsory in every country.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài nói người ta có thể rút lui, không nói bắt buộc ở mọi nước.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "iu-r07-10",
+      "type": "sentence_completion",
+      "prompt": "Debt on a credit card can have very high ___.",
+      "answer": [
+        "rates"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "rates can be very high"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "iu-r07-11",
+      "type": "sentence_completion",
+      "prompt": "Savings may lose purchasing ___ when prices rise.",
+      "answer": [
+        "power"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "loses purchasing power"
+      }
+    },
+    {
+      "key": "iu-r07-12",
+      "type": "sentence_completion",
+      "prompt": "Critics say the problem for low earners is a lack of ___.",
+      "answer": [
+        "money"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "a lack of money"
+      }
+    },
+    {
+      "key": "iu-r07-13",
+      "type": "sentence_completion",
+      "prompt": "When saving becomes the ___, participation rises sharply.",
+      "answer": [
+        "default"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "saving becomes the default"
+      }
+    }
+  ]
+}
