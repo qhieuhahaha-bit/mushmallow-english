@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-hedging-modality-quiz",
+  "title": "Kiểm tra: Hedging và động từ tình thái trong văn viết học thuật",
+  "focus": "grammar",
+  "lessonSlug": "ad-hedging-modality",
+  "position": 9,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-g09-01",
+      "type": "mcq",
+      "prompt": "Which sentence is most appropriately cautious?",
+      "answer": "The policy may fail.",
+      "explanationVi": "May là tình thái làm giảm mức chắc chắn.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "options": [
+        "The policy will fail.",
+        "The policy may fail.",
+        "The policy is a failure.",
+        "The policy fails always."
+      ]
+    },
+    {
+      "key": "ad-g09-02",
+      "type": "mcq",
+      "prompt": "The results ___ to suggest a link between sleep and memory.",
+      "answer": "appear",
+      "explanationVi": "Appear to dùng để hedging.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "options": [
+        "appear",
+        "are",
+        "prove",
+        "do"
+      ]
+    },
+    {
+      "key": "ad-g09-03",
+      "type": "mcq",
+      "prompt": "Which is NOT a hedging device?",
+      "answer": "certainly",
+      "explanationVi": "Certainly làm tăng độ chắc chắn.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "options": [
+        "tend to",
+        "arguably",
+        "certainly",
+        "it is likely that"
+      ]
+    },
+    {
+      "key": "ad-g09-04",
+      "type": "mcq",
+      "prompt": "Choose the best revision: 'Social media causes depression.'",
+      "answer": "Social media may be associated with depression.",
+      "explanationVi": "Nhận định thận trọng, tránh nhân quả tuyệt đối.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Social media always causes depression.",
+        "Social media may be associated with depression.",
+        "Social media is depression.",
+        "Social media never helps."
+      ]
+    },
+    {
+      "key": "ad-g09-05",
+      "type": "mcq",
+      "prompt": "Which phrase limits the scope of a claim?",
+      "answer": "in many cases",
+      "explanationVi": "Giới hạn phạm vi khẳng định.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "options": [
+        "in many cases",
+        "absolutely",
+        "without doubt",
+        "entirely"
+      ]
+    },
+    {
+      "key": "ad-g09-06",
+      "type": "mcq",
+      "prompt": "The effect is ___ larger in cities than in rural areas.",
+      "answer": "arguably",
+      "explanationVi": "Arguably = có thể cho là.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "options": [
+        "arguably",
+        "never",
+        "impossibly",
+        "evidently not"
+      ]
+    },
+    {
+      "key": "ad-g09-07",
+      "type": "gap_fill",
+      "prompt": "There is some ___ that exercise improves mood. Write one word.",
+      "answer": [
+        "evidence"
+      ],
+      "explanationVi": "There is some evidence that.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ad-g09-08",
+      "type": "gap_fill",
+      "prompt": "Young people ___ (tend / to) to adopt new technology faster. Write the missing word.",
+      "answer": [
+        "tend"
+      ],
+      "explanationVi": "tend to + V.",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

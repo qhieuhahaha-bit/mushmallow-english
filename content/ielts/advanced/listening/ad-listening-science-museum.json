@@ -1,0 +1,327 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-science-a",
+    "titleEn": "Science, Ethics and Technology",
+    "titleVi": "Khoa học, đạo đức và công nghệ",
+    "position": 3
+  },
+  "slug": "ad-listening-science-museum",
+  "title": "An Orientation at a Science Museum",
+  "focus": "listening",
+  "position": 7,
+  "instructions": "Section 2: một bài độc thoại. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: hướng dẫn viên giới thiệu bảo tàng khoa học và công nghiệp.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome to the Meridian Museum of Science and Industry. I'll begin with a brief orientation so that you can make the most of your visit."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The museum is housed in a former railway warehouse, which opened to the public in 1983 after a ten-year restoration. The original iron roof has been preserved."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "On the ground floor you will find the Transport Hall, where the centrepiece is a steam locomotive built in 1892. Visitors are welcome to climb into the driver's cabin, but only on weekends."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "The first floor is devoted to computing. The oldest exhibit is a mechanical calculator from the 1850s, and nearby you can try a replica of an early programmable machine."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "On the second floor is the Energy Gallery, which has recently been refurbished. Please note that it is closed until the end of March, so you may wish to return after that."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "The cafe is on the lower level and serves hot meals until three o'clock. If you bring your own sandwiches, you may eat them in the courtyard, but not in the galleries."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Guided tours leave from the main entrance every hour. Each lasts forty minutes and there is no extra charge, although numbers are limited to twenty-five per tour."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "Finally, please be aware that flash photography is not permitted near the older exhibits, because the light can damage fragile materials. Enjoy your visit."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "restoration",
+        "pos": "n",
+        "ipa": "/ˌrestəˈreɪʃn/",
+        "meaningVi": "sự trùng tu",
+        "example": {
+          "ref": "s2",
+          "quote": "a ten-year restoration"
+        }
+      },
+      {
+        "term": "centrepiece",
+        "pos": "n",
+        "ipa": "/ˈsentəpiːs/",
+        "meaningVi": "vật trung tâm",
+        "example": {
+          "ref": "s3",
+          "quote": "the centrepiece is a steam locomotive"
+        }
+      },
+      {
+        "term": "refurbish",
+        "pos": "v",
+        "ipa": "/ˌriːˈfɜːbɪʃ/",
+        "meaningVi": "tân trang",
+        "example": {
+          "ref": "s5",
+          "quote": "recently been refurbished"
+        }
+      },
+      {
+        "term": "replica",
+        "pos": "n",
+        "ipa": "/ˈreplɪkə/",
+        "meaningVi": "bản sao",
+        "example": {
+          "ref": "s4",
+          "quote": "a replica of an early programmable machine"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lscience-museum-01",
+      "type": "sentence_completion",
+      "prompt": "The museum opened to the public in ___.",
+      "answer": [
+        "1983"
+      ],
+      "explanationVi": "mở cửa năm 1983.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "opened to the public in 1983"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ad-lscience-museum-02",
+      "type": "sentence_completion",
+      "prompt": "The original iron ___ has been preserved.",
+      "answer": [
+        "roof"
+      ],
+      "explanationVi": "mái sắt gốc.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "The original iron roof has been preserved"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lscience-museum-03",
+      "type": "sentence_completion",
+      "prompt": "The steam locomotive was built in ___.",
+      "answer": [
+        "1892"
+      ],
+      "explanationVi": "đầu máy xe lửa 1892.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "built in 1892"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lscience-museum-04",
+      "type": "sentence_completion",
+      "prompt": "The oldest computing exhibit is a mechanical ___.",
+      "answer": [
+        "calculator"
+      ],
+      "explanationVi": "máy tính cơ học.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "a mechanical calculator"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lscience-museum-05",
+      "type": "sentence_completion",
+      "prompt": "Each guided tour lasts ___ minutes.",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanationVi": "bốn mươi phút.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "lasts forty minutes"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lscience-museum-06",
+      "type": "mcq",
+      "prompt": "When can visitors climb into the locomotive cabin?",
+      "answer": "only on weekends",
+      "explanationVi": "Chỉ cuối tuần.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "but only on weekends"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "on weekdays",
+        "only on weekends",
+        "never"
+      ]
+    },
+    {
+      "key": "ad-lscience-museum-07",
+      "type": "mcq",
+      "prompt": "Why might visitors return after March?",
+      "answer": "The Energy Gallery is closed until then.",
+      "explanationVi": "Phòng trưng bày năng lượng đóng đến cuối tháng Ba.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "closed until the end of March"
+      },
+      "options": [
+        "The cafe will reopen.",
+        "The Energy Gallery is closed until then.",
+        "The tours are full."
+      ]
+    },
+    {
+      "key": "ad-lscience-museum-08",
+      "type": "mcq",
+      "prompt": "Where may visitors eat their own sandwiches?",
+      "answer": "in the courtyard",
+      "explanationVi": "Trong sân.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "in the courtyard, but not in the galleries"
+      },
+      "options": [
+        "in the galleries",
+        "in the courtyard",
+        "in the Transport Hall"
+      ]
+    },
+    {
+      "key": "ad-lscience-museum-09",
+      "type": "mcq",
+      "prompt": "How many people may join each tour?",
+      "answer": "25",
+      "explanationVi": "Hai mươi lăm người.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "limited to twenty-five per tour"
+      },
+      "options": [
+        "15",
+        "25",
+        "40"
+      ]
+    },
+    {
+      "key": "ad-lscience-museum-10",
+      "type": "mcq",
+      "prompt": "Why is flash photography not permitted near older exhibits?",
+      "answer": "The light can damage fragile materials.",
+      "explanationVi": "Ánh sáng làm hỏng vật liệu dễ vỡ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "the light can damage fragile materials"
+      },
+      "options": [
+        "It disturbs visitors.",
+        "The light can damage fragile materials.",
+        "It is too slow."
+      ]
+    }
+  ]
+}
