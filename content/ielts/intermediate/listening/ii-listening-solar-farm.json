@@ -1,0 +1,325 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-energy-i",
+    "titleEn": "Energy and Resources",
+    "titleVi": "Năng lượng và tài nguyên",
+    "position": 43
+  },
+  "slug": "ii-listening-solar-farm",
+  "title": "A Tour of a Solar Farm",
+  "focus": "listening",
+  "position": 5,
+  "instructions": "Section 2: một bài độc thoại. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: hướng dẫn viên giới thiệu một trang trại điện mặt trời.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Keith",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome to the Hillside Solar Farm. My name is Keith and I will be your guide this morning."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The farm opened in 2019 and covers an area of about forty hectares, which is roughly the size of sixty football pitches."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "It has more than seventy thousand panels, and on a sunny day it produces enough electricity for about eleven thousand homes."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "First, we will go to the control room, where engineers watch the output of the panels on large screens. Please stay behind the yellow line at all times."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "After that, we will walk along the main path to the battery building. The batteries store power so that it can be used in the evening when the sun has set."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "Some visitors ask about the sheep that you can see between the panels. They are not decoration. They eat the grass and so save the farm the cost of cutting it."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Photography is allowed outside, but please do not take pictures inside the control room for safety reasons."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "The tour lasts about ninety minutes. At the end, there is a small cafe beside the car park, and you can buy books and souvenirs in the shop."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "If you would like to receive our newsletter, please write your email address on the list at the exit. Now, if everyone is ready, let's begin."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "hectare",
+        "pos": "n",
+        "ipa": "/ˈhekteə(r)/",
+        "meaningVi": "héc-ta",
+        "example": {
+          "ref": "s2",
+          "quote": "forty hectares"
+        }
+      },
+      {
+        "term": "output",
+        "pos": "n",
+        "ipa": "/ˈaʊtpʊt/",
+        "meaningVi": "sản lượng",
+        "example": {
+          "ref": "s4",
+          "quote": "the output of the panels"
+        }
+      },
+      {
+        "term": "souvenir",
+        "pos": "n",
+        "ipa": "/ˌsuːvəˈnɪə(r)/",
+        "meaningVi": "quà lưu niệm",
+        "example": {
+          "ref": "s8",
+          "quote": "books and souvenirs"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lsolar-farm-01",
+      "type": "sentence_completion",
+      "prompt": "The farm opened in ___.",
+      "answer": [
+        "2019"
+      ],
+      "explanationVi": "mở cửa năm 2019.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "opened in 2019"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ii-lsolar-farm-02",
+      "type": "sentence_completion",
+      "prompt": "The farm covers about ___ hectares.",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanationVi": "khoảng bốn mươi héc-ta.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "about forty hectares"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsolar-farm-03",
+      "type": "sentence_completion",
+      "prompt": "There are more than ___ thousand panels.",
+      "answer": [
+        "70",
+        "seventy"
+      ],
+      "explanationVi": "hơn bảy mươi nghìn tấm.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "more than seventy thousand panels"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsolar-farm-04",
+      "type": "sentence_completion",
+      "prompt": "Visitors must stay behind the ___ line.",
+      "answer": [
+        "yellow"
+      ],
+      "explanationVi": "vạch vàng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "behind the yellow line"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsolar-farm-05",
+      "type": "sentence_completion",
+      "prompt": "The tour lasts about ___ minutes.",
+      "answer": [
+        "90",
+        "ninety"
+      ],
+      "explanationVi": "khoảng chín mươi phút.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "about ninety minutes"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsolar-farm-06",
+      "type": "mcq",
+      "prompt": "Why does the farm have batteries?",
+      "answer": "to store power for the evening",
+      "explanationVi": "Lưu điện cho buổi tối.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "used in the evening when the sun has set"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "to light the paths",
+        "to store power for the evening",
+        "to cool the panels"
+      ]
+    },
+    {
+      "key": "ii-lsolar-farm-07",
+      "type": "mcq",
+      "prompt": "Why are there sheep between the panels?",
+      "answer": "they eat the grass",
+      "explanationVi": "Cừu ăn cỏ, tiết kiệm chi phí cắt cỏ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "They eat the grass"
+      },
+      "options": [
+        "for decoration",
+        "they eat the grass",
+        "they protect the panels"
+      ]
+    },
+    {
+      "key": "ii-lsolar-farm-08",
+      "type": "mcq",
+      "prompt": "Where must visitors not take photographs?",
+      "answer": "in the control room",
+      "explanationVi": "Không chụp trong phòng điều khiển.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "do not take pictures inside the control room"
+      },
+      "options": [
+        "outside",
+        "in the control room",
+        "in the cafe"
+      ]
+    },
+    {
+      "key": "ii-lsolar-farm-09",
+      "type": "mcq",
+      "prompt": "Where is the cafe?",
+      "answer": "beside the car park",
+      "explanationVi": "Cạnh bãi đỗ xe.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "beside the car park"
+      },
+      "options": [
+        "beside the car park",
+        "next to the batteries",
+        "at the exit gate"
+      ]
+    },
+    {
+      "key": "ii-lsolar-farm-10",
+      "type": "mcq",
+      "prompt": "What can visitors do at the exit?",
+      "answer": "join the newsletter list",
+      "explanationVi": "Ghi email vào danh sách.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "write your email address on the list at the exit"
+      },
+      "options": [
+        "buy tickets",
+        "join the newsletter list",
+        "return helmets"
+      ]
+    }
+  ]
+}

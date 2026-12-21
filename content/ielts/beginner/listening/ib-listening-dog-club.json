@@ -1,0 +1,370 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-pets",
+    "titleEn": "Pets and Animals at Home",
+    "titleVi": "Thú cưng trong nhà",
+    "position": 40
+  },
+  "slug": "ib-listening-dog-club",
+  "title": "Joining a Dog Walking Club",
+  "focus": "listening",
+  "position": 8,
+  "instructions": "Section 1: một cuộc hội thoại đời thường. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: cuộc gọi đăng ký tham gia nhóm dắt chó đi dạo.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "anna",
+        "name": "Anna",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Good morning, Happy Paws Pet Club. How can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "anna",
+        "text": "Hello. I would like to join the dog walking group for my dog."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Of course. What is your name, please?"
+      },
+      {
+        "id": "s4",
+        "speaker": "anna",
+        "text": "Anna Walker. That's W-A-L-K-E-R."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "And what is your dog's name?"
+      },
+      {
+        "id": "s6",
+        "speaker": "anna",
+        "text": "His name is Max. He is a young dog, only eight months old."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "What kind of dog is he?"
+      },
+      {
+        "id": "s8",
+        "speaker": "anna",
+        "text": "He is a brown labrador. He is very friendly."
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "Lovely. The group meets every Saturday at nine o'clock in Green Park."
+      },
+      {
+        "id": "s10",
+        "speaker": "anna",
+        "text": "That is perfect. How much does it cost?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "It is five pounds each time, or twenty pounds for a month."
+      },
+      {
+        "id": "s12",
+        "speaker": "anna",
+        "text": "I will pay for the month. Do I need to bring anything?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Please bring a leash and some water for your dog. We have bags for you at the park."
+      },
+      {
+        "id": "s14",
+        "speaker": "anna",
+        "text": "Great. And can I pay by card?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "Yes, you can pay by card on the first day, or online."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "leash",
+        "pos": "n",
+        "ipa": "/liːʃ/",
+        "meaningVi": "dây dắt chó",
+        "example": {
+          "ref": "s13",
+          "quote": "bring a leash"
+        }
+      },
+      {
+        "term": "friendly",
+        "pos": "adj",
+        "ipa": "/ˈfrendli/",
+        "meaningVi": "thân thiện",
+        "example": {
+          "ref": "s8",
+          "quote": "He is very friendly"
+        }
+      },
+      {
+        "term": "labrador",
+        "pos": "n",
+        "ipa": "/ˈlæbrədɔː(r)/",
+        "meaningVi": "chó labrador",
+        "example": {
+          "ref": "s8",
+          "quote": "a brown labrador"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "I would like to + V",
+        "explanationVi": "Cách nói lịch sự khi muốn làm hoặc đăng ký điều gì.",
+        "example": {
+          "ref": "s2",
+          "quote": "I would like to join the dog walking group"
+        },
+        "moreEn": "I would like to book a table.",
+        "mistakeVi": "Sai: I would like join. Đúng: I would like to join."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-ldog-club-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Walker"
+      ],
+      "explanationVi": "W-A-L-K-E-R.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "That's W-A-L-K-E-R"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ib-ldog-club-02",
+      "type": "sentence_completion",
+      "prompt": "Dog's name: ___",
+      "answer": [
+        "Max"
+      ],
+      "explanationVi": "Tên chó là Max.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "His name is Max"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-ldog-club-03",
+      "type": "sentence_completion",
+      "prompt": "Age of dog: ___ months",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "explanationVi": "Tám tháng tuổi.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "only eight months old"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-ldog-club-04",
+      "type": "sentence_completion",
+      "prompt": "Colour of dog: ___",
+      "answer": [
+        "brown"
+      ],
+      "explanationVi": "Chó màu nâu.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "a brown labrador"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-ldog-club-05",
+      "type": "sentence_completion",
+      "prompt": "Meeting time: ___ o'clock on Saturday",
+      "answer": [
+        "9",
+        "nine"
+      ],
+      "explanationVi": "Chín giờ thứ Bảy.",
+      "skillTags": [
+        "listening.form",
+        "listening.times"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "at nine o'clock"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-ldog-club-06",
+      "type": "mcq",
+      "prompt": "Where does the group meet?",
+      "answer": "Green Park",
+      "explanationVi": "Họp ở Green Park.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "in Green Park"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "Green Park",
+        "the pet shop",
+        "a school"
+      ]
+    },
+    {
+      "key": "ib-ldog-club-07",
+      "type": "mcq",
+      "prompt": "How much is it for a month?",
+      "answer": "£20",
+      "explanationVi": "Hai mươi bảng một tháng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "twenty pounds for a month"
+      },
+      "options": [
+        "£5",
+        "£20",
+        "£50"
+      ]
+    },
+    {
+      "key": "ib-ldog-club-08",
+      "type": "mcq",
+      "prompt": "What does Anna choose to pay?",
+      "answer": "for the month",
+      "explanationVi": "Chị trả theo tháng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s12",
+        "quote": "I will pay for the month"
+      },
+      "options": [
+        "each time",
+        "for the month",
+        "nothing"
+      ]
+    },
+    {
+      "key": "ib-ldog-club-09",
+      "type": "mcq",
+      "prompt": "What should Anna bring?",
+      "answer": "a leash and water",
+      "explanationVi": "Dây dắt và nước.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "bring a leash and some water"
+      },
+      "options": [
+        "a leash and water",
+        "food and a toy",
+        "a blanket"
+      ]
+    },
+    {
+      "key": "ib-ldog-club-10",
+      "type": "mcq",
+      "prompt": "How can Anna pay?",
+      "answer": "by card or online",
+      "explanationVi": "Thẻ hoặc trực tuyến.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "by card on the first day, or online"
+      },
+      "options": [
+        "only cash",
+        "by card or online",
+        "by phone only"
+      ]
+    }
+  ]
+}
