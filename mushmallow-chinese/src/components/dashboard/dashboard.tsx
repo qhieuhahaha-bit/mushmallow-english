@@ -8,12 +8,13 @@ import { Button } from "@/components/ui/button";
 import { STAGES } from "@/data/levels";
 import { useToday } from "@/lib/day";
 import { countDue, countKnown, countStreak, nextStep, stageProgress, useProgress } from "@/lib/progress";
+import type { UnitOutline } from "@/types/content";
 import type { ProgressState } from "@/types/progress";
 
 const format = (n: number) => n.toLocaleString("vi-VN");
 
-function ContinueCard({ progress }: { progress: ProgressState | null }) {
-  const step = progress && nextStep(progress);
+function ContinueCard({ progress, units }: { progress: ProgressState | null; units: UnitOutline[] }) {
+  const step = progress && nextStep(progress, units);
   const started = progress !== null && progress.lastPath !== null;
   return (
     <section
@@ -100,11 +101,11 @@ function Path({ progress }: { progress: ProgressState | null }) {
   );
 }
 
-export function Dashboard() {
+export function Dashboard({ units }: { units: UnitOutline[] }) {
   const progress = useProgress();
   return (
     <div className="grid gap-6">
-      <ContinueCard progress={progress} />
+      <ContinueCard progress={progress} units={units} />
       <Stats progress={progress} />
       <div className="mt-4">
         <Path progress={progress} />

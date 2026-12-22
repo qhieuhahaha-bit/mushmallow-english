@@ -1,0 +1,196 @@
+{
+  "id": "hsk3-02",
+  "level": 3,
+  "order": 2,
+  "title": "Học tập và công việc",
+  "titleZh": "努力",
+  "mark": "努",
+  "description": "Nói về kết quả, cuộc họp và giải quyết vấn đề.",
+  "words": [
+    {
+      "id": "hsk3-chengji",
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "meaning": "thành tích, điểm số",
+      "hanViet": "thành tích",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他这次考试的成绩很好。",
+        "pinyin": "Tā zhè cì kǎoshì de chéngjì hěn hǎo.",
+        "vi": "Kết quả thi lần này của cậu ấy rất tốt."
+      }
+    },
+    {
+      "id": "hsk3-nuli",
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "meaning": "cố gắng, chăm chỉ",
+      "hanViet": "nỗ lực",
+      "pos": ["adjective", "verb"],
+      "example": {
+        "hanzi": "只要努力，就能学好。",
+        "pinyin": "Zhǐyào nǔlì, jiù néng xuéhǎo.",
+        "vi": "Chỉ cần cố gắng là có thể học tốt."
+      }
+    },
+    {
+      "id": "hsk3-huiyi",
+      "hanzi": "会议",
+      "pinyin": "huìyì",
+      "meaning": "cuộc họp",
+      "hanViet": "hội nghị",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "会议下午三点开始。",
+        "pinyin": "Huìyì xiàwǔ sān diǎn kāishǐ.",
+        "vi": "Cuộc họp bắt đầu lúc ba giờ chiều."
+      }
+    },
+    {
+      "id": "hsk3-tongshi",
+      "hanzi": "同事",
+      "pinyin": "tóngshì",
+      "meaning": "đồng nghiệp",
+      "hanViet": "đồng sự",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我和同事一起吃午饭。",
+        "pinyin": "Wǒ hé tóngshì yìqǐ chī wǔfàn.",
+        "vi": "Tôi ăn trưa cùng đồng nghiệp."
+      }
+    },
+    {
+      "id": "hsk3-jingli",
+      "hanzi": "经理",
+      "pinyin": "jīnglǐ",
+      "meaning": "quản lý, giám đốc",
+      "hanViet": "kinh lý",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "经理今天不在办公室。",
+        "pinyin": "Jīnglǐ jīntiān bú zài bàngōngshì.",
+        "vi": "Hôm nay giám đốc không có ở văn phòng."
+      }
+    },
+    {
+      "id": "hsk3-wancheng",
+      "hanzi": "完成",
+      "pinyin": "wánchéng",
+      "meaning": "hoàn thành",
+      "hanViet": "hoàn thành",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们已经完成了工作。",
+        "pinyin": "Wǒmen yǐjīng wánchéngle gōngzuò.",
+        "vi": "Chúng tôi đã hoàn thành công việc."
+      }
+    },
+    {
+      "id": "hsk3-jiejue",
+      "hanzi": "解决",
+      "pinyin": "jiějué",
+      "meaning": "giải quyết",
+      "hanViet": "giải quyết",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这个问题终于解决了。",
+        "pinyin": "Zhège wèntí zhōngyú jiějué le.",
+        "vi": "Vấn đề này cuối cùng đã được giải quyết."
+      }
+    },
+    {
+      "id": "hsk3-renzhen",
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "meaning": "nghiêm túc, chăm chú",
+      "hanViet": "nhận chân",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "她学习非常认真。",
+        "pinyin": "Tā xuéxí fēicháng rènzhēn.",
+        "vi": "Cô ấy học rất nghiêm túc."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-02-g1",
+      "title": "Nếu… thì… với 如果…就…",
+      "structure": "如果 + điều kiện，(A) 就 + kết quả",
+      "explanation": "就 đứng sau chủ ngữ của vế thứ hai.",
+      "pitfall": "Đặt 就 sau chủ ngữ: 我就不去了, không nói 就我不去了.",
+      "examples": [
+        {
+          "hanzi": "如果明天下雨，我就不去了。",
+          "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù le.",
+          "vi": "Nếu mai mưa thì tôi không đi nữa."
+        },
+        {
+          "hanzi": "如果你有问题，就问我。",
+          "pinyin": "Rúguǒ nǐ yǒu wèntí, jiù wèn wǒ.",
+          "vi": "Nếu bạn có câu hỏi thì hỏi tôi."
+        },
+        {
+          "hanzi": "如果有时间，我们就去公园。",
+          "pinyin": "Rúguǒ yǒu shíjiān, wǒmen jiù qù gōngyuán.",
+          "vi": "Nếu có thời gian, chúng ta sẽ đi công viên."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-02-g2",
+      "title": "Ngoài… ra với 除了",
+      "structure": "除了 + A (+ 以外)，还 / 都…",
+      "explanation": "Đi với 还 hoặc 也 nghĩa là “ngoài A còn có thêm”. Đi với 都 nghĩa là “trừ A ra, tất cả đều”.",
+      "pitfall": "Chọn nhầm 还 và 都 sẽ đổi hẳn nghĩa: 还 là tính thêm A, 都 là loại A ra.",
+      "examples": [
+        {
+          "hanzi": "除了汉语以外，她还学音乐。",
+          "pinyin": "Chúle Hànyǔ yǐwài, tā hái xué yīnyuè.",
+          "vi": "Ngoài tiếng Trung, cô ấy còn học nhạc."
+        },
+        {
+          "hanzi": "除了他以外，大家都来了。",
+          "pinyin": "Chúle tā yǐwài, dàjiā dōu lái le.",
+          "vi": "Trừ anh ấy ra, mọi người đều đến."
+        },
+        {
+          "hanzi": "除了茶，我还喜欢喝咖啡。",
+          "pinyin": "Chúle chá, wǒ hái xǐhuan hē kāfēi.",
+          "vi": "Ngoài trà, tôi còn thích uống cà phê."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-02-o1",
+      "tokens": ["会议", "下午", "三点", "开始"],
+      "alternatives": [["下午", "三点", "会议", "开始"]],
+      "sentence": {
+        "hanzi": "会议下午三点开始。",
+        "pinyin": "Huìyì xiàwǔ sān diǎn kāishǐ.",
+        "vi": "Cuộc họp bắt đầu lúc ba giờ chiều."
+      }
+    },
+    {
+      "id": "hsk3-02-o2",
+      "tokens": ["如果", "明天", "下雨", "我", "就", "不去了"],
+      "alternatives": [["明天", "如果", "下雨", "我", "就", "不去了"]],
+      "sentence": {
+        "hanzi": "如果明天下雨，我就不去了。",
+        "pinyin": "Rúguǒ míngtiān xià yǔ, wǒ jiù bú qù le.",
+        "vi": "Nếu mai mưa thì tôi không đi nữa."
+      }
+    },
+    {
+      "id": "hsk3-02-o3",
+      "tokens": ["我们", "已经", "完成了", "工作"],
+      "sentence": {
+        "hanzi": "我们已经完成了工作。",
+        "pinyin": "Wǒmen yǐjīng wánchéngle gōngzuò.",
+        "vi": "Chúng tôi đã hoàn thành công việc."
+      }
+    }
+  ]
+}

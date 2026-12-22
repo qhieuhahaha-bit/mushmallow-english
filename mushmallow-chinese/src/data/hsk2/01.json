@@ -1,0 +1,173 @@
+{
+  "id": "hsk2-01",
+  "level": 2,
+  "order": 1,
+  "title": "Đi lại",
+  "titleZh": "怎么走",
+  "mark": "路",
+  "description": "Hỏi đường, nói xa gần và phương tiện.",
+  "words": [
+    {
+      "id": "hsk2-lu",
+      "hanzi": "路",
+      "pinyin": "lù",
+      "meaning": "đường",
+      "hanViet": "lộ",
+      "pos": ["noun"],
+      "example": { "hanzi": "这条路很长。", "pinyin": "Zhè tiáo lù hěn cháng.", "vi": "Con đường này rất dài." }
+    },
+    {
+      "id": "hsk2-zou",
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "meaning": "đi, đi bộ",
+      "hanViet": "tẩu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "从这儿往前走。",
+        "pinyin": "Cóng zhèr wǎng qián zǒu.",
+        "vi": "Từ đây đi thẳng về phía trước."
+      }
+    },
+    {
+      "id": "hsk2-chezhan",
+      "hanzi": "车站",
+      "pinyin": "chēzhàn",
+      "meaning": "bến xe, nhà ga",
+      "hanViet": "xa trạm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "车站在超市前面。",
+        "pinyin": "Chēzhàn zài chāoshì qiánmiàn.",
+        "vi": "Bến xe ở phía trước siêu thị."
+      }
+    },
+    {
+      "id": "hsk2-ditie",
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "meaning": "tàu điện ngầm",
+      "hanViet": "địa thiết",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我每天坐地铁上班。",
+        "pinyin": "Wǒ měi tiān zuò dìtiě shàngbān.",
+        "vi": "Hằng ngày tôi đi làm bằng tàu điện ngầm."
+      }
+    },
+    {
+      "id": "hsk2-yuan",
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "meaning": "xa",
+      "hanViet": "viễn",
+      "pos": ["adjective"],
+      "example": { "hanzi": "你家远不远？", "pinyin": "Nǐ jiā yuǎn bu yuǎn?", "vi": "Nhà bạn có xa không?" }
+    },
+    {
+      "id": "hsk2-jin",
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "meaning": "gần",
+      "hanViet": "cận",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "酒店很近，走路五分钟。",
+        "pinyin": "Jiǔdiàn hěn jìn, zǒulù wǔ fēnzhōng.",
+        "vi": "Khách sạn rất gần, đi bộ năm phút."
+      }
+    },
+    {
+      "id": "hsk2-pangbian",
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "meaning": "bên cạnh",
+      "hanViet": "bàng biên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "医院旁边有一个药店。",
+        "pinyin": "Yīyuàn pángbiān yǒu yí gè yàodiàn.",
+        "vi": "Bên cạnh bệnh viện có một hiệu thuốc."
+      }
+    },
+    {
+      "id": "hsk2-li",
+      "hanzi": "离",
+      "pinyin": "lí",
+      "meaning": "cách (khoảng cách)",
+      "hanViet": "ly",
+      "pos": ["preposition"],
+      "example": {
+        "hanzi": "我家离公司很近。",
+        "pinyin": "Wǒ jiā lí gōngsī hěn jìn.",
+        "vi": "Nhà tôi cách công ty rất gần."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-01-g1",
+      "title": "Khoảng cách với 离",
+      "structure": "A + 离 + B + 远 / 近",
+      "explanation": "离 đứng giữa hai địa điểm để nói chúng cách nhau xa hay gần.",
+      "pitfall": "Không thay 离 bằng 从. 从 chỉ điểm xuất phát, còn 离 chỉ khoảng cách.",
+      "examples": [
+        { "hanzi": "我家离学校很远。", "pinyin": "Wǒ jiā lí xuéxiào hěn yuǎn.", "vi": "Nhà tôi cách trường rất xa." },
+        { "hanzi": "车站离这儿不远。", "pinyin": "Chēzhàn lí zhèr bù yuǎn.", "vi": "Bến xe cách đây không xa." },
+        { "hanzi": "你家离公司近吗？", "pinyin": "Nǐ jiā lí gōngsī jìn ma?", "vi": "Nhà bạn có gần công ty không?" }
+      ]
+    },
+    {
+      "id": "hsk2-01-g2",
+      "title": "Từ… đến… với 从…到…",
+      "structure": "从 + A + 到 + B",
+      "explanation": "Dùng cho cả nơi chốn và thời gian.",
+      "examples": [
+        {
+          "hanzi": "从这儿到车站要十分钟。",
+          "pinyin": "Cóng zhèr dào chēzhàn yào shí fēnzhōng.",
+          "vi": "Từ đây đến bến xe mất mười phút."
+        },
+        {
+          "hanzi": "从我家到公司不远。",
+          "pinyin": "Cóng wǒ jiā dào gōngsī bù yuǎn.",
+          "vi": "Từ nhà tôi đến công ty không xa."
+        },
+        {
+          "hanzi": "我从八点到十点上课。",
+          "pinyin": "Wǒ cóng bā diǎn dào shí diǎn shàngkè.",
+          "vi": "Tôi học từ tám giờ đến mười giờ."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-01-o1",
+      "tokens": ["我家", "离", "学校", "很", "远"],
+      "sentence": {
+        "hanzi": "我家离学校很远。",
+        "pinyin": "Wǒ jiā lí xuéxiào hěn yuǎn.",
+        "vi": "Nhà tôi cách trường rất xa."
+      }
+    },
+    {
+      "id": "hsk2-01-o2",
+      "tokens": ["从", "这儿", "到", "车站", "要", "十分钟"],
+      "sentence": {
+        "hanzi": "从这儿到车站要十分钟。",
+        "pinyin": "Cóng zhèr dào chēzhàn yào shí fēnzhōng.",
+        "vi": "Từ đây đến bến xe mất mười phút."
+      }
+    },
+    {
+      "id": "hsk2-01-o3",
+      "tokens": ["医院", "旁边", "有", "一个", "药店"],
+      "sentence": {
+        "hanzi": "医院旁边有一个药店。",
+        "pinyin": "Yīyuàn pángbiān yǒu yí gè yàodiàn.",
+        "vi": "Bên cạnh bệnh viện có một hiệu thuốc."
+      }
+    }
+  ]
+}

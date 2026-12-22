@@ -1,0 +1,141 @@
+{
+  "id": "hsk1-01",
+  "level": 1,
+  "order": 1,
+  "title": "Chào hỏi",
+  "titleZh": "你好",
+  "mark": "好",
+  "description": "Chào hỏi, cảm ơn, xin lỗi và tạm biệt.",
+  "words": [
+    {
+      "id": "hsk1-ni-hao",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "xin chào",
+      "hanViet": "nhĩ hảo",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "你好！我是学生。",
+        "pinyin": "Nǐ hǎo! Wǒ shì xuésheng.",
+        "vi": "Xin chào! Tôi là học sinh."
+      }
+    },
+    {
+      "id": "hsk1-nin",
+      "hanzi": "您",
+      "pinyin": "nín",
+      "meaning": "ông, bà, thầy, cô (cách gọi lịch sự của 你)",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!", "vi": "Em chào thầy ạ!" }
+    },
+    {
+      "id": "hsk1-xiexie",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "meaning": "cảm ơn",
+      "hanViet": "tạ tạ",
+      "pos": ["verb"],
+      "example": { "hanzi": "谢谢你的茶。", "pinyin": "Xièxie nǐ de chá.", "vi": "Cảm ơn tách trà của bạn." }
+    },
+    {
+      "id": "hsk1-bu-keqi",
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "meaning": "không có gì, đừng khách sáo",
+      "hanViet": "bất khách khí",
+      "pos": ["phrase"],
+      "example": { "hanzi": "不客气，请坐。", "pinyin": "Bú kèqi, qǐng zuò.", "vi": "Không có gì, mời ngồi." }
+    },
+    {
+      "id": "hsk1-duibuqi",
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "meaning": "xin lỗi",
+      "hanViet": "đối bất khởi",
+      "pos": ["verb"],
+      "example": { "hanzi": "对不起，我不知道。", "pinyin": "Duìbuqǐ, wǒ bù zhīdào.", "vi": "Xin lỗi, tôi không biết." }
+    },
+    {
+      "id": "hsk1-mei-guanxi",
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "meaning": "không sao",
+      "hanViet": "một quan hệ",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "没关系，我有时间。",
+        "pinyin": "Méi guānxi, wǒ yǒu shíjiān.",
+        "vi": "Không sao, tôi có thời gian."
+      }
+    },
+    {
+      "id": "hsk1-zaijian",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "meaning": "tạm biệt",
+      "hanViet": "tái kiến",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "老师再见，明天见！",
+        "pinyin": "Lǎoshī zàijiàn, míngtiān jiàn!",
+        "vi": "Em chào thầy, hẹn mai gặp lại!"
+      }
+    },
+    {
+      "id": "hsk1-qingwen",
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "meaning": "xin hỏi, cho hỏi",
+      "hanViet": "thỉnh vấn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请问，医院在哪儿？",
+        "pinyin": "Qǐngwèn, yīyuàn zài nǎr?",
+        "vi": "Cho hỏi, bệnh viện ở đâu?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-01-g1",
+      "title": "Câu với 是",
+      "structure": "A + 是 + B",
+      "explanation": "是 nối hai danh từ, nghĩa là “là”. Phủ định dùng 不是.",
+      "pitfall": "Không dùng 是 trước tính từ. “Tôi rất vui” là 我很高兴, không phải 我是高兴。",
+      "examples": [
+        { "hanzi": "我是学生。", "pinyin": "Wǒ shì xuésheng.", "vi": "Tôi là học sinh." },
+        { "hanzi": "他是老师。", "pinyin": "Tā shì lǎoshī.", "vi": "Anh ấy là giáo viên." },
+        { "hanzi": "她不是医生。", "pinyin": "Tā bú shì yīshēng.", "vi": "Cô ấy không phải bác sĩ." }
+      ]
+    },
+    {
+      "id": "hsk1-01-g2",
+      "title": "Câu hỏi với 吗",
+      "structure": "Câu kể + 吗？",
+      "explanation": "Thêm 吗 vào cuối câu kể để hỏi có hay không. Trật tự từ giữ nguyên.",
+      "pitfall": "Câu đã có từ hỏi như 什么, 谁, 哪儿 thì không thêm 吗.",
+      "examples": [
+        { "hanzi": "你是学生吗？", "pinyin": "Nǐ shì xuésheng ma?", "vi": "Bạn là học sinh à?" },
+        { "hanzi": "你喝茶吗？", "pinyin": "Nǐ hē chá ma?", "vi": "Bạn uống trà không?" },
+        { "hanzi": "你忙吗？", "pinyin": "Nǐ máng ma?", "vi": "Bạn có bận không?" }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-01-o1",
+      "tokens": ["我", "是", "学生"],
+      "sentence": { "hanzi": "我是学生。", "pinyin": "Wǒ shì xuésheng.", "vi": "Tôi là học sinh." }
+    },
+    {
+      "id": "hsk1-01-o2",
+      "tokens": ["她", "不是", "医生"],
+      "sentence": { "hanzi": "她不是医生。", "pinyin": "Tā bú shì yīshēng.", "vi": "Cô ấy không phải bác sĩ." }
+    },
+    {
+      "id": "hsk1-01-o3",
+      "tokens": ["你", "喝", "茶", "吗"],
+      "sentence": { "hanzi": "你喝茶吗？", "pinyin": "Nǐ hē chá ma?", "vi": "Bạn uống trà không?" }
+    }
+  ]
+}

@@ -22,9 +22,14 @@ npm run dev      # http://localhost:3000
 
 - [x] Giai đoạn 1: khung dự án, layout, theme, kiểu dữ liệu
 - [x] Giai đoạn 2: Nhập môn và Dashboard
-- [ ] Giai đoạn 3: bài học HSK 1–4, tập viết, bài tập, dữ liệu mẫu
+- [x] Giai đoạn 3: bài học HSK 1–4, tập viết, bài tập, dữ liệu mẫu
 - [ ] Giai đoạn 4: Flashcard SRS và thi thử
 - [ ] Giai đoạn 5: kiểm tra tổng thể
+- [ ] Sau đó: đồng bộ giữa các thiết bị bằng tài khoản, dùng chung Supabase với Mushmallow English. Không bắt buộc đăng nhập, lưu trên máy trước, gộp tiến độ chứ không ghi đè
+
+## Thêm từ vựng
+
+Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 
 ## Quy ước
 

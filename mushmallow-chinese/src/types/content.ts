@@ -64,35 +64,17 @@ export interface GrammarPoint {
   examples: Sentence[];
 }
 
-interface ExerciseBase {
-  id: string;
-  explanation?: string;
-}
-
-/** Choose the Vietnamese meaning of a word. Wrong options are drawn from the other words. */
-export interface MeaningExercise extends ExerciseBase {
-  type: "meaning";
-  wordId: string;
-}
-
-/** Hear a word, choose its characters. */
-export interface ListeningExercise extends ExerciseBase {
-  type: "listening";
-  wordId: string;
-}
-
 /** Put the tokens in order to build the sentence. */
-export interface OrderingExercise extends ExerciseBase {
-  type: "ordering";
-  /** Tokens in the correct order; the UI shuffles them. */
+export interface OrderingExercise {
+  id: string;
+  /** Tokens in the correct order, without punctuation; the UI shuffles them. */
   tokens: string[];
   /** Other correct orders, if the sentence allows them. */
   alternatives?: string[][];
   sentence: Sentence;
 }
 
-export type Exercise = MeaningExercise | ListeningExercise | OrderingExercise;
-
+/** One lesson, stored as a JSON file in `src/data/hskN/`. */
 export interface Unit {
   /** Stable, e.g. "hsk1-01". */
   id: string;
@@ -101,11 +83,19 @@ export interface Unit {
   order: number;
   title: string;
   titleZh: string;
+  /** Single character shown in the practice-grid mark. */
+  mark: string;
   description: string;
   words: Word[];
   grammar: GrammarPoint[];
-  exercises: Exercise[];
+  /** Meaning and listening questions are generated from `words`, so only these are written by hand. */
+  ordering: OrderingExercise[];
 }
+
+/** What lists and the dashboard need to know about a unit, without its content. */
+export type UnitOutline = Pick<Unit, "id" | "level" | "order" | "title" | "titleZh" | "mark" | "description"> & {
+  wordCount: number;
+};
 
 /** 0 is the neutral tone. */
 export type Tone = 0 | 1 | 2 | 3 | 4;

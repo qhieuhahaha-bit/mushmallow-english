@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { useVoiceStatus } from "@/lib/speech";
 import { cn } from "@/lib/utils";
 
-export function SpeakButton({ text, className }: { text: string; className?: string }) {
+export function SpeakButton({ text, label, className }: { text: string; label?: string; className?: string }) {
   const { play, playing, supported } = useSpeak();
 
   return (
@@ -15,7 +15,7 @@ export function SpeakButton({ text, className }: { text: string; className?: str
       variant="secondary"
       size="icon"
       className={cn("rounded-full", playing && "bg-primary text-primary-foreground hover:bg-primary", className)}
-      aria-label={`Nghe phát âm: ${text}`}
+      aria-label={label ?? `Nghe phát âm: ${text}`}
       disabled={!supported}
       onClick={() => play(text)}
     >

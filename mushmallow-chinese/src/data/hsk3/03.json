@@ -1,0 +1,167 @@
+{
+  "id": "hsk3-03",
+  "level": 3,
+  "order": 3,
+  "title": "Chuyến đi",
+  "titleZh": "放假了",
+  "mark": "假",
+  "description": "Chuẩn bị hành lý, lên đường và kể lại chuyến đi.",
+  "words": [
+    {
+      "id": "hsk3-fangjia",
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "meaning": "nghỉ lễ, nghỉ hè",
+      "hanViet": "phóng giá",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们下周开始放假。",
+        "pinyin": "Wǒmen xià zhōu kāishǐ fàngjià.",
+        "vi": "Tuần sau chúng tôi bắt đầu nghỉ."
+      }
+    },
+    {
+      "id": "hsk3-dasuan",
+      "hanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "meaning": "dự định",
+      "hanViet": "đả toán",
+      "pos": ["verb", "noun"],
+      "example": { "hanzi": "你打算去哪儿玩儿？", "pinyin": "Nǐ dǎsuàn qù nǎr wánr?", "vi": "Bạn định đi đâu chơi?" }
+    },
+    {
+      "id": "hsk3-huzhao",
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "meaning": "hộ chiếu",
+      "hanViet": "hộ chiếu",
+      "pos": ["noun"],
+      "example": { "hanzi": "别忘了带护照。", "pinyin": "Bié wàngle dài hùzhào.", "vi": "Đừng quên mang hộ chiếu." }
+    },
+    {
+      "id": "hsk3-zhaopian",
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "meaning": "bức ảnh",
+      "hanViet": "chiếu phiến",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这张照片是去年照的。",
+        "pinyin": "Zhè zhāng zhàopiàn shì qùnián zhào de.",
+        "vi": "Bức ảnh này chụp năm ngoái."
+      }
+    },
+    {
+      "id": "hsk3-ditu",
+      "hanzi": "地图",
+      "pinyin": "dìtú",
+      "meaning": "bản đồ",
+      "hanViet": "địa đồ",
+      "pos": ["noun"],
+      "example": { "hanzi": "手机上有地图。", "pinyin": "Shǒujī shàng yǒu dìtú.", "vi": "Trên điện thoại có bản đồ." }
+    },
+    {
+      "id": "hsk3-xingli",
+      "hanzi": "行李",
+      "pinyin": "xíngli",
+      "meaning": "hành lý",
+      "hanViet": "hành lý",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请把行李放在这儿。",
+        "pinyin": "Qǐng bǎ xíngli fàng zài zhèr.",
+        "vi": "Xin hãy để hành lý ở đây."
+      }
+    },
+    {
+      "id": "hsk3-chufa",
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "meaning": "xuất phát",
+      "hanViet": "xuất phát",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们早上六点出发。",
+        "pinyin": "Wǒmen zǎoshang liù diǎn chūfā.",
+        "vi": "Chúng tôi xuất phát lúc sáu giờ sáng."
+      }
+    },
+    {
+      "id": "hsk3-reqing",
+      "hanzi": "热情",
+      "pinyin": "rèqíng",
+      "meaning": "nhiệt tình",
+      "hanViet": "nhiệt tình",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "那里的人都很热情。",
+        "pinyin": "Nàlǐ de rén dōu hěn rèqíng.",
+        "vi": "Người ở đó đều rất nhiệt tình."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-03-g1",
+      "title": "Nhấn mạnh với 是…的",
+      "structure": "A + 是 + chi tiết + động từ + 的",
+      "explanation": "Việc đã xảy ra rồi, câu này nhấn vào thời gian, nơi chốn hoặc cách thức.",
+      "pitfall": "Không dùng cho việc chưa xảy ra.",
+      "examples": [
+        { "hanzi": "我是坐飞机来的。", "pinyin": "Wǒ shì zuò fēijī lái de.", "vi": "Tôi đến bằng máy bay." },
+        { "hanzi": "你是什么时候到的？", "pinyin": "Nǐ shì shénme shíhou dào de?", "vi": "Bạn đến lúc nào vậy?" },
+        {
+          "hanzi": "这张照片是在北京照的。",
+          "pinyin": "Zhè zhāng zhàopiàn shì zài Běijīng zhào de.",
+          "vi": "Bức ảnh này chụp ở Bắc Kinh."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-03-g2",
+      "title": "Câu bị động với 被",
+      "structure": "Vật + 被 + người + động từ + kết quả",
+      "explanation": "Vật chịu tác động đứng đầu câu. Có thể bỏ người thực hiện.",
+      "pitfall": "Thường dùng cho việc ngoài ý muốn, nhiều câu tiếng Việt “được” không dịch bằng 被.",
+      "examples": [
+        {
+          "hanzi": "我的手机被弟弟拿走了。",
+          "pinyin": "Wǒ de shǒujī bèi dìdi ná zǒu le.",
+          "vi": "Điện thoại của tôi bị em trai lấy đi rồi."
+        },
+        { "hanzi": "蛋糕被他吃完了。", "pinyin": "Dàngāo bèi tā chīwán le.", "vi": "Bánh ngọt bị anh ấy ăn hết rồi." },
+        {
+          "hanzi": "那本书被人借走了。",
+          "pinyin": "Nà běn shū bèi rén jiè zǒu le.",
+          "vi": "Quyển sách đó bị người ta mượn mất rồi."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-03-o1",
+      "tokens": ["我", "是", "坐", "飞机", "来", "的"],
+      "sentence": { "hanzi": "我是坐飞机来的。", "pinyin": "Wǒ shì zuò fēijī lái de.", "vi": "Tôi đến bằng máy bay." }
+    },
+    {
+      "id": "hsk3-03-o2",
+      "tokens": ["蛋糕", "被", "他", "吃完", "了"],
+      "sentence": {
+        "hanzi": "蛋糕被他吃完了。",
+        "pinyin": "Dàngāo bèi tā chīwán le.",
+        "vi": "Bánh ngọt bị anh ấy ăn hết rồi."
+      }
+    },
+    {
+      "id": "hsk3-03-o3",
+      "tokens": ["我们", "早上", "六点", "出发"],
+      "alternatives": [["早上", "六点", "我们", "出发"]],
+      "sentence": {
+        "hanzi": "我们早上六点出发。",
+        "pinyin": "Wǒmen zǎoshang liù diǎn chūfā.",
+        "vi": "Chúng tôi xuất phát lúc sáu giờ sáng."
+      }
+    }
+  ]
+}

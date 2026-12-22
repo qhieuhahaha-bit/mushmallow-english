@@ -4,7 +4,8 @@ export function GridLines() {
     <path
       d="M50 3V97M3 50H97M4 4L96 96M96 4L4 96"
       className="stroke-seal/45"
-      strokeWidth="1.2"
+      strokeWidth="1"
+      vectorEffect="non-scaling-stroke"
       strokeDasharray="5 4"
       fill="none"
     />

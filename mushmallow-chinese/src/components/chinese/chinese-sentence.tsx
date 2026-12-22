@@ -12,7 +12,7 @@ export function ChineseSentence({ sentence, className }: { sentence: Sentence; c
     <div className={cn("flex items-start gap-3", className)}>
       <SpeakButton text={sentence.hanzi} />
       <div className="min-w-0">
-        <p lang="zh-CN" className="text-2xl leading-snug font-medium">
+        <p lang="zh-CN" className="text-xl leading-snug font-medium">
           {sentence.hanzi}
         </p>
         {showPinyin && (

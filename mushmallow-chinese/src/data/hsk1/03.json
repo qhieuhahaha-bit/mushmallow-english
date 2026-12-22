@@ -1,0 +1,152 @@
+{
+  "id": "hsk1-03",
+  "level": 1,
+  "order": 3,
+  "title": "Ăn uống và mua sắm",
+  "titleZh": "买东西",
+  "mark": "买",
+  "description": "Hỏi giá, gọi món và nói mình muốn gì.",
+  "words": [
+    {
+      "id": "hsk1-mai",
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "meaning": "mua",
+      "hanViet": "mãi",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我想买一件衣服。",
+        "pinyin": "Wǒ xiǎng mǎi yí jiàn yīfu.",
+        "vi": "Tôi muốn mua một bộ quần áo."
+      }
+    },
+    {
+      "id": "hsk1-pingguo",
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "meaning": "quả táo",
+      "hanViet": "bình quả",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这些苹果很便宜。",
+        "pinyin": "Zhèxiē píngguǒ hěn piányi.",
+        "vi": "Những quả táo này rất rẻ."
+      }
+    },
+    {
+      "id": "hsk1-cha",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "meaning": "trà",
+      "hanViet": "trà",
+      "pos": ["noun"],
+      "example": { "hanzi": "我爸爸喜欢喝茶。", "pinyin": "Wǒ bàba xǐhuan hē chá.", "vi": "Bố tôi thích uống trà." }
+    },
+    {
+      "id": "hsk1-mifan",
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "meaning": "cơm",
+      "hanViet": "mễ phạn",
+      "pos": ["noun"],
+      "example": { "hanzi": "中午我吃米饭。", "pinyin": "Zhōngwǔ wǒ chī mǐfàn.", "vi": "Buổi trưa tôi ăn cơm." }
+    },
+    {
+      "id": "hsk1-haochi",
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "meaning": "ngon",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个面包真好吃。",
+        "pinyin": "Zhège miànbāo zhēn hǎochī.",
+        "vi": "Cái bánh mì này ngon thật."
+      }
+    },
+    {
+      "id": "hsk1-duoshao",
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "meaning": "bao nhiêu",
+      "hanViet": "đa thiểu",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "你们学校有多少学生？",
+        "pinyin": "Nǐmen xuéxiào yǒu duōshao xuésheng?",
+        "vi": "Trường các bạn có bao nhiêu học sinh?"
+      }
+    },
+    {
+      "id": "hsk1-qian",
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "meaning": "tiền",
+      "hanViet": "tiền",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这本书多少钱？",
+        "pinyin": "Zhè běn shū duōshao qián?",
+        "vi": "Quyển sách này bao nhiêu tiền?"
+      }
+    },
+    {
+      "id": "hsk1-kuai",
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "meaning": "đồng (đơn vị tiền), miếng",
+      "hanViet": "khối",
+      "pos": ["measure"],
+      "example": { "hanzi": "牛奶五块钱。", "pinyin": "Niúnǎi wǔ kuài qián.", "vi": "Sữa giá năm đồng." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-03-g1",
+      "title": "Số lượng với lượng từ",
+      "structure": "Số + lượng từ + danh từ",
+      "explanation": "Giữa số và danh từ phải có lượng từ. 个 dùng được với nhiều danh từ, 本 dùng cho sách, 件 dùng cho quần áo.",
+      "pitfall": "Số 2 trước lượng từ là 两, không phải 二: 两本书.",
+      "examples": [
+        { "hanzi": "我买三个苹果。", "pinyin": "Wǒ mǎi sān gè píngguǒ.", "vi": "Tôi mua ba quả táo." },
+        { "hanzi": "他有两本书。", "pinyin": "Tā yǒu liǎng běn shū.", "vi": "Anh ấy có hai quyển sách." },
+        { "hanzi": "那件衣服很好看。", "pinyin": "Nà jiàn yīfu hěn hǎokàn.", "vi": "Bộ quần áo kia rất đẹp." }
+      ]
+    },
+    {
+      "id": "hsk1-03-g2",
+      "title": "Muốn làm gì với 想",
+      "structure": "A + 想 + động từ",
+      "explanation": "想 đứng trước động từ, nghĩa là “muốn”. Phủ định là 不想.",
+      "examples": [
+        { "hanzi": "我想喝茶。", "pinyin": "Wǒ xiǎng hē chá.", "vi": "Tôi muốn uống trà." },
+        { "hanzi": "你想吃什么？", "pinyin": "Nǐ xiǎng chī shénme?", "vi": "Bạn muốn ăn gì?" },
+        { "hanzi": "我不想买衣服。", "pinyin": "Wǒ bù xiǎng mǎi yīfu.", "vi": "Tôi không muốn mua quần áo." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-03-o1",
+      "tokens": ["我", "想", "买", "三个", "苹果"],
+      "sentence": {
+        "hanzi": "我想买三个苹果。",
+        "pinyin": "Wǒ xiǎng mǎi sān gè píngguǒ.",
+        "vi": "Tôi muốn mua ba quả táo."
+      }
+    },
+    {
+      "id": "hsk1-03-o2",
+      "tokens": ["这", "本", "书", "多少", "钱"],
+      "sentence": {
+        "hanzi": "这本书多少钱？",
+        "pinyin": "Zhè běn shū duōshao qián?",
+        "vi": "Quyển sách này bao nhiêu tiền?"
+      }
+    },
+    {
+      "id": "hsk1-03-o3",
+      "tokens": ["你", "想", "吃", "什么"],
+      "sentence": { "hanzi": "你想吃什么？", "pinyin": "Nǐ xiǎng chī shénme?", "vi": "Bạn muốn ăn gì?" }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "hsk3-01",
+  "level": 3,
+  "order": 1,
+  "title": "Chuyển nhà",
+  "titleZh": "搬家",
+  "mark": "搬",
+  "description": "Tả nơi ở, hàng xóm và môi trường sống.",
+  "words": [
+    {
+      "id": "hsk3-banjia",
+      "hanzi": "搬家",
+      "pinyin": "bānjiā",
+      "meaning": "chuyển nhà",
+      "hanViet": "ban gia",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们下个月搬家。",
+        "pinyin": "Wǒmen xià gè yuè bānjiā.",
+        "vi": "Tháng sau chúng tôi chuyển nhà."
+      }
+    },
+    {
+      "id": "hsk3-huanjing",
+      "hanzi": "环境",
+      "pinyin": "huánjìng",
+      "meaning": "môi trường",
+      "hanViet": "hoàn cảnh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这儿的环境比以前好多了。",
+        "pinyin": "Zhèr de huánjìng bǐ yǐqián hǎo duō le.",
+        "vi": "Môi trường ở đây tốt hơn trước nhiều."
+      }
+    },
+    {
+      "id": "hsk3-anjing",
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "meaning": "yên tĩnh",
+      "hanViet": "an tĩnh",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "图书馆里很安静。",
+        "pinyin": "Túshūguǎn lǐ hěn ānjìng.",
+        "vi": "Trong thư viện rất yên tĩnh."
+      }
+    },
+    {
+      "id": "hsk3-fujin",
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "meaning": "gần đây, lân cận",
+      "hanViet": "phụ cận",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我家附近有两个超市。",
+        "pinyin": "Wǒ jiā fùjìn yǒu liǎng gè chāoshì.",
+        "vi": "Gần nhà tôi có hai siêu thị."
+      }
+    },
+    {
+      "id": "hsk3-linju",
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "meaning": "hàng xóm",
+      "hanViet": "lân cư",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的邻居是一位老师。",
+        "pinyin": "Wǒ de línjū shì yí wèi lǎoshī.",
+        "vi": "Hàng xóm của tôi là một giáo viên."
+      }
+    },
+    {
+      "id": "hsk3-fangbian",
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "meaning": "thuận tiện",
+      "hanViet": "phương tiện",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "住在这里，上班很方便。",
+        "pinyin": "Zhù zài zhèlǐ, shàngbān hěn fāngbiàn.",
+        "vi": "Sống ở đây đi làm rất tiện."
+      }
+    },
+    {
+      "id": "hsk3-fangzi",
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "meaning": "ngôi nhà",
+      "hanViet": "phòng tử",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他们想买一个大房子。",
+        "pinyin": "Tāmen xiǎng mǎi yí gè dà fángzi.",
+        "vi": "Họ muốn mua một ngôi nhà lớn."
+      }
+    },
+    {
+      "id": "hsk3-gongyuan",
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "meaning": "công viên",
+      "hanViet": "công viên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "爷爷每天去公园锻炼。",
+        "pinyin": "Yéye měi tiān qù gōngyuán duànliàn.",
+        "vi": "Ông nội ngày nào cũng ra công viên tập thể dục."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-01-g1",
+      "title": "Câu chữ 把",
+      "structure": "A + 把 + vật + động từ + kết quả",
+      "explanation": "Đưa vật lên trước động từ để nhấn mạnh việc xử lý vật đó và kết quả.",
+      "pitfall": "Sau động từ phải có thêm thành phần khác như 上, 完, 在…. Từ phủ định đứng trước 把.",
+      "examples": [
+        { "hanzi": "请把门关上。", "pinyin": "Qǐng bǎ mén guānshàng.", "vi": "Xin hãy đóng cửa lại." },
+        {
+          "hanzi": "我把书放在桌子上了。",
+          "pinyin": "Wǒ bǎ shū fàng zài zhuōzi shàng le.",
+          "vi": "Tôi đã để sách lên bàn."
+        },
+        {
+          "hanzi": "他没把房间打扫干净。",
+          "pinyin": "Tā méi bǎ fángjiān dǎsǎo gānjìng.",
+          "vi": "Anh ấy chưa dọn phòng cho sạch."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-01-g2",
+      "title": "Càng ngày càng với 越来越",
+      "structure": "A + 越来越 + tính từ",
+      "explanation": "Mức độ tăng dần theo thời gian.",
+      "pitfall": "Không thêm 很: nói 越来越冷, không nói 越来越很冷.",
+      "examples": [
+        {
+          "hanzi": "天气越来越冷了。",
+          "pinyin": "Tiānqì yuè lái yuè lěng le.",
+          "vi": "Thời tiết càng ngày càng lạnh."
+        },
+        {
+          "hanzi": "这个城市越来越漂亮。",
+          "pinyin": "Zhège chéngshì yuè lái yuè piàoliang.",
+          "vi": "Thành phố này càng ngày càng đẹp."
+        },
+        {
+          "hanzi": "我越来越喜欢这儿了。",
+          "pinyin": "Wǒ yuè lái yuè xǐhuan zhèr le.",
+          "vi": "Tôi càng ngày càng thích nơi này."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-01-o1",
+      "tokens": ["请", "把", "门", "关上"],
+      "sentence": { "hanzi": "请把门关上。", "pinyin": "Qǐng bǎ mén guānshàng.", "vi": "Xin hãy đóng cửa lại." }
+    },
+    {
+      "id": "hsk3-01-o2",
+      "tokens": ["天气", "越来越", "冷", "了"],
+      "sentence": {
+        "hanzi": "天气越来越冷了。",
+        "pinyin": "Tiānqì yuè lái yuè lěng le.",
+        "vi": "Thời tiết càng ngày càng lạnh."
+      }
+    },
+    {
+      "id": "hsk3-01-o3",
+      "tokens": ["我", "把", "书", "放在", "桌子上", "了"],
+      "sentence": {
+        "hanzi": "我把书放在桌子上了。",
+        "pinyin": "Wǒ bǎ shū fàng zài zhuōzi shàng le.",
+        "vi": "Tôi đã để sách lên bàn."
+      }
+    }
+  ]
+}

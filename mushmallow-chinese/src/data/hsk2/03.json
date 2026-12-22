@@ -1,0 +1,163 @@
+{
+  "id": "hsk2-03",
+  "level": 2,
+  "order": 3,
+  "title": "Thời gian rảnh",
+  "titleZh": "你的爱好",
+  "mark": "乐",
+  "description": "Nói về sở thích, thể thao và so sánh.",
+  "words": [
+    {
+      "id": "hsk2-aihao",
+      "hanzi": "爱好",
+      "pinyin": "àihào",
+      "meaning": "sở thích",
+      "hanViet": "ái hiếu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的爱好是看书。",
+        "pinyin": "Wǒ de àihào shì kàn shū.",
+        "vi": "Sở thích của tôi là đọc sách."
+      }
+    },
+    {
+      "id": "hsk2-youyong",
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "meaning": "bơi",
+      "hanViet": "du vịnh",
+      "pos": ["verb"],
+      "example": { "hanzi": "我不会游泳。", "pinyin": "Wǒ bú huì yóuyǒng.", "vi": "Tôi không biết bơi." }
+    },
+    {
+      "id": "hsk2-paobu",
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "meaning": "chạy bộ",
+      "hanViet": "bào bộ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他每天早上去跑步。",
+        "pinyin": "Tā měi tiān zǎoshang qù pǎobù.",
+        "vi": "Sáng nào anh ấy cũng đi chạy bộ."
+      }
+    },
+    {
+      "id": "hsk2-zuqiu",
+      "hanzi": "足球",
+      "pinyin": "zúqiú",
+      "meaning": "bóng đá",
+      "hanViet": "túc cầu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们下午去踢足球吧。",
+        "pinyin": "Wǒmen xiàwǔ qù tī zúqiú ba.",
+        "vi": "Chiều nay chúng mình đi đá bóng nhé."
+      }
+    },
+    {
+      "id": "hsk2-lvyou",
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "meaning": "du lịch",
+      "hanViet": "lữ du",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "明年我想去中国旅游。",
+        "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó lǚyóu.",
+        "vi": "Sang năm tôi muốn đi du lịch Trung Quốc."
+      }
+    },
+    {
+      "id": "hsk2-tiaowu",
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "meaning": "nhảy, múa",
+      "hanViet": "khiêu vũ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "姐姐跳舞跳得很好。",
+        "pinyin": "Jiějie tiàowǔ tiào de hěn hǎo.",
+        "vi": "Chị gái nhảy rất đẹp."
+      }
+    },
+    {
+      "id": "hsk2-yiqi",
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "meaning": "cùng nhau",
+      "hanViet": "nhất khởi",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "我们一起去吃饭吧。",
+        "pinyin": "Wǒmen yìqǐ qù chī fàn ba.",
+        "vi": "Chúng mình cùng đi ăn cơm nhé."
+      }
+    },
+    {
+      "id": "hsk2-bi",
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "meaning": "so với, hơn",
+      "hanViet": "tỷ",
+      "pos": ["preposition"],
+      "example": { "hanzi": "今天比昨天冷。", "pinyin": "Jīntiān bǐ zuótiān lěng.", "vi": "Hôm nay lạnh hơn hôm qua." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-03-g1",
+      "title": "So sánh với 比",
+      "structure": "A + 比 + B + tính từ",
+      "explanation": "Nói A hơn B về một điểm nào đó.",
+      "pitfall": "Không thêm 很 trước tính từ: nói 哥哥比我高, không nói 哥哥比我很高.",
+      "examples": [
+        { "hanzi": "哥哥比我高。", "pinyin": "Gēge bǐ wǒ gāo.", "vi": "Anh trai cao hơn tôi." },
+        {
+          "hanzi": "这件衣服比那件贵。",
+          "pinyin": "Zhè jiàn yīfu bǐ nà jiàn guì.",
+          "vi": "Bộ quần áo này đắt hơn bộ kia."
+        },
+        {
+          "hanzi": "坐地铁比坐车快。",
+          "pinyin": "Zuò dìtiě bǐ zuò chē kuài.",
+          "vi": "Đi tàu điện ngầm nhanh hơn đi xe."
+        }
+      ]
+    },
+    {
+      "id": "hsk2-03-g2",
+      "title": "Mức độ với 得",
+      "structure": "Động từ + 得 + tính từ",
+      "explanation": "Phần sau 得 cho biết hành động diễn ra thế nào.",
+      "pitfall": "Khi có tân ngữ, thường nhắc lại động từ: 姐姐跳舞跳得很好.",
+      "examples": [
+        { "hanzi": "他跑得很快。", "pinyin": "Tā pǎo de hěn kuài.", "vi": "Anh ấy chạy rất nhanh." },
+        { "hanzi": "你说得真好。", "pinyin": "Nǐ shuō de zhēn hǎo.", "vi": "Bạn nói hay thật." },
+        { "hanzi": "她汉语说得不错。", "pinyin": "Tā Hànyǔ shuō de búcuò.", "vi": "Cô ấy nói tiếng Trung khá tốt." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-03-o1",
+      "tokens": ["哥哥", "比", "我", "高"],
+      "sentence": { "hanzi": "哥哥比我高。", "pinyin": "Gēge bǐ wǒ gāo.", "vi": "Anh trai cao hơn tôi." }
+    },
+    {
+      "id": "hsk2-03-o2",
+      "tokens": ["他", "跑", "得", "很", "快"],
+      "sentence": { "hanzi": "他跑得很快。", "pinyin": "Tā pǎo de hěn kuài.", "vi": "Anh ấy chạy rất nhanh." }
+    },
+    {
+      "id": "hsk2-03-o3",
+      "tokens": ["明年", "我", "想", "去", "中国", "旅游"],
+      "alternatives": [["我", "明年", "想", "去", "中国", "旅游"]],
+      "sentence": {
+        "hanzi": "明年我想去中国旅游。",
+        "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó lǚyóu.",
+        "vi": "Sang năm tôi muốn đi du lịch Trung Quốc."
+      }
+    }
+  ]
+}

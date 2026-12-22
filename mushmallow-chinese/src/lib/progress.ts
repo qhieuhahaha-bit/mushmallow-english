@@ -1,8 +1,9 @@
 import { FOUNDATION_SECTIONS, sectionHref } from "@/data/foundation/sections";
 import { addDays, todayKey } from "@/lib/day";
 import { createPersistentStore, useStoredValue } from "@/lib/storage";
-import type { FoundationSectionId, HskLevel, Stage } from "@/types/content";
-import type { DayKey, ExamAttempt, ProgressState, SrsCard, UnitProgress } from "@/types/progress";
+import { unitHref } from "@/lib/routes";
+import type { FoundationSectionId, HskLevel, Stage, UnitOutline } from "@/types/content";
+import type { DayKey, ExamAttempt, LessonTab, ProgressState, SrsCard, UnitProgress } from "@/types/progress";
 
 /** A word counts as known once the learner still remembers it after three weeks. */
 export const KNOWN_INTERVAL_DAYS = 21;
@@ -59,6 +60,59 @@ export function setSectionDone(id: FoundationSectionId, done: boolean) {
   });
 }
 
+export const LESSON_TABS: LessonTab[] = ["words", "writing", "grammar", "practice"];
+
+const NEW_UNIT: UnitProgress = { lastTab: "words", completedTabs: [], bestScore: null };
+
+function updateUnit(state: ProgressState, id: string, change: Partial<UnitProgress>): ProgressState {
+  return { ...state, units: { ...state.units, [id]: { ...NEW_UNIT, ...state.units[id], ...change } } };
+}
+
+function withTabDone(state: ProgressState, id: string, tab: LessonTab): ProgressState {
+  const done = state.units[id]?.completedTabs ?? [];
+  return done.includes(tab) ? state : updateUnit(state, id, { completedTabs: [...done, tab] });
+}
+
+export const isUnitDone = (progress: UnitProgress | undefined) =>
+  LESSON_TABS.every((tab) => progress?.completedTabs.includes(tab));
+
+export function openTab(unitId: string, tab: LessonTab) {
+  progressStore.set((s) => updateUnit(s, unitId, { lastTab: tab }));
+}
+
+/** New words are due at once, so they appear in today's review. */
+export function addCards(state: ProgressState, wordIds: readonly string[], today: DayKey): ProgressState {
+  const cards = { ...state.cards };
+  for (const wordId of wordIds) {
+    cards[wordId] ??= {
+      wordId,
+      ease: 2.5,
+      intervalDays: 0,
+      repetitions: 0,
+      lapses: 0,
+      due: today,
+      lastReviewed: null,
+    };
+  }
+  return { ...state, cards };
+}
+
+export function finishWords(unitId: string, wordIds: readonly string[]) {
+  const today = todayKey();
+  progressStore.set((s) => withActivity(addCards(withTabDone(s, unitId, "words"), wordIds, today), today));
+}
+
+export function finishTab(unitId: string, tab: LessonTab) {
+  progressStore.set((s) => withActivity(withTabDone(s, unitId, tab), todayKey()));
+}
+
+export function recordPractice(unitId: string, score: number) {
+  progressStore.set((s) => {
+    const best = Math.max(score, s.units[unitId]?.bestScore ?? 0);
+    return withActivity(updateUnit(withTabDone(s, unitId, "practice"), unitId, { bestScore: best }), todayKey());
+  });
+}
+
 /** Days studied in a row. Today not being studied yet does not break the streak until the day is over. */
 export function countStreak(activeDays: readonly DayKey[], today: DayKey): number {
   const days = new Set(activeDays);
@@ -104,10 +158,28 @@ export interface NextStep {
   mark: string;
 }
 
-/** The unfinished lesson opened last, otherwise the first unfinished one. */
-export function nextStep(state: ProgressState): NextStep {
-  const open = FOUNDATION_SECTIONS.filter((section) => !state.foundation.includes(section.id));
-  const section = open.find((s) => sectionHref(s.id) === state.lastPath) ?? open[0];
-  if (section) return { ...section, href: sectionHref(section.id) };
-  return { href: "/hsk/1", title: "HSK 1", summary: "Bạn đã xong Nhập môn.", mark: "一" };
+/**
+ * The lesson opened last if it is unfinished, then the next unfinished one after it, then the first
+ * unfinished one. Someone who starts at HSK 2 is therefore not sent back to the beginning.
+ */
+export function nextStep(state: ProgressState, units: readonly UnitOutline[]): NextStep {
+  const steps = [
+    ...FOUNDATION_SECTIONS.map(({ id, title, summary, mark }) => ({
+      href: sectionHref(id),
+      title,
+      summary,
+      mark,
+      done: state.foundation.includes(id),
+    })),
+    ...units.map((unit) => ({
+      href: unitHref(unit),
+      title: `HSK ${unit.level}, bài ${unit.order}: ${unit.title}`,
+      summary: unit.description,
+      mark: unit.mark,
+      done: isUnitDone(state.units[unit.id]),
+    })),
+  ];
+  const last = steps.findIndex((step) => step.href === state.lastPath);
+  const next = steps.slice(Math.max(last, 0)).find((step) => !step.done) ?? steps.find((step) => !step.done);
+  return next ?? { href: "/hsk", title: "Đã học hết các bài", summary: "Xem lại bài cũ ở bất kỳ cấp nào.", mark: "好" };
 }

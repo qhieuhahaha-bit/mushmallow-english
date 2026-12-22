@@ -1,0 +1,190 @@
+{
+  "id": "hsk4-01",
+  "level": 4,
+  "order": 1,
+  "title": "Xin việc",
+  "titleZh": "找工作",
+  "mark": "聘",
+  "description": "Nói về kinh nghiệm, lương và áp lực công việc.",
+  "words": [
+    {
+      "id": "hsk4-yingpin",
+      "hanzi": "应聘",
+      "pinyin": "yìngpìn",
+      "meaning": "ứng tuyển",
+      "hanViet": "ứng sính",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他去那家公司应聘了。",
+        "pinyin": "Tā qù nà jiā gōngsī yìngpìn le.",
+        "vi": "Anh ấy đã đến công ty đó ứng tuyển."
+      }
+    },
+    {
+      "id": "hsk4-jingyan",
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "meaning": "kinh nghiệm",
+      "hanViet": "kinh nghiệm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她有五年的工作经验。",
+        "pinyin": "Tā yǒu wǔ nián de gōngzuò jīngyàn.",
+        "vi": "Cô ấy có năm năm kinh nghiệm làm việc."
+      }
+    },
+    {
+      "id": "hsk4-gongzi",
+      "hanzi": "工资",
+      "pinyin": "gōngzī",
+      "meaning": "tiền lương",
+      "hanViet": "công tư",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这份工作工资很高。",
+        "pinyin": "Zhè fèn gōngzuò gōngzī hěn gāo.",
+        "vi": "Công việc này lương rất cao."
+      }
+    },
+    {
+      "id": "hsk4-yali",
+      "hanzi": "压力",
+      "pinyin": "yālì",
+      "meaning": "áp lực",
+      "hanViet": "áp lực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "最近工作压力很大。",
+        "pinyin": "Zuìjìn gōngzuò yālì hěn dà.",
+        "vi": "Gần đây áp lực công việc rất lớn."
+      }
+    },
+    {
+      "id": "hsk4-fuze",
+      "hanzi": "负责",
+      "pinyin": "fùzé",
+      "meaning": "phụ trách, chịu trách nhiệm",
+      "hanViet": "phụ trách",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这件事由我负责。",
+        "pinyin": "Zhè jiàn shì yóu wǒ fùzé.",
+        "vi": "Việc này do tôi phụ trách."
+      }
+    },
+    {
+      "id": "hsk4-nengli",
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "meaning": "năng lực",
+      "hanViet": "năng lực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们相信你的能力。",
+        "pinyin": "Wǒmen xiāngxìn nǐ de nénglì.",
+        "vi": "Chúng tôi tin vào năng lực của bạn."
+      }
+    },
+    {
+      "id": "hsk4-zhuanye",
+      "hanzi": "专业",
+      "pinyin": "zhuānyè",
+      "meaning": "chuyên ngành; chuyên nghiệp",
+      "hanViet": "chuyên nghiệp",
+      "pos": ["noun", "adjective"],
+      "example": {
+        "hanzi": "你大学学的是什么专业？",
+        "pinyin": "Nǐ dàxué xué de shì shénme zhuānyè?",
+        "vi": "Đại học bạn học chuyên ngành gì?"
+      }
+    },
+    {
+      "id": "hsk4-jiaban",
+      "hanzi": "加班",
+      "pinyin": "jiābān",
+      "meaning": "tăng ca, làm thêm giờ",
+      "hanViet": "gia ban",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "为了完成任务，大家都在加班。",
+        "pinyin": "Wèile wánchéng rènwu, dàjiā dōu zài jiābān.",
+        "vi": "Để hoàn thành nhiệm vụ, mọi người đều đang tăng ca."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-01-g1",
+      "title": "Không chỉ… mà còn… với 不仅…而且…",
+      "structure": "A + 不仅 + …，而且 + …",
+      "explanation": "Vế sau bổ sung thêm ý, thường mạnh hơn vế trước.",
+      "pitfall": "Hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不仅.",
+      "examples": [
+        {
+          "hanzi": "他不仅有能力，而且很努力。",
+          "pinyin": "Tā bùjǐn yǒu nénglì, érqiě hěn nǔlì.",
+          "vi": "Anh ấy không chỉ có năng lực mà còn rất chăm chỉ."
+        },
+        {
+          "hanzi": "这份工作不仅累，而且工资低。",
+          "pinyin": "Zhè fèn gōngzuò bùjǐn lèi, érqiě gōngzī dī.",
+          "vi": "Công việc này không chỉ mệt mà lương còn thấp."
+        },
+        {
+          "hanzi": "她不仅会唱歌，而且会跳舞。",
+          "pinyin": "Tā bùjǐn huì chàng gē, érqiě huì tiàowǔ.",
+          "vi": "Cô ấy không chỉ biết hát mà còn biết nhảy."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-01-g2",
+      "title": "Ai chịu trách nhiệm với 由",
+      "structure": "Việc + 由 + người + động từ",
+      "explanation": "由 cho biết ai là người làm hoặc chịu trách nhiệm.",
+      "pitfall": "Khác 被: 由 chỉ nói về phân công, không có ý bị ảnh hưởng xấu.",
+      "examples": [
+        { "hanzi": "这件事由你决定。", "pinyin": "Zhè jiàn shì yóu nǐ juédìng.", "vi": "Việc này do bạn quyết định." },
+        {
+          "hanzi": "今天的晚饭由我来做。",
+          "pinyin": "Jīntiān de wǎnfàn yóu wǒ lái zuò.",
+          "vi": "Bữa tối hôm nay để tôi nấu."
+        },
+        {
+          "hanzi": "这次活动由经理负责。",
+          "pinyin": "Zhè cì huódòng yóu jīnglǐ fùzé.",
+          "vi": "Hoạt động lần này do giám đốc phụ trách."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-01-o1",
+      "tokens": ["这件事", "由", "我", "负责"],
+      "sentence": {
+        "hanzi": "这件事由我负责。",
+        "pinyin": "Zhè jiàn shì yóu wǒ fùzé.",
+        "vi": "Việc này do tôi phụ trách."
+      }
+    },
+    {
+      "id": "hsk4-01-o2",
+      "tokens": ["他", "不仅", "有", "能力", "而且", "很", "努力"],
+      "sentence": {
+        "hanzi": "他不仅有能力，而且很努力。",
+        "pinyin": "Tā bùjǐn yǒu nénglì, érqiě hěn nǔlì.",
+        "vi": "Anh ấy không chỉ có năng lực mà còn rất chăm chỉ."
+      }
+    },
+    {
+      "id": "hsk4-01-o3",
+      "tokens": ["她", "有", "五年", "的", "工作", "经验"],
+      "sentence": {
+        "hanzi": "她有五年的工作经验。",
+        "pinyin": "Tā yǒu wǔ nián de gōngzuò jīngyàn.",
+        "vi": "Cô ấy có năm năm kinh nghiệm làm việc."
+      }
+    }
+  ]
+}

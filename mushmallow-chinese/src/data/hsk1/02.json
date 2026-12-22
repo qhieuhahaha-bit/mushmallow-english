@@ -1,0 +1,132 @@
+{
+  "id": "hsk1-02",
+  "level": 1,
+  "order": 2,
+  "title": "Gia đình",
+  "titleZh": "我的家",
+  "mark": "家",
+  "description": "Giới thiệu các thành viên trong nhà.",
+  "words": [
+    {
+      "id": "hsk1-jia",
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "meaning": "nhà, gia đình",
+      "hanViet": "gia",
+      "pos": ["noun"],
+      "example": { "hanzi": "我家有四口人。", "pinyin": "Wǒ jiā yǒu sì kǒu rén.", "vi": "Nhà tôi có bốn người." }
+    },
+    {
+      "id": "hsk1-baba",
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "meaning": "bố",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我爸爸在医院工作。",
+        "pinyin": "Wǒ bàba zài yīyuàn gōngzuò.",
+        "vi": "Bố tôi làm việc ở bệnh viện."
+      }
+    },
+    {
+      "id": "hsk1-mama",
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "meaning": "mẹ",
+      "pos": ["noun"],
+      "example": { "hanzi": "妈妈在家做饭。", "pinyin": "Māma zài jiā zuò fàn.", "vi": "Mẹ nấu cơm ở nhà." }
+    },
+    {
+      "id": "hsk1-gege",
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "meaning": "anh trai",
+      "hanViet": "ca ca",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我哥哥是大学生。",
+        "pinyin": "Wǒ gēge shì dàxuéshēng.",
+        "vi": "Anh trai tôi là sinh viên."
+      }
+    },
+    {
+      "id": "hsk1-meimei",
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "meaning": "em gái",
+      "hanViet": "muội muội",
+      "pos": ["noun"],
+      "example": { "hanzi": "妹妹今年六岁。", "pinyin": "Mèimei jīnnián liù suì.", "vi": "Em gái năm nay sáu tuổi." }
+    },
+    {
+      "id": "hsk1-erzi",
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "meaning": "con trai",
+      "hanViet": "nhi tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "他有一个儿子。", "pinyin": "Tā yǒu yí gè érzi.", "vi": "Anh ấy có một con trai." }
+    },
+    {
+      "id": "hsk1-nv-er",
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "meaning": "con gái",
+      "hanViet": "nữ nhi",
+      "pos": ["noun"],
+      "example": { "hanzi": "她女儿很漂亮。", "pinyin": "Tā nǚ'ér hěn piàoliang.", "vi": "Con gái cô ấy rất xinh." }
+    },
+    {
+      "id": "hsk1-ai",
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "meaning": "yêu",
+      "hanViet": "ái",
+      "pos": ["verb"],
+      "example": { "hanzi": "我爱我的家。", "pinyin": "Wǒ ài wǒ de jiā.", "vi": "Tôi yêu gia đình của tôi." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-02-g1",
+      "title": "Câu với 有",
+      "structure": "A + 有 / 没有 + B",
+      "explanation": "有 nghĩa là “có”, dùng cho sở hữu hoặc sự tồn tại.",
+      "pitfall": "Phủ định của 有 là 没有, không nói 不有.",
+      "examples": [
+        { "hanzi": "我有一个哥哥。", "pinyin": "Wǒ yǒu yí gè gēge.", "vi": "Tôi có một anh trai." },
+        { "hanzi": "他没有妹妹。", "pinyin": "Tā méiyǒu mèimei.", "vi": "Anh ấy không có em gái." },
+        { "hanzi": "你有女儿吗？", "pinyin": "Nǐ yǒu nǚ'ér ma?", "vi": "Bạn có con gái không?" }
+      ]
+    },
+    {
+      "id": "hsk1-02-g2",
+      "title": "Sở hữu với 的",
+      "structure": "Người sở hữu + 的 + vật",
+      "explanation": "的 nối người sở hữu với vật. Có thể bỏ 的 khi nói về người thân: 我妈妈.",
+      "pitfall": "Trật tự ngược tiếng Việt: “sách của tôi” là 我的书, người sở hữu đứng trước.",
+      "examples": [
+        { "hanzi": "这是我的书。", "pinyin": "Zhè shì wǒ de shū.", "vi": "Đây là sách của tôi." },
+        { "hanzi": "老师的手机很新。", "pinyin": "Lǎoshī de shǒujī hěn xīn.", "vi": "Điện thoại của thầy rất mới." },
+        { "hanzi": "我妈妈很忙。", "pinyin": "Wǒ māma hěn máng.", "vi": "Mẹ tôi rất bận." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-02-o1",
+      "tokens": ["我家", "有", "四", "口", "人"],
+      "sentence": { "hanzi": "我家有四口人。", "pinyin": "Wǒ jiā yǒu sì kǒu rén.", "vi": "Nhà tôi có bốn người." }
+    },
+    {
+      "id": "hsk1-02-o2",
+      "tokens": ["他", "没有", "妹妹"],
+      "sentence": { "hanzi": "他没有妹妹。", "pinyin": "Tā méiyǒu mèimei.", "vi": "Anh ấy không có em gái." }
+    },
+    {
+      "id": "hsk1-02-o3",
+      "tokens": ["这", "是", "老师", "的", "书"],
+      "sentence": { "hanzi": "这是老师的书。", "pinyin": "Zhè shì lǎoshī de shū.", "vi": "Đây là sách của thầy." }
+    }
+  ]
+}

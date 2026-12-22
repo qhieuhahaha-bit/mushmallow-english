@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 
+import { UNIT_OUTLINE } from "@/data/outline";
 import { addDays, toDayKey } from "@/lib/day";
-import { countDue, countKnown, countStreak, nextStep, parseProgress, stageProgress } from "@/lib/progress";
+import { addCards, countDue, countKnown, countStreak, nextStep, parseProgress, stageProgress } from "@/lib/progress";
 import { STAGES } from "@/data/levels";
 
 const card = (wordId: string, due: string, intervalDays: number) => ({ wordId, due, intervalDays });
@@ -42,13 +43,20 @@ describe("progress", () => {
     expect(stageProgress(state, STAGES[1]!)).toEqual({ done: 2, total: 300, unit: "từ" });
   });
 
-  it("continues the open lesson, then the first unfinished one, then HSK 1", () => {
-    expect(nextStep(parseProgress(undefined)).href).toBe("/nhap-mon/thanh-dieu");
-    expect(nextStep(parseProgress({ lastPath: "/nhap-mon/bo-thu" })).href).toBe("/nhap-mon/bo-thu");
-    expect(nextStep(parseProgress({ lastPath: "/nhap-mon/bo-thu", foundation: ["bo-thu"] })).href).toBe(
-      "/nhap-mon/thanh-dieu",
-    );
-    const all = ["thanh-dieu", "pinyin", "quy-tac", "net-chu", "bo-thu"];
-    expect(nextStep(parseProgress({ foundation: all })).href).toBe("/hsk/1");
+  it("continues the open lesson, then the one after it, then the first unfinished one", () => {
+    const next = (saved: unknown) => nextStep(parseProgress(saved), UNIT_OUTLINE).href;
+    const tabs = { lastTab: "words", completedTabs: ["words", "writing", "grammar", "practice"], bestScore: 90 };
+    expect(next(undefined)).toBe("/nhap-mon/thanh-dieu");
+    expect(next({ lastPath: "/nhap-mon/quy-tac" })).toBe("/nhap-mon/quy-tac");
+    expect(next({ lastPath: "/nhap-mon/quy-tac", foundation: ["quy-tac"] })).toBe("/nhap-mon/net-chu");
+    expect(next({ lastPath: "/hsk/2/1", units: { "hsk2-01": tabs } })).toBe("/hsk/2/2");
+    expect(next({ lastPath: "/hsk/4/3", units: { "hsk4-03": tabs } })).toBe("/nhap-mon/thanh-dieu");
+  });
+
+  it("adds new words as due today without resetting ones already studied", () => {
+    const before = parseProgress({ cards: { "hsk1-a": card("hsk1-a", "2027-01-30", 40) } });
+    const after = addCards(before, ["hsk1-a", "hsk1-b"], "2026-12-22");
+    expect(after.cards["hsk1-a"]?.intervalDays).toBe(40);
+    expect(countDue(after, "2026-12-22")).toBe(1);
   });
 });

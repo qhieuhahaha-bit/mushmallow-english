@@ -1,0 +1,167 @@
+{
+  "id": "hsk2-02",
+  "level": 2,
+  "order": 2,
+  "title": "Sức khỏe",
+  "titleZh": "身体怎么样",
+  "mark": "药",
+  "description": "Nói mình mệt, đau ở đâu và uống thuốc.",
+  "words": [
+    {
+      "id": "hsk2-shenti",
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "meaning": "cơ thể, sức khỏe",
+      "hanViet": "thân thể",
+      "pos": ["noun"],
+      "example": { "hanzi": "爷爷身体很好。", "pinyin": "Yéye shēntǐ hěn hǎo.", "vi": "Ông nội sức khỏe rất tốt." }
+    },
+    {
+      "id": "hsk2-teng",
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "meaning": "đau",
+      "hanViet": "đông",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "我头疼，想回家。",
+        "pinyin": "Wǒ tóu téng, xiǎng huí jiā.",
+        "vi": "Tôi đau đầu, muốn về nhà."
+      }
+    },
+    {
+      "id": "hsk2-yao",
+      "hanzi": "药",
+      "pinyin": "yào",
+      "meaning": "thuốc",
+      "hanViet": "dược",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个药一天吃三次。",
+        "pinyin": "Zhège yào yì tiān chī sān cì.",
+        "vi": "Thuốc này uống ngày ba lần."
+      }
+    },
+    {
+      "id": "hsk2-lei",
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "meaning": "mệt",
+      "hanViet": "lụy",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "我昨天工作了十个小时，很累。",
+        "pinyin": "Wǒ zuótiān gōngzuòle shí gè xiǎoshí, hěn lèi.",
+        "vi": "Hôm qua tôi làm việc mười tiếng, rất mệt."
+      }
+    },
+    {
+      "id": "hsk2-shufu",
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "meaning": "dễ chịu, thoải mái",
+      "hanViet": "thư phục",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "她今天不舒服，没来上班。",
+        "pinyin": "Tā jīntiān bù shūfu, méi lái shàngbān.",
+        "vi": "Hôm nay cô ấy không khỏe nên không đi làm."
+      }
+    },
+    {
+      "id": "hsk2-yanjing",
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "meaning": "mắt",
+      "hanViet": "nhãn tinh",
+      "pos": ["noun"],
+      "example": { "hanzi": "你的眼睛真漂亮。", "pinyin": "Nǐ de yǎnjing zhēn piàoliang.", "vi": "Mắt bạn đẹp thật." }
+    },
+    {
+      "id": "hsk2-yundong",
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "meaning": "vận động, thể thao",
+      "hanViet": "vận động",
+      "pos": ["verb", "noun"],
+      "example": {
+        "hanzi": "每天运动对身体很好。",
+        "pinyin": "Měi tiān yùndòng duì shēntǐ hěn hǎo.",
+        "vi": "Vận động hằng ngày rất tốt cho sức khỏe."
+      }
+    },
+    {
+      "id": "hsk2-wan",
+      "hanzi": "完",
+      "pinyin": "wán",
+      "meaning": "xong, hết",
+      "hanViet": "hoàn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "吃完药，我就睡觉了。",
+        "pinyin": "Chīwán yào, wǒ jiù shuìjiào le.",
+        "vi": "Uống thuốc xong tôi đi ngủ luôn."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-02-g1",
+      "title": "Hành động đã xảy ra với 了",
+      "structure": "Động từ + 了 + tân ngữ",
+      "explanation": "了 sau động từ cho biết hành động đã hoàn thành.",
+      "pitfall": "Phủ định dùng 没 và bỏ 了: 我没吃药, không nói 我没吃了药.",
+      "examples": [
+        { "hanzi": "我吃了药。", "pinyin": "Wǒ chīle yào.", "vi": "Tôi đã uống thuốc." },
+        { "hanzi": "他买了两本书。", "pinyin": "Tā mǎile liǎng běn shū.", "vi": "Anh ấy đã mua hai quyển sách." },
+        { "hanzi": "我昨天没去上班。", "pinyin": "Wǒ zuótiān méi qù shàngbān.", "vi": "Hôm qua tôi không đi làm." }
+      ]
+    },
+    {
+      "id": "hsk2-02-g2",
+      "title": "Làm xong với 完",
+      "structure": "Động từ + 完",
+      "explanation": "完 đứng ngay sau động từ, nghĩa là làm xong việc đó.",
+      "examples": [
+        {
+          "hanzi": "我看完这本书了。",
+          "pinyin": "Wǒ kànwán zhè běn shū le.",
+          "vi": "Tôi đọc xong quyển sách này rồi."
+        },
+        { "hanzi": "你吃完饭了吗？", "pinyin": "Nǐ chīwán fàn le ma?", "vi": "Bạn ăn cơm xong chưa?" },
+        { "hanzi": "他还没说完。", "pinyin": "Tā hái méi shuōwán.", "vi": "Anh ấy vẫn chưa nói xong." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-02-o1",
+      "tokens": ["这个", "药", "一天", "吃", "三次"],
+      "sentence": {
+        "hanzi": "这个药一天吃三次。",
+        "pinyin": "Zhège yào yì tiān chī sān cì.",
+        "vi": "Thuốc này uống ngày ba lần."
+      }
+    },
+    {
+      "id": "hsk2-02-o2",
+      "tokens": ["她", "今天", "没", "来", "上班"],
+      "alternatives": [["今天", "她", "没", "来", "上班"]],
+      "sentence": {
+        "hanzi": "她今天没来上班。",
+        "pinyin": "Tā jīntiān méi lái shàngbān.",
+        "vi": "Hôm nay cô ấy không đi làm."
+      }
+    },
+    {
+      "id": "hsk2-02-o3",
+      "tokens": ["我", "看完", "这本书", "了"],
+      "alternatives": [["这本书", "我", "看完", "了"]],
+      "sentence": {
+        "hanzi": "我看完这本书了。",
+        "pinyin": "Wǒ kànwán zhè běn shū le.",
+        "vi": "Tôi đọc xong quyển sách này rồi."
+      }
+    }
+  ]
+}
