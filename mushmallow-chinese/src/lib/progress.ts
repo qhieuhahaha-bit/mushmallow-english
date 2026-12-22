@@ -1,9 +1,11 @@
 import { FOUNDATION_SECTIONS, sectionHref } from "@/data/foundation/sections";
 import { addDays, todayKey } from "@/lib/day";
-import { createPersistentStore, useStoredValue } from "@/lib/storage";
+import { toPercent } from "@/lib/exam";
 import { unitHref } from "@/lib/routes";
+import { reviewCard } from "@/lib/srs";
+import { createPersistentStore, useStoredValue } from "@/lib/storage";
 import type { FoundationSectionId, HskLevel, Stage, UnitOutline } from "@/types/content";
-import type { DayKey, ExamAttempt, LessonTab, ProgressState, SrsCard, UnitProgress } from "@/types/progress";
+import type { DayKey, ExamAttempt, LessonTab, ProgressState, SrsCard, SrsRating, UnitProgress } from "@/types/progress";
 
 /** A word counts as known once the learner still remembers it after three weeks. */
 export const KNOWN_INTERVAL_DAYS = 21;
@@ -16,7 +18,12 @@ const list = (value: unknown): unknown[] => (Array.isArray(value) ? value : []);
 export function parseProgress(saved: unknown): ProgressState {
   const value = isRecord(saved) ? saved : {};
   const isCard = (card: unknown) =>
-    isRecord(card) && typeof card.due === "string" && typeof card.intervalDays === "number";
+    isRecord(card) &&
+    typeof card.wordId === "string" &&
+    typeof card.due === "string" &&
+    [card.intervalDays, card.ease, card.repetitions, card.lapses].every(Number.isFinite);
+  const isExam = (exam: unknown) =>
+    isRecord(exam) && typeof exam.examId === "string" && [exam.correct, exam.total].every(Number.isFinite);
   const isUnit = (unit: unknown) => isRecord(unit) && Array.isArray(unit.completedTabs);
   const entries = (record: unknown, valid: (v: unknown) => boolean) =>
     Object.fromEntries(Object.entries(isRecord(record) ? record : {}).filter(([, v]) => valid(v)));
@@ -28,7 +35,7 @@ export function parseProgress(saved: unknown): ProgressState {
     units: entries(value.units, isUnit) as Record<string, UnitProgress>,
     cards: entries(value.cards, isCard) as Record<string, SrsCard>,
     activeDays: list(value.activeDays).filter((d): d is DayKey => typeof d === "string"),
-    exams: list(value.exams).filter(isRecord) as unknown as ExamAttempt[],
+    exams: list(value.exams).filter(isExam) as ExamAttempt[],
   };
 }
 
@@ -111,6 +118,28 @@ export function recordPractice(unitId: string, score: number) {
     const best = Math.max(score, s.units[unitId]?.bestScore ?? 0);
     return withActivity(updateUnit(withTabDone(s, unitId, "practice"), unitId, { bestScore: best }), todayKey());
   });
+}
+
+export function recordReview(wordId: string, rating: SrsRating) {
+  const today = todayKey();
+  progressStore.set((s) => {
+    const card = s.cards[wordId];
+    if (!card) return s;
+    return withActivity({ ...s, cards: { ...s.cards, [wordId]: reviewCard(card, rating, today) } }, today);
+  });
+}
+
+/** Two open tabs can finish the same exam when time runs out; it is saved once. */
+export function recordExam(attempt: ExamAttempt) {
+  progressStore.set((s) => {
+    const saved = s.exams.some((e) => e.examId === attempt.examId && e.finishedAt === attempt.finishedAt);
+    return saved ? s : withActivity({ ...s, exams: [...s.exams, attempt] }, todayKey());
+  });
+}
+
+export function bestExamPercent(state: ProgressState, examId: string): number | null {
+  const scores = state.exams.filter((e) => e.examId === examId && e.total > 0).map(toPercent);
+  return scores.length > 0 ? Math.max(...scores) : null;
 }
 
 /** Days studied in a row. Today not being studied yet does not break the streak until the day is over. */

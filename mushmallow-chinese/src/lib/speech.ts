@@ -79,3 +79,7 @@ export function speak(text: string, rate: SpeechRate, onEnd?: () => void) {
   current = utterance;
   speechSynthesis.speak(utterance);
 }
+
+export function stopSpeaking() {
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+}

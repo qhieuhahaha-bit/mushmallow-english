@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 
 import { getUnits } from "@/data";
+import { EXAMS, getExam } from "@/data/exams";
 import { HSK_LEVELS, parseLevel } from "@/data/hsk-levels";
 import { STAGES } from "@/data/levels";
+import { splitCloze } from "@/lib/exam";
 
 import { pinyinMatches } from "../scripts/lib/pinyin.mjs";
 
@@ -49,6 +51,20 @@ describe("curriculum data", () => {
     for (const { id, tokens, alternatives = [], sentence } of units.flatMap((u) => u.ordering)) {
       expect(tokens.join(""), id).toBe(sentence.hanzi.replace(/[，。？！]/g, ""));
       for (const other of alternatives) expect([...other].sort(), id).toEqual([...tokens].sort());
+    }
+  });
+
+  it("has a valid mock exam for every level", () => {
+    for (const level of HSK_LEVELS) expect(getExam(level)?.id).toBe(`hsk${level}-de-1`);
+    const questions = EXAMS.flatMap((exam) => exam.sections.flatMap((section) => section.questions));
+    expect(new Set(questions.map((q) => q.id)).size).toBe(questions.length);
+    for (const question of questions) {
+      const { id, sentence, options, answer } = question;
+      expect(pinyinMatches(sentence.hanzi, sentence.pinyin), id).toBe(true);
+      expect(new Set(options).size, id).toBe(options.length);
+      expect(options[answer], id).toBeTruthy();
+      if (question.type === "cloze") expect(splitCloze(question).join(options[answer]), id).toBe(sentence.hanzi);
+      if (question.type === "cloze") expect(sentence.hanzi.split(options[answer]!).length, id).toBe(2);
     }
   });
 });

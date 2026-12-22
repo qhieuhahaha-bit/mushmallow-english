@@ -1,0 +1,266 @@
+{
+  "id": "hsk1-de-1",
+  "level": 1,
+  "sections": [
+    {
+      "id": "listening",
+      "title": "Nghe hiểu",
+      "minutes": 5,
+      "questions": [
+        {
+          "id": "hsk1-de-1-01",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "我叫王小明，是大学生。",
+            "pinyin": "Wǒ jiào Wáng Xiǎomíng, shì dàxuéshēng.",
+            "vi": "Tôi tên Vương Tiểu Minh, là sinh viên."
+          },
+          "question": "Người này làm gì?",
+          "options": ["大学生", "老师", "医生"],
+          "answer": 0,
+          "explanation": "是大学生 nghĩa là “là sinh viên”."
+        },
+        {
+          "id": "hsk1-de-1-02",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "今天星期三，明天星期四。",
+            "pinyin": "Jīntiān xīngqīsān, míngtiān xīngqīsì.",
+            "vi": "Hôm nay thứ tư, ngày mai thứ năm."
+          },
+          "question": "Hôm nay là thứ mấy?",
+          "options": ["星期四", "星期二", "星期三"],
+          "answer": 2,
+          "explanation": "今天 là hôm nay, 明天 là ngày mai. 星期三 là thứ tư."
+        },
+        {
+          "id": "hsk1-de-1-03",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "这个杯子二十块钱。",
+            "pinyin": "Zhège bēizi èrshí kuài qián.",
+            "vi": "Cái cốc này hai mươi tệ."
+          },
+          "question": "Cái cốc giá bao nhiêu?",
+          "options": ["十二块", "十块", "二十块"],
+          "answer": 2,
+          "explanation": "二十 là 20. Đừng nhầm với 十二 là 12."
+        },
+        {
+          "id": "hsk1-de-1-04",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "妈妈在做饭，爸爸在看电视。",
+            "pinyin": "Māma zài zuò fàn, bàba zài kàn diànshì.",
+            "vi": "Mẹ đang nấu cơm, bố đang xem ti vi."
+          },
+          "question": "Bố đang làm gì?",
+          "options": ["看电视", "做饭", "看书"],
+          "answer": 0,
+          "explanation": "Người nấu cơm là mẹ, còn bố xem ti vi (看电视)."
+        },
+        {
+          "id": "hsk1-de-1-05",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "我生病了，现在去医院。",
+            "pinyin": "Wǒ shēngbìng le, xiànzài qù yīyuàn.",
+            "vi": "Tôi bị ốm, bây giờ đi bệnh viện."
+          },
+          "question": "Người này đi đâu?",
+          "options": ["学校", "医院", "商店"],
+          "answer": 1,
+          "explanation": "去医院 là đi bệnh viện."
+        },
+        {
+          "id": "hsk1-de-1-06",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "他早上七点起床，八点上课。",
+            "pinyin": "Tā zǎoshang qī diǎn qǐchuáng, bā diǎn shàngkè.",
+            "vi": "Anh ấy bảy giờ sáng dậy, tám giờ vào học."
+          },
+          "question": "Anh ấy vào học lúc mấy giờ?",
+          "options": ["八点", "七点", "九点"],
+          "answer": 0,
+          "explanation": "七点 là giờ thức dậy (起床), 八点 mới là giờ vào học (上课)."
+        },
+        {
+          "id": "hsk1-de-1-07",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "我不喝茶，我想喝水。",
+            "pinyin": "Wǒ bù hē chá, wǒ xiǎng hē shuǐ.",
+            "vi": "Tôi không uống trà, tôi muốn uống nước."
+          },
+          "question": "Người này muốn uống gì?",
+          "options": ["茶", "牛奶", "水"],
+          "answer": 2,
+          "explanation": "不喝茶 là không uống trà, 想喝水 là muốn uống nước."
+        },
+        {
+          "id": "hsk1-de-1-08",
+          "type": "listening",
+          "sentence": {
+            "hanzi": "我家有三口人：爸爸、妈妈和我。",
+            "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.",
+            "vi": "Nhà tôi có ba người: bố, mẹ và tôi."
+          },
+          "question": "Nhà người này có mấy người?",
+          "options": ["四口", "三口", "五口"],
+          "answer": 1,
+          "explanation": "口 là lượng từ đếm số người trong nhà, 三口人 là ba người."
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Đọc hiểu và điền từ",
+      "minutes": 5,
+      "questions": [
+        {
+          "id": "hsk1-de-1-09",
+          "type": "reading",
+          "sentence": {
+            "hanzi": "老师家有一只猫，没有狗。",
+            "pinyin": "Lǎoshī jiā yǒu yì zhī māo, méiyǒu gǒu.",
+            "vi": "Nhà thầy có một con mèo, không có chó."
+          },
+          "question": "Nhà thầy có con gì?",
+          "options": ["狗", "猫", "猫和狗"],
+          "answer": 1,
+          "explanation": "没有狗 cho biết nhà thầy không có chó."
+        },
+        {
+          "id": "hsk1-de-1-10",
+          "type": "reading",
+          "sentence": {
+            "hanzi": "我昨天没去上班，在家休息。",
+            "pinyin": "Wǒ zuótiān méi qù shàngbān, zài jiā xiūxi.",
+            "vi": "Hôm qua tôi không đi làm, ở nhà nghỉ ngơi."
+          },
+          "question": "Hôm qua người này ở đâu?",
+          "options": ["家", "公司", "医院"],
+          "answer": 0,
+          "explanation": "在家休息 là nghỉ ở nhà."
+        },
+        {
+          "id": "hsk1-de-1-11",
+          "type": "reading",
+          "sentence": {
+            "hanzi": "这件衣服很好看，也很便宜。",
+            "pinyin": "Zhè jiàn yīfu hěn hǎokàn, yě hěn piányi.",
+            "vi": "Bộ quần áo này rất đẹp, cũng rất rẻ."
+          },
+          "question": "Bộ quần áo này thế nào?",
+          "options": ["好看，很贵", "不好看", "好看，不贵"],
+          "answer": 2,
+          "explanation": "便宜 (rẻ) cùng nghĩa với 不贵 (không đắt)."
+        },
+        {
+          "id": "hsk1-de-1-12",
+          "type": "reading",
+          "sentence": {
+            "hanzi": "今天很冷，外边下雪了。",
+            "pinyin": "Jīntiān hěn lěng, wàibian xià xuě le.",
+            "vi": "Hôm nay rất lạnh, bên ngoài có tuyết rồi."
+          },
+          "question": "Thời tiết hôm nay thế nào?",
+          "options": ["很热", "下雨了", "很冷"],
+          "answer": 2,
+          "explanation": "很冷 là rất lạnh. 下雪 là tuyết rơi, không phải mưa (下雨)."
+        },
+        {
+          "id": "hsk1-de-1-13",
+          "type": "reading",
+          "sentence": {
+            "hanzi": "我儿子今年八岁，在上小学。",
+            "pinyin": "Wǒ érzi jīnnián bā suì, zài shàng xiǎoxué.",
+            "vi": "Con trai tôi năm nay tám tuổi, đang học tiểu học."
+          },
+          "question": "Con trai người này là gì?",
+          "options": ["小学生", "中学生", "大学生"],
+          "answer": 0,
+          "explanation": "上小学 là học tiểu học, nên cậu bé là 小学生."
+        },
+        {
+          "id": "hsk1-de-1-14",
+          "type": "reading",
+          "sentence": {
+            "hanzi": "我和朋友下午去看电影，晚上去饭店吃饭。",
+            "pinyin": "Wǒ hé péngyou xiàwǔ qù kàn diànyǐng, wǎnshang qù fàndiàn chī fàn.",
+            "vi": "Tôi và bạn chiều đi xem phim, tối đi nhà hàng ăn cơm."
+          },
+          "question": "Buổi tối họ làm gì?",
+          "options": ["看电影", "去饭店吃饭", "回家"],
+          "answer": 1,
+          "explanation": "Xem phim là buổi chiều (下午), buổi tối (晚上) họ đi ăn."
+        },
+        {
+          "id": "hsk1-de-1-15",
+          "type": "cloze",
+          "sentence": {
+            "hanzi": "我会说一点儿汉语。",
+            "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+            "vi": "Tôi biết nói một chút tiếng Trung."
+          },
+          "options": ["会", "是", "有"],
+          "answer": 0,
+          "explanation": "会 + động từ nghĩa là biết làm gì nhờ học."
+        },
+        {
+          "id": "hsk1-de-1-16",
+          "type": "cloze",
+          "sentence": { "hanzi": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "vi": "Bạn tên là gì?" },
+          "options": ["怎么", "哪儿", "什么"],
+          "answer": 2,
+          "explanation": "Hỏi tên dùng 什么名字."
+        },
+        {
+          "id": "hsk1-de-1-17",
+          "type": "cloze",
+          "sentence": {
+            "hanzi": "桌子上有两本书。",
+            "pinyin": "Zhuōzi shàng yǒu liǎng běn shū.",
+            "vi": "Trên bàn có hai quyển sách."
+          },
+          "options": ["件", "本", "口"],
+          "answer": 1,
+          "explanation": "本 là lượng từ của sách. 件 dùng cho quần áo, 口 dùng cho người trong nhà."
+        },
+        {
+          "id": "hsk1-de-1-18",
+          "type": "cloze",
+          "sentence": {
+            "hanzi": "这是谁的手机？",
+            "pinyin": "Zhè shì shéi de shǒujī?",
+            "vi": "Đây là điện thoại của ai?"
+          },
+          "options": ["怎么", "谁", "哪儿"],
+          "answer": 1,
+          "explanation": "谁的 nghĩa là “của ai”."
+        },
+        {
+          "id": "hsk1-de-1-19",
+          "type": "cloze",
+          "sentence": {
+            "hanzi": "你怎么去学校？",
+            "pinyin": "Nǐ zěnme qù xuéxiào?",
+            "vi": "Bạn đi đến trường bằng cách nào?"
+          },
+          "options": ["怎么", "什么", "多少"],
+          "answer": 0,
+          "explanation": "怎么 + động từ dùng để hỏi cách thức."
+        },
+        {
+          "id": "hsk1-de-1-20",
+          "type": "cloze",
+          "sentence": { "hanzi": "你是哪国人？", "pinyin": "Nǐ shì nǎ guó rén?", "vi": "Bạn là người nước nào?" },
+          "options": ["谁", "几", "哪"],
+          "answer": 2,
+          "explanation": "哪国人 là người nước nào."
+        }
+      ]
+    }
+  ]
+}

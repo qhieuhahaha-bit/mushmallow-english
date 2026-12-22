@@ -5,7 +5,14 @@ import { addDays, toDayKey } from "@/lib/day";
 import { addCards, countDue, countKnown, countStreak, nextStep, parseProgress, stageProgress } from "@/lib/progress";
 import { STAGES } from "@/data/levels";
 
-const card = (wordId: string, due: string, intervalDays: number) => ({ wordId, due, intervalDays });
+const card = (wordId: string, due: string, intervalDays: number) => ({
+  wordId,
+  due,
+  intervalDays,
+  ease: 2.5,
+  repetitions: 1,
+  lapses: 0,
+});
 
 describe("days", () => {
   it("uses the local date and crosses month and year ends", () => {

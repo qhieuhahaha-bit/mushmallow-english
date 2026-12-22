@@ -23,13 +23,19 @@ npm run dev      # http://localhost:3000
 - [x] Giai đoạn 1: khung dự án, layout, theme, kiểu dữ liệu
 - [x] Giai đoạn 2: Nhập môn và Dashboard
 - [x] Giai đoạn 3: bài học HSK 1–4, tập viết, bài tập, dữ liệu mẫu
-- [ ] Giai đoạn 4: Flashcard SRS và thi thử
+- [x] Giai đoạn 4: Flashcard SRS và thi thử
 - [ ] Giai đoạn 5: kiểm tra tổng thể
 - [ ] Sau đó: đồng bộ giữa các thiết bị bằng tài khoản, dùng chung Supabase với Mushmallow English. Không bắt buộc đăng nhập, lưu trên máy trước, gộp tiến độ chứ không ghi đè
 
 ## Thêm từ vựng
 
 Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
+
+## Ôn tập và thi thử
+
+- Lịch ôn nằm ở `src/lib/srs.ts` (SM-2 rút gọn, tính theo ngày). Thẻ bấm "Quên" quay lại ngay trong lượt đó.
+- Đề thi nằm ở `src/data/exams/hskN.json`, kiểu dữ liệu ở `src/types/exam.ts`. Trong câu điền từ, đáp án đúng phải xuất hiện đúng một lần trong câu. `npm run check` sẽ kiểm tra điều này.
+- Đây là đề rút gọn tự soạn, không phải đề HSK chính thức.
 
 ## Quy ước
 
