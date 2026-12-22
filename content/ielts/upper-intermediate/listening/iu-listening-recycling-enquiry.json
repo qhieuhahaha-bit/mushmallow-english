@@ -1,0 +1,360 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-waste-u",
+    "titleEn": "Waste and Recycling",
+    "titleVi": "Rác thải và tái chế",
+    "position": 60
+  },
+  "slug": "iu-listening-recycling-enquiry",
+  "title": "Arranging a Furniture Collection",
+  "focus": "listening",
+  "position": 8,
+  "instructions": "Section 1: một cuộc hội thoại đời thường. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: cuộc gọi đặt lịch thu gom đồ cũ để tái chế.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "caller",
+        "name": "Elena",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Good afternoon, Greenfield Council recycling office."
+      },
+      {
+        "id": "s2",
+        "speaker": "caller",
+        "text": "Hello, I'd like to ask about collecting some old furniture."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Certainly. Could I take your name?"
+      },
+      {
+        "id": "s4",
+        "speaker": "caller",
+        "text": "Elena Brooks. That's B-R-O-O-K-S."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "And your address, Ms Brooks?"
+      },
+      {
+        "id": "s6",
+        "speaker": "caller",
+        "text": "Fourteen Maple Road."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "What items would you like us to take?"
+      },
+      {
+        "id": "s8",
+        "speaker": "caller",
+        "text": "An old sofa and a wooden table."
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "Collection is free for up to two large items. If you have more, there is a charge of eight pounds each."
+      },
+      {
+        "id": "s10",
+        "speaker": "caller",
+        "text": "When can you collect them?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "We have a slot on Wednesday the eighteenth, between eight and noon."
+      },
+      {
+        "id": "s12",
+        "speaker": "caller",
+        "text": "That's fine. Do I need to put them outside?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Yes, please leave them at the front of the house by seven thirty in the morning."
+      },
+      {
+        "id": "s14",
+        "speaker": "caller",
+        "text": "Thank you. Can the table be recycled?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "Yes. Good wooden furniture is repaired and sold in our charity shop."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "collection",
+        "pos": "n",
+        "ipa": "/kəˈlekʃn/",
+        "meaningVi": "việc thu gom",
+        "example": {
+          "ref": "s9",
+          "quote": "Collection is free"
+        }
+      },
+      {
+        "term": "charity",
+        "pos": "n",
+        "ipa": "/ˈtʃærəti/",
+        "meaningVi": "từ thiện",
+        "example": {
+          "ref": "s15",
+          "quote": "our charity shop"
+        }
+      },
+      {
+        "term": "slot",
+        "pos": "n",
+        "ipa": "/slɒt/",
+        "meaningVi": "khung giờ",
+        "example": {
+          "ref": "s11",
+          "quote": "a slot on Wednesday"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-lrecycling-enquiry-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Brooks"
+      ],
+      "explanationVi": "B-R-O-O-K-S.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "That's B-R-O-O-K-S"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-lrecycling-enquiry-02",
+      "type": "sentence_completion",
+      "prompt": "Address: 14 ___ Road",
+      "answer": [
+        "Maple"
+      ],
+      "explanationVi": "Maple Road.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Fourteen Maple Road"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lrecycling-enquiry-03",
+      "type": "sentence_completion",
+      "prompt": "Items: an old sofa and a wooden ___",
+      "answer": [
+        "table"
+      ],
+      "explanationVi": "Cái bàn gỗ.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "a wooden table"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lrecycling-enquiry-04",
+      "type": "sentence_completion",
+      "prompt": "Charge for extra items: £___ each",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "explanationVi": "Tám bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "eight pounds each"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lrecycling-enquiry-05",
+      "type": "sentence_completion",
+      "prompt": "Collection date: Wednesday the ___",
+      "answer": [
+        "18th",
+        "eighteenth",
+        "18"
+      ],
+      "explanationVi": "Ngày 18.",
+      "skillTags": [
+        "listening.form",
+        "listening.dates"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "the eighteenth"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lrecycling-enquiry-06",
+      "type": "mcq",
+      "prompt": "How many large items are collected free?",
+      "answer": "two",
+      "explanationVi": "Hai món.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "free for up to two large items"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "one",
+        "two",
+        "three"
+      ]
+    },
+    {
+      "key": "iu-lrecycling-enquiry-07",
+      "type": "mcq",
+      "prompt": "What time slot is offered?",
+      "answer": "between eight and noon",
+      "explanationVi": "8 giờ đến trưa.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "between eight and noon"
+      },
+      "options": [
+        "between eight and noon",
+        "in the afternoon",
+        "after five"
+      ]
+    },
+    {
+      "key": "iu-lrecycling-enquiry-08",
+      "type": "mcq",
+      "prompt": "Where should the items be left?",
+      "answer": "at the front of the house",
+      "explanationVi": "Phía trước nhà.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "at the front of the house"
+      },
+      "options": [
+        "at the back",
+        "at the front of the house",
+        "at the council office"
+      ]
+    },
+    {
+      "key": "iu-lrecycling-enquiry-09",
+      "type": "mcq",
+      "prompt": "By what time should they be outside?",
+      "answer": "seven thirty",
+      "explanationVi": "Bảy giờ rưỡi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "by seven thirty"
+      },
+      "options": [
+        "seven thirty",
+        "eight",
+        "nine"
+      ]
+    },
+    {
+      "key": "iu-lrecycling-enquiry-10",
+      "type": "mcq",
+      "prompt": "What happens to good wooden furniture?",
+      "answer": "It is repaired and sold.",
+      "explanationVi": "Sửa và bán.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "repaired and sold in our charity shop"
+      },
+      "options": [
+        "It is thrown away.",
+        "It is repaired and sold.",
+        "It is burned."
+      ]
+    }
+  ]
+}

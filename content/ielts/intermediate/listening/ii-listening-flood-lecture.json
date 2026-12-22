@@ -1,0 +1,317 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-disasters-i",
+    "titleEn": "Natural Disasters and Emergencies",
+    "titleVi": "Thiên tai và tình huống khẩn cấp",
+    "position": 59
+  },
+  "slug": "ii-listening-flood-lecture",
+  "title": "A Lecture on Preparing for Floods",
+  "focus": "listening",
+  "position": 8,
+  "instructions": "Section 4: một bài giảng học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về cách cộng đồng chuẩn bị cho lũ lụt.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "In today's lecture I will talk about how communities prepare for natural disasters, using flooding as an example."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "Floods are the most common natural disaster worldwide, affecting around two hundred million people every year."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "Preparation has three stages. The first is prevention: building walls and keeping wetlands, which absorb water, rather than building houses on them."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "The second stage is warning. Modern systems use satellites and river sensors to predict floods several days ahead, and text messages can reach people within minutes."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "The third is response. Local volunteers are often the first to arrive, and communities that have practised evacuation plans lose fewer lives."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "After a flood, recovery can take years. Poorer communities generally recover more slowly because they have fewer savings and little insurance."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "One successful example is a coastal town that built raised shelters and trained residents in first aid. When a storm struck, no one died."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "For next week, please read the article on early warning systems and write a summary of no more than two hundred words."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "evacuation",
+        "pos": "n",
+        "ipa": "/ɪˌvækjuˈeɪʃn/",
+        "meaningVi": "sự sơ tán",
+        "example": {
+          "ref": "s5",
+          "quote": "practised evacuation plans"
+        }
+      },
+      {
+        "term": "insurance",
+        "pos": "n",
+        "ipa": "/ɪnˈʃʊərəns/",
+        "meaningVi": "bảo hiểm",
+        "example": {
+          "ref": "s6",
+          "quote": "little insurance"
+        }
+      },
+      {
+        "term": "wetland",
+        "pos": "n",
+        "ipa": "/ˈwetlænd/",
+        "meaningVi": "đất ngập nước",
+        "example": {
+          "ref": "s3",
+          "quote": "keeping wetlands"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lflood-lecture-01",
+      "type": "sentence_completion",
+      "prompt": "Floods affect around ___ million people every year.",
+      "answer": [
+        "200",
+        "two hundred"
+      ],
+      "explanationVi": "Khoảng 200 triệu.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "around two hundred million people"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ii-lflood-lecture-02",
+      "type": "sentence_completion",
+      "prompt": "Wetlands ___ water.",
+      "answer": [
+        "absorb"
+      ],
+      "explanationVi": "Hấp thụ nước.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "which absorb water"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lflood-lecture-03",
+      "type": "sentence_completion",
+      "prompt": "Modern systems use satellites and river ___.",
+      "answer": [
+        "sensors"
+      ],
+      "explanationVi": "Cảm biến.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "satellites and river sensors"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lflood-lecture-04",
+      "type": "sentence_completion",
+      "prompt": "Local ___ are often the first to arrive.",
+      "answer": [
+        "volunteers"
+      ],
+      "explanationVi": "Tình nguyện viên.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Local volunteers"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lflood-lecture-05",
+      "type": "sentence_completion",
+      "prompt": "The summary should be no more than ___ words.",
+      "answer": [
+        "200",
+        "two hundred"
+      ],
+      "explanationVi": "Không quá 200 từ.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "no more than two hundred words"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lflood-lecture-06",
+      "type": "mcq",
+      "prompt": "What is the first stage of preparation?",
+      "answer": "prevention",
+      "explanationVi": "Phòng ngừa.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "The first is prevention"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "warning",
+        "prevention",
+        "response"
+      ]
+    },
+    {
+      "key": "ii-lflood-lecture-07",
+      "type": "mcq",
+      "prompt": "How can text messages help?",
+      "answer": "They reach people within minutes.",
+      "explanationVi": "Đến tay người dân trong vài phút.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "reach people within minutes"
+      },
+      "options": [
+        "They reach people within minutes.",
+        "They stop floods.",
+        "They build walls."
+      ]
+    },
+    {
+      "key": "ii-lflood-lecture-08",
+      "type": "mcq",
+      "prompt": "Which communities recover more slowly?",
+      "answer": "poorer communities",
+      "explanationVi": "Cộng đồng nghèo.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Poorer communities generally recover more slowly"
+      },
+      "options": [
+        "richer communities",
+        "poorer communities",
+        "coastal towns"
+      ]
+    },
+    {
+      "key": "ii-lflood-lecture-09",
+      "type": "mcq",
+      "prompt": "What did the coastal town build?",
+      "answer": "raised shelters",
+      "explanationVi": "Nhà trú nâng cao.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "built raised shelters"
+      },
+      "options": [
+        "raised shelters",
+        "a dam",
+        "a bridge"
+      ]
+    },
+    {
+      "key": "ii-lflood-lecture-10",
+      "type": "mcq",
+      "prompt": "What must students read for next week?",
+      "answer": "an article on early warning systems",
+      "explanationVi": "Bài về cảnh báo sớm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "the article on early warning systems"
+      },
+      "options": [
+        "a book",
+        "an article on early warning systems",
+        "a report on insurance"
+      ]
+    }
+  ]
+}
