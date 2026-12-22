@@ -12,7 +12,7 @@ const HINT_AFTER_MISSES = 3;
 
 type Status = { kind: "idle" } | { kind: "writing" } | { kind: "done"; mistakes: number };
 
-/** Watch a character being written, then write it. Give it a `key` so it resets with the character. */
+/** Watch a character being written, then write it from memory. Give it a `key` so it resets with the character. */
 export function WritingPad({ character, onWritten }: { character: string; onWritten: () => void }) {
   const { box, writer, failed } = useHanziWriter(character, SIZE);
   const [status, setStatus] = useState<Status>({ kind: "idle" });
@@ -20,11 +20,14 @@ export function WritingPad({ character, onWritten }: { character: string; onWrit
   function watch() {
     writer.current?.cancelQuiz();
     setStatus({ kind: "idle" });
+    void writer.current?.showOutline({ duration: 0 });
     void writer.current?.animateCharacter();
   }
 
   function write() {
     setStatus({ kind: "writing" });
+    // Written from memory: the grid stays empty until a stroke is right.
+    void writer.current?.hideOutline({ duration: 0 });
     void writer.current?.quiz({
       showHintAfterMisses: HINT_AFTER_MISSES,
       highlightOnComplete: true,
@@ -56,7 +59,7 @@ export function WritingPad({ character, onWritten }: { character: string; onWrit
             </Button>
           </div>
           <p role="status" className="min-h-12 max-w-70 text-sm text-muted-foreground">
-            {status.kind === "idle" && "Xem trước một lần, rồi bấm Tự viết để vẽ từng nét bằng ngón tay hoặc chuột."}
+            {status.kind === "idle" && "Xem trước một lần, rồi bấm Tự viết để tự nhớ và vẽ từng nét vào ô trống."}
             {status.kind === "writing" && `Vẽ từng nét theo đúng thứ tự. Sai ${HINT_AFTER_MISSES} lần sẽ có gợi ý.`}
             {status.kind === "done" &&
               (status.mistakes === 0 ? "Đúng hết, không sai nét nào!" : `Xong! Bạn vẽ sai ${status.mistakes} lần.`)}
