@@ -1,0 +1,337 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-chores",
+    "titleEn": "Housework and Chores",
+    "titleVi": "Việc nhà",
+    "position": 61
+  },
+  "slug": "ib-reading-helping-at-home",
+  "title": "Helping at Home",
+  "focus": "reading",
+  "position": 10,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Helping at Home",
+    "introVi": "Bài đọc khoảng 172 từ. Độ khó dành cho người mới bắt đầu.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In many families, everyone helps at home. Small children can put away their toys, and older children can wash dishes or water the plants. Doing chores together saves time and makes the house clean."
+      },
+      {
+        "label": "B",
+        "text": "Some parents give pocket money for extra jobs, such as washing the car. Others say that chores are a normal part of family life, so children should not be paid for them."
+      },
+      {
+        "label": "C",
+        "text": "A chart on the wall can help. Each person has a list of jobs for the week, and they tick a box when a job is finished. This way, nobody forgets and nobody argues about who did more."
+      },
+      {
+        "label": "D",
+        "text": "Children who help at home learn useful skills. They learn to cook simple food, to wash clothes and to organise their things. These skills are helpful when they grow up and live alone."
+      },
+      {
+        "label": "E",
+        "text": "Chores do not need to be boring. Some families play music while they clean, and others turn it into a game with a timer. When work is fun, people are happy to do it again."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "chore",
+        "pos": "n",
+        "ipa": "/tʃɔː(r)/",
+        "meaningVi": "việc nhà",
+        "example": {
+          "ref": "B",
+          "quote": "chores are a normal part"
+        }
+      },
+      {
+        "term": "tick",
+        "pos": "v",
+        "ipa": "/tɪk/",
+        "meaningVi": "đánh dấu",
+        "example": {
+          "ref": "C",
+          "quote": "tick a box"
+        }
+      },
+      {
+        "term": "organise",
+        "pos": "v",
+        "ipa": "/ˈɔːɡənaɪz/",
+        "meaningVi": "sắp xếp",
+        "example": {
+          "ref": "D",
+          "quote": "organise their things"
+        }
+      },
+      {
+        "term": "timer",
+        "pos": "n",
+        "ipa": "/ˈtaɪmə(r)/",
+        "meaningVi": "đồng hồ bấm giờ",
+        "example": {
+          "ref": "E",
+          "quote": "with a timer"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "such as + N",
+        "explanationVi": "Đưa ví dụ.",
+        "example": {
+          "ref": "B",
+          "quote": "such as washing the car"
+        },
+        "moreEn": "I like fruit, such as apples.",
+        "mistakeVi": "Such as đứng sau một danh từ chỉ nhóm chung."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-r10-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "Sharing the work",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Sharing the work",
+        "Paying for jobs or not",
+        "A list of jobs",
+        "Skills for the future",
+        "Making cleaning fun",
+        "Why houses are expensive"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ib-r10-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Paying for jobs or not",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Sharing the work",
+        "Paying for jobs or not",
+        "A list of jobs",
+        "Skills for the future",
+        "Making cleaning fun",
+        "Why houses are expensive"
+      ]
+    },
+    {
+      "key": "ib-r10-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "A list of jobs",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Sharing the work",
+        "Paying for jobs or not",
+        "A list of jobs",
+        "Skills for the future",
+        "Making cleaning fun",
+        "Why houses are expensive"
+      ]
+    },
+    {
+      "key": "ib-r10-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Skills for the future",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Sharing the work",
+        "Paying for jobs or not",
+        "A list of jobs",
+        "Skills for the future",
+        "Making cleaning fun",
+        "Why houses are expensive"
+      ]
+    },
+    {
+      "key": "ib-r10-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Making cleaning fun",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Sharing the work",
+        "Paying for jobs or not",
+        "A list of jobs",
+        "Skills for the future",
+        "Making cleaning fun",
+        "Why houses are expensive"
+      ]
+    },
+    {
+      "key": "ib-r10-06",
+      "type": "tfng",
+      "prompt": "Small children can put away their toys.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "Small children can put away their toys"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ib-r10-07",
+      "type": "tfng",
+      "prompt": "All parents pay their children for chores.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: có cha mẹ không trả.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "children should not be paid for them"
+      }
+    },
+    {
+      "key": "ib-r10-08",
+      "type": "tfng",
+      "prompt": "A chart can stop arguments about who did more.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "nobody argues about who did more"
+      }
+    },
+    {
+      "key": "ib-r10-09",
+      "type": "tfng",
+      "prompt": "Most families play music every day.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài chỉ nói 'một số gia đình'.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-r10-10",
+      "type": "sentence_completion",
+      "prompt": "Older children can wash dishes or water the ___.",
+      "answer": [
+        "plants"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "water the plants"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ib-r10-11",
+      "type": "sentence_completion",
+      "prompt": "People tick a ___ when a job is finished.",
+      "answer": [
+        "box"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "tick a box"
+      }
+    },
+    {
+      "key": "ib-r10-12",
+      "type": "sentence_completion",
+      "prompt": "Children learn to cook simple ___.",
+      "answer": [
+        "food"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "cook simple food"
+      }
+    },
+    {
+      "key": "ib-r10-13",
+      "type": "sentence_completion",
+      "prompt": "Some families use a game with a ___.",
+      "answer": [
+        "timer"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "a game with a timer"
+      }
+    }
+  ]
+}

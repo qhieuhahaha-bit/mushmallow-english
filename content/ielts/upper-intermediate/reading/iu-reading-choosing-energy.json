@@ -1,0 +1,342 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-energy-u",
+    "titleEn": "Energy Policy",
+    "titleVi": "Chính sách năng lượng",
+    "position": 63
+  },
+  "slug": "iu-reading-choosing-energy",
+  "title": "Choosing an Energy Future",
+  "focus": "reading",
+  "position": 11,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Choosing an Energy Future",
+    "introVi": "Bài đọc khoảng 191 từ. Độ khó khá cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Governments rarely choose their energy supply freely. Geography, existing infrastructure and public opinion all limit the options. A country with mountains and rivers may rely on hydroelectric power, while another with little water may not have that choice."
+      },
+      {
+        "label": "B",
+        "text": "Cost has changed dramatically. Solar panels and wind turbines have become far cheaper over the past fifteen years, and in many places they are now among the least expensive ways to build new capacity. Cheap generation, however, does not by itself guarantee a reliable supply."
+      },
+      {
+        "label": "C",
+        "text": "Reliability is where the difficulty lies. Because sun and wind vary, planners need storage, flexible power stations or links to neighbouring grids. These add costs that are not visible in the price of a single panel."
+      },
+      {
+        "label": "D",
+        "text": "Nuclear power divides opinion. It produces electricity with very low carbon emissions and does not depend on the weather, yet new plants are expensive and slow to build, and the handling of radioactive waste remains a public concern."
+      },
+      {
+        "label": "E",
+        "text": "Policy tools include subsidies, carbon pricing and regulations. Each creates winners and losers, and sudden reversals can deter investors. Analysts therefore stress that stable, long-term rules may matter as much as any particular technology."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "capacity",
+        "pos": "n",
+        "ipa": "/kəˈpæsəti/",
+        "meaningVi": "công suất",
+        "example": {
+          "ref": "B",
+          "quote": "build new capacity"
+        }
+      },
+      {
+        "term": "generation",
+        "pos": "n",
+        "ipa": "/ˌdʒenəˈreɪʃn/",
+        "meaningVi": "sự phát điện",
+        "example": {
+          "ref": "B",
+          "quote": "Cheap generation"
+        }
+      },
+      {
+        "term": "radioactive",
+        "pos": "adj",
+        "ipa": "/ˌreɪdiəʊˈæktɪv/",
+        "meaningVi": "phóng xạ",
+        "example": {
+          "ref": "D",
+          "quote": "radioactive waste"
+        }
+      },
+      {
+        "term": "deter",
+        "pos": "v",
+        "ipa": "/dɪˈtɜː(r)/",
+        "meaningVi": "làm nản lòng",
+        "example": {
+          "ref": "E",
+          "quote": "deter investors"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "may matter as much as",
+        "explanationVi": "So sánh mức quan trọng, có dè dặt.",
+        "example": {
+          "ref": "E",
+          "quote": "may matter as much as any particular technology"
+        },
+        "moreEn": "Practice may matter as much as talent.",
+        "mistakeVi": "As much as + danh từ."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc; mô tả xu hướng chung, không trích số liệu cụ thể."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-r11-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "Constraints on choice",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Constraints on choice",
+        "A fall in costs",
+        "The problem of reliability",
+        "A divisive option",
+        "The importance of stable policy",
+        "The history of electricity",
+        "A guide to home wiring"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "iu-r11-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "A fall in costs",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Constraints on choice",
+        "A fall in costs",
+        "The problem of reliability",
+        "A divisive option",
+        "The importance of stable policy",
+        "The history of electricity",
+        "A guide to home wiring"
+      ]
+    },
+    {
+      "key": "iu-r11-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "The problem of reliability",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Constraints on choice",
+        "A fall in costs",
+        "The problem of reliability",
+        "A divisive option",
+        "The importance of stable policy",
+        "The history of electricity",
+        "A guide to home wiring"
+      ]
+    },
+    {
+      "key": "iu-r11-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "A divisive option",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Constraints on choice",
+        "A fall in costs",
+        "The problem of reliability",
+        "A divisive option",
+        "The importance of stable policy",
+        "The history of electricity",
+        "A guide to home wiring"
+      ]
+    },
+    {
+      "key": "iu-r11-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "The importance of stable policy",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Constraints on choice",
+        "A fall in costs",
+        "The problem of reliability",
+        "A divisive option",
+        "The importance of stable policy",
+        "The history of electricity",
+        "A guide to home wiring"
+      ]
+    },
+    {
+      "key": "iu-r11-06",
+      "type": "tfng",
+      "prompt": "Geography can limit a country's energy options.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "Geography, existing infrastructure and public opinion all limit the options"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "iu-r11-07",
+      "type": "tfng",
+      "prompt": "Solar panels have become more expensive over the past fifteen years.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: rẻ hơn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "have become far cheaper"
+      }
+    },
+    {
+      "key": "iu-r11-08",
+      "type": "tfng",
+      "prompt": "Nuclear power depends on the weather.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "does not depend on the weather"
+      }
+    },
+    {
+      "key": "iu-r11-09",
+      "type": "tfng",
+      "prompt": "Carbon pricing is used by most governments.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói số lượng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "iu-r11-10",
+      "type": "sentence_completion",
+      "prompt": "Some countries rely on ___ power because of mountains and rivers.",
+      "answer": [
+        "hydroelectric"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "rely on hydroelectric power"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "iu-r11-11",
+      "type": "sentence_completion",
+      "prompt": "Planners need storage or links to neighbouring ___.",
+      "answer": [
+        "grids"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "neighbouring grids"
+      }
+    },
+    {
+      "key": "iu-r11-12",
+      "type": "sentence_completion",
+      "prompt": "The handling of radioactive ___ remains a concern.",
+      "answer": [
+        "waste"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "radioactive waste"
+      }
+    },
+    {
+      "key": "iu-r11-13",
+      "type": "sentence_completion",
+      "prompt": "Sudden reversals can deter ___.",
+      "answer": [
+        "investors"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "deter investors"
+      }
+    }
+  ]
+}
