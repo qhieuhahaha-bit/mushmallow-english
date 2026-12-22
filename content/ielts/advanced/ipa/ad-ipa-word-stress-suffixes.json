@@ -1,0 +1,149 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "ipa",
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "trọng âm",
+    "hậu tố",
+    "phát âm"
+  ],
+  "slug": "ad-ipa-word-stress-suffixes",
+  "titleEn": "Word Stress and Suffixes",
+  "titleVi": "Trọng âm và hậu tố: economy → economic",
+  "summary": "Hậu tố làm trọng âm dịch chuyển: -ic, -ion, -ity kéo trọng âm về âm ngay trước hậu tố; từ gốc đổi nguyên âm khi trọng âm đổi.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary và Oxford Learner's Dictionaries – phiên âm IPA Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Quy tắc"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Hậu tố",
+        "Quy tắc",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "-ic, -ical",
+          "nhấn âm ngay trước hậu tố",
+          "eCOnomy → ecoNOMic"
+        ],
+        [
+          "-ion, -ian",
+          "nhấn âm ngay trước hậu tố",
+          "PHOtograph → phoTOGraphy"
+        ],
+        [
+          "-ity",
+          "nhấn âm ngay trước hậu tố",
+          "ACtive → acTIvity"
+        ],
+        [
+          "-ate, -ise (động từ)",
+          "thường nhấn âm cách hậu tố hai âm",
+          "DEmonstrate"
+        ]
+      ]
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "economy",
+          "ipa": "/ɪˈkɒnəmi/"
+        },
+        {
+          "text": "economic",
+          "ipa": "/ˌiːkəˈnɒmɪk/"
+        },
+        {
+          "text": "photograph",
+          "ipa": "/ˈfəʊtəɡrɑːf/"
+        },
+        {
+          "text": "photography",
+          "ipa": "/fəˈtɒɡrəfi/"
+        },
+        {
+          "text": "photographic",
+          "ipa": "/ˌfəʊtəˈɡræfɪk/"
+        },
+        {
+          "text": "politics",
+          "ipa": "/ˈpɒlətɪks/"
+        },
+        {
+          "text": "political",
+          "ipa": "/pəˈlɪtɪkl/"
+        },
+        {
+          "text": "politician",
+          "ipa": "/ˌpɒləˈtɪʃn/"
+        }
+      ],
+      "sound": "/ˈ/",
+      "title": "Từ gốc và dạng dài"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "activity",
+          "ipa": "/ækˈtɪvəti/"
+        },
+        {
+          "text": "creativity",
+          "ipa": "/ˌkriːeɪˈtɪvəti/"
+        },
+        {
+          "text": "responsibility",
+          "ipa": "/rɪˌspɒnsəˈbɪləti/"
+        },
+        {
+          "text": "opportunity",
+          "ipa": "/ˌɒpəˈtjuːnəti/"
+        },
+        {
+          "text": "possibility",
+          "ipa": "/ˌpɒsəˈbɪləti/"
+        }
+      ],
+      "sound": "/ˈ/",
+      "title": "Đuôi -ity"
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Trong IELTS",
+      "text": "Học theo cả họ từ (economy, economic, economist) và đọc phiên âm của từng từ. Đọc sai trọng âm khiến giám khảo khó nhận ra từ, kể cả khi từng âm đều đúng."
+    },
+    {
+      "type": "mistake",
+      "wrong": "eCONomic",
+      "right": "ecoNOMic /ˌiːkəˈnɒmɪk/",
+      "explanation": "Đuôi -ic kéo trọng âm về âm ngay trước nó."
+    },
+    {
+      "type": "mistake",
+      "wrong": "PHOtography",
+      "right": "phoTOGraphy /fəˈtɒɡrəfi/",
+      "explanation": "Từ đổi dạng thì trọng âm đổi theo."
+    }
+  ]
+}

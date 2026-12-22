@@ -1,0 +1,154 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "ipa",
+  "position": 2,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "cụm phụ âm",
+    "phát âm"
+  ],
+  "slug": "ad-ipa-consonant-clusters",
+  "titleEn": "Difficult Consonant Clusters",
+  "titleVi": "Cụm phụ âm khó: strengths, months, sixth",
+  "summary": "Cụm nhiều phụ âm liền nhau dễ bị bỏ âm cuối. Luyện từng cụm chậm rồi tăng tốc, đừng nuốt âm /θ/, /s/, /t/ ở cuối.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary và Oxford Learner's Dictionaries – phiên âm IPA Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Vì sao khó?"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Tiếng Việt hiếm có cụm phụ âm cuối nên người học hay **bỏ** hoặc **thêm nguyên âm**.",
+        "Giữ môi lưỡi ở vị trí từng âm, không chèn /ə/ giữa các phụ âm.",
+        "Đuôi -s, -ed, -th mang nghĩa ngữ pháp, nên bỏ âm có thể làm sai nghĩa."
+      ]
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "months",
+          "ipa": "/mʌnθs/"
+        },
+        {
+          "text": "sixth",
+          "ipa": "/sɪksθ/"
+        },
+        {
+          "text": "strengths",
+          "ipa": "/streŋkθs/"
+        },
+        {
+          "text": "length",
+          "ipa": "/leŋkθ/"
+        },
+        {
+          "text": "depth",
+          "ipa": "/depθ/"
+        },
+        {
+          "text": "width",
+          "ipa": "/wɪdθ/"
+        }
+      ],
+      "sound": "/θs/",
+      "title": "Cụm cuối từ"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "street",
+          "ipa": "/striːt/"
+        },
+        {
+          "text": "strong",
+          "ipa": "/strɒŋ/"
+        },
+        {
+          "text": "structure",
+          "ipa": "/ˈstrʌktʃə(r)/"
+        },
+        {
+          "text": "strategy",
+          "ipa": "/ˈstrætədʒi/"
+        },
+        {
+          "text": "stress",
+          "ipa": "/stres/"
+        },
+        {
+          "text": "instruction",
+          "ipa": "/ɪnˈstrʌkʃn/"
+        }
+      ],
+      "sound": "/str/",
+      "title": "Cụm đầu từ"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "school",
+          "ipa": "/skuːl/"
+        },
+        {
+          "text": "skill",
+          "ipa": "/skɪl/"
+        },
+        {
+          "text": "scientific",
+          "ipa": "/ˌsaɪənˈtɪfɪk/"
+        },
+        {
+          "text": "spread",
+          "ipa": "/spred/"
+        },
+        {
+          "text": "spring",
+          "ipa": "/sprɪŋ/"
+        },
+        {
+          "text": "exclusive",
+          "ipa": "/ɪkˈskluːsɪv/"
+        }
+      ],
+      "sound": "/sk/",
+      "title": "Cụm /sk/ và /spr/"
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo luyện",
+      "text": "Đọc chậm từng âm, ghi âm lại và nghe: nếu nghe thấy thêm âm /ə/ giữa các phụ âm (như *sờ-trong*) thì bạn đang chèn nguyên âm."
+    },
+    {
+      "type": "mistake",
+      "wrong": "strengths đọc thành 'strength'",
+      "right": "strengths /streŋkθs/",
+      "explanation": "Đuôi -s ở số nhiều phải được phát ra."
+    },
+    {
+      "type": "mistake",
+      "wrong": "months đọc thành 'mun'",
+      "right": "months /mʌnθs/",
+      "explanation": "Giữ đủ cụm /nθs/ cuối từ."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "ipa",
+  "position": 3,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "nguyên âm",
+    "phát âm"
+  ],
+  "slug": "ad-ipa-vowel-contrasts",
+  "titleEn": "Vowel Contrasts for Clear Speech",
+  "titleVi": "Phân biệt nguyên âm: /æ/-/ʌ/-/ɑː/ và /ɜː/-/ɔː/",
+  "summary": "Các cặp nguyên âm hay lẫn gây hiểu nhầm trong Speaking: /æ/ và /ʌ/, /ɑː/ và /ʌ/, /ɜː/ và /ɔː/.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary và Oxford Learner's Dictionaries – phiên âm IPA Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Nhóm nguyên âm"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**/æ/**: miệng mở rộng, giống 'a' ngắn: *cat, bad*.",
+        "**/ʌ/**: miệng mở vừa, âm ngắn từ họng: *cup, luck*.",
+        "**/ɑː/**: dài, miệng mở: *car, start*.",
+        "**/ɜː/**: dài, môi thả lỏng: *work, bird*.",
+        "**/ɔː/**: dài, môi tròn: *law, short*."
+      ]
+    },
+    {
+      "type": "minimal_pairs",
+      "headers": [
+        "/æ/",
+        "/ʌ/"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "cat",
+            "ipa": "/kæt/",
+            "vi": "con mèo"
+          },
+          {
+            "text": "cut",
+            "ipa": "/kʌt/",
+            "vi": "cắt"
+          }
+        ],
+        [
+          {
+            "text": "ran",
+            "ipa": "/ræn/",
+            "vi": "chạy"
+          },
+          {
+            "text": "run",
+            "ipa": "/rʌn/",
+            "vi": "chạy (nguyên)"
+          }
+        ],
+        [
+          {
+            "text": "bag",
+            "ipa": "/bæɡ/",
+            "vi": "túi"
+          },
+          {
+            "text": "bug",
+            "ipa": "/bʌɡ/",
+            "vi": "con bọ"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "work",
+          "ipa": "/wɜːk/"
+        },
+        {
+          "text": "word",
+          "ipa": "/wɜːd/"
+        },
+        {
+          "text": "world",
+          "ipa": "/wɜːld/"
+        },
+        {
+          "text": "early",
+          "ipa": "/ˈɜːli/"
+        },
+        {
+          "text": "research",
+          "ipa": "/rɪˈsɜːtʃ/"
+        },
+        {
+          "text": "journey",
+          "ipa": "/ˈdʒɜːni/"
+        }
+      ],
+      "sound": "/ɜː/",
+      "title": "/ɜː/"
+    },
+    {
+      "type": "sounds",
+      "items": [
+        {
+          "text": "law",
+          "ipa": "/lɔː/"
+        },
+        {
+          "text": "short",
+          "ipa": "/ʃɔːt/"
+        },
+        {
+          "text": "thought",
+          "ipa": "/θɔːt/"
+        },
+        {
+          "text": "important",
+          "ipa": "/ɪmˈpɔːtnt/"
+        },
+        {
+          "text": "morning",
+          "ipa": "/ˈmɔːnɪŋ/"
+        },
+        {
+          "text": "report",
+          "ipa": "/rɪˈpɔːt/"
+        }
+      ],
+      "sound": "/ɔː/",
+      "title": "/ɔː/"
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Trong IELTS",
+      "text": "Từ như *research, important, morning, work* dùng rất nhiều trong Speaking. Phát âm rõ nguyên âm dài giúp bạn nghe tự nhiên hơn."
+    },
+    {
+      "type": "mistake",
+      "wrong": "work đọc thành /wɔːk/",
+      "right": "work /wɜːk/",
+      "explanation": "Nguyên âm của work là /ɜː/, không phải /ɔː/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "cut đọc thành /kæt/",
+      "right": "cut /kʌt/",
+      "explanation": "/ʌ/ ngắn, miệng không mở rộng như /æ/."
+    }
+  ]
+}
