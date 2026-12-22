@@ -1,0 +1,233 @@
+{
+  "id": "hsk4-46",
+  "level": 4,
+  "order": 46,
+  "title": "Tăng và giảm",
+  "titleZh": "数字的变化",
+  "mark": "数",
+  "description": "Đọc số liệu, phần trăm và số lần gấp.",
+  "words": [
+    {
+      "id": "hsk4-zengjia",
+      "hanzi": "增加",
+      "pinyin": "zēngjiā",
+      "meaning": "tăng thêm",
+      "hanViet": "tăng gia",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "今年学生增加了一百人。",
+        "pinyin": "Jīnnián xuéshēng zēngjiā le yì bǎi rén.",
+        "vi": "Năm nay học sinh tăng thêm một trăm người."
+      }
+    },
+    {
+      "id": "hsk4-zengzhang",
+      "hanzi": "增长",
+      "pinyin": "zēngzhǎng",
+      "meaning": "tăng trưởng",
+      "hanViet": "tăng trưởng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "公司的收入增长很快。",
+        "pinyin": "Gōngsī de shōurù zēngzhǎng hěn kuài.",
+        "vi": "Thu nhập của công ty tăng trưởng rất nhanh."
+      }
+    },
+    {
+      "id": "hsk4-jian",
+      "hanzi": "减",
+      "pinyin": "jiǎn",
+      "meaning": "trừ, bớt",
+      "hanViet": "giảm",
+      "pos": ["verb"],
+      "example": { "hanzi": "十减三是七。", "pinyin": "Shí jiǎn sān shì qī.", "vi": "Mười trừ ba là bảy." }
+    },
+    {
+      "id": "hsk4-jiang-4",
+      "hanzi": "降",
+      "pinyin": "jiàng",
+      "meaning": "giảm xuống, hạ",
+      "hanViet": "giáng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "房租终于降了。",
+        "pinyin": "Fángzū zhōngyú jiàng le.",
+        "vi": "Tiền nhà cuối cùng cũng giảm."
+      }
+    },
+    {
+      "id": "hsk4-jiangdi",
+      "hanzi": "降低",
+      "pinyin": "jiàngdī",
+      "meaning": "giảm xuống, hạ",
+      "hanViet": "giáng đê",
+      "pos": ["verb"],
+      "example": { "hanzi": "我们要降低价格。", "pinyin": "Wǒmen yào jiàngdī jiàgé.", "vi": "Chúng ta phải hạ giá." }
+    },
+    {
+      "id": "hsk4-xiajiang",
+      "hanzi": "下降",
+      "pinyin": "xiàjiàng",
+      "meaning": "giảm xuống, hạ",
+      "hanViet": "hạ giáng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "晚上气温会下降。",
+        "pinyin": "Wǎnshang qìwēn huì xiàjiàng.",
+        "vi": "Buổi tối nhiệt độ sẽ giảm."
+      }
+    },
+    {
+      "id": "hsk4-chaoguo",
+      "hanzi": "超过",
+      "pinyin": "chāoguò",
+      "meaning": "vượt quá",
+      "hanViet": "siêu quá",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "车速不能超过六十公里。",
+        "pinyin": "Chēsù bù néng chāoguò liùshí gōnglǐ.",
+        "vi": "Tốc độ xe không được quá sáu mươi cây số."
+      }
+    },
+    {
+      "id": "hsk4-dadao",
+      "hanzi": "达到",
+      "pinyin": "dádào",
+      "meaning": "đạt tới",
+      "hanViet": "đạt đáo",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他的汉语达到了四级水平。",
+        "pinyin": "Tā de Hànyǔ dádào le sì jí shuǐpíng.",
+        "vi": "Tiếng Trung của anh ấy đã đạt trình độ cấp bốn."
+      }
+    },
+    {
+      "id": "hsk4-bei",
+      "hanzi": "倍",
+      "pinyin": "bèi",
+      "meaning": "lần (gấp)",
+      "hanViet": "bội",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "今年的游客是去年的两倍。",
+        "pinyin": "Jīnnián de yóukè shì qùnián de liǎng bèi.",
+        "vi": "Khách du lịch năm nay gấp đôi năm ngoái."
+      }
+    },
+    {
+      "id": "hsk4-shuliang",
+      "hanzi": "数量",
+      "pinyin": "shùliàng",
+      "meaning": "số lượng",
+      "hanViet": "số lượng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "商品的数量不够。",
+        "pinyin": "Shāngpǐn de shùliàng búgòu.",
+        "vi": "Số lượng hàng không đủ."
+      }
+    },
+    {
+      "id": "hsk4-shu-3",
+      "hanzi": "数",
+      "pinyin": "shù",
+      "meaning": "số, con số",
+      "hanViet": "số",
+      "pos": ["noun", "numeral"],
+      "example": { "hanzi": "请写下这个数。", "pinyin": "Qǐng xiě xià zhège shù.", "vi": "Hãy viết số này xuống." }
+    },
+    {
+      "id": "hsk4-shuzi",
+      "hanzi": "数字",
+      "pinyin": "shùzì",
+      "meaning": "số, con số",
+      "hanViet": "số tự",
+      "pos": ["noun"],
+      "example": { "hanzi": "这个数字写错了。", "pinyin": "Zhège shùzì xiě cuò le.", "vi": "Con số này viết sai rồi." }
+    },
+    {
+      "id": "hsk4-dayue",
+      "hanzi": "大约",
+      "pinyin": "dàyuē",
+      "meaning": "khoảng chừng",
+      "hanViet": "đại ước",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "这儿大约有五十个人。",
+        "pinyin": "Zhèr dàyuē yǒu wǔshí gè rén.",
+        "vi": "Ở đây có khoảng năm mươi người."
+      }
+    },
+    {
+      "id": "hsk4-zuoyou",
+      "hanzi": "左右",
+      "pinyin": "zuǒyòu",
+      "meaning": "khoảng (đứng sau số)",
+      "hanViet": "tả hữu",
+      "pos": ["noun"],
+      "example": { "hanzi": "他三十岁左右。", "pinyin": "Tā sānshí suì zuǒyòu.", "vi": "Anh ấy khoảng ba mươi tuổi." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-46-g1",
+      "title": "Phân số, phần trăm, gấp mấy lần",
+      "structure": "百分之 + số / mẫu số + 分之 + tử số / số + 倍",
+      "explanation": "Mẫu số đọc trước, tử số đọc sau. A 是 B 的两倍 là A gấp đôi B.",
+      "pitfall": "Ngược tiếng Việt: “một phần ba” là 三分之一.",
+      "examples": [
+        {
+          "hanzi": "三分之一的人没来。",
+          "pinyin": "Sān fēn zhī yī de rén méi lái.",
+          "vi": "Một phần ba số người không đến."
+        },
+        {
+          "hanzi": "百分之八十的学生通过了考试。",
+          "pinyin": "Bǎi fēn zhī bāshí de xuéshēng tōngguò le kǎoshì.",
+          "vi": "Tám mươi phần trăm học sinh đã đỗ."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-46-g2",
+      "title": "Khoảng chừng: 大约 / 左右",
+      "structure": "大约 + số + lượng từ / số + lượng từ + 左右",
+      "explanation": "大约 đứng trước con số, 左右 đứng sau cùng.",
+      "examples": [
+        {
+          "hanzi": "从这儿走路大约十分钟。",
+          "pinyin": "Cóng zhèr zǒulù dàyuē shí fēnzhōng.",
+          "vi": "Từ đây đi bộ khoảng mười phút."
+        },
+        { "hanzi": "我八点左右到家。", "pinyin": "Wǒ bā diǎn zuǒyòu dào jiā.", "vi": "Tôi về đến nhà khoảng tám giờ." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-46-o1",
+      "tokens": ["他", "三十", "岁", "左右"],
+      "sentence": { "hanzi": "他三十岁左右。", "pinyin": "Tā sānshí suì zuǒyòu.", "vi": "Anh ấy khoảng ba mươi tuổi." }
+    },
+    {
+      "id": "hsk4-46-o2",
+      "tokens": ["三分之一", "的", "人", "没", "来"],
+      "sentence": {
+        "hanzi": "三分之一的人没来。",
+        "pinyin": "Sān fēn zhī yī de rén méi lái.",
+        "vi": "Một phần ba số người không đến."
+      }
+    },
+    {
+      "id": "hsk4-46-o3",
+      "tokens": ["今年", "的", "游客", "是", "去年", "的", "两", "倍"],
+      "sentence": {
+        "hanzi": "今年的游客是去年的两倍。",
+        "pinyin": "Jīnnián de yóukè shì qùnián de liǎng bèi.",
+        "vi": "Khách du lịch năm nay gấp đôi năm ngoái."
+      }
+    }
+  ]
+}

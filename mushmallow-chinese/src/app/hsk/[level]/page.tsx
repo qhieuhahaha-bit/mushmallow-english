@@ -28,7 +28,7 @@ export default async function LevelPage({ params }: PageProps<"/hsk/[level]">) {
     <>
       <PageHeader
         title={stage.title}
-        description={`${stage.summary} Hiện có ${words}/${stage.newWords?.toLocaleString("vi-VN")} từ của cấp này.`}
+        description={`${stage.summary} Hiện có ${words.toLocaleString("vi-VN")}/${stage.newWords?.toLocaleString("vi-VN")} từ của cấp này.`}
       />
       <UnitList units={units} />
     </>

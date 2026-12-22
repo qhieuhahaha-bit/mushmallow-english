@@ -42,6 +42,39 @@ import unit38 from "./38.json";
 import unit39 from "./39.json";
 import unit40 from "./40.json";
 import unit41 from "./41.json";
+import unit42 from "./42.json";
+import unit43 from "./43.json";
+import unit44 from "./44.json";
+import unit45 from "./45.json";
+import unit46 from "./46.json";
+import unit47 from "./47.json";
+import unit48 from "./48.json";
+import unit49 from "./49.json";
+import unit50 from "./50.json";
+import unit51 from "./51.json";
+import unit52 from "./52.json";
+import unit53 from "./53.json";
+import unit54 from "./54.json";
+import unit55 from "./55.json";
+import unit56 from "./56.json";
+import unit57 from "./57.json";
+import unit58 from "./58.json";
+import unit59 from "./59.json";
+import unit60 from "./60.json";
+import unit61 from "./61.json";
+import unit62 from "./62.json";
+import unit63 from "./63.json";
+import unit64 from "./64.json";
+import unit65 from "./65.json";
+import unit66 from "./66.json";
+import unit67 from "./67.json";
+import unit68 from "./68.json";
+import unit69 from "./69.json";
+import unit70 from "./70.json";
+import unit71 from "./71.json";
+import unit72 from "./72.json";
+import unit73 from "./73.json";
+import unit74 from "./74.json";
 
 export const hsk4Units = [
   unit01,
@@ -85,4 +118,37 @@ export const hsk4Units = [
   unit39,
   unit40,
   unit41,
+  unit42,
+  unit43,
+  unit44,
+  unit45,
+  unit46,
+  unit47,
+  unit48,
+  unit49,
+  unit50,
+  unit51,
+  unit52,
+  unit53,
+  unit54,
+  unit55,
+  unit56,
+  unit57,
+  unit58,
+  unit59,
+  unit60,
+  unit61,
+  unit62,
+  unit63,
+  unit64,
+  unit65,
+  unit66,
+  unit67,
+  unit68,
+  unit69,
+  unit70,
+  unit71,
+  unit72,
+  unit73,
+  unit74,
 ] as Unit[];

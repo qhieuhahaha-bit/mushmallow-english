@@ -27,8 +27,10 @@ describe("foundation data", () => {
   });
 
   it("writes tone changes of 一 and 不 the way they are spoken", () => {
+    // The library reads 上 and 里 with full tones; the official sample papers print them neutral after a noun.
+    const neutral = (s: string) => s.replace(/shàng$/, "shang").replace(/lǐ$/, "li");
     const wrong = TONE_RULES.flatMap((r) => r.cases.flatMap((c) => c.examples)).filter(
-      (s) => compact(pinyin(s.hanzi, { toneSandhi: true })) !== compact(s.pinyin),
+      (s) => neutral(compact(pinyin(s.hanzi, { toneSandhi: true }))) !== compact(s.pinyin),
     );
     expect(wrong).toEqual([]);
   });

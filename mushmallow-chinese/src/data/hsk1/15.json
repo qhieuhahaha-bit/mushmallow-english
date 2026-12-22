@@ -16,7 +16,7 @@
       "pos": ["verb"],
       "example": {
         "hanzi": "桌子上有一个杯子。",
-        "pinyin": "Zhuōzi shàng yǒu yí gè bēizi.",
+        "pinyin": "Zhuōzi shang yǒu yí gè bēizi.",
         "vi": "Trên bàn có một cái cốc."
       }
     },
@@ -27,7 +27,7 @@
       "meaning": "không có, chưa",
       "hanViet": "một hữu",
       "pos": ["verb", "adverb"],
-      "example": { "hanzi": "房间里没有人。", "pinyin": "Fángjiān lǐ méiyǒu rén.", "vi": "Trong phòng không có ai." }
+      "example": { "hanzi": "房间里没有人。", "pinyin": "Fángjiān li méiyǒu rén.", "vi": "Trong phòng không có ai." }
     },
     {
       "id": "hsk1-bu",
@@ -53,7 +53,7 @@
       "pinyin": "zhuōzi",
       "meaning": "bàn",
       "pos": ["noun"],
-      "example": { "hanzi": "书在桌子上。", "pinyin": "Shū zài zhuōzi shàng.", "vi": "Sách ở trên bàn." }
+      "example": { "hanzi": "书在桌子上。", "pinyin": "Shū zài zhuōzi shang.", "vi": "Sách ở trên bàn." }
     },
     {
       "id": "hsk1-yizi",
@@ -131,7 +131,7 @@
       "pos": ["noun"],
       "example": {
         "hanzi": "猫在椅子上睡觉。",
-        "pinyin": "Māo zài yǐzi shàng shuìjiào.",
+        "pinyin": "Māo zài yǐzi shang shuìjiào.",
         "vi": "Con mèo đang ngủ trên ghế."
       }
     },
@@ -153,10 +153,10 @@
       "explanation": "Kể có gì ở một nơi. Nơi chốn đứng đầu câu.",
       "pitfall": "Không thêm 在 ở đầu câu: nói 桌子上有书, không nói 在桌子上有书.",
       "examples": [
-        { "hanzi": "桌子上有一本书。", "pinyin": "Zhuōzi shàng yǒu yì běn shū.", "vi": "Trên bàn có một quyển sách." },
+        { "hanzi": "桌子上有一本书。", "pinyin": "Zhuōzi shang yǒu yì běn shū.", "vi": "Trên bàn có một quyển sách." },
         {
           "hanzi": "学校里有一个商店。",
-          "pinyin": "Xuéxiào lǐ yǒu yí gè shāngdiàn.",
+          "pinyin": "Xuéxiào li yǒu yí gè shāngdiàn.",
           "vi": "Trong trường có một cửa hàng."
         }
       ]
@@ -169,7 +169,7 @@
       "pitfall": "Ngược tiếng Việt: “trên bàn” là 桌子上.",
       "examples": [
         { "hanzi": "猫在桌子下。", "pinyin": "Māo zài zhuōzi xià.", "vi": "Con mèo ở dưới bàn." },
-        { "hanzi": "猫在房间里。", "pinyin": "Māo zài fángjiān lǐ.", "vi": "Con mèo ở trong phòng." }
+        { "hanzi": "猫在房间里。", "pinyin": "Māo zài fángjiān li.", "vi": "Con mèo ở trong phòng." }
       ]
     }
   ],
@@ -179,14 +179,14 @@
       "tokens": ["桌子", "上", "有", "一", "本", "书"],
       "sentence": {
         "hanzi": "桌子上有一本书。",
-        "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+        "pinyin": "Zhuōzi shang yǒu yì běn shū.",
         "vi": "Trên bàn có một quyển sách."
       }
     },
     {
       "id": "hsk1-15-o2",
       "tokens": ["房间", "里", "没有", "人"],
-      "sentence": { "hanzi": "房间里没有人。", "pinyin": "Fángjiān lǐ méiyǒu rén.", "vi": "Trong phòng không có ai." }
+      "sentence": { "hanzi": "房间里没有人。", "pinyin": "Fángjiān li méiyǒu rén.", "vi": "Trong phòng không có ai." }
     },
     {
       "id": "hsk1-15-o3",

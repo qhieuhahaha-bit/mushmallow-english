@@ -94,6 +94,28 @@ export const TONE_RULES: Rule[] = [
       },
     ],
   },
+  {
+    id: "thanh-nhe",
+    title: "Khi nào đọc thanh nhẹ",
+    cases: [
+      {
+        when: "Trợ từ và hậu tố: 吗, 的, 了, 们, 子",
+        result: "Luôn đọc nhẹ và ngắn, pinyin không có dấu.",
+        examples: [
+          { hanzi: "我们", pinyin: "wǒmen", meaning: "chúng tôi" },
+          { hanzi: "桌子", pinyin: "zhuōzi", meaning: "cái bàn" },
+        ],
+      },
+      {
+        when: "上 và 里 đứng sau danh từ chỉ vật, chỉ nơi",
+        result: "Đọc nhẹ thành shang và li. Khi học riêng từng từ vẫn là shàng và lǐ.",
+        examples: [
+          { hanzi: "桌子上", pinyin: "zhuōzi shang", meaning: "trên bàn" },
+          { hanzi: "房间里", pinyin: "fángjiān li", meaning: "trong phòng" },
+        ],
+      },
+    ],
+  },
 ];
 
 export const SPELLING_RULES: Rule[] = [

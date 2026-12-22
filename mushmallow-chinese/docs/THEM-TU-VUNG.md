@@ -6,7 +6,7 @@ Bạn chỉ cần điền **nghĩa** và **câu ví dụ**. Pinyin, loại từ,
 
 Chạy trong thư mục `mushmallow-chinese`.
 
-1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 4 (HSK 1, 2 và 3 đã đủ):
+1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 4. HSK 1–4 hiện đã đủ từ, nên bước này chỉ cần khi đề cương thay đổi:
 
    ```bash
    npm run words:todo -- 4
@@ -24,7 +24,7 @@ Chạy trong thư mục `mushmallow-chinese`.
 
    Có lỗi thì công cụ báo đúng dòng và **không ghi gì cả**. Sửa rồi chạy lại.
 
-4. **Đặt tên bài mới** trong `src/data/hsk4/42.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
+4. **Đặt tên bài mới** trong `src/data/hsk4/75.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
 
 5. **Kiểm tra:** `npm run check`
 
@@ -52,4 +52,4 @@ File mẫu: `data-import/mau.csv`.
 - Nạp lại một từ đã có trong cùng bài sẽ **cập nhật** từ đó và giữ nguyên `id`, nên tiến độ người học không mất.
 - Không sửa tay `id`, và không sửa `src/data/hskN/index.ts` (file này tự tạo).
 - Câu trắc nghiệm và câu nghe được tự tạo từ danh sách từ. Dữ liệu nét chữ cũng tự chép khi chạy `dev` hoặc `build`.
-- Danh sách đề cương lấy từ gói mã nguồn mở `hsk3.1-syllabus`, không phải file chính thức của đơn vị tổ chức thi.
+- Danh sách đề cương lấy từ gói mã nguồn mở `hsk3.1-syllabus`, không phải file của đơn vị tổ chức thi. Đã đối chiếu 2.000 từ HSK 1–4 (chữ, pinyin, cấp) với [đề cương HSK chính thức](https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf): trùng khớp.
