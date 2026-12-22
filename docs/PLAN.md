@@ -45,7 +45,7 @@ Hai module dùng chung: **Test Center**, **Learning Games**, **Personal Dashboar
 | 3 | 6.0 – 7.5 | **Upper-Intermediate** | Collocation học thuật, lập luận chặt, đa dạng cấu trúc, xử lý bẫy |
 | 4 | 7.5 – 8.5+ | **Advanced** | Độ chính xác cao, từ vựng ít gặp dùng tự nhiên, phân tích tinh tế |
 
-Phần IPA có ở Beginner, Intermediate và Advanced (chủ dự án yêu cầu mở thêm cho Advanced).
+Cả bốn cấp đều có phần IPA (chủ dự án yêu cầu mở thêm cho Advanced và Upper-Intermediate).
 
 ### 1.3 Thực tế về khối lượng nội dung (cần nói rõ)
 
@@ -222,7 +222,7 @@ Nguyên tắc chính:
 
 /ielts                          Chọn cấp Beginner / Intermediate / Upper-Intermediate / Advanced
 /ielts/[level]                  Tổng quan cấp
-/ielts/[level]/ipa              (Beginner, Intermediate, Advanced)
+/ielts/[level]/ipa              (cả bốn cấp)
 /ielts/[level]/vocabulary       → /[topic] (tab Vocabulary / Collocations / Phrasal Verbs)
 /ielts/[level]/grammar          → /[slug] (bài học + bài kiểm tra cuối bài)
 /ielts/[level]/listening        → /[id] (luyện) → kết quả /attempts/[attemptId]
