@@ -1,6 +1,7 @@
-# Mushmallow English
+# Mushmallow IELTS
 
-Nền tảng học tiếng Anh phổ thông (lớp 6–12) và luyện thi IELTS (Beginner → Advanced).
+Lộ trình IELTS 90 ngày (từ khoảng band 5.0 hướng tới 7.0+), Speaking Studio, collocation, ôn tập và theo dõi tiến độ.
+Tách từ Mushmallow English: hai web có mã và cơ sở dữ liệu riêng, **không gộp nhánh này vào `main` của Mushmallow English**.
 Kế hoạch tổng thể: [`docs/PLAN.md`](docs/PLAN.md) · Hệ thống thiết kế: [`docs/DESIGN_SYSTEM.md`](docs/DESIGN_SYSTEM.md)
 
 ## Chạy trên máy
@@ -12,7 +13,7 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-Địa chỉ và khoá công khai (publishable) của project Supabase đã có sẵn trong `src/lib/supabase/config.ts`, nên không cần biến môi trường để đăng nhập. Xem thêm [`docs/SUPABASE_SETUP.md`](docs/SUPABASE_SETUP.md).
+Web chạy được ngay mà không cần tài khoản. Để đăng nhập và lưu tiến độ, cần một project Supabase riêng (không dùng chung với Mushmallow English) và hai biến `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Xem [`docs/SUPABASE_SETUP.md`](docs/SUPABASE_SETUP.md).
 
 ## Lệnh thường dùng
 
@@ -44,6 +45,4 @@ tests/e2e/          Playwright
 
 ## Tiến độ
 
-- [x] Phase 1: Project Setup & Design System
-- [x] Phase 2: Authentication & Database (chờ kết nối Supabase thật)
-- [ ] Phase 3–9: xem `docs/PLAN.md`
+Xem các phase 10–12 trong `docs/PLAN.md`. Phần English Foundation (lớp 6–12) đã được bỏ khỏi web này.

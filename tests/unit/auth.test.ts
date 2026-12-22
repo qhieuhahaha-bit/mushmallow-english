@@ -8,7 +8,7 @@ describe("route protection", () => {
   it("protects personal pages only", () => {
     expect(isProtectedPath("/dashboard")).toBe(true);
     expect(isProtectedPath("/notebook/abc")).toBe(true);
-    expect(isProtectedPath("/foundation/6")).toBe(false);
+    expect(isProtectedPath("/ielts/beginner")).toBe(false);
     expect(isProtectedPath("/dashboards")).toBe(false);
     expect(isProtectedPath("/")).toBe(false);
   });
@@ -32,7 +32,7 @@ describe("route protection", () => {
     expect(safeNextPath("//evil.example/x")).toBe("/dashboard");
     expect(safeNextPath("/\\evil.example")).toBe("/dashboard");
     expect(safeNextPath("javascript:alert(1)")).toBe("/dashboard");
-    expect(safeNextPath("/foundation/6?tab=ipa#x")).toBe("/foundation/6?tab=ipa#x");
+    expect(safeNextPath("/ielts/beginner?tab=ipa#x")).toBe("/ielts/beginner?tab=ipa#x");
     expect(safeNextPath(null, "/")).toBe("/");
   });
 });
@@ -55,12 +55,6 @@ describe("sign-up form", () => {
 });
 
 describe("profile form", () => {
-  it("needs a grade for Foundation", () => {
-    const r = profileSchema.safeParse({ track: "foundation", grade: "", dailyGoalMinutes: "20" });
-    expect(r.success).toBe(false);
-    expect(r.error?.issues[0].path).toEqual(["grade"]);
-  });
-
   it("needs a level and target band for IELTS", () => {
     const r = profileSchema.safeParse({ track: "ielts", dailyGoalMinutes: "20" });
     expect(r.error?.issues.map((i) => i.path[0]).sort()).toEqual(["ieltsLevel", "targetBand"]);
@@ -76,10 +70,8 @@ describe("profile form", () => {
     expect(r.success).toBe(false);
   });
 
-  it("only stores the fields of the chosen track", () => {
+  it("stores an IELTS profile", () => {
     const r = profileSchema.parse({
-      track: "foundation",
-      grade: "6",
       ieltsLevel: "advanced",
       targetBand: "8",
       dailyGoalMinutes: "30",
@@ -87,10 +79,10 @@ describe("profile form", () => {
     });
     expect(toProfileRow(r)).toEqual({
       display_name: "An",
-      track: "foundation",
-      grade: 6,
-      ielts_level: null,
-      target_band: null,
+      track: "ielts",
+      grade: null,
+      ielts_level: "advanced",
+      target_band: 8,
       daily_goal_minutes: 30,
     });
   });
@@ -104,15 +96,16 @@ describe("auth error messages", () => {
 });
 
 describe("supabase config", () => {
-  it("uses the project defaults unless a valid override is given", async () => {
-    const { resolveSupabaseConfig, DEFAULT_SUPABASE_CONFIG } = await import("@/lib/supabase/config");
-    expect(resolveSupabaseConfig(undefined, undefined)).toEqual(DEFAULT_SUPABASE_CONFIG);
-    expect(resolveSupabaseConfig("not a url", "sb_publishable_x")).toEqual(DEFAULT_SUPABASE_CONFIG);
-    expect(resolveSupabaseConfig("https://abc.supabase.co/", "sb_secret_x")).toEqual(DEFAULT_SUPABASE_CONFIG);
+  it("has no default project and accepts only valid settings", async () => {
+    const { resolveSupabaseConfig } = await import("@/lib/supabase/config");
+    expect(resolveSupabaseConfig(undefined, undefined)).toBeNull();
+    expect(resolveSupabaseConfig("not a url", "sb_publishable_x")).toBeNull();
+    expect(resolveSupabaseConfig("https://abc.supabase.co/", "sb_secret_x")).toBeNull();
+    // The database of Mushmallow English is never used here.
+    expect(resolveSupabaseConfig("https://znwqdarwgyenevkueqev.supabase.co", "sb_publishable_x")).toBeNull();
     expect(resolveSupabaseConfig("http://127.0.0.1:54399", "sb_publishable_e2e")).toEqual({
       url: "http://127.0.0.1:54399",
       key: "sb_publishable_e2e",
     });
-    expect(resolveSupabaseConfig("off", undefined)).toBeNull();
   });
 });

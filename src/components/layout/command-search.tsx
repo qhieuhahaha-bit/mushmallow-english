@@ -7,7 +7,7 @@ import { BookOpenText, GraduationCap, Library, Loader2, Palette, PenLine, Search
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Kbd } from "@/components/ui/kbd";
-import { ALL_NAV_ITEMS, GRADES, IELTS_LEVELS } from "@/lib/navigation";
+import { ALL_NAV_ITEMS, IELTS_LEVELS } from "@/lib/navigation";
 import { matchesSearch } from "@/lib/search";
 import type { SearchHit } from "@/lib/search-engine";
 import { cn } from "@/lib/utils";
@@ -87,17 +87,6 @@ const ENTRIES: { heading: string; items: Entry[] }[] = [
     ],
   },
   {
-    heading: "English Foundation",
-    items: GRADES.map((g) => ({
-      id: `/foundation/${g}`,
-      label: `Lớp ${g}`,
-      hint: g <= 9 ? "THCS" : "THPT",
-      href: `/foundation/${g}`,
-      keywords: [`grade ${g}`, `khối ${g}`],
-      icon: BookOpenText,
-    })),
-  },
-  {
     heading: "IELTS Academy",
     items: IELTS_LEVELS.map((l) => ({
       id: `/ielts/${l.slug}`,
@@ -145,7 +134,7 @@ export function CommandSearch() {
         aria-label="Tìm kiếm (Ctrl K)"
       >
         <Search className="size-4 shrink-0" aria-hidden />
-        <span className="hidden truncate sm:inline">Tìm bài học, lớp, kỹ năng…</span>
+        <span className="hidden truncate sm:inline">Tìm bài học, từ vựng, kỹ năng…</span>
         <span className="ml-auto hidden items-center gap-1 sm:flex">
           <Kbd>Ctrl</Kbd>
           <Kbd>K</Kbd>

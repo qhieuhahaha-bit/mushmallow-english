@@ -1,5 +1,7 @@
 # MUSHMALLOW ENGLISH — Kế hoạch tổng thể (bản đề xuất v1)
 
+> **22/12/2026:** chủ dự án chọn tách phần IELTS thành web riêng, *Mushmallow IELTS*. Mã trên nhánh này đã bỏ English Foundation, đổi nền kem và không dùng cơ sở dữ liệu của Mushmallow English. Các mục về Foundation bên dưới chỉ còn giá trị lịch sử.
+>
 > Trạng thái: **Đã duyệt hướng đi (v2)**. Chờ kho GitHub để bắt đầu Phase 1.
 > v2: đổi tên thành Mushmallow English, đổi tên 4 cấp IELTS, chiến lược AI "miễn phí / rất rẻ trước, nâng cấp sau", chốt các quyết định ở mục 11.
 > Ngày lập: 05/12/2026.

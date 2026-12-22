@@ -7,7 +7,7 @@
 @custom-variant sidebar-collapsed (&:where([data-sidebar="collapsed"] *));
 
 /*
- * Mushmallow English design tokens: "Pastel Vintage" on a pastel blue background.
+ * Mushmallow IELTS design tokens: "Pastel Vintage" on a cream background.
  * Each pastel has three roles:
  *   --{hue}        mid pastel, for fills such as chips, bars and icons
  *   --{hue}-soft   very light tint, for panel and callout backgrounds
@@ -16,7 +16,7 @@
 :root {
   --radius: 0.875rem;
 
-  --background: #eaf2fa; /* pastel blue */
+  --background: #fbf6ec;
   --foreground: #2f2a26; /* ink */
   --card: #ffffff;
   --card-foreground: #2f2a26;
@@ -24,17 +24,17 @@
   --popover-foreground: #2f2a26;
   --primary: #3a2f2b;
   --primary-foreground: #ffffff;
-  --secondary: #e1ebf5;
+  --secondary: #f3ead9;
   --secondary-foreground: #3a2f2b;
-  --muted: #e3ecf5;
-  --muted-foreground: #5c6470;
-  --accent: #dbe7f3;
+  --muted: #f4ecde;
+  --muted-foreground: #655b52;
+  --accent: #f1e6d3;
   --accent-foreground: #3a2f2b;
   --destructive: #b4413c;
   --destructive-foreground: #ffffff;
-  --border: #d3e0ec;
-  --input: #c9d8e6;
-  --ring: #7fa8cf;
+  --border: #e8dcc8;
+  --input: #d8c9b1;
+  --ring: #b98d5e;
 
   --butter: #f6e3a1;
   --butter-soft: #fdf6dc;
@@ -62,33 +62,33 @@
   --heat-3: #38699a;
   --heat-4: #1f4466;
 
-  --sidebar: #dfeaf6;
+  --sidebar: #f6eddd;
   --sidebar-foreground: #2f2a26;
-  --sidebar-border: #cbdbea;
-  --sidebar-accent: #cfe0f1;
+  --sidebar-border: #e6d8c0;
+  --sidebar-accent: #ecdec5;
   --sidebar-accent-foreground: #2f2a26;
 }
 
 .dark {
-  --background: #161d26;
-  --foreground: #e8edf3;
-  --card: #1f2833;
-  --card-foreground: #e8edf3;
-  --popover: #222c38;
-  --popover-foreground: #e8edf3;
-  --primary: #e6eef7;
-  --primary-foreground: #1a222c;
-  --secondary: #26313d;
-  --secondary-foreground: #e8edf3;
-  --muted: #25303c;
-  --muted-foreground: #a4b0bd;
-  --accent: #2b3744;
-  --accent-foreground: #e8edf3;
+  --background: #1d1916;
+  --foreground: #f0eae2;
+  --card: #27221e;
+  --card-foreground: #f0eae2;
+  --popover: #2b2621;
+  --popover-foreground: #f0eae2;
+  --primary: #f3e9da;
+  --primary-foreground: #231e1a;
+  --secondary: #322b25;
+  --secondary-foreground: #f0eae2;
+  --muted: #312a24;
+  --muted-foreground: #b5aa9d;
+  --accent: #3a322b;
+  --accent-foreground: #f0eae2;
   --destructive: #e07b74;
-  --destructive-foreground: #161d26;
-  --border: #2f3b48;
-  --input: #384654;
-  --ring: #7fa3c4;
+  --destructive-foreground: #1d1916;
+  --border: #3d352e;
+  --input: #4d443b;
+  --ring: #c79f70;
 
   --butter: #c9b26a;
   --butter-soft: #35301f;
@@ -115,11 +115,11 @@
   --heat-3: #93b8d8;
   --heat-4: #c3dcf1;
 
-  --sidebar: #1a222c;
-  --sidebar-foreground: #e8edf3;
-  --sidebar-border: #2c3743;
-  --sidebar-accent: #26323f;
-  --sidebar-accent-foreground: #e8edf3;
+  --sidebar: #221d19;
+  --sidebar-foreground: #f0eae2;
+  --sidebar-border: #3a332c;
+  --sidebar-accent: #352e27;
+  --sidebar-accent-foreground: #f0eae2;
 }
 
 @theme inline {

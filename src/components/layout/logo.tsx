@@ -28,7 +28,7 @@ export function Logo({ className, compactClassName }: { className?: string; comp
       <span className={cn("leading-none", compactClassName)}>
         <span className="block font-serif text-lg font-semibold">Mushmallow</span>
         <span className="block text-[0.7rem] font-medium tracking-[0.2em] text-muted-foreground uppercase">
-          English
+          IELTS
         </span>
       </span>
     </span>

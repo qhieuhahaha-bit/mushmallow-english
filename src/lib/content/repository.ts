@@ -2,18 +2,13 @@ import "server-only";
 
 import { join } from "node:path";
 
-import type { Grade } from "@/lib/navigation";
-
 import { loadContentFiles } from "./load";
 import {
   OPTION_IDS,
   type ExerciseFile,
-  type LessonFile,
-  type LexicalItem,
   type Question,
-  type VocabularyFile,
 } from "./schema";
-import { formatProblems, validateContent, type ContentBundle, type Topic } from "./validate";
+import { formatProblems, validateContent, type ContentBundle } from "./validate";
 
 /**
  * Read access to learning content for pages. The JSON files in content/ are
@@ -33,83 +28,13 @@ export function getBundle(): ContentBundle {
   return bundle;
 }
 
-export const gradeLevel = (grade: Grade) => `g${grade}` as const;
-
-export type Unit = { number: number; slug: string; titleEn: string; titleVi: string; textbookRef?: string };
-
-export function unitsOf(grade: Grade): Unit[] {
-  return getBundle().units.get(gradeLevel(grade)) ?? [];
-}
-
-/** Lesson kinds shown in each Foundation section. */
-export const SECTION_LESSON_KIND: Record<string, LessonFile["lessonKind"]> = {
-  ipa: "ipa",
-  grammar: "grammar",
-  "stress-rules": "stress_rule",
-};
-
-/** Word-list groups shown in each Foundation section. */
-export const SECTION_GROUP: Record<string, VocabularyFile["group"]> = {
-  vocabulary: "vocabulary",
-  collocations: "collocation",
-  "phrasal-verbs": "phrasal_verb",
-};
-
-export const SECTION_OF_LESSON_KIND = Object.fromEntries(
-  Object.entries(SECTION_LESSON_KIND).map(([section, kind]) => [kind, section]),
-) as Record<string, string>;
+/** Section name of each word-list group, used for labels. */
 export const SECTION_OF_GROUP: Record<string, string> = {
   vocabulary: "vocabulary",
   collocation: "collocations",
   phrasal_verb: "phrasal-verbs",
   idiom: "vocabulary",
 };
-
-const byUnitThenPosition = (a: { resolvedTopic: Topic | null; position: number }, b: typeof a) =>
-  (a.resolvedTopic?.unit ?? 0) - (b.resolvedTopic?.unit ?? 0) || a.position - b.position;
-
-export function lessonsFor(grade: Grade, kind?: LessonFile["lessonKind"]) {
-  return getBundle()
-    .lessons.filter((l) => l.level === gradeLevel(grade) && (!kind || l.lessonKind === kind))
-    .sort(byUnitThenPosition);
-}
-
-export function lessonBySlug(grade: Grade, slug: string) {
-  return lessonsFor(grade).find((l) => l.slug === slug) ?? null;
-}
-
-export function wordListsFor(grade: Grade, group: VocabularyFile["group"]) {
-  return getBundle().vocabulary.filter((f) => f.level === gradeLevel(grade) && f.group === group);
-}
-
-export function wordListForUnit(grade: Grade, group: VocabularyFile["group"], unitSlug: string) {
-  return wordListsFor(grade, group).find((f) => f.resolvedTopic?.slug === unitSlug) ?? null;
-}
-
-export interface FamilyEntry {
-  root: LexicalItem;
-  unit: Unit | null;
-}
-
-/** Words that have a word family, for the Word Families section. */
-export function familiesFor(grade: Grade): FamilyEntry[] {
-  const units = unitsOf(grade);
-  return wordListsFor(grade, "vocabulary").flatMap((f) =>
-    f.items
-      .filter((i) => i.family.length > 0)
-      .map((root) => ({ root, unit: units.find((u) => u.slug === f.resolvedTopic?.slug) ?? null })),
-  );
-}
-
-export function exercisesFor(grade: Grade) {
-  return getBundle()
-    .exercises.filter((e) => e.level === gradeLevel(grade))
-    .sort(byUnitThenPosition);
-}
-
-export function exerciseBySlug(grade: Grade, slug: string) {
-  return exercisesFor(grade).find((e) => e.slug === slug) ?? null;
-}
 
 export function exercisesForLesson(slug: string) {
   return getBundle().exercises.filter((e) => e.lessonSlug === slug);

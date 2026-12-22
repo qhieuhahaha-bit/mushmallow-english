@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, GraduationCap, History, School } from "lucide-react";
+import { ArrowRight, GraduationCap, History } from "lucide-react";
 
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
-import { ieltsTestList, testsForLevel } from "@/lib/content/tests";
-import { GRADES } from "@/lib/navigation";
+import { ieltsTestList } from "@/lib/content/tests";
 
 export const metadata: Metadata = { title: "Test Center" };
 
@@ -22,31 +21,6 @@ export default function Page() {
         description="Làm đề có đồng hồ, đánh dấu câu cần xem lại, tự lưu bài trên máy (mất mạng không mất bài). Nộp xong có điểm, giải thích từng câu và bản đồ điểm yếu."
       />
 
-      <section aria-labelledby="foundation-tests" className="space-y-3">
-        <h2 id="foundation-tests" className="flex items-center gap-2 text-xl font-semibold">
-          <School className="size-5 text-sage-ink" aria-hidden /> English Foundation
-        </h2>
-        <p className="text-sm text-muted-foreground">
-          Giữa kì 1, cuối kì 1, giữa kì 2, cuối kì 2 và đề tổng quát của từng lớp.
-        </p>
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {GRADES.map((g) => {
-            const n = testsForLevel(`g${g}`).length;
-            return (
-              <li key={g}>
-                <Link href={`/tests/foundation/${g}`} className={card}>
-                  <div className="min-w-0 flex-1">
-                    <p className="text-lg font-semibold">Lớp {g}</p>
-                    <p className="text-sm text-muted-foreground">{n ? `${n} đề` : "Đang biên soạn"}</p>
-                  </div>
-                  <ArrowRight className="mt-1 size-4 text-muted-foreground" aria-hidden />
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
       <section aria-labelledby="ielts-tests" className="space-y-3">
         <h2 id="ielts-tests" className="flex items-center gap-2 text-xl font-semibold">
           <GraduationCap className="size-5 text-sky-ink" aria-hidden /> IELTS
@@ -55,7 +29,7 @@ export default function Page() {
           <div className="min-w-0 flex-1 space-y-1">
             <p className="text-lg font-semibold">Đề IELTS</p>
             <p className="text-sm text-muted-foreground">
-              Listening, Reading và mini mock. Writing và Speaking có ở Phase 7 (AI chấm).
+              Listening, Reading và mini mock. Thi thử nói nằm trong Speaking Studio.
             </p>
             <Badge variant="sky">{ielts.length} đề</Badge>
           </div>

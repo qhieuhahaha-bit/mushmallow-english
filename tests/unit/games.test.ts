@@ -93,23 +93,22 @@ describe("game rounds", () => {
 });
 
 describe("game sources", () => {
-  it("offers real grade 6 and IELTS Beginner words, and every game can be played on them", () => {
+  it("offers real IELTS words, and every game can be played on them", () => {
     const sources = gameSources();
-    for (const id of ["g6", "beginner"] as const) {
+    for (const id of ["beginner", "intermediate"] as const) {
       const s = sources.find((x) => x.id === id)!;
       expect(s.words).toBeGreaterThan(50);
       expect(s.scopes.length).toBeGreaterThan(3);
       const p = getGamePool(id);
       for (const g of GAMES) expect(canPlay(g.slug, p), `${id} ${g.slug}`).toBe(true);
     }
-    expect(sources.find((x) => x.id === "g8")!.words).toBe(0);
   });
 
-  it("narrows to one unit and keeps test questions out of the grammar game", () => {
-    const all = getGamePool("g6");
-    const u1 = getGamePool("g6", "1");
+  it("narrows to one topic and keeps test questions out of the grammar game", () => {
+    const all = getGamePool("beginner");
+    const u1 = getGamePool("beginner", "ielts-environment");
     expect(u1.words.length).toBeGreaterThan(0);
     expect(u1.words.length).toBeLessThan(all.words.length);
-    expect(all.questions.some((q) => q.key.startsWith("g6-gk1-") || q.key.startsWith("g6-ck1-"))).toBe(false);
+    expect(all.questions.some((q) => q.key.startsWith("r90-"))).toBe(false);
   });
 });

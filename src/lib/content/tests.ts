@@ -1,7 +1,7 @@
 import "server-only";
 
 import { getBundle } from "./repository";
-import { programOfLevel, testSkill, type LevelCode, type TestType } from "./schema";
+import { programOfLevel, testSkill, type TestType } from "./schema";
 
 export const TEST_TYPE_LABEL: Record<TestType, string> = {
   midterm_1: "Giữa kì 1",
@@ -13,9 +13,6 @@ export const TEST_TYPE_LABEL: Record<TestType, string> = {
   ielts_reading: "Reading",
   ielts_mock: "Mini mock",
 };
-
-/** Foundation periodic tests in school-year order. */
-export const FOUNDATION_TEST_TYPES = ["midterm_1", "final_1", "midterm_2", "final_2", "comprehensive"] as const;
 
 function withParts<T extends { parts: string[] }>(t: T) {
   const { exercises } = getBundle();
@@ -33,10 +30,6 @@ export type LoadedTest = ReturnType<typeof allTests>[number];
 
 export function findTest(slug: string): LoadedTest | null {
   return allTests().find((t) => t.slug === slug) ?? null;
-}
-
-export function testsForLevel(level: LevelCode) {
-  return allTests().filter((t) => t.level === level);
 }
 
 export function ieltsTestList() {

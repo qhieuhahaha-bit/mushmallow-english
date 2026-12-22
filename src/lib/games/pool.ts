@@ -2,9 +2,9 @@ import "server-only";
 
 import { roadmapTestSlugs } from "@/lib/content/roadmap";
 import { getBundle } from "@/lib/content/repository";
-import { programOfLevel, type LevelCode } from "@/lib/content/schema";
+import type { LevelCode } from "@/lib/content/schema";
 import { allTests } from "@/lib/content/tests";
-import { GRADES, IELTS_LEVELS } from "@/lib/navigation";
+import { IELTS_LEVELS } from "@/lib/navigation";
 
 import { canPlay } from "./builders";
 import { GAMES, type GamePool, type GameQuestion, type GameWord } from "./types";
@@ -15,7 +15,7 @@ export interface GameScope {
   words: number;
 }
 export interface GameSource {
-  /** Level code: g6…g12, beginner… */
+  /** Level code: beginner… */
   id: LevelCode;
   label: string;
   words: number;
@@ -33,12 +33,9 @@ function wordFiles(level: LevelCode) {
   return getBundle().vocabulary.filter((f) => f.level === level);
 }
 
-/** Levels that have vocabulary, each with the units or topics a learner can narrow to. */
+/** Levels that have vocabulary, each with the topics a learner can narrow to. */
 export function gameSources(): GameSource[] {
-  const levels: { id: LevelCode; label: string }[] = [
-    ...GRADES.map((g) => ({ id: `g${g}` as LevelCode, label: `Lớp ${g}` })),
-    ...IELTS_LEVELS.map((l) => ({ id: l.slug as LevelCode, label: `IELTS ${l.title}` })),
-  ];
+  const levels = IELTS_LEVELS.map((l) => ({ id: l.slug as LevelCode, label: `IELTS ${l.title}` }));
   return levels.map(({ id, label }) => {
     const scopes = new Map<string, GameScope>();
     let words = 0;
@@ -46,23 +43,19 @@ export function gameSources(): GameSource[] {
       words += f.items.length;
       const t = f.resolvedTopic;
       if (!t) continue;
-      const key = programOfLevel(id) === "foundation" ? String(t.unit ?? t.slug) : t.slug;
-      const title = programOfLevel(id) === "foundation" && t.unit ? `Unit ${t.unit}: ${t.titleEn}` : t.titleEn;
-      const s = scopes.get(key) ?? { id: key, label: title, words: 0 };
+      const s = scopes.get(t.slug) ?? { id: t.slug, label: t.titleEn, words: 0 };
       s.words += f.items.length;
-      scopes.set(key, s);
+      scopes.set(t.slug, s);
     }
     const sorted = [...scopes.values()].sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
     return { id, label, words, scopes: sorted };
   });
 }
 
-/** Words and grammar questions of a level, optionally narrowed to one unit or topic. */
+/** Words and grammar questions of a level, optionally narrowed to one topic. */
 export function getGamePool(level: LevelCode, scope?: string): GamePool {
   const { exercises } = getBundle();
-  const foundation = programOfLevel(level) === "foundation";
-  const inScope = (t: { unit?: number; slug: string } | null) =>
-    !scope || (t !== null && (foundation ? String(t.unit ?? t.slug) === scope : t.slug === scope));
+  const inScope = (t: { slug: string } | null) => !scope || t?.slug === scope;
 
   const seen = new Set<string>();
   const words: GameWord[] = [];

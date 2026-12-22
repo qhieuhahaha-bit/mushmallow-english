@@ -7,7 +7,7 @@ export interface SearchDoc {
   group: SearchGroup;
   title: string;
   subtitle: string | null;
-  /** Short label such as "Lớp 6 · Từ vựng". */
+  /** Short label such as "IELTS Beginner · Từ vựng". */
   hint: string;
   href: string;
   /** "level:topic-slug", shared by the content of one topic. */

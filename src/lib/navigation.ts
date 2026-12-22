@@ -1,5 +1,5 @@
 /**
- * Site structure: routes, grades, IELTS levels and the sections inside each.
+ * Site structure: routes, IELTS levels and the sections inside each.
  * This is navigation config, not learning content. Lessons, vocabulary and
  * questions live in `content/` and the database.
  */
@@ -11,9 +11,7 @@ import {
   GraduationCap,
   Headphones,
   LayoutDashboard,
-  Layers,
   Library,
-  ListChecks,
   Mic,
   NotebookPen,
   PenLine,
@@ -21,8 +19,6 @@ import {
   Route,
   Settings,
   Shapes,
-  Sparkles,
-  SpellCheck2,
   TriangleAlert,
   Volume2,
   Waypoints,
@@ -73,14 +69,6 @@ export const NAV_GROUPS: NavGroup[] = [
         phase: 10,
       },
       {
-        title: "English Foundation",
-        keywords: ["tiếng anh phổ thông", "lớp 6", "lớp 12", "grade"],
-        href: "/foundation",
-        icon: BookOpenText,
-        tone: "sage",
-        phase: 3,
-      },
-      {
         title: "IELTS Academy",
         keywords: ["ielts", "luyện thi"],
         href: "/ielts",
@@ -111,7 +99,7 @@ export const NAV_GROUPS: NavGroup[] = [
       },
       {
         title: "Test Center",
-        keywords: ["đề kiểm tra", "đề thi", "mock test", "giữa kì", "cuối kì"],
+        keywords: ["đề kiểm tra", "đề thi", "mock test"],
         href: "/tests",
         icon: ClipboardCheck,
         tone: "blush",
@@ -180,23 +168,10 @@ export const ALL_NAV_ITEMS = NAV_GROUPS.flatMap((g) => g.items);
 export const MOBILE_NAV: Pick<NavItem, "title" | "href" | "icon">[] = [
   { title: "Tổng quan", href: "/dashboard", icon: LayoutDashboard },
   { title: "Lộ trình", href: "/roadmap", icon: Route },
-  { title: "Phổ thông", href: "/foundation", icon: BookOpenText },
+  { title: "Speaking", href: "/speaking", icon: Mic },
   { title: "IELTS", href: "/ielts", icon: GraduationCap },
   { title: "Ôn tập", href: "/review", icon: Repeat2 },
 ];
-
-/* ---------------------------- English Foundation --------------------------- */
-
-export const GRADES = [6, 7, 8, 9, 10, 11, 12] as const;
-export type Grade = (typeof GRADES)[number];
-
-export function isGrade(value: number): value is Grade {
-  return (GRADES as readonly number[]).includes(value);
-}
-
-export function gradeStage(grade: Grade): "THCS" | "THPT" {
-  return grade <= 9 ? "THCS" : "THPT";
-}
 
 export interface SectionDef {
   slug: string;
@@ -206,89 +181,6 @@ export interface SectionDef {
   icon: LucideIcon;
   tone: Tone;
 }
-
-export const FOUNDATION_SECTIONS: SectionDef[] = [
-  {
-    slug: "ipa",
-    title: "Phát âm IPA",
-    titleEn: "IPA & Pronunciation",
-    description: "Bảng âm IPA, cách đặt khẩu hình, từ ví dụ",
-    icon: Volume2,
-    tone: "sky",
-  },
-  {
-    slug: "grammar",
-    title: "Ngữ pháp",
-    titleEn: "Grammar",
-    description: "Công thức, cách dùng, lỗi sai thường gặp, bài tập",
-    icon: Shapes,
-    tone: "lavender",
-  },
-  {
-    slug: "vocabulary",
-    title: "Từ vựng",
-    titleEn: "Vocabulary",
-    description: "Từ theo chủ đề, phiên âm, ví dụ Anh–Việt",
-    icon: Library,
-    tone: "sage",
-  },
-  {
-    slug: "collocations",
-    title: "Collocation",
-    titleEn: "Collocations",
-    description: "Những cụm từ hay đi cùng nhau",
-    icon: Waypoints,
-    tone: "butter",
-  },
-  {
-    slug: "phrasal-verbs",
-    title: "Cụm động từ",
-    titleEn: "Phrasal Verbs",
-    description: "Động từ + giới từ/trạng từ và nghĩa của chúng",
-    icon: Layers,
-    tone: "blush",
-  },
-  {
-    slug: "word-families",
-    title: "Họ từ",
-    titleEn: "Word Families",
-    description: "Danh từ, động từ, tính từ, trạng từ cùng gốc",
-    icon: Sparkles,
-    tone: "sky",
-  },
-  {
-    slug: "stress-rules",
-    title: "Trọng âm & quy tắc phát âm",
-    titleEn: "Word Stress & Pronunciation Rules",
-    description: "Quy tắc trọng âm, đuôi -s/-es, -ed, âm câm",
-    icon: SpellCheck2,
-    tone: "lavender",
-  },
-  {
-    slug: "exercises",
-    title: "Bài tập",
-    titleEn: "Exercises",
-    description: "Bài tập theo từng chủ điểm, có đáp án và giải thích",
-    icon: ListChecks,
-    tone: "sage",
-  },
-  {
-    slug: "tests",
-    title: "Đề kiểm tra",
-    titleEn: "Tests",
-    description: "Giữa kì, cuối kì và đề tổng quát",
-    icon: ClipboardCheck,
-    tone: "blush",
-  },
-  {
-    slug: "games",
-    title: "Trò chơi ôn tập",
-    titleEn: "Review Games",
-    description: "Ôn từ vựng và ngữ pháp bằng trò chơi",
-    icon: Gamepad2,
-    tone: "butter",
-  },
-];
 
 /* ------------------------------ IELTS Academy ------------------------------ */
 
@@ -409,7 +301,7 @@ export function skillsForLevel(level: IeltsLevel) {
 export const PHASES: Record<number, string> = {
   1: "Project Setup & Design System",
   2: "Authentication & Database",
-  3: "Dashboard & English Foundation",
+  3: "Dashboard",
   4: "IELTS Academy",
   5: "Test Center",
   6: "Learning Games",

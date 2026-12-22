@@ -78,9 +78,6 @@ async function Play({
         <Button type="submit" variant="outline">
           Đổi nguồn
         </Button>
-        <p className="text-sm text-muted-foreground">
-          Lớp 7–12 và các cấp IELTS còn lại sẽ có khi nội dung được soạn xong.
-        </p>
       </form>
       {canPlay(game.slug, pool) ? (
         <GameRunner key={key} game={game.slug} source={key} pool={pool} backHref="/games" />

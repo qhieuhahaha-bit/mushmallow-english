@@ -1,18 +1,18 @@
 # Kết nối Supabase (Phase 2)
 
-> Trạng thái 05/12/2026: project `mushmallow-english` đã được tạo; migration, nội dung mẫu và mục URL Configuration đã được cài qua Supabase Management API. Còn lại: biến môi trường trên Vercel (mục 3) và, khi cần, secret `SUPABASE_DB_URL` (mục 2) cho việc tự cập nhật từ GitHub.
+> Mushmallow IELTS cần một project Supabase **mới**, không dùng chung với Mushmallow English (mã nguồn từ chối địa chỉ của project cũ). Khi chưa có, web vẫn mở được bài học nhưng không có tài khoản và không lưu tiến độ.
 
 Supabase lưu tài khoản, tiến độ học và nội dung. Gói Free đủ dùng cho giai đoạn đầu. Làm 5 bước dưới đây một lần.
 
 ## 1. Tạo project
 
 1. Vào <https://supabase.com>, đăng nhập bằng GitHub.
-2. **New project**: tên `mushmallow-english`, đặt **Database password** (lưu lại cẩn thận, chỉ bạn biết), Region chọn **Southeast Asia (Singapore)**.
+2. **New project**: tên `mushmallow-ielts`, đặt **Database password** (lưu lại cẩn thận, chỉ bạn biết), Region chọn **Southeast Asia (Singapore)**.
 3. Đợi khoảng 2 phút cho project khởi tạo xong.
 
 ## 2. Cho GitHub tự cập nhật database
 
-Mỗi khi gộp code vào `main`, workflow `Update Supabase database` tự chạy migration và nạp nội dung trong `content/`.
+Sau khi web có kho GitHub riêng: mỗi khi gộp code vào `main` của kho đó, workflow `Update Supabase database` tự chạy migration và nạp nội dung trong `content/`.
 
 1. Trong Supabase bấm **Connect** (trên cùng) › tab **Connection string** › chọn **Session pooler**. Sao chép chuỗi `postgresql://postgres.xxxx:[YOUR-PASSWORD]@aws-...pooler.supabase.com:5432/postgres` và thay `[YOUR-PASSWORD]` bằng mật khẩu database ở bước 1.
    (Phải dùng **Session pooler**: máy chủ GitHub không kết nối được tới địa chỉ "Direct connection".)
@@ -31,10 +31,9 @@ Mỗi khi gộp code vào `main`, workflow `Update Supabase database` tự chạ
 
 **Authentication › URL Configuration**:
 
-- **Site URL**: `https://mushmallow-english.vercel.app`
-- **Redirect URLs**, thêm 3 dòng:
-  - `https://mushmallow-english.vercel.app/**`
-  - `https://mushmallow-english-*-mushmallow.vercel.app/**` (các bản xem trước)
+- **Site URL**: địa chỉ web IELTS trên Vercel
+- **Redirect URLs**, thêm 2 dòng:
+  - `https://<địa chỉ web IELTS>/**`
   - `http://localhost:3000/**`
 
 **Authentication › Sign In / Providers › Email**: giữ **Confirm email** đang bật.

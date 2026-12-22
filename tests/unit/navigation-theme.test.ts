@@ -1,17 +1,9 @@
 import { describe, expect, it } from "vitest";
 
-import { findIeltsLevel, GRADES, gradeStage, IELTS_LEVELS, isGrade, skillsForLevel } from "@/lib/navigation";
+import { findIeltsLevel, IELTS_LEVELS, skillsForLevel } from "@/lib/navigation";
 import { isThemePreference, resolveDark } from "@/lib/theme";
 
 describe("navigation", () => {
-  it("covers grades 6 to 12 split into THCS and THPT", () => {
-    expect(GRADES).toEqual([6, 7, 8, 9, 10, 11, 12]);
-    expect(gradeStage(9)).toBe("THCS");
-    expect(gradeStage(10)).toBe("THPT");
-    expect(isGrade(5)).toBe(false);
-    expect(isGrade(13)).toBe(false);
-  });
-
   it("names the four IELTS levels", () => {
     expect(IELTS_LEVELS.map((l) => l.title)).toEqual(["Beginner", "Intermediate", "Upper-Intermediate", "Advanced"]);
   });

@@ -229,7 +229,7 @@ async function Recent() {
         }
         action={
           <Button asChild variant="outline" size="sm">
-            <Link href="/foundation/6/exercises">Làm bài tập lớp 6</Link>
+            <Link href="/roadmap">Mở lộ trình 90 ngày</Link>
           </Button>
         }
       />
@@ -274,7 +274,7 @@ export default function DashboardPage() {
     <div className="space-y-8">
       <PageHeader
         eyebrow="Bảng điều khiển"
-        title="Chào mừng đến với Mushmallow English"
+        title="Chào mừng đến với Mushmallow IELTS"
         description="Theo dõi tiến độ, mục tiêu mỗi ngày và bài học tiếp theo ở đây."
       />
 
@@ -302,29 +302,29 @@ export default function DashboardPage() {
           Bắt đầu học
         </h2>
         <div className="grid gap-4 md:grid-cols-2">
-          <Card className="border-sage bg-sage-soft">
+          <Card className="border-butter bg-butter-soft">
             <CardHeader>
-              <CardTitle>English Foundation: Lớp 6</CardTitle>
+              <CardTitle>Speaking Studio</CardTitle>
               <CardDescription className="text-foreground/80">
-                Lớp được ưu tiên biên soạn đầu tiên: phát âm IPA, ngữ pháp, từ vựng theo chủ đề Global Success.
+                Ghi âm câu trả lời Part 1, 2, 3, nghe lại, xem văn bản lời nói và luyện thi thử có giờ.
               </CardDescription>
             </CardHeader>
             <Button asChild variant="outline" className="w-fit">
-              <Link href="/foundation/6">
-                Xem lớp 6 <ArrowRight aria-hidden />
+              <Link href="/speaking">
+                Luyện nói <ArrowRight aria-hidden />
               </Link>
             </Button>
           </Card>
           <Card className="border-sky bg-sky-soft">
             <CardHeader>
-              <CardTitle>IELTS Academy: Beginner</CardTitle>
+              <CardTitle>IELTS Academy</CardTitle>
               <CardDescription className="text-foreground/80">
-                Band 0 – 4.5: làm quen IPA, ngữ pháp nền, từ vựng thông dụng và định dạng đề IELTS.
+                Bài học Listening, Reading, Writing, Speaking, ngữ pháp và từ vựng theo 4 cấp độ.
               </CardDescription>
             </CardHeader>
             <Button asChild variant="outline" className="w-fit">
-              <Link href="/ielts/beginner">
-                Xem cấp Beginner <ArrowRight aria-hidden />
+              <Link href="/ielts">
+                Chọn cấp độ <ArrowRight aria-hidden />
               </Link>
             </Button>
           </Card>

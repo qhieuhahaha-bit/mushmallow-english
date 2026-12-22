@@ -25,9 +25,6 @@ begin
   if (select count(*) from public.lexical_items) < 1 then raise exception 'SEED TEST FAILED: no vocabulary'; end if;
   if (select count(*) from public.lexical_examples) <> (select count(distinct (item_id, position)) from public.lexical_examples)
     then raise exception 'SEED TEST FAILED: examples duplicated by re-seeding'; end if;
-  if (select count(*) from public.lexical_items where headword = 'invent' and type = 'word') <> 2
-    or (select count(distinct program) from public.lexical_items where headword = 'invent') <> 2
-    then raise exception 'SEED TEST FAILED: a word shared by both programs needs one row per program'; end if;
   if (select count(*) from public.content_meta where review_status = 'ai_draft') < 2 then raise exception 'SEED TEST FAILED: provenance missing'; end if;
   if not exists (select 1 from public.search_all('moi truong') where title = 'environment') then raise exception 'SEED TEST FAILED: search'; end if;
   if not exists (select 1 from public.search_all('hien tai don') where kind = 'lesson') then raise exception 'SEED TEST FAILED: lesson search'; end if;
@@ -53,18 +50,11 @@ begin
     then raise exception 'ROADMAP TEST FAILED: placement or final test'; end if;
   raise notice 'ok - roadmap tests are gradable';
   -- Test Center: whole tests graded as one attempt.
-  if (select count(*) from public.tests) < 7 or (select scoring from public.tests where slug = 'g6-midterm-1') <> 'scale_10'
-     or (select jsonb_array_length(blueprint -> 'parts') from public.tests where slug = 'ib-listening-test-1') <> 4
+  if (select count(*) from public.tests) < 7 or (select jsonb_array_length(blueprint -> 'parts') from public.tests where slug = 'ib-listening-test-1') <> 4
     then raise exception 'SEED TEST FAILED: tests not seeded'; end if;
   if not exists (
-    select 1 from (select public.grade_test('g6-midterm-1', '{"g6-gk1-01":"a","g6-gk1-05":"b","g6-gk1-06":"a"}') as r) x
-    where (r ->> 'score')::numeric = 2 and (r ->> 'max')::numeric = 40 and r ->> 'band' is null
-      and (r ->> 'saved')::boolean = false and jsonb_array_length(r -> 'results') = 40
-      and (r -> 'tags' -> 'grammar.present_simple' ->> 'correct')::int = 1
-  ) then raise exception 'TEST GRADING FAILED: school test'; end if;
-  if not exists (
-    select 1 from (select public.grade_test('ib-listening-test-1', '{}') as r) x
-    where (r ->> 'max')::numeric = 40 and r ->> 'skill' = 'listening' and (r -> 'bands' ->> 'listening') is not null
+    select 1 from (select public.grade_test('ib-listening-test-1', '{"ib-lt1-01":" thai ","ib-lt1-03":"six"}') as r) x
+    where (r ->> 'score')::numeric = 2 and (r ->> 'saved')::boolean = false and (r ->> 'max')::numeric = 40 and r ->> 'skill' = 'listening' and (r -> 'bands' ->> 'listening') is not null
   ) then raise exception 'TEST GRADING FAILED: IELTS band'; end if;
   begin
     perform public.grade_test('no-such-test', '{}');
@@ -74,11 +64,11 @@ begin
   -- A signed-in learner: one attempt with flags, answers and mistakes saved.
   insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000c1', 'c1@example.test');
   perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000c1","role":"authenticated"}', true);
-  if not (select (public.grade_test('g6-midterm-1', '{"g6-gk1-01":"a","g6-gk1-02":"b"}', 600, '{g6-gk1-02}') ->> 'saved')::boolean)
+  if not (select (public.grade_test('ib-listening-test-1', '{"ib-lt1-01":"Thai","ib-lt1-02":"Sunday"}', 600, '{ib-lt1-02}') ->> 'saved')::boolean)
     then raise exception 'TEST GRADING FAILED: attempt not saved'; end if;
   if (select count(*) from public.attempts a join public.tests t on t.id = a.test_id
-      where t.slug = 'g6-midterm-1' and a.mode = 'exam' and a.time_spent_s = 600 and a.tag_breakdown ? 'pron.sound'
-        and a.scaled_score = 0.25) <> 1
+      where t.slug = 'ib-listening-test-1' and a.mode = 'exam' and a.time_spent_s = 600 and a.tag_breakdown ? 'listening.form'
+        and a.raw_score = 1) <> 1
     or (select count(*) from public.attempt_answers where flagged) <> 1
     or (select count(*) from public.attempt_answers aa join public.attempts a on a.id = aa.attempt_id
         where a.user_id = '00000000-0000-0000-0000-0000000000c1') <> 40
@@ -87,27 +77,27 @@ begin
   perform set_config('request.jwt.claims', '{}', true);
   raise notice 'ok - whole tests graded as one attempt with tags, flags and mistakes';
   -- Learning Games: XP is computed by the server, capped, and credited to user_stats.
-  if (public.finish_game('word-matching', 'g6', 8, 10, 60) ->> 'saved')::boolean
-     or (public.finish_game('word-matching', 'g6', 5, 5) ->> 'xp')::int <> 15
-     or (public.finish_game('word-matching', 'g6', 999, 10) ->> 'xp')::int <> 25
+  if (public.finish_game('word-matching', 'beginner', 8, 10, 60) ->> 'saved')::boolean
+     or (public.finish_game('word-matching', 'beginner', 5, 5) ->> 'xp')::int <> 15
+     or (public.finish_game('word-matching', 'beginner', 999, 10) ->> 'xp')::int <> 25
     then raise exception 'GAME TEST FAILED: guest result'; end if;
   begin
-    perform public.finish_game('no-such-game', 'g6', 1, 1);
+    perform public.finish_game('no-such-game', 'beginner', 1, 1);
     raise exception 'GAME TEST FAILED: unknown game accepted';
   exception when no_data_found then null;
   end;
   insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000d1', 'd1@example.test');
   perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000d1","role":"authenticated"}', true);
-  if (public.finish_game('multiple-choice', 'g6', 7, 10, 90) ->> 'xp')::int <> 14 then raise exception 'GAME TEST FAILED: xp'; end if;
+  if (public.finish_game('multiple-choice', 'beginner', 7, 10, 90) ->> 'xp')::int <> 14 then raise exception 'GAME TEST FAILED: xp'; end if;
   if (select xp from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 14
      or (select streak_current from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 1
      or (select count(*) from public.game_sessions where user_id = '00000000-0000-0000-0000-0000000000d1' and xp_earned = 14 and accuracy = 70) <> 1
     then raise exception 'GAME TEST FAILED: XP not credited'; end if;
   -- A second game the same day keeps the streak at 1; the daily cap stops XP at 400.
-  perform public.finish_game('multiple-choice', 'g6', 5, 5);
+  perform public.finish_game('multiple-choice', 'beginner', 5, 5);
   if (select streak_current from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 1
     then raise exception 'GAME TEST FAILED: streak counted twice in a day'; end if;
-  for i in 1..30 loop perform public.finish_game('vocabulary-race', 'g6', 30, 30); end loop;
+  for i in 1..30 loop perform public.finish_game('vocabulary-race', 'beginner', 30, 30); end loop;
   if (select xp from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 400
      or (select level from public.user_stats where user_id = '00000000-0000-0000-0000-0000000000d1') <> 5
     then raise exception 'GAME TEST FAILED: daily cap or level'; end if;

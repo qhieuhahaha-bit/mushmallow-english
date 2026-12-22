@@ -14,8 +14,7 @@ export interface CurrentUser {
   email: string | null;
   displayName: string | null;
   role: "student" | "editor" | "admin";
-  track: "foundation" | "ielts" | null;
-  grade: number | null;
+  track: "ielts" | null;
   ieltsLevel: string | null;
   targetBand: number | null;
   dailyGoalMinutes: number;
@@ -44,7 +43,7 @@ export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("display_name, role, track, grade, ielts_level, target_band, daily_goal_minutes, onboarded_at")
+    .select("display_name, role, track, ielts_level, target_band, daily_goal_minutes, onboarded_at")
     .eq("id", claims.sub)
     .maybeSingle<ProfileRow>();
 
@@ -54,7 +53,6 @@ export const getCurrentUser = cache(async (): Promise<CurrentUser | null> => {
     displayName: profile?.display_name ?? null,
     role: profile?.role ?? "student",
     track: profile?.track ?? null,
-    grade: profile?.grade ?? null,
     ieltsLevel: profile?.ielts_level ?? null,
     targetBand: profile?.target_band == null ? null : Number(profile.target_band),
     dailyGoalMinutes: profile?.daily_goal_minutes ?? 20,

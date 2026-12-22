@@ -3,21 +3,12 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { validateContent } from "@/lib/content/validate";
-import { allTests, FOUNDATION_TEST_TYPES, testsForLevel } from "@/lib/content/tests";
+import { allTests } from "@/lib/content/tests";
 import { tagLabel } from "@/lib/learning/tag-labels";
 
 const meta = { reviewStatus: "ai_draft", author: "test", sources: [] };
 
 describe("Test Center content", () => {
-  it("has every periodic test for grade 6, 40 questions each", () => {
-    const g6 = testsForLevel("g6");
-    expect(g6.map((t) => t.testType)).toEqual([...FOUNDATION_TEST_TYPES]);
-    for (const t of g6) {
-      expect(t.questionCount).toBe(40);
-      expect(t.units?.length).toBeGreaterThan(0);
-    }
-  });
-
   it("has an IELTS mini mock with Listening Parts 1–2 and Reading Passage 1", () => {
     const mock = allTests().find((t) => t.testType === "ielts_mock" && t.parts.every((p) => p.startsWith("ib-")));
     expect(mock?.partFiles.map((e) => [e.focus, e.listening?.section ?? e.part])).toEqual([

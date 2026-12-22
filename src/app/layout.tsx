@@ -29,20 +29,20 @@ const noto = Noto_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Mushmallow English: học tiếng Anh và luyện thi IELTS",
-    template: "%s · Mushmallow English",
+    default: "Mushmallow IELTS: lộ trình 90 ngày từ band 5.0 hướng tới 7.0+",
+    template: "%s · Mushmallow IELTS",
   },
   description:
-    "Nền tảng học tiếng Anh phổ thông lớp 6–12 và luyện thi IELTS từ mất gốc đến 8.5+: phát âm IPA, ngữ pháp, từ vựng, đề kiểm tra, trò chơi ôn tập.",
-  applicationName: "Mushmallow English",
-  appleWebApp: { capable: true, title: "Mushmallow", statusBarStyle: "default" },
+    "Lộ trình IELTS 90 ngày: ngữ pháp, từ vựng, collocation, luyện nói có ghi âm, ôn tập ngắt quãng và đề thi thử.",
+  applicationName: "Mushmallow IELTS",
+  appleWebApp: { capable: true, title: "Mushmallow IELTS", statusBarStyle: "default" },
   icons: { apple: "/icons/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#eaf2fa" },
-    { media: "(prefers-color-scheme: dark)", color: "#161d26" },
+    { media: "(prefers-color-scheme: light)", color: "#fbf6ec" },
+    { media: "(prefers-color-scheme: dark)", color: "#1d1916" },
   ],
 };
 

@@ -1,21 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 
 const ROUTES: { path: string; heading: RegExp }[] = [
-  { path: "/", heading: /^Mushmallow English$/ },
-  { path: "/foundation", heading: /Tiếng Anh phổ thông lớp 6 – 12/ },
-  { path: "/foundation/6", heading: /^Lớp 6$/ },
-  { path: "/foundation/12", heading: /^Lớp 12$/ },
-  { path: "/foundation/6/grammar", heading: /^Ngữ pháp$/ },
-  { path: "/foundation/6/grammar/g6-present-simple", heading: /^Present Simple$/ },
-  { path: "/foundation/6/ipa/g6-ipa-aa-uh", heading: /ɑː/ },
-  { path: "/foundation/6/vocabulary", heading: /^Từ vựng$/ },
-  { path: "/foundation/6/vocabulary/g6-u01-my-new-school", heading: /^My New School$/ },
-  { path: "/foundation/6/collocations/g6-u01-my-new-school", heading: /^My New School$/ },
-  { path: "/foundation/6/word-families", heading: /^Họ từ$/ },
-  { path: "/foundation/6/exercises", heading: /^Bài tập$/ },
-  { path: "/foundation/6/exercises/g6-u01-writing", heading: /Word form/ },
-  { path: "/foundation/6/tests", heading: /^Đề kiểm tra$/ },
-  { path: "/foundation/7/grammar", heading: /^Ngữ pháp$/ },
+  { path: "/", heading: /^Mushmallow IELTS$/ },
   { path: "/ielts", heading: /Luyện thi IELTS theo 4 cấp độ/ },
   { path: "/ielts/beginner", heading: /IELTS Beginner/ },
   { path: "/ielts/advanced", heading: /IELTS Advanced/ },
@@ -70,16 +56,11 @@ for (const { path, heading } of ROUTES) {
   });
 }
 
-test("unknown grade and level return the not-found page", async ({ page }) => {
+test("unknown levels, days and lessons return the not-found page", async ({ page }) => {
   for (const path of [
-    "/foundation/5",
-    "/foundation/abc",
     "/ielts/expert",
-    "/foundation/6/cooking",
-    "/foundation/6/grammar/nope",
-    // a real lesson under the wrong section
-    "/foundation/6/ipa/g6-present-simple",
-    "/foundation/6/vocabulary/g6-u13-unknown",
+    "/foundation",
+    "/tests/g6-midterm-1",
     "/ielts/beginner/cooking",
     "/roadmap/0",
     "/roadmap/91",
@@ -93,65 +74,18 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
   }
 });
 
-test.describe("English Foundation", () => {
-  test("grade page leads to a lesson and its exercise", async ({ page }) => {
-    await page.goto("/foundation/6");
-    await page.getByRole("link", { name: /^Ngữ pháp/ }).click();
-    await page.getByRole("link", { name: /Present Simple/ }).click();
-    await expect(page.getByRole("heading", { level: 1, name: "Present Simple" })).toBeVisible();
-    await expect(page.getByText("Bản nháp AI, chưa kiểm duyệt").first()).toBeVisible();
-    await expect(page.getByText(/Đăng nhập.*để đánh dấu bài đã học/)).toBeVisible();
-    await page
-      .getByRole("link", { name: /Thì hiện tại/ })
-      .first()
-      .click();
-    await expect(page).toHaveURL(/\/foundation\/6\/exercises\//);
-  });
-
-  test("exercise page hides answers and builds sentences by clicking", async ({ page }) => {
-    const errors = collectErrors(page);
-    await page.goto("/foundation/6/exercises/g6-u01-writing");
-    const html = await page.content();
-    expect(html).not.toContain("explanationVi");
-    expect(html).not.toContain("Nói về cảm xúc của người");
-
-    const submit = page.getByRole("button", { name: "Nộp bài" });
-    await expect(submit).toBeDisabled();
-    await page.locator("input[lang=en]").first().fill("excited");
-    await expect(page.getByText("Đã làm 1/10 câu")).toBeVisible();
-
-    const order = page.getByRole("listitem").filter({ hasText: "Sắp xếp các cụm từ" }).first();
-    for (const f of ["my brother", "walks", "to school", "every day"]) {
-      await order.getByRole("button", { name: f, exact: true }).click();
-    }
-    await expect(page.getByText("Đã làm 2/10 câu")).toBeVisible();
-    await order.getByRole("button", { name: 'Bỏ "walks"' }).click();
-    await expect(page.getByText("Đã làm 2/10 câu")).toBeVisible();
-    await order.getByRole("button", { name: "Xếp lại" }).click();
-    await expect(page.getByText("Đã làm 1/10 câu")).toBeVisible();
-
-    // The test server has no database: the learner gets a clear message, not a crash.
-    await submit.click();
-    await expect(page.getByText("Chưa chấm được bài")).toBeVisible();
-    expect(errors.filter((e) => !e.includes("Failed to load resource"))).toEqual([]);
-  });
-
-  test("word cards and word families link to each other", async ({ page }) => {
-    await page.goto("/foundation/6/word-families");
-    await page
-      .getByRole("link", { name: /Unit 1: xem thẻ từ/ })
-      .first()
-      .click();
-    await expect(page).toHaveURL(/vocabulary\/g6-u01-my-new-school#word-/);
-    await expect(page.getByRole("heading", { level: 3, name: "compass" })).toBeVisible();
-  });
+test("a lesson page keeps the answers of its quiz on the server", async ({ page }) => {
+  await page.goto("/ielts/beginner/grammar/ib-present-simple-continuous");
+  await expect(page.getByText("Bản nháp AI, chưa kiểm duyệt").first()).toBeVisible();
+  await expect(page.getByText(/Đăng nhập.*để đánh dấu bài đã học/)).toBeVisible();
+  expect(await page.content()).not.toContain("explanationVi");
 });
 
 test("landing page shows the slogan and leads into the app", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByText("Smooth and Sweet", { exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Học thử không cần tài khoản" }).click();
-  await expect(page).toHaveURL(/\/foundation$/);
+  await expect(page).toHaveURL(/\/roadmap$/);
   await page.goto("/");
   await page.getByRole("link", { name: "Bắt đầu miễn phí" }).click();
   await expect(page).toHaveURL(/\/signup$/);
@@ -168,7 +102,7 @@ test("every IELTS level has an IPA section", async ({ page }) => {
 });
 
 test("search finds pages typed without Vietnamese accents", async ({ page }) => {
-  await page.goto("/foundation");
+  await page.goto("/games");
   await page.getByRole("button", { name: /Tìm kiếm/ }).click();
   const input = page.getByPlaceholder(/Gõ tiếng Anh hoặc tiếng Việt/);
   await input.fill("tro choi");
@@ -179,13 +113,13 @@ test("search finds pages typed without Vietnamese accents", async ({ page }) => 
   await expect(page).toHaveURL(/\/games$/);
 
   await page.keyboard.press("Control+k");
-  await input.fill("lop 9");
+  await input.fill("ielts advanced");
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/\/foundation\/9$/);
+  await expect(page).toHaveURL(/\/ielts\/advanced$/);
 });
 
 test("search says so when nothing matches", async ({ page }) => {
-  await page.goto("/foundation");
+  await page.goto("/games");
   await page.waitForLoadState("networkidle"); // shortcut listener attaches after hydration
   await page.keyboard.press("Control+k");
   await page.getByPlaceholder(/Gõ tiếng Anh hoặc tiếng Việt/).fill("xyzxyz");
@@ -208,7 +142,7 @@ test.describe("desktop layout", () => {
   test.skip(({ isMobile }) => isMobile, "desktop only");
 
   test("sidebar navigation marks the current page", async ({ page }) => {
-    await page.goto("/foundation");
+    await page.goto("/games");
     const sidebar = page.getByRole("navigation", { name: "Điều hướng chính" });
     await sidebar.getByRole("link", { name: "IELTS Academy" }).click();
     await expect(page).toHaveURL(/\/ielts$/);
@@ -216,7 +150,7 @@ test.describe("desktop layout", () => {
   });
 
   test("sidebar collapse is remembered", async ({ page }) => {
-    await page.goto("/foundation");
+    await page.goto("/games");
     await page.getByRole("button", { name: /Thu gọn hoặc mở rộng/ }).click();
     await expect(page.locator("html")).toHaveAttribute("data-sidebar", "collapsed");
     await page.reload();
@@ -230,7 +164,7 @@ test.describe("mobile layout", () => {
   test.skip(({ isMobile }) => !isMobile, "mobile only");
 
   test("bottom navigation works", async ({ page }) => {
-    await page.goto("/foundation");
+    await page.goto("/games");
     const bottom = page.getByRole("navigation", { name: "Điều hướng nhanh" });
     await expect(bottom).toBeVisible();
     await bottom.getByRole("link", { name: "IELTS" }).click();
@@ -238,7 +172,7 @@ test.describe("mobile layout", () => {
   });
 
   test("menu sheet opens and closes after navigating", async ({ page }) => {
-    await page.goto("/foundation");
+    await page.goto("/games");
     await page.getByRole("button", { name: "Mở menu điều hướng" }).click();
     const dialog = page.getByRole("dialog");
     await dialog.getByRole("link", { name: "Test Center" }).click();
@@ -251,11 +185,11 @@ test.describe("mobile layout", () => {
       "/login",
       "/signup",
       "/design",
-      "/foundation/6",
+      "/roadmap",
       "/ielts/beginner",
-      "/foundation/6/grammar/g6-present-simple",
-      "/foundation/6/vocabulary/g6-u01-my-new-school",
-      "/foundation/6/exercises/g6-u01-writing",
+      "/ielts/beginner/grammar/ib-present-simple-continuous",
+      "/ielts/beginner/vocabulary/ielts-environment",
+      "/ielts/beginner/reading/ib-reading-green-roofs",
     ]) {
       await page.goto(path);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
@@ -361,7 +295,7 @@ test("study notes stay folded until the learner opens them", async ({ page }) =>
 });
 
 test("learners can highlight theory text in a chosen colour", async ({ page }) => {
-  await page.goto("/foundation/6/grammar/g6-present-simple");
+  await page.goto("/ielts/beginner/grammar/ib-present-simple-continuous");
   await page.getByRole("button", { name: /tô sáng/i }).click();
   await page.getByRole("radio", { name: "Xanh lá" }).click();
   await page.evaluate(() => {
@@ -378,33 +312,23 @@ test("learners can highlight theory text in a chosen colour", async ({ page }) =
   await expect(clear).toBeDisabled();
 });
 
-test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
+test("Test Center lists the IELTS tests", async ({ page }) => {
   await page.goto("/tests");
-  await page.getByRole("link", { name: /Lớp 6/ }).click();
-  await expect(page).toHaveURL(/\/tests\/foundation\/6$/);
-  for (const name of ["Giữa kì 1", "Cuối kì 1", "Giữa kì 2", "Cuối kì 2", "Tổng quát"]) {
-    await expect(page.getByText(name, { exact: true }).first()).toBeVisible();
-  }
-  await page.goto("/tests/foundation/8");
-  await expect(page.getByText("Đề đang được biên soạn.").first()).toBeVisible();
-  await page.goto("/tests/ielts");
+  await page.getByRole("link", { name: /Đề IELTS/ }).click();
+  await expect(page).toHaveURL(/\/tests\/ielts$/);
   await expect(page.getByRole("link", { name: /Listening Test 1/ }).first()).toBeVisible();
   await expect(page.getByRole("link", { name: /Listening Test 1 \(Intermediate\)/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Mini Mock Test 1 \(Intermediate\)/ })).toBeVisible();
-  await page.goto("/foundation/6/tests");
-  await expect(page.getByRole("link", { name: /Đề kiểm tra giữa học kì 1/ })).toBeVisible();
 });
 
-test("a school test keeps answers and flags after a reload and asks before submitting", async ({ page }) => {
-  await page.goto("/tests/g6-midterm-1");
-  const q1 = page.getByRole("radio").first();
-  await q1.check();
-  const flag = page.getByRole("button", { name: "Đánh dấu câu 2 để xem lại" });
+test("a full test keeps answers and flags after a reload and asks before submitting", async ({ page }) => {
+  await page.goto("/tests/ib-reading-test-1");
+  await page.getByLabel("Câu 8", { exact: true }).fill("machine");
+  const flag = page.getByRole("button", { name: "Đánh dấu câu 9 để xem lại" });
   await flag.click();
-  await expect(page.getByText("Đã làm 1/40 · 1 đánh dấu")).toBeVisible();
   await page.reload();
   await expect(page.getByText("Đã khôi phục bài đang làm dở")).toBeVisible();
-  await expect(page.getByRole("radio").first()).toBeChecked();
+  await expect(page.getByLabel("Câu 8", { exact: true })).toHaveValue("machine");
   await expect(flag).toHaveAttribute("aria-pressed", "true");
   await page.getByRole("button", { name: "Nộp bài" }).click();
   await expect(page.getByRole("button", { name: "Nộp luôn" })).toBeVisible();
@@ -468,24 +392,6 @@ test("writing practice lists prompts and a guest is asked to sign in", async ({ 
 test("the mistake notebook is private: a guest is sent to sign in", async ({ page }) => {
   await page.goto("/mistakes");
   await expect(page).toHaveURL(/\/login\?next=%2Fmistakes/);
-});
-
-test("grade 7 has its five tests and one opens with 40 questions", async ({ page }) => {
-  await page.goto("/tests/foundation/7");
-  await expect(page.getByRole("link", { name: /Lớp 7/ }).first()).toBeVisible();
-  await page.getByRole("link", { name: /giữa học kì 1/i }).first().click();
-  await expect(page.getByText(/40 câu/).first()).toBeVisible();
-});
-
-test("grade 7 can be opened from the Foundation page and its sections have content", async ({ page }) => {
-  await page.goto("/foundation");
-  await page.getByRole("link", { name: /Lớp 7/ }).click();
-  await expect(page).toHaveURL(/\/foundation\/7$/);
-  await expect(page.getByRole("heading", { name: "Chủ đề theo sách (12 unit)" })).toBeVisible();
-  for (const section of ["vocabulary", "grammar", "exercises", "tests"]) {
-    await page.goto(`/foundation/7/${section}`);
-    await expect(page.getByText(/Mục này đang được biên soạn/)).toHaveCount(0);
-  }
 });
 
 test("IELTS Intermediate opens its first lessons", async ({ page }) => {
@@ -566,7 +472,7 @@ test("IELTS Advanced full tests are listed", async ({ page }) => {
 });
 
 test("search finds words and lesson content and opens the word card", async ({ page }) => {
-  await page.goto("/foundation");
+  await page.goto("/games");
   await page.waitForLoadState("networkidle");
   await page.keyboard.press("Control+k");
   await page.getByPlaceholder(/Gõ tiếng Anh hoặc tiếng Việt/).fill("crime");

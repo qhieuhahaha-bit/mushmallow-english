@@ -5,7 +5,7 @@ import { IELTS_LEVELS, IELTS_SKILLS, skillsForLevel } from "@/lib/navigation";
 import type { SearchDoc, SearchGroup } from "@/lib/search-engine";
 
 import { IELTS_SKILL_OF_LESSON_KIND } from "./ielts";
-import { getBundle, SECTION_OF_GROUP, SECTION_OF_LESSON_KIND } from "./repository";
+import { getBundle, SECTION_OF_GROUP } from "./repository";
 import type { Block } from "./schema";
 
 /**
@@ -19,16 +19,11 @@ const SECTION_LABEL: Record<string, string> = {
   vocabulary: "Từ vựng",
   collocations: "Collocation",
   "phrasal-verbs": "Cụm động từ",
-  grammar: "Ngữ pháp",
-  ipa: "Phát âm IPA",
-  "stress-rules": "Trọng âm",
 };
 
 function place(level: string) {
-  const grade = /^g(\d+)$/.exec(level)?.[1];
-  if (grade) return { grade, base: `/foundation/${grade}`, label: `Lớp ${grade}`, ielts: null };
   const ielts = IELTS_LEVELS.find((l) => l.slug === level) ?? null;
-  return { grade: null, base: `/ielts/${level}`, label: `IELTS ${ielts?.title ?? level}`, ielts };
+  return { base: `/ielts/${level}`, label: `IELTS ${ielts?.title ?? level}`, ielts };
 }
 
 /** Readable sentences of a lesson, one per entry, for matching and snippets. */
@@ -68,8 +63,7 @@ function build(): SearchDoc[] {
     const topic = file.resolvedTopic;
     if (!topic) continue;
     const p = place(file.level);
-    const section = p.ielts ? "vocabulary" : SECTION_OF_GROUP[file.group];
-    const page = `${p.base}/${section}/${topic.slug}`;
+    const page = `${p.base}/vocabulary/${topic.slug}`;
     const topicKey = `${file.level}:${topic.slug}`;
     if (!topics.has(page)) {
       topics.add(page);
@@ -77,7 +71,7 @@ function build(): SearchDoc[] {
         id: `topic:${page}`,
         title: topic.titleEn,
         subtitle: topic.titleVi,
-        hint: `${p.label} · ${SECTION_LABEL[section]}`,
+        hint: `${p.label} · ${SECTION_LABEL.vocabulary}`,
         href: page,
         topic: topicKey,
         keys: [topic.titleEn, topic.titleVi],
@@ -107,13 +101,13 @@ function build(): SearchDoc[] {
 
   for (const lesson of bundle.lessons) {
     const p = place(lesson.level);
-    const section = p.ielts ? IELTS_SKILL_OF_LESSON_KIND[lesson.lessonKind] : SECTION_OF_LESSON_KIND[lesson.lessonKind];
-    if (!section || (p.ielts && !hasSkill(lesson.level, section))) continue;
+    const section = IELTS_SKILL_OF_LESSON_KIND[lesson.lessonKind];
+    if (!section || !hasSkill(lesson.level, section)) continue;
     add("lesson", {
       id: `lesson:${lesson.slug}`,
       title: lesson.titleEn,
       subtitle: lesson.titleVi,
-      hint: `${p.label} · ${p.ielts ? skillTitle(section) : SECTION_LABEL[section]}`,
+      hint: `${p.label} · ${skillTitle(section)}`,
       href: `${p.base}/${section}/${lesson.slug}`,
       topic: lesson.resolvedTopic ? `${lesson.level}:${lesson.resolvedTopic.slug}` : undefined,
       keys: [lesson.titleEn, lesson.titleVi],
@@ -125,22 +119,13 @@ function build(): SearchDoc[] {
   for (const e of bundle.exercises) {
     if (testParts.has(e.slug) || e.lessonSlug) continue;
     const p = place(e.level);
-    let href: string;
-    let label: string;
-    if (p.ielts) {
-      if (e.focus !== "reading" && e.focus !== "listening") continue;
-      href = `${p.base}/${e.focus}/${e.slug}`;
-      label = skillTitle(e.focus);
-    } else {
-      href = `${p.base}/exercises/${e.slug}`;
-      label = "Bài tập";
-    }
+    if (e.focus !== "reading" && e.focus !== "listening") continue;
     add("practice", {
       id: `practice:${e.slug}`,
       title: e.title,
       subtitle: e.resolvedTopic?.titleVi ?? null,
-      hint: `${p.label} · ${label}`,
-      href,
+      hint: `${p.label} · ${skillTitle(e.focus)}`,
+      href: `${p.base}/${e.focus}/${e.slug}`,
       topic: e.resolvedTopic ? `${e.level}:${e.resolvedTopic.slug}` : undefined,
       keys: [e.title, e.resolvedTopic?.titleEn ?? "", e.resolvedTopic?.titleVi ?? ""],
       body: [

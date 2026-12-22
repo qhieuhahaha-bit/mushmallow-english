@@ -54,8 +54,7 @@ export const profileSchema = z
       blankToUndefined,
       z.string().trim().max(60, { message: "Tên hiển thị tối đa 60 ký tự." }).optional(),
     ),
-    track: z.enum(["foundation", "ielts"], { message: "Chọn lộ trình học." }),
-    grade: z.preprocess(blankToUndefined, z.coerce.number().int().min(6).max(12).optional()),
+    track: z.literal("ielts").default("ielts"),
     ieltsLevel: z.preprocess(blankToUndefined, z.enum(IELTS_LEVEL_CODES).optional()),
     targetBand: z.preprocess(
       blankToUndefined,
@@ -71,14 +70,9 @@ export const profileSchema = z
       .max(240, { message: "Tối đa 240 phút mỗi ngày." }),
   })
   .superRefine((v, ctx) => {
-    if (v.track === "foundation" && v.grade === undefined) {
-      ctx.addIssue({ code: "custom", path: ["grade"], message: "Chọn lớp đang học." });
-    }
-    if (v.track === "ielts") {
-      if (!v.ieltsLevel) ctx.addIssue({ code: "custom", path: ["ieltsLevel"], message: "Chọn cấp độ IELTS." });
-      if (v.targetBand === undefined)
-        ctx.addIssue({ code: "custom", path: ["targetBand"], message: "Chọn band mục tiêu." });
-    }
+    if (!v.ieltsLevel) ctx.addIssue({ code: "custom", path: ["ieltsLevel"], message: "Chọn cấp độ IELTS." });
+    if (v.targetBand === undefined)
+      ctx.addIssue({ code: "custom", path: ["targetBand"], message: "Chọn band mục tiêu." });
   });
 export type ProfileInput = z.infer<typeof profileSchema>;
 
@@ -87,9 +81,9 @@ export function toProfileRow(v: ProfileInput) {
   return {
     display_name: v.displayName ?? null,
     track: v.track,
-    grade: v.track === "foundation" ? (v.grade ?? null) : null,
-    ielts_level: v.track === "ielts" ? (v.ieltsLevel ?? null) : null,
-    target_band: v.track === "ielts" ? (v.targetBand ?? null) : null,
+    grade: null,
+    ielts_level: v.ieltsLevel ?? null,
+    target_band: v.targetBand ?? null,
     daily_goal_minutes: v.dailyGoalMinutes,
   };
 }

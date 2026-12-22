@@ -36,7 +36,7 @@ async function Mistakes() {
         description="Chưa có câu sai nào cần ôn. Làm thêm bài tập, câu sai sẽ tự được lưu vào đây."
         action={
           <Button asChild variant="outline">
-            <Link href="/foundation/6/exercises">Làm bài tập lớp 6</Link>
+            <Link href="/roadmap">Mở lộ trình 90 ngày</Link>
           </Button>
         }
       />

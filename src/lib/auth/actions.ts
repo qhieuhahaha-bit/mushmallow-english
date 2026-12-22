@@ -141,8 +141,6 @@ export async function signOut(): Promise<void> {
 function profileValues(form: FormData) {
   return {
     displayName: text(form, "displayName"),
-    track: text(form, "track"),
-    grade: text(form, "grade"),
     ieltsLevel: text(form, "ieltsLevel"),
     targetBand: text(form, "targetBand"),
     dailyGoalMinutes: text(form, "dailyGoalMinutes"),

@@ -8,7 +8,7 @@ import { BlockRenderer } from "@/components/content/block-renderer";
 import { Callout } from "@/components/content/callout";
 import { ContentProvenance } from "@/components/content/review-status-badge";
 import { ExerciseRunner } from "@/components/exercise/exercise-runner";
-import { LessonProgressButton } from "@/components/foundation/lesson-progress";
+import { LessonProgressButton } from "@/components/lessons/lesson-progress";
 import { ListeningView } from "@/components/ielts/listening-view";
 import { ReadingView } from "@/components/ielts/reading-view";
 import { TestPage } from "@/components/exam/test-page";

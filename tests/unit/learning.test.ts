@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { wordAnchor } from "@/lib/anchors";
-import { exercisesFor, getBundle, lessonsFor, toPublicQuestion, unitsOf } from "@/lib/content/repository";
+import { getBundle, toPublicQuestion } from "@/lib/content/repository";
 import { questionSchema } from "@/lib/content/schema";
 import { searchDocs } from "@/lib/content/search-index";
 import { search } from "@/lib/search-engine";
@@ -11,9 +11,8 @@ import { search } from "@/lib/search-engine";
 describe("content repository", () => {
   it("loads the real content without problems", () => {
     const bundle = getBundle();
-    expect(unitsOf(6)).toHaveLength(12);
-    expect(lessonsFor(6, "grammar").map((l) => l.slug)).toContain("g6-present-simple");
-    expect(exercisesFor(6).length).toBeGreaterThan(0);
+    expect(bundle.lessons.map((l) => l.slug)).toContain("ib-present-simple-continuous");
+    expect(bundle.exercises.length).toBeGreaterThan(0);
     expect(bundle.exercises.every((e) => e.questions.length > 0)).toBe(true);
   });
 

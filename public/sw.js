@@ -1,4 +1,4 @@
-/* Mushmallow English service worker.
+/* Mushmallow IELTS service worker.
  * - Static build files and icons: cache first.
  * - Pages of learning content (lessons, vocabulary, tests, games): network first, the last
  *   copy you opened is used when offline.

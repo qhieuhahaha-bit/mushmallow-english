@@ -5,7 +5,6 @@ import { ChevronLeft } from "lucide-react";
 
 import { TestPage } from "@/components/exam/test-page";
 import { Button } from "@/components/ui/button";
-import { programOfLevel } from "@/lib/content/schema";
 import { allTests, findTest } from "@/lib/content/tests";
 import { findIeltsLevel } from "@/lib/navigation";
 
@@ -20,12 +19,8 @@ async function load(props: Props) {
 }
 
 function where(level: string) {
-  if (programOfLevel(level as never) === "ielts") {
-    const l = findIeltsLevel(level);
-    return { label: `IELTS ${l?.title ?? level}`, back: "/tests/ielts", backLabel: "Đề IELTS" };
-  }
-  const g = level.slice(1);
-  return { label: `Lớp ${g}`, back: `/tests/foundation/${g}`, backLabel: `Đề kiểm tra lớp ${g}` };
+  const l = findIeltsLevel(level);
+  return { label: `IELTS ${l?.title ?? level}`, back: "/tests/ielts", backLabel: "Đề IELTS" };
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {

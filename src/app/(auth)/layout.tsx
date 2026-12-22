@@ -7,7 +7,7 @@ export default function AuthLayout({ children }: LayoutProps<"/">) {
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="mx-auto flex h-16 w-full max-w-5xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" aria-label="Mushmallow English, về trang chủ">
+        <Link href="/" aria-label="Mushmallow IELTS, về trang chủ">
           <Logo />
         </Link>
         <ThemeToggle />

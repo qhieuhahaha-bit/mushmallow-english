@@ -23,7 +23,7 @@ export function MobileMenu() {
       </SheetTrigger>
       <SheetContent side="left">
         <SheetTitle className="sr-only">Menu điều hướng</SheetTitle>
-        <SheetDescription className="sr-only">Các mục chính của Mushmallow English</SheetDescription>
+        <SheetDescription className="sr-only">Các mục chính của Mushmallow IELTS</SheetDescription>
         <div className="flex h-16 items-center px-4">
           <Link href="/dashboard" onClick={close}>
             <Logo />

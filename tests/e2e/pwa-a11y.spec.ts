@@ -18,15 +18,15 @@ test("the service worker never caches personal or API routes", async ({ request 
 
 test("a visited lesson page opens offline, other pages show the offline page", async ({ page, context, browserName }) => {
   test.skip(browserName !== "chromium");
-  await page.goto("/foundation/6");
+  await page.goto("/ielts/beginner");
   await page.evaluate(async () => {
     await navigator.serviceWorker.register("/sw.js");
     await navigator.serviceWorker.ready;
   });
   await page.reload(); // now controlled by the worker
-  await page.goto("/foundation/6");
+  await page.goto("/ielts/beginner");
   await context.setOffline(true);
-  await page.goto("/foundation/6");
+  await page.goto("/ielts/beginner");
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
   await page.goto("/ielts/beginner/writing").catch(() => {});
   await expect(page.getByRole("heading", { name: "Bạn đang ngoại tuyến" })).toBeVisible();
@@ -35,8 +35,8 @@ test("a visited lesson page opens offline, other pages show the offline page", a
 
 const PAGES = [
   "/",
-  "/foundation/6",
-  "/foundation/6/exercises",
+  "/ielts",
+  "/ielts/beginner/grammar/ib-present-simple-continuous",
   "/ielts/beginner",
   "/ielts/beginner/writing/ib-wp-t2-homework",
   "/games",

@@ -79,7 +79,7 @@ export default function Page() {
       <PageHeader
         eyebrow="Luyện tập"
         title="Trò chơi ôn tập"
-        description="10 trò chơi dùng từ và câu hỏi thật của từng lớp hoặc từng cấp IELTS. Chọn trò chơi, rồi chọn lớp hoặc unit muốn ôn."
+        description="10 trò chơi dùng từ và câu hỏi của từng cấp IELTS. Chọn trò chơi, rồi chọn cấp độ hoặc chủ đề muốn ôn."
       />
       <Suspense fallback={<Skeleton className="h-32 w-full" />}>
         <Profile />

@@ -83,7 +83,7 @@ export default function DesignPage() {
       <PageHeader
         eyebrow="Phase 1"
         title="Hệ thống thiết kế"
-        description="Pastel Vintage: nền xanh dương pastel, bốn gam pastel vàng, hồng, xanh dương, xanh lá, chữ nâu đậm dễ đọc. Mọi trang trong Mushmallow English dùng chung các thành phần dưới đây."
+        description="Pastel Vintage: nền kem, các gam pastel vàng, hồng, xanh dương, xanh lá, chữ nâu đậm dễ đọc. Mọi trang trong Mushmallow IELTS dùng chung các thành phần dưới đây."
       />
 
       <Section id="colors" title="Màu sắc">
@@ -198,7 +198,7 @@ export default function DesignPage() {
         </Callout>
         <Card className="gap-6 p-6 sm:p-8">
           <header className="space-y-2">
-            <p className="text-sm font-medium text-muted-foreground">Ngữ pháp · Lớp 6</p>
+            <p className="text-sm font-medium text-muted-foreground">Ngữ pháp · IELTS Beginner</p>
             <h3 className="font-serif text-3xl font-semibold">
               {lesson.titleVi} <span className="font-normal text-muted-foreground">({lesson.titleEn})</span>
             </h3>

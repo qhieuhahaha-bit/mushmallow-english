@@ -9,8 +9,6 @@ export function exerciseHref(slug: string): string | null {
   const { exercises, lessons } = getBundle();
   const e = exercises.find((x) => x.slug === slug);
   if (!e) return null;
-  const grade = /^g(\d+)$/.exec(e.level)?.[1];
-  if (grade) return `/foundation/${grade}/exercises/${slug}`;
   if (e.focus === "reading" || e.focus === "listening") return `/ielts/${e.level}/${e.focus}/${slug}`;
   const lesson = lessons.find((l) => l.slug === e.lessonSlug);
   const skill = lesson && IELTS_SKILL_OF_LESSON_KIND[lesson.lessonKind];

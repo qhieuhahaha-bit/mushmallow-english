@@ -1,60 +1,64 @@
 import Link from "next/link";
-import { ArrowRight, BookOpenText, ClipboardCheck, Gamepad2, GraduationCap, Mic, PenLine } from "lucide-react";
+import { ArrowRight, ChartLine, GraduationCap, Mic, Repeat2, Route, Waypoints } from "lucide-react";
 
 import { Logo } from "@/components/layout/logo";
 import { ThemeToggle } from "@/components/layout/theme-toggle";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { isAuthConfigured } from "@/lib/supabase/config";
 
 const FEATURES = [
   {
-    icon: BookOpenText,
-    title: "English Foundation",
-    text: "Lớp 6 đến lớp 12 theo chương trình GDPT 2018: IPA, ngữ pháp, từ vựng, collocation, phrasal verb, họ từ, trọng âm.",
+    icon: Route,
+    title: "Lộ trình 90 ngày",
+    text: "Mỗi ngày một buổi học theo từng bước: ôn từ, ngữ pháp, từ vựng, bài tập và luyện nói.",
+    tone: "bg-butter-soft text-butter-ink",
+  },
+  {
+    icon: Mic,
+    title: "Speaking Studio",
+    text: "Ghi âm, nghe lại, xem văn bản lời nói và thi thử Part 1, 2, 3 có giờ.",
+    tone: "bg-blush-soft text-blush-ink",
+  },
+  {
+    icon: Waypoints,
+    title: "Thư viện collocation",
+    text: "Cụm từ xếp theo mẫu ghép, có nghĩa, ví dụ song ngữ và nút lưu vào sổ tay.",
+    tone: "bg-lavender-soft text-lavender-ink",
+  },
+  {
+    icon: Repeat2,
+    title: "Trung tâm ôn tập",
+    text: "Từ đã lưu và lỗi hay mắc quay lại đúng ngày cần ôn.",
     tone: "bg-sage-soft text-sage-ink",
   },
   {
     icon: GraduationCap,
     title: "IELTS Academy",
-    text: "4 cấp độ Beginner, Intermediate, Upper-Intermediate, Advanced với đủ Listening, Reading, Writing, Speaking.",
+    text: "Bài học Listening, Reading, Writing, Speaking theo 4 cấp độ và đề mô phỏng.",
     tone: "bg-sky-soft text-sky-ink",
   },
   {
-    icon: ClipboardCheck,
-    title: "Test Center",
-    text: "Đề giữa kì, cuối kì, đề tổng quát và đề IELTS mô phỏng, chấm điểm và giải thích từng câu.",
-    tone: "bg-blush-soft text-blush-ink",
-  },
-  {
-    icon: Gamepad2,
-    title: "Trò chơi ôn tập",
-    text: "Flashcard, ghép từ, điền từ, xếp câu… có điểm thưởng và chuỗi ngày học.",
-    tone: "bg-lavender-soft text-lavender-ink",
-  },
-  {
-    icon: PenLine,
-    title: "AI chữa Writing",
-    text: "Chỉ ra lỗi thật, phân biệt với gợi ý văn phong, đề xuất từ vựng và cấu trúc tốt hơn.",
-    tone: "bg-butter-soft text-butter-ink",
-  },
-  {
-    icon: Mic,
-    title: "Luyện Speaking",
-    text: "Ghi âm, chuyển giọng nói thành văn bản và nhận xét theo tiêu chí IELTS.",
-    tone: "bg-sage-soft text-sage-ink",
+    icon: ChartLine,
+    title: "Theo dõi tiến độ",
+    text: "Biểu đồ thời gian học, tỉ lệ đúng và lịch học, chỉ dùng số liệu thật của bạn.",
+    tone: "bg-peach-soft text-peach-ink",
   },
 ];
 
 export default function HomePage() {
+  const accounts = isAuthConfigured();
   return (
     <div className="min-h-dvh">
       <header className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Logo />
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <Button variant="outline" size="sm" asChild>
-            <Link href="/login">Đăng nhập</Link>
-          </Button>
+          {accounts && (
+            <Button variant="outline" size="sm" asChild>
+              <Link href="/login">Đăng nhập</Link>
+            </Button>
+          )}
         </div>
       </header>
 
@@ -67,19 +71,21 @@ export default function HomePage() {
             >
               Smooth and Sweet
             </p>
-            <h1 className="sr-only">Mushmallow English</h1>
+            <h1 className="sr-only">Mushmallow IELTS</h1>
             <p className="max-w-xl text-lg leading-relaxed text-muted-foreground">
-              Mushmallow English là nền tảng học tiếng Anh phổ thông và luyện thi IELTS với nội dung có hệ thống, ví dụ
-              song ngữ, bài tập có giải thích và lộ trình rõ ràng.
+              Lộ trình 90 ngày cho người đang ở khoảng band 5.0 và hướng tới 7.0+: mỗi ngày biết rõ học gì, nói gì và ôn
+              gì.
             </p>
             <div className="flex flex-wrap gap-3">
-              <Button size="lg" asChild>
-                <Link href="/signup">
-                  Bắt đầu miễn phí <ArrowRight aria-hidden />
-                </Link>
-              </Button>
-              <Button size="lg" variant="outline" asChild>
-                <Link href="/foundation">Học thử không cần tài khoản</Link>
+              {accounts && (
+                <Button size="lg" asChild>
+                  <Link href="/signup">
+                    Bắt đầu miễn phí <ArrowRight aria-hidden />
+                  </Link>
+                </Button>
+              )}
+              <Button size="lg" variant={accounts ? "outline" : "default"} asChild>
+                <Link href="/roadmap">{accounts ? "Học thử không cần tài khoản" : "Xem lộ trình 90 ngày"}</Link>
               </Button>
             </div>
           </div>
@@ -114,7 +120,7 @@ export default function HomePage() {
 
         <section aria-labelledby="features" className="space-y-6">
           <h2 id="features" className="text-2xl font-semibold">
-            Mushmallow English có gì?
+            Mushmallow IELTS có gì?
           </h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map(({ icon: Icon, title, text, tone }) => (
@@ -127,10 +133,6 @@ export default function HomePage() {
               </Card>
             ))}
           </div>
-          <p className="text-sm text-muted-foreground">
-            Phiên bản đang phát triển (Phase 1: giao diện và hệ thống thiết kế). Các tính năng trên sẽ lần lượt được
-            hoàn thiện theo kế hoạch.
-          </p>
         </section>
       </main>
     </div>

@@ -28,7 +28,7 @@ export function AppSidebar() {
       <div className="flex h-16 items-center px-4 sidebar-collapsed:justify-center">
         <Link
           href="/dashboard"
-          aria-label="Mushmallow English, về trang tổng quan"
+          aria-label="Mushmallow IELTS, về trang tổng quan"
           className="rounded-lg outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
         >
           <Logo className="sidebar-collapsed:hidden" />
