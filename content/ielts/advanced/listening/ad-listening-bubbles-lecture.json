@@ -1,0 +1,313 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-finance-a",
+    "titleEn": "Finance and Markets",
+    "titleVi": "Tài chính và thị trường",
+    "position": 18
+  },
+  "slug": "ad-listening-bubbles-lecture",
+  "title": "The Anatomy of a Financial Bubble",
+  "focus": "listening",
+  "position": 12,
+  "instructions": "Section 4: một bài giảng học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về bong bóng tài chính.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "Today we consider why asset prices sometimes detach from anything that could reasonably justify them."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "A bubble usually begins with a genuine innovation, such as a new technology, which gives optimism a plausible foundation."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "As prices rise, early buyers make gains, and their success attracts others who are motivated less by the asset's income than by the prospect of selling it on."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "Credit plays a crucial role. When lenders accept the inflated asset as collateral, borrowing expands, which pushes prices higher still."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "The turning point is often unremarkable. A few large holders sell, or interest rates rise, and confidence begins to erode."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "Falling prices then reduce the value of collateral, forcing borrowers to sell, so the process runs in reverse."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Why don't rational investors prevent this? Partly because betting against a bubble is expensive, and it may keep growing for years."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "Policy makers face a dilemma: intervening early risks harming growth, while waiting risks a deeper collapse."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "detach",
+        "pos": "v",
+        "ipa": "/dɪˈtætʃ/",
+        "meaningVi": "tách rời",
+        "example": {
+          "ref": "s1",
+          "quote": "detach from"
+        }
+      },
+      {
+        "term": "plausible",
+        "pos": "adj",
+        "ipa": "/ˈplɔːzəbl/",
+        "meaningVi": "hợp lý",
+        "example": {
+          "ref": "s2",
+          "quote": "a plausible foundation"
+        }
+      },
+      {
+        "term": "dilemma",
+        "pos": "n",
+        "ipa": "/dɪˈlemə/",
+        "meaningVi": "thế tiến thoái lưỡng nan",
+        "example": {
+          "ref": "s8",
+          "quote": "face a dilemma"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lbubbles-lecture-01",
+      "type": "sentence_completion",
+      "prompt": "A bubble usually starts with a genuine ___.",
+      "answer": [
+        "innovation"
+      ],
+      "explanationVi": "Đổi mới thật.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a genuine innovation"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ad-lbubbles-lecture-02",
+      "type": "sentence_completion",
+      "prompt": "Lenders accept the asset as ___.",
+      "answer": [
+        "collateral"
+      ],
+      "explanationVi": "Tài sản thế chấp.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "as collateral"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lbubbles-lecture-03",
+      "type": "sentence_completion",
+      "prompt": "Confidence begins to ___.",
+      "answer": [
+        "erode"
+      ],
+      "explanationVi": "Xói mòn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "begins to erode"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lbubbles-lecture-04",
+      "type": "sentence_completion",
+      "prompt": "Falling prices force borrowers to ___.",
+      "answer": [
+        "sell"
+      ],
+      "explanationVi": "Bán.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "forcing borrowers to sell"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lbubbles-lecture-05",
+      "type": "sentence_completion",
+      "prompt": "Betting against a bubble is ___.",
+      "answer": [
+        "expensive"
+      ],
+      "explanationVi": "Tốn kém.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "is expensive"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lbubbles-lecture-06",
+      "type": "mcq",
+      "prompt": "What motivates later buyers?",
+      "answer": "the chance to sell at a higher price",
+      "explanationVi": "Bán lại.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "the prospect of selling it on"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "the chance to sell at a higher price",
+        "the asset's income",
+        "government advice"
+      ]
+    },
+    {
+      "key": "ad-lbubbles-lecture-07",
+      "type": "mcq",
+      "prompt": "What does credit do in a bubble?",
+      "answer": "It pushes prices higher.",
+      "explanationVi": "Đẩy giá.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "pushes prices higher still"
+      },
+      "options": [
+        "It pushes prices higher.",
+        "It stabilises prices.",
+        "It has no effect."
+      ]
+    },
+    {
+      "key": "ad-lbubbles-lecture-08",
+      "type": "mcq",
+      "prompt": "How is the turning point often described?",
+      "answer": "unremarkable",
+      "explanationVi": "Không có gì đặc biệt.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "often unremarkable"
+      },
+      "options": [
+        "unremarkable",
+        "dramatic",
+        "predictable"
+      ]
+    },
+    {
+      "key": "ad-lbubbles-lecture-09",
+      "type": "mcq",
+      "prompt": "Why don't rational investors stop bubbles?",
+      "answer": "Opposing them can be costly.",
+      "explanationVi": "Tốn kém.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "betting against a bubble is expensive"
+      },
+      "options": [
+        "Opposing them can be costly.",
+        "They do not exist.",
+        "It is illegal."
+      ]
+    },
+    {
+      "key": "ad-lbubbles-lecture-10",
+      "type": "mcq",
+      "prompt": "What risk comes from intervening early?",
+      "answer": "harming growth",
+      "explanationVi": "Hại tăng trưởng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "intervening early risks harming growth"
+      },
+      "options": [
+        "harming growth",
+        "a deeper collapse",
+        "higher collateral"
+      ]
+    }
+  ]
+}
