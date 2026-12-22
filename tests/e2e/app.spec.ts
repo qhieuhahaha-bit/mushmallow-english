@@ -78,7 +78,7 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
     "/ielts/beginner/reading/nope",
     // a listening set under the reading section
     "/ielts/beginner/reading/ib-listening-sports-centre",
-    "/ielts/advanced/ipa",
+    "/ielts/upper-intermediate/ipa",
   ]) {
     await page.goto(path);
     await expect(page.getByText("Không tìm thấy trang")).toBeVisible();
@@ -149,12 +149,15 @@ test("landing page shows the slogan and leads into the app", async ({ page }) =>
   await expect(page).toHaveURL(/\/signup$/);
 });
 
-test("IPA appears only for levels below band 6.0", async ({ page }) => {
+test("IPA appears for every level except Upper-Intermediate", async ({ page }) => {
   await page.goto("/ielts/beginner");
   await expect(page.getByText("Phát âm IPA", { exact: true })).toBeVisible();
   await page.goto("/ielts/upper-intermediate");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("IELTS Upper-Intermediate");
   await expect(page.getByText("Phát âm IPA", { exact: true })).toHaveCount(0);
+  await page.goto("/ielts/advanced/ipa");
+  await page.getByRole("link", { name: /Stress/ }).first().click();
+  await expect(page).toHaveURL(/\/ielts\/advanced\/ipa\/ad-ipa-word-stress-suffixes$/);
 });
 
 test("search finds pages typed without Vietnamese accents", async ({ page }) => {

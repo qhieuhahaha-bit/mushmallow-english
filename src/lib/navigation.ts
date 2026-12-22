@@ -298,7 +298,7 @@ export const IELTS_LEVELS: IeltsLevel[] = [
     bandRange: "7.5 – 8.5+",
     goal: "Độ chính xác cao, từ vựng ít gặp dùng tự nhiên, phân tích tinh tế",
     tone: "blush",
-    hasIpa: false,
+    hasIpa: true,
   },
 ];
 
