@@ -2,14 +2,14 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { BookOpenText, GraduationCap, Library, Loader2, Palette, Search, Shapes, Tag } from "lucide-react";
+import { BookOpenText, GraduationCap, Library, Loader2, Palette, PenLine, Search, Shapes, Tag } from "lucide-react";
 
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { Kbd } from "@/components/ui/kbd";
 import { ALL_NAV_ITEMS, GRADES, IELTS_LEVELS } from "@/lib/navigation";
 import { matchesSearch } from "@/lib/search";
-import type { SearchHit } from "@/lib/search-results";
+import type { SearchHit } from "@/lib/search-engine";
 import { cn } from "@/lib/utils";
 
 interface Entry {
@@ -25,8 +25,17 @@ const HIT_ICON: Record<SearchHit["kind"], typeof Search> = {
   word: Library,
   lesson: Shapes,
   topic: Tag,
-  prompt: GraduationCap,
+  practice: BookOpenText,
+  prompt: PenLine,
 };
+
+const HIT_GROUPS: { kind: SearchHit["kind"]; heading: string }[] = [
+  { kind: "word", heading: "Từ vựng" },
+  { kind: "topic", heading: "Chủ đề" },
+  { kind: "lesson", heading: "Bài học" },
+  { kind: "practice", heading: "Bài đọc, bài nghe, bài tập" },
+  { kind: "prompt", heading: "Đề Writing và Speaking" },
+];
 
 /** Lessons and words from the database, fetched while the learner types. */
 function useContentSearch(query: string) {
@@ -161,31 +170,40 @@ export function CommandSearch() {
             />
             <CommandList>
               <CommandEmpty>{content.loading ? "Đang tìm…" : "Không tìm thấy kết quả phù hợp."}</CommandEmpty>
-              {content.hits.length > 0 && (
-                <CommandGroup heading="Bài học và từ vựng">
-                  {content.hits.map((hit) => {
-                    const Icon = HIT_ICON[hit.kind];
-                    return (
-                      <CommandItem
-                        key={hit.id}
-                        value={`${hit.id} ${hit.title}`}
-                        // Matched by the database (meaning, accents, word forms), so always keep it.
-                        keywords={[query]}
-                        onSelect={() => go(hit.href)}
-                      >
-                        <Icon aria-hidden />
-                        <span className="min-w-0 truncate">
-                          <span lang="en" className="font-medium">
-                            {hit.title}
+              {HIT_GROUPS.map((group) => {
+                const hits = content.hits.filter((h) => h.kind === group.kind);
+                if (!hits.length) return null;
+                return (
+                  <CommandGroup key={group.kind} heading={group.heading}>
+                    {hits.map((hit) => {
+                      const Icon = HIT_ICON[hit.kind];
+                      return (
+                        <CommandItem
+                          key={hit.id}
+                          value={hit.id}
+                          // Already matched on the server (meaning, content, related words), so always keep it.
+                          keywords={[query]}
+                          onSelect={() => go(hit.href)}
+                        >
+                          <Icon aria-hidden />
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate">
+                              <span lang="en" className="font-medium">
+                                {hit.title}
+                              </span>
+                              {hit.subtitle && <span className="text-muted-foreground"> · {hit.subtitle}</span>}
+                            </span>
+                            {hit.note && <span className="block truncate text-xs text-muted-foreground">{hit.note}</span>}
                           </span>
-                          {hit.subtitle && <span className="text-muted-foreground"> · {hit.subtitle}</span>}
-                        </span>
-                        <span className="ml-auto shrink-0 text-xs text-muted-foreground">{hit.hint}</span>
-                      </CommandItem>
-                    );
-                  })}
-                </CommandGroup>
-              )}
+                          <span className="ml-auto hidden shrink-0 text-xs text-muted-foreground sm:inline">
+                            {hit.hint}
+                          </span>
+                        </CommandItem>
+                      );
+                    })}
+                  </CommandGroup>
+                );
+              })}
               {ENTRIES.map((group) => (
                 <CommandGroup key={group.heading} heading={group.heading}>
                   {group.items.map((item) => {
@@ -210,7 +228,7 @@ export function CommandSearch() {
               {content.loading && <Loader2 className="size-3.5 animate-spin" aria-hidden />}
               {content.failed
                 ? "Không kết nối được máy chủ tìm kiếm; đang chỉ tìm theo tên trang."
-                : "Tìm trang, bài học và từ vựng (tiếng Anh hoặc nghĩa tiếng Việt)."}
+                : "Tìm từ vựng, nội dung bài học, bài đọc và đề bài (tiếng Anh hoặc tiếng Việt)."}
             </p>
           </Command>
         </DialogContent>
