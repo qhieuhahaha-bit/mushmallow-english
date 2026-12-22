@@ -122,248 +122,298 @@
   },
   "questions": [
     {
-      "key": "ad-r03-01",
+      "key": "ad-r03h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "The changing pattern of income",
-      "explanationVi": "Đoạn A: mô tả sự thay đổi phân phối thu nhập.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A trend that depends on how it is measured",
       "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "group": "Questions 1–6: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r03-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Changes in the labour market linked to technology",
-      "explanationVi": "Đoạn B: công nghệ và thị trường lao động.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Why technology cannot be the whole story",
-      "explanationVi": "Đoạn C: giải thích bằng thể chế.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Disagreement over whether inequality matters",
-      "explanationVi": "Đoạn D: tranh luận về tác hại.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Arguments about whether the data can be trusted",
-      "explanationVi": "Đoạn E: bằng chứng gây tranh cãi.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-06",
-      "type": "matching_headings",
-      "prompt": "Paragraph F",
-      "answer": "Mixed policy approaches",
-      "explanationVi": "Đoạn F: các hướng chính sách.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-07",
-      "type": "tfng",
-      "prompt": "The top one per cent's share of income rose in many wealthy countries.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "the share of national income going to the top one per cent rose markedly"
-      },
-      "group": "Questions 7–10: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-r03-08",
-      "type": "tfng",
-      "prompt": "All economists agree that technology is the sole cause of inequality.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: có cách giải thích khác.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "technology alone cannot be the whole story"
+        "quote": "depend heavily on what is counted"
       }
     },
     {
-      "key": "ad-r03-09",
-      "type": "tfng",
-      "prompt": "Defenders of inequality say opportunity matters more than outcome.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn D.",
+      "key": "ad-r03h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Machines and the hollowing of the middle",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
+      ],
+      "explanationVi": "Ý chính đoạn B.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "what matters is opportunity rather than outcome"
-      }
-    },
-    {
-      "key": "ad-r03-10",
-      "type": "tfng",
-      "prompt": "Inequality has risen faster in Europe than in North America.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh các khu vực.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r03-11",
-      "type": "sentence_completion",
-      "prompt": "Computers took over ___ tasks, reducing demand for mid-level jobs.",
-      "answer": [
-        "routine"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "took over routine tasks"
-      },
-      "group": "Questions 11–14: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "emphasises technology"
+      }
     },
     {
-      "key": "ad-r03-12",
-      "type": "sentence_completion",
-      "prompt": "Governments weakened trade ___ during the period.",
-      "answer": [
-        "unions"
+      "key": "ad-r03h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "The role of rules and bargaining power",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "explanationVi": "Đoạn C.",
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "weakened trade unions"
+        "quote": "points to institutions and policy"
       }
     },
     {
-      "key": "ad-r03-13",
-      "type": "sentence_completion",
-      "prompt": "Advantage may be passed from one ___ to the next.",
-      "answer": [
-        "generation"
+      "key": "ad-r03h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Fair and unfair sources of reward",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "from one generation to the next"
+        "quote": "Whether inequality is harmful in itself is disputed."
       }
     },
     {
-      "key": "ad-r03-14",
-      "type": "sentence_completion",
-      "prompt": "International comparisons are notoriously ___ to interpret.",
-      "answer": [
-        "difficult"
+      "key": "ad-r03h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Correlations that are hard to read",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "notoriously difficult to interpret"
+        "quote": "more prone to social problems"
+      }
+    },
+    {
+      "key": "ad-r03h-06",
+      "prompt": "Paragraph F",
+      "type": "matching_headings",
+      "answer": "Choices that depend on values",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
+      ],
+      "explanationVi": "Ý chính đoạn F.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "F",
+        "quote": "Policy proposals reflect these disagreements."
+      }
+    },
+    {
+      "key": "ad-r03h-07",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Inequality between poor and rich countries has grown in recent decades.",
+      "answer": "FALSE",
+      "explanationVi": "Đã thu hẹp.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "has narrowed in recent decades"
+      }
+    },
+    {
+      "key": "ad-r03h-08",
+      "prompt": "Care work has proved hard to automate.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "remain difficult to automate"
+      }
+    },
+    {
+      "key": "ad-r03h-09",
+      "prompt": "Executives' pay always reflects their results.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Không luôn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "without any corresponding change in performance"
+      }
+    },
+    {
+      "key": "ad-r03h-10",
+      "prompt": "Most voters favour a wealth tax.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không đề cập.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "F",
+        "quote": "Public support depends"
+      }
+    },
+    {
+      "key": "ad-r03h-11",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Wealth is usually shared much more ___ than earnings.",
+      "answer": [
+        "unequally"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bất bình đẳng hơn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "distributed far more unequally"
+      }
+    },
+    {
+      "key": "ad-r03h-12",
+      "prompt": "Jobs grew at the top and bottom while the middle was ___ out.",
+      "type": "summary_completion",
+      "answer": [
+        "hollowed"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Rỗng.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "with the middle hollowed out"
+      }
+    },
+    {
+      "key": "ad-r03h-13",
+      "prompt": "Unequal societies may show lower levels of ___.",
+      "type": "summary_completion",
+      "answer": [
+        "trust"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Niềm tin.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "lower trust"
+      }
+    },
+    {
+      "key": "ad-r03h-14",
+      "prompt": "A wealth tax raises little if assets are ___.",
+      "type": "summary_completion",
+      "answer": [
+        "concealed"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bị giấu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "F",
+        "quote": "if assets can be concealed"
       }
     }
   ]

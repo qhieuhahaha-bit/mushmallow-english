@@ -269,202 +269,215 @@
   },
   "questions": [
     {
-      "key": "ad-lconference-enquiry-01",
-      "type": "sentence_completion",
-      "prompt": "Surname: ___",
+      "key": "ad-lconference-enquiryh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Caller's surname: ___",
       "answer": [
         "Almeida"
       ],
-      "explanationVi": "A-L-M-E-I-D-A.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "That's A-L-M-E-I-D-A"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "A-L-M-E-I-D-A."
+      }
     },
     {
-      "key": "ad-lconference-enquiry-02",
-      "type": "sentence_completion",
-      "prompt": "Event: two-day conference in ___",
-      "answer": [
-        "September"
-      ],
-      "explanationVi": "Tháng Chín.",
-      "skillTags": [
-        "listening.form"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "in September"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lconference-enquiry-03",
-      "type": "sentence_completion",
+      "key": "ad-lconference-enquiryh-02",
       "prompt": "Expected delegates: about ___",
+      "type": "form_completion",
       "answer": [
-        "180",
-        "one hundred and eighty"
+        "180"
       ],
-      "explanationVi": "khoảng 180.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "180, không phải 150 năm trước.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
         "quote": "About one hundred and eighty"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lconference-enquiry-04",
-      "type": "sentence_completion",
-      "prompt": "Room: the ___ Suite",
-      "answer": [
-        "Atlantic"
+      "key": "ad-lconference-enquiryh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is true of the breakout rooms?",
+      "answer": "Only one of the three costs extra.",
+      "options": [
+        "Only one of the three costs extra.",
+        "Each holds two hundred.",
+        "All three are free."
       ],
-      "explanationVi": "Atlantic Suite.",
+      "explanationVi": "Hai phòng miễn phí.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s12",
-        "quote": "our Atlantic Suite"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s15",
+        "quote": "The third is charged by the half day"
+      }
     },
     {
-      "key": "ad-lconference-enquiry-05",
-      "type": "sentence_completion",
-      "prompt": "Hire charge: £___",
+      "key": "ad-lconference-enquiryh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Hire charge for two days: £___",
       "answer": [
         "4200",
-        "4,200",
-        "four thousand two hundred"
+        "4,200"
       ],
-      "explanationVi": "4.200 bảng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chưa gồm ăn uống.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s17",
         "quote": "four thousand two hundred pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lconference-enquiry-06",
+      "key": "ad-lconference-enquiryh-05",
       "type": "mcq",
-      "prompt": "What does the hire charge include?",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is included in the hire charge?",
       "answer": "technical support",
-      "explanationVi": "Gồm hỗ trợ kỹ thuật, không gồm ăn uống.",
-      "skillTags": [
-        "listening.mcq"
+      "options": [
+        "parking",
+        "technical support",
+        "catering"
       ],
-      "difficulty": 2,
+      "explanationVi": "Không gồm ăn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s17",
         "quote": "includes technical support but not catering"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "catering",
-        "technical support",
-        "parking"
-      ]
+      }
     },
     {
-      "key": "ad-lconference-enquiry-07",
+      "key": "ad-lconference-enquiryh-06",
+      "prompt": "What is lost if the booking is cancelled three months ahead?",
       "type": "mcq",
-      "prompt": "How much is parking per day?",
-      "answer": "£6",
+      "answer": "the deposit only",
+      "options": [
+        "the full fee",
+        "nothing",
+        "the deposit only"
+      ],
+      "explanationVi": "Trước hơn 2 tháng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s18",
+        "quote": "costs you only the deposit"
+      }
+    },
+    {
+      "key": "ad-lconference-enquiryh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The car park costs £___ a day.",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Sáu bảng.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s20",
-        "quote": "six pounds a day"
-      },
-      "options": [
-        "£3",
-        "£6",
-        "£10"
-      ]
+        "quote": "at six pounds a day"
+      }
     },
     {
-      "key": "ad-lconference-enquiry-08",
+      "key": "ad-lconference-enquiryh-08",
       "type": "mcq",
-      "prompt": "How far is the station?",
-      "answer": "a ten-minute walk",
-      "explanationVi": "Mười phút đi bộ.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What can be left overnight in the Cedar Room?",
+      "answer": "materials in a locked cupboard",
+      "options": [
+        "catering equipment",
+        "cars",
+        "materials in a locked cupboard"
+      ],
+      "explanationVi": "Tủ khoá.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s24",
+        "quote": "It has a lockable cupboard"
+      }
+    },
+    {
+      "key": "ad-lconference-enquiryh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The date will be held for ___ days without commitment.",
+      "answer": [
+        "10",
+        "ten"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mười ngày.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s20",
-        "quote": "a ten-minute walk"
-      },
-      "options": [
-        "a five-minute walk",
-        "a ten-minute walk",
-        "a bus ride"
-      ]
+        "ref": "s29",
+        "quote": "for ten days without any commitment"
+      }
     },
     {
-      "key": "ad-lconference-enquiry-09",
+      "key": "ad-lconference-enquiryh-10",
       "type": "mcq",
-      "prompt": "Which room can be used for registration?",
-      "answer": "the Cedar Room",
-      "explanationVi": "Phòng Cedar.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s23",
-        "quote": "The Cedar Room next to the entrance"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the venue say about outside caterers?",
+      "answer": "They are not permitted.",
       "options": [
-        "the Cedar Room",
-        "the Atlantic Suite",
-        "the car park"
-      ]
-    },
-    {
-      "key": "ad-lconference-enquiry-10",
-      "type": "mcq",
-      "prompt": "How will the details be sent?",
-      "answer": "by email",
-      "explanationVi": "Qua email.",
-      "skillTags": [
-        "listening.mcq"
+        "They need a deposit.",
+        "They may use the kitchen.",
+        "They are not permitted."
       ],
-      "difficulty": 2,
+      "explanationVi": "Bếp riêng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s25",
-        "quote": "send the details to me by email"
-      },
-      "options": [
-        "by post",
-        "by email",
-        "by phone"
-      ]
+        "ref": "s33",
+        "quote": "I'm afraid not."
+      }
     }
   ]
 }

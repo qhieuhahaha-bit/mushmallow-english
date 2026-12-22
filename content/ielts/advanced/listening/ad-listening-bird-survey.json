@@ -205,200 +205,214 @@
   },
   "questions": [
     {
-      "key": "ad-lbird-survey-01",
-      "type": "sentence_completion",
-      "prompt": "The study compares two parks and a ___.",
+      "key": "ad-lbird-surveyh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Hannah suspects park size matters less than the amount of tree ___.",
       "answer": [
-        "cemetery"
+        "cover"
       ],
-      "explanationVi": "large park, small park and cemetery.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Độ che phủ.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "a small park and a cemetery"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "the amount of tree cover"
+      }
     },
     {
-      "key": "ad-lbird-survey-02",
-      "type": "sentence_completion",
+      "key": "ad-lbird-surveyh-02",
       "prompt": "Birds are recorded within ___ metres of the route.",
+      "type": "form_completion",
       "answer": [
         "20",
         "twenty"
       ],
-      "explanationVi": "within twenty metres.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hai mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "within twenty metres"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lbird-survey-03",
-      "type": "sentence_completion",
-      "prompt": "There should be ___ visits at each site.",
+      "key": "ad-lbird-surveyh-03",
+      "prompt": "Number of visits to each site: ___",
+      "type": "form_completion",
       "answer": [
         "6",
         "six"
       ],
-      "explanationVi": "six visits at each site.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu lần.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
         "quote": "six visits at each site"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lbird-survey-04",
-      "type": "sentence_completion",
-      "prompt": "Observations should be made early in the ___.",
-      "answer": [
-        "morning"
+      "key": "ad-lbird-surveyh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is the advantage of repeating the visits?",
+      "answer": "An untypical morning can be spotted.",
+      "options": [
+        "An untypical morning can be spotted.",
+        "Fewer species need listing.",
+        "The council requires it."
       ],
-      "explanationVi": "early in the morning.",
+      "explanationVi": "Phát hiện bất thường.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s5",
-        "quote": "early in the morning"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "whether one unusual morning has distorted the picture"
+      }
     },
     {
-      "key": "ad-lbird-survey-05",
-      "type": "sentence_completion",
-      "prompt": "Permission is needed for the ___ only.",
-      "answer": [
-        "cemetery"
-      ],
-      "explanationVi": "For the cemetery, yes.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s10",
-        "quote": "For the cemetery, yes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lbird-survey-06",
+      "key": "ad-lbird-surveyh-05",
+      "prompt": "What should be done with a bird that cannot be identified?",
       "type": "mcq",
-      "prompt": "Why should the students avoid strong wind?",
-      "answer": "It makes birds harder to hear.",
-      "explanationVi": "Gió làm khó nghe tiếng chim.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "list it as unknown",
+      "options": [
+        "make a best guess",
+        "leave it out entirely",
+        "list it as unknown"
       ],
-      "difficulty": 2,
+      "explanationVi": "Không đoán.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "it makes birds harder to hear"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "It frightens the birds.",
-        "It makes birds harder to hear.",
-        "It damages equipment."
-      ]
+        "quote": "Put anything else down as unknown"
+      }
     },
     {
-      "key": "ad-lbird-survey-07",
+      "key": "ad-lbird-surveyh-06",
+      "prompt": "Where is permission needed?",
       "type": "mcq",
-      "prompt": "Who will lend the recording devices?",
-      "answer": "the department",
-      "explanationVi": "Khoa cho mượn.",
+      "answer": "the cemetery only",
+      "options": [
+        "the cemetery only",
+        "the two parks only",
+        "all three sites"
+      ],
+      "explanationVi": "Email trước hai tuần.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "For the cemetery, yes."
+      }
+    },
+    {
+      "key": "ad-lbird-surveyh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Equipment is collected from the technician, Mr ___.",
+      "answer": [
+        "Patel"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ông Patel.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s12",
-        "quote": "The department can lend you two"
-      },
-      "options": [
-        "the council",
-        "the department",
-        "Mr Patel's family"
-      ]
+        "quote": "Mr Patel"
+      }
     },
     {
-      "key": "ad-lbird-survey-08",
+      "key": "ad-lbird-surveyh-08",
       "type": "mcq",
-      "prompt": "How should the results be presented?",
-      "answer": "as a table followed by a bar chart",
-      "explanationVi": "Bảng rồi biểu đồ cột.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s14",
-        "quote": "A table of species counts for each site, followed by a bar chart"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "How should the results be described?",
+      "answer": "as suggestive only",
       "options": [
-        "as a map",
-        "as a table followed by a bar chart",
-        "as a written story only"
-      ]
-    },
-    {
-      "key": "ad-lbird-survey-09",
-      "type": "mcq",
-      "prompt": "How should the findings be described?",
-      "answer": "as suggestive",
-      "explanationVi": "Mẫu nhỏ nên nói là gợi ý.",
-      "skillTags": [
-        "listening.mcq"
+        "as statistically certain",
+        "as firm proof",
+        "as suggestive only"
       ],
-      "difficulty": 2,
+      "explanationVi": "Mẫu nhỏ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s14",
         "quote": "describe your findings as suggestive"
-      },
-      "options": [
-        "as conclusive",
-        "as suggestive",
-        "as unreliable"
-      ]
+      }
     },
     {
-      "key": "ad-lbird-survey-10",
-      "type": "mcq",
-      "prompt": "What should the students send first?",
-      "answer": "a draft of the methods section",
-      "explanationVi": "Gửi phần phương pháp trước.",
+      "key": "ad-lbird-surveyh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The first draft is due on the ___ of December.",
+      "answer": [
+        "4th",
+        "4",
+        "fourth"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày 4.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s17",
-        "quote": "a draft of the methods section first"
-      },
+        "quote": "The fourth of December."
+      }
+    },
+    {
+      "key": "ad-lbird-surveyh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why should students not cover one site each?",
+      "answer": "Observer and site effects would be mixed up.",
       "options": [
-        "a draft of the methods section",
-        "the full report",
-        "a list of equipment"
-      ]
+        "It would take longer.",
+        "The equipment cannot be shared.",
+        "Observer and site effects would be mixed up."
+      ],
+      "explanationVi": "Biến nhiễu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s19",
+        "quote": "you can't tell whether a difference is due to the park or to the observer"
+      }
     }
   ]
 }

@@ -118,234 +118,267 @@
   },
   "questions": [
     {
-      "key": "ad-r07-01",
+      "key": "ad-r07h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "An experiment that produces conflicting reactions",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A simple puzzle with endless versions",
       "options": [
-        "An experiment that produces conflicting reactions",
-        "Competing views on emotion and reason",
-        "The relevance of intention",
-        "Doubts about artificial scenarios",
-        "The value of simplification",
-        "Why philosophers avoid law",
-        "A solution that all accept"
+        "A simple puzzle with endless versions",
+        "Disagreement over gut feelings",
+        "Doubts about relevance to real conduct",
+        "Harm that is intended or merely foreseen",
+        "Laws on public transport",
+        "The design of railway signals",
+        "The value of stripping away detail",
+        "Why utilitarians are always right"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r07-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Competing views on emotion and reason",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "An experiment that produces conflicting reactions",
-        "Competing views on emotion and reason",
-        "The relevance of intention",
-        "Doubts about artificial scenarios",
-        "The value of simplification",
-        "Why philosophers avoid law",
-        "A solution that all accept"
-      ]
-    },
-    {
-      "key": "ad-r07-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "The relevance of intention",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "An experiment that produces conflicting reactions",
-        "Competing views on emotion and reason",
-        "The relevance of intention",
-        "Doubts about artificial scenarios",
-        "The value of simplification",
-        "Why philosophers avoid law",
-        "A solution that all accept"
-      ]
-    },
-    {
-      "key": "ad-r07-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Doubts about artificial scenarios",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "An experiment that produces conflicting reactions",
-        "Competing views on emotion and reason",
-        "The relevance of intention",
-        "Doubts about artificial scenarios",
-        "The value of simplification",
-        "Why philosophers avoid law",
-        "A solution that all accept"
-      ]
-    },
-    {
-      "key": "ad-r07-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "The value of simplification",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "An experiment that produces conflicting reactions",
-        "Competing views on emotion and reason",
-        "The relevance of intention",
-        "Doubts about artificial scenarios",
-        "The value of simplification",
-        "Why philosophers avoid law",
-        "A solution that all accept"
-      ]
-    },
-    {
-      "key": "ad-r07-06",
-      "type": "tfng",
-      "prompt": "Most respondents refuse to push a stranger off the bridge.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "most refuse"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "Few thought experiments have been discussed"
+      }
     },
     {
-      "key": "ad-r07-07",
-      "type": "tfng",
-      "prompt": "Utilitarians judge actions by their motives alone.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: họ xét hậu quả.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-r07h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Disagreement over gut feelings",
+      "options": [
+        "A simple puzzle with endless versions",
+        "Disagreement over gut feelings",
+        "Doubts about relevance to real conduct",
+        "Harm that is intended or merely foreseen",
+        "Laws on public transport",
+        "The design of railway signals",
+        "The value of stripping away detail",
+        "Why utilitarians are always right"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "judge actions by their consequences"
+        "quote": "competing explanations"
       }
     },
     {
-      "key": "ad-r07-08",
-      "type": "tfng",
-      "prompt": "Responses to such puzzles are identical in all cultures.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: khác nhau giữa các nền văn hoá.",
+      "key": "ad-r07h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Harm that is intended or merely foreseen",
+      "options": [
+        "A simple puzzle with endless versions",
+        "Disagreement over gut feelings",
+        "Doubts about relevance to real conduct",
+        "Harm that is intended or merely foreseen",
+        "Laws on public transport",
+        "The design of railway signals",
+        "The value of stripping away detail",
+        "Why utilitarians are always right"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "responses differ between cultures"
-      }
-    },
-    {
-      "key": "ad-r07-09",
-      "type": "tfng",
-      "prompt": "The doctrine of double effect was first proposed in the twentieth century.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Không có thông tin về thời điểm.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r07-10",
-      "type": "sentence_completion",
-      "prompt": "Diverting the vehicle harms the one person ___.",
-      "answer": [
-        "incidentally"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "harms the one person incidentally"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "concerns intention"
+      }
     },
     {
-      "key": "ad-r07-11",
-      "type": "sentence_completion",
-      "prompt": "Critics say real decisions involve uncertainty and ___.",
-      "answer": [
-        "context"
+      "key": "ad-r07h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Doubts about relevance to real conduct",
+      "options": [
+        "A simple puzzle with endless versions",
+        "Disagreement over gut feelings",
+        "Doubts about relevance to real conduct",
+        "Harm that is intended or merely foreseen",
+        "Laws on public transport",
+        "The design of railway signals",
+        "The value of stripping away detail",
+        "Why utilitarians are always right"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "uncertainty and context"
+        "quote": "Critics doubt that such puzzles reveal anything useful."
       }
     },
     {
-      "key": "ad-r07-12",
-      "type": "sentence_completion",
-      "prompt": "Thought experiments force us to make our assumptions ___.",
-      "answer": [
-        "explicit"
+      "key": "ad-r07h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "The value of stripping away detail",
+      "options": [
+        "A simple puzzle with endless versions",
+        "Disagreement over gut feelings",
+        "Doubts about relevance to real conduct",
+        "Harm that is intended or merely foreseen",
+        "Laws on public transport",
+        "The design of railway signals",
+        "The value of stripping away detail",
+        "Why utilitarians are always right"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "make our assumptions explicit"
+        "quote": "simplification is precisely the point"
       }
     },
     {
-      "key": "ad-r07-13",
-      "type": "sentence_completion",
-      "prompt": "Such choices are no longer ___ in medical triage.",
-      "answer": [
-        "hypothetical"
-      ],
-      "explanationVi": "Đoạn E.",
+      "key": "ad-r07h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Some versions of the puzzle involve a family member.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "a relative"
+      }
+    },
+    {
+      "key": "ad-r07h-07",
+      "prompt": "Utilitarians accept the reluctance to push as correct.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Cho là thiên kiến.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "an emotional bias which ought to be overcome"
+      }
+    },
+    {
+      "key": "ad-r07h-08",
+      "prompt": "Simulations have sometimes produced answers unlike written ones.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "found differences from the answers given to written questions"
+      }
+    },
+    {
+      "key": "ad-r07h-09",
+      "prompt": "Most participants have been philosophy lecturers.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Sinh viên, không nói giảng viên.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "who have often been university students"
+      }
+    },
+    {
+      "key": "ad-r07h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "A rapid reaction may summarise long ___ of risky actions.",
+      "answer": [
+        "experience"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kinh nghiệm.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "long experience"
+      }
+    },
+    {
+      "key": "ad-r07h-11",
+      "prompt": "The doctrine of double effect has influenced medicine and the law of ___.",
+      "type": "summary_completion",
+      "answer": [
+        "war"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chiến tranh.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the law of war"
+      }
+    },
+    {
+      "key": "ad-r07h-12",
+      "prompt": "Self-driving instructions must be written in ___.",
+      "type": "summary_completion",
+      "answer": [
+        "advance"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trước.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "no longer hypothetical"
+        "quote": "written in advance"
+      }
+    },
+    {
+      "key": "ad-r07h-13",
+      "prompt": "The exercise imposes a ___ on those who argue.",
+      "type": "summary_completion",
+      "answer": [
+        "discipline"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kỷ luật.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "the discipline it imposes"
       }
     }
   ]

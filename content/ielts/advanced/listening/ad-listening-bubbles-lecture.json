@@ -128,196 +128,210 @@
   },
   "questions": [
     {
-      "key": "ad-lbubbles-lecture-01",
-      "type": "sentence_completion",
+      "key": "ad-lbubbles-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "A bubble usually starts with a genuine ___.",
       "answer": [
         "innovation"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Đổi mới thật.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "a genuine innovation"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "begins with a genuine innovation"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "Lenders accept the asset as ___.",
+      "key": "ad-lbubbles-lectureh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What mainly motivates the people drawn in by others' gains?",
+      "answer": "the chance of reselling at a profit",
+      "options": [
+        "the chance of reselling at a profit",
+        "the income the asset produces",
+        "an interest in the technology"
+      ],
+      "explanationVi": "Bán lại.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "by the prospect of selling it on"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-03",
+      "prompt": "What is said about news coverage?",
+      "type": "mcq",
+      "answer": "Success stories attract more attention than caution.",
+      "options": [
+        "It ignores markets.",
+        "It usually warns early.",
+        "Success stories attract more attention than caution."
+      ],
+      "explanationVi": "Tin làm giàu hấp dẫn hơn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "stories of sudden fortunes are far more interesting than warnings"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Borrowing grows when lenders accept the asset as ___.",
       "answer": [
         "collateral"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Tài sản thế chấp.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "as collateral"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "Confidence begins to ___.",
+      "key": "ad-lbubbles-lectureh-05",
+      "prompt": "Sometimes there is no identifiable ___ for the turn.",
+      "type": "form_completion",
       "answer": [
-        "erode"
+        "trigger"
       ],
-      "explanationVi": "Xói mòn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngòi nổ.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "begins to erode"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "no identifiable trigger"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Falling prices force borrowers to ___.",
-      "answer": [
-        "sell"
+      "key": "ad-lbubbles-lectureh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why may betting against a bubble fail?",
+      "answer": "One can be right but too early.",
+      "options": [
+        "One can be right but too early.",
+        "It is illegal.",
+        "Bubbles end within weeks."
       ],
-      "explanationVi": "Bán.",
+      "explanationVi": "Đúng quá sớm.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "forcing borrowers to sell"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lbubbles-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "Betting against a bubble is ___.",
-      "answer": [
-        "expensive"
-      ],
-      "explanationVi": "Tốn kém.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "is expensive"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "An investor who is right too early can lose everything"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-06",
+      "key": "ad-lbubbles-lectureh-07",
+      "prompt": "What problem do policy makers have at the time?",
       "type": "mcq",
-      "prompt": "What motivates later buyers?",
-      "answer": "the chance to sell at a higher price",
-      "explanationVi": "Bán lại.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "the prospect of selling it on"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "answer": "It is hard to tell whether it is a bubble.",
       "options": [
-        "the chance to sell at a higher price",
-        "the asset's income",
-        "government advice"
-      ]
-    },
-    {
-      "key": "ad-lbubbles-lecture-07",
-      "type": "mcq",
-      "prompt": "What does credit do in a bubble?",
-      "answer": "It pushes prices higher.",
-      "explanationVi": "Đẩy giá.",
-      "skillTags": [
-        "listening.mcq"
+        "It is hard to tell whether it is a bubble.",
+        "Data arrive instantly.",
+        "They have no tools."
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "pushes prices higher still"
-      },
-      "options": [
-        "It pushes prices higher.",
-        "It stabilises prices.",
-        "It has no effect."
-      ]
-    },
-    {
-      "key": "ad-lbubbles-lecture-08",
-      "type": "mcq",
-      "prompt": "How is the turning point often described?",
-      "answer": "unremarkable",
-      "explanationVi": "Không có gì đặc biệt.",
+      "explanationVi": "Khó nhận ra.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s5",
-        "quote": "often unremarkable"
-      },
-      "options": [
-        "unremarkable",
-        "dramatic",
-        "predictable"
-      ]
+        "ref": "s8",
+        "quote": "far from easy to know, at the time"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-09",
-      "type": "mcq",
-      "prompt": "Why don't rational investors stop bubbles?",
-      "answer": "Opposing them can be costly.",
-      "explanationVi": "Tốn kém.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ad-lbubbles-lectureh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Banks could be required to hold more ___.",
+      "answer": [
+        "capital"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "betting against a bubble is expensive"
-      },
-      "options": [
-        "Opposing them can be costly.",
-        "They do not exist.",
-        "It is illegal."
-      ]
-    },
-    {
-      "key": "ad-lbubbles-lecture-10",
-      "type": "mcq",
-      "prompt": "What risk comes from intervening early?",
-      "answer": "harming growth",
-      "explanationVi": "Hại tăng trưởng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vốn.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "intervening early risks harming growth"
-      },
+        "quote": "hold more capital"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-09",
+      "prompt": "For the seminar, students choose one historical ___.",
+      "type": "form_completion",
+      "answer": [
+        "episode"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một giai đoạn.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "one historical episode"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the speaker suggest asking afterwards?",
+      "answer": "which rules and incentives made actions seem sensible",
       "options": [
-        "harming growth",
-        "a deeper collapse",
-        "higher collateral"
-      ]
+        "who was most greedy",
+        "which investors were foolish",
+        "which rules and incentives made actions seem sensible"
+      ],
+      "explanationVi": "Cơ chế, không đổ lỗi.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "which rules, incentives and habits made it sensible"
+      }
     }
   ]
 }

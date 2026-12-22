@@ -255,206 +255,215 @@
   },
   "questions": [
     {
-      "key": "ad-llanguage-revival-01",
+      "key": "ad-llanguage-revivalh-01",
       "type": "mcq",
-      "prompt": "Why did Maya choose Welsh?",
-      "answer": "The decline has been reversed.",
-      "explanationVi": "Hiếm trường hợp suy giảm đảo chiều.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "a decline has actually been reversed"
-      },
-      "group": "Questions 1–6: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why has Maya chosen Welsh?",
+      "answer": "A fall in use has genuinely been turned around.",
       "options": [
         "It has the most speakers.",
-        "The decline has been reversed.",
-        "It is her first language."
-      ]
-    },
-    {
-      "key": "ad-llanguage-revival-02",
-      "type": "mcq",
-      "prompt": "According to Maya, revival depended mainly on",
-      "answer": "schools",
-      "explanationVi": "Giáo dục.",
-      "skillTags": [
-        "listening.mcq"
+        "A fall in use has genuinely been turned around.",
+        "Her tutor requires it."
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "revival depended on schools"
-      },
-      "options": [
-        "schools",
-        "television",
-        "tourism"
-      ]
-    },
-    {
-      "key": "ad-llanguage-revival-03",
-      "type": "mcq",
-      "prompt": "What did official status require?",
-      "answer": "bilingual documents and road signs",
-      "explanationVi": "Văn bản và biển báo song ngữ.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "government documents and road signs had to be bilingual"
-      },
-      "options": [
-        "a Welsh-only road policy",
-        "bilingual documents and road signs",
-        "free Welsh lessons for adults"
-      ]
-    },
-    {
-      "key": "ad-llanguage-revival-04",
-      "type": "mcq",
-      "prompt": "What does the tutor warn about?",
-      "answer": "claiming the law alone caused the change",
-      "explanationVi": "Cẩn thận quan hệ nhân quả.",
+      "explanationVi": "Hiếm có.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "where a decline has actually been reversed"
+      }
+    },
+    {
+      "key": "ad-llanguage-revivalh-02",
+      "prompt": "What surprised many people about parents?",
+      "type": "mcq",
+      "answer": "Non-speakers chose Welsh-medium schools.",
+      "options": [
+        "They opposed bilingual signs.",
+        "Non-speakers chose Welsh-medium schools.",
+        "They stopped speaking Welsh."
+      ],
+      "explanationVi": "Bất ngờ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Parents who couldn't speak it themselves began choosing those schools"
+      }
+    },
+    {
+      "key": "ad-llanguage-revivalh-03",
+      "prompt": "What does the tutor say about the law?",
+      "type": "mcq",
+      "answer": "It should be shown as one of several causes.",
+      "options": [
+        "It should be shown as one of several causes.",
+        "It had no effect.",
+        "It alone caused the revival."
+      ],
+      "explanationVi": "Cẩn thận nhân quả.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s10",
-        "quote": "difficult to prove that the law alone produced the change"
-      },
-      "options": [
-        "using too many images",
-        "claiming the law alone caused the change",
-        "speaking too fast"
-      ]
+        "quote": "one factor among several"
+      }
     },
     {
-      "key": "ad-llanguage-revival-05",
+      "key": "ad-llanguage-revivalh-04",
+      "prompt": "What is Maya's reservation about the TV channel?",
       "type": "mcq",
-      "prompt": "Why did the Welsh-language channel matter?",
-      "answer": "It made the language seem modern to young people.",
-      "explanationVi": "Tạo hình ảnh hiện đại.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s14",
-        "quote": "see the language as modern"
-      },
+      "answer": "It may not change everyday speech with friends.",
       "options": [
-        "It was cheaper than other channels.",
-        "It made the language seem modern to young people.",
-        "It taught grammar."
-      ]
+        "It may not change everyday speech with friends.",
+        "It began too late.",
+        "Young people dislike it."
+      ],
+      "explanationVi": "Có kênh chưa chắc dùng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "doesn't mean people use the language with their friends"
+      }
     },
     {
-      "key": "ad-llanguage-revival-06",
-      "type": "mcq",
-      "prompt": "What does the tutor say about the Irish comparison?",
-      "answer": "It should be brief.",
-      "explanationVi": "Chỉ nói ngắn.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s19",
-        "quote": "Only briefly"
-      },
-      "options": [
-        "It should be the main topic.",
-        "It should be brief.",
-        "It should be left out."
-      ]
-    },
-    {
-      "key": "ad-llanguage-revival-07",
-      "type": "sentence_completion",
-      "prompt": "Use at least ___ academic articles.",
+      "key": "ad-llanguage-revivalh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "At least ___ academic articles are required.",
       "answer": [
-        "3",
-        "three"
+        "three",
+        "3"
       ],
-      "explanationVi": "at least three academic articles.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ba bài.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s16",
         "quote": "at least three academic articles"
-      },
-      "group": "Questions 7–10: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-llanguage-revival-08",
-      "type": "sentence_completion",
-      "prompt": "Presentation length: ___ minutes",
+      "key": "ad-llanguage-revivalh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why must census numbers be treated carefully?",
+      "answer": "They depend on self-judgement and changing questions.",
+      "options": [
+        "They only cover cities.",
+        "They depend on self-judgement and changing questions.",
+        "They are secret."
+      ],
+      "explanationVi": "Tự đánh giá.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s16",
+        "quote": "They rely on people's own judgement"
+      }
+    },
+    {
+      "key": "ad-llanguage-revivalh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The Irish comparison should take about ___ minutes.",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cuối bài.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s19",
+        "quote": "about two minutes on it"
+      }
+    },
+    {
+      "key": "ad-llanguage-revivalh-08",
+      "prompt": "The presentation lasts ___ minutes, plus questions.",
+      "type": "form_completion",
       "answer": [
         "15",
         "fifteen"
       ],
-      "explanationVi": "fifteen minutes in total.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cộng 5 phút.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s22",
         "quote": "Fifteen minutes in total"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-llanguage-revival-09",
-      "type": "sentence_completion",
-      "prompt": "Email the slides ___ hours beforehand.",
+      "key": "ad-llanguage-revivalh-09",
+      "prompt": "Slides must be emailed ___ hours in advance.",
+      "type": "form_completion",
       "answer": [
         "48",
-        "forty-eight",
-        "forty eight"
+        "forty-eight"
       ],
-      "explanationVi": "forty-eight hours.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "48 giờ.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s22",
         "quote": "forty-eight hours beforehand"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-llanguage-revival-10",
-      "type": "sentence_completion",
-      "prompt": "Provide a one-page ___ with references.",
-      "answer": [
-        "handout"
+      "key": "ad-llanguage-revivalh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What do examiners dislike?",
+      "answer": "an account with no difficulties",
+      "options": [
+        "a single short quotation",
+        "a table of figures",
+        "an account with no difficulties"
       ],
-      "explanationVi": "a one-page handout.",
+      "explanationVi": "Quá màu hồng.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s24",
-        "quote": "A one-page handout"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s28",
+        "quote": "a story in which everything goes right"
+      }
     }
   ]
 }

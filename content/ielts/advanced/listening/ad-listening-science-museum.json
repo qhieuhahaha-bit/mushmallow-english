@@ -133,200 +133,213 @@
   },
   "questions": [
     {
-      "key": "ad-lscience-museum-01",
-      "type": "sentence_completion",
+      "key": "ad-lscience-museumh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The museum opened to the public in ___.",
       "answer": [
         "1983"
       ],
-      "explanationVi": "mở cửa năm 1983.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "1983.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "opened to the public in 1983"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "ad-lscience-museum-02",
-      "type": "sentence_completion",
-      "prompt": "The original iron ___ has been preserved.",
-      "answer": [
-        "roof"
+      "key": "ad-lscience-museumh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Who did much of the restoration?",
+      "answer": "volunteers",
+      "options": [
+        "volunteers",
+        "the guides",
+        "railway staff"
       ],
-      "explanationVi": "mái sắt gốc.",
+      "explanationVi": "Tình nguyện.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "The original iron roof has been preserved"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Volunteers did much of the repair work"
+      }
     },
     {
-      "key": "ad-lscience-museum-03",
-      "type": "sentence_completion",
+      "key": "ad-lscience-museumh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The steam locomotive was built in ___.",
       "answer": [
         "1892"
       ],
-      "explanationVi": "đầu máy xe lửa 1892.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "1892.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
         "quote": "built in 1892"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lscience-museum-04",
-      "type": "sentence_completion",
+      "key": "ad-lscience-museumh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "When may visitors enter the driver's cabin?",
+      "answer": "at weekends",
+      "options": [
+        "only on a guided tour",
+        "on any day",
+        "at weekends"
+      ],
+      "explanationVi": "Cuối tuần.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "but only on weekends"
+      }
+    },
+    {
+      "key": "ad-lscience-museumh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The oldest computing exhibit is a mechanical ___.",
       "answer": [
         "calculator"
       ],
-      "explanationVi": "máy tính cơ học.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Máy tính cơ.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "a mechanical calculator"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lscience-museum-05",
-      "type": "sentence_completion",
-      "prompt": "Each guided tour lasts ___ minutes.",
+      "key": "ad-lscience-museumh-06",
+      "prompt": "The Energy Gallery is closed until the end of ___.",
+      "type": "form_completion",
       "answer": [
-        "40",
-        "forty"
+        "March"
       ],
-      "explanationVi": "bốn mươi phút.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tháng Ba.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "lasts forty minutes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lscience-museum-06",
-      "type": "mcq",
-      "prompt": "When can visitors climb into the locomotive cabin?",
-      "answer": "only on weekends",
-      "explanationVi": "Chỉ cuối tuần.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "but only on weekends"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "on weekdays",
-        "only on weekends",
-        "never"
-      ]
-    },
-    {
-      "key": "ad-lscience-museum-07",
-      "type": "mcq",
-      "prompt": "Why might visitors return after March?",
-      "answer": "The Energy Gallery is closed until then.",
-      "explanationVi": "Phòng trưng bày năng lượng đóng đến cuối tháng Ba.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "closed until the end of March"
-      },
-      "options": [
-        "The cafe will reopen.",
-        "The Energy Gallery is closed until then.",
-        "The tours are full."
-      ]
+        "quote": "until the end of March"
+      }
     },
     {
-      "key": "ad-lscience-museum-08",
+      "key": "ad-lscience-museumh-07",
       "type": "mcq",
-      "prompt": "Where may visitors eat their own sandwiches?",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Where may home-made food be eaten?",
       "answer": "in the courtyard",
-      "explanationVi": "Trong sân.",
-      "skillTags": [
-        "listening.mcq"
+      "options": [
+        "in the cafe only",
+        "in the galleries",
+        "in the courtyard"
       ],
-      "difficulty": 2,
+      "explanationVi": "Sân trong.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "in the courtyard, but not in the galleries"
-      },
-      "options": [
-        "in the galleries",
-        "in the courtyard",
-        "in the Transport Hall"
-      ]
+        "quote": "you may eat them in the courtyard"
+      }
     },
     {
-      "key": "ad-lscience-museum-09",
-      "type": "mcq",
-      "prompt": "How many people may join each tour?",
-      "answer": "25",
-      "explanationVi": "Hai mươi lăm người.",
+      "key": "ad-lscience-museumh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Each tour is limited to ___ people.",
+      "answer": [
+        "25",
+        "twenty-five"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "25.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
         "quote": "limited to twenty-five per tour"
-      },
-      "options": [
-        "15",
-        "25",
-        "40"
-      ]
+      }
     },
     {
-      "key": "ad-lscience-museum-10",
+      "key": "ad-lscience-museumh-09",
       "type": "mcq",
-      "prompt": "Why is flash photography not permitted near older exhibits?",
-      "answer": "The light can damage fragile materials.",
-      "explanationVi": "Ánh sáng làm hỏng vật liệu dễ vỡ.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "the light can damage fragile materials"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Who can book a tour ahead?",
+      "answer": "large groups such as schools",
       "options": [
-        "It disturbs visitors.",
-        "The light can damage fragile materials.",
-        "It is too slow."
-      ]
+        "members only",
+        "large groups such as schools",
+        "any visitor"
+      ],
+      "explanationVi": "Đoàn lớn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "unless you're a school or another large group"
+      }
+    },
+    {
+      "key": "ad-lscience-museumh-10",
+      "prompt": "What advice is given for a one-hour visit?",
+      "type": "mcq",
+      "answer": "begin upstairs on the first floor and work down",
+      "options": [
+        "begin upstairs on the first floor and work down",
+        "take the guided tour",
+        "start in the Transport Hall"
+      ],
+      "explanationVi": "Tránh đoàn học sinh.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "I'd start on the first floor and come down"
+      }
     }
   ]
 }

@@ -118,234 +118,267 @@
   },
   "questions": [
     {
-      "key": "ad-r06-01",
+      "key": "ad-r06h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "The attraction of an intermediate option",
-      "explanationVi": "Đoạn A: lựa chọn giữa lời nói và vũ lực.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A popular tool with mixed aims",
       "options": [
-        "The attraction of an intermediate option",
-        "Mixed records of success",
-        "Suffering that falls on the public",
-        "Attempts to focus the measures",
-        "Conditions that shape results",
-        "The history of apartheid",
-        "A call to abolish all trade"
+        "A popular tool with mixed aims",
+        "Aiming more narrowly",
+        "Conditions that shape success",
+        "The difficulty of counting successes",
+        "The financing of wars",
+        "Trade after independence",
+        "When the burden falls on ordinary people",
+        "Why travel bans are illegal"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r06-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Mixed records of success",
-      "explanationVi": "Đoạn B: bằng chứng lẫn lộn.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "The attraction of an intermediate option",
-        "Mixed records of success",
-        "Suffering that falls on the public",
-        "Attempts to focus the measures",
-        "Conditions that shape results",
-        "The history of apartheid",
-        "A call to abolish all trade"
-      ]
-    },
-    {
-      "key": "ad-r06-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Suffering that falls on the public",
-      "explanationVi": "Đoạn C: người dân chịu thiệt.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The attraction of an intermediate option",
-        "Mixed records of success",
-        "Suffering that falls on the public",
-        "Attempts to focus the measures",
-        "Conditions that shape results",
-        "The history of apartheid",
-        "A call to abolish all trade"
-      ]
-    },
-    {
-      "key": "ad-r06-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Attempts to focus the measures",
-      "explanationVi": "Đoạn D: trừng phạt có mục tiêu.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The attraction of an intermediate option",
-        "Mixed records of success",
-        "Suffering that falls on the public",
-        "Attempts to focus the measures",
-        "Conditions that shape results",
-        "The history of apartheid",
-        "A call to abolish all trade"
-      ]
-    },
-    {
-      "key": "ad-r06-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Conditions that shape results",
-      "explanationVi": "Đoạn E: điều kiện quyết định kết quả.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The attraction of an intermediate option",
-        "Mixed records of success",
-        "Suffering that falls on the public",
-        "Attempts to focus the measures",
-        "Conditions that shape results",
-        "The history of apartheid",
-        "A call to abolish all trade"
-      ]
-    },
-    {
-      "key": "ad-r06-06",
-      "type": "tfng",
-      "prompt": "Sanctions seem less costly than the use of force.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "less costly than force"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-r06-07",
-      "type": "tfng",
-      "prompt": "Historians agree that sanctions were the main cause of the end of apartheid.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: các sử gia còn tranh luận.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "historians dispute how large a role they played"
+        "quote": "one of the most frequently used instruments"
       }
     },
     {
-      "key": "ad-r06-08",
-      "type": "tfng",
-      "prompt": "Targeted sanctions have never been evaded.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: tài sản có thể được chuyển đi.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-r06h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "The difficulty of counting successes",
+      "options": [
+        "A popular tool with mixed aims",
+        "Aiming more narrowly",
+        "Conditions that shape success",
+        "The difficulty of counting successes",
+        "The financing of wars",
+        "Trade after independence",
+        "When the burden falls on ordinary people",
+        "Why travel bans are illegal"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "D",
-        "quote": "Assets can be moved"
+        "ref": "B",
+        "quote": "Counting cases is itself problematic."
       }
     },
     {
-      "key": "ad-r06-09",
-      "type": "tfng",
-      "prompt": "Sanctions are cheaper to enforce than military action.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh chi phí thực thi.",
+      "key": "ad-r06h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "When the burden falls on ordinary people",
+      "options": [
+        "A popular tool with mixed aims",
+        "Aiming more narrowly",
+        "Conditions that shape success",
+        "The difficulty of counting successes",
+        "The financing of wars",
+        "Trade after independence",
+        "When the burden falls on ordinary people",
+        "Why travel bans are illegal"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r06-10",
-      "type": "sentence_completion",
-      "prompt": "Sanctions achieve their stated goals in only a ___ of cases.",
-      "answer": [
-        "minority"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "in a minority of cases"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ad-r06-11",
-      "type": "sentence_completion",
-      "prompt": "Governments may use hardship to rally ___.",
-      "answer": [
-        "support"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "use the hardship to rally support"
+        "quote": "who bears the cost"
       }
     },
     {
-      "key": "ad-r06-12",
-      "type": "sentence_completion",
-      "prompt": "Targeted measures leave food and ___ unaffected.",
-      "answer": [
-        "medicine"
+      "key": "ad-r06h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Aiming more narrowly",
+      "options": [
+        "A popular tool with mixed aims",
+        "Aiming more narrowly",
+        "Conditions that shape success",
+        "The difficulty of counting successes",
+        "The financing of wars",
+        "Trade after independence",
+        "When the burden falls on ordinary people",
+        "Why travel bans are illegal"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "leaving food and medicine unaffected"
+        "quote": "more precise"
       }
     },
     {
-      "key": "ad-r06-13",
-      "type": "sentence_completion",
-      "prompt": "Sanctions are rarely ___ alone.",
-      "answer": [
-        "sufficient"
+      "key": "ad-r06h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Conditions that shape success",
+      "options": [
+        "A popular tool with mixed aims",
+        "Aiming more narrowly",
+        "Conditions that shape success",
+        "The difficulty of counting successes",
+        "The financing of wars",
+        "Trade after independence",
+        "When the burden falls on ordinary people",
+        "Why travel bans are illegal"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "rarely sufficient alone"
+        "quote": "depends heavily on circumstances"
+      }
+    },
+    {
+      "key": "ad-r06h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "All sanctions are meant to change another government's policy.",
+      "answer": "FALSE",
+      "explanationVi": "Có loại chỉ phát tín hiệu.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "others mainly to signal disapproval"
+      }
+    },
+    {
+      "key": "ad-r06h-07",
+      "prompt": "A successful threat may never appear on a list of sanctions.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "will not appear in a list of sanctions"
+      }
+    },
+    {
+      "key": "ad-r06h-08",
+      "prompt": "Hardship can make a government more popular.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "leave a regime stronger"
+      }
+    },
+    {
+      "key": "ad-r06h-09",
+      "prompt": "Targeted sanctions have clearly raised success rates.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Chưa rõ.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "has not clearly made success more likely"
+      }
+    },
+    {
+      "key": "ad-r06h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Banks may refuse transactions even when ___ goods are exempt.",
+      "answer": [
+        "medical"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Y tế.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "even when medical goods are formally exempt"
+      }
+    },
+    {
+      "key": "ad-r06h-11",
+      "prompt": "People with ___ connections may profit from smuggling.",
+      "type": "summary_completion",
+      "answer": [
+        "political"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Quan hệ chính trị.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Those with political connections"
+      }
+    },
+    {
+      "key": "ad-r06h-12",
+      "prompt": "Banks must check who ultimately ___ a company.",
+      "type": "summary_completion",
+      "answer": [
+        "owns"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sở hữu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "who ultimately owns a company"
+      }
+    },
+    {
+      "key": "ad-r06h-13",
+      "prompt": "Without any prospect of being ___, sanctions give no reason to change.",
+      "type": "summary_completion",
+      "answer": [
+        "lifted"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dỡ bỏ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "no prospect of sanctions being lifted"
       }
     }
   ]

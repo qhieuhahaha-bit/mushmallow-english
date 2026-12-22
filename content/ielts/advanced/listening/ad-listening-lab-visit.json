@@ -269,209 +269,209 @@
   },
   "questions": [
     {
-      "key": "ad-llab-visit-01",
-      "type": "sentence_completion",
-      "prompt": "Surname: ___",
+      "key": "ad-llab-visith-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Teacher's surname: ___",
       "answer": [
         "Brennan"
       ],
-      "explanationVi": "B-R-E-N-N-A-N.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "That's B-R-E-N-N-A-N"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "B-R-E-N-N-A-N."
+      }
     },
     {
-      "key": "ad-llab-visit-02",
-      "type": "sentence_completion",
+      "key": "ad-llab-visith-02",
       "prompt": "Number of students: ___",
+      "type": "form_completion",
       "answer": [
         "28",
-        "twenty-eight",
-        "twenty eight"
+        "twenty-eight"
       ],
-      "explanationVi": "Hai mươi tám học sinh.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cộng 3 người lớn.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
         "quote": "Twenty-eight students"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-llab-visit-03",
-      "type": "sentence_completion",
-      "prompt": "Visit date: Tuesday ___ March",
+      "key": "ad-llab-visith-03",
+      "prompt": "Booked date: Tuesday the ___",
+      "type": "form_completion",
       "answer": [
-        "20",
         "20th",
-        "twentieth",
-        "the 20th",
-        "the twentieth"
+        "20",
+        "twentieth"
       ],
-      "explanationVi": "Bẫy: ngày 14 đã kín, ngày 20 mới đúng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày 14 đã kín.",
       "skillTags": [
         "listening.form",
-        "listening.dates"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s14",
-        "quote": "the following Tuesday, the twentieth"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "the twentieth, at ten thirty"
+      }
     },
     {
-      "key": "ad-llab-visit-04",
-      "type": "sentence_completion",
-      "prompt": "Start time: ___",
-      "answer": [
-        "10.30",
-        "ten thirty",
-        "10:30"
+      "key": "ad-llab-visith-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why might the teacher seek money from the school?",
+      "answer": "Some families would struggle to pay.",
+      "options": [
+        "Teachers must pay.",
+        "Some families would struggle to pay.",
+        "The coach is expensive."
       ],
-      "explanationVi": "Mười giờ ba mươi.",
+      "explanationVi": "Khó khăn tài chính.",
       "skillTags": [
-        "listening.form",
-        "listening.times"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s14",
-        "quote": "at ten thirty"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s21",
+        "quote": "some families will find it difficult"
+      }
     },
     {
-      "key": "ad-llab-visit-05",
-      "type": "sentence_completion",
-      "prompt": "Workshop topic: forensic ___",
-      "answer": [
-        "chemistry"
-      ],
-      "explanationVi": "forensic chemistry.",
-      "skillTags": [
-        "listening.form"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s18",
-        "quote": "forensic chemistry"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-llab-visit-06",
-      "type": "sentence_completion",
-      "prompt": "Price per student: £___",
+      "key": "ad-llab-visith-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The fee per student is £___.",
       "answer": [
         "6.50",
-        "six pounds fifty",
         "6.5"
       ],
-      "explanationVi": "six pounds fifty.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu bảng rưỡi.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s22",
         "quote": "six pounds fifty per student"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-llab-visit-07",
+      "key": "ad-llab-visith-06",
       "type": "mcq",
-      "prompt": "What will the class do about lunch?",
-      "answer": "bring their own",
-      "explanationVi": "Tom nói sẽ tự mang đồ ăn.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about lunch?",
+      "answer": "The students will bring their own.",
+      "options": [
+        "Eating is not allowed anywhere.",
+        "The students will bring their own.",
+        "The centre's packed lunch is ordered."
       ],
-      "difficulty": 2,
+      "explanationVi": "Tự mang.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s24",
         "quote": "we'll bring our own lunch"
-      },
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "order the packed lunch",
-        "bring their own",
-        "eat in the cafeteria"
-      ]
+      }
     },
     {
-      "key": "ad-llab-visit-08",
+      "key": "ad-llab-visith-07",
+      "prompt": "Where must coaches park?",
       "type": "mcq",
-      "prompt": "Where is the picnic area?",
-      "answer": "beside the car park",
-      "explanationVi": "Khu dã ngoại cạnh bãi đỗ xe.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s25",
-        "quote": "beside the car park"
-      },
+      "answer": "at the far end of the site",
       "options": [
-        "beside the car park",
-        "inside the research wing",
-        "next to the cafeteria"
-      ]
+        "at the far end of the site",
+        "by the main door",
+        "in the car park by the picnic area"
+      ],
+      "explanationVi": "Chỉ thả khách ở cửa.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s28",
+        "quote": "they have to park at the far end of the site"
+      }
     },
     {
-      "key": "ad-llab-visit-09",
-      "type": "mcq",
-      "prompt": "What must Tom send in advance?",
-      "answer": "a list of names and allergies",
-      "explanationVi": "Danh sách tên và dị ứng.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s29",
-        "quote": "the list of student names and any allergies"
-      },
-      "options": [
-        "a payment",
-        "a list of names and allergies",
-        "a risk assessment"
-      ]
-    },
-    {
-      "key": "ad-llab-visit-10",
-      "type": "sentence_completion",
-      "prompt": "Send the details at least ___ week before the visit.",
+      "key": "ad-llab-visith-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Email names and ___ a week before the visit.",
       "answer": [
-        "1",
-        "one"
+        "allergies"
       ],
-      "explanationVi": "at least one week.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dị ứng.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s29",
-        "quote": "at least one week before"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "student names and any allergies"
+      }
+    },
+    {
+      "key": "ad-llab-visith-09",
+      "prompt": "Parents must sign a ___.",
+      "type": "form_completion",
+      "answer": [
+        "form"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phiếu.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s30",
+        "quote": "a signed form from each parent"
+      }
+    },
+    {
+      "key": "ad-llab-visith-10",
+      "prompt": "The pupil using a wheelchair can use the ___ to reach both floors.",
+      "type": "form_completion",
+      "answer": [
+        "lift"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thang máy.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s36",
+        "quote": "a lift to both floors"
+      }
     }
   ]
 }

@@ -255,198 +255,211 @@
   },
   "questions": [
     {
-      "key": "ad-lgenetic-testing-01",
-      "type": "sentence_completion",
-      "prompt": "Aisha argues that tests give a false sense of ___.",
+      "key": "ad-lgenetic-testingh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Aisha says most conditions depend on many genes and on ___.",
       "answer": [
-        "certainty"
+        "lifestyle"
       ],
-      "explanationVi": "Sự chắc chắn giả tạo.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lối sống.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "a false sense of certainty"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "many genes and on lifestyle"
+      }
     },
     {
-      "key": "ad-lgenetic-testing-02",
-      "type": "sentence_completion",
-      "prompt": "The same test can give different ___ estimates.",
-      "answer": [
-        "risk"
+      "key": "ad-lgenetic-testingh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why do people overtrust the reports?",
+      "answer": "The figures appear very exact.",
+      "options": [
+        "Doctors recommend them.",
+        "The figures appear very exact.",
+        "The tests are free."
       ],
-      "explanationVi": "Ước lượng rủi ro.",
+      "explanationVi": "Trông chính xác.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s6",
-        "quote": "different risk estimates"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s5",
+        "quote": "because the reports look so precise"
+      }
     },
     {
-      "key": "ad-lgenetic-testing-03",
-      "type": "sentence_completion",
-      "prompt": "The students should cite the original ___.",
-      "answer": [
-        "paper"
+      "key": "ad-lgenetic-testingh-03",
+      "prompt": "Why can two companies give different risk figures?",
+      "type": "mcq",
+      "answer": "They examine different markers and compare groups.",
+      "options": [
+        "They examine different markers and compare groups.",
+        "One is always wrong on purpose.",
+        "They use different samples of blood."
       ],
-      "explanationVi": "Bài báo gốc.",
+      "explanationVi": "Khác mốc.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s8",
-        "quote": "cite the original paper"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s7",
+        "quote": "looks at a different set of markers and compares the customer with a different reference group"
+      }
     },
     {
-      "key": "ad-lgenetic-testing-04",
-      "type": "sentence_completion",
+      "key": "ad-lgenetic-testingh-04",
+      "prompt": "What should be checked about the research?",
+      "type": "mcq",
+      "answer": "who funded it",
+      "options": [
+        "whether it was in the news",
+        "who funded it",
+        "how long it is"
+      ],
+      "explanationVi": "Nguồn tài trợ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "check who paid for the research"
+      }
+    },
+    {
+      "key": "ad-lgenetic-testingh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "Insurers or ___ might obtain genetic data.",
       "answer": [
         "employers"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Nhà tuyển dụng.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s11",
         "quote": "insurers or employers"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lgenetic-testing-05",
-      "type": "sentence_completion",
+      "key": "ad-lgenetic-testingh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the tutor advise about comparing countries?",
+      "answer": "keep it very brief",
+      "options": [
+        "make it the main section",
+        "leave it out entirely",
+        "keep it very brief"
+      ],
+      "explanationVi": "Một slide.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "limit it to one slide"
+      }
+    },
+    {
+      "key": "ad-lgenetic-testingh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The presentation lasts ___ minutes.",
       "answer": [
         "20",
         "twenty"
       ],
-      "explanationVi": "Hai mươi phút.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cộng 10 phút thảo luận.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s19",
         "quote": "Twenty minutes for the presentation"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lgenetic-testing-06",
-      "type": "mcq",
-      "prompt": "Why should students cite the original paper?",
-      "answer": "News reports may simplify the statistics.",
-      "explanationVi": "Báo chí đơn giản hoá số liệu.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ad-lgenetic-testingh-08",
+      "prompt": "Slides are due on Monday at ___.",
+      "type": "form_completion",
+      "answer": [
+        "noon"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "Journalists sometimes simplify the statistics"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "News reports may simplify the statistics.",
-        "It is shorter.",
-        "The tutor wrote it."
-      ]
-    },
-    {
-      "key": "ad-lgenetic-testing-07",
-      "type": "mcq",
-      "prompt": "What does the tutor say about privacy?",
-      "answer": "Discuss it briefly.",
-      "explanationVi": "Nói ngắn gọn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "12 giờ trưa.",
       "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s11",
-        "quote": "Briefly"
-      },
-      "options": [
-        "Discuss it briefly.",
-        "Ignore it.",
-        "Make it the main topic."
-      ]
-    },
-    {
-      "key": "ad-lgenetic-testing-08",
-      "type": "mcq",
-      "prompt": "How much space should the country comparison take?",
-      "answer": "one slide",
-      "explanationVi": "Một slide.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s15",
-        "quote": "limit it to one slide"
-      },
-      "options": [
-        "one slide",
-        "five slides",
-        "none"
-      ]
-    },
-    {
-      "key": "ad-lgenetic-testing-09",
-      "type": "mcq",
-      "prompt": "When must the slides be sent?",
-      "answer": "Monday at noon",
-      "explanationVi": "Thứ Hai trưa.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s19",
         "quote": "by Monday at noon"
-      },
-      "options": [
-        "Monday at noon",
-        "Friday evening",
-        "Wednesday morning"
-      ]
+      }
     },
     {
-      "key": "ad-lgenetic-testing-10",
-      "type": "mcq",
-      "prompt": "What goes on the back of the handout?",
-      "answer": "the reference list",
-      "explanationVi": "Danh sách tài liệu tham khảo.",
+      "key": "ad-lgenetic-testingh-09",
+      "prompt": "The handout should be a one-page ___.",
+      "type": "form_completion",
+      "answer": [
+        "summary"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bản tóm tắt.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s22",
-        "quote": "full reference list on the back"
-      },
+        "quote": "A one-page summary is enough"
+      }
+    },
+    {
+      "key": "ad-lgenetic-testingh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What kind of example report should be shown?",
+      "answer": "an invented one, marked as such",
       "options": [
-        "the reference list",
-        "the slides",
-        "the data"
-      ]
+        "a friend's real one",
+        "an invented one, marked as such",
+        "the tutor's own"
+      ],
+      "explanationVi": "Bảo vệ riêng tư.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s31",
+        "quote": "A made-up one, clearly labelled as such"
+      }
     }
   ]
 }
