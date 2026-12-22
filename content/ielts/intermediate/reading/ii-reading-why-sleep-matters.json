@@ -108,239 +108,242 @@
   },
   "questions": [
     {
-      "key": "ii-r11-01",
+      "key": "ii-r11h-01",
       "type": "mcq",
-      "prompt": "What happens to the brain during sleep?",
-      "answer": "It stores new memories",
-      "explanationVi": "Đoạn A.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why might late revision be counterproductive?",
+      "answer": "Sleep helps the brain keep new information.",
+      "options": [
+        "Night light damages eyes.",
+        "Teachers forbid it.",
+        "Sleep helps the brain keep new information."
+      ],
+      "explanationVi": "Củng cố trí nhớ.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "It stops completely",
-        "It stores new memories",
-        "It loses information",
-        "It grows quickly"
-      ],
       "evidence": {
         "ref": "A",
         "quote": "helping to store new memories"
-      },
-      "group": "Questions 1–5: Choose the correct letter, A, B, C or D."
+      }
     },
     {
-      "key": "ii-r11-02",
+      "key": "ii-r11h-02",
+      "prompt": "Why do many teenagers stay awake late?",
       "type": "mcq",
-      "prompt": "How many hours are adults advised to sleep?",
-      "answer": "at least seven",
-      "explanationVi": "Đoạn B.",
+      "answer": "Their natural body timing changes.",
+      "options": [
+        "School starts late.",
+        "Their natural body timing changes.",
+        "They are lazy."
+      ],
+      "explanationVi": "Nhịp sinh học.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "at least five",
-        "at least seven",
-        "exactly ten",
-        "under six"
-      ],
       "evidence": {
         "ref": "B",
-        "quote": "adults at least seven"
+        "quote": "the body's natural timing tends to shift"
       }
     },
     {
-      "key": "ii-r11-03",
+      "key": "ii-r11h-03",
+      "prompt": "Apart from light, why can phones disturb sleep?",
       "type": "mcq",
-      "prompt": "Why can screens cause problems?",
-      "answer": "Their light and content keep people alert",
-      "explanationVi": "Đoạn C.",
+      "answer": "Their content can keep the mind busy.",
+      "options": [
+        "They warm the room.",
+        "They are noisy to charge.",
+        "Their content can keep the mind busy."
+      ],
+      "explanationVi": "Nội dung gây lo, cuốn.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "They are expensive",
-        "Their light and content keep people alert",
-        "They make rooms warm",
-        "They use memory"
-      ],
       "evidence": {
         "ref": "C",
-        "quote": "keep the mind alert"
+        "quote": "It is not only the light that matters."
       }
     },
     {
-      "key": "ii-r11-04",
+      "key": "ii-r11h-04",
+      "prompt": "What kind of nap may cause difficulty?",
       "type": "mcq",
-      "prompt": "Which helps the internal clock?",
-      "answer": "similar bed and wake times",
-      "explanationVi": "Đoạn D.",
+      "answer": "a long one late in the day",
+      "options": [
+        "one in the morning",
+        "a long one late in the day",
+        "any short one"
+      ],
+      "explanationVi": "Ngủ trưa muộn.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "sleeping longer at weekends",
-        "similar bed and wake times",
-        "late large meals",
-        "a bright room"
-      ],
       "evidence": {
         "ref": "D",
-        "quote": "at similar times"
+        "quote": "a long one in the late afternoon"
       }
     },
     {
-      "key": "ii-r11-05",
+      "key": "ii-r11h-05",
+      "prompt": "What might a doctor ask a patient to do?",
       "type": "mcq",
-      "prompt": "Who should see a doctor?",
-      "answer": "people who regularly struggle to sleep",
-      "explanationVi": "Đoạn E.",
+      "answer": "record sleep for a while",
+      "options": [
+        "record sleep for a while",
+        "take a test at night",
+        "stop all exercise"
+      ],
+      "explanationVi": "Nhật ký giấc ngủ.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "anyone who stays up once",
-        "people who regularly struggle to sleep",
-        "all teenagers",
-        "nobody"
-      ],
       "evidence": {
         "ref": "E",
-        "quote": "People who regularly struggle to sleep"
+        "quote": "keep a diary for a week or two"
       }
     },
     {
-      "key": "ii-r11-06",
+      "key": "ii-r11h-06",
       "type": "tfng",
-      "prompt": "The brain is inactive while we sleep.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Adults need less sleep than small children.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Babies and young children need considerably more."
+      }
+    },
+    {
+      "key": "ii-r11h-07",
+      "prompt": "Weekend lie-ins completely repay lost sleep.",
+      "type": "tfng",
       "answer": "FALSE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3,
-      "evidence": {
-        "ref": "A",
-        "quote": "the brain remains active"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ii-r11-07",
-      "type": "tfng",
-      "prompt": "Teenagers are generally advised to sleep eight to ten hours.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Không bù đủ.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "eight to ten hours a night"
+        "quote": "does not fully make up"
       }
     },
     {
-      "key": "ii-r11-08",
+      "key": "ii-r11h-08",
+      "prompt": "Schools that start later get better exam results.",
       "type": "tfng",
-      "prompt": "A dark room can improve sleep quality.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3,
-      "evidence": {
-        "ref": "D",
-        "quote": "dark, quiet room"
-      }
-    },
-    {
-      "key": "ii-r11-09",
-      "type": "tfng",
-      "prompt": "Most adults sleep more than eight hours.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không đưa số liệu đó.",
+      "explanationVi": "Không nói kết quả.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 3
-    },
-    {
-      "key": "ii-r11-10",
-      "type": "sentence_completion",
-      "prompt": "Students who stay up late to revise may be working against ___.",
-      "answer": [
-        "themselves"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
-        "ref": "A",
-        "quote": "against themselves"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ii-r11-11",
-      "type": "sentence_completion",
-      "prompt": "Experts suggest putting ___ away before bed.",
-      "answer": [
-        "devices"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "putting devices away"
+        "ref": "B",
+        "quote": "Some schools have experimented with starting lessons later."
       }
     },
     {
-      "key": "ii-r11-12",
-      "type": "sentence_completion",
-      "prompt": "A consistent ___ also helps.",
-      "answer": [
-        "routine"
-      ],
-      "explanationVi": "Đoạn D.",
+      "key": "ii-r11h-09",
+      "prompt": "A sleeper may be unaware of breathing pauses.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "A consistent routine"
-      }
-    },
-    {
-      "key": "ii-r11-13",
-      "type": "sentence_completion",
-      "prompt": "Poor sleep can affect mood, ___ and health.",
-      "answer": [
-        "concentration"
-      ],
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "E",
-        "quote": "mood, concentration and health"
+        "quote": "which the sleeper may not notice at all"
+      }
+    },
+    {
+      "key": "ii-r11h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "It is better to spread study over several ___.",
+      "answer": [
+        "days"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chia nhỏ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "over several days"
+      }
+    },
+    {
+      "key": "ii-r11h-11",
+      "prompt": "Charge the phone ___ the bedroom.",
+      "type": "summary_completion",
+      "answer": [
+        "outside"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngoài phòng ngủ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "charge them outside the bedroom"
+      }
+    },
+    {
+      "key": "ii-r11h-12",
+      "prompt": "Drinks containing ___ are best avoided late in the day.",
+      "type": "summary_completion",
+      "answer": [
+        "caffeine"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Caffeine.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "contain caffeine"
+      }
+    },
+    {
+      "key": "ii-r11h-13",
+      "prompt": "A doctor may find that problems are linked to ___ or low mood.",
+      "type": "summary_completion",
+      "answer": [
+        "stress"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Căng thẳng.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "linked to stress or low mood"
       }
     }
   ]

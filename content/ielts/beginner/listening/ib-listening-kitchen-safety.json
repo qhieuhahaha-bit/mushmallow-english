@@ -129,202 +129,211 @@
   },
   "questions": [
     {
-      "key": "ib-lkitchen-safety-01",
-      "type": "sentence_completion",
-      "prompt": "About ___ of home accidents happen in the kitchen.",
+      "key": "ib-lkitchen-safetyh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "About a ___ of home accidents happen in the kitchen.",
       "answer": [
-        "a third",
-        "one third",
-        "1/3",
         "third"
       ],
-      "explanationVi": "Khoảng một phần ba.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "About one third of home accidents"
-      },
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "ib-lkitchen-safety-02",
-      "type": "sentence_completion",
-      "prompt": "Most kitchen accidents are burns or ___.",
-      "answer": [
-        "cuts"
-      ],
-      "explanationVi": "Bỏng hoặc đứt tay.",
+      "explanationVi": "1/3.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "burns or cuts"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "one third of home accidents"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-03",
-      "type": "sentence_completion",
-      "prompt": "Use a ___ to hold hot dishes.",
+      "key": "ib-lkitchen-safetyh-02",
+      "prompt": "Turn pan handles to the ___.",
+      "type": "form_completion",
       "answer": [
-        "cloth"
+        "side"
       ],
-      "explanationVi": "Dùng khăn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tránh va.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "use a cloth to hold hot dishes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "turn pan handles to the side"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-04",
-      "type": "sentence_completion",
-      "prompt": "Cut food on a wooden ___.",
-      "answer": [
-        "board"
-      ],
-      "explanationVi": "Thớt gỗ.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "a wooden board"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lkitchen-safety-05",
-      "type": "sentence_completion",
-      "prompt": "Wash your hands for at least ___ seconds.",
+      "key": "ib-lkitchen-safetyh-03",
+      "prompt": "Cool a small burn under running water for about ___ minutes.",
+      "type": "form_completion",
       "answer": [
         "20",
         "twenty"
       ],
-      "explanationVi": "Hai mươi giây.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không dùng bơ.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "at least twenty seconds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lkitchen-safety-06",
-      "type": "mcq",
-      "prompt": "Why do burns often happen?",
-      "answer": "People touch hot pans.",
-      "explanationVi": "Chạm vào chảo nóng.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "people touch hot pans"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "People touch hot pans.",
-        "Knives are blunt.",
-        "Cloths are wet."
-      ]
+        "quote": "cool running water for about twenty minutes"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-07",
+      "key": "ib-lkitchen-safetyh-04",
       "type": "mcq",
-      "prompt": "Why is a blunt knife dangerous?",
-      "answer": "It slips easily.",
-      "explanationVi": "Dễ trượt.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why can ice be a bad idea for burns?",
+      "answer": "It may harm the skin more.",
+      "options": [
+        "It may harm the skin more.",
+        "It melts too fast.",
+        "It hides the injury."
+      ],
+      "explanationVi": "Gây tổn thương thêm.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "don't use ice, which can damage the skin further"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-05",
+      "prompt": "Why are blunt knives risky?",
+      "type": "mcq",
+      "answer": "They can slide easily.",
+      "options": [
+        "They can slide easily.",
+        "They are heavier.",
+        "They are hard to wash."
+      ],
+      "explanationVi": "\"slide\" = slips.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "a blunt knife slips easily"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Cut food on a ___ board.",
+      "answer": [
+        "wooden"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thớt gỗ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "a blunt knife slips easily"
-      },
-      "options": [
-        "It breaks.",
-        "It slips easily.",
-        "It is heavy."
-      ]
+        "quote": "cut on a wooden board"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-08",
+      "key": "ib-lkitchen-safetyh-07",
       "type": "mcq",
-      "prompt": "What should you never leave on the cooker?",
-      "answer": "cooking oil",
-      "explanationVi": "Dầu ăn.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should you do with a falling knife?",
+      "answer": "not try to catch it",
+      "options": [
+        "kick it away",
+        "not try to catch it",
+        "catch it by the handle"
+      ],
+      "explanationVi": "Bắt dao dễ bị thương.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "if a knife falls, let it fall"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Cover burning oil with a metal ___.",
+      "answer": [
+        "lid"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không dùng nước.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "Never leave cooking oil on the cooker"
-      },
-      "options": [
-        "cooking oil",
-        "a cloth",
-        "a plate"
-      ]
+        "quote": "cover the pan with a metal lid"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-09",
+      "key": "ib-lkitchen-safetyh-09",
       "type": "mcq",
-      "prompt": "What should be kept away from the flame?",
-      "answer": "paper and cloths",
-      "explanationVi": "Giấy và khăn.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "keep paper and cloths away from the flame"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why use a separate board for raw meat?",
+      "answer": "to stop germs passing to uncooked food",
       "options": [
-        "salt",
-        "paper and cloths",
-        "water"
-      ]
-    },
-    {
-      "key": "ib-lkitchen-safety-10",
-      "type": "mcq",
-      "prompt": "What does washing hands help to stop?",
-      "answer": "germs from spreading",
-      "explanationVi": "Mầm bệnh lây lan.",
-      "skillTags": [
-        "listening.mcq"
+        "to cut more quickly",
+        "to keep knives sharp",
+        "to stop germs passing to uncooked food"
       ],
-      "difficulty": 2,
+      "explanationVi": "Tránh lây khuẩn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "stop germs from spreading"
-      },
+        "quote": "so that nothing passes from it to food you eat uncooked"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-10",
+      "prompt": "What does the speaker say a habit needs?",
+      "type": "mcq",
+      "answer": "repeated practice",
       "options": [
-        "fire",
-        "germs from spreading",
-        "cuts"
-      ]
+        "repeated practice",
+        "expensive tools",
+        "a long time each day"
+      ],
+      "explanationVi": "Luyện lặp lại.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "the easiest way to build a habit is to practise it"
+      }
     }
   ]
 }

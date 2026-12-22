@@ -128,229 +128,267 @@
   },
   "questions": [
     {
-      "key": "ad-r01-01",
+      "key": "ad-r01h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "The attraction of automated decisions",
-      "explanationVi": "Đoạn A: sức hấp dẫn của việc giao quyết định cho thuật toán.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A quiet handover of judgement",
       "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
+        "A comparison with flawed people",
+        "A quiet handover of judgement",
+        "Decisions that cannot account for themselves",
+        "How old patterns survive in new tools",
+        "Making software run faster",
+        "Support rather than substitution",
+        "The end of bank lending",
+        "Why machines cost more than clerks"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r01-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "How past data can pass on bias",
-      "explanationVi": "Đoạn B: dữ liệu quá khứ truyền lại thiên lệch.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
-    },
-    {
-      "key": "ad-r01-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Hidden reasoning that is hard to explain",
-      "explanationVi": "Đoạn C: tính không minh bạch.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
-    },
-    {
-      "key": "ad-r01-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Human judgement is not perfect either",
-      "explanationVi": "Đoạn D: người cũng không hoàn hảo.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
-    },
-    {
-      "key": "ad-r01-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "A balanced way forward",
-      "explanationVi": "Đoạn E: giải pháp trung dung.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
-    },
-    {
-      "key": "ad-r01-06",
-      "type": "tfng",
-      "prompt": "Some risk scores are used to inform decisions about bail.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "risk scores inform decisions about bail"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "increasingly delegated to algorithms"
+      }
     },
     {
-      "key": "ad-r01-07",
-      "type": "tfng",
-      "prompt": "An algorithm trained on biased records may copy the bias.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-r01h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "How old patterns survive in new tools",
+      "options": [
+        "A comparison with flawed people",
+        "A quiet handover of judgement",
+        "Decisions that cannot account for themselves",
+        "How old patterns survive in new tools",
+        "Making software run faster",
+        "Support rather than substitution",
+        "The end of bank lending",
+        "Why machines cost more than clerks"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "may reproduce the pattern while appearing neutral"
+        "quote": "An algorithm learns from historical data"
       }
     },
     {
-      "key": "ad-r01-08",
-      "type": "tfng",
-      "prompt": "All regulators have banned automated decisions about individuals.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: chỉ yêu cầu giải thích được.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-r01h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Decisions that cannot account for themselves",
+      "options": [
+        "A comparison with flawed people",
+        "A quiet handover of judgement",
+        "Decisions that cannot account for themselves",
+        "How old patterns survive in new tools",
+        "Making software run faster",
+        "Support rather than substitution",
+        "The end of bank lending",
+        "Why machines cost more than clerks"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "demand that automated decisions affecting individuals be explainable"
+        "quote": "A second concern is opacity."
       }
     },
     {
-      "key": "ad-r01-09",
-      "type": "tfng",
-      "prompt": "Algorithms are cheaper than human decision-makers.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không đề cập chi phí.",
+      "key": "ad-r01h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "A comparison with flawed people",
+      "options": [
+        "A comparison with flawed people",
+        "A quiet handover of judgement",
+        "Decisions that cannot account for themselves",
+        "How old patterns survive in new tools",
+        "Making software run faster",
+        "Support rather than substitution",
+        "The end of bank lending",
+        "Why machines cost more than clerks"
+      ],
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r01-10",
-      "type": "sentence_completion",
-      "prompt": "Errors in a system that operates at scale may be ___ thousands of times.",
-      "answer": [
-        "replicated"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "replicated thousands of times"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ad-r01-11",
-      "type": "sentence_completion",
-      "prompt": "Many modern systems arrive at conclusions through millions of internal ___.",
-      "answer": [
-        "parameters"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "millions of internal parameters"
-      }
-    },
-    {
-      "key": "ad-r01-12",
-      "type": "sentence_completion",
-      "prompt": "Research suggests that judges can be influenced by ___.",
-      "answer": [
-        "fatigue"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "influenced by fatigue"
+        "quote": "human decision-makers are neither transparent nor consistent"
       }
     },
     {
-      "key": "ad-r01-13",
-      "type": "sentence_completion",
-      "prompt": "Specialists advocate using algorithms to support rather than replace human ___.",
-      "answer": [
-        "judgement"
+      "key": "ad-r01h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Support rather than substitution",
+      "options": [
+        "A comparison with flawed people",
+        "A quiet handover of judgement",
+        "Decisions that cannot account for themselves",
+        "How old patterns survive in new tools",
+        "Making software run faster",
+        "Support rather than substitution",
+        "The end of bank lending",
+        "Why machines cost more than clerks"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "support rather than replace human judgement"
+        "quote": "a middle course"
+      }
+    },
+    {
+      "key": "ad-r01h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "A manager's ability to read every application means the ranking has no influence.",
+      "answer": "FALSE",
+      "explanationVi": "Ngược lại.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "the ranking has in practice become the decision"
+      }
+    },
+    {
+      "key": "ad-r01h-07",
+      "prompt": "Deleting sensitive details may not remove unfairness.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Thông tin khác thay thế.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "does not necessarily solve the problem"
+      }
+    },
+    {
+      "key": "ad-r01h-08",
+      "prompt": "Simple models are now required by law in most countries.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không đề cập luật.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Simpler models, such as a short list of weighted factors"
+      }
+    },
+    {
+      "key": "ad-r01h-09",
+      "prompt": "All definitions of fairness can normally be met together.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Không thể cùng lúc.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "cannot all be satisfied at once"
+      }
+    },
+    {
+      "key": "ad-r01h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "A ___ or a school name may act as a stand-in for group identity.",
+      "answer": [
+        "postcode"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mã bưu chính.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "A postcode, the name of a school"
+      }
+    },
+    {
+      "key": "ad-r01h-11",
+      "prompt": "Banks cannot know how ___ applicants would have behaved.",
+      "type": "summary_completion",
+      "answer": [
+        "rejected"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bị từ chối.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "what those it rejected would have done"
+      }
+    },
+    {
+      "key": "ad-r01h-12",
+      "prompt": "Methods showing which inputs mattered give only an ___.",
+      "type": "summary_completion",
+      "answer": [
+        "approximation"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Xấp xỉ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "These provide an approximation"
+      }
+    },
+    {
+      "key": "ad-r01h-13",
+      "prompt": "Testing with invented cases works only if ___ may do it.",
+      "type": "summary_completion",
+      "answer": [
+        "outsiders"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Người ngoài.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "only if outsiders are permitted"
       }
     }
   ]

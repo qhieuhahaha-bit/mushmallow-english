@@ -488,204 +488,211 @@
   },
   "questions": [
     {
-      "key": "ib-l02-01",
+      "key": "ib-l02h-01",
       "type": "form_completion",
-      "prompt": "Arrival date: ___ July",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Arrival: ___ July",
       "answer": [
         "14th",
         "14",
-        "the 14th",
         "fourteenth"
       ],
-      "explanationVi": "Sarah đến ngày 14 tháng 7. Bẫy: 18 là ngày rời đi.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày đến.",
       "skillTags": [
         "listening.form",
-        "listening.dates"
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "group": "Questions 1–6: Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "We'd like to arrive on the 14th of July"
+        "quote": "arrive on the 14th of July"
       }
     },
     {
-      "key": "ib-l02-02",
-      "type": "form_completion",
+      "key": "ib-l02h-02",
       "prompt": "Number of nights: ___",
+      "type": "form_completion",
       "answer": [
         "4",
         "four"
       ],
-      "explanationVi": "\"stay for four nights\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không phải 5.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 2,
       "evidence": {
         "ref": "s7",
         "quote": "stay for four nights"
       }
     },
     {
-      "key": "ib-l02-03",
-      "type": "form_completion",
-      "prompt": "Type of room: ___ room",
-      "answer": [
-        "family"
+      "key": "ib-l02h-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is a family room recommended?",
+      "answer": "A child is travelling with two adults.",
+      "options": [
+        "A child is travelling with two adults.",
+        "It is the only room left.",
+        "It has a sea view."
       ],
-      "explanationVi": "Lễ tân đề nghị \"a family room\" và Sarah đồng ý.",
+      "explanationVi": "Vì có trẻ em.",
       "skillTags": [
-        "listening.form"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 3,
       "evidence": {
         "ref": "s12",
-        "quote": "I'd recommend a family room"
+        "quote": "Then I'd recommend a family room."
       }
     },
     {
-      "key": "ib-l02-04",
-      "type": "form_completion",
-      "prompt": "Price per night: £___",
-      "answer": [
-        "95",
-        "ninety-five"
+      "key": "ib-l02h-04",
+      "prompt": "What is the lift's position?",
+      "type": "mcq",
+      "answer": "left of the entrance",
+      "options": [
+        "left of the entrance",
+        "behind the car park",
+        "next to reception on the second floor"
       ],
-      "explanationVi": "Bẫy: giá thường 120 nhưng tháng 7 có ưu đãi còn 95.",
+      "explanationVi": "Cạnh cửa chính.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "just to the left of the front door"
+      }
+    },
+    {
+      "key": "ib-l02h-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Special July price per night: £___",
+      "answer": [
+        "95"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "120 là giá thường.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "evidence": {
         "ref": "s17",
-        "quote": "so it's 95 pounds a night"
+        "quote": "it's 95 pounds a night"
       }
     },
     {
-      "key": "ib-l02-05",
-      "type": "form_completion",
-      "prompt": "Surname: ___",
-      "answer": [
-        "Whitfield"
-      ],
-      "explanationVi": "Đánh vần W-H-I-T-F-I-E-L-D.",
-      "skillTags": [
-        "listening.form",
-        "listening.spelling"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "evidence": {
-        "ref": "s30",
-        "quote": "W-H-I-T-F-I-E-L-D"
-      }
-    },
-    {
-      "key": "ib-l02-06",
-      "type": "form_completion",
-      "prompt": "Deposit: £___",
-      "answer": [
-        "50",
-        "fifty"
-      ],
-      "explanationVi": "\"a deposit of 50 pounds\".",
-      "skillTags": [
-        "listening.form",
-        "listening.numbers"
-      ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "evidence": {
-        "ref": "s35",
-        "quote": "We'll need a deposit of 50 pounds"
-      }
-    },
-    {
-      "key": "ib-l02-07",
+      "key": "ib-l02h-06",
       "type": "mcq",
-      "prompt": "What view will Sarah's room have?",
-      "answer": "a garden view",
-      "explanationVi": "Phòng nhìn ra biển đã hết, lễ tân cho phòng nhìn ra vườn. Bẫy: \"sea view\" được nhắc trước.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What view will the family's room have?",
+      "answer": "the hotel's garden",
       "options": [
-        "a sea view",
-        "a garden view",
-        "a city view"
+        "the sea",
+        "the car park",
+        "the hotel's garden"
       ],
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "explanationVi": "Phòng view biển đã hết.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s21",
         "quote": "I can give you a room with a garden view"
       }
     },
     {
-      "key": "ib-l02-08",
+      "key": "ib-l02h-07",
+      "prompt": "What does the hotel offer for the beach?",
       "type": "mcq",
-      "prompt": "What does the clerk say about parking?",
-      "answer": "It is free for guests.",
-      "explanationVi": "\"It's free for guests.\"",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 1,
+      "answer": "towels on request",
       "options": [
-        "There is no car park.",
-        "It costs extra.",
-        "It is free for guests."
+        "a free bus",
+        "towels on request",
+        "chairs for guests"
       ],
+      "explanationVi": "Hỏi ở quầy.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s24",
-        "quote": "It's free for guests."
+        "ref": "s27",
+        "quote": "We can lend you beach towels"
       }
     },
     {
-      "key": "ib-l02-09",
-      "type": "mcq",
-      "prompt": "What is included in the price?",
-      "answer": "breakfast",
-      "explanationVi": "\"95 pounds a night, including breakfast\".",
+      "key": "ib-l02h-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Guest's surname: ___",
+      "answer": [
+        "Whitfield"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "options": [
-        "dinner",
-        "breakfast",
-        "parking and dinner"
-      ],
       "evidence": {
-        "ref": "s17",
-        "quote": "including breakfast"
+        "ref": "s30",
+        "quote": "W-H-I-T-F-I-E-L-D."
       }
     },
     {
-      "key": "ib-l02-10",
-      "type": "mcq",
-      "prompt": "What can guests do if they arrive before 3 p.m.?",
-      "answer": "leave their bags at reception",
-      "explanationVi": "\"you can leave your bags at reception\". Bẫy: không được nhận phòng sớm.",
+      "key": "ib-l02h-09",
+      "prompt": "Deposit: £___",
+      "type": "form_completion",
+      "answer": [
+        "50",
+        "fifty"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trả bằng thẻ.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "options": [
-        "check in early",
-        "leave their bags at reception",
-        "have lunch at the hotel"
+      "evidence": {
+        "ref": "s35",
+        "quote": "a deposit of 50 pounds"
+      }
+    },
+    {
+      "key": "ib-l02h-10",
+      "prompt": "Earliest check-in time: ___ p.m.",
+      "type": "form_completion",
+      "answer": [
+        "3",
+        "three"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đến sớm thì gửi đồ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "s40",
-        "quote": "you can leave your bags at reception"
+        "quote": "Check-in is from 3 p.m."
       }
     }
   ]

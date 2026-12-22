@@ -132,236 +132,279 @@
   },
   "questions": [
     {
-      "key": "iu-r02-01",
+      "key": "iu-r02h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "How a language gradually dies",
-      "explanationVi": "Đoạn A mô tả quá trình ngôn ngữ mất dần.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A gradual loss measured by what children learn",
       "options": [
-        "Technology as a tool for survival",
-        "Economic reasons for language loss",
-        "Successful revival projects",
-        "How a language gradually dies",
-        "A scientific argument for preservation",
-        "Doubts about intervention",
-        "The history of writing systems"
+        "A gradual loss measured by what children learn",
+        "Digital tools and their limits",
+        "Doubts about stepping in",
+        "Economic pressures on family choices",
+        "Government bans on dialects",
+        "Knowledge that may vanish",
+        "Revival led by speakers",
+        "The world's fastest growing language",
+        "Why grammar becomes simpler"
       ],
-      "group": "Questions 1–6: The passage has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-r02-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Economic reasons for language loss",
-      "explanationVi": "Đoạn B: nguyên nhân kinh tế.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Technology as a tool for survival",
-        "Economic reasons for language loss",
-        "Successful revival projects",
-        "How a language gradually dies",
-        "A scientific argument for preservation",
-        "Doubts about intervention",
-        "The history of writing systems"
-      ]
-    },
-    {
-      "key": "iu-r02-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "A scientific argument for preservation",
-      "explanationVi": "Đoạn C: mất tri thức về môi trường.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Technology as a tool for survival",
-        "Economic reasons for language loss",
-        "Successful revival projects",
-        "How a language gradually dies",
-        "A scientific argument for preservation",
-        "Doubts about intervention",
-        "The history of writing systems"
-      ]
-    },
-    {
-      "key": "iu-r02-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Doubts about intervention",
-      "explanationVi": "Đoạn D: nghi ngờ việc can thiệp.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Technology as a tool for survival",
-        "Economic reasons for language loss",
-        "Successful revival projects",
-        "How a language gradually dies",
-        "A scientific argument for preservation",
-        "Doubts about intervention",
-        "The history of writing systems"
-      ]
-    },
-    {
-      "key": "iu-r02-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Successful revival projects",
-      "explanationVi": "Đoạn E: New Zealand và Wales.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Technology as a tool for survival",
-        "Economic reasons for language loss",
-        "Successful revival projects",
-        "How a language gradually dies",
-        "A scientific argument for preservation",
-        "Doubts about intervention",
-        "The history of writing systems"
-      ]
-    },
-    {
-      "key": "iu-r02-06",
-      "type": "matching_headings",
-      "prompt": "Paragraph F",
-      "answer": "Technology as a tool for survival",
-      "explanationVi": "Đoạn F: công nghệ.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Technology as a tool for survival",
-        "Economic reasons for language loss",
-        "Successful revival projects",
-        "How a language gradually dies",
-        "A scientific argument for preservation",
-        "Doubts about intervention",
-        "The history of writing systems"
-      ]
-    },
-    {
-      "key": "iu-r02-07",
-      "type": "tfng",
-      "prompt": "Languages usually disappear because of a sudden disaster.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn A: không phải thảm hoạ đột ngột mà là chuyển dịch dần.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "not through sudden catastrophe but through a gradual shift"
-      },
-      "group": "Questions 7–10: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "gradual shift"
+      }
     },
     {
-      "key": "iu-r02-08",
-      "type": "tfng",
-      "prompt": "Young people moving to cities often have fewer chances to use their native language.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B: urban migration.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "iu-r02h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Economic pressures on family choices",
+      "options": [
+        "A gradual loss measured by what children learn",
+        "Digital tools and their limits",
+        "Doubts about stepping in",
+        "Economic pressures on family choices",
+        "Government bans on dialects",
+        "Knowledge that may vanish",
+        "Revival led by speakers",
+        "The world's fastest growing language",
+        "Why grammar becomes simpler"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "rarely have the opportunity to use their native language in daily life"
+        "quote": "The causes are largely economic."
       }
     },
     {
-      "key": "iu-r02-09",
-      "type": "tfng",
-      "prompt": "Every government attempt to preserve a language has failed.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: 'sometimes' produced resentment — không phải mọi nỗ lực.",
+      "key": "iu-r02h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Knowledge that may vanish",
+      "options": [
+        "A gradual loss measured by what children learn",
+        "Digital tools and their limits",
+        "Doubts about stepping in",
+        "Economic pressures on family choices",
+        "Government bans on dialects",
+        "Knowledge that may vanish",
+        "Revival led by speakers",
+        "The world's fastest growing language",
+        "Why grammar becomes simpler"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "have sometimes produced resentment"
-      }
-    },
-    {
-      "key": "iu-r02-10",
-      "type": "tfng",
-      "prompt": "Welsh is taught in schools in Scotland.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài chỉ nói Wales.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r02-11",
-      "type": "sentence_completion",
-      "prompt": "Each language encodes knowledge about the local ___.",
-      "answer": [
-        "environment"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "knowledge about the local environment"
-      },
-      "group": "Questions 11–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r02-12",
-      "type": "sentence_completion",
-      "prompt": "Maori immersion schools are called kohanga ___.",
-      "answer": [
-        "reo"
-      ],
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "E",
-        "quote": "kohanga reo"
+        "quote": "losing a language is not merely a cultural loss"
       }
     },
     {
-      "key": "iu-r02-13",
-      "type": "sentence_completion",
-      "prompt": "Speech recognition software is being adapted for languages with few written ___.",
-      "answer": [
-        "resources"
+      "key": "iu-r02h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Doubts about stepping in",
+      "options": [
+        "A gradual loss measured by what children learn",
+        "Digital tools and their limits",
+        "Doubts about stepping in",
+        "Economic pressures on family choices",
+        "Government bans on dialects",
+        "Knowledge that may vanish",
+        "Revival led by speakers",
+        "The world's fastest growing language",
+        "Why grammar becomes simpler"
       ],
-      "explanationVi": "Đoạn F.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "question whether intervention is either possible or desirable"
+      }
+    },
+    {
+      "key": "iu-r02h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Revival led by speakers",
+      "options": [
+        "A gradual loss measured by what children learn",
+        "Digital tools and their limits",
+        "Doubts about stepping in",
+        "Economic pressures on family choices",
+        "Government bans on dialects",
+        "Knowledge that may vanish",
+        "Revival led by speakers",
+        "The world's fastest growing language",
+        "Why grammar becomes simpler"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "there are notable success stories"
+      }
+    },
+    {
+      "key": "iu-r02h-06",
+      "prompt": "Paragraph F",
+      "type": "matching_headings",
+      "answer": "Digital tools and their limits",
+      "options": [
+        "A gradual loss measured by what children learn",
+        "Digital tools and their limits",
+        "Doubts about stepping in",
+        "Economic pressures on family choices",
+        "Government bans on dialects",
+        "Knowledge that may vanish",
+        "Revival led by speakers",
+        "The world's fastest growing language",
+        "Why grammar becomes simpler"
+      ],
+      "explanationVi": "Ý chính đoạn F.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "F",
-        "quote": "few written resources"
+        "quote": "Technology offers further possibilities."
+      }
+    },
+    {
+      "key": "iu-r02h-07",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "A language with more speakers is always safer.",
+      "answer": "FALSE",
+      "explanationVi": "Không phải luôn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "A language with a few thousand speakers of all ages may be safer"
+      }
+    },
+    {
+      "key": "iu-r02h-08",
+      "prompt": "Raising a bilingual child generally means losing one language.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Không cần bỏ.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "does not generally require giving one of them up"
+      }
+    },
+    {
+      "key": "iu-r02h-09",
+      "prompt": "Some government preservation efforts have caused resentment.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "sometimes produced resentment"
+      }
+    },
+    {
+      "key": "iu-r02h-10",
+      "prompt": "Maori is spoken by most New Zealanders.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói đa số.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "raise the number of children who speak Maori"
+      }
+    },
+    {
+      "key": "iu-r02h-11",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Migration to ___ speeds up the shift.",
+      "answer": [
+        "cities"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thành phố.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "leave remote villages for cities"
+      }
+    },
+    {
+      "key": "iu-r02h-12",
+      "prompt": "Languages encode knowledge, such as the uses of ___.",
+      "type": "summary_completion",
+      "answer": [
+        "plants"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thực vật.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "uses of plants"
+      }
+    },
+    {
+      "key": "iu-r02h-13",
+      "prompt": "Recordings of ___ raise questions of ownership.",
+      "type": "summary_completion",
+      "answer": [
+        "elders"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Người cao tuổi.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "F",
+        "quote": "recordings of their elders"
       }
     }
   ]

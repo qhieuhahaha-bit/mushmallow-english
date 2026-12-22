@@ -123,198 +123,210 @@
   },
   "questions": [
     {
-      "key": "iu-linflation-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Inflation is a general rise in ___ over time.",
+      "key": "iu-linflation-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "At 2% inflation, a £100 basket will cost about £___ next year.",
       "answer": [
-        "prices"
+        "102"
       ],
-      "explanationVi": "giá cả.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "a general rise in prices"
-      },
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "iu-linflation-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "At two per cent inflation, a basket costing £100 will cost about £___ next year.",
-      "answer": [
-        "102",
-        "one hundred and two"
-      ],
-      "explanationVi": "khoảng 102 bảng.",
+      "explanationVi": "102.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "about one hundred and two pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "about one hundred and two pounds next year"
+      }
     },
     {
-      "key": "iu-linflation-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "Demand-pull inflation happens when consumers want to buy more than the economy can ___.",
+      "key": "iu-linflation-lectureh-02",
+      "prompt": "Over twenty years money loses roughly a ___ of its value.",
+      "type": "form_completion",
       "answer": [
-        "supply"
+        "third"
       ],
-      "explanationVi": "cung ứng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "1/3.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "roughly a third of its buying power"
+      }
+    },
+    {
+      "key": "iu-linflation-lectureh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why might a household's experience differ from official figures?",
+      "answer": "The figure is an average.",
+      "options": [
+        "The list never changes.",
+        "Households do not buy items.",
+        "The figure is an average."
+      ],
+      "explanationVi": "Con số trung bình.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "Official figures are an average"
+      }
+    },
+    {
+      "key": "iu-linflation-lectureh-04",
+      "prompt": "When does demand-pull inflation tend to appear?",
+      "type": "mcq",
+      "answer": "when people are confident and in work",
+      "options": [
+        "when people are confident and in work",
+        "when wages fall",
+        "when unemployment is high"
+      ],
+      "explanationVi": "Cầu mạnh.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "can supply"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "when unemployment is low, wages are rising"
+      }
     },
     {
-      "key": "iu-linflation-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Cost-push inflation happens when the price of energy or raw ___ rises.",
+      "key": "iu-linflation-lectureh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Price rises caused by higher energy costs are called cost-___ inflation.",
       "answer": [
-        "materials"
+        "push"
       ],
-      "explanationVi": "nguyên liệu.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chi phí đẩy.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "raw materials rises"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "cost-push inflation"
+      }
     },
     {
-      "key": "iu-linflation-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "Higher rates make ___ more expensive.",
+      "key": "iu-linflation-lectureh-06",
+      "prompt": "Central banks usually raise ___ rates.",
+      "type": "form_completion",
       "answer": [
-        "borrowing"
+        "interest"
       ],
-      "explanationVi": "đi vay.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lãi suất.",
       "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "make borrowing more expensive"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-linflation-lecture-06",
-      "type": "mcq",
-      "prompt": "How do central banks usually respond to inflation?",
-      "answer": "raise rates",
-      "explanationVi": "Tăng lãi suất.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
         "quote": "raising interest rates"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "lower rates",
-        "raise rates",
-        "print money"
-      ]
+      }
     },
     {
-      "key": "iu-linflation-lecture-07",
+      "key": "iu-linflation-lectureh-07",
       "type": "mcq",
-      "prompt": "What is a risk of higher interest rates?",
-      "answer": "more unemployment",
-      "explanationVi": "Có thể tăng thất nghiệp.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why must central banks act on forecasts?",
+      "answer": "Rate changes take a long time to work.",
+      "options": [
+        "Data are secret.",
+        "Rate changes take a long time to work.",
+        "Governments demand it."
       ],
-      "difficulty": 2,
+      "explanationVi": "Độ trễ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s6",
-        "quote": "increase unemployment"
-      },
-      "options": [
-        "more unemployment",
-        "lower prices",
-        "more imports"
-      ]
+        "ref": "s5",
+        "quote": "It may take a year or more"
+      }
     },
     {
-      "key": "iu-linflation-lecture-08",
+      "key": "iu-linflation-lectureh-08",
+      "prompt": "Who is likely to gain from inflation?",
       "type": "mcq",
-      "prompt": "Who is hit hardest by inflation?",
-      "answer": "people on fixed incomes",
-      "explanationVi": "Người có thu nhập cố định.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "People on fixed incomes"
-      },
+      "answer": "people with debts",
       "options": [
-        "borrowers",
-        "people on fixed incomes",
-        "firms"
-      ]
-    },
-    {
-      "key": "iu-linflation-lecture-09",
-      "type": "mcq",
-      "prompt": "Why may borrowers benefit?",
-      "answer": "The real value of their debt falls.",
-      "explanationVi": "Giá trị thực của nợ giảm.",
-      "skillTags": [
-        "listening.mcq"
+        "people with debts",
+        "savers",
+        "pensioners"
       ],
-      "difficulty": 2,
+      "explanationVi": "Giá trị nợ giảm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "the real value of their debt falls"
-      },
-      "options": [
-        "Rates fall.",
-        "The real value of their debt falls.",
-        "Prices stop rising."
-      ]
+        "quote": "borrowers may benefit"
+      }
     },
     {
-      "key": "iu-linflation-lecture-10",
-      "type": "mcq",
-      "prompt": "What must students do for next week?",
-      "answer": "read a chapter and prepare two questions",
-      "explanationVi": "Đọc chương và chuẩn bị hai câu hỏi.",
+      "key": "iu-linflation-lectureh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A general fall in prices is called ___.",
+      "answer": [
+        "deflation"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Giảm phát.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s8",
-        "quote": "prepare two questions for the seminar"
-      },
+        "ref": "s9",
+        "quote": "is called deflation"
+      }
+    },
+    {
+      "key": "iu-linflation-lectureh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why do many banks not aim for zero inflation?",
+      "answer": "Falling prices can lead to job cuts.",
       "options": [
-        "write an essay",
-        "read a chapter and prepare two questions",
-        "submit a report"
-      ]
+        "Falling prices can lead to job cuts.",
+        "Zero is impossible to measure.",
+        "Savers would lose."
+      ],
+      "explanationVi": "Tránh giảm phát.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "Firms then sell less and may cut jobs."
+      }
     }
   ]
 }

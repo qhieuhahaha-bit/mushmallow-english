@@ -118,229 +118,267 @@
   },
   "questions": [
     {
-      "key": "ib-r04-01",
+      "key": "ib-r04h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A legend about the first cup",
-      "explanationVi": "Đoạn A kể truyền thuyết.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "answer": "Legend and early popularity",
       "options": [
-        "Tea comes to Europe",
-        "A legend about the first cup",
-        "Types of tea and where it is grown",
-        "Tea and Japanese culture",
-        "Tea and health",
-        "Why tea is expensive"
+        "Legend and early popularity",
+        "A ritual of calm in Japan",
+        "From luxury to everyday drink",
+        "One plant, many kinds",
+        "Possible benefits and limits",
+        "How caffeine was discovered",
+        "The decline of tea houses",
+        "Coffee takes over"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ib-r04-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Tea and Japanese culture",
-      "explanationVi": "Đoạn B nói về trà ở Nhật.",
+      "explanationVi": "Truyền thuyết.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 2,
-      "options": [
-        "Tea comes to Europe",
-        "A legend about the first cup",
-        "Types of tea and where it is grown",
-        "Tea and Japanese culture",
-        "Tea and health",
-        "Why tea is expensive"
-      ]
-    },
-    {
-      "key": "ib-r04-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Tea comes to Europe",
-      "explanationVi": "Đoạn C: trà đến châu Âu.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "Tea comes to Europe",
-        "A legend about the first cup",
-        "Types of tea and where it is grown",
-        "Tea and Japanese culture",
-        "Tea and health",
-        "Why tea is expensive"
-      ]
-    },
-    {
-      "key": "ib-r04-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Types of tea and where it is grown",
-      "explanationVi": "Đoạn D: các loại trà.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "Tea comes to Europe",
-        "A legend about the first cup",
-        "Types of tea and where it is grown",
-        "Tea and Japanese culture",
-        "Tea and health",
-        "Why tea is expensive"
-      ]
-    },
-    {
-      "key": "ib-r04-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Tea and health",
-      "explanationVi": "Đoạn E: sức khoẻ.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "Tea comes to Europe",
-        "A legend about the first cup",
-        "Types of tea and where it is grown",
-        "Tea and Japanese culture",
-        "Tea and health",
-        "Why tea is expensive"
-      ]
-    },
-    {
-      "key": "ib-r04-06",
-      "type": "tfng",
-      "prompt": "Tea was first used as a medicine in China.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "B",
-        "quote": "used as a medicine"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ib-r04-07",
-      "type": "tfng",
-      "prompt": "In Britain, tea was always cheap.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: ban đầu rất đắt.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "C",
-        "quote": "it was very expensive"
+        "ref": "A",
+        "quote": "tea was discovered about five thousand years ago"
       }
     },
     {
-      "key": "ib-r04-08",
-      "type": "tfng",
-      "prompt": "Green tea comes from a different plant from black tea.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: cùng một cây.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ib-r04h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "A ritual of calm in Japan",
+      "options": [
+        "Legend and early popularity",
+        "A ritual of calm in Japan",
+        "From luxury to everyday drink",
+        "One plant, many kinds",
+        "Possible benefits and limits",
+        "How caffeine was discovered",
+        "The decline of tea houses",
+        "Coffee takes over"
       ],
-      "difficulty": 2,
+      "explanationVi": "Trà đạo.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "a special ceremony developed"
+      }
+    },
+    {
+      "key": "ib-r04h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "From luxury to everyday drink",
+      "options": [
+        "Legend and early popularity",
+        "A ritual of calm in Japan",
+        "From luxury to everyday drink",
+        "One plant, many kinds",
+        "Possible benefits and limits",
+        "How caffeine was discovered",
+        "The decline of tea houses",
+        "Coffee takes over"
+      ],
+      "explanationVi": "Từ xa xỉ đến phổ biến.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "At first it was very expensive"
+      }
+    },
+    {
+      "key": "ib-r04h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "One plant, many kinds",
+      "options": [
+        "Legend and early popularity",
+        "A ritual of calm in Japan",
+        "From luxury to everyday drink",
+        "One plant, many kinds",
+        "Possible benefits and limits",
+        "How caffeine was discovered",
+        "The decline of tea houses",
+        "Coffee takes over"
+      ],
+      "explanationVi": "Các loại trà.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
         "quote": "They all come from the same plant"
       }
     },
     {
-      "key": "ib-r04-09",
+      "key": "ib-r04h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Possible benefits and limits",
+      "options": [
+        "Legend and early popularity",
+        "A ritual of calm in Japan",
+        "From luxury to everyday drink",
+        "One plant, many kinds",
+        "Possible benefits and limits",
+        "How caffeine was discovered",
+        "The decline of tea houses",
+        "Coffee takes over"
+      ],
+      "explanationVi": "Sức khoẻ.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "green tea may be good for health"
+      }
+    },
+    {
+      "key": "ib-r04h-06",
       "type": "tfng",
-      "prompt": "Most people in Vietnam prefer green tea.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nói.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Historians have confirmed the story of the emperor.",
+      "answer": "FALSE",
+      "explanationVi": "Chưa xác nhận.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 2
-    },
-    {
-      "key": "ib-r04-10",
-      "type": "sentence_completion",
-      "prompt": "Tea is the second most popular ___ in the world.",
-      "answer": [
-        "drink"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "the second most popular drink"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "Historians cannot be sure that any of this really happened"
+      }
     },
     {
-      "key": "ib-r04-11",
-      "type": "sentence_completion",
-      "prompt": "Buddhist ___ carried tea seeds to Japan.",
+      "key": "ib-r04h-07",
+      "prompt": "Tea was once used in China as a medicine.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "was used as a medicine"
+      }
+    },
+    {
+      "key": "ib-r04h-08",
+      "prompt": "British people drank more tea than the Chinese in the nineteenth century.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không so sánh.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "by the nineteenth century almost everyone drank it"
+      }
+    },
+    {
+      "key": "ib-r04h-09",
+      "prompt": "Herbal teas are made from the leaves of the tea plant.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Hoa quả.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "made from flowers or fruit, not from tea leaves"
+      }
+    },
+    {
+      "key": "ib-r04h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Tea seeds were taken to Japan by Buddhist ___.",
       "answer": [
         "monks"
       ],
-      "explanationVi": "Đoạn B.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nhà sư.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "B",
-        "quote": "Buddhist monks"
+        "quote": "Buddhist monks carried tea seeds to Japan"
       }
     },
     {
-      "key": "ib-r04-12",
-      "type": "sentence_completion",
-      "prompt": "Tea reached Europe in the seventeenth ___.",
+      "key": "ib-r04h-11",
+      "prompt": "Some owners locked tea away from their ___.",
+      "type": "summary_completion",
       "answer": [
-        "century"
+        "servants"
       ],
-      "explanationVi": "Đoạn C.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Người hầu.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "C",
-        "quote": "seventeenth century"
+        "quote": "so that servants could not take it"
       }
     },
     {
-      "key": "ib-r04-13",
-      "type": "sentence_completion",
-      "prompt": "Drinking too much tea can make it difficult to ___.",
+      "key": "ib-r04h-12",
+      "prompt": "Tea bushes often grow on ___ in warm, wet places.",
+      "type": "summary_completion",
       "answer": [
-        "sleep"
+        "hills"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đồi.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "often on hills"
+      }
+    },
+    {
+      "key": "ib-r04h-13",
+      "prompt": "Adding a lot of ___ can reduce the health benefit.",
+      "type": "summary_completion",
+      "answer": [
+        "sugar"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đường.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "difficult to sleep"
+        "quote": "a large amount of sugar can cancel out some of the benefit"
       }
     }
   ]

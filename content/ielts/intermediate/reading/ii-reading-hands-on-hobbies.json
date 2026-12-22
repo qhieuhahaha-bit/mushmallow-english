@@ -118,239 +118,242 @@
   },
   "questions": [
     {
-      "key": "ii-r07-01",
+      "key": "ii-r07h-01",
       "type": "mcq",
-      "prompt": "What are teachers noticing about craft classes?",
-      "answer": "Young adults are joining",
-      "explanationVi": "Đoạn A.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is video learning often insufficient?",
+      "answer": "It cannot correct a learner's mistakes.",
+      "options": [
+        "Experts refuse to film.",
+        "It is too expensive.",
+        "It cannot correct a learner's mistakes."
+      ],
+      "explanationVi": "Cần người chỉnh.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "Fewer people attend",
-        "Young adults are joining",
-        "Only older people attend",
-        "Classes are closing"
-      ],
       "evidence": {
         "ref": "A",
-        "quote": "many of them young adults who have never made anything before"
-      },
-      "group": "Questions 1–5: Choose the correct letter, A, B, C or D."
-    },
-    {
-      "key": "ii-r07-02",
-      "type": "mcq",
-      "prompt": "Why does making something reduce worry?",
-      "answer": "It requires concentration",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 3,
-      "options": [
-        "It requires concentration",
-        "It is very easy",
-        "It is done alone",
-        "It is expensive"
-      ],
-      "evidence": {
-        "ref": "B",
-        "quote": "requires concentration, which leaves little room for worries"
+        "quote": "A teacher can notice that someone is holding a needle awkwardly"
       }
     },
     {
-      "key": "ii-r07-03",
+      "key": "ii-r07h-02",
+      "prompt": "What do researchers remain unsure about?",
       "type": "mcq",
-      "prompt": "What happened to some members of the pottery studio?",
-      "answer": "They started selling their work",
-      "explanationVi": "Đoạn C.",
+      "answer": "the cause of the calmer feeling",
+      "options": [
+        "how long sessions last",
+        "the cause of the calmer feeling",
+        "whether people feel calm"
+      ],
+      "explanationVi": "Chưa rõ nguyên nhân.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "it is not clear whether the hobby itself or simply the break from work"
+      }
+    },
+    {
+      "key": "ii-r07h-03",
+      "prompt": "What can happen when a hobby becomes a business?",
+      "type": "mcq",
+      "answer": "It may give less pleasure.",
       "options": [
-        "They left the class",
-        "They started selling their work",
-        "They moved away",
-        "They became teachers"
+        "It always brings friends.",
+        "It may give less pleasure.",
+        "It becomes cheaper."
       ],
+      "explanationVi": "Áp lực.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "several have started selling their work"
+        "quote": "enjoy the activity less once customers are waiting"
       }
     },
     {
-      "key": "ii-r07-04",
+      "key": "ii-r07h-04",
+      "prompt": "What does a shared workshop offer?",
       "type": "mcq",
-      "prompt": "What do teachers advise beginners to do?",
-      "answer": "Start with something simple and cheap",
-      "explanationVi": "Đoạn D.",
+      "answer": "access to tools for a fee",
+      "options": [
+        "access to tools for a fee",
+        "free materials",
+        "private lessons at home"
+      ],
+      "explanationVi": "Dùng chung.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "Buy expensive tools",
-        "Start with something simple and cheap",
-        "Join several classes",
-        "Copy a friend"
-      ],
       "evidence": {
         "ref": "D",
-        "quote": "start with something simple and cheap"
+        "quote": "members pay a monthly fee to use tools"
       }
     },
     {
-      "key": "ii-r07-05",
+      "key": "ii-r07h-05",
+      "prompt": "What advice is given about choosing a hobby?",
       "type": "mcq",
-      "prompt": "According to experts, the best hobby is",
-      "answer": "the one you will continue",
-      "explanationVi": "Đoạn E.",
+      "answer": "Try several before deciding.",
+      "options": [
+        "Copy a friend's choice.",
+        "Try several before deciding.",
+        "Pick the most useful one."
+      ],
+      "explanationVi": "Thử nhiều.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "the cheapest one",
-        "the one you will continue",
-        "the one friends choose",
-        "the most difficult one"
-      ],
       "evidence": {
         "ref": "E",
-        "quote": "the one you will actually continue"
+        "quote": "it is worth trying several activities"
       }
     },
     {
-      "key": "ii-r07-06",
+      "key": "ii-r07h-06",
       "type": "tfng",
-      "prompt": "Craft classes are attracting new students.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Many new craft students are young adults.",
       "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "are attracting new students"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ii-r07-07",
-      "type": "tfng",
-      "prompt": "Researchers know exactly why crafts make people feel calmer.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: chưa rõ nguyên nhân.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3,
-      "evidence": {
-        "ref": "B",
-        "quote": "it is not clear whether the hobby itself"
+        "quote": "many of them young adults"
       }
     },
     {
-      "key": "ii-r07-08",
+      "key": "ii-r07h-07",
+      "prompt": "Pottery is more calming than knitting.",
       "type": "tfng",
-      "prompt": "Equipment for crafts can be expensive.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3,
-      "evidence": {
-        "ref": "D",
-        "quote": "Equipment can be expensive"
-      }
-    },
-    {
-      "key": "ii-r07-09",
-      "type": "tfng",
-      "prompt": "Most craft teachers work in big cities.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nói nơi làm việc của giáo viên.",
+      "explanationVi": "Không so sánh.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 3
-    },
-    {
-      "key": "ii-r07-10",
-      "type": "sentence_completion",
-      "prompt": "Teachers say people want a break from ___.",
-      "answer": [
-        "technology"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
-        "ref": "A",
-        "quote": "a break from technology"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ii-r07-11",
-      "type": "sentence_completion",
-      "prompt": "In one studio, members meet ___ to share tips.",
-      "answer": [
-        "weekly"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "meet weekly to share tips"
+        "ref": "B",
+        "quote": "people feel calmer and more satisfied after a session"
       }
     },
     {
-      "key": "ii-r07-12",
-      "type": "sentence_completion",
-      "prompt": "A busy job leaves little ___ at the end of the day.",
-      "answer": [
-        "energy"
-      ],
-      "explanationVi": "Đoạn D.",
+      "key": "ii-r07h-08",
+      "prompt": "Classes are equally easy to find everywhere.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Ngoại ô khó hơn.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "D",
-        "quote": "leaves little energy"
+        "quote": "not always easy to find outside big cities"
       }
     },
     {
-      "key": "ii-r07-13",
-      "type": "sentence_completion",
-      "prompt": "A hobby should be a pleasure, not another ___ on a long list.",
-      "answer": [
-        "task"
-      ],
-      "explanationVi": "Đoạn E.",
+      "key": "ii-r07h-09",
+      "prompt": "Teachers suggest buying good tools before the first lesson.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Ngược lại.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "start with something simple and cheap before investing in tools"
+      }
+    },
+    {
+      "key": "ii-r07h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Many find the steady ___ of repeated actions soothing.",
+      "answer": [
+        "rhythm"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nhịp.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "have a steady rhythm"
+      }
+    },
+    {
+      "key": "ii-r07h-11",
+      "prompt": "A retired ___ might teach a student to choose wood.",
+      "type": "summary_completion",
+      "answer": [
+        "carpenter"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thợ mộc.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "A retired carpenter"
+      }
+    },
+    {
+      "key": "ii-r07h-12",
+      "prompt": "Some libraries lend ___ machines.",
+      "type": "summary_completion",
+      "answer": [
+        "sewing"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Máy may.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "lend sewing machines"
+      }
+    },
+    {
+      "key": "ii-r07h-13",
+      "prompt": "Keeping early work shows how much has been ___.",
+      "type": "summary_completion",
+      "answer": [
+        "learned"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tiến bộ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "not another task on a long list"
+        "quote": "how much has been learned"
       }
     }
   ]

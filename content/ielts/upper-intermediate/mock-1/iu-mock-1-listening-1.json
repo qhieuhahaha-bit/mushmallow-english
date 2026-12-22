@@ -169,207 +169,207 @@
   },
   "questions": [
     {
-      "key": "iu-lmock-1-1-01",
-      "type": "sentence_completion",
-      "prompt": "Surname: ___",
+      "key": "iu-lmock-1-1h-01",
+      "type": "form_completion",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Caller's surname: ___",
       "answer": [
         "Whitaker"
       ],
-      "explanationVi": "W-H-I-T-A-K-E-R.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần W-H-I-T-A-K-E-R.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "That's W-H-I-T-A-K-E-R"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "Sam Whitaker."
+      }
     },
     {
-      "key": "iu-lmock-1-1-02",
-      "type": "sentence_completion",
-      "prompt": "Street: ___ Lane",
-      "answer": [
-        "Mill"
-      ],
-      "explanationVi": "Mill Lane.",
-      "skillTags": [
-        "listening.form"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "flat on Mill Lane"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lmock-1-1-03",
-      "type": "sentence_completion",
+      "key": "iu-lmock-1-1h-02",
       "prompt": "Monthly rent: £___",
+      "type": "form_completion",
       "answer": [
-        "950",
-        "nine hundred and fifty",
-        "nine hundred fifty"
+        "950"
       ],
-      "explanationVi": "nine hundred and fifty pounds.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "950.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "nine hundred and fifty pounds a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The rent is nine hundred and fifty pounds a month"
+      }
     },
     {
-      "key": "iu-lmock-1-1-04",
-      "type": "sentence_completion",
-      "prompt": "Deposit: ___ month's rent",
+      "key": "iu-lmock-1-1h-03",
+      "prompt": "The deposit is held by an independent ___.",
+      "type": "form_completion",
       "answer": [
-        "one",
-        "1"
+        "scheme"
       ],
-      "explanationVi": "one month's rent.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bên thứ ba giữ.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "a deposit of one month's rent"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "it's held by an independent scheme"
+      }
     },
     {
-      "key": "iu-lmock-1-1-05",
-      "type": "sentence_completion",
-      "prompt": "Floor: the ___ floor",
+      "key": "iu-lmock-1-1h-04",
+      "prompt": "Utility included in the rent: ___",
+      "type": "form_completion",
       "answer": [
-        "third",
-        "3rd",
-        "3",
-        "the third",
-        "the 3rd"
+        "water"
       ],
-      "explanationVi": "third floor.",
-      "skillTags": [
-        "listening.form"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "on the third floor"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lmock-1-1-06",
-      "type": "sentence_completion",
-      "prompt": "Nearest bus stop: ___ minutes' walk",
-      "answer": [
-        "two",
-        "2"
-      ],
-      "explanationVi": "two-minute walk.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Điện và internet trả riêng.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s11",
-        "quote": "a two-minute walk away"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lmock-1-1-07",
-      "type": "mcq",
-      "prompt": "What is included in the rent?",
-      "answer": "water",
-      "explanationVi": "Chỉ có nước.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
         "quote": "Water is included"
-      },
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "water",
-        "electricity",
-        "internet"
-      ]
+      }
     },
     {
-      "key": "iu-lmock-1-1-08",
-      "type": "mcq",
-      "prompt": "What furniture is in the living room?",
-      "answer": "a sofa",
-      "explanationVi": "Phòng khách có ghế sofa.",
+      "key": "iu-lmock-1-1h-05",
+      "prompt": "The flat is on the ___ floor.",
+      "type": "form_completion",
+      "answer": [
+        "third",
+        "3rd"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Có thang máy.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s9",
-        "quote": "the living room has a sofa"
-      },
-      "options": [
-        "a table",
-        "a sofa",
-        "a bed"
-      ]
+        "ref": "s7",
+        "quote": "The flat is on the third floor"
+      }
     },
     {
-      "key": "iu-lmock-1-1-09",
+      "key": "iu-lmock-1-1h-06",
       "type": "mcq",
-      "prompt": "When will Sam view the flat?",
-      "answer": "Saturday at 10",
-      "explanationVi": "Sam chọn thứ Bảy lúc 10 giờ.",
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "prompt": "What does Jess say about the furniture?",
+      "answer": "Some rooms have none.",
+      "options": [
+        "A wardrobe is provided.",
+        "Some rooms have none.",
+        "The flat is completely empty."
+      ],
+      "explanationVi": "Bếp và phòng khách có đồ.",
       "skillTags": [
         "listening.mcq",
-        "listening.times"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s14",
-        "quote": "Saturday at ten would be better for me"
-      },
-      "options": [
-        "Thursday at 11.30",
-        "Saturday at 10",
-        "Saturday at 11.30"
-      ]
+        "ref": "s9",
+        "quote": "but the bedrooms are empty"
+      }
     },
     {
-      "key": "iu-lmock-1-1-10",
+      "key": "iu-lmock-1-1h-07",
+      "prompt": "When is the street busy?",
       "type": "mcq",
-      "prompt": "What should Sam bring to the viewing?",
-      "answer": "identification",
-      "explanationVi": "Mang giấy tờ tuỳ thân.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "early in the day",
+      "options": [
+        "at weekends",
+        "early in the day",
+        "late in the evening"
       ],
-      "difficulty": 2,
+      "explanationVi": "Gần trường tiểu học.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "it's busy first thing in the morning"
+      }
+    },
+    {
+      "key": "iu-lmock-1-1h-08",
+      "prompt": "What do cyclists and drivers have in common?",
+      "type": "mcq",
+      "answer": "There is somewhere for both, but drivers pay separately.",
+      "options": [
+        "Both must rent a space.",
+        "There is somewhere for both, but drivers pay separately.",
+        "Neither can park at the building."
+      ],
+      "explanationVi": "Chỗ đỗ xe thuê riêng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s11",
+        "quote": "a few parking spaces that are let separately"
+      }
+    },
+    {
+      "key": "iu-lmock-1-1h-09",
+      "prompt": "Why does Sam prefer Saturday?",
+      "type": "mcq",
+      "answer": "There will be natural light and no work clash.",
+      "options": [
+        "There will be natural light and no work clash.",
+        "The other slot has been taken.",
+        "Jess will be there in person."
+      ],
+      "explanationVi": "Thứ Năm làm đến sáu giờ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s14",
+        "quote": "I'd prefer to see the place in daylight"
+      }
+    },
+    {
+      "key": "iu-lmock-1-1h-10",
+      "prompt": "What extra documents are needed only if Sam wants to take the flat?",
+      "type": "mcq",
+      "answer": "references",
+      "options": [
+        "references",
+        "a bank statement",
+        "identification"
+      ],
+      "explanationVi": "ID cần ngay buổi xem.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s17",
-        "quote": "please bring some identification to the viewing"
-      },
-      "options": [
-        "a deposit",
-        "identification",
-        "a reference letter"
-      ]
+        "quote": "we'll also ask for a reference from your employer"
+      }
     }
   ]
 }

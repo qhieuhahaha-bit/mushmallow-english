@@ -129,204 +129,212 @@
   },
   "questions": [
     {
-      "key": "ib-lcalm-workshop-01",
-      "type": "sentence_completion",
-      "prompt": "The workshop starts at ___ o'clock.",
+      "key": "ib-lcalm-workshoph-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Laura's previous job: ___",
       "answer": [
-        "2",
-        "two"
+        "nurse"
       ],
-      "explanationVi": "Hai giờ.",
-      "skillTags": [
-        "listening.completion",
-        "listening.times"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "from two o'clock"
-      },
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      "explanationVi": "Công việc cũ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "I used to be a nurse"
+      }
     },
     {
-      "key": "ib-lcalm-workshop-02",
-      "type": "sentence_completion",
-      "prompt": "The workshop lasts ___ hour.",
+      "key": "ib-lcalm-workshoph-02",
+      "prompt": "The sessions happen every ___.",
+      "type": "form_completion",
       "answer": [
-        "1",
-        "one"
+        "Thursday"
       ],
-      "explanationVi": "Một giờ.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lịch hằng tuần.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "one hour"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "every Thursday for six weeks"
+      }
     },
     {
-      "key": "ib-lcalm-workshop-03",
-      "type": "sentence_completion",
-      "prompt": "The course runs for ___ weeks.",
-      "answer": [
-        "6",
-        "six"
-      ],
-      "explanationVi": "Sáu tuần.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "for six weeks"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lcalm-workshop-04",
-      "type": "sentence_completion",
-      "prompt": "Please bring a bottle of ___.",
-      "answer": [
-        "water"
-      ],
-      "explanationVi": "Một chai nước.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "a bottle of water"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lcalm-workshop-05",
-      "type": "sentence_completion",
-      "prompt": "The workshop costs £___ each week.",
-      "answer": [
-        "8",
-        "eight"
-      ],
-      "explanationVi": "Tám bảng.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "eight pounds each week"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lcalm-workshop-06",
+      "key": "ib-lcalm-workshoph-03",
       "type": "mcq",
-      "prompt": "What is the first thing they will learn?",
-      "answer": "slow breathing",
-      "explanationVi": "Hít thở chậm.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does Laura say about attendance?",
+      "answer": "Coming to every session is not required.",
+      "options": [
+        "Latecomers cannot join.",
+        "You must book all six weeks.",
+        "Coming to every session is not required."
+      ],
+      "explanationVi": "Không bắt buộc.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "You don't have to come to all of the sessions"
+      }
+    },
+    {
+      "key": "ib-lcalm-workshoph-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Second activity: a walk in the ___",
+      "answer": [
+        "garden"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hoạt động thứ hai.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "First, we will practise slow breathing"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "a walk",
-        "slow breathing",
-        "group talk"
-      ]
+        "quote": "a short walk in the garden"
+      }
     },
     {
-      "key": "ib-lcalm-workshop-07",
+      "key": "ib-lcalm-workshoph-05",
       "type": "mcq",
-      "prompt": "Who does not pay?",
-      "answer": "students",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should someone with long-lasting worries also do?",
+      "answer": "see a medical professional",
+      "options": [
+        "join a second group",
+        "practise on the bus",
+        "see a medical professional"
+      ],
+      "explanationVi": "Khoá học không phải điều trị.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "please do speak to a doctor as well"
+      }
+    },
+    {
+      "key": "ib-lcalm-workshoph-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Participants do not need to bring a ___.",
+      "answer": [
+        "mat",
+        "mats"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đã có sẵn.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "We have mats for everyone"
+      }
+    },
+    {
+      "key": "ib-lcalm-workshoph-07",
+      "prompt": "Weekly price for non-students: £___",
+      "type": "form_completion",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Sinh viên miễn phí.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "free for students"
-      },
-      "options": [
-        "teachers",
-        "students",
-        "children only"
-      ]
+        "quote": "costs eight pounds each week"
+      }
     },
     {
-      "key": "ib-lcalm-workshop-08",
+      "key": "ib-lcalm-workshoph-08",
       "type": "mcq",
-      "prompt": "Where is the garden?",
-      "answer": "behind the main building",
-      "explanationVi": "Sau toà nhà chính.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "behind the main building"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Where will people go in wet weather?",
+      "answer": "an upstairs room",
       "options": [
-        "behind the main building",
-        "next to the cafe",
-        "on the first floor"
-      ]
-    },
-    {
-      "key": "ib-lcalm-workshop-09",
-      "type": "mcq",
-      "prompt": "Where will they go if it rains?",
-      "answer": "Room Four",
-      "explanationVi": "Phòng Bốn.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "we will stay in Room Four"
-      },
-      "options": [
+        "an upstairs room",
         "the cafe",
-        "Room Four",
-        "the garden"
-      ]
+        "under the trees"
+      ],
+      "explanationVi": "\"first floor\" = tầng trên.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "we will stay in Room Four, which is on the first floor"
+      }
     },
     {
-      "key": "ib-lcalm-workshop-10",
+      "key": "ib-lcalm-workshoph-09",
+      "prompt": "What do many people find difficult?",
       "type": "mcq",
-      "prompt": "When does the cafe close?",
-      "answer": "four o'clock",
-      "explanationVi": "Bốn giờ.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "paying attention to sounds and sights",
+      "options": [
+        "paying attention to sounds and sights",
+        "sitting on a mat",
+        "walking slowly"
       ],
-      "difficulty": 2,
+      "explanationVi": "Khó hơn tưởng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "try to notice three things you can hear"
+      }
+    },
+    {
+      "key": "ib-lcalm-workshoph-10",
+      "prompt": "What are cafe earnings used for?",
+      "type": "mcq",
+      "answer": "activities for elderly residents",
+      "options": [
+        "activities for elderly residents",
+        "buying new mats",
+        "paying the volunteers"
+      ],
+      "explanationVi": "\"elderly\" = older people.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "It closes at four o'clock"
-      },
-      "options": [
-        "three o'clock",
-        "four o'clock",
-        "five o'clock"
-      ]
+        "quote": "the money helps to pay for activities for older people"
+      }
     }
   ]
 }

@@ -118,234 +118,268 @@
   },
   "questions": [
     {
-      "key": "ad-r09-01",
+      "key": "ad-r09h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A technology that has become affordable",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Cheap testing that runs ahead of understanding",
       "options": [
-        "A technology that has become affordable",
-        "Why the results are easy to misread",
-        "Where testing is clearly useful",
-        "Questions about confidentiality",
-        "Possibilities and fears about editing",
-        "Why genes are unimportant",
-        "A history of laboratory instruments"
+        "Ancestry as a school subject",
+        "Cheap testing that runs ahead of understanding",
+        "Choices about future generations",
+        "Clinical uses that need support",
+        "Data that concern more than one person",
+        "The history of saliva",
+        "Why a percentage can mislead",
+        "Why laboratories are closing"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r09-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Why the results are easy to misread",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "A technology that has become affordable",
-        "Why the results are easy to misread",
-        "Where testing is clearly useful",
-        "Questions about confidentiality",
-        "Possibilities and fears about editing",
-        "Why genes are unimportant",
-        "A history of laboratory instruments"
-      ]
-    },
-    {
-      "key": "ad-r09-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Where testing is clearly useful",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A technology that has become affordable",
-        "Why the results are easy to misread",
-        "Where testing is clearly useful",
-        "Questions about confidentiality",
-        "Possibilities and fears about editing",
-        "Why genes are unimportant",
-        "A history of laboratory instruments"
-      ]
-    },
-    {
-      "key": "ad-r09-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Questions about confidentiality",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A technology that has become affordable",
-        "Why the results are easy to misread",
-        "Where testing is clearly useful",
-        "Questions about confidentiality",
-        "Possibilities and fears about editing",
-        "Why genes are unimportant",
-        "A history of laboratory instruments"
-      ]
-    },
-    {
-      "key": "ad-r09-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Possibilities and fears about editing",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A technology that has become affordable",
-        "Why the results are easy to misread",
-        "Where testing is clearly useful",
-        "Questions about confidentiality",
-        "Possibilities and fears about editing",
-        "Why genes are unimportant",
-        "A history of laboratory instruments"
-      ]
-    },
-    {
-      "key": "ad-r09-06",
-      "type": "tfng",
-      "prompt": "A high-risk result means that disease is certain.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: không có nghĩa chắc chắn.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "does not mean that disease is certain"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-r09-07",
-      "type": "tfng",
-      "prompt": "In a few conditions a single mutation largely determines risk.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "a single mutation largely determines risk"
-      }
-    },
-    {
-      "key": "ad-r09-08",
-      "type": "tfng",
-      "prompt": "Results reveal information about relatives who have not consented.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "relatives who have not consented to be tested"
-      }
-    },
-    {
-      "key": "ad-r09-09",
-      "type": "tfng",
-      "prompt": "Gene editing is already widely used before birth.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài chỉ nói 'có thể trong tương lai'.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r09-10",
-      "type": "sentence_completion",
-      "prompt": "Consumers send a ___ sample.",
-      "answer": [
-        "saliva"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "send a saliva sample"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "outpaced public understanding"
+      }
     },
     {
-      "key": "ad-r09-11",
-      "type": "sentence_completion",
-      "prompt": "Common conditions are influenced by many ___.",
-      "answer": [
-        "genes"
+      "key": "ad-r09h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Why a percentage can mislead",
+      "options": [
+        "Ancestry as a school subject",
+        "Cheap testing that runs ahead of understanding",
+        "Choices about future generations",
+        "Clinical uses that need support",
+        "Data that concern more than one person",
+        "The history of saliva",
+        "Why a percentage can mislead",
+        "Why laboratories are closing"
       ],
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn B.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "influenced by many genes"
+        "quote": "Such reports are easily misunderstood."
       }
     },
     {
-      "key": "ad-r09-12",
-      "type": "sentence_completion",
-      "prompt": "Testing should be accompanied by ___.",
-      "answer": [
-        "counselling"
+      "key": "ad-r09h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Clinical uses that need support",
+      "options": [
+        "Ancestry as a school subject",
+        "Cheap testing that runs ahead of understanding",
+        "Choices about future generations",
+        "Clinical uses that need support",
+        "Data that concern more than one person",
+        "The history of saliva",
+        "Why a percentage can mislead",
+        "Why laboratories are closing"
       ],
-      "explanationVi": "Đoạn C.",
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "accompanied by counselling"
+        "quote": "testing should be accompanied by counselling"
       }
     },
     {
-      "key": "ad-r09-13",
-      "type": "sentence_completion",
-      "prompt": "Public debate must ___ any widespread use.",
-      "answer": [
-        "precede"
+      "key": "ad-r09h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Data that concern more than one person",
+      "options": [
+        "Ancestry as a school subject",
+        "Cheap testing that runs ahead of understanding",
+        "Choices about future generations",
+        "Clinical uses that need support",
+        "Data that concern more than one person",
+        "The history of saliva",
+        "Why a percentage can mislead",
+        "Why laboratories are closing"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Genetic data are uniquely personal"
+      }
+    },
+    {
+      "key": "ad-r09h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Choices about future generations",
+      "options": [
+        "Ancestry as a school subject",
+        "Cheap testing that runs ahead of understanding",
+        "Choices about future generations",
+        "Clinical uses that need support",
+        "Data that concern more than one person",
+        "The history of saliva",
+        "Why a percentage can mislead",
+        "Why laboratories are closing"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "must precede"
+        "quote": "gene-editing techniques"
+      }
+    },
+    {
+      "key": "ad-r09h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Many consumer tests read every part of a person's genome.",
+      "answer": "FALSE",
+      "explanationVi": "Chỉ một số vị trí.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "do not in fact read the whole genome"
+      }
+    },
+    {
+      "key": "ad-r09h-07",
+      "prompt": "Predictions may be weaker for people outside European ancestry.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "considerably less accurate"
+      }
+    },
+    {
+      "key": "ad-r09h-08",
+      "prompt": "Counsellors usually advise against surgery.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói khuyên phản đối.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "in some cases, surgery"
+      }
+    },
+    {
+      "key": "ad-r09h-09",
+      "prompt": "Removing names fully protects the people in a database.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Vẫn nhận diện được.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "offers weaker protection than might be expected"
+      }
+    },
+    {
+      "key": "ad-r09h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "A rise of fifty per cent on two in a hundred gives ___ in a hundred.",
+      "answer": [
+        "three",
+        "3"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nguy cơ tuyệt đối.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "only three in a hundred"
+      }
+    },
+    {
+      "key": "ad-r09h-11",
+      "prompt": "Consumer results should be confirmed by a clinical ___.",
+      "type": "summary_completion",
+      "answer": [
+        "laboratory"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phòng xét nghiệm.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "confirmed by a clinical laboratory"
+      }
+    },
+    {
+      "key": "ad-r09h-12",
+      "prompt": "Altering an ___ could affect later generations.",
+      "type": "summary_completion",
+      "answer": [
+        "embryo"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phôi.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "altering an embryo"
+      }
+    },
+    {
+      "key": "ad-r09h-13",
+      "prompt": "Wealthy-only treatments could make health differences more ___.",
+      "type": "summary_completion",
+      "answer": [
+        "entrenched"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cố hữu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "still more entrenched"
       }
     }
   ]

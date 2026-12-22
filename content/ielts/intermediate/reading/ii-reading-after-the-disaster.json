@@ -118,239 +118,242 @@
   },
   "questions": [
     {
-      "key": "ii-r10-01",
+      "key": "ii-r10h-01",
       "type": "mcq",
-      "prompt": "What is most important after a disaster?",
-      "answer": "the first hours",
-      "explanationVi": "Đoạn A.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is information often poor in the first hours?",
+      "answer": "Communication and access are disrupted.",
+      "options": [
+        "Officials withhold it.",
+        "Residents refuse to talk.",
+        "Communication and access are disrupted."
+      ],
+      "explanationVi": "Liên lạc, đường sá bị cắt.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "the first hours",
-        "the first year",
-        "the next season",
-        "the final report"
-      ],
       "evidence": {
         "ref": "A",
-        "quote": "the first hours are the most important"
-      },
-      "group": "Questions 1–5: Choose the correct letter, A, B, C or D."
+        "quote": "Telephone lines may be down"
+      }
     },
     {
-      "key": "ii-r10-02",
+      "key": "ii-r10h-02",
+      "prompt": "What does a warning need in order to be useful?",
       "type": "mcq",
-      "prompt": "What can earthquake sensors do?",
-      "answer": "send an alert before strong shaking arrives",
-      "explanationVi": "Đoạn B.",
+      "answer": "to be received and understood",
+      "options": [
+        "to be sent by mobile only",
+        "to be received and understood",
+        "to use costly technology"
+      ],
+      "explanationVi": "Nhận và hiểu.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "stop the shaking",
-        "send an alert before strong shaking arrives",
-        "repair roads",
-        "measure rainfall"
-      ],
       "evidence": {
         "ref": "B",
-        "quote": "send an alert a few seconds before strong shaking arrives"
+        "quote": "A warning has value only if people receive it and understand it."
       }
     },
     {
-      "key": "ii-r10-03",
+      "key": "ii-r10h-03",
+      "prompt": "Why do planners provide shelters that take animals?",
       "type": "mcq",
-      "prompt": "Why do some people refuse to evacuate?",
-      "answer": "They worry about property or pets",
-      "explanationVi": "Đoạn C.",
+      "answer": "Some people will not leave their pets.",
+      "options": [
+        "Some people will not leave their pets.",
+        "Animals help rescuers.",
+        "Farmers demand it."
+      ],
+      "explanationVi": "Lo cho thú cưng.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "They worry about property or pets",
-        "They like storms",
-        "They have no phones",
-        "They are told to stay"
-      ],
       "evidence": {
         "ref": "C",
-        "quote": "worry about their property or pets"
+        "quote": "they worry about their property or pets"
       }
     },
     {
-      "key": "ii-r10-04",
+      "key": "ii-r10h-04",
+      "prompt": "What problem can donated items cause?",
       "type": "mcq",
-      "prompt": "According to aid agencies, cash payments can be",
-      "answer": "more efficient than goods when markets work",
-      "explanationVi": "Đoạn D.",
+      "answer": "They may clog storage and use staff time.",
+      "options": [
+        "They may clog storage and use staff time.",
+        "They raise local prices.",
+        "They are often stolen."
+      ],
+      "explanationVi": "\"clog\" = block.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "more efficient than goods when markets work",
-        "illegal",
-        "always dangerous",
-        "slower than goods"
-      ],
       "evidence": {
         "ref": "D",
-        "quote": "can be more efficient than sending goods"
+        "quote": "Piles of unsuitable clothing may block warehouses"
       }
     },
     {
-      "key": "ii-r10-05",
+      "key": "ii-r10h-05",
+      "prompt": "What is suggested about rebuilding?",
       "type": "mcq",
-      "prompt": "What do experts advise about rebuilding?",
-      "answer": "Make communities safer",
-      "explanationVi": "Đoạn E.",
+      "answer": "It should reduce future risk.",
+      "options": [
+        "It should be done within weeks.",
+        "It should copy the old town exactly.",
+        "It should reduce future risk."
+      ],
+      "explanationVi": "An toàn hơn.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "Build in the same places",
-        "Make communities safer",
-        "Wait ten years",
-        "Use cheap materials"
-      ],
       "evidence": {
         "ref": "E",
         "quote": "rebuilding should make communities safer"
       }
     },
     {
-      "key": "ii-r10-06",
+      "key": "ii-r10h-06",
       "type": "tfng",
-      "prompt": "Communities that prepared in advance usually respond faster.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Local people often know which residents need help.",
       "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "usually respond faster"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "know who lives in each building"
+      }
     },
     {
-      "key": "ii-r10-07",
+      "key": "ii-r10h-07",
+      "prompt": "Hurricane forecasts give less notice than earthquake sensors.",
       "type": "tfng",
-      "prompt": "Every country can afford early warning technology.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn B: không phải nước nào cũng đủ khả năng.",
+      "explanationVi": "Bão được báo trước nhiều ngày.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "Not every country can afford such technology"
+        "quote": "forecasters can warn people days ahead"
       }
     },
     {
-      "key": "ii-r10-08",
+      "key": "ii-r10h-08",
+      "prompt": "Cash aid is better than goods in every situation.",
       "type": "tfng",
-      "prompt": "Planners prepare shelters that accept animals.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
+      "answer": "FALSE",
+      "explanationVi": "Không phải mọi trường hợp.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
-      "evidence": {
-        "ref": "C",
-        "quote": "shelters that accept animals"
-      }
-    },
-    {
-      "key": "ii-r10-09",
-      "type": "tfng",
-      "prompt": "Most survivors recover completely within a month.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không đưa số liệu.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3
-    },
-    {
-      "key": "ii-r10-10",
-      "type": "sentence_completion",
-      "prompt": "Rescue teams search for ___.",
-      "answer": [
-        "survivors"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "search for survivors"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ii-r10-11",
-      "type": "sentence_completion",
-      "prompt": "Planners organise ___ for people without cars.",
-      "answer": [
-        "buses"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "organise buses"
-      }
-    },
-    {
-      "key": "ii-r10-12",
-      "type": "sentence_completion",
-      "prompt": "After a disaster, food, clean water and ___ are needed first.",
-      "answer": [
-        "medicine"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "D",
-        "quote": "Food, clean water and medicine"
+        "quote": "delivering goods directly may still be the only way"
       }
     },
     {
-      "key": "ii-r10-13",
-      "type": "sentence_completion",
-      "prompt": "Many survivors experience ___ long after the event.",
-      "answer": [
-        "stress"
-      ],
-      "explanationVi": "Đoạn E.",
+      "key": "ii-r10h-09",
+      "prompt": "Most survivors recover from stress within a year.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói mốc một năm.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "E",
-        "quote": "experience stress long after the event"
+        "quote": "many survivors experience stress long after the event"
+      }
+    },
+    {
+      "key": "ii-r10h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Regular ___ help people react without thinking.",
+      "answer": [
+        "drills"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Diễn tập.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Regular drills teach people"
+      }
+    },
+    {
+      "key": "ii-r10h-11",
+      "prompt": "Families can pack a bag containing documents, medicine and a ___.",
+      "type": "summary_completion",
+      "answer": [
+        "torch"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đèn pin.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "documents, medicine and a torch"
+      }
+    },
+    {
+      "key": "ii-r10h-12",
+      "prompt": "Some communities set up ___ so residents can influence rebuilding.",
+      "type": "summary_completion",
+      "answer": [
+        "committees"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Uỷ ban.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "Some communities form committees"
+      }
+    },
+    {
+      "key": "ii-r10h-13",
+      "prompt": "Lessons from a disaster should be ___ down.",
+      "type": "summary_completion",
+      "answer": [
+        "written"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ghi lại.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "should be written down"
       }
     }
   ]

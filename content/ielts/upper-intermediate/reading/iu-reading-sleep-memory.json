@@ -132,254 +132,257 @@
   },
   "questions": [
     {
-      "key": "iu-r03-01",
+      "key": "iu-r03h-01",
       "type": "tfng",
-      "prompt": "Sleep is a period when the brain is completely inactive.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Scientists have long had a detailed understanding of sleep and memory.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn A: không phải thời kỳ không hoạt động.",
+      "explanationVi": "Chỉ gần đây.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "rather than being a period of inactivity"
-      },
-      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "only recently begun to understand"
+      }
     },
     {
-      "key": "iu-r03-02",
+      "key": "iu-r03h-02",
+      "prompt": "Night-time brain patterns are often shorter versions of daytime ones.",
       "type": "tfng",
-      "prompt": "In the study, all volunteers were allowed to sleep.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: một nửa được ngủ, nửa còn lại thức.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "compressed into a much shorter time"
+      }
+    },
+    {
+      "key": "iu-r03h-03",
+      "prompt": "Studies agree closely on how large the benefit is.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Khác nhiều.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "Half were allowed to sleep"
+        "quote": "varies considerably between studies"
       }
     },
     {
-      "key": "iu-r03-03",
+      "key": "iu-r03h-04",
+      "prompt": "REM sleep is more common later in the night.",
       "type": "tfng",
-      "prompt": "Slow-wave sleep occurs mainly in the first half of the night.",
       "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "mainly in the first half of the night"
+        "quote": "more frequent towards morning"
       }
     },
     {
-      "key": "iu-r03-04",
+      "key": "iu-r03h-05",
+      "prompt": "Students who nap get higher exam grades.",
       "type": "tfng",
-      "prompt": "Students who sleep less always get lower grades.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài nói chiến lược thường phản tác dụng, không nói 'always' hay điểm số cụ thể.",
+      "explanationVi": "Không nói điểm thi.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r03-05",
-      "type": "tfng",
-      "prompt": "Short naps of about twenty minutes can improve alertness.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "around twenty minutes have been shown to improve alertness"
+        "quote": "Naps may also help."
       }
     },
     {
-      "key": "iu-r03-06",
-      "type": "sentence_completion",
-      "prompt": "Sleep strengthens some memories and ___ others.",
-      "answer": [
-        "discards"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "strengthens some memories and discards others"
-      },
-      "group": "Questions 6–9: Complete the notes. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r03-07",
-      "type": "sentence_completion",
-      "prompt": "The process by which memories are strengthened is called ___.",
+      "key": "iu-r03h-06",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "The strengthening of memories is called ___.",
       "answer": [
         "consolidation"
       ],
-      "explanationVi": "Đoạn B.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Củng cố.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "B",
-        "quote": "The process is known as consolidation"
+        "quote": "The process is known as consolidation."
       }
     },
     {
-      "key": "iu-r03-08",
-      "type": "sentence_completion",
-      "prompt": "REM sleep is thought to support creative thinking and ___ memory.",
+      "key": "iu-r03h-07",
+      "prompt": "Sleep cycles last about an hour and a ___.",
+      "type": "summary_completion",
       "answer": [
-        "emotional"
+        "half"
       ],
-      "explanationVi": "Đoạn C.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "90 phút.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "C",
-        "quote": "creative thinking and emotional memory"
+        "quote": "an hour and a half"
       }
     },
     {
-      "key": "iu-r03-09",
-      "type": "sentence_completion",
-      "prompt": "Late studying is often ___ because fatigue reduces concentration.",
+      "key": "iu-r03h-08",
+      "prompt": "A tired brain takes in information less ___.",
+      "type": "summary_completion",
       "answer": [
-        "counterproductive"
+        "readily"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kém hơn.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
-        "quote": "often counterproductive"
+        "quote": "less readily"
       }
     },
     {
-      "key": "iu-r03-10",
-      "type": "mcq",
-      "prompt": "What is the main point of paragraph A?",
-      "answer": "Sleep has a role in memory.",
-      "explanationVi": "Đoạn A nối giấc ngủ với trí nhớ.",
+      "key": "iu-r03h-09",
+      "prompt": "Longer naps may leave people heavy and ___.",
+      "type": "summary_completion",
+      "answer": [
+        "confused"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lơ mơ.",
       "skillTags": [
-        "reading.mcq"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "options": [
-        "Sleep has a role in memory.",
-        "Memory is not important.",
-        "People sleep too much.",
-        "Information is easy to remember."
-      ],
-      "evidence": {
-        "ref": "A",
-        "quote": "how closely sleep is linked to memory"
-      },
-      "group": "Questions 10–14: Choose the correct letter."
-    },
-    {
-      "key": "iu-r03-11",
-      "type": "mcq",
-      "prompt": "What did the word-pair study show?",
-      "answer": "Sleepers remembered more pairs.",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Sleepers remembered more pairs.",
-        "Everyone remembered equally.",
-        "Those awake remembered more.",
-        "Word pairs are difficult."
-      ],
-      "evidence": {
-        "ref": "B",
-        "quote": "those who had slept remembered significantly more pairs"
-      }
-    },
-    {
-      "key": "iu-r03-12",
-      "type": "mcq",
-      "prompt": "According to paragraph D, studying late is",
-      "answer": "often counterproductive",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 4,
-      "options": [
-        "a reliable strategy",
-        "often counterproductive",
-        "necessary for good grades",
-        "recommended by scientists"
-      ],
-      "evidence": {
-        "ref": "D",
-        "quote": "this strategy is often counterproductive"
-      }
-    },
-    {
-      "key": "iu-r03-13",
-      "type": "mcq",
-      "prompt": "What do researchers advise about napping?",
-      "answer": "Nap early if at all.",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Nap late in the afternoon.",
-        "Never nap.",
-        "Nap early if at all.",
-        "Nap for two hours."
-      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "nap early if they nap at all"
+        "quote": "heavy and confused"
       }
     },
     {
-      "key": "iu-r03-14",
+      "key": "iu-r03h-10",
       "type": "mcq",
-      "prompt": "Which question is still unanswered according to paragraph F?",
-      "answer": "How the brain decides which memories to keep",
-      "explanationVi": "Đoạn F.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What did the word-pair study show?",
+      "answer": "Sleeping participants recalled more.",
+      "options": [
+        "Sleeping participants recalled more.",
+        "Waking participants learned faster.",
+        "Both groups performed equally."
+      ],
+      "explanationVi": "Ngủ giúp nhớ.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "remembered significantly more pairs"
+      }
+    },
+    {
+      "key": "iu-r03h-11",
+      "prompt": "What is said about the laboratory studies?",
+      "type": "mcq",
+      "answer": "Their material is simpler than real courses.",
       "options": [
-        "Why people sleep at night",
-        "How the brain decides which memories to keep",
-        "Whether sleep is necessary",
-        "How long adults should sleep"
+        "They involve thousands.",
+        "They test only typing.",
+        "Their material is simpler than real courses."
       ],
+      "explanationVi": "Hạn chế.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "far simpler than a university course"
+      }
+    },
+    {
+      "key": "iu-r03h-12",
+      "prompt": "Why is rising two hours early a concern?",
+      "type": "mcq",
+      "answer": "A large share of REM may be lost.",
+      "options": [
+        "Deep sleep disappears entirely.",
+        "Cycles become longer.",
+        "A large share of REM may be lost."
+      ],
+      "explanationVi": "Mất REM.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "may lose a large part of their REM sleep"
+      }
+    },
+    {
+      "key": "iu-r03h-13",
+      "prompt": "What revision plan is advised?",
+      "type": "mcq",
+      "answer": "spreading work over weeks",
+      "options": [
+        "learning only after naps",
+        "spreading work over weeks",
+        "studying through the night"
+      ],
+      "explanationVi": "Chia đều.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "spread revision over several weeks"
+      }
+    },
+    {
+      "key": "iu-r03h-14",
+      "prompt": "What is the writer's view of sleep-learning devices?",
+      "type": "mcq",
+      "answer": "They should be treated carefully.",
+      "options": [
+        "They are harmful.",
+        "They are proven.",
+        "They should be treated carefully."
+      ],
+      "explanationVi": "Thận trọng.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "F",
-        "quote": "exactly how the brain decides which memories to keep"
+        "quote": "should therefore be regarded with caution"
       }
     }
   ]

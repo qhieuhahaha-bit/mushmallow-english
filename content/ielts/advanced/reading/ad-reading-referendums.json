@@ -56,229 +56,267 @@
   },
   "questions": [
     {
-      "key": "ad-r02-01",
+      "key": "ad-r02h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "Praise for the people's direct voice",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "The case for a direct voice",
       "options": [
-        "Why the outcome may be hard to reverse",
-        "Praise for the people's direct voice",
-        "Mixed national experiences",
-        "Doubts about whether trust will be restored",
-        "Possible reforms to reduce risks",
-        "Referendums are cheap to run"
+        "A history of Swiss banking",
+        "A symptom of wider discontent",
+        "Safeguards that carry their own risks",
+        "Simplification and its hazards",
+        "The case for a direct voice",
+        "The cost of printing ballot papers",
+        "Why results differ between countries",
+        "Why voting should be compulsory"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r02-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Why the outcome may be hard to reverse",
-      "explanationVi": "Đoạn B: điểm yếu, kết quả khó đảo ngược.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Why the outcome may be hard to reverse",
-        "Praise for the people's direct voice",
-        "Mixed national experiences",
-        "Doubts about whether trust will be restored",
-        "Possible reforms to reduce risks",
-        "Referendums are cheap to run"
-      ]
-    },
-    {
-      "key": "ad-r02-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Mixed national experiences",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why the outcome may be hard to reverse",
-        "Praise for the people's direct voice",
-        "Mixed national experiences",
-        "Doubts about whether trust will be restored",
-        "Possible reforms to reduce risks",
-        "Referendums are cheap to run"
-      ]
-    },
-    {
-      "key": "ad-r02-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Possible reforms to reduce risks",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why the outcome may be hard to reverse",
-        "Praise for the people's direct voice",
-        "Mixed national experiences",
-        "Doubts about whether trust will be restored",
-        "Possible reforms to reduce risks",
-        "Referendums are cheap to run"
-      ]
-    },
-    {
-      "key": "ad-r02-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Doubts about whether trust will be restored",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why the outcome may be hard to reverse",
-        "Praise for the people's direct voice",
-        "Mixed national experiences",
-        "Doubts about whether trust will be restored",
-        "Possible reforms to reduce risks",
-        "Referendums are cheap to run"
-      ]
-    },
-    {
-      "key": "ad-r02-06",
-      "type": "tfng",
-      "prompt": "Supporters say a referendum can give a decision legitimacy.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "confers a legitimacy that no parliament can match"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-r02-07",
-      "type": "tfng",
-      "prompt": "A referendum allows voters to express nuanced views.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: nuance bị mất.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "nuance is lost"
+        "quote": "purest form of democracy"
       }
     },
     {
-      "key": "ad-r02-08",
-      "type": "tfng",
-      "prompt": "Swiss referendums take place within a tradition of consensus.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-r02h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Simplification and its hazards",
+      "options": [
+        "A history of Swiss banking",
+        "A symptom of wider discontent",
+        "Safeguards that carry their own risks",
+        "Simplification and its hazards",
+        "The case for a direct voice",
+        "The cost of printing ballot papers",
+        "Why results differ between countries",
+        "Why voting should be compulsory"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "critics point to several weaknesses"
+      }
+    },
+    {
+      "key": "ad-r02h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Why results differ between countries",
+      "options": [
+        "A history of Swiss banking",
+        "A symptom of wider discontent",
+        "Safeguards that carry their own risks",
+        "Simplification and its hazards",
+        "The case for a direct voice",
+        "The cost of printing ballot papers",
+        "Why results differ between countries",
+        "Why voting should be compulsory"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "a tradition of consensus"
+        "quote": "Experience varies widely."
       }
     },
     {
-      "key": "ad-r02-09",
+      "key": "ad-r02h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Safeguards that carry their own risks",
+      "options": [
+        "A history of Swiss banking",
+        "A symptom of wider discontent",
+        "Safeguards that carry their own risks",
+        "Simplification and its hazards",
+        "The case for a direct voice",
+        "The cost of printing ballot papers",
+        "Why results differ between countries",
+        "Why voting should be compulsory"
+      ],
+      "explanationVi": "Ý chính đoạn D.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "propose reforms"
+      }
+    },
+    {
+      "key": "ad-r02h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "A symptom of wider discontent",
+      "options": [
+        "A history of Swiss banking",
+        "A symptom of wider discontent",
+        "Safeguards that carry their own risks",
+        "Simplification and its hazards",
+        "The case for a direct voice",
+        "The cost of printing ballot papers",
+        "Why results differ between countries",
+        "Why voting should be compulsory"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "broader anxiety about representative democracy"
+      }
+    },
+    {
+      "key": "ad-r02h-06",
       "type": "tfng",
-      "prompt": "Citizens' assemblies are cheaper than referendums.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Không so sánh chi phí.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Turnout in some referendums has been higher than in general elections.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "has exceeded that at general elections"
+      }
     },
     {
-      "key": "ad-r02-10",
-      "type": "sentence_completion",
-      "prompt": "In a referendum, complex questions must be reduced to a yes-or-no ___.",
-      "answer": [
-        "choice"
-      ],
-      "explanationVi": "Đoạn B.",
+      "key": "ad-r02h-07",
+      "prompt": "Voters always answer only the question on the ballot.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Không luôn.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "yes-or-no choice"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ad-r02-11",
-      "type": "sentence_completion",
-      "prompt": "Some propose a minimum ___ for constitutional change.",
-      "answer": [
-        "turnout"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "minimum turnout"
+        "quote": "express dissatisfaction with a government on matters unrelated"
       }
     },
     {
-      "key": "ad-r02-12",
-      "type": "sentence_completion",
-      "prompt": "Citizens' assemblies involve randomly selected ___.",
-      "answer": [
-        "participants"
-      ],
-      "explanationVi": "Đoạn D.",
+      "key": "ad-r02h-08",
+      "prompt": "Swiss voters are better informed than voters elsewhere.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không so sánh.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
-        "ref": "D",
-        "quote": "randomly selected participants"
+        "ref": "C",
+        "quote": "Switzerland, where citizens are asked to vote"
       }
     },
     {
-      "key": "ad-r02-13",
-      "type": "sentence_completion",
-      "prompt": "Declining trust in parties is a symptom of ___.",
-      "answer": [
-        "disillusionment"
-      ],
-      "explanationVi": "Đoạn E.",
+      "key": "ad-r02h-09",
+      "prompt": "A high turnout requirement can encourage people to stay away.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "encourage opponents to stay at home"
+      }
+    },
+    {
+      "key": "ad-r02h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Politicians are hardly ___ when rules about their own elections are at stake.",
+      "answer": [
+        "disinterested"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trung lập.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "can hardly be regarded as disinterested"
+      }
+    },
+    {
+      "key": "ad-r02h-11",
+      "prompt": "A ___ majority may bind a country for decades.",
+      "type": "summary_completion",
+      "answer": [
+        "narrow"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sít sao.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "a narrow majority can bind"
+      }
+    },
+    {
+      "key": "ad-r02h-12",
+      "prompt": "A supermajority lets a ___ block change.",
+      "type": "summary_completion",
+      "answer": [
+        "minority"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thiểu số.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "gives a minority the power"
+      }
+    },
+    {
+      "key": "ad-r02h-13",
+      "prompt": "Representative bodies allow bargaining and ___.",
+      "type": "summary_completion",
+      "answer": [
+        "compromise"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thoả hiệp.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "disillusionment"
+        "quote": "bargaining and compromise"
       }
     }
   ]

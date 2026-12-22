@@ -143,202 +143,195 @@
   },
   "questions": [
     {
-      "key": "t1-ad-lausterity-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Austerity means reducing government ___ to bring down a deficit.",
+      "key": "t1-ad-lausterity-lectureh-01",
+      "type": "form_completion",
+      "group": "Questions 31–40: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Austerity aims to reduce a budget ___.",
       "answer": [
-        "spending"
+        "deficit"
       ],
-      "explanationVi": "reduction of government spending.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thâm hụt.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s1",
-        "quote": "reduction of government spending"
-      },
-      "group": "Questions 31–35: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "to bring down a budget deficit"
+      }
     },
     {
-      "key": "t1-ad-lausterity-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "The modern debate began after the financial crisis of ___.",
+      "key": "t1-ad-lausterity-lectureh-02",
+      "prompt": "Before 2010, heavy borrowing was used to rescue ___.",
+      "type": "form_completion",
       "answer": [
-        "2008"
+        "banks"
       ],
-      "explanationVi": "financial crisis of 2008.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cứu ngân hàng.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "financial crisis of 2008"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "borrowed heavily to rescue their banks"
+      }
     },
     {
-      "key": "t1-ad-lausterity-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "By 2010 several countries had debts of more than ___ per cent of national income.",
-      "answer": [
-        "90",
-        "ninety"
-      ],
-      "explanationVi": "more than ninety per cent.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "more than ninety per cent of national income"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ad-lausterity-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Supporters feared that markets would lose ___ in countries that borrowed too much.",
+      "key": "t1-ad-lausterity-lectureh-03",
+      "prompt": "Supporters feared a loss of market ___.",
+      "type": "form_completion",
       "answer": [
         "confidence"
       ],
-      "explanationVi": "markets would lose confidence.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Niềm tin thị trường.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
         "quote": "markets would lose confidence"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "t1-ad-lausterity-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "In southern Europe, unemployment among young people exceeded ___ per cent.",
+      "key": "t1-ad-lausterity-lectureh-04",
+      "prompt": "Some argued that less state borrowing leaves room for private firms to ___.",
+      "type": "form_completion",
       "answer": [
-        "40",
-        "forty"
+        "invest"
       ],
-      "explanationVi": "exceeded forty per cent.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đầu tư tư nhân.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "leaves more room for private firms to invest"
+      }
+    },
+    {
+      "key": "t1-ad-lausterity-lectureh-05",
+      "prompt": "In southern Europe, over 40% of ___ people had no work.",
+      "type": "form_completion",
+      "answer": [
+        "young"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thanh niên.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "exceeded forty per cent"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "unemployment among young people exceeded forty per cent"
+      }
     },
     {
-      "key": "t1-ad-lausterity-lecture-06",
-      "type": "mcq",
-      "prompt": "What did critics say about cutting spending during a downturn?",
-      "answer": "It reduces demand and can slow growth.",
-      "explanationVi": "Giảm cầu, làm chậm tăng trưởng.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "t1-ad-lausterity-lectureh-06",
+      "prompt": "The 2010 study's spreadsheet contained an ___.",
+      "type": "form_completion",
+      "answer": [
+        "error"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "cutting spending during a downturn reduces demand"
-      },
-      "group": "Questions 36–40: Choose the correct letter, A, B or C.",
-      "options": [
-        "It always reduces the deficit.",
-        "It reduces demand and can slow growth.",
-        "It increases confidence immediately."
-      ]
-    },
-    {
-      "key": "t1-ad-lausterity-lecture-07",
-      "type": "mcq",
-      "prompt": "What was later found about the 2010 study?",
-      "answer": "It contained a calculation error.",
-      "explanationVi": "Lỗi tính toán trong bảng tính.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lỗi tính toán.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "a calculation error in the spreadsheet"
-      },
-      "options": [
-        "It had used too few countries.",
-        "It contained a calculation error.",
-        "It had been published twice."
-      ]
+        "quote": "found a calculation error in the spreadsheet"
+      }
     },
     {
-      "key": "t1-ad-lausterity-lecture-08",
-      "type": "mcq",
-      "prompt": "When was the damage to growth smaller?",
-      "answer": "when austerity was gradual and interest rates were low",
-      "explanationVi": "Cắt giảm dần, lãi suất thấp.",
+      "key": "t1-ad-lausterity-lectureh-07",
+      "prompt": "Borrowing can be made cheaper only if rates are not near ___.",
+      "type": "form_completion",
+      "answer": [
+        "zero"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Gần 0.",
       "skillTags": [
-        "listening.mcq",
-        "listening.paraphrase"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "introduced gradually and when interest rates were low"
-      },
-      "options": [
-        "when cuts were sudden",
-        "when austerity was gradual and interest rates were low",
-        "when taxes were cut"
-      ]
+        "quote": "only if rates are not already close to zero"
+      }
     },
     {
-      "key": "t1-ad-lausterity-lecture-09",
-      "type": "mcq",
-      "prompt": "Who is affected more by cuts in public services?",
-      "answer": "poorer households",
-      "explanationVi": "Hộ nghèo chịu ảnh hưởng nhiều hơn.",
+      "key": "t1-ad-lausterity-lectureh-08",
+      "prompt": "The effect on households depends on which ___ are chosen.",
+      "type": "form_completion",
+      "answer": [
+        "measures"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Biện pháp.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "affect poorer households more than wealthier ones"
-      },
-      "options": [
-        "wealthier households",
-        "poorer households",
-        "large companies"
-      ]
+        "quote": "which measures a particular government chooses"
+      }
     },
     {
-      "key": "t1-ad-lausterity-lecture-10",
-      "type": "mcq",
-      "prompt": "What do many economists now recommend?",
-      "answer": "protecting investment in infrastructure and training",
-      "explanationVi": "Bảo vệ đầu tư hạ tầng và đào tạo.",
+      "key": "t1-ad-lausterity-lectureh-09",
+      "prompt": "Investment in ___ and training should be protected.",
+      "type": "form_completion",
+      "answer": [
+        "infrastructure"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hạ tầng.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
         "quote": "protecting investment in infrastructure and training"
-      },
-      "options": [
-        "stopping all spending",
-        "protecting investment in infrastructure and training",
-        "raising all taxes"
-      ]
+      }
+    },
+    {
+      "key": "t1-ad-lausterity-lectureh-10",
+      "prompt": "Students should note which ___ each author values most.",
+      "type": "form_completion",
+      "answer": [
+        "evidence"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bằng chứng.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "what evidence each author treats as most important"
+      }
     }
   ]
 }

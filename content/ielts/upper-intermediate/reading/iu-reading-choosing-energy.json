@@ -108,234 +108,267 @@
   },
   "questions": [
     {
-      "key": "iu-r11-01",
+      "key": "iu-r11h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "Constraints on choice",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Limits set by place and past decisions",
       "options": [
-        "Constraints on choice",
-        "A fall in costs",
-        "The problem of reliability",
-        "A divisive option",
-        "The importance of stable policy",
-        "The history of electricity",
-        "A guide to home wiring"
+        "A contested low-carbon source",
+        "Falling prices and the barrier of upfront payment",
+        "Household energy bills explained",
+        "How solar panels are made",
+        "Limits set by place and past decisions",
+        "The challenge of supply that varies",
+        "The end of fossil fuel exports",
+        "The value of predictable rules"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-r11-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "A fall in costs",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Constraints on choice",
-        "A fall in costs",
-        "The problem of reliability",
-        "A divisive option",
-        "The importance of stable policy",
-        "The history of electricity",
-        "A guide to home wiring"
-      ]
-    },
-    {
-      "key": "iu-r11-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "The problem of reliability",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Constraints on choice",
-        "A fall in costs",
-        "The problem of reliability",
-        "A divisive option",
-        "The importance of stable policy",
-        "The history of electricity",
-        "A guide to home wiring"
-      ]
-    },
-    {
-      "key": "iu-r11-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "A divisive option",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Constraints on choice",
-        "A fall in costs",
-        "The problem of reliability",
-        "A divisive option",
-        "The importance of stable policy",
-        "The history of electricity",
-        "A guide to home wiring"
-      ]
-    },
-    {
-      "key": "iu-r11-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "The importance of stable policy",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Constraints on choice",
-        "A fall in costs",
-        "The problem of reliability",
-        "A divisive option",
-        "The importance of stable policy",
-        "The history of electricity",
-        "A guide to home wiring"
-      ]
-    },
-    {
-      "key": "iu-r11-06",
-      "type": "tfng",
-      "prompt": "Geography can limit a country's energy options.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "Geography, existing infrastructure and public opinion all limit the options"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "Governments rarely choose their energy supply freely."
+      }
     },
     {
-      "key": "iu-r11-07",
-      "type": "tfng",
-      "prompt": "Solar panels have become more expensive over the past fifteen years.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: rẻ hơn.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "iu-r11h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Falling prices and the barrier of upfront payment",
+      "options": [
+        "A contested low-carbon source",
+        "Falling prices and the barrier of upfront payment",
+        "Household energy bills explained",
+        "How solar panels are made",
+        "Limits set by place and past decisions",
+        "The challenge of supply that varies",
+        "The end of fossil fuel exports",
+        "The value of predictable rules"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "have become far cheaper"
+        "quote": "Cost has changed dramatically."
       }
     },
     {
-      "key": "iu-r11-08",
-      "type": "tfng",
-      "prompt": "Nuclear power depends on the weather.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D.",
+      "key": "iu-r11h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "The challenge of supply that varies",
+      "options": [
+        "A contested low-carbon source",
+        "Falling prices and the barrier of upfront payment",
+        "Household energy bills explained",
+        "How solar panels are made",
+        "Limits set by place and past decisions",
+        "The challenge of supply that varies",
+        "The end of fossil fuel exports",
+        "The value of predictable rules"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "does not depend on the weather"
-      }
-    },
-    {
-      "key": "iu-r11-09",
-      "type": "tfng",
-      "prompt": "Carbon pricing is used by most governments.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nói số lượng.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r11-10",
-      "type": "sentence_completion",
-      "prompt": "Some countries rely on ___ power because of mountains and rivers.",
-      "answer": [
-        "hydroelectric"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "rely on hydroelectric power"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r11-11",
-      "type": "sentence_completion",
-      "prompt": "Planners need storage or links to neighbouring ___.",
-      "answer": [
-        "grids"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "neighbouring grids"
+        "quote": "Reliability is where the difficulty lies."
       }
     },
     {
-      "key": "iu-r11-12",
-      "type": "sentence_completion",
-      "prompt": "The handling of radioactive ___ remains a concern.",
-      "answer": [
-        "waste"
+      "key": "iu-r11h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "A contested low-carbon source",
+      "options": [
+        "A contested low-carbon source",
+        "Falling prices and the barrier of upfront payment",
+        "Household energy bills explained",
+        "How solar panels are made",
+        "Limits set by place and past decisions",
+        "The challenge of supply that varies",
+        "The end of fossil fuel exports",
+        "The value of predictable rules"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "radioactive waste"
+        "quote": "Nuclear power divides opinion."
       }
     },
     {
-      "key": "iu-r11-13",
-      "type": "sentence_completion",
-      "prompt": "Sudden reversals can deter ___.",
-      "answer": [
-        "investors"
+      "key": "iu-r11h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "The value of predictable rules",
+      "options": [
+        "A contested low-carbon source",
+        "Falling prices and the barrier of upfront payment",
+        "Household energy bills explained",
+        "How solar panels are made",
+        "Limits set by place and past decisions",
+        "The challenge of supply that varies",
+        "The end of fossil fuel exports",
+        "The value of predictable rules"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "deter investors"
+        "quote": "stable, long-term rules may matter as much"
+      }
+    },
+    {
+      "key": "iu-r11h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Importers may produce energy at home partly for security.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "for reasons of security"
+      }
+    },
+    {
+      "key": "iu-r11h-07",
+      "prompt": "Solar farms always take several years to build.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Có thể dưới 1 năm.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "a solar farm may be built in less than a year"
+      }
+    },
+    {
+      "key": "iu-r11h-08",
+      "prompt": "Smaller reactors are already cheap to mass-produce.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Chưa chứng minh.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "have yet to show that they can be produced cheaply"
+      }
+    },
+    {
+      "key": "iu-r11h-09",
+      "prompt": "Most voters support taxes on fuel.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói đa số.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "A tax on fuel that offers households nothing in return"
+      }
+    },
+    {
+      "key": "iu-r11h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Making more panels taught factories to use less ___.",
+      "answer": [
+        "material"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vật liệu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "use less material"
+      }
+    },
+    {
+      "key": "iu-r11h-11",
+      "prompt": "The most worrying case is a still, cold ___ evening.",
+      "type": "summary_completion",
+      "answer": [
+        "winter"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mùa đông.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "evening in winter"
+      }
+    },
+    {
+      "key": "iu-r11h-12",
+      "prompt": "Some gas stations are paid to stay ___ even when idle.",
+      "type": "summary_completion",
+      "answer": [
+        "ready"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sẵn sàng.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "to remain ready"
+      }
+    },
+    {
+      "key": "iu-r11h-13",
+      "prompt": "A fixed price promise helps developers obtain ___.",
+      "type": "summary_completion",
+      "answer": [
+        "loans"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vay vốn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "to obtain loans"
       }
     }
   ]

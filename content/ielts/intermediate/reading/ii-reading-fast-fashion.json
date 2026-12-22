@@ -118,123 +118,153 @@
   },
   "questions": [
     {
-      "key": "ii-r04-01",
+      "key": "ii-r04h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A new way of selling clothes",
-      "explanationVi": "Đoạn A giới thiệu mô hình thời trang nhanh.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
+      "answer": "A new speed of production",
       "options": [
-        "How shoppers are responding",
-        "Why people like cheap clothes",
-        "A new way of selling clothes",
-        "Environmental and human costs",
-        "Where unwanted clothes end up",
-        "The history of designer clothes"
+        "A new speed of production",
+        "Why shoppers are attracted",
+        "Damage that the price hides",
+        "What happens after disposal",
+        "Alternatives and their limits",
+        "The history of cotton farming",
+        "How designers are trained",
+        "Fashion shows around the world"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ii-r04-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Why people like cheap clothes",
-      "explanationVi": "Đoạn B: sức hấp dẫn của quần áo rẻ.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "How shoppers are responding",
-        "Why people like cheap clothes",
-        "A new way of selling clothes",
-        "Environmental and human costs",
-        "Where unwanted clothes end up",
-        "The history of designer clothes"
-      ]
-    },
-    {
-      "key": "ii-r04-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Environmental and human costs",
-      "explanationVi": "Đoạn C: chi phí ẩn.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "How shoppers are responding",
-        "Why people like cheap clothes",
-        "A new way of selling clothes",
-        "Environmental and human costs",
-        "Where unwanted clothes end up",
-        "The history of designer clothes"
-      ]
-    },
-    {
-      "key": "ii-r04-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Where unwanted clothes end up",
-      "explanationVi": "Đoạn D: rác thải dệt may.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "How shoppers are responding",
-        "Why people like cheap clothes",
-        "A new way of selling clothes",
-        "Environmental and human costs",
-        "Where unwanted clothes end up",
-        "The history of designer clothes"
-      ]
-    },
-    {
-      "key": "ii-r04-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "How shoppers are responding",
-      "explanationVi": "Đoạn E: thay đổi thói quen.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "How shoppers are responding",
-        "Why people like cheap clothes",
-        "A new way of selling clothes",
-        "Environmental and human costs",
-        "Where unwanted clothes end up",
-        "The history of designer clothes"
-      ]
-    },
-    {
-      "key": "ii-r04-06",
-      "type": "tfng",
-      "prompt": "Some companies introduce hundreds of new styles every week.",
-      "answer": "TRUE",
       "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "This business model, known as fast fashion"
+      }
+    },
+    {
+      "key": "ii-r04h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Why shoppers are attracted",
+      "options": [
+        "A new speed of production",
+        "Why shoppers are attracted",
+        "Damage that the price hides",
+        "What happens after disposal",
+        "Alternatives and their limits",
+        "The history of cotton farming",
+        "How designers are trained",
+        "Fashion shows around the world"
+      ],
+      "explanationVi": "Sức hút.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The attraction for shoppers is obvious."
+      }
+    },
+    {
+      "key": "ii-r04h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Damage that the price hides",
+      "options": [
+        "A new speed of production",
+        "Why shoppers are attracted",
+        "Damage that the price hides",
+        "What happens after disposal",
+        "Alternatives and their limits",
+        "The history of cotton farming",
+        "How designers are trained",
+        "Fashion shows around the world"
+      ],
+      "explanationVi": "Chi phí ẩn.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "there are hidden costs"
+      }
+    },
+    {
+      "key": "ii-r04h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "What happens after disposal",
+      "options": [
+        "A new speed of production",
+        "Why shoppers are attracted",
+        "Damage that the price hides",
+        "What happens after disposal",
+        "Alternatives and their limits",
+        "The history of cotton farming",
+        "How designers are trained",
+        "Fashion shows around the world"
+      ],
+      "explanationVi": "Rác thải.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "The problem does not end when the clothes are sold."
+      }
+    },
+    {
+      "key": "ii-r04h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Alternatives and their limits",
+      "options": [
+        "A new speed of production",
+        "Why shoppers are attracted",
+        "Damage that the price hides",
+        "What happens after disposal",
+        "Alternatives and their limits",
+        "The history of cotton farming",
+        "How designers are trained",
+        "Fashion shows around the world"
+      ],
+      "explanationVi": "Giải pháp.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "Some shoppers are therefore changing their habits."
+      }
+    },
+    {
+      "key": "ii-r04h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Fast-fashion firms make more of the designs that sell well.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "hundreds of new styles every week"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "order more of whatever sells"
+      }
     },
     {
-      "key": "ii-r04-07",
+      "key": "ii-r04h-07",
+      "prompt": "People today wear each garment more often than before.",
       "type": "tfng",
-      "prompt": "People wear each item many times before buying new ones.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn B: chỉ mặc vài lần.",
+      "explanationVi": "Ít hơn.",
       "skillTags": [
         "reading.tfng"
       ],
@@ -245,99 +275,107 @@
       }
     },
     {
-      "key": "ii-r04-08",
+      "key": "ii-r04h-08",
+      "prompt": "Factory wages have risen recently in many countries.",
       "type": "tfng",
-      "prompt": "Most used clothes are recycled.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói về tăng lương.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "workers are paid very low wages"
+      }
+    },
+    {
+      "key": "ii-r04h-09",
+      "prompt": "All clothes given to charity are sold in local shops.",
+      "type": "tfng",
       "answer": "FALSE",
-      "explanationVi": "Đoạn D: chỉ một phần nhỏ.",
+      "explanationVi": "Nhiều được gửi ra nước ngoài.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "Only a small proportion of used clothes is recycled"
+        "quote": "charity shops receive more than they can sell"
       }
     },
     {
-      "key": "ii-r04-09",
-      "type": "tfng",
-      "prompt": "Fast fashion is more popular in Europe than in Asia.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Không so sánh.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ii-r04h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Customers buy quickly because an item may ___.",
+      "answer": [
+        "disappear"
       ],
-      "difficulty": 3
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sắp hết.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "an item may disappear soon"
+      }
     },
     {
-      "key": "ii-r04-10",
-      "type": "sentence_completion",
-      "prompt": "Dyes used in factories can pollute ___.",
+      "key": "ii-r04h-11",
+      "prompt": "Dyes from factories can pollute ___.",
+      "type": "summary_completion",
       "answer": [
         "rivers"
       ],
-      "explanationVi": "Đoạn C.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sông.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "C",
         "quote": "can pollute rivers"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+      }
     },
     {
-      "key": "ii-r04-11",
-      "type": "sentence_completion",
-      "prompt": "Many modern fabrics contain ___.",
+      "key": "ii-r04h-12",
+      "prompt": "Mixed ___ make garments hard to recycle.",
+      "type": "summary_completion",
       "answer": [
-        "plastic"
+        "fibres"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sợi.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
-        "quote": "many modern fabrics contain plastic"
+        "quote": "a mixture of fibres"
       }
     },
     {
-      "key": "ii-r04-12",
-      "type": "sentence_completion",
-      "prompt": "Some shoppers buy second-hand clothes in ___ shops.",
-      "answer": [
-        "charity"
-      ],
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "E",
-        "quote": "charity shops"
-      }
-    },
-    {
-      "key": "ii-r04-13",
-      "type": "sentence_completion",
-      "prompt": "A few companies offer ___ services.",
+      "key": "ii-r04h-13",
+      "prompt": "Some companies offer ___ services to extend the life of clothes.",
+      "type": "summary_completion",
       "answer": [
         "repair"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sửa chữa.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
         "quote": "offer repair services"

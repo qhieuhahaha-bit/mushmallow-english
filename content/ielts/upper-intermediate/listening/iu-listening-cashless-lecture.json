@@ -148,199 +148,214 @@
   },
   "questions": [
     {
-      "key": "iu-lcashless-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Early money included shells, salt and metal ___.",
-      "answer": [
-        "coins"
-      ],
-      "explanationVi": "shells, salt and metal coins.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "shells, salt and metal coins"
-      },
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lcashless-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "The first paper notes appeared in ___.",
+      "key": "iu-lcashless-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Paper notes first appeared in ___.",
       "answer": [
         "China"
       ],
-      "explanationVi": "in China over a thousand years ago.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trung Quốc.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "The first paper notes appeared in China"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "iu-lcashless-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "In the seventeenth century, ___ issued receipts for gold.",
+      "key": "iu-lcashless-lectureh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What did early forms of money share?",
+      "answer": "Others were willing to take them.",
+      "options": [
+        "Others were willing to take them.",
+        "They were all metal.",
+        "They had no real value."
+      ],
+      "explanationVi": "Được chấp nhận.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "other people were prepared to accept them"
+      }
+    },
+    {
+      "key": "iu-lcashless-lectureh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Early European receipts were issued by ___.",
       "answer": [
         "goldsmiths"
       ],
-      "explanationVi": "goldsmiths began to issue receipts.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thợ kim hoàn.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "goldsmiths began to issue receipts for gold"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "goldsmiths began to issue receipts"
+      }
     },
     {
-      "key": "iu-lcashless-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "In some countries, fewer than one in ___ purchases is made with cash.",
+      "key": "iu-lcashless-lectureh-04",
+      "prompt": "In some countries, fewer than one in ___ purchases uses cash.",
+      "type": "form_completion",
       "answer": [
-        "5",
-        "five"
+        "five",
+        "5"
       ],
-      "explanationVi": "fewer than one in five.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một phần năm.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "fewer than one in five purchases"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "iu-lcashless-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "___ is often cited as the leading example of a cashless society.",
-      "answer": [
-        "Sweden"
-      ],
-      "explanationVi": "Sweden.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "Sweden is often cited as the leading example"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lcashless-lecture-06",
+      "key": "iu-lcashless-lectureh-05",
       "type": "mcq",
-      "prompt": "Which is NOT mentioned as an advantage of cashless payment?",
-      "answer": "It protects personal privacy.",
-      "explanationVi": "Quyền riêng tư là mối lo ngại, không phải lợi thế.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "concerns about privacy"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Which is given as an advantage of cashless payment?",
+      "answer": "Hiding illegal earnings becomes harder.",
       "options": [
-        "It is convenient.",
-        "It makes it harder to hide illegal income.",
-        "It protects personal privacy."
-      ]
-    },
-    {
-      "key": "iu-lcashless-lecture-07",
-      "type": "mcq",
-      "prompt": "Who may find digital payment difficult?",
-      "answer": "elderly people and people on low incomes",
-      "explanationVi": "Người cao tuổi và thu nhập thấp.",
-      "skillTags": [
-        "listening.mcq"
+        "Hiding illegal earnings becomes harder.",
+        "It works during power cuts.",
+        "It helps street musicians."
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "Elderly people and those on low incomes"
-      },
-      "options": [
-        "young people",
-        "elderly people and people on low incomes",
-        "business owners"
-      ]
-    },
-    {
-      "key": "iu-lcashless-lecture-08",
-      "type": "mcq",
-      "prompt": "What problem can a power failure cause?",
-      "answer": "It becomes impossible to buy anything.",
-      "explanationVi": "Không thể mua gì.",
+      "explanationVi": "Khó giấu thu nhập.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "it makes it harder to hide illegal income"
+      }
+    },
+    {
+      "key": "iu-lcashless-lectureh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A technical ___ can stop people buying anything.",
+      "answer": [
+        "fault"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lỗi kỹ thuật.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "it impossible to buy anything"
-      },
-      "options": [
-        "Prices rise.",
-        "It becomes impossible to buy anything.",
-        "Cards stop working permanently."
-      ]
+        "quote": "a power failure or a technical fault"
+      }
     },
     {
-      "key": "iu-lcashless-lecture-09",
+      "key": "iu-lcashless-lectureh-07",
       "type": "mcq",
-      "prompt": "What have some governments done to protect cash?",
-      "answer": "required shops to accept cash",
-      "explanationVi": "Yêu cầu cửa hàng nhận tiền mặt.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why might some households prefer cash?",
+      "answer": "It helps them limit spending.",
+      "options": [
+        "It is faster.",
+        "It protects against theft.",
+        "It helps them limit spending."
       ],
-      "difficulty": 2,
+      "explanationVi": "Quản lý chi tiêu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "much easier to control spending when they can see how much is left"
+      }
+    },
+    {
+      "key": "iu-lcashless-lectureh-08",
+      "prompt": "What have some governments done?",
+      "type": "mcq",
+      "answer": "required shops to take cash",
+      "options": [
+        "removed cash machines",
+        "required shops to take cash",
+        "banned cash payments"
+      ],
+      "explanationVi": "Bắt buộc nhận tiền mặt.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s8",
         "quote": "laws requiring shops to accept cash"
-      },
-      "options": [
-        "banned cards",
-        "required shops to accept cash",
-        "printed more notes"
-      ]
+      }
     },
     {
-      "key": "iu-lcashless-lecture-10",
-      "type": "mcq",
-      "prompt": "What do most experts predict about cash?",
-      "answer": "Its role will shrink but it will not disappear.",
-      "explanationVi": "Dự đoán: vai trò thu hẹp.",
+      "key": "iu-lcashless-lectureh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The report should be ___ words long.",
+      "answer": [
+        "1500",
+        "1,500"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Fifteen hundred.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s8",
-        "quote": "cash will not disappear entirely"
-      },
+        "ref": "s9",
+        "quote": "a report of fifteen hundred words"
+      }
+    },
+    {
+      "key": "iu-lcashless-lectureh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should students be careful about in the report?",
+      "answer": "giving the source and date of figures",
       "options": [
-        "It will disappear soon.",
-        "Its role will shrink but it will not disappear.",
-        "Its role will grow."
-      ]
+        "giving the source and date of figures",
+        "quoting newspaper headlines",
+        "choosing the richest country"
+      ],
+      "explanationVi": "Nguồn số liệu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "be careful to say where your figures come from"
+      }
     }
   ]
 }

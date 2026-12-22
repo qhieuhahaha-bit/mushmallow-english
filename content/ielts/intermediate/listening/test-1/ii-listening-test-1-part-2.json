@@ -153,202 +153,226 @@
   },
   "questions": [
     {
-      "key": "t1-ii-lcommunity-garden-01",
-      "type": "sentence_completion",
-      "prompt": "The garden was built on land that used to be a ___.",
-      "answer": [
-        "car park"
+      "key": "t1-ii-lcommunity-gardenh-01",
+      "type": "mcq",
+      "group": "Questions 11–15: Choose the correct letter, A, B or C.",
+      "prompt": "What made preparing the site slow?",
+      "answer": "It had a damaged hard surface and unwanted items.",
+      "options": [
+        "The council delayed its permission.",
+        "There were no volunteers in summer.",
+        "It had a damaged hard surface and unwanted items."
       ],
-      "explanationVi": "Đoạn đầu: used to be a car park.",
+      "explanationVi": "Bê tông nứt, cỏ dại, đồ cũ.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "used to be a car park"
-      },
-      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "It was covered in cracked concrete and weeds"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-02",
-      "type": "sentence_completion",
-      "prompt": "Annual membership costs £___.",
-      "answer": [
-        "25",
-        "twenty-five",
-        "twenty five"
+      "key": "t1-ii-lcommunity-gardenh-02",
+      "prompt": "Why did the rule about visiting become stricter?",
+      "type": "mcq",
+      "answer": "Unused plots were keeping others waiting.",
+      "options": [
+        "The council asked for records.",
+        "Tools had gone missing.",
+        "Unused plots were keeping others waiting."
       ],
-      "explanationVi": "twenty-five pounds a year.",
+      "explanationVi": "Không công bằng cho người chờ.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "twenty-five pounds a year"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "we had plots standing empty while other people waited"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-03",
-      "type": "sentence_completion",
-      "prompt": "Members must visit at least ___ times a month.",
-      "answer": [
-        "2",
-        "two",
-        "twice"
+      "key": "t1-ii-lcommunity-gardenh-03",
+      "prompt": "When can the public buy produce?",
+      "type": "mcq",
+      "answer": "for a few hours on one day a week",
+      "options": [
+        "for a few hours on one day a week",
+        "on the first Sunday of the month",
+        "every day until sunset"
       ],
-      "explanationVi": "at least twice a month.",
+      "explanationVi": "Vườn mở hằng ngày nhưng cửa hàng thì không.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "at least twice a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-lcommunity-garden-04",
-      "type": "sentence_completion",
-      "prompt": "The shop is open on ___ only.",
-      "answer": [
-        "Saturdays",
-        "Saturday"
-      ],
-      "explanationVi": "only open on Saturdays.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "only open on Saturdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "is only open on Saturdays from ten o'clock until two"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-05",
-      "type": "sentence_completion",
-      "prompt": "Dogs must be kept on a ___.",
-      "answer": [
-        "lead",
-        "leash"
-      ],
-      "explanationVi": "must be kept on a lead.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "they must be kept on a lead"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-lcommunity-garden-06",
+      "key": "t1-ii-lcommunity-gardenh-04",
+      "prompt": "What is Helen's advice to a visitor who is interested in some fruit?",
       "type": "mcq",
-      "prompt": "Why must dogs be kept on a lead?",
-      "answer": "because of the ducks",
-      "explanationVi": "Vì có ao nhỏ với vịt (small pond with ducks).",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "we have a small pond with ducks"
-      },
-      "group": "Questions 16–18: Choose the correct letter, A, B or C.",
+      "answer": "ask a member about it",
       "options": [
-        "because of the ducks",
-        "because of the children",
-        "because of the vegetables"
-      ]
+        "pick a small amount",
+        "buy it at the information desk",
+        "ask a member about it"
+      ],
+      "explanationVi": "Chỉ thành viên được hái.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "just ask a member, and they'll often give you a sample"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-07",
+      "key": "t1-ii-lcommunity-gardenh-05",
+      "prompt": "What should NOT be added to the compost?",
       "type": "mcq",
-      "prompt": "The compost is made from garden waste and",
-      "answer": "fruit peel",
-      "explanationVi": "Bẫy: chỉ nhắc fruit peel từ nhà các thành viên.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "meat",
+      "options": [
+        "meat",
+        "garden waste",
+        "fruit peel"
       ],
-      "difficulty": 2,
+      "explanationVi": "Vì thu hút chuột.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "fruit peel that members bring from home"
-      },
-      "options": [
-        "fruit peel",
-        "paper",
-        "grass cut by the council"
-      ]
+        "quote": "We ask people not to put cooked food or meat in there"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-08",
-      "type": "mcq",
-      "prompt": "Who paid for the greenhouse?",
-      "answer": "a bank",
-      "explanationVi": "Greenhouse paid for by a grant from a local bank. Bẫy: council chỉ cho thuê đất.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "t1-ii-lcommunity-gardenh-06",
+      "type": "matching_features",
+      "group": "Questions 16–20: Where is each feature? Choose the correct position.",
+      "prompt": "the tool store",
+      "answer": "straight ahead of the entrance",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
       ],
-      "difficulty": 2,
+      "explanationVi": "Tính từ cổng chính.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Straight ahead is the tool shed"
+      }
+    },
+    {
+      "key": "t1-ii-lcommunity-gardenh-07",
+      "prompt": "the compost area",
+      "type": "matching_features",
+      "answer": "next to the tool shed",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
+      ],
+      "explanationVi": "\"it\" = tool shed.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "just beside it is the compost area"
+      }
+    },
+    {
+      "key": "t1-ii-lcommunity-gardenh-08",
+      "prompt": "the orchard",
+      "type": "matching_features",
+      "answer": "beyond the greenhouse",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
+      ],
+      "explanationVi": "Vườn cây ăn quả ở sau nhà kính.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "paid for by a grant from a local bank"
-      },
-      "options": [
-        "the council",
-        "a bank",
-        "the members"
-      ]
+        "quote": "Beyond the greenhouse is the orchard"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-09",
-      "type": "sentence_completion",
-      "prompt": "Next week's workshop is about growing ___.",
-      "answer": [
-        "herbs"
+      "key": "t1-ii-lcommunity-gardenh-09",
+      "prompt": "the area for young visitors",
+      "type": "matching_features",
+      "answer": "next to the pond",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
       ],
-      "explanationVi": "workshop about growing herbs.",
+      "explanationVi": "Bên phải, cạnh ao.",
       "skillTags": [
-        "listening.completion"
+        "listening.matching"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "The children's area is on the right, next to the pond."
+      }
+    },
+    {
+      "key": "t1-ii-lcommunity-gardenh-10",
+      "prompt": "the box for members' ideas",
+      "type": "matching_features",
+      "answer": "beside the gate",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
+      ],
+      "explanationVi": "\"by\" = beside.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s8",
-        "quote": "Next week's workshop is about growing herbs"
-      },
-      "group": "Questions 19–20: Complete the sentences. Write ONE WORD AND/OR A NUMBER.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-lcommunity-garden-10",
-      "type": "sentence_completion",
-      "prompt": "To join, you need to bring one ___.",
-      "answer": [
-        "photograph",
-        "photo"
-      ],
-      "explanationVi": "bring one photograph.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "you will need to bring one photograph"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "there's a box by the gate for suggestions"
+      }
     }
   ]
 }

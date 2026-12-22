@@ -108,234 +108,267 @@
   },
   "questions": [
     {
-      "key": "ad-r10-01",
+      "key": "ad-r10h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A measure that depends on definitions",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "What exactly is being measured",
       "options": [
-        "A measure that depends on definitions",
-        "Two ways of measuring",
-        "The limits of schooling",
-        "A contested link with equality",
-        "Why perceptions matter",
-        "The rise of professional sport",
-        "Changes in farming methods"
+        "Migration and language",
+        "Puzzles in comparing places",
+        "Rising standards versus changing ranks",
+        "Schooling and unequal advantages",
+        "The cost of school buildings",
+        "The decline of trade unions",
+        "What exactly is being measured",
+        "Why beliefs matter"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r10-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Two ways of measuring",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "A measure that depends on definitions",
-        "Two ways of measuring",
-        "The limits of schooling",
-        "A contested link with equality",
-        "Why perceptions matter",
-        "The rise of professional sport",
-        "Changes in farming methods"
-      ]
-    },
-    {
-      "key": "ad-r10-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "The limits of schooling",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A measure that depends on definitions",
-        "Two ways of measuring",
-        "The limits of schooling",
-        "A contested link with equality",
-        "Why perceptions matter",
-        "The rise of professional sport",
-        "Changes in farming methods"
-      ]
-    },
-    {
-      "key": "ad-r10-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "A contested link with equality",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A measure that depends on definitions",
-        "Two ways of measuring",
-        "The limits of schooling",
-        "A contested link with equality",
-        "Why perceptions matter",
-        "The rise of professional sport",
-        "Changes in farming methods"
-      ]
-    },
-    {
-      "key": "ad-r10-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Why perceptions matter",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A measure that depends on definitions",
-        "Two ways of measuring",
-        "The limits of schooling",
-        "A contested link with equality",
-        "Why perceptions matter",
-        "The rise of professional sport",
-        "Changes in farming methods"
-      ]
-    },
-    {
-      "key": "ad-r10-06",
-      "type": "tfng",
-      "prompt": "Absolute mobility asks whether children are better off than their parents.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "whether children are better off than their parents"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-r10-07",
-      "type": "tfng",
-      "prompt": "Relative mobility rises whenever the economy grows.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: thứ hạng có thể giữ nguyên.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "while leaving the order of families largely intact"
-      }
-    },
-    {
-      "key": "ad-r10-08",
-      "type": "tfng",
-      "prompt": "Researchers agree that equality causes mobility.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: còn tranh cãi.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "researchers disagree"
-      }
-    },
-    {
-      "key": "ad-r10-09",
-      "type": "tfng",
-      "prompt": "Mobility has fallen in every country since 1990.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nêu.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r10-10",
-      "type": "sentence_completion",
-      "prompt": "Mobility is often presented as a measure of ___.",
-      "answer": [
-        "fairness"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "a measure of fairness"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "depends on how it is defined"
+      }
     },
     {
-      "key": "ad-r10-11",
-      "type": "sentence_completion",
-      "prompt": "Access to schooling tends to reflect parental ___.",
-      "answer": [
-        "resources"
+      "key": "ad-r10h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Rising standards versus changing ranks",
+      "options": [
+        "Migration and language",
+        "Puzzles in comparing places",
+        "Rising standards versus changing ranks",
+        "Schooling and unequal advantages",
+        "The cost of school buildings",
+        "The decline of trade unions",
+        "What exactly is being measured",
+        "Why beliefs matter"
       ],
-      "explanationVi": "Đoạn C.",
+      "explanationVi": "Ý chính đoạn B.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "absolute and relative mobility"
+      }
+    },
+    {
+      "key": "ad-r10h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Schooling and unequal advantages",
+      "options": [
+        "Migration and language",
+        "Puzzles in comparing places",
+        "Rising standards versus changing ranks",
+        "Schooling and unequal advantages",
+        "The cost of school buildings",
+        "The decline of trade unions",
+        "What exactly is being measured",
+        "Why beliefs matter"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "parental resources"
+        "quote": "Education is commonly seen as the main route upward."
       }
     },
     {
-      "key": "ad-r10-12",
-      "type": "sentence_completion",
-      "prompt": "Smaller income ___ are often linked with greater mobility.",
-      "answer": [
-        "gaps"
+      "key": "ad-r10h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Puzzles in comparing places",
+      "options": [
+        "Migration and language",
+        "Puzzles in comparing places",
+        "Rising standards versus changing ranks",
+        "Schooling and unequal advantages",
+        "The cost of school buildings",
+        "The decline of trade unions",
+        "What exactly is being measured",
+        "Why beliefs matter"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "smaller income gaps"
+        "quote": "Comparative studies indicate"
       }
     },
     {
-      "key": "ad-r10-13",
-      "type": "sentence_completion",
-      "prompt": "Trust in ___ may decline.",
-      "answer": [
-        "institutions"
+      "key": "ad-r10h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Why beliefs matter",
+      "options": [
+        "Migration and language",
+        "Puzzles in comparing places",
+        "Rising standards versus changing ranks",
+        "Schooling and unequal advantages",
+        "The cost of school buildings",
+        "The decline of trade unions",
+        "What exactly is being measured",
+        "Why beliefs matter"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "trust in institutions may decline"
+        "quote": "The implications are not purely economic."
+      }
+    },
+    {
+      "key": "ad-r10h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Occupation and earnings always give the same ranking.",
+      "answer": "FALSE",
+      "explanationVi": "Không luôn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "these do not always tell the same story"
+      }
+    },
+    {
+      "key": "ad-r10h-07",
+      "prompt": "Once expansion slows, one person's rise requires another's fall.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "only if another falls"
+      }
+    },
+    {
+      "key": "ad-r10h-08",
+      "prompt": "Private tuition is banned in the most mobile countries.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không đề cập cấm.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "pay for private tuition"
+      }
+    },
+    {
+      "key": "ad-r10h-09",
+      "prompt": "People's estimates of mobility are sometimes too positive.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "sometimes too optimistic"
+      }
+    },
+    {
+      "key": "ad-r10h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Research linking generations describes people born long ___.",
+      "answer": [
+        "ago"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Từ lâu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "born long ago"
+      }
+    },
+    {
+      "key": "ad-r10h-11",
+      "prompt": "As degrees spread, employers seek further signs of ___.",
+      "type": "summary_completion",
+      "answer": [
+        "distinction"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Khác biệt.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "further signs of distinction"
+      }
+    },
+    {
+      "key": "ad-r10h-12",
+      "prompt": "Early teaching helps ___ children most.",
+      "type": "summary_completion",
+      "answer": [
+        "disadvantaged"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thiệt thòi.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "help disadvantaged children most"
+      }
+    },
+    {
+      "key": "ad-r10h-13",
+      "prompt": "A simple ___ can tempt people to isolate one cause.",
+      "type": "summary_completion",
+      "answer": [
+        "chart"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Biểu đồ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "a simple chart"
       }
     }
   ]

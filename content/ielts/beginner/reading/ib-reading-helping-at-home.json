@@ -108,226 +108,264 @@
   },
   "questions": [
     {
-      "key": "ib-r10-01",
+      "key": "ib-r10h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "Sharing the work",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "answer": "Sharing the load according to age",
       "options": [
-        "Sharing the work",
-        "Paying for jobs or not",
-        "A list of jobs",
-        "Skills for the future",
-        "Making cleaning fun",
-        "Why houses are expensive"
+        "Sharing the load according to age",
+        "Should the work be paid?",
+        "A visible way to organise jobs",
+        "Preparation for adult life",
+        "Making duties more pleasant",
+        "The dangers of housework",
+        "Schools and homework",
+        "Buying a cleaning machine"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ib-r10-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Paying for jobs or not",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Chia việc theo tuổi.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 2,
-      "options": [
-        "Sharing the work",
-        "Paying for jobs or not",
-        "A list of jobs",
-        "Skills for the future",
-        "Making cleaning fun",
-        "Why houses are expensive"
-      ]
-    },
-    {
-      "key": "ib-r10-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "A list of jobs",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "Sharing the work",
-        "Paying for jobs or not",
-        "A list of jobs",
-        "Skills for the future",
-        "Making cleaning fun",
-        "Why houses are expensive"
-      ]
-    },
-    {
-      "key": "ib-r10-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Skills for the future",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "Sharing the work",
-        "Paying for jobs or not",
-        "A list of jobs",
-        "Skills for the future",
-        "Making cleaning fun",
-        "Why houses are expensive"
-      ]
-    },
-    {
-      "key": "ib-r10-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Making cleaning fun",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "Sharing the work",
-        "Paying for jobs or not",
-        "A list of jobs",
-        "Skills for the future",
-        "Making cleaning fun",
-        "Why houses are expensive"
-      ]
-    },
-    {
-      "key": "ib-r10-06",
-      "type": "tfng",
-      "prompt": "Small children can put away their toys.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "Small children can put away their toys"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "The jobs can be chosen according to age."
+      }
     },
     {
-      "key": "ib-r10-07",
+      "key": "ib-r10h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Should the work be paid?",
+      "options": [
+        "Sharing the load according to age",
+        "Should the work be paid?",
+        "A visible way to organise jobs",
+        "Preparation for adult life",
+        "Making duties more pleasant",
+        "The dangers of housework",
+        "Schools and homework",
+        "Buying a cleaning machine"
+      ],
+      "explanationVi": "Trả tiền hay không.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Some parents give pocket money for extra jobs"
+      }
+    },
+    {
+      "key": "ib-r10h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "A visible way to organise jobs",
+      "options": [
+        "Sharing the load according to age",
+        "Should the work be paid?",
+        "A visible way to organise jobs",
+        "Preparation for adult life",
+        "Making duties more pleasant",
+        "The dangers of housework",
+        "Schools and homework",
+        "Buying a cleaning machine"
+      ],
+      "explanationVi": "Bảng phân công.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "A chart on the wall can help."
+      }
+    },
+    {
+      "key": "ib-r10h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Preparation for adult life",
+      "options": [
+        "Sharing the load according to age",
+        "Should the work be paid?",
+        "A visible way to organise jobs",
+        "Preparation for adult life",
+        "Making duties more pleasant",
+        "The dangers of housework",
+        "Schools and homework",
+        "Buying a cleaning machine"
+      ],
+      "explanationVi": "Kỹ năng sống.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Children who help at home learn useful skills."
+      }
+    },
+    {
+      "key": "ib-r10h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Making duties more pleasant",
+      "options": [
+        "Sharing the load according to age",
+        "Should the work be paid?",
+        "A visible way to organise jobs",
+        "Preparation for adult life",
+        "Making duties more pleasant",
+        "The dangers of housework",
+        "Schools and homework",
+        "Buying a cleaning machine"
+      ],
+      "explanationVi": "Làm việc nhà vui hơn.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "Chores do not need to be boring."
+      }
+    },
+    {
+      "key": "ib-r10h-06",
       "type": "tfng",
-      "prompt": "All parents pay their children for chores.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: có cha mẹ không trả.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "A four-year-old can safely help with some tasks.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "can easily match socks into pairs or carry napkins"
+      }
+    },
+    {
+      "key": "ib-r10h-07",
+      "prompt": "All families agree that children should be paid for chores.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Ý kiến khác nhau.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Others say that chores are a normal part of family life"
+      }
+    },
+    {
+      "key": "ib-r10h-08",
+      "prompt": "Children prefer jobs they have helped to choose.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "more willing to do a job that they have chosen"
+      }
+    },
+    {
+      "key": "ib-r10h-09",
+      "prompt": "Girls usually do more housework than boys.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói về giới.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "Doing chores together saves time"
+      }
+    },
+    {
+      "key": "ib-r10h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Paid work can encourage children to ___ for something they want.",
+      "answer": [
+        "save"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tiết kiệm.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "B",
-        "quote": "children should not be paid for them"
+        "quote": "encourage them to save"
       }
     },
     {
-      "key": "ib-r10-08",
-      "type": "tfng",
-      "prompt": "A chart can stop arguments about who did more.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "C",
-        "quote": "nobody argues about who did more"
-      }
-    },
-    {
-      "key": "ib-r10-09",
-      "type": "tfng",
-      "prompt": "Most families play music every day.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài chỉ nói 'một số gia đình'.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2
-    },
-    {
-      "key": "ib-r10-10",
-      "type": "sentence_completion",
-      "prompt": "Older children can wash dishes or water the ___.",
-      "answer": [
-        "plants"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "water the plants"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ib-r10-11",
-      "type": "sentence_completion",
-      "prompt": "People tick a ___ when a job is finished.",
+      "key": "ib-r10h-11",
+      "prompt": "Each person ticks a ___ after finishing a job.",
+      "type": "summary_completion",
       "answer": [
         "box"
       ],
-      "explanationVi": "Đoạn C.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh dấu.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "C",
-        "quote": "tick a box"
+        "quote": "they tick a box when a job is finished"
       }
     },
     {
-      "key": "ib-r10-12",
-      "type": "sentence_completion",
-      "prompt": "Children learn to cook simple ___.",
+      "key": "ib-r10h-12",
+      "prompt": "Careless washing might turn white shirts ___.",
+      "type": "summary_completion",
       "answer": [
-        "food"
+        "pink"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Màu hồng.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "D",
-        "quote": "cook simple food"
+        "quote": "white shirts have turned pink"
       }
     },
     {
-      "key": "ib-r10-13",
-      "type": "sentence_completion",
-      "prompt": "Some families use a game with a ___.",
+      "key": "ib-r10h-13",
+      "prompt": "Some families use a ___ to turn cleaning into a game.",
+      "type": "summary_completion",
       "answer": [
         "timer"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đồng hồ bấm giờ.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "E",
         "quote": "a game with a timer"

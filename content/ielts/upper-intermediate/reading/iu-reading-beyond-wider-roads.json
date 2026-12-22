@@ -108,234 +108,267 @@
   },
   "questions": [
     {
-      "key": "iu-r12-01",
+      "key": "iu-r12h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "The limits of building more",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "An assumption built into road design",
       "options": [
-        "The limits of building more",
-        "Why new roads fill up",
-        "Influencing travel choices",
-        "Resistance and acceptance",
-        "The question of fairness",
-        "The invention of the car",
-        "How bridges are engineered"
+        "An assumption built into road design",
+        "How bridges are engineered",
+        "Resistance that experience may soften",
+        "Road safety for children",
+        "The decline of the private car",
+        "Ways of shaping when and how people travel",
+        "Who should carry the cost",
+        "Why new space soon fills"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-r12-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Why new roads fill up",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "The limits of building more",
-        "Why new roads fill up",
-        "Influencing travel choices",
-        "Resistance and acceptance",
-        "The question of fairness",
-        "The invention of the car",
-        "How bridges are engineered"
-      ]
-    },
-    {
-      "key": "iu-r12-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Influencing travel choices",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The limits of building more",
-        "Why new roads fill up",
-        "Influencing travel choices",
-        "Resistance and acceptance",
-        "The question of fairness",
-        "The invention of the car",
-        "How bridges are engineered"
-      ]
-    },
-    {
-      "key": "iu-r12-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Resistance and acceptance",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The limits of building more",
-        "Why new roads fill up",
-        "Influencing travel choices",
-        "Resistance and acceptance",
-        "The question of fairness",
-        "The invention of the car",
-        "How bridges are engineered"
-      ]
-    },
-    {
-      "key": "iu-r12-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "The question of fairness",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The limits of building more",
-        "Why new roads fill up",
-        "Influencing travel choices",
-        "Resistance and acceptance",
-        "The question of fairness",
-        "The invention of the car",
-        "How bridges are engineered"
-      ]
-    },
-    {
-      "key": "iu-r12-06",
-      "type": "tfng",
-      "prompt": "Many cities found that new road space soon became full again.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "filled up again within a few years"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "iu-r12-07",
-      "type": "tfng",
-      "prompt": "Induced demand means people drive less when roads improve.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: đi nhiều hơn.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "people make more trips"
+        "quote": "assumption that the number of journeys was more or less fixed"
       }
     },
     {
-      "key": "iu-r12-08",
-      "type": "tfng",
-      "prompt": "Public support for charges always increases after introduction.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: không chắc chắn.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "iu-r12h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Why new space soon fills",
+      "options": [
+        "An assumption built into road design",
+        "How bridges are engineered",
+        "Resistance that experience may soften",
+        "Road safety for children",
+        "The decline of the private car",
+        "Ways of shaping when and how people travel",
+        "Who should carry the cost",
+        "Why new space soon fills"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "D",
-        "quote": "cannot be taken for granted"
+        "ref": "B",
+        "quote": "This pattern is often described as induced demand."
       }
     },
     {
-      "key": "iu-r12-09",
-      "type": "tfng",
-      "prompt": "Parking limits are more effective than road charges.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh.",
+      "key": "iu-r12h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Ways of shaping when and how people travel",
+      "options": [
+        "An assumption built into road design",
+        "How bridges are engineered",
+        "Resistance that experience may soften",
+        "Road safety for children",
+        "The decline of the private car",
+        "Ways of shaping when and how people travel",
+        "Who should carry the cost",
+        "Why new space soon fills"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r12-10",
-      "type": "sentence_completion",
-      "prompt": "When driving becomes easier, some people abandon public ___.",
-      "answer": [
-        "transport"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "abandon public transport"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r12-11",
-      "type": "sentence_completion",
-      "prompt": "Lanes can be reallocated to buses and ___.",
-      "answer": [
-        "bicycles"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "buses and bicycles"
+        "quote": "The alternative is to manage demand."
       }
     },
     {
-      "key": "iu-r12-12",
-      "type": "sentence_completion",
-      "prompt": "Drivers may regard charges as another ___.",
-      "answer": [
-        "tax"
+      "key": "iu-r12h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Resistance that experience may soften",
+      "options": [
+        "An assumption built into road design",
+        "How bridges are engineered",
+        "Resistance that experience may soften",
+        "Road safety for children",
+        "The decline of the private car",
+        "Ways of shaping when and how people travel",
+        "Who should carry the cost",
+        "Why new space soon fills"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "another tax"
+        "quote": "Such measures are frequently unpopular"
       }
     },
     {
-      "key": "iu-r12-13",
-      "type": "sentence_completion",
-      "prompt": "Many experts argue that ___ should fund better public transport.",
-      "answer": [
-        "revenue"
+      "key": "iu-r12h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Who should carry the cost",
+      "options": [
+        "An assumption built into road design",
+        "How bridges are engineered",
+        "Resistance that experience may soften",
+        "Road safety for children",
+        "The decline of the private car",
+        "Ways of shaping when and how people travel",
+        "Who should carry the cost",
+        "Why new space soon fills"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "revenue should be spent"
+        "quote": "Fairness must also be considered."
+      }
+    },
+    {
+      "key": "iu-r12h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Some new roads were built by clearing whole neighbourhoods.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "by demolishing whole neighbourhoods"
+      }
+    },
+    {
+      "key": "iu-r12h-07",
+      "prompt": "Time-based charges make peak travel the cheapest.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Đắt nhất.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "travelling at the busiest hour costs most"
+      }
+    },
+    {
+      "key": "iu-r12h-08",
+      "prompt": "Shopkeepers usually gain customers after charges begin.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Chỉ nói nỗi lo.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Shopkeepers fear losing customers"
+      }
+    },
+    {
+      "key": "iu-r12h-09",
+      "prompt": "Exemptions make a charge less effective at cutting traffic.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "reduces its effect on traffic"
+      }
+    },
+    {
+      "key": "iu-r12h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Congestion returns to a level drivers are just willing to ___.",
+      "answer": [
+        "tolerate"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chịu được.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "just willing to tolerate"
+      }
+    },
+    {
+      "key": "iu-r12h-11",
+      "prompt": "___ periods let residents judge a scheme from experience.",
+      "type": "summary_completion",
+      "answer": [
+        "Trial"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thử nghiệm.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Trial periods have sometimes helped"
+      }
+    },
+    {
+      "key": "iu-r12h-12",
+      "prompt": "Heavy traffic can harm the ___ of people living by main roads.",
+      "type": "summary_completion",
+      "answer": [
+        "health"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sức khoẻ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "affect the health of those living beside main roads"
+      }
+    },
+    {
+      "key": "iu-r12h-13",
+      "prompt": "Deciding who pays is a ___ rather than a technical question.",
+      "type": "summary_completion",
+      "answer": [
+        "political"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chính trị.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "a political question, not a technical one"
       }
     }
   ]

@@ -148,202 +148,213 @@
   },
   "questions": [
     {
-      "key": "ad-lausterity-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Austerity means reducing government ___ to bring down a deficit.",
+      "key": "ad-lausterity-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A deficit is the gap for a single ___.",
       "answer": [
-        "spending"
+        "year"
       ],
-      "explanationVi": "reduction of government spending.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một năm; nợ là tổng cộng dồn.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s1",
-        "quote": "reduction of government spending"
-      },
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "in a single year"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "The modern debate began after the financial crisis of ___.",
-      "answer": [
-        "2008"
-      ],
-      "explanationVi": "financial crisis of 2008.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "financial crisis of 2008"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lausterity-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "By 2010 several countries had debts of more than ___ per cent of national income.",
+      "key": "ad-lausterity-lectureh-02",
+      "prompt": "By 2010 several states owed more than ___ per cent of national income.",
+      "type": "form_completion",
       "answer": [
         "90",
         "ninety"
       ],
-      "explanationVi": "more than ninety per cent.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chín mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "more than ninety per cent of national income"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Supporters feared that markets would lose ___ in countries that borrowed too much.",
-      "answer": [
-        "confidence"
+      "key": "ad-lausterity-lectureh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why did the gap widen \"from both sides\"?",
+      "answer": "Spending rose while tax income fell.",
+      "options": [
+        "Spending rose while tax income fell.",
+        "Both major parties borrowed.",
+        "Banks and households saved more."
       ],
-      "explanationVi": "markets would lose confidence.",
+      "explanationVi": "Thu giảm, chi tăng.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s3",
-        "quote": "markets would lose confidence"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s2",
+        "quote": "Tax receipts had also collapsed"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "In southern Europe, unemployment among young people exceeded ___ per cent.",
+      "key": "ad-lausterity-lectureh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "In southern Europe, youth joblessness was over ___ per cent.",
       "answer": [
         "40",
         "forty"
       ],
-      "explanationVi": "exceeded forty per cent.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bốn mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "exceeded forty per cent"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-06",
+      "key": "ad-lausterity-lectureh-05",
       "type": "mcq",
-      "prompt": "What did critics say about cutting spending during a downturn?",
-      "answer": "It reduces demand and can slow growth.",
-      "explanationVi": "Giảm cầu, làm chậm tăng trưởng.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What do critics say happens if everyone saves at once?",
+      "answer": "Others lose income.",
+      "options": [
+        "Interest rates fall to zero.",
+        "Debt disappears.",
+        "Others lose income."
       ],
-      "difficulty": 2,
+      "explanationVi": "Nghịch lý tiết kiệm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "cutting spending during a downturn reduces demand"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "It always reduces the deficit.",
-        "It reduces demand and can slow growth.",
-        "It increases confidence immediately."
-      ]
+        "quote": "one person's saving is another person's lost income"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-07",
-      "type": "mcq",
-      "prompt": "What was later found about the 2010 study?",
-      "answer": "It contained a calculation error.",
-      "explanationVi": "Lỗi tính toán trong bảng tính.",
+      "key": "ad-lausterity-lectureh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The 2010 study was found to contain a calculation error in a ___.",
+      "answer": [
+        "spreadsheet"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bảng tính.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
         "quote": "a calculation error in the spreadsheet"
-      },
-      "options": [
-        "It had used too few countries.",
-        "It contained a calculation error.",
-        "It had been published twice."
-      ]
+      }
     },
     {
-      "key": "ad-lausterity-lecture-08",
+      "key": "ad-lausterity-lectureh-07",
       "type": "mcq",
-      "prompt": "When was the damage to growth smaller?",
-      "answer": "when austerity was gradual and interest rates were low",
-      "explanationVi": "Cắt giảm dần, lãi suất thấp.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the speaker draw from the 2010 study episode?",
+      "answer": "A neat figure can spread too quickly.",
+      "options": [
+        "Journals should not be read.",
+        "Debt never affects growth.",
+        "A neat figure can spread too quickly."
+      ],
+      "explanationVi": "Cảnh giác với con số gọn.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "how quickly a single tidy number can travel"
+      }
+    },
+    {
+      "key": "ad-lausterity-lectureh-08",
+      "prompt": "Why is having its own currency helpful to a country?",
+      "type": "mcq",
+      "answer": "Its central bank has more freedom to act.",
+      "options": [
+        "It trades more with neighbours.",
+        "It can ignore its debts.",
+        "Its central bank has more freedom to act."
+      ],
+      "explanationVi": "Liên minh tiền tệ không có.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "introduced gradually and when interest rates were low"
-      },
-      "options": [
-        "when cuts were sudden",
-        "when austerity was gradual and interest rates were low",
-        "when taxes were cut"
-      ]
+        "quote": "gives its central bank more room to act"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-09",
+      "key": "ad-lausterity-lectureh-09",
+      "prompt": "Who is more exposed to tax changes?",
       "type": "mcq",
-      "prompt": "Who is affected more by cuts in public services?",
-      "answer": "poorer households",
-      "explanationVi": "Hộ nghèo chịu ảnh hưởng nhiều hơn.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "the wealthy",
+      "options": [
+        "young people",
+        "poorer households",
+        "the wealthy"
       ],
-      "difficulty": 2,
+      "explanationVi": "Người giàu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "affect poorer households more than wealthier ones"
-      },
-      "options": [
-        "wealthier households",
-        "poorer households",
-        "large companies"
-      ]
+        "quote": "the wealthy are more exposed to changes in the tax system"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-10",
-      "type": "mcq",
-      "prompt": "What do many economists now recommend?",
-      "answer": "protecting investment in infrastructure and training",
-      "explanationVi": "Bảo vệ đầu tư hạ tầng và đào tạo.",
+      "key": "ad-lausterity-lectureh-10",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Protecting spending on infrastructure and ___ is now often advised.",
+      "answer": [
+        "training"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đào tạo.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "protecting investment in infrastructure and training"
-      },
-      "options": [
-        "stopping all spending",
-        "protecting investment in infrastructure and training",
-        "raising all taxes"
-      ]
+        "quote": "infrastructure and training"
+      }
     }
   ]
 }

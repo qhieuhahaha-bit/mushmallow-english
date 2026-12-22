@@ -108,251 +108,256 @@
   },
   "questions": [
     {
-      "key": "ad-r12-01",
+      "key": "ad-r12h-01",
       "type": "mcq",
-      "prompt": "What is the writer's point in paragraph A?",
-      "answer": "Support for participation does not show that it is effective",
-      "explanationVi": "Đoạn A.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why does the writer think the word \"consult\" is convenient?",
+      "answer": "It covers very different levels of effort.",
+      "options": [
+        "It covers very different levels of effort.",
+        "It has a legal definition.",
+        "It is rarely used by officials."
+      ],
+      "explanationVi": "Nghĩa rộng.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "Support for participation does not show that it is effective",
-        "Few governments consult",
-        "Surveys are illegal",
-        "Meetings are always popular"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "what it achieves is another matter"
-      },
-      "group": "Questions 1–4: Choose the correct letter, A, B, C or D."
+        "quote": "can describe anything from a serious dialogue"
+      }
     },
     {
-      "key": "ad-r12-02",
+      "key": "ad-r12h-02",
+      "prompt": "What can happen when people learn a matter was already settled?",
       "type": "mcq",
-      "prompt": "The example of the entrance illustrates",
-      "answer": "consultation on minor details only",
-      "explanationVi": "Đoạn B.",
+      "answer": "They may not take part again.",
+      "options": [
+        "They ask for payment.",
+        "They may not take part again.",
+        "They vote against the council."
+      ],
+      "explanationVi": "Mất lòng tin.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "consultation on minor details only",
-        "good planning",
-        "a lack of residents",
-        "financial limits"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "but not whether it should be built"
+        "quote": "may decline to take part on the next occasion"
       }
     },
     {
-      "key": "ad-r12-03",
+      "key": "ad-r12h-03",
+      "prompt": "What does the writer say of organised campaigns?",
       "type": "mcq",
-      "prompt": "According to paragraph C, counting submissions may reveal",
-      "answer": "how organised groups are",
-      "explanationVi": "Đoạn C.",
+      "answer": "Their views count, but numbers do not measure public opinion.",
+      "options": [
+        "They should be ignored.",
+        "Their views count, but numbers do not measure public opinion.",
+        "They lack expertise."
+      ],
+      "explanationVi": "Số thư ≠ dư luận.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "how organised groups are",
-        "what most people think",
-        "how long meetings last",
-        "who holds office"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "measuring organisation rather than opinion"
+        "quote": "the balance of letters received"
       }
     },
     {
-      "key": "ad-r12-04",
+      "key": "ad-r12h-04",
+      "prompt": "What weakness of assemblies is noted?",
       "type": "mcq",
-      "prompt": "What is said about citizens' assemblies?",
-      "answer": "They have merits but also limits",
-      "explanationVi": "Đoạn D.",
+      "answer": "The public did not share the learning experience.",
+      "options": [
+        "They are always very cheap.",
+        "The public did not share the learning experience.",
+        "Members never change their views."
+      ],
+      "explanationVi": "Công chúng không trải nghiệm.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "They have merits but also limits",
-        "They guarantee action",
-        "They replace elections",
-        "Members are elected"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "The model has much to commend it"
+        "quote": "The wider public, however, has not shared that experience"
       }
     },
     {
-      "key": "ad-r12-05",
+      "key": "ad-r12h-05",
       "type": "ynng",
-      "prompt": "Consultation after key decisions can give a false impression of agreement.",
+      "group": "Do the statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "prompt": "It is rarely disputed that participation is a good thing.",
       "answer": "YES",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.ynng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "That participation is desirable is rarely disputed"
+      }
+    },
+    {
+      "key": "ad-r12h-06",
+      "prompt": "Officials who settle matters early are always acting cynically.",
+      "type": "ynng",
+      "answer": "NO",
+      "explanationVi": "Không luôn.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "an appearance of consent without the substance"
-      },
-      "group": "Questions 5–9: Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+        "quote": "The reasons are not always cynical."
+      }
     },
     {
-      "key": "ad-r12-06",
+      "key": "ad-r12h-07",
+      "prompt": "Officials who count submissions may be measuring organisation more than opinion.",
       "type": "ynng",
-      "prompt": "People who attend hearings represent the whole community accurately.",
-      "answer": "NO",
-      "explanationVi": "Đoạn C.",
+      "answer": "YES",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.ynng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "can be mistaken for those of the community as a whole"
+        "quote": "may be measuring organisation rather than opinion"
       }
     },
     {
-      "key": "ad-r12-07",
+      "key": "ad-r12h-08",
+      "prompt": "Citizens' assemblies should replace elected representatives.",
       "type": "ynng",
-      "prompt": "Random selection guarantees that advice is followed.",
       "answer": "NO",
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Chỉ hỗ trợ.",
       "skillTags": [
         "reading.ynng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "nor that their advice will be followed"
+        "quote": "rather than a substitute for them"
       }
     },
     {
-      "key": "ad-r12-08",
+      "key": "ad-r12h-09",
+      "prompt": "Governments should pay every citizen who attends a hearing.",
       "type": "ynng",
-      "prompt": "Citizens' assemblies cost less than surveys.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nói về chi phí.",
+      "explanationVi": "Không đề cập trả cho mọi người.",
       "skillTags": [
         "reading.ynng"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r12-09",
-      "type": "ynng",
-      "prompt": "Officials should explain why ideas were rejected.",
-      "answer": "YES",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.ynng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "E",
-        "quote": "explaining afterwards why suggestions were accepted or rejected"
-      }
-    },
-    {
-      "key": "ad-r12-10",
-      "type": "sentence_completion",
-      "prompt": "The promise to consult attracts little ___.",
-      "answer": [
-        "dissent"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "attract less dissent"
-      },
-      "group": "Questions 10–14: Complete the sentences. Write ONE WORD ONLY from the passage."
-    },
-    {
-      "key": "ad-r12-11",
-      "type": "sentence_completion",
-      "prompt": "A late exercise gives an appearance of ___.",
-      "answer": [
-        "consent"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "an appearance of consent"
-      }
-    },
-    {
-      "key": "ad-r12-12",
-      "type": "sentence_completion",
-      "prompt": "Those attending often have a direct ___.",
-      "answer": [
-        "stake"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "a direct stake"
+        "quote": "paying expenses can all help"
       }
     },
     {
-      "key": "ad-r12-13",
-      "type": "sentence_completion",
-      "prompt": "Assembly members are chosen by ___.",
+      "key": "ad-r12h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "People can ___ that the fixed elements should be reconsidered.",
+      "answer": [
+        "argue"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tranh luận.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "or argue openly"
+      }
+    },
+    {
+      "key": "ad-r12h-11",
+      "prompt": "Reaching quieter groups may need childcare and paid ___.",
+      "type": "summary_completion",
+      "answer": [
+        "expenses"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chi phí.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "paying expenses"
+      }
+    },
+    {
+      "key": "ad-r12h-12",
+      "prompt": "Assembly members are picked by ___.",
+      "type": "summary_completion",
       "answer": [
         "lot"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bốc thăm.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
         "quote": "chosen by lot"
       }
     },
     {
-      "key": "ad-r12-14",
-      "type": "sentence_completion",
-      "prompt": "Value depends on ___ about what remains open.",
+      "key": "ad-r12h-13",
+      "prompt": "Without feedback, people learn that speaking changes ___.",
+      "type": "summary_completion",
       "answer": [
-        "candour"
+        "nothing"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không gì.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "on candour about"
+        "quote": "speaking changes nothing"
+      }
+    },
+    {
+      "key": "ad-r12h-14",
+      "prompt": "A willingness to be shown ___ is called the rarest ingredient.",
+      "type": "summary_completion",
+      "answer": [
+        "wrong"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sai.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "willingness to be shown wrong"
       }
     }
   ]

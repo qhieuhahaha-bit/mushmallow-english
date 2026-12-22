@@ -138,202 +138,213 @@
   },
   "questions": [
     {
-      "key": "ad-lcommunity-centre-01",
-      "type": "sentence_completion",
+      "key": "ad-lcommunity-centreh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The building was formerly a textile ___.",
       "answer": [
         "warehouse"
       ],
-      "explanationVi": "Kho hàng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kho dệt.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "former textile warehouse"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "in a former textile warehouse"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-02",
-      "type": "sentence_completion",
-      "prompt": "The centre aims to reduce ___.",
-      "answer": [
-        "isolation"
+      "key": "ad-lcommunity-centreh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What led to the centre being set up in that building?",
+      "answer": "a campaign against knocking it down",
+      "options": [
+        "a gift from a factory owner",
+        "a council plan to sell it",
+        "a campaign against knocking it down"
       ],
-      "explanationVi": "Sự cô lập.",
+      "explanationVi": "Chiến dịch.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s3",
-        "quote": "reduce isolation"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s2",
+        "quote": "residents campaigned against plans to demolish it"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-03",
-      "type": "sentence_completion",
-      "prompt": "Around ___ people attend the Wednesday lunch.",
+      "key": "ad-lcommunity-centreh-03",
+      "prompt": "Why should volunteers avoid correcting every error?",
+      "type": "mcq",
+      "answer": "Visitors may feel tested and give up.",
+      "options": [
+        "Volunteers are not allowed to speak.",
+        "Errors do not matter.",
+        "Visitors may feel tested and give up."
+      ],
+      "explanationVi": "Cảm giác bị kiểm tra.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "they'll stop if they feel they're being examined"
+      }
+    },
+    {
+      "key": "ad-lcommunity-centreh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "About ___ people attend the Wednesday lunch.",
       "answer": [
         "60",
         "sixty"
       ],
-      "explanationVi": "Khoảng 60.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "Around sixty people"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Around sixty people attend"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-04",
-      "type": "sentence_completion",
-      "prompt": "Volunteers commit to at least ___ months.",
-      "answer": [
-        "3",
-        "three"
-      ],
-      "explanationVi": "Ba tháng.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "at least three months"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lcommunity-centre-05",
-      "type": "sentence_completion",
-      "prompt": "The course takes about ___ hours.",
-      "answer": [
-        "2",
-        "two"
-      ],
-      "explanationVi": "Hai giờ.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "about two hours"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lcommunity-centre-06",
+      "key": "ad-lcommunity-centreh-05",
       "type": "mcq",
-      "prompt": "Why did residents campaign?",
-      "answer": "to stop the building being demolished",
-      "explanationVi": "Phản đối phá dỡ.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "campaigned against plans to demolish it"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is the lunch menu often decided late?",
+      "answer": "It depends on donated food.",
       "options": [
-        "to stop the building being demolished",
-        "to open a school",
-        "to raise wages"
-      ]
-    },
-    {
-      "key": "ad-lcommunity-centre-07",
-      "type": "mcq",
-      "prompt": "What matters most for the conversation groups?",
-      "answer": "patience",
-      "explanationVi": "Kiên nhẫn.",
-      "skillTags": [
-        "listening.mcq"
+        "Numbers are limited.",
+        "It depends on donated food.",
+        "The chef is busy."
       ],
-      "difficulty": 2,
+      "explanationVi": "Đồ được tặng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s4",
-        "quote": "patience matters far more"
-      },
-      "options": [
-        "patience",
-        "grammar knowledge",
-        "teaching certificates"
-      ]
+        "ref": "s5",
+        "quote": "food donated by local shops"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-08",
+      "key": "ad-lcommunity-centreh-06",
+      "prompt": "Why is even anonymous gossip forbidden?",
       "type": "mcq",
-      "prompt": "When may private information be shared?",
-      "answer": "when someone may be in danger",
-      "explanationVi": "Khi có nguy hiểm.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "People could still be recognised locally.",
+      "options": [
+        "People could still be recognised locally.",
+        "It breaks a law on photos.",
+        "The manager records it."
       ],
-      "difficulty": 2,
+      "explanationVi": "Khu nhỏ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "unless you believe someone is in danger"
-      },
-      "options": [
-        "when someone may be in danger",
-        "when a friend asks",
-        "never, in any circumstance"
-      ]
+        "quote": "because this is a small neighbourhood"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-09",
-      "type": "mcq",
-      "prompt": "Where is the coordinator's office?",
-      "answer": "next to the library",
-      "explanationVi": "Cạnh thư viện.",
+      "key": "ad-lcommunity-centreh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The coordinator's office is next to the ___.",
+      "answer": [
+        "library"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thư viện.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
         "quote": "next to the library"
-      },
-      "options": [
-        "next to the library",
-        "in the kitchen",
-        "on the ground floor"
-      ]
+      }
     },
     {
-      "key": "ad-lcommunity-centre-10",
-      "type": "mcq",
-      "prompt": "What must volunteers do before starting?",
-      "answer": "complete a course online or otherwise",
-      "explanationVi": "Hoàn thành khoá học.",
+      "key": "ad-lcommunity-centreh-08",
+      "prompt": "Volunteers commit to at least ___ months.",
+      "type": "form_completion",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ba tháng.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "at least three months"
+      }
+    },
+    {
+      "key": "ad-lcommunity-centreh-09",
+      "prompt": "The safeguarding course lasts about ___ hours.",
+      "type": "form_completion",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hai giờ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "complete the safeguarding course"
-      },
+        "quote": "It takes about two hours"
+      }
+    },
+    {
+      "key": "ad-lcommunity-centreh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the speaker say about early weeks?",
+      "answer": "Simply being there has value.",
       "options": [
-        "complete a course online or otherwise",
-        "bring lunch",
-        "sign a lease"
-      ]
+        "Visitors should be encouraged to speak.",
+        "Simply being there has value.",
+        "Volunteers should solve problems fast."
+      ],
+      "explanationVi": "Sự hiện diện.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s12",
+        "quote": "they need somewhere to be expected"
+      }
     }
   ]
 }

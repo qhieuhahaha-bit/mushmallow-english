@@ -108,233 +108,237 @@
   },
   "questions": [
     {
-      "key": "ii-r05-01",
+      "key": "ii-r05h-01",
       "type": "tfng",
-      "prompt": "Sitting for long periods may be harmful even for people who exercise.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Exercise removes all the risks of long sitting.",
+      "answer": "FALSE",
+      "explanationVi": "Vẫn có hại.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "may be harmful even for people who exercise regularly"
-      },
-      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ii-r05-02",
-      "type": "tfng",
-      "prompt": "The study followed adults for one week.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: nhiều năm.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3,
-      "evidence": {
-        "ref": "B",
-        "quote": "for several years"
+        "quote": "harmful even for people who exercise regularly"
       }
     },
     {
-      "key": "ii-r05-03",
+      "key": "ii-r05h-02",
+      "prompt": "Town design can discourage walking.",
       "type": "tfng",
-      "prompt": "Short breaks every hour were linked to a lower risk.",
       "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "Towns built around the car have changed these habits."
+      }
+    },
+    {
+      "key": "ii-r05h-03",
+      "prompt": "The study proved that sitting causes heart disease.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Chỉ là liên hệ.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "The risk was lower for people who took short breaks"
+        "quote": "cannot prove that one causes the other"
       }
     },
     {
-      "key": "ii-r05-04",
+      "key": "ii-r05h-04",
+      "prompt": "Walking is kinder to joints than many sports.",
       "type": "tfng",
-      "prompt": "Walking is expensive because it needs special equipment.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: miễn phí, không cần dụng cụ.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "needs no special equipment"
+        "quote": "relatively little strain on the joints"
       }
     },
     {
-      "key": "ii-r05-05",
+      "key": "ii-r05h-05",
+      "prompt": "Standing desks are more popular with younger employees.",
       "type": "tfng",
-      "prompt": "Everyone should walk ten thousand steps a day.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nêu con số bước chân.",
+      "explanationVi": "Không nói tuổi.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 3
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Standing desks are sometimes abandoned"
+      }
     },
     {
-      "key": "ii-r05-06",
-      "type": "sentence_completion",
-      "prompt": "A brisk thirty-minute walk can lower blood ___.",
+      "key": "ii-r05h-06",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Participants recorded how they spent a typical ___.",
+      "answer": [
+        "day"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày điển hình.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "how they spent a typical day"
+      }
+    },
+    {
+      "key": "ii-r05h-07",
+      "prompt": "A brisk walk can lower blood ___.",
+      "type": "summary_completion",
       "answer": [
         "pressure"
       ],
-      "explanationVi": "Đoạn C.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Huyết áp.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "C",
         "quote": "lower blood pressure"
-      },
-      "group": "Questions 6–9: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ii-r05-07",
-      "type": "sentence_completion",
-      "prompt": "Some employers provide desks that can be ___ so employees can stand.",
-      "answer": [
-        "raised"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "desks that can be raised"
       }
     },
     {
-      "key": "ii-r05-08",
-      "type": "sentence_completion",
-      "prompt": "Workers who move more feel less ___ in the afternoon.",
+      "key": "ii-r05h-08",
+      "prompt": "Some offices move ___ further away so staff must walk.",
+      "type": "summary_completion",
       "answer": [
-        "tired"
+        "printers"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Máy in.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
-        "quote": "feel less tired in the afternoon"
+        "quote": "place printers at the far end"
       }
     },
     {
-      "key": "ii-r05-09",
-      "type": "sentence_completion",
-      "prompt": "Experts recommend setting a ___ goal at first.",
+      "key": "ii-r05h-09",
+      "prompt": "A step ___ is helpful but not necessary.",
+      "type": "summary_completion",
       "answer": [
-        "modest"
+        "counter"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Máy đếm bước.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "set a modest goal"
+        "quote": "Using a step counter"
       }
     },
     {
-      "key": "ii-r05-10",
+      "key": "ii-r05h-10",
       "type": "mcq",
-      "prompt": "What is the main idea of paragraph B?",
-      "answer": "How we sit matters as well as how much we exercise.",
-      "explanationVi": "Đoạn B kết luận như vậy.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What reduced risk for those in the study?",
+      "answer": "regular short breaks from sitting",
+      "options": [
+        "a single long workout",
+        "regular short breaks from sitting",
+        "sleeping longer"
+      ],
+      "explanationVi": "Nghỉ ngắn.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "How we sit matters as well as how much we exercise.",
-        "Exercise is unnecessary.",
-        "Heart disease is rare.",
-        "Adults should sit more."
-      ],
       "evidence": {
         "ref": "B",
-        "quote": "how we sit matters as well as how much we exercise"
-      },
-      "group": "Questions 10–13: Choose the correct letter."
-    },
-    {
-      "key": "ii-r05-11",
-      "type": "mcq",
-      "prompt": "According to paragraph C, walking",
-      "answer": "is free",
-      "explanationVi": "Đoạn C: miễn phí.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 3,
-      "options": [
-        "needs a special place",
-        "is free",
-        "is only for young people",
-        "is difficult"
-      ],
-      "evidence": {
-        "ref": "C",
-        "quote": "It is free"
+        "quote": "took short breaks to stand or walk every hour"
       }
     },
     {
-      "key": "ii-r05-12",
+      "key": "ii-r05h-11",
+      "prompt": "Why might staff avoid walking at work?",
       "type": "mcq",
-      "prompt": "What do some employers do to encourage movement?",
-      "answer": "hold walking meetings",
-      "explanationVi": "Đoạn D.",
+      "answer": "fear of seeming to avoid their tasks",
+      "options": [
+        "fear of seeming to avoid their tasks",
+        "lack of space",
+        "company rules"
+      ],
+      "explanationVi": "Sợ bị hiểu lầm.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "pay bonuses",
-        "hold walking meetings",
-        "close the office early",
-        "ban lifts"
-      ],
       "evidence": {
         "ref": "D",
-        "quote": "hold walking meetings"
+        "quote": "others will suspect them of avoiding work"
       }
     },
     {
-      "key": "ii-r05-13",
+      "key": "ii-r05h-12",
+      "prompt": "What encourages staff to move?",
       "type": "mcq",
-      "prompt": "What is the most important thing, according to experts?",
-      "answer": "finding a routine you can keep",
-      "explanationVi": "Đoạn E.",
+      "answer": "seeing senior people do it",
+      "options": [
+        "seeing senior people do it",
+        "longer meetings",
+        "a pay rise"
+      ],
+      "explanationVi": "Làm gương.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "When senior staff take the stairs"
+      }
+    },
+    {
+      "key": "ii-r05h-13",
+      "prompt": "What should someone do after missing a day?",
+      "type": "mcq",
+      "answer": "simply resume soon",
       "options": [
-        "buying a step counter",
-        "finding a routine you can keep",
-        "walking faster",
-        "walking alone"
+        "double the next walk",
+        "simply resume soon",
+        "set a new goal"
       ],
+      "explanationVi": "Không phải thất bại.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "find a routine that you can keep"
+        "quote": "as long as the habit is taken up again soon"
       }
     }
   ]

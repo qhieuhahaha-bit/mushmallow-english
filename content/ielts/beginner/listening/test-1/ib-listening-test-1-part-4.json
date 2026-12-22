@@ -305,188 +305,196 @@
   },
   "questions": [
     {
-      "key": "ib-lt1-31",
-      "type": "sentence_completion",
-      "prompt": "Honey bees live in groups called ___.",
+      "key": "ib-lt1h-31",
+      "type": "form_completion",
+      "group": "Questions 31–40: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A single queen may produce about ___ eggs daily.",
       "answer": [
-        "colonies"
+        "2000",
+        "2,000",
+        "two thousand"
       ],
-      "explanationVi": "\"live in large groups called colonies\". Chú ý số nhiều: colonies.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Viết 2000 hoặc 2,000; \"two thousand\".",
       "skillTags": [
-        "listening.notes"
-      ],
-      "difficulty": 1,
-      "group": "Questions 31–40: Complete the notes. Write ONE WORD ONLY for each answer.",
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "s2",
-        "quote": "Honey bees live in large groups called colonies."
-      }
-    },
-    {
-      "key": "ib-lt1-32",
-      "type": "sentence_completion",
-      "prompt": "The queen's job is to lay ___.",
-      "answer": [
-        "eggs"
-      ],
-      "explanationVi": "\"Her job is to lay eggs\".",
-      "skillTags": [
-        "listening.notes"
-      ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "s2",
-        "quote": "Her job is to lay eggs"
-      }
-    },
-    {
-      "key": "ib-lt1-33",
-      "type": "sentence_completion",
-      "prompt": "Young worker bees ___ the hive.",
-      "answer": [
-        "clean"
-      ],
-      "explanationVi": "\"Young worker bees stay inside and clean the hive.\"",
-      "skillTags": [
-        "listening.notes"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "s3",
-        "quote": "Young worker bees stay inside and clean the hive."
-      }
-    },
-    {
-      "key": "ib-lt1-34",
-      "type": "sentence_completion",
-      "prompt": "Bees turn ___ into honey.",
-      "answer": [
-        "nectar"
-      ],
-      "explanationVi": "\"nectar, a sweet liquid which they turn into honey\". Đừng nhầm với pollen.",
-      "skillTags": [
-        "listening.notes",
+        "listening.form",
         "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
-        "ref": "s4",
-        "quote": "nectar, a sweet liquid which they turn into honey"
+        "ref": "s2",
+        "quote": "she can lay around two thousand eggs in a single day"
       }
     },
     {
-      "key": "ib-lt1-35",
-      "type": "sentence_completion",
-      "prompt": "Pollen gives bees ___.",
+      "key": "ib-lt1h-32",
+      "prompt": "Before winter, the ___ are forced out of the colony.",
+      "type": "form_completion",
       "answer": [
-        "protein"
+        "males"
       ],
-      "explanationVi": "\"pollen, which gives them protein\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ong đực bị ong thợ đẩy ra.",
       "skillTags": [
-        "listening.notes"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
-        "ref": "s4",
-        "quote": "pollen, which gives them protein"
+        "ref": "s3",
+        "quote": "There are some males as well"
       }
     },
     {
-      "key": "ib-lt1-36",
-      "type": "sentence_completion",
-      "prompt": "The length of the waggle dance shows the ___ to the flowers.",
+      "key": "ib-lt1h-33",
+      "prompt": "Pollen is transported on the insect's back ___.",
+      "type": "form_completion",
+      "answer": [
+        "legs"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phấn hoa mang ở chân sau.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "They carry the pollen home on their back legs"
+      }
+    },
+    {
+      "key": "ib-lt1h-34",
+      "prompt": "The waggle dance: how long it lasts indicates the ___ to the flowers.",
+      "type": "form_completion",
       "answer": [
         "distance"
       ],
-      "explanationVi": "Hướng điệu nhảy = hướng hoa; độ dài điệu nhảy = khoảng cách (distance).",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hướng và khoảng cách là hai thứ khác nhau.",
       "skillTags": [
-        "listening.notes",
+        "listening.form",
         "listening.distractor"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "s5",
         "quote": "the length of the dance shows the distance"
       }
     },
     {
-      "key": "ib-lt1-37",
-      "type": "sentence_completion",
-      "prompt": "About one ___ of our food depends on bees and other insects.",
+      "key": "ib-lt1h-35",
+      "prompt": "Roughly a ___ of human food relies on insects.",
+      "type": "form_completion",
       "answer": [
         "third"
       ],
-      "explanationVi": "\"about one third of the food we eat\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"rely on\" = depend on.",
       "skillTags": [
-        "listening.notes",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "s6",
-        "quote": "about one third of the food we eat depends on bees"
+        "quote": "about one third of the food we eat"
       }
     },
     {
-      "key": "ib-lt1-38",
-      "type": "sentence_completion",
-      "prompt": "Bee numbers are falling because of farm chemicals and the loss of wild ___.",
+      "key": "ib-lt1h-36",
+      "prompt": "Some farmers pay for hives to be placed near trees when they are in ___.",
+      "type": "form_completion",
       "answer": [
-        "flowers"
+        "flower"
       ],
-      "explanationVi": "\"the loss of wild flowers\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"in flower\" = đang ra hoa.",
       "skillTags": [
-        "listening.notes"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "s6",
+        "quote": "while the trees are in flower"
+      }
+    },
+    {
+      "key": "ib-lt1h-37",
+      "prompt": "Many gardens contain nothing but ___, so food for bees is scarce.",
+      "type": "form_completion",
+      "answer": [
+        "grass"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"nothing but\" = only.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "Another is the loss of wild flowers"
+        "quote": "many fields and gardens now have only grass"
       }
     },
     {
-      "key": "ib-lt1-39",
-      "type": "sentence_completion",
-      "prompt": "Bees especially like purple or ___ flowers.",
+      "key": "ib-lt1h-38",
+      "prompt": "In a long cold period, bees may die if their stored ___ is used up.",
+      "type": "form_completion",
       "answer": [
-        "blue"
+        "honey"
       ],
-      "explanationVi": "\"flowers that are purple or blue\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"used up\" = runs out.",
       "skillTags": [
-        "listening.notes"
+        "listening.form",
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "live on the honey they stored in summer"
+      }
+    },
+    {
+      "key": "ib-lt1h-39",
+      "prompt": "Even a ___ is large enough for growing suitable flowers.",
+      "type": "form_completion",
+      "answer": [
+        "balcony"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không cần vườn rộng.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "Bees especially like flowers that are purple or blue."
+        "quote": "you can grow flowers in your garden or even on a balcony"
       }
     },
     {
-      "key": "ib-lt1-40",
-      "type": "sentence_completion",
-      "prompt": "People can help by buying honey from local ___.",
+      "key": "ib-lt1h-40",
+      "prompt": "Adding ___ to a dish of water helps bees drink safely.",
+      "type": "form_completion",
       "answer": [
-        "beekeepers"
+        "stones"
       ],
-      "explanationVi": "\"buy honey from local beekeepers\". Chú ý chính tả: beekeepers.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đá làm chỗ đậu.",
       "skillTags": [
-        "listening.notes",
-        "listening.spelling"
+        "listening.form",
+        "listening.distractor"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "s10",
-        "quote": "you can buy honey from local beekeepers"
+        "quote": "with some stones in it"
       }
     }
   ]

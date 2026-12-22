@@ -235,207 +235,217 @@
   },
   "questions": [
     {
-      "key": "ii-lpresentation-tutorial-01",
+      "key": "ii-lpresentation-tutorialh-01",
       "type": "mcq",
-      "prompt": "What is the topic of the students' presentation?",
-      "answer": "social media use by teenagers",
-      "explanationVi": "Chủ đề: social media and teenagers.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s1",
-        "quote": "social media and teenagers"
-      },
-      "group": "Questions 1–6: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What risk comes with asking only friends?",
+      "answer": "biased results",
       "options": [
-        "homework",
-        "social media use by teenagers",
-        "online shopping"
-      ]
-    },
-    {
-      "key": "ii-lpresentation-tutorial-02",
-      "type": "mcq",
-      "prompt": "Tom suggests collecting data by using",
-      "answer": "a questionnaire",
-      "explanationVi": "Tom: I thought we could use a questionnaire.",
-      "skillTags": [
-        "listening.mcq"
+        "biased results",
+        "arguments at home",
+        "too few replies"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "I thought we could use a questionnaire"
-      },
-      "options": [
-        "a questionnaire",
-        "a diary",
-        "a video"
-      ]
-    },
-    {
-      "key": "ii-lpresentation-tutorial-03",
-      "type": "mcq",
-      "prompt": "Dr Evans is worried that asking only friends will",
-      "answer": "make the results biased",
-      "explanationVi": "Biased = thiên lệch.",
+      "explanationVi": "Thiên lệch.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
         "quote": "the results will be biased"
-      },
-      "options": [
-        "take too long",
-        "make the results biased",
-        "cost too much"
-      ]
+      }
     },
     {
-      "key": "ii-lpresentation-tutorial-04",
+      "key": "ii-lpresentation-tutorialh-02",
+      "prompt": "How could students be chosen fairly?",
       "type": "mcq",
-      "prompt": "What does Dr Evans say about the length of the questionnaire?",
-      "answer": "It should have no more than eight questions.",
-      "explanationVi": "no more than eight questions.",
+      "answer": "randomly from every year",
+      "options": [
+        "by volunteering",
+        "randomly from every year",
+        "from one club"
+      ],
+      "explanationVi": "Ngẫu nhiên.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "pick students at random from each year group"
+      }
+    },
+    {
+      "key": "ii-lpresentation-tutorialh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Keep the questionnaire to no more than ___ questions.",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tám câu.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
         "quote": "no more than eight questions"
-      },
-      "options": [
-        "It should have no more than eight questions.",
-        "It should have at least ten questions.",
-        "It should take half an hour."
-      ]
+      }
     },
     {
-      "key": "ii-lpresentation-tutorial-05",
+      "key": "ii-lpresentation-tutorialh-04",
       "type": "mcq",
-      "prompt": "How many interviews does Mia think would be enough?",
-      "answer": "three or four",
-      "explanationVi": "Mia: Maybe three or four would be enough.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why would interviews be helpful?",
+      "answer": "They may account for unexpected replies.",
+      "options": [
+        "They replace the graph.",
+        "They are quicker than surveys.",
+        "They may account for unexpected replies."
+      ],
+      "explanationVi": "\"account for\" = explain.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s8",
-        "quote": "Maybe three or four would be enough"
-      },
-      "options": [
-        "one or two",
-        "three or four",
-        "about ten"
-      ]
+        "ref": "s7",
+        "quote": "That could explain any surprising answers"
+      }
     },
     {
-      "key": "ii-lpresentation-tutorial-06",
-      "type": "mcq",
-      "prompt": "What does Dr Evans advise about the video?",
-      "answer": "Keep it under two minutes or use a statistic instead.",
-      "explanationVi": "Cô khuyên video không quá hai phút hoặc dùng một con số ấn tượng.",
+      "key": "ii-lpresentation-tutorialh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The video should not be longer than ___ minutes.",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nếu dài sẽ mất khán giả.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s11",
-        "quote": "If it is longer than two minutes, you will lose the audience"
-      },
+        "quote": "longer than two minutes"
+      }
+    },
+    {
+      "key": "ii-lpresentation-tutorialh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does Dr Evans prefer to the video?",
+      "answer": "one powerful figure",
       "options": [
-        "Make it longer.",
-        "Do not use one.",
-        "Keep it under two minutes or use a statistic instead."
-      ]
-    },
-    {
-      "key": "ii-lpresentation-tutorial-07",
-      "type": "sentence_completion",
-      "prompt": "The students will show their results in a ___.",
-      "answer": [
-        "graph"
+        "a long list of numbers",
+        "a role play",
+        "one powerful figure"
       ],
-      "explanationVi": "show the results in a graph.",
+      "explanationVi": "Một con số nổi bật.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s10",
-        "quote": "show the results in a graph"
-      },
-      "group": "Questions 7–10: Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s11",
+        "quote": "I would use a single striking statistic instead."
+      }
     },
     {
-      "key": "ii-lpresentation-tutorial-08",
-      "type": "sentence_completion",
-      "prompt": "The conclusion should include a ___.",
+      "key": "ii-lpresentation-tutorialh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The conclusion needs a ___.",
       "answer": [
         "recommendation"
       ],
-      "explanationVi": "conclusion should include a recommendation.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đề xuất.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s13",
-        "quote": "your conclusion should include a recommendation"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "include a recommendation"
+      }
     },
     {
-      "key": "ii-lpresentation-tutorial-09",
-      "type": "sentence_completion",
-      "prompt": "The presentation is on ___ March.",
+      "key": "ii-lpresentation-tutorialh-08",
+      "prompt": "The talk is on ___ March.",
+      "type": "form_completion",
       "answer": [
-        "14th",
-        "14",
         "fourteenth",
-        "the 14th",
-        "the fourteenth"
+        "14th",
+        "14"
       ],
-      "explanationVi": "on the fourteenth of March.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày 14.",
       "skillTags": [
-        "listening.completion",
-        "listening.dates"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s15",
         "quote": "the fourteenth of March"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lpresentation-tutorial-10",
-      "type": "sentence_completion",
-      "prompt": "Dr Evans needs the slides by ___.",
-      "answer": [
-        "Friday",
-        "the Friday before",
-        "Friday before"
+      "key": "ii-lpresentation-tutorialh-09",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about notes?",
+      "answer": "Short prompts on cards are acceptable.",
+      "options": [
+        "Short prompts on cards are acceptable.",
+        "No notes are allowed.",
+        "Reading a page is fine."
       ],
-      "explanationVi": "by the Friday before.",
+      "explanationVi": "Đừng đọc nguyên trang.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s15",
-        "quote": "by the Friday before"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s20",
+        "quote": "Small cards with a few key words are fine."
+      }
+    },
+    {
+      "key": "ii-lpresentation-tutorialh-10",
+      "prompt": "Why must both students speak?",
+      "type": "mcq",
+      "answer": "Each receives a grade.",
+      "options": [
+        "The talk is too long for one.",
+        "Tom cannot make slides.",
+        "Each receives a grade."
+      ],
+      "explanationVi": "Chấm riêng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s22",
+        "quote": "you're each given a mark"
+      }
     }
   ]
 }

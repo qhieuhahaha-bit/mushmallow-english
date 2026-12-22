@@ -118,254 +118,257 @@
   },
   "questions": [
     {
-      "key": "iu-r05-01",
+      "key": "iu-r05h-01",
       "type": "tfng",
-      "prompt": "City centres can be hotter than the countryside around them.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "The temperature gap is often clearest at night.",
       "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "several degrees hotter than the surrounding countryside"
-      },
-      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "iu-r05-02",
-      "type": "tfng",
-      "prompt": "Buildings and roads release heat quickly after sunset.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn A: giải phóng chậm.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "A",
-        "quote": "release it slowly at night"
+        "quote": "most noticeable after dark"
       }
     },
     {
-      "key": "iu-r05-03",
+      "key": "iu-r05h-02",
+      "prompt": "Narrow gaps between tall buildings help wind remove heat.",
       "type": "tfng",
-      "prompt": "Hospital admissions typically rise when nights remain hot.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
+      "answer": "FALSE",
+      "explanationVi": "Ngược lại.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "the wind cannot easily pass through"
+      }
+    },
+    {
+      "key": "iu-r05h-03",
+      "prompt": "Hot nights are linked to more hospital admissions.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
         "quote": "hospital admissions typically rise when nights remain hot"
       }
     },
     {
-      "key": "iu-r05-04",
+      "key": "iu-r05h-04",
+      "prompt": "Green walls are cheaper than green roofs.",
       "type": "tfng",
-      "prompt": "Green roofs are cheaper than planting trees.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh chi phí.",
+      "explanationVi": "Không so giá.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r05-05",
-      "type": "tfng",
-      "prompt": "Light-coloured materials reflect more sunlight than dark ones.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "reflect more sunlight than dark ones"
+        "quote": "Green roofs and walls serve a similar purpose"
       }
     },
     {
-      "key": "iu-r05-06",
-      "type": "sentence_completion",
-      "prompt": "Trees cool the air as water evaporates from ___.",
-      "answer": [
-        "leaves"
-      ],
-      "explanationVi": "Đoạn C.",
+      "key": "iu-r05h-05",
+      "prompt": "A single afternoon's measurements may not reflect a whole summer.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
-        "ref": "C",
-        "quote": "evaporates from leaves"
-      },
-      "group": "Questions 6–9: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "ref": "E",
+        "quote": "may not represent a whole summer"
+      }
     },
     {
-      "key": "iu-r05-07",
-      "type": "sentence_completion",
-      "prompt": "Reflective surfaces can cause ___.",
+      "key": "iu-r05h-06",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Air conditioners push warm air ___.",
+      "answer": [
+        "outdoors"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ra ngoài.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "pushing warm air outdoors"
+      }
+    },
+    {
+      "key": "iu-r05h-07",
+      "prompt": "In humid places, planners keep open ___ for breezes.",
+      "type": "summary_completion",
+      "answer": [
+        "corridors"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hành lang gió.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "keep open corridors"
+      }
+    },
+    {
+      "key": "iu-r05h-08",
+      "prompt": "Reflective surfaces may produce ___.",
+      "type": "summary_completion",
       "answer": [
         "glare"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chói.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
-        "quote": "Reflective surfaces can cause glare"
+        "quote": "can cause glare"
       }
     },
     {
-      "key": "iu-r05-08",
-      "type": "sentence_completion",
-      "prompt": "Retrofitting older buildings is ___.",
+      "key": "iu-r05h-09",
+      "prompt": "Money for ___ should be agreed before planting.",
+      "type": "summary_completion",
       "answer": [
-        "expensive"
+        "maintenance"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bảo dưỡng.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
-        "quote": "retrofitting older buildings is expensive"
+        "quote": "Maintenance budgets should therefore be agreed"
       }
     },
     {
-      "key": "iu-r05-09",
-      "type": "sentence_completion",
-      "prompt": "Cooling cities should be treated as part of adapting to a warmer ___.",
-      "answer": [
-        "climate"
-      ],
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "E",
-        "quote": "a warmer climate"
-      }
-    },
-    {
-      "key": "iu-r05-10",
+      "key": "iu-r05h-10",
       "type": "mcq",
-      "prompt": "What causes the urban heat island effect, according to paragraph A?",
-      "answer": "buildings and roads absorbing heat and little vegetation",
-      "explanationVi": "Đoạn A.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why do poorer residents suffer more from heat?",
+      "answer": "They may be unable to pay for cooling.",
+      "options": [
+        "They live near rivers.",
+        "They may be unable to pay for cooling.",
+        "They work indoors."
+      ],
+      "explanationVi": "Chi phí.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "too much rain",
-        "buildings and roads absorbing heat and little vegetation",
-        "car exhaust only",
-        "strong winds"
-      ],
-      "evidence": {
-        "ref": "A",
-        "quote": "absorb heat during the day"
-      },
-      "group": "Questions 10–14: Choose the correct letter."
-    },
-    {
-      "key": "iu-r05-11",
-      "type": "mcq",
-      "prompt": "Why does paragraph B mention air conditioning?",
-      "answer": "It increases electricity use.",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 4,
-      "options": [
-        "It increases electricity use.",
-        "It is cheap.",
-        "It reduces heat for everyone.",
-        "It is banned."
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "raises electricity consumption"
+        "quote": "Those who cannot afford one, or cannot afford to run it"
       }
     },
     {
-      "key": "iu-r05-12",
+      "key": "iu-r05h-11",
+      "prompt": "What may spoil the results of a planting programme?",
       "type": "mcq",
-      "prompt": "What do some regulations now require?",
-      "answer": "new buildings to include cooling features",
-      "explanationVi": "Đoạn C.",
+      "answer": "counting trees without caring for them",
+      "options": [
+        "planting in parks",
+        "choosing shady streets",
+        "counting trees without caring for them"
+      ],
+      "explanationVi": "Chỉ đếm số cây.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "new buildings to include cooling features",
-        "fewer roads",
-        "higher electricity prices",
-        "less air conditioning"
-      ],
-      "evidence": {
-        "ref": "C",
-        "quote": "require new buildings to include such features"
-      }
-    },
-    {
-      "key": "iu-r05-13",
-      "type": "mcq",
-      "prompt": "What is a problem with planting trees in crowded districts?",
-      "answer": "They need water and space.",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 4,
-      "options": [
-        "They need water and space.",
-        "They cause pollution.",
-        "They are unpopular.",
-        "They grow too quickly."
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "Trees need water and space"
+        "quote": "a programme judged by the number planted may produce disappointing results"
       }
     },
     {
-      "key": "iu-r05-14",
+      "key": "iu-r05h-12",
+      "prompt": "Why do planners recommend mapping temperatures?",
       "type": "mcq",
-      "prompt": "What did the study mentioned in paragraph E find?",
-      "answer": "Streets with mature trees were cooler.",
-      "explanationVi": "Đoạn E.",
+      "answer": "to target limited money",
+      "options": [
+        "to replace trees",
+        "to target limited money",
+        "to advertise the city"
+      ],
+      "explanationVi": "Ưu tiên nơi nóng nhất.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "limited funds can be directed to the places"
+      }
+    },
+    {
+      "key": "iu-r05h-13",
+      "prompt": "What did the study of one southern city compare?",
+      "type": "mcq",
+      "answer": "similar streets with and without mature trees",
       "options": [
-        "Streets with mature trees were cooler.",
-        "Trees had no effect.",
-        "Reflective roofs were best.",
-        "Green walls were too expensive."
+        "city with countryside",
+        "summer with winter",
+        "similar streets with and without mature trees"
       ],
+      "explanationVi": "Đối chiếu đường.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "streets with mature trees were up to five degrees cooler"
+        "quote": "than similar streets without them"
+      }
+    },
+    {
+      "key": "iu-r05h-14",
+      "prompt": "What extra benefit of cooling measures is mentioned?",
+      "type": "mcq",
+      "answer": "less flooding",
+      "options": [
+        "lower taxes",
+        "less flooding",
+        "faster traffic"
+      ],
+      "explanationVi": "Lợi ích phụ.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "cleaner air, less flooding"
       }
     }
   ]

@@ -123,201 +123,209 @@
   },
   "questions": [
     {
-      "key": "t1-ad-lparliament-tour-01",
-      "type": "sentence_completion",
-      "prompt": "The building was completed in ___.",
-      "answer": [
-        "1888"
+      "key": "t1-ad-lparliament-tourh-01",
+      "type": "mcq",
+      "group": "Questions 11–16: Choose the correct letter, A, B or C.",
+      "prompt": "What does the guide say about the cost of the building?",
+      "answer": "It caused controversy while the work was going on.",
+      "options": [
+        "It caused controversy while the work was going on.",
+        "It was less than had been planned.",
+        "It is still criticised today."
       ],
-      "explanationVi": "năm 1888.",
+      "explanationVi": "Vượt ngân sách gây cãi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "completed in 1888"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "which caused a public quarrel at the time"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-02",
-      "type": "sentence_completion",
-      "prompt": "Construction took ___ years.",
-      "answer": [
-        "11",
-        "eleven"
+      "key": "t1-ad-lparliament-tourh-02",
+      "prompt": "Why is there an empty frame?",
+      "type": "mcq",
+      "answer": "A picture is being repaired.",
+      "options": [
+        "A portrait was never painted.",
+        "The picture has been moved to the library.",
+        "A picture is being repaired."
       ],
-      "explanationVi": "mười một năm.",
+      "explanationVi": "\"restored\" = repaired.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "after eleven years of construction"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ad-lparliament-tour-03",
-      "type": "sentence_completion",
-      "prompt": "The great hall was modelled on a medieval ___.",
-      "answer": [
-        "cathedral"
-      ],
-      "explanationVi": "nhà thờ lớn thời Trung cổ.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "modelled the great hall on a medieval cathedral"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ad-lparliament-tour-04",
-      "type": "sentence_completion",
-      "prompt": "Flash photography can damage the ___.",
-      "answer": [
-        "paintings"
-      ],
-      "explanationVi": "làm hỏng tranh.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "it can damage the paintings"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "That portrait is away being restored"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-05",
-      "type": "sentence_completion",
-      "prompt": "The debating chamber seats ___ members.",
-      "answer": [
-        "240",
-        "two hundred and forty"
-      ],
-      "explanationVi": "hai trăm bốn mươi.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "seats two hundred and forty members"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ad-lparliament-tour-06",
+      "key": "t1-ad-lparliament-tourh-03",
+      "prompt": "What happens to some members on busy days?",
       "type": "mcq",
-      "prompt": "Why are the benches green?",
-      "answer": "It was considered restful for the eyes.",
-      "explanationVi": "Màu xanh dịu mắt.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "green was considered restful for the eyes"
-      },
-      "group": "Questions 16–20: Choose the correct letter, A, B or C.",
+      "answer": "They cannot find a seat.",
       "options": [
-        "It is cheap.",
-        "It was considered restful for the eyes.",
-        "It matches the painting."
-      ]
+        "They cannot find a seat.",
+        "They vote from the gallery.",
+        "They share desks."
+      ],
+      "explanationVi": "Không đủ chỗ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "some have to stand at the back"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-07",
+      "key": "t1-ad-lparliament-tourh-04",
+      "prompt": "What does the gap between the two sides represent today?",
       "type": "mcq",
-      "prompt": "What is unusual about the chamber?",
-      "answer": "It has no central aisle.",
-      "explanationVi": "Không có lối đi giữa.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "an area not to be crossed during speeches",
+      "options": [
+        "an area not to be crossed during speeches",
+        "a passage for visitors",
+        "a space for voting"
       ],
-      "difficulty": 2,
+      "explanationVi": "Quy tắc hiện nay.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s5",
-        "quote": "this chamber has no central aisle"
-      },
-      "options": [
-        "It has no central aisle.",
-        "It has no windows.",
-        "It has no seats."
-      ]
+        "quote": "nobody crosses that space while someone is speaking"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-08",
+      "key": "t1-ad-lparliament-tourh-05",
+      "prompt": "Why have older records been copied?",
       "type": "mcq",
-      "prompt": "The library is open to the public",
-      "answer": "by appointment",
-      "explanationVi": "Cần hẹn trước.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "to avoid damage to the originals",
+      "options": [
+        "to sell them to researchers",
+        "to avoid damage to the originals",
+        "because the originals are unreadable"
       ],
-      "difficulty": 2,
+      "explanationVi": "Bảo vệ bản gốc.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "by appointment"
-      },
-      "options": [
-        "every day",
-        "by appointment",
-        "on Sundays only"
-      ]
+        "quote": "so that they can be read without handling the originals"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-09",
+      "key": "t1-ad-lparliament-tourh-06",
+      "prompt": "What advice is given about the café?",
       "type": "mcq",
-      "prompt": "Which people are admitted free?",
-      "answer": "children under twelve and students",
-      "explanationVi": "Trẻ em dưới 12 và sinh viên.",
+      "answer": "Do not stay too long elsewhere if you want something.",
+      "options": [
+        "Book a table before the tour.",
+        "Do not stay too long elsewhere if you want something.",
+        "Take drinks into the garden only after six."
+      ],
+      "explanationVi": "Đóng trước khi tour cuối kết thúc.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "don't linger too long in the library"
+      }
+    },
+    {
+      "key": "t1-ad-lparliament-tourh-07",
+      "type": "form_completion",
+      "group": "Questions 17–20: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Tours do not run on ___.",
+      "answer": [
+        "Sundays"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"except\".",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "Children under twelve and students are admitted free"
-      },
-      "options": [
-        "adults",
-        "children under twelve and students",
-        "retired people"
-      ]
+        "quote": "Tours run every day except Sundays"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-10",
-      "type": "mcq",
-      "prompt": "If the fire alarm sounds, visitors should",
-      "answer": "go to the garden",
-      "explanationVi": "Theo biển xanh ra vườn.",
+      "key": "t1-ad-lparliament-tourh-08",
+      "prompt": "No charge for students or children under ___.",
+      "type": "form_completion",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dưới 12 tuổi.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Children under twelve and students are admitted free."
+      }
+    },
+    {
+      "key": "t1-ad-lparliament-tourh-09",
+      "prompt": "If an alarm sounds, do not use the ___.",
+      "type": "form_completion",
+      "answer": [
+        "lift"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đi theo biển xanh.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "follow the green signs to the garden"
-      },
-      "options": [
-        "leave by the front door",
-        "go to the garden",
-        "return to the chamber"
-      ]
+        "quote": "and don't use the lift"
+      }
+    },
+    {
+      "key": "t1-ad-lparliament-tourh-10",
+      "prompt": "Lost visitors will be helped by staff wearing ___ jackets.",
+      "type": "form_completion",
+      "answer": [
+        "blue"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Áo khoác xanh.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "any member of staff in a blue jacket"
+      }
     }
   ]
 }

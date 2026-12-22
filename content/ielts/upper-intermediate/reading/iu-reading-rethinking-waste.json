@@ -118,234 +118,267 @@
   },
   "questions": [
     {
-      "key": "iu-r10-01",
+      "key": "iu-r10h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A growing problem",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A mounting problem of disposal",
       "options": [
-        "A growing problem",
-        "Limits of recycling",
-        "Prevention at source",
-        "Treating waste as a resource",
-        "Shared responsibility",
-        "The history of landfill",
-        "The ideal recycling bin"
+        "A mounting problem of disposal",
+        "Keeping materials in use",
+        "Preventing waste before it exists",
+        "Profits from rubbish exports",
+        "Sharing responsibility",
+        "The history of landfill law",
+        "The limits of recycling",
+        "Why glass is banned"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-r10-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Limits of recycling",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "A growing problem",
-        "Limits of recycling",
-        "Prevention at source",
-        "Treating waste as a resource",
-        "Shared responsibility",
-        "The history of landfill",
-        "The ideal recycling bin"
-      ]
-    },
-    {
-      "key": "iu-r10-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Prevention at source",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A growing problem",
-        "Limits of recycling",
-        "Prevention at source",
-        "Treating waste as a resource",
-        "Shared responsibility",
-        "The history of landfill",
-        "The ideal recycling bin"
-      ]
-    },
-    {
-      "key": "iu-r10-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Treating waste as a resource",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A growing problem",
-        "Limits of recycling",
-        "Prevention at source",
-        "Treating waste as a resource",
-        "Shared responsibility",
-        "The history of landfill",
-        "The ideal recycling bin"
-      ]
-    },
-    {
-      "key": "iu-r10-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Shared responsibility",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A growing problem",
-        "Limits of recycling",
-        "Prevention at source",
-        "Treating waste as a resource",
-        "Shared responsibility",
-        "The history of landfill",
-        "The ideal recycling bin"
-      ]
-    },
-    {
-      "key": "iu-r10-06",
-      "type": "tfng",
-      "prompt": "Aluminium and glass can be reprocessed repeatedly.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "can be reprocessed repeatedly"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "iu-r10-07",
-      "type": "tfng",
-      "prompt": "Mixed plastics are easy to separate.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: khó tách.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "are difficult to separate"
-      }
-    },
-    {
-      "key": "iu-r10-08",
-      "type": "tfng",
-      "prompt": "A circular economy makes companies responsible for products at the end of their life.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "companies retain responsibility for them"
-      }
-    },
-    {
-      "key": "iu-r10-09",
-      "type": "tfng",
-      "prompt": "Banning plastic bags has reduced waste by half in most countries.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không có số liệu.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r10-10",
-      "type": "sentence_completion",
-      "prompt": "Landfill sites in many cities are approaching ___.",
-      "answer": [
-        "capacity"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "approaching capacity"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "on an unprecedented scale"
+      }
     },
     {
-      "key": "iu-r10-11",
-      "type": "sentence_completion",
-      "prompt": "Policies change behaviour more reliably than appeals to ___.",
-      "answer": [
-        "conscience"
+      "key": "iu-r10h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "The limits of recycling",
+      "options": [
+        "A mounting problem of disposal",
+        "Keeping materials in use",
+        "Preventing waste before it exists",
+        "Profits from rubbish exports",
+        "Sharing responsibility",
+        "The history of landfill law",
+        "The limits of recycling",
+        "Why glass is banned"
       ],
-      "explanationVi": "Đoạn C.",
+      "explanationVi": "Ý chính đoạn B.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "its benefits are sometimes overstated"
+      }
+    },
+    {
+      "key": "iu-r10h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Preventing waste before it exists",
+      "options": [
+        "A mounting problem of disposal",
+        "Keeping materials in use",
+        "Preventing waste before it exists",
+        "Profits from rubbish exports",
+        "Sharing responsibility",
+        "The history of landfill law",
+        "The limits of recycling",
+        "Why glass is banned"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "appeals to conscience"
+        "quote": "shift upstream"
       }
     },
     {
-      "key": "iu-r10-12",
-      "type": "sentence_completion",
-      "prompt": "Components can be reused or ___ at the end of life.",
-      "answer": [
-        "recycled"
+      "key": "iu-r10h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Keeping materials in use",
+      "options": [
+        "A mounting problem of disposal",
+        "Keeping materials in use",
+        "Preventing waste before it exists",
+        "Profits from rubbish exports",
+        "Sharing responsibility",
+        "The history of landfill law",
+        "The limits of recycling",
+        "Why glass is banned"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "reused or recycled"
+        "quote": "treats waste as a resource"
       }
     },
     {
-      "key": "iu-r10-13",
-      "type": "sentence_completion",
-      "prompt": "Responsibility cannot rest on ___ alone.",
-      "answer": [
-        "consumers"
+      "key": "iu-r10h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Sharing responsibility",
+      "options": [
+        "A mounting problem of disposal",
+        "Keeping materials in use",
+        "Preventing waste before it exists",
+        "Profits from rubbish exports",
+        "Sharing responsibility",
+        "The history of landfill law",
+        "The limits of recycling",
+        "Why glass is banned"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "rest on consumers alone"
+        "quote": "responsibility cannot rest on consumers alone"
+      }
+    },
+    {
+      "key": "iu-r10h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Some countries have refused to accept imported waste.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "as some have refused to accept it"
+      }
+    },
+    {
+      "key": "iu-r10h-07",
+      "prompt": "Aluminium loses most of its value when recycled.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Tái chế nhiều lần.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "reprocessed repeatedly with substantial energy savings"
+      }
+    },
+    {
+      "key": "iu-r10h-08",
+      "prompt": "Bans on single-use items always reduce environmental damage.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Có thể phản tác dụng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "a ban can simply lead to the use of a substitute"
+      }
+    },
+    {
+      "key": "iu-r10h-09",
+      "prompt": "Repair workshops are funded by manufacturers.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Do tình nguyện viên; không nói ai tài trợ.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "run by volunteers"
+      }
+    },
+    {
+      "key": "iu-r10h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "A greasy container can spoil a load of ___.",
+      "answer": [
+        "paper"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Giấy.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "spoil a whole load of paper"
+      }
+    },
+    {
+      "key": "iu-r10h-11",
+      "prompt": "In ___ schemes, shoppers get money back for returned bottles.",
+      "type": "summary_completion",
+      "answer": [
+        "deposit"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đặt cọc.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Deposit schemes"
+      }
+    },
+    {
+      "key": "iu-r10h-12",
+      "prompt": "Some firms ___ equipment rather than selling it.",
+      "type": "summary_completion",
+      "answer": [
+        "lease"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cho thuê.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "now lease equipment"
+      }
+    },
+    {
+      "key": "iu-r10h-13",
+      "prompt": "Components that are ___ together are hard to reuse.",
+      "type": "summary_completion",
+      "answer": [
+        "glued"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dán keo.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "often glued together"
       }
     }
   ]

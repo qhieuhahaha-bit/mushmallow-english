@@ -118,234 +118,267 @@
   },
   "questions": [
     {
-      "key": "ad-r08-01",
+      "key": "ad-r08h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "Why the past needs interpreting",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A record that needs interpreting",
       "options": [
-        "Why the past needs interpreting",
-        "Why original documents still need scrutiny",
-        "The danger of judging with knowledge of the outcome",
-        "Disagreement over causes",
-        "Defending history as a discipline",
-        "The decline of written records",
-        "Why wars are inevitable"
+        "A record that needs interpreting",
+        "Gaps and bias in what survives",
+        "Making history films",
+        "Resisting the wisdom of afterwards",
+        "Rival accounts of why things happen",
+        "The job market for archivists",
+        "Why diaries should be banned",
+        "Why not every view is equal"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+      "explanationVi": "Ý chính đoạn A.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "does not speak for itself"
+      }
     },
     {
-      "key": "ad-r08-02",
-      "type": "matching_headings",
+      "key": "ad-r08h-02",
       "prompt": "Paragraph B",
-      "answer": "Why original documents still need scrutiny",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "type": "matching_headings",
+      "answer": "Gaps and bias in what survives",
       "options": [
-        "Why the past needs interpreting",
-        "Why original documents still need scrutiny",
-        "The danger of judging with knowledge of the outcome",
-        "Disagreement over causes",
-        "Defending history as a discipline",
-        "The decline of written records",
-        "Why wars are inevitable"
-      ]
+        "A record that needs interpreting",
+        "Gaps and bias in what survives",
+        "Making history films",
+        "Resisting the wisdom of afterwards",
+        "Rival accounts of why things happen",
+        "The job market for archivists",
+        "Why diaries should be banned",
+        "Why not every view is equal"
+      ],
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Yet they are not neutral."
+      }
     },
     {
-      "key": "ad-r08-03",
-      "type": "matching_headings",
+      "key": "ad-r08h-03",
       "prompt": "Paragraph C",
-      "answer": "The danger of judging with knowledge of the outcome",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "type": "matching_headings",
+      "answer": "Resisting the wisdom of afterwards",
       "options": [
-        "Why the past needs interpreting",
-        "Why original documents still need scrutiny",
-        "The danger of judging with knowledge of the outcome",
-        "Disagreement over causes",
-        "Defending history as a discipline",
-        "The decline of written records",
-        "Why wars are inevitable"
-      ]
+        "A record that needs interpreting",
+        "Gaps and bias in what survives",
+        "Making history films",
+        "Resisting the wisdom of afterwards",
+        "Rival accounts of why things happen",
+        "The job market for archivists",
+        "Why diaries should be banned",
+        "Why not every view is equal"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Hindsight poses a further difficulty."
+      }
     },
     {
-      "key": "ad-r08-04",
-      "type": "matching_headings",
+      "key": "ad-r08h-04",
       "prompt": "Paragraph D",
-      "answer": "Disagreement over causes",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why the past needs interpreting",
-        "Why original documents still need scrutiny",
-        "The danger of judging with knowledge of the outcome",
-        "Disagreement over causes",
-        "Defending history as a discipline",
-        "The decline of written records",
-        "Why wars are inevitable"
-      ]
-    },
-    {
-      "key": "ad-r08-05",
       "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Defending history as a discipline",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Rival accounts of why things happen",
       "options": [
-        "Why the past needs interpreting",
-        "Why original documents still need scrutiny",
-        "The danger of judging with knowledge of the outcome",
-        "Disagreement over causes",
-        "Defending history as a discipline",
-        "The decline of written records",
-        "Why wars are inevitable"
-      ]
-    },
-    {
-      "key": "ad-r08-06",
-      "type": "tfng",
-      "prompt": "Historians regard the past as speaking for itself.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn A: ngược lại.",
-      "skillTags": [
-        "reading.tfng"
+        "A record that needs interpreting",
+        "Gaps and bias in what survives",
+        "Making history films",
+        "Resisting the wisdom of afterwards",
+        "Rival accounts of why things happen",
+        "The job market for archivists",
+        "Why diaries should be banned",
+        "Why not every view is equal"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "A",
-        "quote": "the past does not speak for itself"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-r08-07",
-      "type": "tfng",
-      "prompt": "Primary sources originate from the period under study.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
-        "ref": "B",
-        "quote": "originate from the period under study"
+        "ref": "D",
+        "quote": "Debates about causation"
       }
     },
     {
-      "key": "ad-r08-08",
-      "type": "tfng",
-      "prompt": "A careful historian tries to recover the uncertainty that contemporaries faced.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
+      "key": "ad-r08h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Why not every view is equal",
+      "options": [
+        "A record that needs interpreting",
+        "Gaps and bias in what survives",
+        "Making history films",
+        "Resisting the wisdom of afterwards",
+        "Rival accounts of why things happen",
+        "The job market for archivists",
+        "Why diaries should be banned",
+        "Why not every view is equal"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "recover the uncertainty that contemporaries faced"
-      }
-    },
-    {
-      "key": "ad-r08-09",
-      "type": "tfng",
-      "prompt": "Most historians agree that one assassination caused the war.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nêu mức độ đồng thuận.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r08-10",
-      "type": "sentence_completion",
-      "prompt": "Surviving documents are ___.",
-      "answer": [
-        "incomplete"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "Surviving documents are incomplete"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ad-r08-11",
-      "type": "sentence_completion",
-      "prompt": "A diplomat's report may ___ its author.",
-      "answer": [
-        "flatter"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "may flatter its author"
-      }
-    },
-    {
-      "key": "ad-r08-12",
-      "type": "sentence_completion",
-      "prompt": "Hindsight tempts us to see events as ___.",
-      "answer": [
-        "inevitable"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "see them as inevitable"
-      }
-    },
-    {
-      "key": "ad-r08-13",
-      "type": "sentence_completion",
-      "prompt": "Conclusions in history are provisional, yet not ___.",
-      "answer": [
-        "arbitrary"
-      ],
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "not arbitrary"
+        "quote": "history is merely opinion, but this goes too far"
+      }
+    },
+    {
+      "key": "ad-r08h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Two historians using one archive must be inventing facts if they disagree.",
+      "answer": "FALSE",
+      "explanationVi": "Không cần bịa.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "without either of them inventing anything"
+      }
+    },
+    {
+      "key": "ad-r08h-07",
+      "prompt": "The poor often leave fewer written traces.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "far more traces than those who could not write"
+      }
+    },
+    {
+      "key": "ad-r08h-08",
+      "prompt": "Spoken memories are more reliable than documents.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Cân nhắc như nhau.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "must be weighed with the same care as any document"
+      }
+    },
+    {
+      "key": "ad-r08h-09",
+      "prompt": "Most school history courses now use diaries.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không đề cập.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Teachers sometimes ask students to read a letter"
+      }
+    },
+    {
+      "key": "ad-r08h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Sources can be read against the ___ to reveal actual behaviour.",
+      "answer": [
+        "grain"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đọc ngược.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "against the grain"
+      }
+    },
+    {
+      "key": "ad-r08h-11",
+      "prompt": "Later knowledge should frame questions without being used to ___.",
+      "type": "summary_completion",
+      "answer": [
+        "condemn"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lên án.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "without using it to condemn"
+      }
+    },
+    {
+      "key": "ad-r08h-12",
+      "prompt": "Claiming a cause implies things might have been ___ without it.",
+      "type": "summary_completion",
+      "answer": [
+        "otherwise"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Khác đi.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "might have been otherwise"
+      }
+    },
+    {
+      "key": "ad-r08h-13",
+      "prompt": "Propaganda ___ whatever contradicts its chosen conclusion.",
+      "type": "summary_completion",
+      "answer": [
+        "suppresses"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Che giấu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "suppresses the rest"
       }
     }
   ]

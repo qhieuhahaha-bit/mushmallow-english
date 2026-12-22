@@ -108,234 +108,267 @@
   },
   "questions": [
     {
-      "key": "ad-r11-01",
+      "key": "ad-r11h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A built-in mismatch",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A useful but risky mismatch",
       "options": [
-        "A built-in mismatch",
+        "A balance that is never final",
+        "A useful but risky mismatch",
+        "Closing bank branches",
+        "Safety nets and their practical limits",
+        "The invention of paper money",
+        "The side effects of rescue",
         "When fear becomes self-fulfilling",
-        "Safety nets against panic",
-        "The price of protection",
-        "A tension that remains",
-        "The history of banknotes",
-        "How to open an account"
+        "Why interest rates never change"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r11-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "When fear becomes self-fulfilling",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "A built-in mismatch",
-        "When fear becomes self-fulfilling",
-        "Safety nets against panic",
-        "The price of protection",
-        "A tension that remains",
-        "The history of banknotes",
-        "How to open an account"
-      ]
-    },
-    {
-      "key": "ad-r11-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Safety nets against panic",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A built-in mismatch",
-        "When fear becomes self-fulfilling",
-        "Safety nets against panic",
-        "The price of protection",
-        "A tension that remains",
-        "The history of banknotes",
-        "How to open an account"
-      ]
-    },
-    {
-      "key": "ad-r11-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "The price of protection",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A built-in mismatch",
-        "When fear becomes self-fulfilling",
-        "Safety nets against panic",
-        "The price of protection",
-        "A tension that remains",
-        "The history of banknotes",
-        "How to open an account"
-      ]
-    },
-    {
-      "key": "ad-r11-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "A tension that remains",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A built-in mismatch",
-        "When fear becomes self-fulfilling",
-        "Safety nets against panic",
-        "The price of protection",
-        "A tension that remains",
-        "The history of banknotes",
-        "How to open an account"
-      ]
-    },
-    {
-      "key": "ad-r11-06",
-      "type": "tfng",
-      "prompt": "Banks lend much of depositors' money for long periods.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "lend much of that money for years"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "This mismatch is the source"
+      }
     },
     {
-      "key": "ad-r11-07",
-      "type": "tfng",
-      "prompt": "A solvent bank can never fail.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-r11h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "When fear becomes self-fulfilling",
+      "options": [
+        "A balance that is never final",
+        "A useful but risky mismatch",
+        "Closing bank branches",
+        "Safety nets and their practical limits",
+        "The invention of paper money",
+        "The side effects of rescue",
+        "When fear becomes self-fulfilling",
+        "Why interest rates never change"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "and still fail"
+        "quote": "the fear fulfils itself"
       }
     },
     {
-      "key": "ad-r11-08",
-      "type": "tfng",
-      "prompt": "Deposit insurance protects savings up to a limit.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-r11h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Safety nets and their practical limits",
+      "options": [
+        "A balance that is never final",
+        "A useful but risky mismatch",
+        "Closing bank branches",
+        "Safety nets and their practical limits",
+        "The invention of paper money",
+        "The side effects of rescue",
+        "When fear becomes self-fulfilling",
+        "Why interest rates never change"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "protected up to a limit"
+        "quote": "Deposit insurance was designed to break this cycle."
       }
     },
     {
-      "key": "ad-r11-09",
-      "type": "tfng",
-      "prompt": "Capital requirements have ended all banking crises.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không khẳng định điều đó; chỉ nói quy định chặt hơn có thể làm khủng hoảng hiếm hơn.",
+      "key": "ad-r11h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "The side effects of rescue",
+      "options": [
+        "A balance that is never final",
+        "A useful but risky mismatch",
+        "Closing bank branches",
+        "Safety nets and their practical limits",
+        "The invention of paper money",
+        "The side effects of rescue",
+        "When fear becomes self-fulfilling",
+        "Why interest rates never change"
+      ],
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r11-10",
-      "type": "sentence_completion",
-      "prompt": "Customers may withdraw deposits at short ___.",
-      "answer": [
-        "notice"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "at short notice"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ad-r11-11",
-      "type": "sentence_completion",
-      "prompt": "A central bank may lend against good ___.",
-      "answer": [
-        "collateral"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "against good collateral"
-      }
-    },
-    {
-      "key": "ad-r11-12",
-      "type": "sentence_completion",
-      "prompt": "Capital requirements make owners absorb ___ first.",
-      "answer": [
-        "losses"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "absorb losses"
+        "quote": "Protection carries a cost."
       }
     },
     {
-      "key": "ad-r11-13",
-      "type": "sentence_completion",
-      "prompt": "Risk may ___ to lenders outside the rules.",
-      "answer": [
-        "migrate"
+      "key": "ad-r11h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "A balance that is never final",
+      "options": [
+        "A balance that is never final",
+        "A useful but risky mismatch",
+        "Closing bank branches",
+        "Safety nets and their practical limits",
+        "The invention of paper money",
+        "The side effects of rescue",
+        "When fear becomes self-fulfilling",
+        "Why interest rates never change"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "may migrate"
+        "quote": "No arrangement removes the tension entirely."
+      }
+    },
+    {
+      "key": "ad-r11h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Banks normally keep most deposits as cash.",
+      "answer": "FALSE",
+      "explanationVi": "Chỉ dự trữ giới hạn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "only a limited reserve"
+      }
+    },
+    {
+      "key": "ad-r11h-07",
+      "prompt": "Rumours can now lead to withdrawals very quickly.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "in minutes"
+      }
+    },
+    {
+      "key": "ad-r11h-08",
+      "prompt": "Borrowing from a central bank may be seen as a sign of weakness.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "may also carry a stigma"
+      }
+    },
+    {
+      "key": "ad-r11h-09",
+      "prompt": "Owners of large banks have recently raised more capital voluntarily.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không đề cập.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Owners tend to prefer less"
+      }
+    },
+    {
+      "key": "ad-r11h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "A sound bank may fail if it cannot raise ___ fast enough.",
+      "answer": [
+        "cash"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thanh khoản.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "cannot raise cash quickly enough"
+      }
+    },
+    {
+      "key": "ad-r11h-11",
+      "prompt": "Central banks lend generously but at a ___ rate.",
+      "type": "summary_completion",
+      "answer": [
+        "penalty"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lãi phạt.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "at a penalty rate"
+      }
+    },
+    {
+      "key": "ad-r11h-12",
+      "prompt": "Capital rules make ___ take losses first.",
+      "type": "summary_completion",
+      "answer": [
+        "owners"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chủ sở hữu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "oblige owners to absorb losses"
+      }
+    },
+    {
+      "key": "ad-r11h-13",
+      "prompt": "Rules can push risk towards ___ that are not covered.",
+      "type": "summary_completion",
+      "answer": [
+        "lenders"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bên cho vay.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "migrate to lenders"
       }
     }
   ]

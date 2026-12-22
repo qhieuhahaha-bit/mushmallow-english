@@ -108,130 +108,124 @@
   },
   "questions": [
     {
-      "key": "iu-mock1-r-01",
+      "key": "iu-mock1-rh-01",
       "type": "matching_headings",
+      "group": "Questions 1–5: Choose the correct heading for paragraphs A–E.",
       "prompt": "Paragraph A",
-      "answer": "The traditional purpose of libraries",
-      "explanationVi": "Đoạn A: chức năng truyền thống rồi các dịch vụ mới.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
+      "answer": "From storehouse to something broader",
       "options": [
-        "Why libraries had to change",
-        "Arguments in favour of the new role",
-        "Concerns about the new direction",
-        "The traditional purpose of libraries",
-        "Evidence that books still matter",
-        "Libraries around the world",
-        "The cost of buying books online"
+        "From storehouse to something broader",
+        "Pressures that prompted reinvention",
+        "A social lifeline for local people",
+        "Doubts about what is being sacrificed",
+        "Keeping reading alive while adapting",
+        "The end of free public borrowing",
+        "Digital collections replace paper",
+        "A shortage of trained librarians"
       ],
-      "group": "Questions 21–25: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-mock1-r-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Why libraries had to change",
-      "explanationVi": "Đoạn B: nguyên nhân thay đổi (giảm mượn sách).",
+      "explanationVi": "Đoạn A: vai trò cũ và mới.",
       "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "Why libraries had to change",
-        "Arguments in favour of the new role",
-        "Concerns about the new direction",
-        "The traditional purpose of libraries",
-        "Evidence that books still matter",
-        "Libraries around the world",
-        "The cost of buying books online"
-      ]
-    },
-    {
-      "key": "iu-mock1-r-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Arguments in favour of the new role",
-      "explanationVi": "Đoạn C: lợi ích xã hội.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "Why libraries had to change",
-        "Arguments in favour of the new role",
-        "Concerns about the new direction",
-        "The traditional purpose of libraries",
-        "Evidence that books still matter",
-        "Libraries around the world",
-        "The cost of buying books online"
-      ]
-    },
-    {
-      "key": "iu-mock1-r-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Concerns about the new direction",
-      "explanationVi": "Đoạn D: những lo ngại.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "Why libraries had to change",
-        "Arguments in favour of the new role",
-        "Concerns about the new direction",
-        "The traditional purpose of libraries",
-        "Evidence that books still matter",
-        "Libraries around the world",
-        "The cost of buying books online"
-      ]
-    },
-    {
-      "key": "iu-mock1-r-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Evidence that books still matter",
-      "explanationVi": "Đoạn E: sách vẫn quan trọng.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "Why libraries had to change",
-        "Arguments in favour of the new role",
-        "Concerns about the new direction",
-        "The traditional purpose of libraries",
-        "Evidence that books still matter",
-        "Libraries around the world",
-        "The cost of buying books online"
-      ]
-    },
-    {
-      "key": "iu-mock1-r-06",
-      "type": "tfng",
-      "prompt": "Some libraries lend tools as well as books.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "tools that residents can borrow"
-      },
-      "group": "Questions 26–29: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "whose chief purpose was to store and lend books"
+      }
     },
     {
-      "key": "iu-mock1-r-07",
-      "type": "tfng",
-      "prompt": "All library managers have stopped buying books.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D/E: không phải vậy.",
+      "key": "iu-mock1-rh-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Pressures that prompted reinvention",
+      "options": [
+        "From storehouse to something broader",
+        "Pressures that prompted reinvention",
+        "A social lifeline for local people",
+        "Doubts about what is being sacrificed",
+        "Keeping reading alive while adapting",
+        "The end of free public borrowing",
+        "Digital collections replace paper",
+        "A shortage of trained librarians"
+      ],
+      "explanationVi": "Đoạn B: lý do thay đổi.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The decline in book lending has been a major catalyst"
+      }
+    },
+    {
+      "key": "iu-mock1-rh-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "A social lifeline for local people",
+      "options": [
+        "From storehouse to something broader",
+        "Pressures that prompted reinvention",
+        "A social lifeline for local people",
+        "Doubts about what is being sacrificed",
+        "Keeping reading alive while adapting",
+        "The end of free public borrowing",
+        "Digital collections replace paper",
+        "A shortage of trained librarians"
+      ],
+      "explanationVi": "Đoạn C: vai trò xã hội.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "has strengthened the role of libraries in social life"
+      }
+    },
+    {
+      "key": "iu-mock1-rh-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Doubts about what is being sacrificed",
+      "options": [
+        "From storehouse to something broader",
+        "Pressures that prompted reinvention",
+        "A social lifeline for local people",
+        "Doubts about what is being sacrificed",
+        "Keeping reading alive while adapting",
+        "The end of free public borrowing",
+        "Digital collections replace paper",
+        "A shortage of trained librarians"
+      ],
+      "explanationVi": "Đoạn D: phản đối.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Not everyone is convinced."
+      }
+    },
+    {
+      "key": "iu-mock1-rh-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Keeping reading alive while adapting",
+      "options": [
+        "From storehouse to something broader",
+        "Pressures that prompted reinvention",
+        "A social lifeline for local people",
+        "Doubts about what is being sacrificed",
+        "Keeping reading alive while adapting",
+        "The end of free public borrowing",
+        "Digital collections replace paper",
+        "A shortage of trained librarians"
+      ],
+      "explanationVi": "Đoạn E: cân bằng cũ và mới.",
+      "skillTags": [
+        "reading.matching_headings"
       ],
       "difficulty": 3,
       "evidence": {
@@ -240,102 +234,141 @@
       }
     },
     {
-      "key": "iu-mock1-r-08",
+      "key": "iu-mock1-rh-06",
       "type": "tfng",
-      "prompt": "Library users are more likely to join community activities than non-users.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
+      "group": "Questions 6–9: TRUE, FALSE or NOT GIVEN?",
+      "prompt": "Free borrowing by the general public has been normal for most of the history of libraries.",
+      "answer": "FALSE",
+      "explanationVi": "Chỉ phổ biến từ thế kỷ 19.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
-      "evidence": {
-        "ref": "C",
-        "quote": "library users are more likely to take part in community activities than non-users"
-      }
-    },
-    {
-      "key": "iu-mock1-r-09",
-      "type": "tfng",
-      "prompt": "Most libraries now charge an entry fee.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nhắc phí vào cửa.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3
-    },
-    {
-      "key": "iu-mock1-r-10",
-      "type": "sentence_completion",
-      "prompt": "Libraries now offer language classes and job-search ___.",
-      "answer": [
-        "workshops"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "A",
-        "quote": "job-search workshops"
-      },
-      "group": "Questions 30–33: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "spread widely only in the nineteenth century"
+      }
     },
     {
-      "key": "iu-mock1-r-11",
-      "type": "sentence_completion",
-      "prompt": "Many shelves have been converted into meeting rooms and ___ areas for children.",
-      "answer": [
-        "play"
-      ],
-      "explanationVi": "Đoạn B.",
+      "key": "iu-mock1-rh-07",
+      "prompt": "Financial pressure is one reason managers have tried new ideas.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "\"financial pressure\" = tight budgets.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "B",
-        "quote": "play areas for children"
+        "quote": "local governments facing tight budgets have asked every public service to show what it achieves"
       }
     },
     {
-      "key": "iu-mock1-r-12",
-      "type": "sentence_completion",
-      "prompt": "Critics fear that values such as silence and ___ are being lost.",
-      "answer": [
-        "concentration"
-      ],
-      "explanationVi": "Đoạn D.",
+      "key": "iu-mock1-rh-08",
+      "prompt": "Libraries placed in shopping centres attract more teenagers than other libraries.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không so sánh theo độ tuổi.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
       "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "placing libraries inside shopping centres, sports halls or health clinics"
+      }
+    },
+    {
+      "key": "iu-mock1-rh-09",
+      "prompt": "Visitor numbers prove that people are learning more.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Số người vào không chứng minh điều đó.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "silence and concentration"
+        "quote": "does not show whether they are reading or learning more than before"
       }
     },
     {
-      "key": "iu-mock1-r-13",
-      "type": "sentence_completion",
-      "prompt": "Borrowing figures for children's ___ have increased.",
+      "key": "iu-mock1-rh-10",
+      "type": "summary_completion",
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD from the passage for each answer.",
+      "prompt": "In the past, one of the librarian's tasks was to collect ___.",
       "answer": [
-        "books"
+        "fines"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thu tiền phạt.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "catalogue the collection, keep it in order and collect fines"
+      }
+    },
+    {
+      "key": "iu-mock1-rh-11",
+      "prompt": "Staff often help people with official ___ that exist only online.",
+      "type": "summary_completion",
+      "answer": [
+        "forms"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Biểu mẫu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "complete official forms"
+      }
+    },
+    {
+      "key": "iu-mock1-rh-12",
+      "prompt": "Some authors argue that smaller collections make it harder to discover new ___.",
+      "type": "summary_completion",
+      "answer": [
+        "writers"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tác giả mới.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "discover new writers"
+      }
+    },
+    {
+      "key": "iu-mock1-rh-13",
+      "prompt": "Some libraries are divided into ___ so that noisy and silent activities can both happen.",
+      "type": "summary_completion",
+      "answer": [
+        "zones"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phân khu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "borrowing figures for children's books"
+        "quote": "divided their buildings into zones"
       }
     }
   ]

@@ -123,197 +123,213 @@
   },
   "questions": [
     {
-      "key": "ad-lmoral-judgement-01",
-      "type": "sentence_completion",
-      "prompt": "The classic version was introduced in the ___ sixties.",
+      "key": "ad-lmoral-judgementh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The classic version dates from the nineteen ___.",
       "answer": [
-        "nineteen",
-        "1960s",
-        "1960"
+        "sixties"
       ],
-      "explanationVi": "Những năm 1960.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thập niên 60.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "introduced in the nineteen sixties"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "the nineteen sixties"
+      }
     },
     {
-      "key": "ad-lmoral-judgement-02",
-      "type": "sentence_completion",
-      "prompt": "One online study collected responses from several hundred thousand ___.",
+      "key": "ad-lmoral-judgementh-02",
+      "prompt": "In one version a ___ is pulled to move the vehicle.",
+      "type": "form_completion",
       "answer": [
-        "participants"
+        "lever"
       ],
-      "explanationVi": "Người tham gia.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cần gạt.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s3",
-        "quote": "several hundred thousand participants"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s2",
+        "quote": "you pull a lever"
+      }
     },
     {
-      "key": "ad-lmoral-judgement-03",
-      "type": "sentence_completion",
-      "prompt": "The proportion willing to divert varied between ___.",
-      "answer": [
-        "regions"
+      "key": "ad-lmoral-judgementh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why should the online study be treated cautiously?",
+      "answer": "Volunteers do not represent everyone.",
+      "options": [
+        "Volunteers do not represent everyone.",
+        "It had very few replies.",
+        "It asked only philosophers."
       ],
-      "explanationVi": "Giữa các khu vực.",
+      "explanationVi": "Tự chọn.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "are not a random sample of humanity"
+      }
+    },
+    {
+      "key": "ad-lmoral-judgementh-04",
+      "prompt": "What can the data not show?",
+      "type": "mcq",
+      "answer": "why regions differ",
+      "options": [
+        "why regions differ",
+        "that regions differ",
+        "that age played a part"
+      ],
+      "explanationVi": "Không giải thích được lý do.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "varied between regions"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "the data alone can't show why the differences arise"
+      }
     },
     {
-      "key": "ad-lmoral-judgement-04",
-      "type": "sentence_completion",
-      "prompt": "Researchers used brain ___.",
+      "key": "ad-lmoral-judgementh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Brain scans suggest ___ regions are more active when pushing is considered.",
       "answer": [
-        "scans"
+        "emotional"
       ],
-      "explanationVi": "Quét não.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vùng cảm xúc.",
       "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "brain scans"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lmoral-judgement-05",
-      "type": "sentence_completion",
-      "prompt": "The essay should be around fifteen ___ words.",
-      "answer": [
-        "hundred"
-      ],
-      "explanationVi": "Một nghìn năm trăm từ.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "fifteen hundred words"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lmoral-judgement-06",
-      "type": "mcq",
-      "prompt": "What did the large study find?",
-      "answer": "A clear majority would divert it.",
-      "explanationVi": "Đa số sẽ chuyển hướng.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "a clear majority would divert the trolley"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "Most would not divert the trolley.",
-        "A clear majority would divert it.",
-        "Everyone would push."
-      ]
-    },
-    {
-      "key": "ad-lmoral-judgement-07",
-      "type": "mcq",
-      "prompt": "What might explain the resistance to pushing?",
-      "answer": "more active emotional regions",
-      "explanationVi": "Vùng cảm xúc hoạt động mạnh.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
         "quote": "emotional regions are more active"
-      },
-      "options": [
-        "more active emotional regions",
-        "lack of time",
-        "misunderstanding of the problem"
-      ]
+      }
     },
     {
-      "key": "ad-lmoral-judgement-08",
+      "key": "ad-lmoral-judgementh-06",
       "type": "mcq",
-      "prompt": "What do some philosophers say about emotion?",
-      "answer": "It carries information about values.",
-      "explanationVi": "Mang thông tin về giá trị.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is the third philosophical view?",
+      "answer": "The scenario is too artificial to say much.",
+      "options": [
+        "The scenario is too artificial to say much.",
+        "Emotion is always correct.",
+        "Numbers alone decide."
       ],
-      "difficulty": 2,
+      "explanationVi": "Quá giả định.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "emotion carries information about moral values"
-      },
-      "options": [
-        "It carries information about values.",
-        "It is always misleading.",
-        "It is irrelevant."
-      ]
+        "quote": "the thought experiment is so artificial"
+      }
     },
     {
-      "key": "ad-lmoral-judgement-09",
-      "type": "mcq",
-      "prompt": "Who should decide how autonomous cars act in collisions?",
-      "answer": "engineers together with others",
-      "explanationVi": "Không thể chỉ để kỹ sư quyết định.",
+      "key": "ad-lmoral-judgementh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Designers of ___ vehicles face such decisions.",
+      "answer": [
+        "autonomous"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Xe tự lái.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "cannot be left to engineers alone"
-      },
-      "options": [
-        "engineers alone",
-        "engineers together with others",
-        "passengers"
-      ]
+        "quote": "Designers of autonomous vehicles"
+      }
     },
     {
-      "key": "ad-lmoral-judgement-10",
+      "key": "ad-lmoral-judgementh-08",
       "type": "mcq",
-      "prompt": "How long do students have to write the essay?",
-      "answer": "three weeks",
-      "explanationVi": "Ba tuần.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What do surveys show about self-protecting cars?",
+      "answer": "People praise a rule they would not buy.",
+      "options": [
+        "Laws already require it.",
+        "People praise a rule they would not buy.",
+        "Everyone wants the passenger protected."
+      ],
+      "explanationVi": "Mâu thuẫn.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "wouldn't buy such a car themselves"
+      }
+    },
+    {
+      "key": "ad-lmoral-judgementh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The essay should be about ___ words.",
+      "answer": [
+        "1500",
+        "1,500"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Fifteen hundred.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "due in three weeks"
-      },
+        "quote": "around fifteen hundred words"
+      }
+    },
+    {
+      "key": "ad-lmoral-judgementh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "How does the speaker describe the puzzles?",
+      "answer": "as tools that isolate one difference",
       "options": [
-        "one week",
-        "three weeks",
-        "one month"
-      ]
+        "as tests of intelligence",
+        "as tools that isolate one difference",
+        "as guides for real life"
+      ],
+      "explanationVi": "Như thí nghiệm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "removing most of the detail so that one difference can be examined"
+      }
     }
   ]
 }
