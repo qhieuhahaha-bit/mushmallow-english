@@ -559,3 +559,14 @@ test("IELTS Advanced full tests are listed", async ({ page }) => {
   await expect(page.getByRole("link", { name: /Reading Test 1 \(Advanced\)/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Mini Mock Test 1 \(Advanced\)/ })).toBeVisible();
 });
+
+test("search finds words and lesson content and opens the word card", async ({ page }) => {
+  await page.goto("/foundation");
+  await page.waitForLoadState("networkidle");
+  await page.keyboard.press("Control+k");
+  await page.getByPlaceholder(/Gõ tiếng Anh hoặc tiếng Việt/).fill("crime");
+  await expect(page.getByRole("group", { name: "Từ vựng" })).toBeVisible();
+  await expect(page.getByRole("group", { name: "Đề Writing và Speaking" })).toBeVisible();
+  await page.getByRole("group", { name: "Từ vựng" }).getByRole("option").first().click();
+  await expect(page).toHaveURL(/\/vocabulary\/.+#word-.*crim/);
+});

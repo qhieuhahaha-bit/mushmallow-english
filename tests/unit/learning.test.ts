@@ -5,7 +5,8 @@ vi.mock("server-only", () => ({}));
 import { wordAnchor } from "@/lib/anchors";
 import { exercisesFor, getBundle, lessonsFor, toPublicQuestion, unitsOf } from "@/lib/content/repository";
 import { questionSchema } from "@/lib/content/schema";
-import { toSearchHit, type SearchRow } from "@/lib/search-results";
+import { searchDocs } from "@/lib/content/search-index";
+import { search } from "@/lib/search-engine";
 
 describe("content repository", () => {
   it("loads the real content without problems", () => {
@@ -53,28 +54,31 @@ describe("content repository", () => {
   });
 });
 
-describe("search results", () => {
-  const always = () => true;
-  const base: SearchRow = {
-    kind: "lexical_item",
-    category: "word",
-    slug: null,
-    title: "boarding school",
-    subtitle: "trường nội trú",
-    level_code: "g6",
-    topic_slug: "g6-u01-my-new-school",
-  };
+describe("content search", () => {
+  const find = (q: string) => search(searchDocs(), q);
 
-  it("links words to their card on the unit page", () => {
-    expect(toSearchHit(base, always)?.href).toBe("/foundation/6/vocabulary/g6-u01-my-new-school#word-boarding-school");
-    expect(toSearchHit({ ...base, category: "phrasal_verb" }, always)?.href).toContain("/phrasal-verbs/");
+  it("finds words, lessons and texts that use or relate to a word", () => {
+    const hits = find("crime");
+    expect(new Set(hits.map((h) => h.kind))).toEqual(new Set(["word", "topic", "lesson", "practice", "prompt"]));
+    expect(hits.some((h) => h.kind === "word" && /^\/ielts\/.+\/vocabulary\/.+#word-/.test(h.href))).toBe(true);
+    expect(hits.some((h) => h.title.toLowerCase().includes("criminal") || h.note?.toLowerCase().includes("criminal"))).toBe(true);
   });
 
-  it("links lessons by kind and falls back when a page does not exist", () => {
-    const lesson = { ...base, kind: "lesson", category: "ipa", slug: "g6-ipa-aa-uh", title: "/ɑː/ and /ʌ/" };
-    expect(toSearchHit(lesson, always)?.href).toBe("/foundation/6/ipa/g6-ipa-aa-uh");
-    const topic = { ...base, kind: "topic", category: "topic", slug: "g6-u05-natural-wonders" };
-    expect(toSearchHit(topic, () => false)?.href).toBe("/foundation/6");
+  it("matches Vietnamese with and without accents", () => {
+    expect(find("tội phạm").length).toBeGreaterThan(0);
+    expect(find("toi pham").length).toBeGreaterThan(0);
+    expect(find("moi truong").some((h) => h.title.toLowerCase().includes("environment"))).toBe(true);
+  });
+
+  it("forgives one slip and ignores short or unknown queries", () => {
+    expect(find("enviroment").length).toBeGreaterThan(0);
+    expect(find("a")).toEqual([]);
+    expect(find("xyzxyz")).toEqual([]);
+  });
+
+  it("only links to pages that are generated", () => {
+    expect(searchDocs().some((d) => d.href.startsWith("/ielts/advanced/ipa"))).toBe(false);
+    expect(searchDocs().some((d) => d.href.startsWith("/ielts/upper-intermediate/ipa"))).toBe(false);
   });
 
   it("makes clean anchors", () => {
