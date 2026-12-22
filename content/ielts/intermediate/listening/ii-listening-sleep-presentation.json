@@ -1,0 +1,354 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-sleep-i",
+    "titleEn": "Sleep and Wellbeing",
+    "titleVi": "Giấc ngủ và sức khoẻ tinh thần",
+    "position": 62
+  },
+  "slug": "ii-listening-sleep-presentation",
+  "title": "Preparing a Presentation on Sleep",
+  "focus": "listening",
+  "position": 9,
+  "instructions": "Section 3: một cuộc thảo luận học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: giảng viên và hai sinh viên bàn bài thuyết trình về giấc ngủ.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Tutor",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "lena",
+        "name": "Lena",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "marco",
+        "name": "Marco",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "So, Lena and Marco, you are presenting on sleep and student performance. Where are you now?"
+      },
+      {
+        "id": "s2",
+        "speaker": "lena",
+        "text": "We've done a short survey of thirty classmates."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "Thirty is small. Be careful about drawing general conclusions."
+      },
+      {
+        "id": "s4",
+        "speaker": "marco",
+        "text": "We found that students who sleep less than six hours say they find it harder to concentrate."
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "Interesting, but that is self-reported. Do you have any other evidence?"
+      },
+      {
+        "id": "s6",
+        "speaker": "lena",
+        "text": "We read two articles from a university website about memory."
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "Good. Explain the difference between your survey and their research."
+      },
+      {
+        "id": "s8",
+        "speaker": "marco",
+        "text": "Should we include advice for students?"
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "Yes, but keep it practical. For example, a regular bedtime and less screen time before bed."
+      },
+      {
+        "id": "s10",
+        "speaker": "lena",
+        "text": "How long should the talk be?"
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "Eight minutes, followed by three minutes of questions."
+      },
+      {
+        "id": "s12",
+        "speaker": "marco",
+        "text": "Can we use a video?"
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "A short one is fine, no longer than one minute. And send me your slides by Wednesday."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "survey",
+        "pos": "n",
+        "ipa": "/ˈsɜːveɪ/",
+        "meaningVi": "khảo sát",
+        "example": {
+          "ref": "s2",
+          "quote": "a short survey"
+        }
+      },
+      {
+        "term": "conclusion",
+        "pos": "n",
+        "ipa": "/kənˈkluːʒn/",
+        "meaningVi": "kết luận",
+        "example": {
+          "ref": "s3",
+          "quote": "general conclusions"
+        }
+      },
+      {
+        "term": "practical",
+        "pos": "adj",
+        "ipa": "/ˈpræktɪkl/",
+        "meaningVi": "thực tế",
+        "example": {
+          "ref": "s9",
+          "quote": "keep it practical"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lsleep-presentation-01",
+      "type": "sentence_completion",
+      "prompt": "The students surveyed ___ classmates.",
+      "answer": [
+        "30",
+        "thirty"
+      ],
+      "explanationVi": "Ba mươi bạn.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "thirty classmates"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ii-lsleep-presentation-02",
+      "type": "sentence_completion",
+      "prompt": "Less than six hours of sleep makes it harder to ___.",
+      "answer": [
+        "concentrate"
+      ],
+      "explanationVi": "Tập trung.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "harder to concentrate"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsleep-presentation-03",
+      "type": "sentence_completion",
+      "prompt": "Advice should include a regular ___.",
+      "answer": [
+        "bedtime"
+      ],
+      "explanationVi": "Giờ đi ngủ đều đặn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "a regular bedtime"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsleep-presentation-04",
+      "type": "sentence_completion",
+      "prompt": "The talk should last ___ minutes.",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "explanationVi": "Tám phút.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "Eight minutes"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsleep-presentation-05",
+      "type": "sentence_completion",
+      "prompt": "The slides must be sent by ___.",
+      "answer": [
+        "Wednesday"
+      ],
+      "explanationVi": "Thứ Tư.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "by Wednesday"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lsleep-presentation-06",
+      "type": "mcq",
+      "prompt": "What does the tutor warn about?",
+      "answer": "The sample is small.",
+      "explanationVi": "Mẫu nhỏ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "Thirty is small"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "The sample is small.",
+        "The topic is old.",
+        "The articles are wrong."
+      ]
+    },
+    {
+      "key": "ii-lsleep-presentation-07",
+      "type": "mcq",
+      "prompt": "What is the problem with the survey results?",
+      "answer": "They are self-reported.",
+      "explanationVi": "Do người trả lời tự khai.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "that is self-reported"
+      },
+      "options": [
+        "They are self-reported.",
+        "They are too long.",
+        "They are secret."
+      ]
+    },
+    {
+      "key": "ii-lsleep-presentation-08",
+      "type": "mcq",
+      "prompt": "Where did the articles come from?",
+      "answer": "a university website",
+      "explanationVi": "Trang đại học.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "from a university website"
+      },
+      "options": [
+        "a university website",
+        "a newspaper",
+        "a blog"
+      ]
+    },
+    {
+      "key": "ii-lsleep-presentation-09",
+      "type": "mcq",
+      "prompt": "How long is the question time?",
+      "answer": "three minutes",
+      "explanationVi": "Ba phút.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "three minutes of questions"
+      },
+      "options": [
+        "three minutes",
+        "five minutes",
+        "eight minutes"
+      ]
+    },
+    {
+      "key": "ii-lsleep-presentation-10",
+      "type": "mcq",
+      "prompt": "What does the tutor say about video?",
+      "answer": "One minute at most.",
+      "explanationVi": "Tối đa một phút.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "no longer than one minute"
+      },
+      "options": [
+        "No videos.",
+        "One minute at most.",
+        "At least five minutes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-sociology-a",
+    "titleEn": "Sociology and Social Change",
+    "titleVi": "Xã hội học và biến đổi xã hội",
+    "position": 17
+  },
+  "slug": "ad-listening-community-centre",
+  "title": "Induction for Community Volunteers",
+  "focus": "listening",
+  "position": 11,
+  "instructions": "Section 2: một người nói về đời sống. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: người hướng dẫn giới thiệu trung tâm cộng đồng cho tình nguyện viên.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome to the Riverside Community Centre. Before you start volunteering, I'll explain how our neighbourhood project works."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The centre opened in 1998 in a former textile warehouse, after residents campaigned against plans to demolish it."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "We aim to reduce isolation, especially among older people and newcomers to the area."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "On Mondays we run language conversation groups. You don't need to be a teacher; patience matters far more than grammar knowledge."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "On Wednesdays there is a shared lunch. Around sixty people attend, and volunteers usually help in the kitchen or simply sit and talk."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "The most important rule concerns confidentiality. If a visitor tells you something private, do not repeat it, unless you believe someone is in danger."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "In that case, speak to the coordinator, whose office is on the first floor, next to the library."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "We also ask volunteers to commit to at least three months, because trust takes time to build."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "Finally, please complete the safeguarding course before your first session. It takes about two hours and can be done online."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "isolation",
+        "pos": "n",
+        "ipa": "/ˌaɪsəˈleɪʃn/",
+        "meaningVi": "sự cô lập",
+        "example": {
+          "ref": "s3",
+          "quote": "reduce isolation"
+        }
+      },
+      {
+        "term": "confidentiality",
+        "pos": "n",
+        "ipa": "/ˌkɒnfɪˌdenʃiˈæləti/",
+        "meaningVi": "tính bảo mật",
+        "example": {
+          "ref": "s6",
+          "quote": "concerns confidentiality"
+        }
+      },
+      {
+        "term": "safeguarding",
+        "pos": "n",
+        "ipa": "/ˈseɪfɡɑːdɪŋ/",
+        "meaningVi": "bảo vệ người dễ tổn thương",
+        "example": {
+          "ref": "s9",
+          "quote": "safeguarding course"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lcommunity-centre-01",
+      "type": "sentence_completion",
+      "prompt": "The building was formerly a textile ___.",
+      "answer": [
+        "warehouse"
+      ],
+      "explanationVi": "Kho hàng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "former textile warehouse"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ad-lcommunity-centre-02",
+      "type": "sentence_completion",
+      "prompt": "The centre aims to reduce ___.",
+      "answer": [
+        "isolation"
+      ],
+      "explanationVi": "Sự cô lập.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "reduce isolation"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lcommunity-centre-03",
+      "type": "sentence_completion",
+      "prompt": "Around ___ people attend the Wednesday lunch.",
+      "answer": [
+        "60",
+        "sixty"
+      ],
+      "explanationVi": "Khoảng 60.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Around sixty people"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lcommunity-centre-04",
+      "type": "sentence_completion",
+      "prompt": "Volunteers commit to at least ___ months.",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "explanationVi": "Ba tháng.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "at least three months"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lcommunity-centre-05",
+      "type": "sentence_completion",
+      "prompt": "The course takes about ___ hours.",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "explanationVi": "Hai giờ.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "about two hours"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lcommunity-centre-06",
+      "type": "mcq",
+      "prompt": "Why did residents campaign?",
+      "answer": "to stop the building being demolished",
+      "explanationVi": "Phản đối phá dỡ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "campaigned against plans to demolish it"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "to stop the building being demolished",
+        "to open a school",
+        "to raise wages"
+      ]
+    },
+    {
+      "key": "ad-lcommunity-centre-07",
+      "type": "mcq",
+      "prompt": "What matters most for the conversation groups?",
+      "answer": "patience",
+      "explanationVi": "Kiên nhẫn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "patience matters far more"
+      },
+      "options": [
+        "patience",
+        "grammar knowledge",
+        "teaching certificates"
+      ]
+    },
+    {
+      "key": "ad-lcommunity-centre-08",
+      "type": "mcq",
+      "prompt": "When may private information be shared?",
+      "answer": "when someone may be in danger",
+      "explanationVi": "Khi có nguy hiểm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "unless you believe someone is in danger"
+      },
+      "options": [
+        "when someone may be in danger",
+        "when a friend asks",
+        "never, in any circumstance"
+      ]
+    },
+    {
+      "key": "ad-lcommunity-centre-09",
+      "type": "mcq",
+      "prompt": "Where is the coordinator's office?",
+      "answer": "next to the library",
+      "explanationVi": "Cạnh thư viện.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "next to the library"
+      },
+      "options": [
+        "next to the library",
+        "in the kitchen",
+        "on the ground floor"
+      ]
+    },
+    {
+      "key": "ad-lcommunity-centre-10",
+      "type": "mcq",
+      "prompt": "What must volunteers do before starting?",
+      "answer": "complete a course online or otherwise",
+      "explanationVi": "Hoàn thành khoá học.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "complete the safeguarding course"
+      },
+      "options": [
+        "complete a course online or otherwise",
+        "bring lunch",
+        "sign a lease"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-chores",
+    "titleEn": "Housework and Chores",
+    "titleVi": "Việc nhà",
+    "position": 61
+  },
+  "slug": "ib-listening-home-cleaning",
+  "title": "Booking a Home Cleaner",
+  "focus": "listening",
+  "position": 12,
+  "instructions": "Section 1: một cuộc gọi đời thường. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: một người gọi đặt dịch vụ dọn nhà.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "caller",
+        "name": "Peter",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Hello, Sunny Home Cleaning. How can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "caller",
+        "text": "Hi, I want to book a cleaner for my flat."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Sure. What is your name?"
+      },
+      {
+        "id": "s4",
+        "speaker": "caller",
+        "text": "Peter Hall. H-A-L-L."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "Thank you. What day would you like?"
+      },
+      {
+        "id": "s6",
+        "speaker": "caller",
+        "text": "Saturday, please."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "We can come at ten o'clock. Is that all right?"
+      },
+      {
+        "id": "s8",
+        "speaker": "caller",
+        "text": "Yes. How long will it take?"
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "About three hours for a small flat. The price is twelve pounds an hour."
+      },
+      {
+        "id": "s10",
+        "speaker": "caller",
+        "text": "Do I need to buy anything?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "No, we bring our own mop and cleaning spray. But please tidy the toys off the floor."
+      },
+      {
+        "id": "s12",
+        "speaker": "caller",
+        "text": "Can you also iron some shirts?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Yes, ironing is extra. It is five pounds for ten shirts."
+      },
+      {
+        "id": "s14",
+        "speaker": "caller",
+        "text": "Great. And I have a dog."
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "That is fine. Please keep the dog in the garden while we work."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "cleaner",
+        "pos": "n",
+        "ipa": "/ˈkliːnə(r)/",
+        "meaningVi": "người dọn dẹp",
+        "example": {
+          "ref": "s2",
+          "quote": "book a cleaner"
+        }
+      },
+      {
+        "term": "flat",
+        "pos": "n",
+        "ipa": "/flæt/",
+        "meaningVi": "căn hộ",
+        "example": {
+          "ref": "s2",
+          "quote": "for my flat"
+        }
+      },
+      {
+        "term": "extra",
+        "pos": "adj",
+        "ipa": "/ˈekstrə/",
+        "meaningVi": "tính thêm",
+        "example": {
+          "ref": "s13",
+          "quote": "ironing is extra"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Please keep + O + in + place",
+        "explanationVi": "Đề nghị giữ ai/cái gì ở đâu.",
+        "example": {
+          "ref": "s15",
+          "quote": "Please keep the dog in the garden"
+        },
+        "moreEn": "Please keep your bag under the desk.",
+        "mistakeVi": "Sau keep là tân ngữ rồi mới đến nơi chốn."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-lhome-cleaning-01",
+      "type": "sentence_completion",
+      "prompt": "Name: Peter ___",
+      "answer": [
+        "Hall"
+      ],
+      "explanationVi": "H-A-L-L.",
+      "skillTags": [
+        "listening.form",
+        "listening.spelling"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "H-A-L-L"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ib-lhome-cleaning-02",
+      "type": "sentence_completion",
+      "prompt": "Day: ___",
+      "answer": [
+        "Saturday"
+      ],
+      "explanationVi": "Thứ Bảy.",
+      "skillTags": [
+        "listening.form"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Saturday, please"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lhome-cleaning-03",
+      "type": "sentence_completion",
+      "prompt": "Start time: ___ o'clock",
+      "answer": [
+        "10",
+        "ten"
+      ],
+      "explanationVi": "Mười giờ.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "at ten o'clock"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lhome-cleaning-04",
+      "type": "sentence_completion",
+      "prompt": "Time needed: about ___ hours",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "explanationVi": "Ba tiếng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "About three hours"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lhome-cleaning-05",
+      "type": "sentence_completion",
+      "prompt": "Price: £___ an hour",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "explanationVi": "Mười hai bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "twelve pounds an hour"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lhome-cleaning-06",
+      "type": "mcq",
+      "prompt": "What does the company bring?",
+      "answer": "a mop and spray",
+      "explanationVi": "Cây lau và nước xịt.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "our own mop and cleaning spray"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "a mop and spray",
+        "toys",
+        "a dog"
+      ]
+    },
+    {
+      "key": "ib-lhome-cleaning-07",
+      "type": "mcq",
+      "prompt": "What must Peter do before they come?",
+      "answer": "tidy the toys",
+      "explanationVi": "Dọn đồ chơi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "please tidy the toys off the floor"
+      },
+      "options": [
+        "buy a mop",
+        "tidy the toys",
+        "wash the shirts"
+      ]
+    },
+    {
+      "key": "ib-lhome-cleaning-08",
+      "type": "mcq",
+      "prompt": "What extra job does Peter ask for?",
+      "answer": "ironing",
+      "explanationVi": "Ủi đồ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s12",
+        "quote": "iron some shirts"
+      },
+      "options": [
+        "ironing",
+        "gardening",
+        "cooking"
+      ]
+    },
+    {
+      "key": "ib-lhome-cleaning-09",
+      "type": "mcq",
+      "prompt": "How much is it for ten shirts?",
+      "answer": "five pounds",
+      "explanationVi": "Năm bảng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "five pounds for ten shirts"
+      },
+      "options": [
+        "five pounds",
+        "ten pounds",
+        "twelve pounds"
+      ]
+    },
+    {
+      "key": "ib-lhome-cleaning-10",
+      "type": "mcq",
+      "prompt": "Where should the dog stay?",
+      "answer": "in the garden",
+      "explanationVi": "Trong vườn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "keep the dog in the garden"
+      },
+      "options": [
+        "in the kitchen",
+        "in the garden",
+        "in the car"
+      ]
+    }
+  ]
+}
