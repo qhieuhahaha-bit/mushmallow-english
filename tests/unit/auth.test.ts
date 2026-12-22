@@ -96,16 +96,18 @@ describe("auth error messages", () => {
 });
 
 describe("supabase config", () => {
-  it("has no default project and accepts only valid settings", async () => {
-    const { resolveSupabaseConfig } = await import("@/lib/supabase/config");
-    expect(resolveSupabaseConfig(undefined, undefined)).toBeNull();
-    expect(resolveSupabaseConfig("not a url", "sb_publishable_x")).toBeNull();
-    expect(resolveSupabaseConfig("https://abc.supabase.co/", "sb_secret_x")).toBeNull();
+  it("uses this site's own project unless a valid override is given", async () => {
+    const { resolveSupabaseConfig, DEFAULT_SUPABASE_CONFIG } = await import("@/lib/supabase/config");
+    expect(resolveSupabaseConfig(undefined, undefined)).toEqual(DEFAULT_SUPABASE_CONFIG);
+    expect(resolveSupabaseConfig("not a url", "sb_publishable_x")).toEqual(DEFAULT_SUPABASE_CONFIG);
+    expect(resolveSupabaseConfig("https://abc.supabase.co/", "sb_secret_x")).toEqual(DEFAULT_SUPABASE_CONFIG);
     // The database of Mushmallow English is never used here.
-    expect(resolveSupabaseConfig("https://znwqdarwgyenevkueqev.supabase.co", "sb_publishable_x")).toBeNull();
+    expect(resolveSupabaseConfig("https://znwqdarwgyenevkueqev.supabase.co", "sb_publishable_x")).toEqual(DEFAULT_SUPABASE_CONFIG);
     expect(resolveSupabaseConfig("http://127.0.0.1:54399", "sb_publishable_e2e")).toEqual({
       url: "http://127.0.0.1:54399",
       key: "sb_publishable_e2e",
     });
+    expect(DEFAULT_SUPABASE_CONFIG.url).not.toContain("znwqdarwgyenevkueqev");
+    expect(resolveSupabaseConfig("off", undefined)).toBeNull();
   });
 });

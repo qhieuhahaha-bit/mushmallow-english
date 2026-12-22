@@ -13,7 +13,7 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-Web chạy được ngay mà không cần tài khoản. Để đăng nhập và lưu tiến độ, cần một project Supabase riêng (không dùng chung với Mushmallow English) và hai biến `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. Xem [`docs/SUPABASE_SETUP.md`](docs/SUPABASE_SETUP.md).
+Địa chỉ và khoá công khai của project Supabase riêng (`speaking`) đã có sẵn trong `src/lib/supabase/config.ts`, nên không cần biến môi trường để đăng nhập. Xem [`docs/SUPABASE_SETUP.md`](docs/SUPABASE_SETUP.md).
 
 ## Lệnh thường dùng
 

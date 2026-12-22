@@ -1,6 +1,6 @@
 # Kết nối Supabase (Phase 2)
 
-> Mushmallow IELTS cần một project Supabase **mới**, không dùng chung với Mushmallow English (mã nguồn từ chối địa chỉ của project cũ). Khi chưa có, web vẫn mở được bài học nhưng không có tài khoản và không lưu tiến độ.
+> Trạng thái 22/12/2026: project `speaking` (Singapore) đã có đủ bảng, bài học và cài đặt địa chỉ đăng nhập; web dùng sẵn project này. Không dùng chung với Mushmallow English. Sau khi sửa `supabase/migrations` hoặc `content/`, chạy `npm run db:migrate:api` và `npm run content:seed`.
 
 Supabase lưu tài khoản, tiến độ học và nội dung. Gói Free đủ dùng cho giai đoạn đầu. Làm 5 bước dưới đây một lần.
 
