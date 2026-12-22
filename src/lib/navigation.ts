@@ -290,7 +290,7 @@ export const IELTS_LEVELS: IeltsLevel[] = [
     bandRange: "6.0 – 7.5",
     goal: "Collocation học thuật, lập luận chặt chẽ, đa dạng cấu trúc, xử lý bẫy",
     tone: "butter",
-    hasIpa: false,
+    hasIpa: true,
   },
   {
     slug: "advanced",

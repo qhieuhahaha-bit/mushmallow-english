@@ -1,0 +1,170 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "ipa",
+  "position": 2,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "trọng âm",
+    "danh từ và động từ",
+    "phát âm"
+  ],
+  "slug": "iu-ipa-stress-shift-pairs",
+  "titleEn": "Noun and Verb Stress Pairs",
+  "titleVi": "Cặp danh từ và động từ đổi trọng âm: record, increase",
+  "summary": "Nhiều từ viết giống nhau nhưng danh từ nhấn âm đầu, động từ nhấn âm sau.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary và Oxford Learner's Dictionaries – phiên âm IPA Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Quy luật thường gặp"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Danh từ: nhấn **âm đầu**. Động từ: nhấn **âm sau**.",
+        "Đây là xu hướng, không phải mọi từ hai âm tiết đều như vậy."
+      ]
+    },
+    {
+      "type": "minimal_pairs",
+      "headers": [
+        "Danh từ",
+        "Động từ"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "record",
+            "ipa": "/ˈrekɔːd/",
+            "vi": "bản ghi, kỷ lục"
+          },
+          {
+            "text": "record",
+            "ipa": "/rɪˈkɔːd/",
+            "vi": "ghi lại"
+          }
+        ],
+        [
+          {
+            "text": "increase",
+            "ipa": "/ˈɪŋkriːs/",
+            "vi": "sự tăng"
+          },
+          {
+            "text": "increase",
+            "ipa": "/ɪnˈkriːs/",
+            "vi": "tăng"
+          }
+        ],
+        [
+          {
+            "text": "export",
+            "ipa": "/ˈekspɔːt/",
+            "vi": "hàng xuất khẩu"
+          },
+          {
+            "text": "export",
+            "ipa": "/ɪkˈspɔːt/",
+            "vi": "xuất khẩu"
+          }
+        ],
+        [
+          {
+            "text": "present",
+            "ipa": "/ˈpreznt/",
+            "vi": "món quà"
+          },
+          {
+            "text": "present",
+            "ipa": "/prɪˈzent/",
+            "vi": "trình bày"
+          }
+        ],
+        [
+          {
+            "text": "permit",
+            "ipa": "/ˈpɜːmɪt/",
+            "vi": "giấy phép"
+          },
+          {
+            "text": "permit",
+            "ipa": "/pəˈmɪt/",
+            "vi": "cho phép"
+          }
+        ],
+        [
+          {
+            "text": "contrast",
+            "ipa": "/ˈkɒntrɑːst/",
+            "vi": "sự tương phản"
+          },
+          {
+            "text": "contrast",
+            "ipa": "/kənˈtrɑːst/",
+            "vi": "đối chiếu"
+          }
+        ],
+        [
+          {
+            "text": "object",
+            "ipa": "/ˈɒbdʒɪkt/",
+            "vi": "đồ vật"
+          },
+          {
+            "text": "object",
+            "ipa": "/əbˈdʒekt/",
+            "vi": "phản đối"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "There was a sharp increase in exports.",
+      "vi": "Xuất khẩu tăng mạnh.",
+      "highlight": [
+        "increase",
+        "exports"
+      ],
+      "analysis": [],
+      "comment": "Cả hai là danh từ nên nhấn âm đầu."
+    },
+    {
+      "type": "example",
+      "en": "Prices are expected to increase if the country exports less.",
+      "vi": "Giá dự kiến tăng nếu nước này xuất khẩu ít đi.",
+      "highlight": [
+        "increase",
+        "exports"
+      ],
+      "analysis": [],
+      "comment": "Cả hai là động từ nên nhấn âm sau."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Trong Writing và Speaking Task 1",
+      "text": "Các từ *increase, decrease, record, export, import* xuất hiện liên tục khi mô tả số liệu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc danh từ 'record' là reCORD.",
+      "right": "REcord /ˈrekɔːd/",
+      "explanation": "Danh từ nhấn âm đầu."
+    }
+  ]
+}
