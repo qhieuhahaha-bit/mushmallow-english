@@ -1,0 +1,342 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-transport-u",
+    "titleEn": "Transport Planning",
+    "titleVi": "Quy hoạch giao thông",
+    "position": 64
+  },
+  "slug": "iu-reading-beyond-wider-roads",
+  "title": "Beyond Wider Roads",
+  "focus": "reading",
+  "position": 12,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Beyond Wider Roads",
+    "introVi": "Bài đọc khoảng 179 từ. Độ khó khá cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For much of the twentieth century, planners responded to traffic by building more road space. The logic appeared sound: if a road is crowded, widen it. Yet many cities found that new capacity filled up again within a few years."
+      },
+      {
+        "label": "B",
+        "text": "This pattern is often described as induced demand. When driving becomes easier, people make more trips, travel further or abandon public transport, until congestion returns to a level they are just willing to tolerate."
+      },
+      {
+        "label": "C",
+        "text": "The alternative is to manage demand. Charges for entering central areas, limits on parking and reallocating lanes to buses and bicycles all aim to change how, when and whether people travel by car."
+      },
+      {
+        "label": "D",
+        "text": "Such measures are frequently unpopular before they are introduced. Shopkeepers fear losing customers, and drivers regard charges as another tax. Support may grow once benefits become visible, although this cannot be taken for granted."
+      },
+      {
+        "label": "E",
+        "text": "Fairness must also be considered. A charge weighs more heavily on low-paid workers who have no practical alternative, so many experts argue that revenue should be spent on better public transport in the areas where it is weakest."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "induced",
+        "pos": "adj",
+        "ipa": "/ɪnˈdjuːst/",
+        "meaningVi": "được tạo ra thêm",
+        "example": {
+          "ref": "B",
+          "quote": "induced demand"
+        }
+      },
+      {
+        "term": "tolerate",
+        "pos": "v",
+        "ipa": "/ˈtɒləreɪt/",
+        "meaningVi": "chịu đựng",
+        "example": {
+          "ref": "B",
+          "quote": "willing to tolerate"
+        }
+      },
+      {
+        "term": "reallocate",
+        "pos": "v",
+        "ipa": "/ˌriːˈæləkeɪt/",
+        "meaningVi": "phân bổ lại",
+        "example": {
+          "ref": "C",
+          "quote": "reallocating lanes"
+        }
+      },
+      {
+        "term": "revenue",
+        "pos": "n",
+        "ipa": "/ˈrevənjuː/",
+        "meaningVi": "nguồn thu",
+        "example": {
+          "ref": "E",
+          "quote": "revenue should be spent"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "cannot be taken for granted",
+        "explanationVi": "Không thể coi là đương nhiên.",
+        "example": {
+          "ref": "D",
+          "quote": "this cannot be taken for granted"
+        },
+        "moreEn": "Good health cannot be taken for granted.",
+        "mistakeVi": "Take something for granted = coi là đương nhiên."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc; khái niệm 'induced demand' là khái niệm quy hoạch phổ biến, người duyệt nên đối chiếu."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-r12-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "The limits of building more",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "The limits of building more",
+        "Why new roads fill up",
+        "Influencing travel choices",
+        "Resistance and acceptance",
+        "The question of fairness",
+        "The invention of the car",
+        "How bridges are engineered"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "iu-r12-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Why new roads fill up",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "The limits of building more",
+        "Why new roads fill up",
+        "Influencing travel choices",
+        "Resistance and acceptance",
+        "The question of fairness",
+        "The invention of the car",
+        "How bridges are engineered"
+      ]
+    },
+    {
+      "key": "iu-r12-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Influencing travel choices",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "The limits of building more",
+        "Why new roads fill up",
+        "Influencing travel choices",
+        "Resistance and acceptance",
+        "The question of fairness",
+        "The invention of the car",
+        "How bridges are engineered"
+      ]
+    },
+    {
+      "key": "iu-r12-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Resistance and acceptance",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "The limits of building more",
+        "Why new roads fill up",
+        "Influencing travel choices",
+        "Resistance and acceptance",
+        "The question of fairness",
+        "The invention of the car",
+        "How bridges are engineered"
+      ]
+    },
+    {
+      "key": "iu-r12-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "The question of fairness",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "The limits of building more",
+        "Why new roads fill up",
+        "Influencing travel choices",
+        "Resistance and acceptance",
+        "The question of fairness",
+        "The invention of the car",
+        "How bridges are engineered"
+      ]
+    },
+    {
+      "key": "iu-r12-06",
+      "type": "tfng",
+      "prompt": "Many cities found that new road space soon became full again.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "A",
+        "quote": "filled up again within a few years"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "iu-r12-07",
+      "type": "tfng",
+      "prompt": "Induced demand means people drive less when roads improve.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: đi nhiều hơn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "people make more trips"
+      }
+    },
+    {
+      "key": "iu-r12-08",
+      "type": "tfng",
+      "prompt": "Public support for charges always increases after introduction.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn D: không chắc chắn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "cannot be taken for granted"
+      }
+    },
+    {
+      "key": "iu-r12-09",
+      "type": "tfng",
+      "prompt": "Parking limits are more effective than road charges.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không so sánh.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "iu-r12-10",
+      "type": "sentence_completion",
+      "prompt": "When driving becomes easier, some people abandon public ___.",
+      "answer": [
+        "transport"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "abandon public transport"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "iu-r12-11",
+      "type": "sentence_completion",
+      "prompt": "Lanes can be reallocated to buses and ___.",
+      "answer": [
+        "bicycles"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "buses and bicycles"
+      }
+    },
+    {
+      "key": "iu-r12-12",
+      "type": "sentence_completion",
+      "prompt": "Drivers may regard charges as another ___.",
+      "answer": [
+        "tax"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "another tax"
+      }
+    },
+    {
+      "key": "iu-r12-13",
+      "type": "sentence_completion",
+      "prompt": "Many experts argue that ___ should fund better public transport.",
+      "answer": [
+        "revenue"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "revenue should be spent"
+      }
+    }
+  ]
+}
