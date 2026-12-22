@@ -4,5 +4,39 @@ import type { Unit } from "@/types/content";
 import unit01 from "./01.json";
 import unit02 from "./02.json";
 import unit03 from "./03.json";
+import unit04 from "./04.json";
+import unit05 from "./05.json";
+import unit06 from "./06.json";
+import unit07 from "./07.json";
+import unit08 from "./08.json";
+import unit09 from "./09.json";
+import unit10 from "./10.json";
+import unit11 from "./11.json";
+import unit12 from "./12.json";
+import unit13 from "./13.json";
+import unit14 from "./14.json";
+import unit15 from "./15.json";
+import unit16 from "./16.json";
+import unit17 from "./17.json";
+import unit18 from "./18.json";
 
-export const hsk2Units = [unit01, unit02, unit03] as Unit[];
+export const hsk2Units = [
+  unit01,
+  unit02,
+  unit03,
+  unit04,
+  unit05,
+  unit06,
+  unit07,
+  unit08,
+  unit09,
+  unit10,
+  unit11,
+  unit12,
+  unit13,
+  unit14,
+  unit15,
+  unit16,
+  unit17,
+  unit18,
+] as Unit[];

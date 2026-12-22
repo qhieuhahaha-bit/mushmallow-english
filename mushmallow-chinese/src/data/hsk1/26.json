@@ -1,0 +1,139 @@
+{
+  "id": "hsk1-26",
+  "level": 1,
+  "order": 26,
+  "title": "Thêm và lặp lại",
+  "titleZh": "还有吗",
+  "mark": "再",
+  "description": "Những từ nhỏ giúp câu nói tự nhiên hơn.",
+  "words": [
+    {
+      "id": "hsk1-shang",
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "trên, lên, trước",
+      "hanViet": "thượng",
+      "pos": ["noun", "verb"],
+      "example": {
+        "hanzi": "上个星期我很忙。",
+        "pinyin": "Shàng gè xīngqī wǒ hěn máng.",
+        "vi": "Tuần trước tôi rất bận."
+      }
+    },
+    {
+      "id": "hsk1-xia",
+      "hanzi": "下",
+      "pinyin": "xià",
+      "meaning": "dưới, xuống, sau",
+      "hanViet": "hạ",
+      "pos": ["noun", "verb", "measure"],
+      "example": {
+        "hanzi": "下个月我去中国。",
+        "pinyin": "Xià gè yuè wǒ qù Zhōngguó.",
+        "vi": "Tháng sau tôi đi Trung Quốc."
+      }
+    },
+    {
+      "id": "hsk1-hai",
+      "hanzi": "还",
+      "pinyin": "hái",
+      "meaning": "còn, vẫn",
+      "hanViet": "hoàn",
+      "pos": ["adverb"],
+      "example": { "hanzi": "你还要什么？", "pinyin": "Nǐ hái yào shénme?", "vi": "Bạn còn cần gì nữa?" }
+    },
+    {
+      "id": "hsk1-zai-2",
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "lại, thêm lần nữa",
+      "hanViet": "tái",
+      "pos": ["adverb"],
+      "example": { "hanzi": "请再说一次。", "pinyin": "Qǐng zài shuō yí cì.", "vi": "Xin nói lại một lần nữa." }
+    },
+    {
+      "id": "hsk1-zhengzai",
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "meaning": "đang",
+      "pos": ["adverb"],
+      "example": { "hanzi": "他正在开车。", "pinyin": "Tā zhèngzài kāichē.", "vi": "Anh ấy đang lái xe." }
+    },
+    {
+      "id": "hsk1-youde",
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "meaning": "có cái, có người",
+      "hanViet": "hữu đích",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "有的人喜欢喝茶，有的人不喜欢。",
+        "pinyin": "Yǒude rén xǐhuan hē chá, yǒude rén bù xǐhuan.",
+        "vi": "Có người thích uống trà, có người không thích."
+      }
+    },
+    {
+      "id": "hsk1-youxie",
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "meaning": "một vài, có những",
+      "hanViet": "hữu ta",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "有些字我不认识。",
+        "pinyin": "Yǒuxiē zì wǒ bú rènshi.",
+        "vi": "Có những chữ tôi không biết."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-26-g1",
+      "title": "Trước và sau: 上, 下",
+      "structure": "上 / 下 + 个 + 星期 / 月",
+      "explanation": "上个 là trước, 下个 là sau. Với năm thì nói 去年, 明年.",
+      "pitfall": "上个星期 là “tuần trước”, dù 上 nghĩa gốc là “trên”.",
+      "examples": [
+        { "hanzi": "上个月我在北京。", "pinyin": "Shàng gè yuè wǒ zài Běijīng.", "vi": "Tháng trước tôi ở Bắc Kinh." },
+        { "hanzi": "下个星期见！", "pinyin": "Xià gè xīngqī jiàn!", "vi": "Tuần sau gặp!" }
+      ]
+    },
+    {
+      "id": "hsk1-26-g2",
+      "title": "Lại nữa với 再",
+      "structure": "再 + động từ",
+      "explanation": "再 nói về lần sẽ làm tiếp theo, chưa xảy ra.",
+      "examples": [
+        { "hanzi": "请再说一次。", "pinyin": "Qǐng zài shuō yí cì.", "vi": "Xin nói lại một lần nữa." },
+        { "hanzi": "明天再来吧。", "pinyin": "Míngtiān zài lái ba.", "vi": "Mai lại đến nhé." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-26-o1",
+      "tokens": ["请", "再", "说", "一", "次"],
+      "sentence": { "hanzi": "请再说一次。", "pinyin": "Qǐng zài shuō yí cì.", "vi": "Xin nói lại một lần nữa." }
+    },
+    {
+      "id": "hsk1-26-o2",
+      "tokens": ["有些", "字", "我", "不", "认识"],
+      "alternatives": [["我", "有些", "字", "不", "认识"]],
+      "sentence": {
+        "hanzi": "有些字我不认识。",
+        "pinyin": "Yǒuxiē zì wǒ bú rènshi.",
+        "vi": "Có những chữ tôi không biết."
+      }
+    },
+    {
+      "id": "hsk1-26-o3",
+      "tokens": ["下", "个", "月", "我", "去", "中国"],
+      "alternatives": [["我", "下", "个", "月", "去", "中国"]],
+      "sentence": {
+        "hanzi": "下个月我去中国。",
+        "pinyin": "Xià gè yuè wǒ qù Zhōngguó.",
+        "vi": "Tháng sau tôi đi Trung Quốc."
+      }
+    }
+  ]
+}

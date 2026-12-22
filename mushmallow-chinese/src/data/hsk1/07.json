@@ -1,0 +1,200 @@
+{
+  "id": "hsk1-07",
+  "level": 1,
+  "order": 7,
+  "title": "Tuổi và số lớn",
+  "titleZh": "你几岁",
+  "mark": "几",
+  "description": "Hỏi tuổi, hỏi số lượng, nói trăm và nghìn.",
+  "words": [
+    {
+      "id": "hsk1-bai",
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "meaning": "trăm",
+      "hanViet": "bách",
+      "pos": ["numeral"],
+      "example": {
+        "hanzi": "这件衣服一百块。",
+        "pinyin": "Zhè jiàn yīfu yì bǎi kuài.",
+        "vi": "Bộ quần áo này một trăm đồng."
+      }
+    },
+    {
+      "id": "hsk1-qian-2",
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "meaning": "nghìn",
+      "hanViet": "thiên",
+      "pos": ["numeral"],
+      "example": {
+        "hanzi": "这个手机三千块钱。",
+        "pinyin": "Zhège shǒujī sān qiān kuài qián.",
+        "vi": "Chiếc điện thoại này ba nghìn đồng."
+      }
+    },
+    {
+      "id": "hsk1-ji",
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "meaning": "mấy",
+      "hanViet": "kỷ",
+      "pos": ["pronoun", "numeral"],
+      "example": { "hanzi": "你有几个孩子？", "pinyin": "Nǐ yǒu jǐ gè háizi?", "vi": "Anh có mấy người con?" }
+    },
+    {
+      "id": "hsk1-ge",
+      "hanzi": "个",
+      "pinyin": "gè",
+      "meaning": "cái, người (lượng từ chung)",
+      "hanViet": "cá",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "我想买一个面包。",
+        "pinyin": "Wǒ xiǎng mǎi yí gè miànbāo.",
+        "vi": "Tôi muốn mua một cái bánh mì."
+      }
+    },
+    {
+      "id": "hsk1-sui",
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "meaning": "tuổi",
+      "hanViet": "tuế",
+      "pos": ["measure"],
+      "example": { "hanzi": "你女儿几岁了？", "pinyin": "Nǐ nǚ'ér jǐ suì le?", "vi": "Con gái chị mấy tuổi rồi?" }
+    },
+    {
+      "id": "hsk1-ban",
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "meaning": "nửa, rưỡi",
+      "hanViet": "bán",
+      "pos": ["numeral"],
+      "example": {
+        "hanzi": "我学了半年汉语。",
+        "pinyin": "Wǒ xué le bàn nián Hànyǔ.",
+        "vi": "Tôi đã học tiếng Trung nửa năm."
+      }
+    },
+    {
+      "id": "hsk1-yiban",
+      "hanzi": "一半",
+      "pinyin": "yíbàn",
+      "meaning": "một nửa",
+      "hanViet": "nhất bán",
+      "pos": ["numeral"],
+      "example": {
+        "hanzi": "这些苹果，一半是你的。",
+        "pinyin": "Zhèxiē píngguǒ, yíbàn shì nǐ de.",
+        "vi": "Chỗ táo này, một nửa là của bạn."
+      }
+    },
+    {
+      "id": "hsk1-di",
+      "hanzi": "第",
+      "pinyin": "dì",
+      "meaning": "thứ (số thứ tự)",
+      "hanViet": "đệ",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "今天是我第一天上班。",
+        "pinyin": "Jīntiān shì wǒ dì yī tiān shàngbān.",
+        "vi": "Hôm nay là ngày đi làm đầu tiên của tôi."
+      }
+    },
+    {
+      "id": "hsk1-nian",
+      "hanzi": "年",
+      "pinyin": "nián",
+      "meaning": "năm",
+      "hanViet": "niên",
+      "pos": ["noun", "measure"],
+      "example": {
+        "hanzi": "他在中国住了两年。",
+        "pinyin": "Tā zài Zhōngguó zhù le liǎng nián.",
+        "vi": "Anh ấy đã sống ở Trung Quốc hai năm."
+      }
+    },
+    {
+      "id": "hsk1-jinnian",
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "meaning": "năm nay",
+      "hanViet": "kim niên",
+      "pos": ["noun"],
+      "example": { "hanzi": "我今年二十岁。", "pinyin": "Wǒ jīnnián èrshí suì.", "vi": "Năm nay tôi hai mươi tuổi." }
+    },
+    {
+      "id": "hsk1-qunian",
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "meaning": "năm ngoái",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "去年我去了中国。",
+        "pinyin": "Qùnián wǒ qù le Zhōngguó.",
+        "vi": "Năm ngoái tôi đã đi Trung Quốc."
+      }
+    },
+    {
+      "id": "hsk1-mingnian",
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "meaning": "năm sau",
+      "hanViet": "minh niên",
+      "pos": ["noun"],
+      "example": { "hanzi": "明年我上大学。", "pinyin": "Míngnián wǒ shàng dàxué.", "vi": "Năm sau tôi vào đại học." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-07-g1",
+      "title": "Số lượng cần lượng từ",
+      "structure": "Số + lượng từ + danh từ",
+      "explanation": "Giữa số và danh từ phải có lượng từ, giống “hai con mèo, ba quyển sách”. Lượng từ hay gặp nhất là 个.",
+      "pitfall": "Nhiều danh từ tiếng Việt không cần loại từ, nhưng tiếng Trung vẫn cần: “ba học sinh” là 三个学生.",
+      "examples": [
+        { "hanzi": "三个学生", "pinyin": "sān gè xuéshēng", "vi": "ba học sinh" },
+        { "hanzi": "两本书", "pinyin": "liǎng běn shū", "vi": "hai quyển sách" },
+        { "hanzi": "一件衣服", "pinyin": "yí jiàn yīfu", "vi": "một bộ quần áo" }
+      ]
+    },
+    {
+      "id": "hsk1-07-g2",
+      "title": "Hỏi số lượng: 几 và 多少",
+      "structure": "几 + lượng từ + danh từ / 多少 + danh từ",
+      "explanation": "几 dùng khi đoán số nhỏ, thường dưới 10. 多少 dùng cho mọi số và không cần lượng từ.",
+      "examples": [
+        { "hanzi": "你有几个弟弟？", "pinyin": "Nǐ yǒu jǐ gè dìdi?", "vi": "Bạn có mấy em trai?" },
+        {
+          "hanzi": "你们学校有多少学生？",
+          "pinyin": "Nǐmen xuéxiào yǒu duōshao xuéshēng?",
+          "vi": "Trường các bạn có bao nhiêu học sinh?"
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-07-o1",
+      "tokens": ["你", "女儿", "几", "岁", "了"],
+      "sentence": { "hanzi": "你女儿几岁了？", "pinyin": "Nǐ nǚ'ér jǐ suì le?", "vi": "Con gái chị mấy tuổi rồi?" }
+    },
+    {
+      "id": "hsk1-07-o2",
+      "tokens": ["我", "今年", "二十", "岁"],
+      "alternatives": [["今年", "我", "二十", "岁"]],
+      "sentence": { "hanzi": "我今年二十岁。", "pinyin": "Wǒ jīnnián èrshí suì.", "vi": "Năm nay tôi hai mươi tuổi." }
+    },
+    {
+      "id": "hsk1-07-o3",
+      "tokens": ["你们", "学校", "有", "多少", "学生"],
+      "sentence": {
+        "hanzi": "你们学校有多少学生？",
+        "pinyin": "Nǐmen xuéxiào yǒu duōshao xuéshēng?",
+        "vi": "Trường các bạn có bao nhiêu học sinh?"
+      }
+    }
+  ]
+}

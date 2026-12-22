@@ -91,7 +91,12 @@ export function Lesson({ unit, next }: { unit: Unit; next: UnitOutline | null })
             )}
           </>
         ) : (
-          <Button asChild size="lg" variant={isDone("practice") ? "default" : "outline"}>
+          <Button
+            asChild
+            size="lg"
+            className="h-auto min-h-12 max-w-full shrink py-2 whitespace-normal"
+            variant={isDone("practice") ? "default" : "outline"}
+          >
             <Link href={next ? unitHref(next) : "/hsk"}>
               {next ? `Bài tiếp: ${next.title}` : "Về danh sách HSK"} <ArrowRight />
             </Link>

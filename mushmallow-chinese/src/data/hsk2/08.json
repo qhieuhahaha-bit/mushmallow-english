@@ -1,0 +1,194 @@
+{
+  "id": "hsk2-08",
+  "level": 2,
+  "order": 8,
+  "title": "Lên lầu, xuống lầu",
+  "titleZh": "上楼",
+  "mark": "楼",
+  "description": "Di chuyển trong tòa nhà, tìm phòng.",
+  "words": [
+    {
+      "id": "hsk2-shanglai",
+      "hanzi": "上来",
+      "pinyin": "shànglái",
+      "meaning": "lên đây",
+      "hanViet": "thượng lai",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "你上来吧，我在三楼。",
+        "pinyin": "Nǐ shànglái ba, wǒ zài sān lóu.",
+        "vi": "Bạn lên đây đi, tôi ở tầng ba."
+      }
+    },
+    {
+      "id": "hsk2-shangqu",
+      "hanzi": "上去",
+      "pinyin": "shàngqù",
+      "meaning": "lên trên đó",
+      "hanViet": "thượng khứ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他在楼上，你上去吧。",
+        "pinyin": "Tā zài lóu shàng, nǐ shàngqù ba.",
+        "vi": "Anh ấy ở trên lầu, bạn lên đi."
+      }
+    },
+    {
+      "id": "hsk2-xialai",
+      "hanzi": "下来",
+      "pinyin": "xiàlái",
+      "meaning": "xuống đây",
+      "hanViet": "hạ lai",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我在楼下，你下来吧。",
+        "pinyin": "Wǒ zài lóu xià, nǐ xiàlái ba.",
+        "vi": "Tôi ở dưới nhà, bạn xuống đi."
+      }
+    },
+    {
+      "id": "hsk2-xiaqu",
+      "hanzi": "下去",
+      "pinyin": "xiàqù",
+      "meaning": "xuống dưới đó",
+      "hanViet": "hạ khứ",
+      "pos": ["verb"],
+      "example": { "hanzi": "我下去买点儿东西。", "pinyin": "Wǒ xiàqù mǎi diǎnr dōngxi.", "vi": "Tôi xuống mua ít đồ." }
+    },
+    {
+      "id": "hsk2-lou",
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "meaning": "tòa nhà, tầng",
+      "hanViet": "lâu",
+      "pos": ["noun"],
+      "example": { "hanzi": "教室在五楼。", "pinyin": "Jiàoshì zài wǔ lóu.", "vi": "Lớp học ở tầng năm." }
+    },
+    {
+      "id": "hsk2-chuang",
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "meaning": "giường",
+      "hanViet": "sàng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "床上有一只猫。",
+        "pinyin": "Chuáng shàng yǒu yì zhī māo.",
+        "vi": "Trên giường có một con mèo."
+      }
+    },
+    {
+      "id": "hsk2-jian",
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "meaning": "gian (lượng từ cho phòng)",
+      "hanViet": "gian",
+      "pos": ["measure"],
+      "example": { "hanzi": "这间教室很大。", "pinyin": "Zhè jiān jiàoshì hěn dà.", "vi": "Phòng học này rất lớn." }
+    },
+    {
+      "id": "hsk2-xishoujian",
+      "hanzi": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "meaning": "nhà vệ sinh",
+      "hanViet": "tẩy thủ gian",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请问，洗手间在哪儿？",
+        "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+        "vi": "Xin hỏi, nhà vệ sinh ở đâu?"
+      }
+    },
+    {
+      "id": "hsk2-jiaoshi",
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "meaning": "phòng học",
+      "hanViet": "giáo thất",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "学生们都在教室里。",
+        "pinyin": "Xuéshēngmen dōu zài jiàoshì lǐ.",
+        "vi": "Học sinh đều ở trong lớp."
+      }
+    },
+    {
+      "id": "hsk2-dakai",
+      "hanzi": "打开",
+      "pinyin": "dǎkāi",
+      "meaning": "mở ra",
+      "hanViet": "đả khai",
+      "pos": ["verb"],
+      "example": { "hanzi": "请打开书。", "pinyin": "Qǐng dǎkāi shū.", "vi": "Hãy mở sách ra." }
+    },
+    {
+      "id": "hsk2-na",
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "meaning": "cầm, lấy",
+      "hanViet": "nã",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "你手里拿的是什么？",
+        "pinyin": "Nǐ shǒu lǐ ná de shì shénme?",
+        "vi": "Bạn cầm gì trong tay thế?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-08-g1",
+      "title": "Tầng và lầu",
+      "structure": "Số + 楼",
+      "explanation": "楼 đi sau số là tầng, 一楼 là tầng trệt.",
+      "pitfall": "Cách đếm giống miền Bắc: 一楼 là tầng một, sát mặt đất.",
+      "examples": [
+        { "hanzi": "我住在六楼。", "pinyin": "Wǒ zhù zài liù lóu.", "vi": "Tôi sống ở tầng sáu." },
+        {
+          "hanzi": "楼下有一个咖啡店。",
+          "pinyin": "Lóu xià yǒu yí gè kāfēi diàn.",
+          "vi": "Dưới nhà có một quán cà phê."
+        }
+      ]
+    },
+    {
+      "id": "hsk2-08-g2",
+      "title": "Kết quả: 打开, 拿到",
+      "structure": "Động từ + 开 / 到",
+      "explanation": "Chữ thứ hai cho biết kết quả: 开 là mở ra, 到 là đạt được.",
+      "examples": [
+        { "hanzi": "门打开了。", "pinyin": "Mén dǎkāi le.", "vi": "Cửa mở ra rồi." },
+        { "hanzi": "我拿到票了。", "pinyin": "Wǒ ná dào piào le.", "vi": "Tôi lấy được vé rồi." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-08-o1",
+      "tokens": ["请问", "洗手间", "在", "哪儿"],
+      "sentence": {
+        "hanzi": "请问洗手间在哪儿？",
+        "pinyin": "Qǐngwèn xǐshǒujiān zài nǎr?",
+        "vi": "Xin hỏi nhà vệ sinh ở đâu?"
+      }
+    },
+    {
+      "id": "hsk2-08-o2",
+      "tokens": ["学生们", "都", "在", "教室", "里"],
+      "sentence": {
+        "hanzi": "学生们都在教室里。",
+        "pinyin": "Xuéshēngmen dōu zài jiàoshì lǐ.",
+        "vi": "Học sinh đều ở trong lớp."
+      }
+    },
+    {
+      "id": "hsk2-08-o3",
+      "tokens": ["我", "下去", "买", "点儿", "东西"],
+      "sentence": {
+        "hanzi": "我下去买点儿东西。",
+        "pinyin": "Wǒ xiàqù mǎi diǎnr dōngxi.",
+        "vi": "Tôi xuống mua ít đồ."
+      }
+    }
+  ]
+}

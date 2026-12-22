@@ -1,0 +1,207 @@
+{
+  "id": "hsk2-10",
+  "level": 2,
+  "order": 10,
+  "title": "Ở quán ăn",
+  "titleZh": "在饭馆",
+  "mark": "馆",
+  "description": "Gọi món, chọn đồ uống và tính tiền.",
+  "words": [
+    {
+      "id": "hsk2-fanguan",
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn",
+      "meaning": "quán ăn",
+      "hanViet": "phạn quán",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这家饭馆的鱼很好吃。",
+        "pinyin": "Zhè jiā fànguǎn de yú hěn hǎochī.",
+        "vi": "Cá ở quán này rất ngon."
+      }
+    },
+    {
+      "id": "hsk2-kafei",
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "meaning": "cà phê",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你喝咖啡还是喝茶？",
+        "pinyin": "Nǐ hē kāfēi háishi hē chá?",
+        "vi": "Bạn uống cà phê hay uống trà?"
+      }
+    },
+    {
+      "id": "hsk2-hongcha",
+      "hanzi": "红茶",
+      "pinyin": "hóngchá",
+      "meaning": "trà đen",
+      "hanViet": "hồng trà",
+      "pos": ["noun"],
+      "example": { "hanzi": "我要一杯红茶。", "pinyin": "Wǒ yào yì bēi hóngchá.", "vi": "Tôi lấy một cốc trà đen." }
+    },
+    {
+      "id": "hsk2-lvcha",
+      "hanzi": "绿茶",
+      "pinyin": "lǜchá",
+      "meaning": "trà xanh",
+      "hanViet": "lục trà",
+      "pos": ["noun"],
+      "example": { "hanzi": "爷爷喜欢喝绿茶。", "pinyin": "Yéye xǐhuan hē lǜchá.", "vi": "Ông thích uống trà xanh." }
+    },
+    {
+      "id": "hsk2-naicha",
+      "hanzi": "奶茶",
+      "pinyin": "nǎichá",
+      "meaning": "trà sữa",
+      "hanViet": "nãi trà",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她每天都要喝奶茶。",
+        "pinyin": "Tā měi tiān dōu yào hē nǎichá.",
+        "vi": "Ngày nào cô ấy cũng phải uống trà sữa."
+      }
+    },
+    {
+      "id": "hsk2-rou",
+      "hanzi": "肉",
+      "pinyin": "ròu",
+      "meaning": "thịt",
+      "hanViet": "nhục",
+      "pos": ["noun"],
+      "example": { "hanzi": "我不吃肉。", "pinyin": "Wǒ bù chī ròu.", "vi": "Tôi không ăn thịt." }
+    },
+    {
+      "id": "hsk2-yu",
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "meaning": "cá",
+      "hanViet": "ngư",
+      "pos": ["noun"],
+      "example": { "hanzi": "妈妈买了两条鱼。", "pinyin": "Māma mǎi le liǎng tiáo yú.", "vi": "Mẹ đã mua hai con cá." }
+    },
+    {
+      "id": "hsk2-mian",
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "meaning": "mì, bột mì",
+      "hanViet": "miến",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "中午我们吃面吧。",
+        "pinyin": "Zhōngwǔ wǒmen chī miàn ba.",
+        "vi": "Buổi trưa chúng ta ăn mì đi."
+      }
+    },
+    {
+      "id": "hsk2-dian",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "meaning": "gọi (món)",
+      "hanViet": "điểm",
+      "pos": ["verb"],
+      "example": { "hanzi": "你点菜了吗？", "pinyin": "Nǐ diǎn cài le ma?", "vi": "Bạn gọi món chưa?" }
+    },
+    {
+      "id": "hsk2-hua-2",
+      "hanzi": "花",
+      "pinyin": "huā",
+      "meaning": "tiêu (tiền, thời gian)",
+      "hanViet": "hoa",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "今天我花了三百块钱。",
+        "pinyin": "Jīntiān wǒ huā le sān bǎi kuài qián.",
+        "vi": "Hôm nay tôi tiêu mất ba trăm đồng."
+      }
+    },
+    {
+      "id": "hsk2-mei",
+      "hanzi": "每",
+      "pinyin": "měi",
+      "meaning": "mỗi",
+      "hanViet": "mỗi",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "他每天都很忙。", "pinyin": "Tā měi tiān dōu hěn máng.", "vi": "Ngày nào anh ấy cũng bận." }
+    },
+    {
+      "id": "hsk2-yihuir",
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "meaning": "một lát",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我们休息一会儿吧。",
+        "pinyin": "Wǒmen xiūxi yíhuìr ba.",
+        "vi": "Chúng ta nghỉ một lát đi."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-10-g1",
+      "title": "Hay là: 还是",
+      "structure": "A + 还是 + B？",
+      "explanation": "Dùng trong câu hỏi lựa chọn.",
+      "pitfall": "Trong câu kể, “hoặc” không phải là 还是.",
+      "examples": [
+        {
+          "hanzi": "你喝红茶还是绿茶？",
+          "pinyin": "Nǐ hē hóngchá háishi lǜchá?",
+          "vi": "Bạn uống trà đen hay trà xanh?"
+        },
+        {
+          "hanzi": "你今天去还是明天去？",
+          "pinyin": "Nǐ jīntiān qù háishi míngtiān qù?",
+          "vi": "Bạn đi hôm nay hay ngày mai?"
+        }
+      ]
+    },
+    {
+      "id": "hsk2-10-g2",
+      "title": "Mỗi ... đều: 每……都",
+      "structure": "每 + (lượng từ) + danh từ + 都 + động từ",
+      "explanation": "每 thường đi cùng 都.",
+      "pitfall": "年, 天 không cần lượng từ: nói 每天, không nói 每个天.",
+      "examples": [
+        { "hanzi": "我每天都喝咖啡。", "pinyin": "Wǒ měi tiān dōu hē kāfēi.", "vi": "Ngày nào tôi cũng uống cà phê." },
+        {
+          "hanzi": "每个人都有自己的爱好。",
+          "pinyin": "Měi gè rén dōu yǒu zìjǐ de àihào.",
+          "vi": "Mỗi người đều có sở thích riêng."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-10-o1",
+      "tokens": ["你", "喝", "咖啡", "还是", "喝", "茶"],
+      "alternatives": [["你", "喝", "茶", "还是", "喝", "咖啡"]],
+      "sentence": {
+        "hanzi": "你喝咖啡还是喝茶？",
+        "pinyin": "Nǐ hē kāfēi háishi hē chá?",
+        "vi": "Bạn uống cà phê hay uống trà?"
+      }
+    },
+    {
+      "id": "hsk2-10-o2",
+      "tokens": ["我", "每天", "都", "喝", "绿茶"],
+      "sentence": {
+        "hanzi": "我每天都喝绿茶。",
+        "pinyin": "Wǒ měi tiān dōu hē lǜchá.",
+        "vi": "Ngày nào tôi cũng uống trà xanh."
+      }
+    },
+    {
+      "id": "hsk2-10-o3",
+      "tokens": ["我们", "休息", "一会儿", "吧"],
+      "sentence": {
+        "hanzi": "我们休息一会儿吧。",
+        "pinyin": "Wǒmen xiūxi yíhuìr ba.",
+        "vi": "Chúng ta nghỉ một lát đi."
+      }
+    }
+  ]
+}

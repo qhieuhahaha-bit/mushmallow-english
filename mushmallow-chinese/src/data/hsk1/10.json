@@ -1,0 +1,170 @@
+{
+  "id": "hsk1-10",
+  "level": 1,
+  "order": 10,
+  "title": "Cái này, cái kia",
+  "titleZh": "这是谁的",
+  "mark": "这",
+  "description": "Chỉ vào đồ vật và hỏi của ai.",
+  "words": [
+    {
+      "id": "hsk1-zhe",
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "meaning": "đây, này",
+      "hanViet": "giá",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "这是我的书。", "pinyin": "Zhè shì wǒ de shū.", "vi": "Đây là sách của tôi." }
+    },
+    {
+      "id": "hsk1-na",
+      "hanzi": "那",
+      "pinyin": "nà",
+      "meaning": "kia, đó",
+      "hanViet": "na",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "那是我们学校。", "pinyin": "Nà shì wǒmen xuéxiào.", "vi": "Kia là trường chúng tôi." }
+    },
+    {
+      "id": "hsk1-zhege",
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "meaning": "cái này",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "这个多少钱？", "pinyin": "Zhège duōshao qián?", "vi": "Cái này bao nhiêu tiền?" }
+    },
+    {
+      "id": "hsk1-nage",
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "meaning": "cái kia",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "我要那个，不要这个。",
+        "pinyin": "Wǒ yào nàge, búyào zhège.",
+        "vi": "Tôi lấy cái kia, không lấy cái này."
+      }
+    },
+    {
+      "id": "hsk1-zhexie",
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "meaning": "những cái này",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "这些都是我的书。",
+        "pinyin": "Zhèxiē dōu shì wǒ de shū.",
+        "vi": "Những quyển này đều là sách của tôi."
+      }
+    },
+    {
+      "id": "hsk1-naxie",
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "meaning": "những cái kia",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "那些人是谁？", "pinyin": "Nàxiē rén shì shéi?", "vi": "Những người kia là ai?" }
+    },
+    {
+      "id": "hsk1-na-2",
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "meaning": "nào",
+      "hanViet": "nả",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你喜欢哪本书？", "pinyin": "Nǐ xǐhuan nǎ běn shū?", "vi": "Bạn thích quyển sách nào?" }
+    },
+    {
+      "id": "hsk1-nage-2",
+      "hanzi": "哪个",
+      "pinyin": "nǎge",
+      "meaning": "cái nào",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你要哪个？", "pinyin": "Nǐ yào nǎge?", "vi": "Bạn lấy cái nào?" }
+    },
+    {
+      "id": "hsk1-naxie-2",
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "meaning": "những cái nào",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "哪些菜是你做的？",
+        "pinyin": "Nǎxiē cài shì nǐ zuò de?",
+        "vi": "Những món nào do bạn nấu?"
+      }
+    },
+    {
+      "id": "hsk1-shei",
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "meaning": "ai",
+      "hanViet": "thùy",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "他是谁？", "pinyin": "Tā shì shéi?", "vi": "Anh ấy là ai?" }
+    },
+    {
+      "id": "hsk1-de",
+      "hanzi": "的",
+      "pinyin": "de",
+      "meaning": "của",
+      "hanViet": "đích",
+      "pos": ["particle"],
+      "example": { "hanzi": "这是谁的手机？", "pinyin": "Zhè shì shéi de shǒujī?", "vi": "Đây là điện thoại của ai?" }
+    },
+    {
+      "id": "hsk1-xie",
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "meaning": "vài, những",
+      "hanViet": "ta",
+      "pos": ["measure"],
+      "example": { "hanzi": "我买了些水果。", "pinyin": "Wǒ mǎi le xiē shuǐguǒ.", "vi": "Tôi mua một ít hoa quả." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-10-g1",
+      "title": "Chỉ định đứng trước",
+      "structure": "这 / 那 / 哪 + lượng từ + danh từ",
+      "explanation": "“Quyển sách này” là 这本书: 这 đứng đầu, rồi đến lượng từ và danh từ.",
+      "pitfall": "Ngược tiếng Việt: “này” đứng trước danh từ và không bỏ lượng từ.",
+      "examples": [
+        { "hanzi": "这本书是我的。", "pinyin": "Zhè běn shū shì wǒ de.", "vi": "Quyển sách này là của tôi." },
+        { "hanzi": "那个人是我哥哥。", "pinyin": "Nàge rén shì wǒ gēge.", "vi": "Người kia là anh trai tôi." },
+        { "hanzi": "你喜欢哪件衣服？", "pinyin": "Nǐ xǐhuan nǎ jiàn yīfu?", "vi": "Bạn thích bộ quần áo nào?" }
+      ]
+    },
+    {
+      "id": "hsk1-10-g2",
+      "title": "Hỏi bằng 谁, 哪, 什么",
+      "structure": "Từ để hỏi đứng đúng chỗ của câu trả lời",
+      "explanation": "Không cần đảo trật tự. Muốn hỏi phần nào thì thay phần đó bằng từ để hỏi.",
+      "examples": [
+        { "hanzi": "这是谁的杯子？", "pinyin": "Zhè shì shéi de bēizi?", "vi": "Đây là cốc của ai?" },
+        { "hanzi": "你要什么？", "pinyin": "Nǐ yào shénme?", "vi": "Bạn muốn gì?" }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-10-o1",
+      "tokens": ["这", "是", "谁", "的", "手机"],
+      "sentence": { "hanzi": "这是谁的手机？", "pinyin": "Zhè shì shéi de shǒujī?", "vi": "Đây là điện thoại của ai?" }
+    },
+    {
+      "id": "hsk1-10-o2",
+      "tokens": ["那", "个", "人", "是", "我", "哥哥"],
+      "sentence": { "hanzi": "那个人是我哥哥。", "pinyin": "Nàge rén shì wǒ gēge.", "vi": "Người kia là anh trai tôi." }
+    },
+    {
+      "id": "hsk1-10-o3",
+      "tokens": ["这些", "都", "是", "我", "的", "书"],
+      "sentence": {
+        "hanzi": "这些都是我的书。",
+        "pinyin": "Zhèxiē dōu shì wǒ de shū.",
+        "vi": "Những quyển này đều là sách của tôi."
+      }
+    }
+  ]
+}

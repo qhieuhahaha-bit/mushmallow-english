@@ -1,0 +1,128 @@
+{
+  "id": "hsk2-18",
+  "level": 2,
+  "order": 18,
+  "title": "Như thế này",
+  "titleZh": "这样做",
+  "mark": "样",
+  "description": "Nói về cách làm, mức độ và thời tiết.",
+  "words": [
+    {
+      "id": "hsk2-zheme",
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "meaning": "thế này, như thế",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "今天怎么这么热？", "pinyin": "Jīntiān zěnme zhème rè?", "vi": "Sao hôm nay nóng thế này?" }
+    },
+    {
+      "id": "hsk2-name",
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "meaning": "thế kia; vậy thì",
+      "pos": ["pronoun", "conjunction"],
+      "example": { "hanzi": "他没有你那么高。", "pinyin": "Tā méiyǒu nǐ nàme gāo.", "vi": "Anh ấy không cao bằng bạn." }
+    },
+    {
+      "id": "hsk2-zheyang",
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "meaning": "như thế này",
+      "hanViet": "giá dạng",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "这个字这样写。", "pinyin": "Zhège zì zhèyàng xiě.", "vi": "Chữ này viết thế này." }
+    },
+    {
+      "id": "hsk2-nayang",
+      "hanzi": "那样",
+      "pinyin": "nàyàng",
+      "meaning": "như thế kia",
+      "hanViet": "na dạng",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "别那样说。", "pinyin": "Bié nàyàng shuō.", "vi": "Đừng nói như vậy." }
+    },
+    {
+      "id": "hsk2-qing",
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "meaning": "nắng, quang",
+      "hanViet": "tình",
+      "pos": ["adjective"],
+      "example": { "hanzi": "今天是晴天。", "pinyin": "Jīntiān shì qíng tiān.", "vi": "Hôm nay trời nắng." }
+    },
+    {
+      "id": "hsk2-yin",
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "meaning": "âm u",
+      "hanViet": "âm",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "天阴了，快下雨了。",
+        "pinyin": "Tiān yīn le, kuài xià yǔ le.",
+        "vi": "Trời âm u rồi, sắp mưa."
+      }
+    },
+    {
+      "id": "hsk2-de-2",
+      "hanzi": "地",
+      "pinyin": "de",
+      "meaning": "trợ từ nối trạng thái với động từ",
+      "pos": ["particle"],
+      "example": { "hanzi": "他高兴地笑了。", "pinyin": "Tā gāoxìng de xiào le.", "vi": "Anh ấy vui vẻ cười." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-18-g1",
+      "title": "Không bằng: 没有……那么",
+      "structure": "A + 没有 + B + (那么) + tính từ",
+      "explanation": "Dạng phủ định của câu so sánh.",
+      "pitfall": "Muốn nói “không cao bằng” thì dùng 没有, không dùng 不比.",
+      "examples": [
+        {
+          "hanzi": "今天没有昨天那么热。",
+          "pinyin": "Jīntiān méiyǒu zuótiān nàme rè.",
+          "vi": "Hôm nay không nóng bằng hôm qua."
+        },
+        { "hanzi": "我没有哥哥高。", "pinyin": "Wǒ méiyǒu gēge gāo.", "vi": "Tôi không cao bằng anh trai." }
+      ]
+    },
+    {
+      "id": "hsk2-18-g2",
+      "title": "Ba chữ “de”",
+      "structure": "的 + danh từ / động từ + 得 / 地 + động từ",
+      "explanation": "Đọc giống nhau nhưng chỗ đứng khác nhau: 的 trước danh từ, 得 sau động từ, 地 trước động từ.",
+      "examples": [
+        {
+          "hanzi": "她高兴地说了很多话。",
+          "pinyin": "Tā gāoxìng de shuō le hěn duō huà.",
+          "vi": "Cô ấy vui vẻ nói rất nhiều."
+        },
+        { "hanzi": "他跑得很快。", "pinyin": "Tā pǎo de hěn kuài.", "vi": "Anh ấy chạy rất nhanh." },
+        { "hanzi": "这是我的书。", "pinyin": "Zhè shì wǒ de shū.", "vi": "Đây là sách của tôi." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-18-o1",
+      "tokens": ["今天", "没有", "昨天", "那么", "热"],
+      "sentence": {
+        "hanzi": "今天没有昨天那么热。",
+        "pinyin": "Jīntiān méiyǒu zuótiān nàme rè.",
+        "vi": "Hôm nay không nóng bằng hôm qua."
+      }
+    },
+    {
+      "id": "hsk2-18-o2",
+      "tokens": ["这", "个", "字", "这样", "写"],
+      "sentence": { "hanzi": "这个字这样写。", "pinyin": "Zhège zì zhèyàng xiě.", "vi": "Chữ này viết thế này." }
+    },
+    {
+      "id": "hsk2-18-o3",
+      "tokens": ["他", "高兴", "地", "笑", "了"],
+      "sentence": { "hanzi": "他高兴地笑了。", "pinyin": "Tā gāoxìng de xiào le.", "vi": "Anh ấy vui vẻ cười." }
+    }
+  ]
+}

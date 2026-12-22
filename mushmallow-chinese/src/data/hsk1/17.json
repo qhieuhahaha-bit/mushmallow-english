@@ -1,0 +1,181 @@
+{
+  "id": "hsk1-17",
+  "level": 1,
+  "order": 17,
+  "title": "Gọi món",
+  "titleZh": "你想喝什么",
+  "mark": "喝",
+  "description": "Nói muốn ăn uống gì và gọi thêm.",
+  "words": [
+    {
+      "id": "hsk1-he",
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "meaning": "uống",
+      "hanViet": "hát",
+      "pos": ["verb"],
+      "example": { "hanzi": "你喝什么？", "pinyin": "Nǐ hē shénme?", "vi": "Bạn uống gì?" }
+    },
+    {
+      "id": "hsk1-shui",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaning": "nước",
+      "hanViet": "thủy",
+      "pos": ["noun"],
+      "example": { "hanzi": "请给我一杯水。", "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.", "vi": "Cho tôi một cốc nước." }
+    },
+    {
+      "id": "hsk1-niunai",
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "meaning": "sữa bò",
+      "hanViet": "ngưu nãi",
+      "pos": ["noun"],
+      "example": { "hanzi": "孩子要喝牛奶。", "pinyin": "Háizi yào hē niúnǎi.", "vi": "Đứa bé muốn uống sữa." }
+    },
+    {
+      "id": "hsk1-shuiguo",
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "meaning": "hoa quả",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "孩子们喜欢吃水果。",
+        "pinyin": "Háizimen xǐhuan chī shuǐguǒ.",
+        "vi": "Bọn trẻ thích ăn hoa quả."
+      }
+    },
+    {
+      "id": "hsk1-fandian",
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "meaning": "nhà hàng, khách sạn",
+      "hanViet": "phạn điếm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个饭店的菜很好吃。",
+        "pinyin": "Zhège fàndiàn de cài hěn hǎochī.",
+        "vi": "Món ăn ở nhà hàng này rất ngon."
+      }
+    },
+    {
+      "id": "hsk1-xiang",
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "meaning": "muốn (làm gì), nhớ",
+      "hanViet": "tưởng",
+      "pos": ["verb"],
+      "example": { "hanzi": "我想喝茶。", "pinyin": "Wǒ xiǎng hē chá.", "vi": "Tôi muốn uống trà." }
+    },
+    {
+      "id": "hsk1-yao",
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaning": "cần, lấy",
+      "hanViet": "yếu",
+      "pos": ["verb"],
+      "example": { "hanzi": "我要一个面包。", "pinyin": "Wǒ yào yí gè miànbāo.", "vi": "Tôi lấy một cái bánh mì." }
+    },
+    {
+      "id": "hsk1-buyao",
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "meaning": "đừng",
+      "hanViet": "bất yếu",
+      "pos": ["adverb"],
+      "example": { "hanzi": "不要说话！", "pinyin": "Búyào shuōhuà!", "vi": "Đừng nói chuyện!" }
+    },
+    {
+      "id": "hsk1-qing",
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "meaning": "mời, xin",
+      "hanViet": "thỉnh",
+      "pos": ["verb"],
+      "example": { "hanzi": "请喝茶。", "pinyin": "Qǐng hē chá.", "vi": "Mời uống trà." }
+    },
+    {
+      "id": "hsk1-gei",
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "meaning": "cho, đưa cho",
+      "hanViet": "cấp",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "妈妈给我一个苹果。",
+        "pinyin": "Māma gěi wǒ yí gè píngguǒ.",
+        "vi": "Mẹ cho tôi một quả táo."
+      }
+    },
+    {
+      "id": "hsk1-yixie",
+      "hanzi": "一些",
+      "pinyin": "yìxiē",
+      "meaning": "một số, một ít",
+      "hanViet": "nhất ta",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我买了一些水果。",
+        "pinyin": "Wǒ mǎi le yìxiē shuǐguǒ.",
+        "vi": "Tôi đã mua một ít hoa quả."
+      }
+    },
+    {
+      "id": "hsk1-yidianr",
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "meaning": "một chút",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "vi": "Tôi biết nói một chút tiếng Trung."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-17-g1",
+      "title": "Muốn: 想 và 要",
+      "structure": "想 + động từ / 要 + danh từ hoặc động từ",
+      "explanation": "想 là muốn, dự định, nghe nhẹ nhàng. 要 là cần, lấy, nghe dứt khoát, hay dùng khi gọi món.",
+      "pitfall": "想 không đi thẳng với đồ vật: “tôi muốn cốc trà” là 我要一杯茶, không nói 我想一杯茶.",
+      "examples": [
+        { "hanzi": "我想去中国。", "pinyin": "Wǒ xiǎng qù Zhōngguó.", "vi": "Tôi muốn đi Trung Quốc." },
+        { "hanzi": "我要两杯茶。", "pinyin": "Wǒ yào liǎng bēi chá.", "vi": "Tôi lấy hai cốc trà." }
+      ]
+    },
+    {
+      "id": "hsk1-17-g2",
+      "title": "Đưa cho ai cái gì",
+      "structure": "给 + người + vật",
+      "explanation": "Người nhận đứng ngay sau 给, rồi đến đồ vật.",
+      "examples": [
+        { "hanzi": "请给我一杯水。", "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.", "vi": "Cho tôi một cốc nước." },
+        { "hanzi": "他给弟弟一本书。", "pinyin": "Tā gěi dìdi yì běn shū.", "vi": "Anh ấy cho em trai một quyển sách." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-17-o1",
+      "tokens": ["请", "给", "我", "一", "杯", "水"],
+      "sentence": { "hanzi": "请给我一杯水。", "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.", "vi": "Cho tôi một cốc nước." }
+    },
+    {
+      "id": "hsk1-17-o2",
+      "tokens": ["我", "想", "喝", "茶"],
+      "sentence": { "hanzi": "我想喝茶。", "pinyin": "Wǒ xiǎng hē chá.", "vi": "Tôi muốn uống trà." }
+    },
+    {
+      "id": "hsk1-17-o3",
+      "tokens": ["我", "会", "说", "一点儿", "汉语"],
+      "sentence": {
+        "hanzi": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "vi": "Tôi biết nói một chút tiếng Trung."
+      }
+    }
+  ]
+}

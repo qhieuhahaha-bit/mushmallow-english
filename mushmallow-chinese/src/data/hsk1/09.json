@@ -1,0 +1,208 @@
+{
+  "id": "hsk1-09",
+  "level": 1,
+  "order": 9,
+  "title": "Mấy giờ rồi",
+  "titleZh": "现在几点",
+  "mark": "时",
+  "description": "Nói giờ và các buổi trong ngày.",
+  "words": [
+    {
+      "id": "hsk1-xianzai",
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "meaning": "bây giờ",
+      "hanViet": "hiện tại",
+      "pos": ["noun"],
+      "example": { "hanzi": "现在几点？", "pinyin": "Xiànzài jǐ diǎn?", "vi": "Bây giờ là mấy giờ?" }
+    },
+    {
+      "id": "hsk1-dian",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "meaning": "giờ (trên đồng hồ)",
+      "hanViet": "điểm",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "我们八点上课。",
+        "pinyin": "Wǒmen bā diǎn shàngkè.",
+        "vi": "Chúng tôi vào học lúc tám giờ."
+      }
+    },
+    {
+      "id": "hsk1-fen",
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "meaning": "phút (khi nói giờ)",
+      "hanViet": "phân",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "现在九点十分。",
+        "pinyin": "Xiànzài jiǔ diǎn shí fēn.",
+        "vi": "Bây giờ là chín giờ mười phút."
+      }
+    },
+    {
+      "id": "hsk1-fenzhong",
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "meaning": "phút (khoảng thời gian)",
+      "hanViet": "phân chung",
+      "pos": ["measure"],
+      "example": { "hanzi": "我休息了十分钟。", "pinyin": "Wǒ xiūxi le shí fēnzhōng.", "vi": "Tôi đã nghỉ mười phút." }
+    },
+    {
+      "id": "hsk1-xiaoshi",
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "meaning": "tiếng đồng hồ",
+      "hanViet": "tiểu thời",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他学习了两个小时。",
+        "pinyin": "Tā xuéxí le liǎng gè xiǎoshí.",
+        "vi": "Anh ấy đã học hai tiếng."
+      }
+    },
+    {
+      "id": "hsk1-shijian",
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "meaning": "thời gian",
+      "hanViet": "thời gian",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你明天有时间吗？",
+        "pinyin": "Nǐ míngtiān yǒu shíjiān ma?",
+        "vi": "Ngày mai bạn có thời gian không?"
+      }
+    },
+    {
+      "id": "hsk1-zaoshang",
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "meaning": "buổi sáng sớm",
+      "pos": ["noun"],
+      "example": { "hanzi": "早上我喝牛奶。", "pinyin": "Zǎoshang wǒ hē niúnǎi.", "vi": "Buổi sáng tôi uống sữa." }
+    },
+    {
+      "id": "hsk1-shangwu",
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "meaning": "buổi sáng (trước trưa)",
+      "hanViet": "thượng ngọ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "上午我有汉语课。",
+        "pinyin": "Shàngwǔ wǒ yǒu Hànyǔ kè.",
+        "vi": "Buổi sáng tôi có giờ tiếng Trung."
+      }
+    },
+    {
+      "id": "hsk1-zhongwu",
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "meaning": "buổi trưa",
+      "hanViet": "trung ngọ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "中午我们在公司吃饭。",
+        "pinyin": "Zhōngwǔ wǒmen zài gōngsī chī fàn.",
+        "vi": "Buổi trưa chúng tôi ăn cơm ở công ty."
+      }
+    },
+    {
+      "id": "hsk1-xiawu",
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "meaning": "buổi chiều",
+      "hanViet": "hạ ngọ",
+      "pos": ["noun"],
+      "example": { "hanzi": "下午三点见。", "pinyin": "Xiàwǔ sān diǎn jiàn.", "vi": "Gặp nhau lúc ba giờ chiều." }
+    },
+    {
+      "id": "hsk1-wanshang",
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "meaning": "buổi tối",
+      "hanViet": "vãn thượng",
+      "pos": ["noun"],
+      "example": { "hanzi": "晚上我看电视。", "pinyin": "Wǎnshang wǒ kàn diànshì.", "vi": "Buổi tối tôi xem tivi." }
+    },
+    {
+      "id": "hsk1-baitian",
+      "hanzi": "白天",
+      "pinyin": "báitiān",
+      "meaning": "ban ngày",
+      "hanViet": "bạch thiên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他白天工作，晚上学习。",
+        "pinyin": "Tā báitiān gōngzuò, wǎnshang xuéxí.",
+        "vi": "Ban ngày anh ấy đi làm, buổi tối đi học."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-09-g1",
+      "title": "Vị trí của từ chỉ thời gian",
+      "structure": "Chủ ngữ + thời gian + động từ",
+      "explanation": "Thời gian đứng trước động từ, ngay sau hoặc trước chủ ngữ.",
+      "pitfall": "Tiếng Việt nói “tôi dậy lúc bảy giờ”, tiếng Trung nói 我七点起床. Không đặt giờ ở cuối câu.",
+      "examples": [
+        { "hanzi": "我七点起床。", "pinyin": "Wǒ qī diǎn qǐchuáng.", "vi": "Tôi dậy lúc bảy giờ." },
+        {
+          "hanzi": "他晚上十点睡觉。",
+          "pinyin": "Tā wǎnshang shí diǎn shuìjiào.",
+          "vi": "Anh ấy đi ngủ lúc mười giờ tối."
+        },
+        { "hanzi": "上午我有课。", "pinyin": "Shàngwǔ wǒ yǒu kè.", "vi": "Buổi sáng tôi có giờ học." }
+      ]
+    },
+    {
+      "id": "hsk1-09-g2",
+      "title": "Thời điểm và khoảng thời gian",
+      "structure": "点, 分 / 小时, 分钟",
+      "explanation": "两点 là “hai giờ” trên đồng hồ. 两个小时 là “hai tiếng”, một khoảng thời gian, đứng sau động từ.",
+      "examples": [
+        { "hanzi": "我两点上课。", "pinyin": "Wǒ liǎng diǎn shàngkè.", "vi": "Tôi vào học lúc hai giờ." },
+        { "hanzi": "我学习了两个小时。", "pinyin": "Wǒ xuéxí le liǎng gè xiǎoshí.", "vi": "Tôi đã học hai tiếng." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-09-o1",
+      "tokens": ["我", "早上", "七", "点", "起床"],
+      "alternatives": [
+        ["早上", "我", "七", "点", "起床"],
+        ["早上", "七", "点", "我", "起床"]
+      ],
+      "sentence": {
+        "hanzi": "我早上七点起床。",
+        "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+        "vi": "Tôi dậy lúc bảy giờ sáng."
+      }
+    },
+    {
+      "id": "hsk1-09-o2",
+      "tokens": ["你", "明天", "有", "时间", "吗"],
+      "alternatives": [["明天", "你", "有", "时间", "吗"]],
+      "sentence": {
+        "hanzi": "你明天有时间吗？",
+        "pinyin": "Nǐ míngtiān yǒu shíjiān ma?",
+        "vi": "Ngày mai bạn có thời gian không?"
+      }
+    },
+    {
+      "id": "hsk1-09-o3",
+      "tokens": ["我", "学习", "了", "两", "个", "小时"],
+      "sentence": {
+        "hanzi": "我学习了两个小时。",
+        "pinyin": "Wǒ xuéxí le liǎng gè xiǎoshí.",
+        "vi": "Tôi đã học hai tiếng."
+      }
+    }
+  ]
+}

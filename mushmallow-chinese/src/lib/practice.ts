@@ -33,12 +33,14 @@ export function shuffle<T>(items: readonly T[], random: () => number): T[] {
 
 const sound = (word: Word) => word.pinyin.toLowerCase().replace(/[\s']/g, "");
 
-/** Wrong options never share the meaning or the sound of the answer, so only one option is right. */
+/** No two options share a meaning or a sound, so only one is right and none looks like a repeat. */
 function pickOptions(word: Word, pool: readonly Word[], random: () => number): Word[] {
-  const others = shuffle(pool, random).filter(
-    (other) => other.id !== word.id && other.meaning !== word.meaning && sound(other) !== sound(word),
-  );
-  return shuffle([word, ...others.slice(0, OPTION_COUNT - 1)], random);
+  const options = [word];
+  for (const other of shuffle(pool, random)) {
+    if (options.length === OPTION_COUNT) break;
+    if (options.every((o) => o.meaning !== other.meaning && sound(o) !== sound(other))) options.push(other);
+  }
+  return shuffle(options, random);
 }
 
 /** Never starts from an order that is already an accepted answer. */

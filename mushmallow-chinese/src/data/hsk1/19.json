@@ -1,0 +1,186 @@
+{
+  "id": "hsk1-19",
+  "level": 1,
+  "order": 19,
+  "title": "Miêu tả",
+  "titleZh": "很漂亮",
+  "mark": "好",
+  "description": "Khen chê người và đồ vật.",
+  "words": [
+    {
+      "id": "hsk1-hen",
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaning": "rất",
+      "hanViet": "ngận",
+      "pos": ["adverb"],
+      "example": { "hanzi": "他很高兴。", "pinyin": "Tā hěn gāoxìng.", "vi": "Anh ấy rất vui." }
+    },
+    {
+      "id": "hsk1-feichang",
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "meaning": "vô cùng, rất",
+      "hanViet": "phi thường",
+      "pos": ["adverb"],
+      "example": { "hanzi": "今天非常热。", "pinyin": "Jīntiān fēicháng rè.", "vi": "Hôm nay vô cùng nóng." }
+    },
+    {
+      "id": "hsk1-zhen",
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "meaning": "thật, thật là",
+      "hanViet": "chân",
+      "pos": ["adverb"],
+      "example": { "hanzi": "你真漂亮！", "pinyin": "Nǐ zhēn piàoliang!", "vi": "Bạn xinh thật!" }
+    },
+    {
+      "id": "hsk1-da",
+      "hanzi": "大",
+      "pinyin": "dà",
+      "meaning": "to, lớn",
+      "hanViet": "đại",
+      "pos": ["adjective"],
+      "example": { "hanzi": "他们学校非常大。", "pinyin": "Tāmen xuéxiào fēicháng dà.", "vi": "Trường của họ rất lớn." }
+    },
+    {
+      "id": "hsk1-xiao",
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "meaning": "nhỏ, bé",
+      "hanViet": "tiểu",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个房间太小了。",
+        "pinyin": "Zhège fángjiān tài xiǎo le.",
+        "vi": "Căn phòng này nhỏ quá."
+      }
+    },
+    {
+      "id": "hsk1-duo",
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaning": "nhiều",
+      "hanViet": "đa",
+      "pos": ["adjective", "verb", "pronoun"],
+      "example": { "hanzi": "今天人很多。", "pinyin": "Jīntiān rén hěn duō.", "vi": "Hôm nay rất đông người." }
+    },
+    {
+      "id": "hsk1-shao",
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "meaning": "ít",
+      "hanViet": "thiếu",
+      "pos": ["adjective", "verb"],
+      "example": { "hanzi": "这里的车很少。", "pinyin": "Zhèlǐ de chē hěn shǎo.", "vi": "Xe ở đây rất ít." }
+    },
+    {
+      "id": "hsk1-hao-2",
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaning": "tốt, khỏe",
+      "hanViet": "hảo",
+      "pos": ["adjective"],
+      "example": { "hanzi": "他是一个好人。", "pinyin": "Tā shì yí gè hǎo rén.", "vi": "Anh ấy là một người tốt." }
+    },
+    {
+      "id": "hsk1-haokan",
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "meaning": "hay, đẹp (khi xem)",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这个电影很好看。", "pinyin": "Zhège diànyǐng hěn hǎokàn.", "vi": "Bộ phim này rất hay." }
+    },
+    {
+      "id": "hsk1-haoting",
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "meaning": "hay, dễ nghe",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "他的歌真好听。",
+        "pinyin": "Tā de gē zhēn hǎotīng.",
+        "vi": "Bài hát của anh ấy nghe hay thật."
+      }
+    },
+    {
+      "id": "hsk1-piaoliang",
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "meaning": "xinh, đẹp",
+      "hanViet": "phiêu lượng",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "你的衣服真漂亮。",
+        "pinyin": "Nǐ de yīfu zhēn piàoliang.",
+        "vi": "Quần áo của bạn đẹp thật."
+      }
+    },
+    {
+      "id": "hsk1-xin",
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "meaning": "mới",
+      "hanViet": "tân",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这是我的新手机。",
+        "pinyin": "Zhè shì wǒ de xīn shǒujī.",
+        "vi": "Đây là điện thoại mới của tôi."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-19-g1",
+      "title": "Câu với tính từ",
+      "structure": "A + 很 + tính từ",
+      "explanation": "Tính từ đi thẳng với chủ ngữ, thường kèm 很.",
+      "pitfall": "Không dùng 是 trước tính từ: “cô ấy đẹp” là 她很漂亮, không nói 她是漂亮.",
+      "examples": [
+        { "hanzi": "我的房间很小。", "pinyin": "Wǒ de fángjiān hěn xiǎo.", "vi": "Phòng của tôi nhỏ." },
+        { "hanzi": "他不高兴。", "pinyin": "Tā bù gāoxìng.", "vi": "Anh ấy không vui." }
+      ]
+    },
+    {
+      "id": "hsk1-19-g2",
+      "title": "Tính từ đứng trước danh từ",
+      "structure": "Tính từ (+ 的) + danh từ",
+      "explanation": "Tính từ một chữ thường đi thẳng: 新手机. Tính từ dài hơn cần 的.",
+      "pitfall": "Ngược tiếng Việt: “điện thoại mới” là 新手机.",
+      "examples": [
+        { "hanzi": "我有一个新手机。", "pinyin": "Wǒ yǒu yí gè xīn shǒujī.", "vi": "Tôi có một chiếc điện thoại mới." },
+        {
+          "hanzi": "她是一个很漂亮的人。",
+          "pinyin": "Tā shì yí gè hěn piàoliang de rén.",
+          "vi": "Cô ấy là một người rất đẹp."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-19-o1",
+      "tokens": ["他", "的", "歌", "真", "好听"],
+      "sentence": {
+        "hanzi": "他的歌真好听。",
+        "pinyin": "Tā de gē zhēn hǎotīng.",
+        "vi": "Bài hát của anh ấy nghe hay thật."
+      }
+    },
+    {
+      "id": "hsk1-19-o2",
+      "tokens": ["这", "是", "我", "的", "新", "手机"],
+      "sentence": {
+        "hanzi": "这是我的新手机。",
+        "pinyin": "Zhè shì wǒ de xīn shǒujī.",
+        "vi": "Đây là điện thoại mới của tôi."
+      }
+    },
+    {
+      "id": "hsk1-19-o3",
+      "tokens": ["今天", "人", "很", "多"],
+      "sentence": { "hanzi": "今天人很多。", "pinyin": "Jīntiān rén hěn duō.", "vi": "Hôm nay rất đông người." }
+    }
+  ]
+}

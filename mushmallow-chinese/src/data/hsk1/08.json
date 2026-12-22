@@ -1,0 +1,189 @@
+{
+  "id": "hsk1-08",
+  "level": 1,
+  "order": 8,
+  "title": "Ngày tháng",
+  "titleZh": "今天几号",
+  "mark": "月",
+  "description": "Nói ngày, tháng và thứ trong tuần.",
+  "words": [
+    {
+      "id": "hsk1-yue",
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaning": "tháng",
+      "hanViet": "nguyệt",
+      "pos": ["noun"],
+      "example": { "hanzi": "我八月去中国。", "pinyin": "Wǒ bā yuè qù Zhōngguó.", "vi": "Tháng tám tôi đi Trung Quốc." }
+    },
+    {
+      "id": "hsk1-ri",
+      "hanzi": "日",
+      "pinyin": "rì",
+      "meaning": "ngày (trong văn viết)",
+      "hanViet": "nhật",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "今天是十月一日。",
+        "pinyin": "Jīntiān shì shí yuè yī rì.",
+        "vi": "Hôm nay là ngày 1 tháng 10."
+      }
+    },
+    {
+      "id": "hsk1-hao",
+      "hanzi": "号",
+      "pinyin": "hào",
+      "meaning": "ngày (khi nói), số",
+      "hanViet": "hiệu",
+      "pos": ["noun", "measure"],
+      "example": { "hanzi": "明天是五号。", "pinyin": "Míngtiān shì wǔ hào.", "vi": "Ngày mai là mùng năm." }
+    },
+    {
+      "id": "hsk1-xingqi",
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "meaning": "tuần, thứ",
+      "hanViet": "tinh kỳ",
+      "pos": ["noun"],
+      "example": { "hanzi": "今天星期几？", "pinyin": "Jīntiān xīngqījǐ?", "vi": "Hôm nay là thứ mấy?" }
+    },
+    {
+      "id": "hsk1-xingqitian",
+      "hanzi": "星期天",
+      "pinyin": "xīngqītiān",
+      "meaning": "Chủ nhật",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "星期天我不上班。",
+        "pinyin": "Xīngqītiān wǒ bú shàngbān.",
+        "vi": "Chủ nhật tôi không đi làm."
+      }
+    },
+    {
+      "id": "hsk1-xingqiri",
+      "hanzi": "星期日",
+      "pinyin": "xīngqīrì",
+      "meaning": "Chủ nhật",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个星期日你有时间吗？",
+        "pinyin": "Zhège xīngqīrì nǐ yǒu shíjiān ma?",
+        "vi": "Chủ nhật này bạn có thời gian không?"
+      }
+    },
+    {
+      "id": "hsk1-jintian",
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "meaning": "hôm nay",
+      "hanViet": "kim thiên",
+      "pos": ["noun"],
+      "example": { "hanzi": "今天我很忙。", "pinyin": "Jīntiān wǒ hěn máng.", "vi": "Hôm nay tôi rất bận." }
+    },
+    {
+      "id": "hsk1-mingtian",
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "meaning": "ngày mai",
+      "hanViet": "minh thiên",
+      "pos": ["noun"],
+      "example": { "hanzi": "明天见！", "pinyin": "Míngtiān jiàn!", "vi": "Hẹn gặp ngày mai!" }
+    },
+    {
+      "id": "hsk1-zuotian",
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "meaning": "hôm qua",
+      "pos": ["noun"],
+      "example": { "hanzi": "昨天很冷。", "pinyin": "Zuótiān hěn lěng.", "vi": "Hôm qua rất lạnh." }
+    },
+    {
+      "id": "hsk1-tian",
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "meaning": "ngày, trời",
+      "hanViet": "thiên",
+      "pos": ["noun", "measure"],
+      "example": {
+        "hanzi": "我在北京住了三天。",
+        "pinyin": "Wǒ zài Běijīng zhù le sān tiān.",
+        "vi": "Tôi đã ở Bắc Kinh ba ngày."
+      }
+    },
+    {
+      "id": "hsk1-shihou",
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "meaning": "lúc, khi",
+      "hanViet": "thời hậu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你什么时候来我家？",
+        "pinyin": "Nǐ shénme shíhou lái wǒ jiā?",
+        "vi": "Khi nào bạn đến nhà tôi?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-08-g1",
+      "title": "Trật tự ngày tháng",
+      "structure": "Năm + tháng + ngày + thứ",
+      "explanation": "Nói từ lớn đến nhỏ, ngược với tiếng Việt: năm, rồi tháng, rồi ngày.",
+      "pitfall": "“Ngày 1 tháng 9” là 九月一号, tháng đứng trước.",
+      "examples": [
+        {
+          "hanzi": "今天是九月一号，星期二。",
+          "pinyin": "Jīntiān shì jiǔ yuè yī hào, xīngqī'èr.",
+          "vi": "Hôm nay là thứ Ba, ngày 1 tháng 9."
+        },
+        {
+          "hanzi": "我三月八号去中国。",
+          "pinyin": "Wǒ sān yuè bā hào qù Zhōngguó.",
+          "vi": "Ngày 8 tháng 3 tôi đi Trung Quốc."
+        }
+      ]
+    },
+    {
+      "id": "hsk1-08-g2",
+      "title": "Thứ trong tuần",
+      "structure": "星期 + 一 … 六, 天 / 日",
+      "explanation": "Thứ Hai là 星期一, đếm lần lượt đến thứ Bảy là 星期六. Chủ nhật là 星期天 hoặc 星期日.",
+      "pitfall": "Số lệch một so với tiếng Việt: thứ Ba là 星期二, không phải 星期三.",
+      "examples": [
+        { "hanzi": "明天是星期三。", "pinyin": "Míngtiān shì xīngqīsān.", "vi": "Ngày mai là thứ Tư." },
+        { "hanzi": "星期六我去看电影。", "pinyin": "Xīngqīliù wǒ qù kàn diànyǐng.", "vi": "Thứ Bảy tôi đi xem phim." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-08-o1",
+      "tokens": ["今天", "是", "九", "月", "一", "号"],
+      "sentence": {
+        "hanzi": "今天是九月一号。",
+        "pinyin": "Jīntiān shì jiǔ yuè yī hào.",
+        "vi": "Hôm nay là ngày 1 tháng 9."
+      }
+    },
+    {
+      "id": "hsk1-08-o2",
+      "tokens": ["你", "什么", "时候", "来", "我家"],
+      "sentence": {
+        "hanzi": "你什么时候来我家？",
+        "pinyin": "Nǐ shénme shíhou lái wǒ jiā?",
+        "vi": "Khi nào bạn đến nhà tôi?"
+      }
+    },
+    {
+      "id": "hsk1-08-o3",
+      "tokens": ["星期天", "我", "不", "上班"],
+      "alternatives": [["我", "星期天", "不", "上班"]],
+      "sentence": {
+        "hanzi": "星期天我不上班。",
+        "pinyin": "Xīngqītiān wǒ bú shàngbān.",
+        "vi": "Chủ nhật tôi không đi làm."
+      }
+    }
+  ]
+}

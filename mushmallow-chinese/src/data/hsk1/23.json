@@ -1,0 +1,182 @@
+{
+  "id": "hsk1-23",
+  "level": 1,
+  "order": 23,
+  "title": "Xem, nghe và chơi",
+  "titleZh": "看电影",
+  "mark": "看",
+  "description": "Nói về phim, nhạc và giải trí.",
+  "words": [
+    {
+      "id": "hsk1-kan",
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "meaning": "xem, nhìn, đọc",
+      "hanViet": "khán",
+      "pos": ["verb"],
+      "example": { "hanzi": "我喜欢看书。", "pinyin": "Wǒ xǐhuan kàn shū.", "vi": "Tôi thích đọc sách." }
+    },
+    {
+      "id": "hsk1-kanjian",
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "meaning": "nhìn thấy",
+      "hanViet": "khán kiến",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "你看见我的手机了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+        "vi": "Bạn có thấy điện thoại của tôi không?"
+      }
+    },
+    {
+      "id": "hsk1-jian-2",
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaning": "gặp",
+      "hanViet": "kiến",
+      "pos": ["verb"],
+      "example": { "hanzi": "我想见你。", "pinyin": "Wǒ xiǎng jiàn nǐ.", "vi": "Tôi muốn gặp bạn." }
+    },
+    {
+      "id": "hsk1-ting",
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "meaning": "nghe",
+      "hanViet": "thính",
+      "pos": ["verb"],
+      "example": { "hanzi": "她在听歌。", "pinyin": "Tā zài tīng gē.", "vi": "Cô ấy đang nghe nhạc." }
+    },
+    {
+      "id": "hsk1-tingjian",
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "meaning": "nghe thấy",
+      "hanViet": "thính kiến",
+      "pos": ["verb"],
+      "example": { "hanzi": "我没听见。", "pinyin": "Wǒ méi tīngjiàn.", "vi": "Tôi không nghe thấy." }
+    },
+    {
+      "id": "hsk1-ge-2",
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "meaning": "bài hát",
+      "hanViet": "ca",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我会唱中文歌。",
+        "pinyin": "Wǒ huì chàng Zhōngwén gē.",
+        "vi": "Tôi biết hát bài hát tiếng Trung."
+      }
+    },
+    {
+      "id": "hsk1-chang",
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "meaning": "hát",
+      "hanViet": "xướng",
+      "pos": ["verb"],
+      "example": { "hanzi": "她喜欢唱歌。", "pinyin": "Tā xǐhuan chàng gē.", "vi": "Cô ấy thích hát." }
+    },
+    {
+      "id": "hsk1-dianshi",
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "meaning": "tivi",
+      "hanViet": "điện thị",
+      "pos": ["noun"],
+      "example": { "hanzi": "爸爸在看电视。", "pinyin": "Bàba zài kàn diànshì.", "vi": "Bố đang xem tivi." }
+    },
+    {
+      "id": "hsk1-dianying",
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "meaning": "phim",
+      "hanViet": "điện ảnh",
+      "pos": ["noun"],
+      "example": { "hanzi": "这个电影怎么样？", "pinyin": "Zhège diànyǐng zěnmeyàng?", "vi": "Bộ phim này thế nào?" }
+    },
+    {
+      "id": "hsk1-dianyingyuan",
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "meaning": "rạp chiếu phim",
+      "hanViet": "điện ảnh viện",
+      "pos": ["noun"],
+      "example": { "hanzi": "电影院在哪儿？", "pinyin": "Diànyǐngyuàn zài nǎr?", "vi": "Rạp chiếu phim ở đâu?" }
+    },
+    {
+      "id": "hsk1-wan-2",
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "meaning": "chơi",
+      "hanViet": "ngoạn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "孩子们在外边玩。",
+        "pinyin": "Háizimen zài wàibian wán.",
+        "vi": "Bọn trẻ đang chơi ở ngoài."
+      }
+    },
+    {
+      "id": "hsk1-haowanr",
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "meaning": "vui, thú vị",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这里真好玩儿。", "pinyin": "Zhèlǐ zhēn hǎowánr.", "vi": "Chỗ này vui thật." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-23-g1",
+      "title": "Kết quả của việc nhìn, nghe",
+      "structure": "看见 / 听见",
+      "explanation": "看 là nhìn, 看见 là đã thấy. 听 là nghe, 听见 là đã nghe thấy.",
+      "pitfall": "Phủ định dùng 没: 没看见, không nói 不看见.",
+      "examples": [
+        { "hanzi": "我看了，没看见。", "pinyin": "Wǒ kàn le, méi kànjiàn.", "vi": "Tôi nhìn rồi mà không thấy." },
+        { "hanzi": "你听见了吗？", "pinyin": "Nǐ tīngjiàn le ma?", "vi": "Bạn nghe thấy chưa?" }
+      ]
+    },
+    {
+      "id": "hsk1-23-g2",
+      "title": "Thích làm gì",
+      "structure": "喜欢 + động từ + danh từ",
+      "explanation": "Sau 喜欢 có thể là danh từ hoặc cả một việc.",
+      "examples": [
+        { "hanzi": "我喜欢听歌。", "pinyin": "Wǒ xǐhuan tīng gē.", "vi": "Tôi thích nghe nhạc." },
+        { "hanzi": "你喜欢看什么电影？", "pinyin": "Nǐ xǐhuan kàn shénme diànyǐng?", "vi": "Bạn thích xem phim gì?" }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-23-o1",
+      "tokens": ["你", "喜欢", "看", "什么", "电影"],
+      "sentence": {
+        "hanzi": "你喜欢看什么电影？",
+        "pinyin": "Nǐ xǐhuan kàn shénme diànyǐng?",
+        "vi": "Bạn thích xem phim gì?"
+      }
+    },
+    {
+      "id": "hsk1-23-o2",
+      "tokens": ["你", "看见", "我", "的", "手机", "了", "吗"],
+      "sentence": {
+        "hanzi": "你看见我的手机了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+        "vi": "Bạn có thấy điện thoại của tôi không?"
+      }
+    },
+    {
+      "id": "hsk1-23-o3",
+      "tokens": ["我", "会", "唱", "中文", "歌"],
+      "sentence": {
+        "hanzi": "我会唱中文歌。",
+        "pinyin": "Wǒ huì chàng Zhōngwén gē.",
+        "vi": "Tôi biết hát bài hát tiếng Trung."
+      }
+    }
+  ]
+}

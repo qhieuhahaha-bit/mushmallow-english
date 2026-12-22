@@ -1,0 +1,205 @@
+{
+  "id": "hsk2-09",
+  "level": 2,
+  "order": 9,
+  "title": "Trên đường",
+  "titleZh": "路上",
+  "mark": "站",
+  "description": "Đi xe buýt, ra sân bay và hỏi mất bao lâu.",
+  "words": [
+    {
+      "id": "hsk2-gongjiaoche",
+      "hanzi": "公交车",
+      "pinyin": "gōngjiāochē",
+      "meaning": "xe buýt",
+      "hanViet": "công giao xa",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我坐公交车上班。",
+        "pinyin": "Wǒ zuò gōngjiāochē shàngbān.",
+        "vi": "Tôi đi làm bằng xe buýt."
+      }
+    },
+    {
+      "id": "hsk2-dache",
+      "hanzi": "打车",
+      "pinyin": "dǎchē",
+      "meaning": "bắt taxi",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "下雨了，我们打车吧。",
+        "pinyin": "Xià yǔ le, wǒmen dǎchē ba.",
+        "vi": "Mưa rồi, chúng ta bắt taxi đi."
+      }
+    },
+    {
+      "id": "hsk2-zoulu",
+      "hanzi": "走路",
+      "pinyin": "zǒulù",
+      "meaning": "đi bộ",
+      "hanViet": "tẩu lộ",
+      "pos": ["verb"],
+      "example": { "hanzi": "我走路去学校。", "pinyin": "Wǒ zǒulù qù xuéxiào.", "vi": "Tôi đi bộ đến trường." }
+    },
+    {
+      "id": "hsk2-jichang",
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "meaning": "sân bay",
+      "hanViet": "cơ trường",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "机场离这儿很远。",
+        "pinyin": "Jīchǎng lí zhèr hěn yuǎn.",
+        "vi": "Sân bay cách đây rất xa."
+      }
+    },
+    {
+      "id": "hsk2-jipiao",
+      "hanzi": "机票",
+      "pinyin": "jīpiào",
+      "meaning": "vé máy bay",
+      "hanViet": "cơ phiếu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我在网上买了机票。",
+        "pinyin": "Wǒ zài wǎngshang mǎi le jīpiào.",
+        "vi": "Tôi đã mua vé máy bay trên mạng."
+      }
+    },
+    {
+      "id": "hsk2-zhan",
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "meaning": "bến, trạm",
+      "hanViet": "trạm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "下一站就是我们学校。",
+        "pinyin": "Xià yí zhàn jiù shì wǒmen xuéxiào.",
+        "vi": "Trạm sau là trường chúng tôi."
+      }
+    },
+    {
+      "id": "hsk2-lushang",
+      "hanzi": "路上",
+      "pinyin": "lùshang",
+      "meaning": "trên đường",
+      "hanViet": "lộ thượng",
+      "pos": ["noun"],
+      "example": { "hanzi": "路上车很多。", "pinyin": "Lùshang chē hěn duō.", "vi": "Trên đường rất nhiều xe." }
+    },
+    {
+      "id": "hsk2-wang",
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "meaning": "về phía",
+      "hanViet": "vãng",
+      "pos": ["verb", "preposition"],
+      "example": {
+        "hanzi": "往前走五分钟就到了。",
+        "pinyin": "Wǎng qián zǒu wǔ fēnzhōng jiù dào le.",
+        "vi": "Đi thẳng năm phút là đến."
+      }
+    },
+    {
+      "id": "hsk2-cong",
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "meaning": "từ",
+      "hanViet": "tòng",
+      "pos": ["preposition"],
+      "example": {
+        "hanzi": "我从家走到学校。",
+        "pinyin": "Wǒ cóng jiā zǒu dào xuéxiào.",
+        "vi": "Tôi đi bộ từ nhà đến trường."
+      }
+    },
+    {
+      "id": "hsk2-deng",
+      "hanzi": "等",
+      "pinyin": "děng",
+      "meaning": "đợi",
+      "hanViet": "đẳng",
+      "pos": ["verb"],
+      "example": { "hanzi": "请等我一下。", "pinyin": "Qǐng děng wǒ yíxià.", "vi": "Đợi tôi một chút." }
+    },
+    {
+      "id": "hsk2-kuai",
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "meaning": "nhanh",
+      "hanViet": "khoái",
+      "pos": ["adjective", "adverb"],
+      "example": {
+        "hanzi": "坐地铁比坐车快。",
+        "pinyin": "Zuò dìtiě bǐ zuò chē kuài.",
+        "vi": "Đi tàu điện ngầm nhanh hơn đi xe."
+      }
+    },
+    {
+      "id": "hsk2-man",
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "meaning": "chậm",
+      "hanViet": "mạn",
+      "pos": ["adjective"],
+      "example": { "hanzi": "请说慢一点儿。", "pinyin": "Qǐng shuō màn yìdiǎnr.", "vi": "Xin nói chậm một chút." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-09-g1",
+      "title": "Từ đâu đến đâu",
+      "structure": "从 + A + 到 + B",
+      "explanation": "Dùng cho cả quãng đường và khoảng thời gian.",
+      "examples": [
+        {
+          "hanzi": "从我家到公司要半个小时。",
+          "pinyin": "Cóng wǒ jiā dào gōngsī yào bàn gè xiǎoshí.",
+          "vi": "Từ nhà tôi đến công ty mất nửa tiếng."
+        },
+        {
+          "hanzi": "我从八点到十二点上课。",
+          "pinyin": "Wǒ cóng bā diǎn dào shí'èr diǎn shàngkè.",
+          "vi": "Tôi học từ tám giờ đến mười hai giờ."
+        }
+      ]
+    },
+    {
+      "id": "hsk2-09-g2",
+      "title": "Là đã: 就",
+      "structure": "Mốc nhỏ + 就 + động từ",
+      "explanation": "就 cho thấy việc xảy ra sớm, nhanh hoặc dễ.",
+      "examples": [
+        { "hanzi": "走路五分钟就到了。", "pinyin": "Zǒulù wǔ fēnzhōng jiù dào le.", "vi": "Đi bộ năm phút là đến." },
+        { "hanzi": "他六点就起床了。", "pinyin": "Tā liù diǎn jiù qǐchuáng le.", "vi": "Sáu giờ anh ấy đã dậy rồi." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-09-o1",
+      "tokens": ["从", "我家", "到", "公司", "要", "半", "个", "小时"],
+      "sentence": {
+        "hanzi": "从我家到公司要半个小时。",
+        "pinyin": "Cóng wǒ jiā dào gōngsī yào bàn gè xiǎoshí.",
+        "vi": "Từ nhà tôi đến công ty mất nửa tiếng."
+      }
+    },
+    {
+      "id": "hsk2-09-o2",
+      "tokens": ["我", "走路", "去", "学校"],
+      "sentence": { "hanzi": "我走路去学校。", "pinyin": "Wǒ zǒulù qù xuéxiào.", "vi": "Tôi đi bộ đến trường." }
+    },
+    {
+      "id": "hsk2-09-o3",
+      "tokens": ["坐", "地铁", "比", "坐", "车", "快"],
+      "sentence": {
+        "hanzi": "坐地铁比坐车快。",
+        "pinyin": "Zuò dìtiě bǐ zuò chē kuài.",
+        "vi": "Đi tàu điện ngầm nhanh hơn đi xe."
+      }
+    }
+  ]
+}

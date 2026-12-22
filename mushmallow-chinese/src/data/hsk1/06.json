@@ -1,0 +1,160 @@
+{
+  "id": "hsk1-06",
+  "level": 1,
+  "order": 6,
+  "title": "Số từ 0 đến 10",
+  "titleZh": "一二三",
+  "mark": "三",
+  "description": "Đếm số và nói số lượng đồ vật.",
+  "words": [
+    {
+      "id": "hsk1-ling",
+      "hanzi": "零",
+      "pinyin": "líng",
+      "meaning": "số không",
+      "hanViet": "linh",
+      "pos": ["numeral"],
+      "example": { "hanzi": "现在零点。", "pinyin": "Xiànzài líng diǎn.", "vi": "Bây giờ là 0 giờ." }
+    },
+    {
+      "id": "hsk1-yi",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaning": "một",
+      "hanViet": "nhất",
+      "pos": ["numeral"],
+      "example": { "hanzi": "我有一个哥哥。", "pinyin": "Wǒ yǒu yí gè gēge.", "vi": "Tôi có một anh trai." }
+    },
+    {
+      "id": "hsk1-er",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "meaning": "hai (khi đếm số)",
+      "hanViet": "nhị",
+      "pos": ["numeral"],
+      "example": { "hanzi": "今天二号。", "pinyin": "Jīntiān èr hào.", "vi": "Hôm nay là mùng hai." }
+    },
+    {
+      "id": "hsk1-san",
+      "hanzi": "三",
+      "pinyin": "sān",
+      "meaning": "ba",
+      "hanViet": "tam",
+      "pos": ["numeral"],
+      "example": { "hanzi": "我家有三个人。", "pinyin": "Wǒ jiā yǒu sān gè rén.", "vi": "Nhà tôi có ba người." }
+    },
+    {
+      "id": "hsk1-si",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "meaning": "bốn",
+      "hanViet": "tứ",
+      "pos": ["numeral"],
+      "example": { "hanzi": "他有四本书。", "pinyin": "Tā yǒu sì běn shū.", "vi": "Anh ấy có bốn quyển sách." }
+    },
+    {
+      "id": "hsk1-wu",
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "meaning": "năm (số 5)",
+      "hanViet": "ngũ",
+      "pos": ["numeral"],
+      "example": { "hanzi": "我买五个苹果。", "pinyin": "Wǒ mǎi wǔ gè píngguǒ.", "vi": "Tôi mua năm quả táo." }
+    },
+    {
+      "id": "hsk1-liu",
+      "hanzi": "六",
+      "pinyin": "liù",
+      "meaning": "sáu",
+      "hanViet": "lục",
+      "pos": ["numeral"],
+      "example": { "hanzi": "今天星期六。", "pinyin": "Jīntiān xīngqīliù.", "vi": "Hôm nay là thứ Bảy." }
+    },
+    {
+      "id": "hsk1-qi",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "meaning": "bảy",
+      "hanViet": "thất",
+      "pos": ["numeral"],
+      "example": { "hanzi": "我七点起床。", "pinyin": "Wǒ qī diǎn qǐchuáng.", "vi": "Tôi dậy lúc bảy giờ." }
+    },
+    {
+      "id": "hsk1-ba",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "meaning": "tám",
+      "hanViet": "bát",
+      "pos": ["numeral"],
+      "example": { "hanzi": "八个人在吃饭。", "pinyin": "Bā gè rén zài chī fàn.", "vi": "Tám người đang ăn cơm." }
+    },
+    {
+      "id": "hsk1-jiu",
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "meaning": "chín",
+      "hanViet": "cửu",
+      "pos": ["numeral"],
+      "example": { "hanzi": "他儿子九岁。", "pinyin": "Tā érzi jiǔ suì.", "vi": "Con trai anh ấy chín tuổi." }
+    },
+    {
+      "id": "hsk1-shi-2",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "meaning": "mười",
+      "hanViet": "thập",
+      "pos": ["numeral"],
+      "example": { "hanzi": "我有十块钱。", "pinyin": "Wǒ yǒu shí kuài qián.", "vi": "Tôi có mười đồng." }
+    },
+    {
+      "id": "hsk1-liang",
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "meaning": "hai (trước lượng từ)",
+      "hanViet": "lưỡng",
+      "pos": ["numeral"],
+      "example": { "hanzi": "我有两个妹妹。", "pinyin": "Wǒ yǒu liǎng gè mèimei.", "vi": "Tôi có hai em gái." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-06-g1",
+      "title": "Hai: 二 hay 两",
+      "structure": "两 + lượng từ",
+      "explanation": "Đếm số thì dùng 二. Nói về số lượng “hai cái, hai người” thì dùng 两.",
+      "pitfall": "Hai người là 两个人, không nói 二个人. Nhưng số 12, 20 vẫn dùng 二: 十二, 二十.",
+      "examples": [
+        { "hanzi": "我有两个哥哥。", "pinyin": "Wǒ yǒu liǎng gè gēge.", "vi": "Tôi có hai anh trai." },
+        { "hanzi": "今天十二号。", "pinyin": "Jīntiān shí'èr hào.", "vi": "Hôm nay là ngày 12." },
+        { "hanzi": "现在两点。", "pinyin": "Xiànzài liǎng diǎn.", "vi": "Bây giờ là hai giờ." }
+      ]
+    },
+    {
+      "id": "hsk1-06-g2",
+      "title": "Ghép số đến 99",
+      "structure": "Số chục + 十 + số đơn vị",
+      "explanation": "Ghép số giống tiếng Việt: 二十三 là hai mươi ba, 十五 là mười lăm.",
+      "examples": [
+        { "hanzi": "我二十五岁。", "pinyin": "Wǒ èrshíwǔ suì.", "vi": "Tôi hai mươi lăm tuổi." },
+        { "hanzi": "他有三十本书。", "pinyin": "Tā yǒu sānshí běn shū.", "vi": "Anh ấy có ba mươi quyển sách." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-06-o1",
+      "tokens": ["我", "有", "两", "个", "妹妹"],
+      "sentence": { "hanzi": "我有两个妹妹。", "pinyin": "Wǒ yǒu liǎng gè mèimei.", "vi": "Tôi có hai em gái." }
+    },
+    {
+      "id": "hsk1-06-o2",
+      "tokens": ["他", "有", "四", "本", "书"],
+      "sentence": { "hanzi": "他有四本书。", "pinyin": "Tā yǒu sì běn shū.", "vi": "Anh ấy có bốn quyển sách." }
+    },
+    {
+      "id": "hsk1-06-o3",
+      "tokens": ["我家", "有", "三", "个", "人"],
+      "sentence": { "hanzi": "我家有三个人。", "pinyin": "Wǒ jiā yǒu sān gè rén.", "vi": "Nhà tôi có ba người." }
+    }
+  ]
+}

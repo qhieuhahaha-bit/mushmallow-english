@@ -1,0 +1,205 @@
+{
+  "id": "hsk1-21",
+  "level": 1,
+  "order": 21,
+  "title": "Một ngày của tôi",
+  "titleZh": "我的一天",
+  "mark": "做",
+  "description": "Kể sinh hoạt và công việc hằng ngày.",
+  "words": [
+    {
+      "id": "hsk1-qichuang",
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "meaning": "thức dậy",
+      "hanViet": "khởi sàng",
+      "pos": ["verb"],
+      "example": { "hanzi": "你几点起床？", "pinyin": "Nǐ jǐ diǎn qǐchuáng?", "vi": "Mấy giờ bạn dậy?" }
+    },
+    {
+      "id": "hsk1-shui-2",
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "meaning": "ngủ, đi ngủ",
+      "hanViet": "thụy",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他睡了八个小时。",
+        "pinyin": "Tā shuì le bā gè xiǎoshí.",
+        "vi": "Anh ấy đã ngủ tám tiếng."
+      }
+    },
+    {
+      "id": "hsk1-shuijiao",
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "meaning": "ngủ, đi ngủ",
+      "hanViet": "thụy giác",
+      "pos": ["verb"],
+      "example": { "hanzi": "弟弟在睡觉。", "pinyin": "Dìdi zài shuìjiào.", "vi": "Em trai đang ngủ." }
+    },
+    {
+      "id": "hsk1-shangban",
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "meaning": "đi làm",
+      "hanViet": "thượng ban",
+      "pos": ["verb"],
+      "example": { "hanzi": "我八点上班。", "pinyin": "Wǒ bā diǎn shàngbān.", "vi": "Tôi đi làm lúc tám giờ." }
+    },
+    {
+      "id": "hsk1-xiaban",
+      "hanzi": "下班",
+      "pinyin": "xiàbān",
+      "meaning": "tan làm",
+      "hanViet": "hạ ban",
+      "pos": ["verb"],
+      "example": { "hanzi": "你什么时候下班？", "pinyin": "Nǐ shénme shíhou xiàbān?", "vi": "Khi nào bạn tan làm?" }
+    },
+    {
+      "id": "hsk1-shangxue",
+      "hanzi": "上学",
+      "pinyin": "shàngxué",
+      "meaning": "đi học",
+      "hanViet": "thượng học",
+      "pos": ["verb"],
+      "example": { "hanzi": "孩子们都上学了。", "pinyin": "Háizimen dōu shàngxué le.", "vi": "Bọn trẻ đều đi học rồi." }
+    },
+    {
+      "id": "hsk1-gongzuo",
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "meaning": "làm việc, công việc",
+      "hanViet": "công tác",
+      "pos": ["verb", "noun"],
+      "example": {
+        "hanzi": "他的工作很忙。",
+        "pinyin": "Tā de gōngzuò hěn máng.",
+        "vi": "Công việc của anh ấy rất bận."
+      }
+    },
+    {
+      "id": "hsk1-gongsi",
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "meaning": "công ty",
+      "hanViet": "công ty",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们公司有五十人。",
+        "pinyin": "Wǒmen gōngsī yǒu wǔshí rén.",
+        "vi": "Công ty chúng tôi có năm mươi người."
+      }
+    },
+    {
+      "id": "hsk1-mang",
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "meaning": "bận",
+      "hanViet": "mang",
+      "pos": ["adjective", "verb"],
+      "example": { "hanzi": "你今天忙吗？", "pinyin": "Nǐ jīntiān máng ma?", "vi": "Hôm nay bạn bận không?" }
+    },
+    {
+      "id": "hsk1-xiuxi",
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "meaning": "nghỉ ngơi",
+      "hanViet": "hưu tức",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "星期天我在家休息。",
+        "pinyin": "Xīngqītiān wǒ zài jiā xiūxi.",
+        "vi": "Chủ nhật tôi nghỉ ở nhà."
+      }
+    },
+    {
+      "id": "hsk1-zao",
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "meaning": "sớm",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "今天我起床很早。",
+        "pinyin": "Jīntiān wǒ qǐchuáng hěn zǎo.",
+        "vi": "Hôm nay tôi dậy rất sớm."
+      }
+    },
+    {
+      "id": "hsk1-wan",
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "meaning": "muộn",
+      "hanViet": "vãn",
+      "pos": ["adjective"],
+      "example": { "hanzi": "太晚了，睡觉吧。", "pinyin": "Tài wǎn le, shuìjiào ba.", "vi": "Muộn quá rồi, đi ngủ đi." }
+    },
+    {
+      "id": "hsk1-zuo",
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "meaning": "làm",
+      "hanViet": "tố",
+      "pos": ["verb"],
+      "example": { "hanzi": "你在做什么？", "pinyin": "Nǐ zài zuò shénme?", "vi": "Bạn đang làm gì?" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-21-g1",
+      "title": "Động từ tách rời",
+      "structure": "睡 + thời lượng + 觉",
+      "explanation": "睡觉, 上班, 上课, 下雨 gồm động từ và tân ngữ. Số lượng, thời lượng chen vào giữa.",
+      "pitfall": "Không nói 睡觉八个小时 mà nói 睡八个小时 hoặc 睡八个小时的觉.",
+      "examples": [
+        { "hanzi": "我睡了八个小时。", "pinyin": "Wǒ shuì le bā gè xiǎoshí.", "vi": "Tôi đã ngủ tám tiếng." },
+        { "hanzi": "昨天下了一天雨。", "pinyin": "Zuótiān xià le yì tiān yǔ.", "vi": "Hôm qua mưa cả ngày." }
+      ]
+    },
+    {
+      "id": "hsk1-21-g2",
+      "title": "Kể việc theo thứ tự thời gian",
+      "structure": "Giờ + việc, giờ + việc",
+      "explanation": "Kể lần lượt từ sáng đến tối, giờ đứng trước việc.",
+      "examples": [
+        {
+          "hanzi": "我七点起床，八点上班。",
+          "pinyin": "Wǒ qī diǎn qǐchuáng, bā diǎn shàngbān.",
+          "vi": "Tôi bảy giờ dậy, tám giờ đi làm."
+        },
+        {
+          "hanzi": "他六点下班，七点吃晚饭。",
+          "pinyin": "Tā liù diǎn xiàbān, qī diǎn chī wǎnfàn.",
+          "vi": "Anh ấy sáu giờ tan làm, bảy giờ ăn tối."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-21-o1",
+      "tokens": ["你", "什么", "时候", "下班"],
+      "alternatives": [["什么", "时候", "你", "下班"]],
+      "sentence": { "hanzi": "你什么时候下班？", "pinyin": "Nǐ shénme shíhou xiàbān?", "vi": "Khi nào bạn tan làm?" }
+    },
+    {
+      "id": "hsk1-21-o2",
+      "tokens": ["他", "睡", "了", "八", "个", "小时"],
+      "sentence": {
+        "hanzi": "他睡了八个小时。",
+        "pinyin": "Tā shuì le bā gè xiǎoshí.",
+        "vi": "Anh ấy đã ngủ tám tiếng."
+      }
+    },
+    {
+      "id": "hsk1-21-o3",
+      "tokens": ["星期天", "我", "在", "家", "休息"],
+      "alternatives": [["我", "星期天", "在", "家", "休息"]],
+      "sentence": {
+        "hanzi": "星期天我在家休息。",
+        "pinyin": "Xīngqītiān wǒ zài jiā xiūxi.",
+        "vi": "Chủ nhật tôi nghỉ ở nhà."
+      }
+    }
+  ]
+}

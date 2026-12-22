@@ -1,0 +1,172 @@
+{
+  "id": "hsk1-22",
+  "level": 1,
+  "order": 22,
+  "title": "Đi đến và trở về",
+  "titleZh": "怎么去",
+  "mark": "去",
+  "description": "Nói đi đâu và đi bằng gì.",
+  "words": [
+    {
+      "id": "hsk1-qu",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "meaning": "đi (đến nơi khác)",
+      "hanViet": "khứ",
+      "pos": ["verb"],
+      "example": { "hanzi": "我去学校。", "pinyin": "Wǒ qù xuéxiào.", "vi": "Tôi đi đến trường." }
+    },
+    {
+      "id": "hsk1-lai",
+      "hanzi": "来",
+      "pinyin": "lái",
+      "meaning": "đến (chỗ người nói)",
+      "hanViet": "lai",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他明天来我家。",
+        "pinyin": "Tā míngtiān lái wǒ jiā.",
+        "vi": "Ngày mai anh ấy đến nhà tôi."
+      }
+    },
+    {
+      "id": "hsk1-hui",
+      "hanzi": "回",
+      "pinyin": "huí",
+      "meaning": "về, trở về",
+      "hanViet": "hồi",
+      "pos": ["verb"],
+      "example": { "hanzi": "我六点回家。", "pinyin": "Wǒ liù diǎn huí jiā.", "vi": "Tôi về nhà lúc sáu giờ." }
+    },
+    {
+      "id": "hsk1-dao",
+      "hanzi": "到",
+      "pinyin": "dào",
+      "meaning": "đến, tới nơi",
+      "hanViet": "đáo",
+      "pos": ["verb"],
+      "example": { "hanzi": "我到公司了。", "pinyin": "Wǒ dào gōngsī le.", "vi": "Tôi đến công ty rồi." }
+    },
+    {
+      "id": "hsk1-zuo-2",
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "meaning": "ngồi, đi bằng (xe)",
+      "hanViet": "tọa",
+      "pos": ["verb"],
+      "example": { "hanzi": "我坐车去上班。", "pinyin": "Wǒ zuò chē qù shàngbān.", "vi": "Tôi đi làm bằng xe." }
+    },
+    {
+      "id": "hsk1-che",
+      "hanzi": "车",
+      "pinyin": "chē",
+      "meaning": "xe",
+      "hanViet": "xa",
+      "pos": ["noun"],
+      "example": { "hanzi": "我没有车。", "pinyin": "Wǒ méiyǒu chē.", "vi": "Tôi không có xe." }
+    },
+    {
+      "id": "hsk1-kai",
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "mở, lái",
+      "hanViet": "khai",
+      "pos": ["verb"],
+      "example": { "hanzi": "你会开飞机吗？", "pinyin": "Nǐ huì kāi fēijī ma?", "vi": "Bạn biết lái máy bay không?" }
+    },
+    {
+      "id": "hsk1-kaiche",
+      "hanzi": "开车",
+      "pinyin": "kāichē",
+      "meaning": "lái xe",
+      "pos": ["verb"],
+      "example": { "hanzi": "爸爸会开车。", "pinyin": "Bàba huì kāichē.", "vi": "Bố biết lái xe." }
+    },
+    {
+      "id": "hsk1-chuzuche",
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "meaning": "xe taxi",
+      "pos": ["noun"],
+      "example": { "hanzi": "我们坐出租车吧。", "pinyin": "Wǒmen zuò chūzūchē ba.", "vi": "Chúng ta đi taxi đi." }
+    },
+    {
+      "id": "hsk1-huoche",
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "meaning": "tàu hỏa",
+      "hanViet": "hỏa xa",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "坐火车要三个小时。",
+        "pinyin": "Zuò huǒchē yào sān gè xiǎoshí.",
+        "vi": "Đi tàu hỏa mất ba tiếng."
+      }
+    },
+    {
+      "id": "hsk1-feiji",
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "meaning": "máy bay",
+      "hanViet": "phi cơ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他坐飞机去北京。",
+        "pinyin": "Tā zuò fēijī qù Běijīng.",
+        "vi": "Anh ấy đi Bắc Kinh bằng máy bay."
+      }
+    },
+    {
+      "id": "hsk1-zenme",
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "meaning": "thế nào, bằng cách nào",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你怎么来学校？", "pinyin": "Nǐ zěnme lái xuéxiào?", "vi": "Bạn đến trường bằng gì?" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-22-g1",
+      "title": "Đi bằng gì",
+      "structure": "A + 坐 + phương tiện + 去 + nơi",
+      "explanation": "Phương tiện đứng trước, nơi đến đứng sau.",
+      "pitfall": "Ngược tiếng Việt: “đi Bắc Kinh bằng máy bay” là 坐飞机去北京.",
+      "examples": [
+        { "hanzi": "我坐火车去北京。", "pinyin": "Wǒ zuò huǒchē qù Běijīng.", "vi": "Tôi đi Bắc Kinh bằng tàu hỏa." },
+        { "hanzi": "你怎么去？", "pinyin": "Nǐ zěnme qù?", "vi": "Bạn đi bằng gì?" }
+      ]
+    },
+    {
+      "id": "hsk1-22-g2",
+      "title": "Đi để làm gì",
+      "structure": "去 / 来 + nơi + động từ",
+      "explanation": "Mục đích đứng ngay sau nơi đến, không cần từ “để”.",
+      "examples": [
+        { "hanzi": "我去商店买东西。", "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi.", "vi": "Tôi đi cửa hàng mua đồ." },
+        { "hanzi": "他来我家吃饭。", "pinyin": "Tā lái wǒ jiā chī fàn.", "vi": "Anh ấy đến nhà tôi ăn cơm." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-22-o1",
+      "tokens": ["我", "坐", "飞机", "去", "北京"],
+      "sentence": {
+        "hanzi": "我坐飞机去北京。",
+        "pinyin": "Wǒ zuò fēijī qù Běijīng.",
+        "vi": "Tôi đi Bắc Kinh bằng máy bay."
+      }
+    },
+    {
+      "id": "hsk1-22-o2",
+      "tokens": ["你", "怎么", "去", "学校"],
+      "sentence": { "hanzi": "你怎么去学校？", "pinyin": "Nǐ zěnme qù xuéxiào?", "vi": "Bạn đến trường bằng gì?" }
+    },
+    {
+      "id": "hsk1-22-o3",
+      "tokens": ["他", "来", "我家", "吃", "饭"],
+      "sentence": { "hanzi": "他来我家吃饭。", "pinyin": "Tā lái wǒ jiā chī fàn.", "vi": "Anh ấy đến nhà tôi ăn cơm." }
+    }
+  ]
+}
