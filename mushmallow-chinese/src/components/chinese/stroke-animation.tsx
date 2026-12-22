@@ -16,7 +16,7 @@ export function StrokeAnimation({ character, size = 128 }: { character: string; 
         <Button
           variant="outline"
           size="sm"
-          aria-label={`Xem cách viết chữ ${character}`}
+          aria-label={`Xem viết chữ ${character}`}
           onClick={() => void writer.current?.animateCharacter()}
         >
           <Play /> Xem viết

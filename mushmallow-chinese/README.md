@@ -18,6 +18,21 @@ npm run dev      # http://localhost:3000
 | `npm run build` | build bản production          |
 | `npm start`     | chạy bản đã build             |
 
+Cần chạy `npm run build` trước `npm start`. Cổng 3000 đang bận thì thêm `-- -p 3001`. Muốn thử trên điện thoại cùng Wi-Fi, mở địa chỉ "Network" mà lệnh in ra.
+
+### Khi có trục trặc
+
+| Hiện tượng              | Cách xử lý                                                                                                           |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Không nghe được tiếng   | Thêm giọng đọc tiếng Trung (Trung Quốc) trong cài đặt ngôn ngữ của máy rồi tải lại trang. Nên dùng Chrome hoặc Edge. |
+| Không hiện nét chữ      | Chạy `npm run strokes`.                                                                                              |
+| Muốn học lại từ đầu     | Xóa dữ liệu trang web trong trình duyệt. Đã đăng nhập thì tiến độ sẽ được tải về lại từ tài khoản.                   |
+| Đổi máy thì mất tiến độ | Tiến độ chỉ nằm trên từng máy cho tới khi bật đồng bộ và đăng nhập.                                                  |
+
+### Đưa lên mạng
+
+Tạo project trên Vercel từ repo này, đặt **Root Directory** là `mushmallow-chinese`. Không cần biến môi trường.
+
 ## Tiến độ
 
 - [x] Giai đoạn 1: khung dự án, layout, theme, kiểu dữ liệu
@@ -26,8 +41,8 @@ npm run dev      # http://localhost:3000
 - [x] Giai đoạn 4: Flashcard SRS và thi thử
 - [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
-- [ ] Giai đoạn 5: kiểm tra tổng thể
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
+- [x] Giai đoạn 5: kiểm tra tổng thể
 
 ## Thêm từ vựng
 

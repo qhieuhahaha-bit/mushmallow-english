@@ -133,14 +133,15 @@ export function Review() {
     const count = cards.filter((c) => c.due === next).length;
     return (
       <EmptyState title="Hôm nay không còn từ nào cần ôn">
-        Lần ôn tiếp theo là ngày {formatDay(next)}, với {count} từ. Bạn đang có {cards.length} từ trong danh sách.
+        Lần ôn tiếp theo là ngày {formatDay(next)}, với {count} từ. Bạn đang có {cards.length.toLocaleString("vi-VN")}{" "}
+        từ trong danh sách.
       </EmptyState>
     );
   }
 
   return (
     <section className="rounded-xl border bg-card p-6">
-      <p className="text-5xl font-bold text-primary tabular-nums">{due.length}</p>
+      <p className="text-5xl font-bold text-primary tabular-nums">{due.length.toLocaleString("vi-VN")}</p>
       <h2 className="mt-1 text-xl font-semibold">từ cần ôn hôm nay</h2>
       <p className="mt-2 max-w-prose text-muted-foreground">
         Nhìn chữ Hán, tự nhớ cách đọc và nghĩa rồi mới lật thẻ. Bạn càng nhớ rõ thì từ càng lâu quay lại.

@@ -17,7 +17,7 @@ Nếu repo đã có secret `SUPABASE_DB_URL` thì bỏ qua bước này: gộp c
 
 ## 2. Đưa ứng dụng lên Vercel
 
-Tạo một project mới từ repo này và đặt **Root Directory** là `mushmallow-chinese`. Không cần biến môi trường.
+Tạo một project mới từ repo này và đặt **Root Directory** là `mushmallow-chinese`. Không cần biến môi trường. Vercel lấy code ở nhánh `main`; nếu phần này chưa được gộp vào `main` thì hãy gộp trước.
 
 ## 3. Cho phép địa chỉ mới
 
