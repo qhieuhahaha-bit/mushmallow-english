@@ -1,6 +1,6 @@
 import { FOUNDATION_SECTIONS } from "@/data/foundation/sections";
 import { LESSON_TABS } from "@/lib/progress";
-import type { ProgressState, UnitProgress } from "@/types/progress";
+import type { DailyCounts, ProgressState, UnitProgress } from "@/types/progress";
 
 /** JSON with sorted keys: PostgreSQL does not keep the key order of what it stores. */
 export function canonical(value: unknown): string {
@@ -33,6 +33,13 @@ function mergeUnits(a: UnitProgress, b: UnitProgress): UnitProgress {
   };
 }
 
+/** The higher count, not the sum: both sides may already hold the same work from an earlier merge. */
+const mergeDays = (a: DailyCounts, b: DailyCounts): DailyCounts => ({
+  words: Math.max(a.words, b.words),
+  characters: Math.max(a.characters, b.characters),
+  games: Math.max(a.games, b.games),
+});
+
 /**
  * Combine what two devices know. Nothing learnt on either one is lost, the order of the arguments does
  * not matter, and merging twice changes nothing, so devices settle on the same state.
@@ -63,5 +70,7 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
     exams: Object.keys(exams)
       .sort()
       .flatMap((key) => exams[key] ?? []),
+    daily: mergeRecords(a.daily, b.daily, mergeDays),
+    bestGames: mergeRecords<number>(a.bestGames, b.bestGames, Math.max),
   };
 }

@@ -33,12 +33,12 @@ export function shuffle<T>(items: readonly T[], random: () => number): T[] {
 }
 
 /** Characters with several readings: a speech engine cannot know which one is meant when they stand alone. */
-const AMBIGUOUS_ALONE = new Set("得地还长只过着了教为干种分重空倒弹落数转背当量咳血待场降假片啊");
+export const AMBIGUOUS_ALONE = new Set("得地还长只过着了教为干种分重空倒弹落数转背当量咳血待场降假片啊");
 
 const sound = (word: Word) => word.pinyin.toLowerCase().replace(/[\s']/g, "");
 
 /** No two options share a meaning, a sound or a character, so only one is right and none looks like a repeat. */
-function pickOptions(word: Word, pool: readonly Word[], random: () => number): Word[] {
+export function pickOptions(word: Word, pool: readonly Word[], random: () => number): Word[] {
   const options = [word];
   for (const other of shuffle(pool, random)) {
     if (options.length === OPTION_COUNT) break;

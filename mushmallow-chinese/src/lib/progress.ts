@@ -5,7 +5,17 @@ import { unitHref } from "@/lib/routes";
 import { reviewCard } from "@/lib/srs";
 import { createPersistentStore, useStoredValue } from "@/lib/storage";
 import type { FoundationSectionId, HskLevel, Stage, UnitOutline } from "@/types/content";
-import type { DayKey, ExamAttempt, LessonTab, ProgressState, SrsCard, SrsRating, UnitProgress } from "@/types/progress";
+import type {
+  DailyCounts,
+  DayKey,
+  ExamAttempt,
+  GameId,
+  LessonTab,
+  ProgressState,
+  SrsCard,
+  SrsRating,
+  UnitProgress,
+} from "@/types/progress";
 
 /** A word counts as known once the learner still remembers it after three weeks. */
 export const KNOWN_INTERVAL_DAYS = 21;
@@ -24,6 +34,7 @@ export function parseProgress(saved: unknown): ProgressState {
     [card.intervalDays, card.ease, card.repetitions, card.lapses].every(Number.isFinite);
   const isExam = (exam: unknown) =>
     isRecord(exam) && typeof exam.examId === "string" && [exam.correct, exam.total].every(Number.isFinite);
+  const isDay = (day: unknown) => isRecord(day) && [day.words, day.characters, day.games].every(Number.isFinite);
   const isUnit = (unit: unknown) => isRecord(unit) && Array.isArray(unit.completedTabs);
   const entries = (record: unknown, valid: (v: unknown) => boolean) =>
     Object.fromEntries(Object.entries(isRecord(record) ? record : {}).filter(([, v]) => valid(v)));
@@ -38,6 +49,8 @@ export function parseProgress(saved: unknown): ProgressState {
     cards: entries(value.cards, isCard) as Record<string, SrsCard>,
     activeDays: list(value.activeDays).filter((d): d is DayKey => typeof d === "string"),
     exams: list(value.exams).filter(isExam) as ExamAttempt[],
+    daily: entries(value.daily, isDay) as Record<DayKey, DailyCounts>,
+    bestGames: entries(value.bestGames, Number.isFinite),
   };
 }
 
@@ -50,6 +63,14 @@ export function useProgress(): ProgressState | null {
 
 function withActivity(state: ProgressState, today: DayKey): ProgressState {
   return state.activeDays.includes(today) ? state : { ...state, activeDays: [...state.activeDays, today] };
+}
+
+export const NO_COUNTS: DailyCounts = { words: 0, characters: 0, games: 0 };
+
+function withCount(state: ProgressState, kind: keyof DailyCounts, amount: number, today: DayKey): ProgressState {
+  const day = state.daily[today] ?? NO_COUNTS;
+  const daily = amount > 0 ? { ...state.daily, [today]: { ...day, [kind]: day[kind] + amount } } : state.daily;
+  return withActivity({ ...state, daily }, today);
 }
 
 const now = () => new Date().toISOString();
@@ -110,15 +131,20 @@ export function addCards(state: ProgressState, wordIds: readonly string[], today
   return { ...state, cards };
 }
 
+function withNewWords(state: ProgressState, wordIds: readonly string[], today: DayKey): ProgressState {
+  const added = wordIds.filter((id) => !state.cards[id]).length;
+  return withCount(addCards(state, wordIds, today), "words", added, today);
+}
+
 export function finishWords(unitId: string, wordIds: readonly string[]) {
   const today = todayKey();
-  progressStore.set((s) => withActivity(addCards(withTabDone(s, unitId, "words"), wordIds, today), today));
+  progressStore.set((s) => withNewWords(withTabDone(s, unitId, "words"), wordIds, today));
 }
 
 /** Extra words only enter the review list when the learner asks for them. */
 export function addExtraWords(wordIds: readonly string[]) {
   const today = todayKey();
-  progressStore.set((s) => withActivity(addCards(s, wordIds, today), today));
+  progressStore.set((s) => withNewWords(s, wordIds, today));
 }
 
 export function finishTab(unitId: string, tab: LessonTab) {
@@ -138,7 +164,20 @@ export function recordReview(wordId: string, rating: SrsRating) {
     const card = s.cards[wordId];
     if (!card) return s;
     const reviewed = { ...reviewCard(card, rating, today), lastReviewed: now() };
-    return withActivity({ ...s, cards: { ...s.cards, [wordId]: reviewed } }, today);
+    const next = { ...s, cards: { ...s.cards, [wordId]: reviewed } };
+    return withCount(next, "words", rating === "again" ? 0 : 1, today);
+  });
+}
+
+/** A character written from memory. */
+export function recordWriting() {
+  progressStore.set((s) => withCount(s, "characters", 1, todayKey()));
+}
+
+export function recordGame(game: GameId, score: number) {
+  progressStore.set((s) => {
+    const bestGames = { ...s.bestGames, [game]: Math.max(score, s.bestGames[game] ?? 0) };
+    return withCount({ ...s, bestGames }, "games", 1, todayKey());
   });
 }
 

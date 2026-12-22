@@ -4,6 +4,8 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { GridMark } from "@/components/chinese/grid-mark";
+import { Badges } from "@/components/dashboard/badges";
+import { DailyGoals } from "@/components/dashboard/daily-goals";
 import { Button } from "@/components/ui/button";
 import { STAGES } from "@/data/levels";
 import { useToday } from "@/lib/day";
@@ -106,9 +108,11 @@ export function Dashboard({ units }: { units: UnitOutline[] }) {
   return (
     <div className="grid gap-6">
       <ContinueCard progress={progress} units={units} />
+      <DailyGoals progress={progress} />
       <Stats progress={progress} />
-      <div className="mt-4">
+      <div className="mt-4 grid gap-10">
         <Path progress={progress} />
+        <Badges progress={progress} />
       </div>
     </div>
   );

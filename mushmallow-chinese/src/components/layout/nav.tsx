@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, House, Layers, SpellCheck2, Timer, type LucideIcon } from "lucide-react";
+import { BookOpen, Gamepad2, House, Layers, SpellCheck2, Timer, type LucideIcon } from "lucide-react";
 
 import { HSK_LEVELS } from "@/data/hsk-levels";
 import { cn } from "@/lib/utils";
@@ -12,6 +12,7 @@ const NAV: { href: string; label: string; icon: LucideIcon }[] = [
   { href: "/nhap-mon", label: "Nhập môn", icon: SpellCheck2 },
   { href: "/hsk", label: "HSK 1–4", icon: BookOpen },
   { href: "/on-tap", label: "Ôn tập", icon: Layers },
+  { href: "/tro-choi", label: "Trò chơi", icon: Gamepad2 },
   { href: "/thi-thu", label: "Thi thử", icon: Timer },
 ];
 
@@ -67,7 +68,7 @@ export function BottomNav() {
   return (
     <nav
       aria-label="Điều hướng chính"
-      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t bg-card pb-[env(safe-area-inset-bottom)] lg:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 flex border-t bg-card pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
       {NAV.map(({ href, label, icon: Icon }) => {
         const active = isActive(pathname, href);
@@ -77,7 +78,7 @@ export function BottomNav() {
             href={href}
             aria-current={active ? "page" : undefined}
             className={cn(
-              "flex h-16 flex-col items-center justify-center gap-1 text-xs font-medium text-muted-foreground",
+              "flex h-16 flex-auto flex-col items-center justify-center gap-1 text-[0.6875rem] font-medium whitespace-nowrap text-muted-foreground sm:text-xs",
               active && "text-primary",
             )}
           >

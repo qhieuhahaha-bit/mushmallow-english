@@ -5,6 +5,7 @@ import { Check } from "lucide-react";
 
 import { SpeakButton } from "@/components/chinese/speak-button";
 import { WritingPad, type WritingPhase } from "@/components/lesson/writing-pad";
+import { recordWriting } from "@/lib/progress";
 import { useSettings } from "@/lib/settings";
 import { cn } from "@/lib/utils";
 import type { Word } from "@/types/content";
@@ -33,7 +34,10 @@ export function WritingTab({ words }: { words: Word[] }) {
         phase={phase}
         onPhase={(to) => {
           setPhase(to);
-          if (to === "done") setWritten((list) => (list.includes(selected) ? list : [...list, selected]));
+          if (to === "done" && !written.includes(selected)) {
+            setWritten([...written, selected]);
+            recordWriting();
+          }
         }}
         onNext={next === undefined ? undefined : () => select(next)}
       />

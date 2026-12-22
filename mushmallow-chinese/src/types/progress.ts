@@ -38,6 +38,18 @@ export interface SrsCard {
   lastReviewed: string | null;
 }
 
+export type GameId = "lat-the" | "nghe-nhanh" | "thanh-dieu" | "ghep-chu";
+
+/** What was done on one day. The daily goals, points and badges are all worked out from these numbers. */
+export interface DailyCounts {
+  /** Words added to the review list or remembered in a review. */
+  words: number;
+  /** Characters written from memory. */
+  characters: number;
+  /** Games played to the end. */
+  games: number;
+}
+
 export interface ProgressState {
   /** Raised when the stored shape changes, so old data can be migrated. */
   version: 1;
@@ -53,6 +65,8 @@ export interface ProgressState {
   /** Days with at least one learning action; the streak is derived from it. */
   activeDays: DayKey[];
   exams: ExamAttempt[];
+  daily: Record<DayKey, DailyCounts>;
+  bestGames: Partial<Record<GameId, number>>;
 }
 
 export interface ExamAttempt {

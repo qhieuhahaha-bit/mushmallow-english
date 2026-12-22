@@ -42,6 +42,7 @@ Tạo project trên Vercel từ repo này, đặt **Root Directory** là `mushma
 - [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
 - [x] 1.869 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
+- [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 - [x] Giai đoạn 5: kiểm tra tổng thể
 
@@ -56,6 +57,12 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 - Câu hỏi được soạn riêng cho ứng dụng, không phải đề HSK chính thức. Số lần phát phần nghe và mốc 60% là lựa chọn của ứng dụng, tài liệu trên không nêu.
 - `{}` là chỗ trống. Pinyin chỉ in ở HSK 1–2. Câu viết tự do (`answer: null`) do người học tự chấm theo bài mẫu.
 - Hình minh họa nằm trong `src/data/exams/icons.json`, lấy từ Fluent Emoji (giấy phép MIT, xem `public/fluent-emoji-license.txt`).
+
+## Trò chơi và nhiệm vụ
+
+- Danh sách trò chơi ở `src/data/games.ts`, luật và cách ra câu hỏi ở `src/lib/games.ts`. Chữ dùng cho trò Ghép chữ và mẹo nhớ ở `src/data/compounds.json`.
+- Nhiệm vụ, điểm và huy hiệu ở `src/lib/goals.ts`. Tất cả tính ra từ số đếm mỗi ngày (`daily`) trong tiến độ, không lưu riêng.
+- Khi đồng bộ, mỗi ngày lấy số lớn hơn giữa hai máy, không cộng dồn, để không bị tính hai lần.
 
 ## Quy ước
 
