@@ -1,0 +1,110 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 12,
+  "estMinutes": 20,
+  "tags": [
+    "modals",
+    "speculation",
+    "advanced"
+  ],
+  "slug": "ad-speculation-modal-perfects",
+  "titleEn": "Speculation with Modal Perfects",
+  "titleVi": "Suy đoán với modal hoàn thành: must have, can't have, might have",
+  "summary": "Dùng must/can't/may/might/could have + V3 để suy đoán về quá khứ với mức chắc chắn khác nhau; should have/needn't have để bình luận.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Mức độ chắc chắn"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cấu trúc",
+        "Mức độ",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "must have + V3",
+          "gần như chắc chắn",
+          "The lights were off; they must have left."
+        ],
+        [
+          "can't/couldn't have + V3",
+          "gần như chắc chắn không",
+          "She can't have seen the email; she was abroad."
+        ],
+        [
+          "may/might/could have + V3",
+          "có thể",
+          "He might have missed the train."
+        ],
+        [
+          "should have + V3",
+          "lẽ ra nên",
+          "You should have checked the sources."
+        ],
+        [
+          "needn't have + V3",
+          "không cần mà đã làm",
+          "We needn't have hurried."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The data must have been collected before the policy changed.",
+      "vi": "Dữ liệu hẳn đã được thu thập trước khi chính sách đổi.",
+      "highlight": [
+        "must have been collected"
+      ],
+      "analysis": [],
+      "comment": "Suy đoán chắc chắn về quá khứ, dạng bị động."
+    },
+    {
+      "type": "example",
+      "en": "The results can't have been accurate, given the small sample.",
+      "vi": "Kết quả không thể chính xác, xét mẫu nhỏ.",
+      "highlight": [
+        "can't have been accurate"
+      ],
+      "analysis": [],
+      "comment": "Loại trừ gần như chắc chắn."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "He must had left early.",
+      "right": "He must have left early.",
+      "explanation": "Sau modal dùng have, không dùng had."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She can't have not seen it.",
+      "right": "She must have seen it.",
+      "explanation": "Tránh phủ định kép."
+    }
+  ]
+}

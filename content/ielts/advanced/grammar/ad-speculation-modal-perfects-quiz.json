@@ -1,0 +1,156 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-speculation-modal-perfects-quiz",
+  "title": "Kiểm tra: Suy đoán với modal hoàn thành: must have, can't have, might have",
+  "focus": "grammar",
+  "lessonSlug": "ad-speculation-modal-perfects",
+  "position": 12,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-g12-01",
+      "type": "mcq",
+      "prompt": "The streets are wet. It ___ have rained.",
+      "answer": "must",
+      "explanationVi": "Suy đoán chắc chắn.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "options": [
+        "must",
+        "can't",
+        "needn't",
+        "shouldn't"
+      ]
+    },
+    {
+      "key": "ad-g12-02",
+      "type": "mcq",
+      "prompt": "He ___ have heard the alarm; he was asleep.",
+      "answer": "can't",
+      "explanationVi": "Loại trừ.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "options": [
+        "must",
+        "can't",
+        "should",
+        "may"
+      ]
+    },
+    {
+      "key": "ad-g12-03",
+      "type": "mcq",
+      "prompt": "She isn't here; she ___ have gone home. (possible)",
+      "answer": "might",
+      "explanationVi": "Có thể.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "options": [
+        "might",
+        "must",
+        "can't",
+        "needn't"
+      ]
+    },
+    {
+      "key": "ad-g12-04",
+      "type": "mcq",
+      "prompt": "You ___ have told me earlier! (criticism)",
+      "answer": "should",
+      "explanationVi": "Lẽ ra nên.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "options": [
+        "should",
+        "must",
+        "might",
+        "can't"
+      ]
+    },
+    {
+      "key": "ad-g12-05",
+      "type": "mcq",
+      "prompt": "We ___ have hurried; the train was late.",
+      "answer": "needn't",
+      "explanationVi": "Không cần mà đã.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "options": [
+        "needn't",
+        "mustn't",
+        "can't",
+        "shouldn't"
+      ]
+    },
+    {
+      "key": "ad-g12-06",
+      "type": "mcq",
+      "prompt": "Which is correct?",
+      "answer": "He must have gone.",
+      "explanationVi": "Modal + have + V3.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "options": [
+        "He must had gone.",
+        "He must have gone.",
+        "He must has gone.",
+        "He must gone."
+      ]
+    },
+    {
+      "key": "ad-g12-07",
+      "type": "gap_fill",
+      "prompt": "The report ___ have been written in a hurry. (almost certain) Write one word.",
+      "answer": [
+        "must"
+      ],
+      "explanationVi": "Must have.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ad-g12-08",
+      "type": "gap_fill",
+      "prompt": "They ___ have known the risks. (impossible) Write one word.",
+      "answer": [
+        "can't",
+        "couldn't"
+      ],
+      "explanationVi": "Can't have.",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}
