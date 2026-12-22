@@ -1,0 +1,236 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 3,
+  "titleEn": "Sentence Development",
+  "titleVi": "Phát triển câu",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 15,
+      "type": "learn",
+      "titleEn": "Gerunds, Infinitives and Verb Patterns",
+      "titleVi": "V-ing, to V và mẫu động từ",
+      "goalVi": "Biết động từ nào đi với V-ing, động từ nào đi với to V.",
+      "area": "grammar.gerund_infinitive",
+      "lesson": "ii-gerunds-infinitives",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-weather",
+        "words": [
+          "climate",
+          "forecast",
+          "flood",
+          "drought",
+          "earthquake"
+        ],
+        "collocations": [
+          "heavy rainfall",
+          "extreme weather",
+          "a severe storm"
+        ]
+      },
+      "quiz": "ii-gerunds-infinitives-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-weather"
+        ],
+        "tipVi": "Nói về sở thích theo mùa với enjoy, prefer, avoid."
+      }
+    },
+    {
+      "day": 16,
+      "type": "learn",
+      "titleEn": "Relative Clauses",
+      "titleVi": "Mệnh đề quan hệ",
+      "goalVi": "Bổ sung thông tin về người và vật trong cùng một câu.",
+      "area": "grammar.relative",
+      "lesson": "ii-relative-clauses",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-personality",
+        "words": [
+          "honest",
+          "ambitious",
+          "selfish",
+          "stubborn",
+          "outgoing"
+        ],
+        "collocations": [
+          "have a good sense of humour",
+          "a strong character",
+          "be good company"
+        ]
+      },
+      "quiz": "ii-relative-clauses-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-reading"
+        ],
+        "tipVi": "Tả một cuốn sách hoặc nhân vật bằng who, which, where."
+      }
+    },
+    {
+      "day": 17,
+      "type": "learn",
+      "titleEn": "Comparison Structures",
+      "titleVi": "Cấu trúc so sánh",
+      "goalVi": "So sánh hai lựa chọn rõ mức độ.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ii-comparative-structures",
+      "related": [
+        "ib-comparatives-superlatives"
+      ],
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-transport",
+        "words": [
+          "fare",
+          "delay",
+          "overtake",
+          "cycle",
+          "fuel"
+        ],
+        "collocations": [
+          "catch a flight",
+          "public transport",
+          "reach a destination"
+        ]
+      },
+      "quiz": "ii-comparative-structures-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-transport"
+        ],
+        "tipVi": "So sánh hai phương tiện bằng much + so sánh hơn và not as … as."
+      }
+    },
+    {
+      "day": 18,
+      "type": "learn",
+      "titleEn": "Adjectives and Adverbs",
+      "titleVi": "Tính từ và trạng từ",
+      "goalVi": "Tả cảm xúc và mức độ chính xác, bỏ thói quen dùng very.",
+      "area": "grammar.sentence_structure",
+      "lesson": "r90-adjectives-adverbs",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-emotions-i",
+        "words": [
+          "frustrated",
+          "anxious",
+          "thrilled",
+          "ashamed",
+          "reluctant"
+        ],
+        "collocations": [
+          "burst out laughing",
+          "have mixed feelings",
+          "feel under pressure"
+        ]
+      },
+      "quiz": "r90-adjectives-adverbs-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-feelings"
+        ],
+        "tipVi": "Không dùng very. Thay bằng really, quite hoặc tính từ mạnh."
+      }
+    },
+    {
+      "day": 19,
+      "type": "learn",
+      "titleEn": "Common Sentence Errors",
+      "titleVi": "Lỗi câu thường gặp",
+      "goalVi": "Tự nhận ra và sửa lỗi dịch từng chữ.",
+      "area": "grammar.sentence_structure",
+      "lesson": "r90-sentence-errors",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-shopping",
+        "words": [
+          "discount",
+          "receipt",
+          "refund",
+          "budget",
+          "afford"
+        ],
+        "collocations": [
+          "do the shopping",
+          "window shopping",
+          "online shopping"
+        ]
+      },
+      "quiz": "r90-sentence-errors-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-shopping"
+        ],
+        "tipVi": "Trả lời xong hãy nghe lại và sửa ít nhất hai lỗi."
+      }
+    },
+    {
+      "day": 20,
+      "type": "review",
+      "titleEn": "Weekly Revision 3",
+      "titleVi": "Ôn tập tuần 3",
+      "goalVi": "Ôn mẫu động từ, mệnh đề quan hệ và so sánh.",
+      "review": {
+        "weeks": [
+          3
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-school-things"
+        ],
+        "tipVi": "Mỗi câu trả lời có một mệnh đề quan hệ."
+      }
+    },
+    {
+      "day": 21,
+      "type": "assessment",
+      "titleEn": "Weekly Assessment 3",
+      "titleVi": "Kiểm tra tuần 3",
+      "goalVi": "Kiểm tra cách phát triển câu.",
+      "review": {
+        "weeks": [
+          3
+        ]
+      },
+      "quiz": "r90-w03-assessment",
+      "paraphrase": [
+        {
+          "en": "Cooking is something I really enjoy.",
+          "sample": "I am very keen on cooking.",
+          "noteVi": "enjoy = be keen on."
+        },
+        {
+          "en": "No one in my family is taller than my brother.",
+          "sample": "My brother is the tallest person in my family.",
+          "noteVi": "so sánh hơn với no one = so sánh nhất."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-a-gift"
+        ],
+        "tipVi": "Dùng mệnh đề quan hệ để tả món quà và người tặng."
+      }
+    }
+  ]
+}

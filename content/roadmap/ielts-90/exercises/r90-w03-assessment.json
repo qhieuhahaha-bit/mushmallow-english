@@ -1,0 +1,437 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w03-assessment",
+  "title": "Kiểm tra tuần 3: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w3g-01",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I can't afford ___ a new laptop.",
+      "options": [
+        "buy",
+        "to buy",
+        "buying",
+        "for buying"
+      ],
+      "answer": "to buy",
+      "explanationVi": "afford + to V."
+    },
+    {
+      "key": "r90-w3g-02",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Would you mind ___ the window?",
+      "options": [
+        "open",
+        "to open",
+        "opening",
+        "opened"
+      ],
+      "answer": "opening",
+      "explanationVi": "mind + V-ing."
+    },
+    {
+      "key": "r90-w3g-03",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "She suggested ___ (go) to the beach.",
+      "answer": [
+        "going"
+      ],
+      "explanationVi": "suggest + V-ing."
+    },
+    {
+      "key": "r90-w3g-04",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The book ___ I am reading is about space.",
+      "options": [
+        "where",
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": "which",
+      "explanationVi": "which thay cho vật, làm tân ngữ."
+    },
+    {
+      "key": "r90-w3g-05",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Hue, ___ is an ancient city, attracts many tourists.",
+      "options": [
+        "who",
+        "where",
+        "which",
+        "that"
+      ],
+      "answer": "which",
+      "explanationVi": "Mệnh đề không xác định về sự vật: which, không dùng that."
+    },
+    {
+      "key": "r90-w3g-06",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "The girl ___ bag was stolen called the police.",
+      "answer": [
+        "whose"
+      ],
+      "explanationVi": "whose chỉ sở hữu."
+    },
+    {
+      "key": "r90-w3g-07",
+      "skillTags": [
+        "grammar.comparison"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "This exercise is ___ than the last one.",
+      "options": [
+        "easiest",
+        "more easier",
+        "much easy",
+        "much easier"
+      ],
+      "answer": "much easier",
+      "explanationVi": "So sánh hơn của easy là easier; nhấn mạnh bằng much."
+    },
+    {
+      "key": "r90-w3g-08",
+      "skillTags": [
+        "grammar.comparison"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "The more you practise, the ___ (good) you become.",
+      "answer": [
+        "better"
+      ],
+      "explanationVi": "the more … the + so sánh hơn."
+    },
+    {
+      "key": "r90-w3g-09",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The children were very ___ about the trip.",
+      "options": [
+        "excite",
+        "exciting",
+        "excitedly",
+        "excited"
+      ],
+      "answer": "excited",
+      "explanationVi": "Cảm xúc của người dùng -ed."
+    },
+    {
+      "key": "r90-w3g-10",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "He speaks so ___ that I cannot follow him.",
+      "options": [
+        "faster",
+        "fastly",
+        "quick than",
+        "fast"
+      ],
+      "answer": "fast",
+      "explanationVi": "fast vừa là tính từ vừa là trạng từ; không có fastly."
+    },
+    {
+      "key": "r90-w3g-11",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "There are many students work in the evening to earn extra money.",
+      "options": [
+        "There are",
+        "work",
+        "in the evening",
+        "extra money"
+      ],
+      "answer": "work",
+      "explanationVi": "Động từ thứ hai cần who: many students who work."
+    },
+    {
+      "key": "r90-w3g-12",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "My town has two big markets.",
+      "lead": "There are",
+      "answer": [
+        "There are two big markets in my town"
+      ],
+      "explanationVi": "has thành There are … in my town."
+    },
+    {
+      "key": "r90-w3v-01",
+      "type": "mcq",
+      "prompt": "Keep the ___ in case you return it. (= hoá đơn, biên lai)",
+      "options": [
+        "receipt",
+        "discount",
+        "fuel",
+        "budget"
+      ],
+      "answer": "receipt",
+      "explanationVi": "“receipt” nghĩa là hoá đơn, biên lai. Câu đầy đủ: “Keep the receipt in case you return it.” (Hãy giữ hoá đơn phòng khi đổi trả.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3v-02",
+      "type": "mcq",
+      "prompt": "The ___ destroyed many houses. (= động đất)",
+      "options": [
+        "fuel",
+        "receipt",
+        "earthquake",
+        "budget"
+      ],
+      "answer": "earthquake",
+      "explanationVi": "“earthquake” nghĩa là động đất. Câu đầy đủ: “The earthquake destroyed many houses.” (Trận động đất phá huỷ nhiều ngôi nhà.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3v-03",
+      "type": "mcq",
+      "prompt": "She was ___ with the gift. (= rất phấn khích)",
+      "options": [
+        "honest",
+        "thrilled",
+        "stubborn",
+        "ambitious"
+      ],
+      "answer": "thrilled",
+      "explanationVi": "“thrilled” nghĩa là rất phấn khích. Câu đầy đủ: “She was thrilled with the gift.” (Cô rất phấn khích với món quà.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3v-04",
+      "type": "mcq",
+      "prompt": "There is a 20% ___ today. (= giảm giá)",
+      "options": [
+        "fare",
+        "budget",
+        "forecast",
+        "discount"
+      ],
+      "answer": "discount",
+      "explanationVi": "“discount” nghĩa là giảm giá. Câu đầy đủ: “There is a 20% discount today.” (Hôm nay giảm 20%.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3v-05",
+      "type": "mcq",
+      "prompt": "She is ___. (= tham vọng)",
+      "options": [
+        "outgoing",
+        "ambitious",
+        "frustrated",
+        "anxious"
+      ],
+      "answer": "ambitious",
+      "explanationVi": "“ambitious” nghĩa là tham vọng. Câu đầy đủ: “She is ambitious.” (Cô có tham vọng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3v-06",
+      "type": "mcq",
+      "prompt": "Don't be ___. (= ích kỷ)",
+      "options": [
+        "reluctant",
+        "selfish",
+        "stubborn",
+        "ashamed"
+      ],
+      "answer": "selfish",
+      "explanationVi": "“selfish” nghĩa là ích kỷ. Câu đầy đủ: “Don't be selfish.” (Đừng ích kỷ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3v-07",
+      "type": "mcq",
+      "prompt": "He is ___ about the interview. (= lo âu)",
+      "options": [
+        "thrilled",
+        "anxious",
+        "ambitious",
+        "frustrated"
+      ],
+      "answer": "anxious",
+      "explanationVi": "“anxious” nghĩa là lo âu. Câu đầy đủ: “He is anxious about the interview.” (Anh lo lắng về buổi phỏng vấn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3v-08",
+      "type": "mcq",
+      "prompt": "There was a ___ at the airport. (= sự chậm trễ)",
+      "options": [
+        "earthquake",
+        "flood",
+        "delay",
+        "climate"
+      ],
+      "answer": "delay",
+      "explanationVi": "“delay” nghĩa là sự chậm trễ. Câu đầy đủ: “There was a delay at the airport.” (Có sự chậm trễ ở sân bay.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3c-01",
+      "type": "mcq",
+      "prompt": "___ is rising. (= thời tiết cực đoan)",
+      "options": [
+        "public transport",
+        "heavy rainfall",
+        "extreme weather",
+        "a severe storm"
+      ],
+      "answer": "extreme weather",
+      "explanationVi": "“extreme weather” nghĩa là thời tiết cực đoan. Câu đầy đủ: “Extreme weather is rising.” (Thời tiết cực đoan tăng.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3c-02",
+      "type": "mcq",
+      "prompt": "We did ___. (= ngắm đồ chứ không mua)",
+      "options": [
+        "a severe storm",
+        "public transport",
+        "online shopping",
+        "window shopping"
+      ],
+      "answer": "window shopping",
+      "explanationVi": "“window shopping” nghĩa là ngắm đồ chứ không mua. Câu đầy đủ: “We did window shopping.” (Chúng tôi chỉ ngắm đồ.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3c-03",
+      "type": "mcq",
+      "prompt": "___ is easy. (= mua sắm trực tuyến)",
+      "options": [
+        "a strong character",
+        "a severe storm",
+        "extreme weather",
+        "online shopping"
+      ],
+      "answer": "online shopping",
+      "explanationVi": "“online shopping” nghĩa là mua sắm trực tuyến. Câu đầy đủ: “Online shopping is easy.” (Mua sắm online dễ.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3c-04",
+      "type": "mcq",
+      "prompt": "___ flooded roads. (= mưa lớn)",
+      "options": [
+        "a severe storm",
+        "a strong character",
+        "heavy rainfall",
+        "public transport"
+      ],
+      "answer": "heavy rainfall",
+      "explanationVi": "“heavy rainfall” nghĩa là mưa lớn. Câu đầy đủ: “Heavy rainfall flooded roads.” (Mưa lớn gây ngập.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w3c-05",
+      "type": "mcq",
+      "prompt": "She has ___. (= tính cách mạnh mẽ)",
+      "options": [
+        "online shopping",
+        "heavy rainfall",
+        "a strong character",
+        "a severe storm"
+      ],
+      "answer": "a strong character",
+      "explanationVi": "“a strong character” nghĩa là tính cách mạnh mẽ. Câu đầy đủ: “She has a strong character.” (Cô có tính cách mạnh.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

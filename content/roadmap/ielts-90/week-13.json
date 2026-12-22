@@ -1,0 +1,90 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 13,
+  "titleEn": "Final Assessment",
+  "titleVi": "Đánh giá cuối khoá",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 85,
+      "type": "final",
+      "titleEn": "Final Grammar Test",
+      "titleVi": "Kiểm tra cuối khoá: ngữ pháp",
+      "goalVi": "Cùng mười mảng với bài đầu vào để so sánh trực tiếp.",
+      "quiz": "r90-final-test"
+    },
+    {
+      "day": 86,
+      "type": "final",
+      "titleEn": "Final Vocabulary Test",
+      "titleVi": "Kiểm tra cuối khoá: từ vựng",
+      "goalVi": "Kiểm tra từ vựng đã học trong khoá.",
+      "quiz": "r90-final-vocabulary"
+    },
+    {
+      "day": 87,
+      "type": "final",
+      "titleEn": "Final Collocation Test",
+      "titleVi": "Kiểm tra cuối khoá: collocation",
+      "goalVi": "Kiểm tra collocation đã học trong khoá.",
+      "quiz": "r90-final-collocations"
+    },
+    {
+      "day": 88,
+      "type": "mock",
+      "titleEn": "Speaking Part 1 Simulation",
+      "titleVi": "Mô phỏng Speaking Part 1",
+      "goalVi": "Ba chủ đề Part 1 liên tiếp, khoảng 5 phút.",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-home",
+          "r90-sp-p1-travel",
+          "ii-sp-p1-reading"
+        ],
+        "tipVi": "Hai đến ba câu cho mỗi câu hỏi."
+      }
+    },
+    {
+      "day": 89,
+      "type": "mock",
+      "titleEn": "Speaking Part 2 Simulation",
+      "titleVi": "Mô phỏng Speaking Part 2",
+      "goalVi": "Chuẩn bị 1 phút, nói 2 phút.",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-a-gift"
+        ],
+        "tipVi": "Đặt đồng hồ và không dừng giữa chừng."
+      }
+    },
+    {
+      "day": 90,
+      "type": "mock",
+      "titleEn": "Speaking Part 3 Simulation and Report",
+      "titleVi": "Mô phỏng Speaking Part 3 và báo cáo",
+      "goalVi": "Thảo luận Part 3, rồi xem báo cáo tiến bộ.",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p3-tourism",
+          "ib-sp-p3-cities"
+        ],
+        "tipVi": "Xong bài hãy mở trang Báo cáo để so với bài đầu vào."
+      }
+    }
+  ]
+}

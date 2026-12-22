@@ -1,0 +1,181 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 12,
+  "titleEn": "Final Consolidation",
+  "titleVi": "Củng cố cuối khoá",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 78,
+      "type": "consolidation",
+      "titleEn": "Grammar Error Correction",
+      "titleVi": "Sửa lỗi ngữ pháp",
+      "goalVi": "Soát lại lỗi của giai đoạn 1 và Sổ lỗi sai.",
+      "lesson": "r90-sentence-errors",
+      "review": {
+        "weeks": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "quiz": "r90-sentence-errors-practice",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-studies"
+        ],
+        "tipVi": "Làm lại đề ngày 4 và đếm số lỗi còn lại."
+      }
+    },
+    {
+      "day": 79,
+      "type": "consolidation",
+      "titleEn": "Vocabulary Revision",
+      "titleVi": "Ôn từ vựng",
+      "goalVi": "Ôn từ vựng tiêu biểu của cả mười một tuần.",
+      "review": {
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "only": "words"
+      },
+      "quiz": "r90-vocabulary-revision",
+      "speaking": {
+        "prompts": [
+          "ad-sp-p1-news"
+        ],
+        "tipVi": "Dùng ít nhất năm từ đã học."
+      }
+    },
+    {
+      "day": 80,
+      "type": "consolidation",
+      "titleEn": "Collocation Revision",
+      "titleVi": "Ôn collocation",
+      "goalVi": "Ôn collocation tiêu biểu của cả khoá.",
+      "review": {
+        "weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "only": "collocations"
+      },
+      "quiz": "r90-collocation-revision",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p1-community"
+        ],
+        "tipVi": "Dùng ít nhất ba collocation."
+      }
+    },
+    {
+      "day": 81,
+      "type": "consolidation",
+      "titleEn": "Fluency Practice",
+      "titleVi": "Luyện độ trôi chảy",
+      "goalVi": "Nói liền mạch, giảm ngập ngừng.",
+      "lesson": "ad-speaking-fluency-precision",
+      "review": {
+        "weeks": [
+          9,
+          10
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "iu-sp-p2-a-business"
+        ],
+        "tipVi": "Nói cùng một đề ba lần: 2 phút, 1 phút 30, rồi 1 phút."
+      }
+    },
+    {
+      "day": 82,
+      "type": "consolidation",
+      "titleEn": "Pronunciation Practice",
+      "titleVi": "Luyện phát âm",
+      "goalVi": "Luyện trọng âm câu và dạng yếu.",
+      "lesson": "iu-ipa-weak-forms",
+      "review": {
+        "weeks": [
+          11
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-daily-routine"
+        ],
+        "tipVi": "Làm lại đề ngày 1. Nhấn từ mang nghĩa, lướt từ chức năng."
+      }
+    },
+    {
+      "day": 83,
+      "type": "mock",
+      "titleEn": "Full Speaking Mock Test",
+      "titleVi": "Thi thử Speaking đầy đủ",
+      "goalVi": "Làm liền ba phần như thi thật.",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-work",
+          "ad-sp-p2-a-principle",
+          "ad-sp-p3-society"
+        ],
+        "tipVi": "Không xem gợi ý từ vựng. Chỉ xem nhận xét sau khi xong cả ba phần."
+      }
+    },
+    {
+      "day": 84,
+      "type": "consolidation",
+      "titleEn": "Personal Error Analysis",
+      "titleVi": "Phân tích lỗi cá nhân",
+      "goalVi": "Tìm ba lỗi lặp lại nhiều nhất trước đánh giá cuối khoá.",
+      "review": {
+        "weeks": [
+          1,
+          5,
+          9
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-hometown"
+        ],
+        "tipVi": "Làm lại đề ngày 2 và so sánh với chính mình."
+      }
+    }
+  ]
+}

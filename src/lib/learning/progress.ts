@@ -5,6 +5,8 @@ import { cache } from "react";
 import { getCurrentUser } from "@/lib/auth/dal";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
+import { outsideSessions } from "./roadmap-core";
+
 export interface LearnerStats {
   lessonsCompleted: number;
   attempts: number;
@@ -20,7 +22,7 @@ export const getLearnerStats = cache(async (): Promise<LearnerStats | null> => {
   const supabase = await createSupabaseServerClient();
   if (!user || !supabase) return null;
 
-  const [lessons, attempts, mistakes] = await Promise.all([
+  const [lessons, attempts, mistakes, sessions] = await Promise.all([
     supabase.from("lesson_progress").select("status, time_spent_s").eq("user_id", user.id),
     supabase
       .from("attempts")
@@ -34,7 +36,12 @@ export const getLearnerStats = cache(async (): Promise<LearnerStats | null> => {
       .select("id", { count: "exact", head: true })
       .eq("user_id", user.id)
       .is("resolved_at", null),
+    supabase.from("study_sessions").select("started_at, ended_at").eq("user_id", user.id).not("ended_at", "is", null).limit(1000),
   ]);
+  const spans = ((sessions.data ?? []) as { started_at: string; ended_at: string }[]).map((s) => ({
+    start: s.started_at,
+    end: s.ended_at,
+  }));
 
   const lessonRows = lessons.data ?? [];
   type AttemptRow = {
@@ -56,7 +63,11 @@ export const getLearnerStats = cache(async (): Promise<LearnerStats | null> => {
     openMistakes: mistakes.count ?? 0,
     studySeconds:
       lessonRows.reduce((s, l) => s + (l.time_spent_s ?? 0), 0) +
-      attemptRows.reduce((s, a) => s + (a.time_spent_s ?? 0), 0),
+      outsideSessions(
+        attemptRows.map((a) => ({ at: a.submitted_at, seconds: a.time_spent_s ?? 0 })),
+        spans,
+      ).reduce((s, a) => s + a.seconds, 0) +
+      Math.round(spans.reduce((s, x) => s + (new Date(x.end).getTime() - new Date(x.start).getTime()) / 1000, 0)),
     recent: attemptRows.slice(0, 5).flatMap((a) =>
       a.exercises
         ? [

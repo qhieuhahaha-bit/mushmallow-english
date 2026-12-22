@@ -58,6 +58,7 @@ export function ExerciseRunner({
   onGraded,
   onShowEvidence,
   evidenceLabel = "Xem trong bài",
+  resultExtra,
 }: {
   slug: string;
   questions: PublicQuestion[];
@@ -66,6 +67,8 @@ export function ExerciseRunner({
   /** Shows where an answer is; the button appears only when this is given. */
   onShowEvidence?: (evidence: Evidence) => void;
   evidenceLabel?: string;
+  /** Shown under the score once graded. */
+  resultExtra?: React.ReactNode;
 }) {
   const pathname = usePathname();
   const [responses, setResponses] = useState<Responses>(() => initialResponses(questions));
@@ -107,6 +110,7 @@ export function ExerciseRunner({
     <div className="space-y-5">
       <div ref={topRef} className="scroll-mt-24" />
       {result?.ok && <ScoreSummary result={result} loginHref={`/login?next=${encodeURIComponent(pathname)}`} />}
+      {result?.ok && resultExtra}
 
       <ol className="space-y-4">
         {questions.map((q, i) => (

@@ -1,0 +1,438 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w02-assessment",
+  "title": "Kiểm tra tuần 2: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w2g-01",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "My sister is ___ university student.",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "(no article)"
+      ],
+      "answer": "a",
+      "explanationVi": "university phát âm /juː/ (phụ âm) nên dùng a."
+    },
+    {
+      "key": "r90-w2g-02",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I love ___ classical music.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "(no article)"
+      ],
+      "answer": "(no article)",
+      "explanationVi": "Nói chung về âm nhạc thì không dùng the."
+    },
+    {
+      "key": "r90-w2g-03",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "Could you close ___ door, please? It is cold.",
+      "answer": [
+        "the"
+      ],
+      "explanationVi": "Cả hai người đều biết cửa nào nên dùng the."
+    },
+    {
+      "key": "r90-w2g-04",
+      "skillTags": [
+        "grammar.quantifiers"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I don't have ___ time to cook on weekdays.",
+      "options": [
+        "several",
+        "much",
+        "many",
+        "a few"
+      ],
+      "answer": "much",
+      "explanationVi": "time không đếm được, câu phủ định dùng much."
+    },
+    {
+      "key": "r90-w2g-05",
+      "skillTags": [
+        "grammar.quantifiers"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She gave me two ___ of advice.",
+      "options": [
+        "pieces",
+        "advices",
+        "numbers",
+        "items"
+      ],
+      "answer": "pieces",
+      "explanationVi": "advice không đếm được: a piece of advice."
+    },
+    {
+      "key": "r90-w2g-06",
+      "skillTags": [
+        "grammar.quantifiers"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "There are only a ___ seats left, so book now.",
+      "answer": [
+        "few"
+      ],
+      "explanationVi": "seats đếm được: a few."
+    },
+    {
+      "key": "r90-w2g-07",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The meeting starts ___ nine o'clock.",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "in"
+      ],
+      "answer": "at",
+      "explanationVi": "Giờ cụ thể đi với at."
+    },
+    {
+      "key": "r90-w2g-08",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "We live ___ the third floor.",
+      "options": [
+        "at",
+        "to",
+        "in",
+        "on"
+      ],
+      "answer": "on",
+      "explanationVi": "on + tầng nhà."
+    },
+    {
+      "key": "r90-w2g-09",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "My home town is famous ___ its beaches.",
+      "answer": [
+        "for"
+      ],
+      "explanationVi": "famous for."
+    },
+    {
+      "key": "r90-w2g-10",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You look ill. You ___ see a doctor.",
+      "options": [
+        "must to",
+        "should",
+        "can",
+        "would"
+      ],
+      "answer": "should",
+      "explanationVi": "Lời khuyên: should + V."
+    },
+    {
+      "key": "r90-w2g-11",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "We ___ wear a uniform at school. It was the rule.",
+      "options": [
+        "must",
+        "had to",
+        "should",
+        "have to"
+      ],
+      "answer": "had to",
+      "explanationVi": "Nghĩa vụ trong quá khứ: had to."
+    },
+    {
+      "key": "r90-w2g-12",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "It is not necessary to pay today.",
+      "lead": "You do not",
+      "answer": [
+        "You do not have to pay today",
+        "You do not need to pay today"
+      ],
+      "explanationVi": "not necessary = do not have to / do not need to."
+    },
+    {
+      "key": "r90-w2v-01",
+      "type": "mcq",
+      "prompt": "They ___ about money. (= tranh cãi)",
+      "options": [
+        "grill",
+        "prevent",
+        "argue",
+        "resign"
+      ],
+      "answer": "argue",
+      "explanationVi": "“argue” nghĩa là tranh cãi. Câu đầy đủ: “They argue about money.” (Họ cãi nhau về tiền bạc.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2v-02",
+      "type": "mcq",
+      "prompt": "The ___ offered a training course. (= người sử dụng lao động)",
+      "options": [
+        "employer",
+        "portion",
+        "appetite",
+        "neighbour"
+      ],
+      "answer": "employer",
+      "explanationVi": "“employer” nghĩa là người sử dụng lao động. Câu đầy đủ: “The employer offered a training course.” (Nhà tuyển dụng đưa ra một khoá đào tạo.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2v-03",
+      "type": "mcq",
+      "prompt": "He works a lot of ___. (= giờ làm thêm)",
+      "options": [
+        "overtime",
+        "jungle",
+        "respect",
+        "trust"
+      ],
+      "answer": "overtime",
+      "explanationVi": "“overtime” nghĩa là giờ làm thêm. Câu đầy đủ: “He works a lot of overtime.” (Anh ấy làm thêm nhiều giờ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2v-04",
+      "type": "mcq",
+      "prompt": "___ vegetables cost more. (= hữu cơ)",
+      "options": [
+        "organic",
+        "coast",
+        "sedentary",
+        "bitter"
+      ],
+      "answer": "organic",
+      "explanationVi": "“organic” nghĩa là hữu cơ. Câu đầy đủ: “Organic vegetables cost more.” (Rau hữu cơ đắt hơn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2v-05",
+      "type": "mcq",
+      "prompt": "We drove along the ___. (= bờ biển)",
+      "options": [
+        "coast",
+        "volcano",
+        "allergy",
+        "lake"
+      ],
+      "answer": "coast",
+      "explanationVi": "“coast” nghĩa là bờ biển. Câu đầy đủ: “We drove along the coast.” (Chúng tôi lái dọc bờ biển.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2v-06",
+      "type": "mcq",
+      "prompt": "We swam in the ___. (= hồ)",
+      "options": [
+        "jungle",
+        "portion",
+        "lake",
+        "neighbour"
+      ],
+      "answer": "lake",
+      "explanationVi": "“lake” nghĩa là hồ. Câu đầy đủ: “We swam in the lake.” (Chúng tôi bơi ở hồ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2v-07",
+      "type": "mcq",
+      "prompt": "A ___ lifestyle is unhealthy. (= ít vận động)",
+      "options": [
+        "resign",
+        "bitter",
+        "organic",
+        "sedentary"
+      ],
+      "answer": "sedentary",
+      "explanationVi": "“sedentary” nghĩa là ít vận động. Câu đầy đủ: “A sedentary lifestyle is unhealthy.” (Lối sống ít vận động không tốt.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2v-08",
+      "type": "mcq",
+      "prompt": "Children should show ___. (= sự tôn trọng)",
+      "options": [
+        "volcano",
+        "jungle",
+        "coast",
+        "respect"
+      ],
+      "answer": "respect",
+      "explanationVi": "“respect” nghĩa là sự tôn trọng. Câu đầy đủ: “Children should show respect.” (Trẻ em nên thể hiện sự tôn trọng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2c-01",
+      "type": "mcq",
+      "prompt": "I ___ her. (= hợp với)",
+      "options": [
+        "lead a healthy lifestyle",
+        "build a relationship",
+        "get on well with",
+        "protect wildlife"
+      ],
+      "answer": "get on well with",
+      "explanationVi": "“get on well with” nghĩa là hợp với. Câu đầy đủ: “I get on well with her.” (Tôi hợp với cô.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2c-02",
+      "type": "mcq",
+      "prompt": "She wants to ___. (= giảm cân)",
+      "options": [
+        "lead a healthy lifestyle",
+        "build a relationship",
+        "lose weight",
+        "have an argument"
+      ],
+      "answer": "lose weight",
+      "explanationVi": "“lose weight” nghĩa là giảm cân. Câu đầy đủ: “She wants to lose weight.” (Cô muốn giảm cân.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2c-03",
+      "type": "mcq",
+      "prompt": "Which phrase means “bữa ăn cân đối”?",
+      "options": [
+        "a tropical climate",
+        "stunning scenery",
+        "fresh ingredients",
+        "a balanced meal"
+      ],
+      "answer": "a balanced meal",
+      "explanationVi": "“a balanced meal” nghĩa là bữa ăn cân đối. Câu đầy đủ: “Cook a balanced meal.” (Nấu bữa cân đối.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2c-04",
+      "type": "mcq",
+      "prompt": "___. (= bảo vệ động vật hoang dã)",
+      "options": [
+        "lead a healthy lifestyle",
+        "take regular exercise",
+        "lose weight",
+        "protect wildlife"
+      ],
+      "answer": "protect wildlife",
+      "explanationVi": "“protect wildlife” nghĩa là bảo vệ động vật hoang dã. Câu đầy đủ: “Protect wildlife.” (Bảo vệ thú hoang.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w2c-05",
+      "type": "mcq",
+      "prompt": "___. (= khí hậu nhiệt đới)",
+      "options": [
+        "stunning scenery",
+        "a tropical climate",
+        "a balanced meal",
+        "fresh ingredients"
+      ],
+      "answer": "a tropical climate",
+      "explanationVi": "“a tropical climate” nghĩa là khí hậu nhiệt đới. Câu đầy đủ: “A tropical climate.” (Khí hậu nhiệt đới.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -33,7 +33,16 @@ interface RecognitionLike {
 }
 
 /** Writing box or speaking recorder for one prompt, then the AI's marking. */
-export function PromptStudio({ prompt, loginHref }: { prompt: StudioPrompt; loginHref: string }) {
+export function PromptStudio({
+  prompt,
+  loginHref,
+  onDone,
+}: {
+  prompt: StudioPrompt;
+  loginHref: string;
+  /** Called once the answer has been marked. */
+  onDone?: () => void;
+}) {
   const key = `mm-draft-${prompt.slug}`;
   const [text, setText] = useState("");
   const [feedback, setFeedback] = useState<{ fb: Feedback; text: string; id: string | null; saved: boolean; used: number; limit: number } | null>(null);
@@ -94,6 +103,7 @@ export function PromptStudio({ prompt, loginHref }: { prompt: StudioPrompt; logi
       if (res.ok) {
         setFeedback({ fb: res.feedback, text, id: res.id, saved: res.saved, used: res.used, limit: res.limit });
         localStorage.removeItem(key);
+        onDone?.();
       } else setError({ message: res.message, needLogin: res.needLogin });
     });
   };

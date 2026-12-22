@@ -1,0 +1,232 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 1,
+  "titleEn": "Tenses and Sentence Accuracy",
+  "titleVi": "Các thì và câu chính xác",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "type": "learn",
+      "titleEn": "Present Simple and Present Continuous",
+      "titleVi": "Hiện tại đơn và hiện tại tiếp diễn",
+      "goalVi": "Phân biệt thói quen với việc đang diễn ra.",
+      "area": "grammar.tenses",
+      "lesson": "ib-present-simple-continuous",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-sleep-i",
+        "words": [
+          "nap",
+          "exhausted",
+          "alert",
+          "routine",
+          "meditation"
+        ],
+        "collocations": [
+          "stay up late",
+          "screen time",
+          "peace of mind"
+        ]
+      },
+      "quiz": "ib-present-simple-continuous-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-daily-routine"
+        ],
+        "tipVi": "Kể thói quen bằng hiện tại đơn, rồi thêm một câu về việc dạo này bạn đang làm khác đi."
+      }
+    },
+    {
+      "day": 2,
+      "type": "learn",
+      "titleEn": "Past Simple and Past Continuous",
+      "titleVi": "Quá khứ đơn và quá khứ tiếp diễn",
+      "goalVi": "Kể việc đã qua đúng thì, có bối cảnh.",
+      "area": "grammar.tenses",
+      "lesson": "ib-past-simple-continuous",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-housing",
+        "words": [
+          "landlord",
+          "rent",
+          "tenant",
+          "mortgage",
+          "suburb"
+        ],
+        "collocations": [
+          "rent a flat",
+          "pay the rent",
+          "buy a house"
+        ]
+      },
+      "quiz": "ib-past-simple-continuous-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-hometown"
+        ],
+        "tipVi": "Thêm một kỷ niệm ở quê, dùng ít nhất một câu while/when."
+      }
+    },
+    {
+      "day": 3,
+      "type": "learn",
+      "titleEn": "Present Perfect",
+      "titleVi": "Hiện tại hoàn thành",
+      "goalVi": "Nói về trải nghiệm và việc kéo dài đến nay.",
+      "area": "grammar.tenses",
+      "lesson": "ib-present-perfect",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-hobbies-i",
+        "words": [
+          "knitting",
+          "pottery",
+          "collection",
+          "amateur",
+          "sketch"
+        ],
+        "collocations": [
+          "in your spare time",
+          "be keen on"
+        ]
+      },
+      "quiz": "ib-present-perfect-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-hobbies"
+        ],
+        "tipVi": "Nói bạn đã theo sở thích này bao lâu, dùng for hoặc since."
+      }
+    },
+    {
+      "day": 4,
+      "type": "learn",
+      "titleEn": "Past Simple or Present Perfect?",
+      "titleVi": "Quá khứ đơn hay hiện tại hoàn thành?",
+      "goalVi": "Chọn đúng giữa hai thì dễ nhầm nhất.",
+      "area": "grammar.tenses",
+      "lesson": "r90-past-simple-or-present-perfect",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-education-i",
+        "words": [
+          "lecture",
+          "scholarship",
+          "tutor",
+          "revise",
+          "cheat"
+        ],
+        "collocations": [
+          "attend a lecture",
+          "hand in an assignment",
+          "sit an exam"
+        ]
+      },
+      "quiz": "r90-past-simple-or-present-perfect-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-studies"
+        ],
+        "tipVi": "Mở bằng hiện tại hoàn thành, rồi chuyển sang quá khứ đơn khi kể chi tiết."
+      }
+    },
+    {
+      "day": 5,
+      "type": "learn",
+      "titleEn": "Subject–Verb Agreement",
+      "titleVi": "Hoà hợp chủ ngữ và động từ",
+      "goalVi": "Chia động từ đúng với chủ ngữ dài và everyone, the number of.",
+      "area": "grammar.agreement",
+      "lesson": "r90-subject-verb-agreement",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-childhood",
+        "words": [
+          "adolescence",
+          "upbringing",
+          "playground",
+          "toy",
+          "bully"
+        ],
+        "collocations": [
+          "have a happy childhood",
+          "grow up fast",
+          "peer pressure"
+        ]
+      },
+      "quiz": "r90-subject-verb-agreement-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-family"
+        ],
+        "tipVi": "Tả hai người trong nhà. Phát âm rõ -s ở ngôi thứ ba số ít."
+      }
+    },
+    {
+      "day": 6,
+      "type": "review",
+      "titleEn": "Weekly Revision 1",
+      "titleVi": "Ôn tập tuần 1",
+      "goalVi": "Ôn lại toàn bộ từ và lỗi sai của tuần.",
+      "review": {
+        "weeks": [
+          1
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-free-time"
+        ],
+        "tipVi": "Trả lời không nhìn ghi chú, dùng ít nhất ba thì khác nhau."
+      }
+    },
+    {
+      "day": 7,
+      "type": "assessment",
+      "titleEn": "Weekly Assessment 1",
+      "titleVi": "Kiểm tra tuần 1",
+      "goalVi": "Kiểm tra các thì và hoà hợp chủ ngữ – động từ.",
+      "review": {
+        "weeks": [
+          1
+        ]
+      },
+      "quiz": "r90-w01-assessment",
+      "paraphrase": [
+        {
+          "en": "I have lived in this town since I was born.",
+          "sample": "I have spent my whole life in this town.",
+          "noteVi": "lived since I was born = spent my whole life."
+        },
+        {
+          "en": "My father is not as busy as he was before.",
+          "sample": "My father used to be busier than he is now.",
+          "noteVi": "not as … as before = used to be + so sánh hơn."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "ib-sp-p2-a-teacher"
+        ],
+        "tipVi": "Nói 1–2 phút. Giữ thì quá khứ xuyên suốt câu chuyện."
+      }
+    }
+  ]
+}

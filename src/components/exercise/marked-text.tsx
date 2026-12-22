@@ -19,7 +19,7 @@ export function MarkedText({ text }: { text: string }) {
         }
         if (/^_{3,}$/.test(part)) {
           return (
-            <span key={i} aria-label="chỗ trống" className="mx-0.5 inline-block w-14 border-b-2 border-foreground/50" />
+            <span role="img" key={i} aria-label="chỗ trống" className="mx-0.5 inline-block w-14 border-b-2 border-foreground/50" />
           );
         }
         return <Fragment key={i}>{part}</Fragment>;

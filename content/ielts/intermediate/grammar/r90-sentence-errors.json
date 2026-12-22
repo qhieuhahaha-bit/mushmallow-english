@@ -1,0 +1,342 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "grammar",
+  "position": 55,
+  "estMinutes": 20,
+  "tags": [
+    "sentence errors",
+    "fragment",
+    "run-on",
+    "word order",
+    "trật tự từ"
+  ],
+  "slug": "r90-sentence-errors",
+  "titleEn": "Common Sentence Errors",
+  "titleVi": "Những lỗi câu thường gặp",
+  "summary": "Nhận ra và tự sửa câu cụt, câu dính, câu thừa chủ ngữ và câu sai trật tự từ: những lỗi do dịch từng chữ từ tiếng Việt.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Vì sao cần học"
+    },
+    {
+      "type": "paragraph",
+      "text": "Giám khảo nghe được những lỗi này ở gần như mọi câu trả lời band 5. Tự sửa được một câu ngay khi đang nói là dấu hiệu của khả năng kiểm soát ngữ pháp."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lý thuyết"
+    },
+    {
+      "type": "formula",
+      "title": "Khung câu tiếng Anh",
+      "rows": [
+        {
+          "label": "Câu đủ",
+          "parts": [
+            "Chủ ngữ",
+            "Động từ đã chia",
+            "(Tân ngữ)",
+            "(Cách thức)",
+            "(Nơi chốn)",
+            "(Thời gian)"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Năm lỗi chính",
+      "headers": [
+        "Lỗi",
+        "Sai",
+        "Đúng"
+      ],
+      "rows": [
+        [
+          "Thiếu động từ be",
+          "My house near the river.",
+          "My house is near the river."
+        ],
+        [
+          "Câu cụt (chỉ có mệnh đề phụ)",
+          "Because I was tired.",
+          "I went home because I was tired."
+        ],
+        [
+          "Câu dính",
+          "I like tea, I drink it every day.",
+          "I like tea, and I drink it every day."
+        ],
+        [
+          "Hai liên từ cho một quan hệ",
+          "Although it rained, but we went out.",
+          "Although it rained, we went out."
+        ],
+        [
+          "Thừa chủ ngữ",
+          "My brother he is a doctor.",
+          "My brother is a doctor."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Một câu, một động từ chính",
+      "text": "Hai động từ chính phải nối bằng liên từ, đại từ quan hệ, hoặc một động từ đổi sang to V / V-ing: *There are many people **who live** here*, không nói *There are many people live here*."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Trường hợp được phép",
+      "text": "Trong Speaking, câu cụt khi trả lời ngắn vẫn tự nhiên: *Why did you leave? – Because I was tired.* Nhưng hãy mở rộng thành câu đủ khi muốn lấy điểm ngữ pháp."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Ví dụ"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cơ bản"
+    },
+    {
+      "type": "example",
+      "en": "My home town is very peaceful.",
+      "vi": "Quê tôi rất yên bình.",
+      "highlight": [
+        "is"
+      ],
+      "analysis": [],
+      "comment": "Tính từ peaceful cần động từ be, khác tiếng Việt “quê tôi rất yên bình”."
+    },
+    {
+      "type": "example",
+      "en": "I like tea, and I drink it every day.",
+      "vi": "Tôi thích trà và ngày nào cũng uống.",
+      "highlight": [
+        "and"
+      ],
+      "analysis": [],
+      "comment": "Hai câu đơn nối bằng dấu phẩy + and."
+    },
+    {
+      "type": "example",
+      "en": "My brother is a doctor.",
+      "vi": "Anh tôi là bác sĩ.",
+      "highlight": [
+        "My brother is"
+      ],
+      "analysis": [],
+      "comment": "Một chủ ngữ là đủ, không thêm he."
+    },
+    {
+      "type": "example",
+      "en": "There are many people who live here.",
+      "vi": "Có nhiều người sống ở đây.",
+      "highlight": [
+        "who live"
+      ],
+      "analysis": [],
+      "comment": "Dùng who để nối động từ thứ hai."
+    },
+    {
+      "type": "example",
+      "en": "I bought a new phone yesterday.",
+      "vi": "Hôm qua tôi mua một chiếc điện thoại mới.",
+      "highlight": [
+        "bought a new phone yesterday"
+      ],
+      "analysis": [],
+      "comment": "Trật tự: động từ – tân ngữ – thời gian."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Trung cấp"
+    },
+    {
+      "type": "example",
+      "en": "Although it was raining, we decided to go out.",
+      "vi": "Dù trời mưa, chúng tôi vẫn quyết định ra ngoài.",
+      "highlight": [
+        "Although"
+      ],
+      "analysis": [],
+      "comment": "Đã có although thì không dùng but."
+    },
+    {
+      "type": "example",
+      "en": "Because the rent was too high, I moved in with a friend.",
+      "vi": "Vì tiền thuê quá cao nên tôi chuyển đến ở với một người bạn.",
+      "highlight": [
+        "Because"
+      ],
+      "analysis": [],
+      "comment": "Đã có because thì không dùng so, dù tiếng Việt nói “vì … nên”."
+    },
+    {
+      "type": "example",
+      "en": "The place where I grew up is a small fishing village.",
+      "vi": "Nơi tôi lớn lên là một làng chài nhỏ.",
+      "highlight": [
+        "where I grew up",
+        "is"
+      ],
+      "analysis": [],
+      "comment": "Động từ chính is không được quên sau mệnh đề quan hệ dài."
+    },
+    {
+      "type": "example",
+      "en": "I enjoy cooking very much, especially at weekends.",
+      "vi": "Tôi rất thích nấu ăn, nhất là vào cuối tuần.",
+      "highlight": [
+        "enjoy cooking very much"
+      ],
+      "analysis": [],
+      "comment": "very much đứng sau tân ngữ, không chen giữa động từ và tân ngữ."
+    },
+    {
+      "type": "example",
+      "en": "It takes me about twenty minutes to get to work.",
+      "vi": "Tôi mất khoảng hai mươi phút để đi làm.",
+      "highlight": [
+        "It takes me",
+        "to get"
+      ],
+      "analysis": [],
+      "comment": "Tiếng Anh cần chủ ngữ giả it."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Nâng cao"
+    },
+    {
+      "type": "example",
+      "en": "What I find most difficult is speaking in front of a large audience.",
+      "vi": "Điều tôi thấy khó nhất là nói trước đông người.",
+      "highlight": [
+        "What I find most difficult is"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề What… làm chủ ngữ, vẫn cần động từ chính is."
+    },
+    {
+      "type": "example",
+      "en": "Not only does the bus cost less, but it also runs more often.",
+      "vi": "Xe buýt không chỉ rẻ hơn mà còn chạy thường xuyên hơn.",
+      "highlight": [
+        "Not only does",
+        "but it also"
+      ],
+      "analysis": [],
+      "comment": "not only đứng đầu câu thì đảo trợ động từ."
+    },
+    {
+      "type": "example",
+      "en": "Having lived in three different cities, I can adapt to new places quite easily.",
+      "vi": "Vì đã sống ở ba thành phố khác nhau nên tôi thích nghi với nơi mới khá dễ.",
+      "highlight": [
+        "Having lived",
+        "I can adapt"
+      ],
+      "analysis": [],
+      "comment": "Chủ ngữ của mệnh đề rút gọn phải trùng với I ở mệnh đề chính."
+    },
+    {
+      "type": "example",
+      "en": "The reason why many people leave the countryside is that there are few well-paid jobs.",
+      "vi": "Lý do nhiều người rời quê là vì có ít việc lương cao.",
+      "highlight": [
+        "The reason why",
+        "is that"
+      ],
+      "analysis": [],
+      "comment": "Cấu trúc The reason why … is that … (tránh is because trong văn viết)."
+    },
+    {
+      "type": "example",
+      "en": "I would like to have a garden, which is why I am thinking of moving out of the centre.",
+      "vi": "Tôi muốn có một khu vườn, vì thế tôi đang nghĩ đến chuyện chuyển ra khỏi trung tâm.",
+      "highlight": [
+        "which is why"
+      ],
+      "analysis": [],
+      "comment": "which is why nối kết quả mà không tạo câu dính."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi sai thường gặp của người Việt"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Although he is rich, but he is not happy.",
+      "right": "Although he is rich, he is not happy.",
+      "explanation": "Tiếng Việt nói “tuy … nhưng”, tiếng Anh chỉ dùng một liên từ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "In my city have many parks.",
+      "right": "There are many parks in my city.",
+      "explanation": "“Ở thành phố tôi có…” phải dùng There is / There are."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I very much like this place.",
+      "right": "I like this place very much.",
+      "explanation": "Trong lời nói tự nhiên, very much đứng cuối cụm động từ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Dùng trong IELTS Speaking"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Phần",
+        "Câu hỏi",
+        "Trả lời mẫu"
+      ],
+      "rows": [
+        [
+          "Part 1",
+          "What is your home town like?",
+          "There are a lot of green spaces in my home town, and it is much quieter than the capital."
+        ],
+        [
+          "Part 2",
+          "Describe a difficult decision.",
+          "The reason why it was so hard is that both choices had real advantages."
+        ],
+        [
+          "Part 3",
+          "Why do people live alone?",
+          "Although living alone can be expensive, many young people prefer it because it gives them freedom."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w10-assessment",
+  "title": "Kiểm tra tuần 10: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w10g-01",
+      "skillTags": [
+        "grammar.nominalisation"
+      ],
+      "difficulty": 2,
+      "type": "word_form",
+      "prompt": "The ___ of the forest has worried scientists.",
+      "word": "destroy",
+      "answer": [
+        "destruction"
+      ],
+      "explanationVi": "Sau The cần danh từ: destruction."
+    },
+    {
+      "key": "r90-w10g-02",
+      "skillTags": [
+        "grammar.nominalisation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "“Prices rose suddenly” = “There was a ___ in prices.”",
+      "options": [
+        "sudden rise",
+        "sudden rising up",
+        "suddenly rise",
+        "rise suddenly"
+      ],
+      "answer": "sudden rise",
+      "explanationVi": "Đổi động từ và trạng từ thành danh từ và tính từ."
+    },
+    {
+      "key": "r90-w10g-03",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "There is ___ evidence that music improves concentration.",
+      "options": [
+        "few of",
+        "many",
+        "some",
+        "a"
+      ],
+      "answer": "some",
+      "explanationVi": "evidence không đếm được; some evidence là cách nói thận trọng."
+    },
+    {
+      "key": "r90-w10g-04",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "To a certain ___, I agree with this view.",
+      "answer": [
+        "extent",
+        "degree"
+      ],
+      "explanationVi": "to a certain extent / degree = ở mức nào đó."
+    },
+    {
+      "key": "r90-w10g-05",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "It was my teacher ___ encouraged me to study abroad.",
+      "options": [
+        "who",
+        "which she",
+        "whose",
+        "what"
+      ],
+      "answer": "who",
+      "explanationVi": "Câu chẻ: It was + người + who."
+    },
+    {
+      "key": "r90-w10g-06",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ I love about this city is its food.",
+      "options": [
+        "What",
+        "It",
+        "Which",
+        "That"
+      ],
+      "answer": "What",
+      "explanationVi": "Câu chẻ với What làm chủ ngữ."
+    },
+    {
+      "key": "r90-w10g-07",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "All I want ___ a quiet place to study.",
+      "answer": [
+        "is"
+      ],
+      "explanationVi": "Mệnh đề All I want làm chủ ngữ số ít."
+    },
+    {
+      "key": "r90-w10g-08",
+      "skillTags": [
+        "grammar.emphasis"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I ___ enjoy my job, even though it is tiring.",
+      "options": [
+        "have",
+        "does",
+        "am",
+        "do"
+      ],
+      "answer": "do",
+      "explanationVi": "do nhấn mạnh động từ ở câu khẳng định."
+    },
+    {
+      "key": "r90-w10g-09",
+      "skillTags": [
+        "grammar.noun_phrase"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which is the best noun phrase?",
+      "options": [
+        "a demand for energy clean growing",
+        "a clean energy demand grow",
+        "a demand growing of energy clean",
+        "a growing demand for clean energy"
+      ],
+      "answer": "a growing demand for clean energy",
+      "explanationVi": "Trật tự: mạo từ + tính từ + danh từ + cụm giới từ."
+    },
+    {
+      "key": "r90-w10g-10",
+      "skillTags": [
+        "vocab.nuance"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which is the most natural in Speaking?",
+      "options": [
+        "I was in a state of exhaustion.",
+        "I was really tired.",
+        "My fatigue was considerable.",
+        "I experienced tiredness."
+      ],
+      "answer": "I was really tired.",
+      "explanationVi": "Khi nói, câu đơn giản và đúng nghe tự nhiên hơn từ cầu kỳ."
+    },
+    {
+      "key": "r90-w10g-11",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The campaign helped to ___ awareness of plastic waste.",
+      "options": [
+        "grow",
+        "raise",
+        "lift",
+        "rise"
+      ],
+      "answer": "raise",
+      "explanationVi": "raise awareness là collocation; rise không có tân ngữ."
+    },
+    {
+      "key": "r90-w10g-12",
+      "skillTags": [
+        "grammar.cleft"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "I need more practice.",
+      "lead": "What",
+      "answer": [
+        "What I need is more practice"
+      ],
+      "explanationVi": "Câu chẻ nhấn mạnh: What I need is …."
+    },
+    {
+      "key": "r90-w10v-01",
+      "type": "mcq",
+      "prompt": "The film is considered a ___. (= kiệt tác)",
+      "options": [
+        "equality",
+        "masterpiece",
+        "dilemma",
+        "dissertation"
+      ],
+      "answer": "masterpiece",
+      "explanationVi": "“masterpiece” nghĩa là kiệt tác. Câu đầy đủ: “The film is considered a masterpiece.” (Bộ phim được xem là một kiệt tác.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10v-02",
+      "type": "mcq",
+      "prompt": "He is writing his ___. (= luận văn)",
+      "options": [
+        "justice",
+        "syllabus",
+        "dissertation",
+        "genre"
+      ],
+      "answer": "dissertation",
+      "explanationVi": "“dissertation” nghĩa là luận văn. Câu đầy đủ: “He is writing his dissertation.” (Anh ấy đang viết luận văn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10v-03",
+      "type": "mcq",
+      "prompt": "Educational ___ differs by region. (= thành tích học tập)",
+      "options": [
+        "dissertation",
+        "critical thinking",
+        "attainment",
+        "genre"
+      ],
+      "answer": "attainment",
+      "explanationVi": "“attainment” nghĩa là thành tích học tập. Câu đầy đủ: “Educational attainment differs by region.” (Trình độ học vấn khác nhau theo vùng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10v-04",
+      "type": "mcq",
+      "prompt": "___ peoples protect forests. (= bản địa)",
+      "options": [
+        "extracurricular",
+        "indigenous",
+        "dissertation",
+        "ethical"
+      ],
+      "answer": "indigenous",
+      "explanationVi": "“indigenous” nghĩa là bản địa. Câu đầy đủ: “Indigenous peoples protect forests.” (Người bản địa bảo vệ rừng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10v-05",
+      "type": "mcq",
+      "prompt": "Firms ___ customer service. (= thuê ngoài)",
+      "options": [
+        "dependant",
+        "outsource",
+        "integrate",
+        "inspire"
+      ],
+      "answer": "outsource",
+      "explanationVi": "“outsource” nghĩa là thuê ngoài. Câu đầy đủ: “Firms outsource customer service.” (Các công ty thuê ngoài dịch vụ khách hàng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10v-06",
+      "type": "mcq",
+      "prompt": "He faced a ___. (= tình thế khó xử)",
+      "options": [
+        "dissertation",
+        "dilemma",
+        "rehearsal",
+        "fertility"
+      ],
+      "answer": "dilemma",
+      "explanationVi": "“dilemma” nghĩa là tình thế khó xử. Câu đầy đủ: “He faced a dilemma.” (Anh đối mặt khó xử.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10v-07",
+      "type": "mcq",
+      "prompt": "The ___ covers three topics. (= đề cương môn học)",
+      "options": [
+        "dilemma",
+        "tariff",
+        "exploitation",
+        "syllabus"
+      ],
+      "answer": "syllabus",
+      "explanationVi": "“syllabus” nghĩa là đề cương môn học. Câu đầy đủ: “The syllabus covers three topics.” (Đề cương gồm ba chủ đề.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10v-08",
+      "type": "mcq",
+      "prompt": "The actors attended a ___. (= buổi diễn tập)",
+      "options": [
+        "critic",
+        "pension",
+        "justice",
+        "rehearsal"
+      ],
+      "answer": "rehearsal",
+      "explanationVi": "“rehearsal” nghĩa là buổi diễn tập. Câu đầy đủ: “The actors attended a rehearsal.” (Các diễn viên dự buổi diễn tập.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10c-01",
+      "type": "mcq",
+      "prompt": "Painting is ___. (= lối thoát sáng tạo)",
+      "options": [
+        "cultural exchange",
+        "foreign direct investment",
+        "a creative outlet",
+        "lifelong learning"
+      ],
+      "answer": "a creative outlet",
+      "explanationVi": "“a creative outlet” nghĩa là lối thoát sáng tạo. Câu đầy đủ: “Painting is a creative outlet.” (Vẽ là lối thoát sáng tạo.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10c-02",
+      "type": "mcq",
+      "prompt": "___ has grown. (= thương mại toàn cầu)",
+      "options": [
+        "cultural exchange",
+        "life expectancy",
+        "a moral obligation",
+        "global trade"
+      ],
+      "answer": "global trade",
+      "explanationVi": "“global trade” nghĩa là thương mại toàn cầu. Câu đầy đủ: “Global trade has grown.” (Thương mại toàn cầu tăng.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10c-03",
+      "type": "mcq",
+      "prompt": "___. (= tỷ lệ sinh giảm)",
+      "options": [
+        "a declining birth rate",
+        "population growth",
+        "cultural exchange",
+        "a creative outlet"
+      ],
+      "answer": "a declining birth rate",
+      "explanationVi": "“a declining birth rate” nghĩa là tỷ lệ sinh giảm. Câu đầy đủ: “A declining birth rate.” (Tỷ lệ sinh giảm.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10c-04",
+      "type": "mcq",
+      "prompt": "___ slows. (= tăng dân số)",
+      "options": [
+        "a declining birth rate",
+        "population growth",
+        "foreign direct investment",
+        "academic performance"
+      ],
+      "answer": "population growth",
+      "explanationVi": "“population growth” nghĩa là tăng dân số. Câu đầy đủ: “Population growth slows.” (Tăng dân số chậm.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w10c-05",
+      "type": "mcq",
+      "prompt": "___. (= giải quyết phân biệt)",
+      "options": [
+        "tailor lessons to",
+        "fight for justice",
+        "tackle discrimination",
+        "pay admission"
+      ],
+      "answer": "tackle discrimination",
+      "explanationVi": "“tackle discrimination” nghĩa là giải quyết phân biệt. Câu đầy đủ: “Tackle discrimination.” (Giải quyết phân biệt.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

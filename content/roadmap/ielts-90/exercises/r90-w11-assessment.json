@@ -1,0 +1,441 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w11-assessment",
+  "title": "Kiểm tra tuần 11: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w11g-01",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I've been learning Spanish ___ about a year.",
+      "options": [
+        "during",
+        "for",
+        "since",
+        "from"
+      ],
+      "answer": "for",
+      "explanationVi": "for + khoảng thời gian."
+    },
+    {
+      "key": "r90-w11g-02",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I go to ___ gym near my office twice a week.",
+      "options": [
+        "some",
+        "an",
+        "(no article)",
+        "a"
+      ],
+      "answer": "a",
+      "explanationVi": "Danh từ đếm được số ít nhắc lần đầu cần a."
+    },
+    {
+      "key": "r90-w11g-03",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Robots ___ well replace some jobs in the future.",
+      "options": [
+        "may",
+        "must",
+        "can to",
+        "are"
+      ],
+      "answer": "may",
+      "explanationVi": "may well = rất có thể."
+    },
+    {
+      "key": "r90-w11g-04",
+      "skillTags": [
+        "grammar.speculation"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "It is unlikely ___ people will stop travelling.",
+      "answer": [
+        "that"
+      ],
+      "explanationVi": "It is unlikely that + mệnh đề."
+    },
+    {
+      "key": "r90-w11g-05",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She enjoys reading, swimming and ___.",
+      "options": [
+        "to cook",
+        "cook",
+        "cooked",
+        "cooking"
+      ],
+      "answer": "cooking",
+      "explanationVi": "Cấu trúc song song: các V-ing."
+    },
+    {
+      "key": "r90-w11g-06",
+      "skillTags": [
+        "grammar.parallel"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The job is well paid but ___.",
+      "options": [
+        "stressfully",
+        "stressful",
+        "with stress a lot",
+        "it stresses"
+      ],
+      "answer": "stressful",
+      "explanationVi": "Song song: tính từ nối với tính từ."
+    },
+    {
+      "key": "r90-w11g-07",
+      "skillTags": [
+        "grammar.linking"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Tell me about it from your ___ of view.",
+      "options": [
+        "part",
+        "side",
+        "look",
+        "point"
+      ],
+      "answer": "point",
+      "explanationVi": "point of view = quan điểm."
+    },
+    {
+      "key": "r90-w11g-08",
+      "skillTags": [
+        "grammar.linking"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "What I mean ___ that everyone deserves a chance.",
+      "answer": [
+        "is"
+      ],
+      "explanationVi": "Mệnh đề What I mean làm chủ ngữ số ít."
+    },
+    {
+      "key": "r90-w11g-09",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The cost of living in big cities ___ rising.",
+      "options": [
+        "are",
+        "keep",
+        "keeps",
+        "have kept"
+      ],
+      "answer": "keeps",
+      "explanationVi": "Danh từ chính là the cost."
+    },
+    {
+      "key": "r90-w11g-10",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Imagine you ___ the president. What would you change?",
+      "options": [
+        "will be",
+        "had been",
+        "were",
+        "have been"
+      ],
+      "answer": "were",
+      "explanationVi": "Tình huống giả định: were."
+    },
+    {
+      "key": "r90-w11g-11",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "When I was at school, I have played football every day.",
+      "options": [
+        "When",
+        "at school",
+        "have played",
+        "every day"
+      ],
+      "answer": "have played",
+      "explanationVi": "Giai đoạn đã qua: played hoặc used to play."
+    },
+    {
+      "key": "r90-w11g-12",
+      "skillTags": [
+        "grammar.comparison"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "No city in Vietnam is bigger than Ho Chi Minh City.",
+      "lead": "Ho Chi Minh City is",
+      "answer": [
+        "Ho Chi Minh City is the biggest city in Vietnam"
+      ],
+      "explanationVi": "So sánh hơn với no = so sánh nhất."
+    },
+    {
+      "key": "r90-w11v-01",
+      "type": "mcq",
+      "prompt": "___ has risen. (= năng suất)",
+      "options": [
+        "civilisation",
+        "productivity",
+        "prescription",
+        "merger"
+      ],
+      "answer": "productivity",
+      "explanationVi": "“productivity” nghĩa là năng suất. Câu đầy đủ: “Productivity has risen.” (Năng suất đã tăng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11v-02",
+      "type": "mcq",
+      "prompt": "An ___ of poems. (= tuyển tập)",
+      "options": [
+        "civilisation",
+        "ecosystem",
+        "anthology",
+        "autobiography"
+      ],
+      "answer": "anthology",
+      "explanationVi": "“anthology” nghĩa là tuyển tập. Câu đầy đủ: “An anthology of poems.” (Tuyển tập thơ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11v-03",
+      "type": "mcq",
+      "prompt": "Efforts to ___ the temple continue. (= bảo tồn)",
+      "options": [
+        "mitigate",
+        "preserve",
+        "restore",
+        "excavate"
+      ],
+      "answer": "preserve",
+      "explanationVi": "“preserve” nghĩa là bảo tồn. Câu đầy đủ: “Efforts to preserve the temple continue.” (Nỗ lực bảo tồn ngôi đền vẫn tiếp tục.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11v-04",
+      "type": "mcq",
+      "prompt": "The ___ created a giant. (= vụ sáp nhập)",
+      "options": [
+        "symptom",
+        "prescription",
+        "merger",
+        "narrative"
+      ],
+      "answer": "merger",
+      "explanationVi": "“merger” nghĩa là vụ sáp nhập. Câu đầy đủ: “The merger created a giant.” (Vụ sáp nhập tạo ra ông lớn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11v-05",
+      "type": "mcq",
+      "prompt": "An early ___ can save lives. (= chẩn đoán)",
+      "options": [
+        "diagnosis",
+        "narrative",
+        "strategy",
+        "symptom"
+      ],
+      "answer": "diagnosis",
+      "explanationVi": "“diagnosis” nghĩa là chẩn đoán. Câu đầy đủ: “An early diagnosis can save lives.” (Chẩn đoán sớm có thể cứu sống nhiều người.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11v-06",
+      "type": "mcq",
+      "prompt": "We should reduce our ___. (= dấu chân carbon)",
+      "options": [
+        "protagonist",
+        "carbon footprint",
+        "productivity",
+        "biodiversity"
+      ],
+      "answer": "carbon footprint",
+      "explanationVi": "“carbon footprint” nghĩa là dấu chân carbon. Câu đầy đủ: “We should reduce our carbon footprint.” (Chúng ta nên giảm dấu chân carbon.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11v-07",
+      "type": "mcq",
+      "prompt": "The firm changed its ___. (= chiến lược)",
+      "options": [
+        "strategy",
+        "diagnosis",
+        "stakeholder",
+        "artefact"
+      ],
+      "answer": "strategy",
+      "explanationVi": "“strategy” nghĩa là chiến lược. Câu đầy đủ: “The firm changed its strategy.” (Công ty đổi chiến lược.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11v-08",
+      "type": "mcq",
+      "prompt": "A new ___ was developed in 2020. (= vắc-xin)",
+      "options": [
+        "anthology",
+        "vaccine",
+        "metaphor",
+        "civilisation"
+      ],
+      "answer": "vaccine",
+      "explanationVi": "“vaccine” nghĩa là vắc-xin. Câu đầy đủ: “A new vaccine was developed in 2020.” (Một loại vắc-xin mới được phát triển năm 2020.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11c-01",
+      "type": "mcq",
+      "prompt": "He will ___. (= đi vào lịch sử)",
+      "options": [
+        "preserve biodiversity",
+        "go down in history",
+        "meet demand",
+        "combat climate change"
+      ],
+      "answer": "go down in history",
+      "explanationVi": "“go down in history” nghĩa là đi vào lịch sử. Câu đầy đủ: “He will go down in history.” (Ông sẽ đi vào lịch sử.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11c-02",
+      "type": "mcq",
+      "prompt": "It was ___. (= bước ngoặt)",
+      "options": [
+        "a turning point",
+        "a gripping narrative",
+        "a literary masterpiece",
+        "prescribe medication"
+      ],
+      "answer": "a turning point",
+      "explanationVi": "“a turning point” nghĩa là bước ngoặt. Câu đầy đủ: “It was a turning point.” (Đó là bước ngoặt.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11c-03",
+      "type": "mcq",
+      "prompt": "___. (= giành lợi thế cạnh tranh)",
+      "options": [
+        "publish a novel",
+        "prescribe medication",
+        "go down in history",
+        "gain a competitive edge"
+      ],
+      "answer": "gain a competitive edge",
+      "explanationVi": "“gain a competitive edge” nghĩa là giành lợi thế cạnh tranh. Câu đầy đủ: “Gain a competitive edge.” (Giành lợi thế.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11c-04",
+      "type": "mcq",
+      "prompt": "Which phrase means “định hình lịch sử”?",
+      "options": [
+        "shape history",
+        "gain a competitive edge",
+        "go down in history",
+        "meet demand"
+      ],
+      "answer": "shape history",
+      "explanationVi": "“shape history” nghĩa là định hình lịch sử. Câu đầy đủ: “Leaders shape history.” (Lãnh đạo định hình lịch sử.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w11c-05",
+      "type": "mcq",
+      "prompt": "___. (= tăng năng suất)",
+      "options": [
+        "boost productivity",
+        "make a full recovery",
+        "combat climate change",
+        "go down in history"
+      ],
+      "answer": "boost productivity",
+      "explanationVi": "“boost productivity” nghĩa là tăng năng suất. Câu đầy đủ: “Boost productivity.” (Tăng năng suất.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

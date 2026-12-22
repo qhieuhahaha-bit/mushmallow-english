@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 5,
+  "titleEn": "Complex Grammar",
+  "titleVi": "Ngữ pháp phức",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 29,
+      "type": "learn",
+      "titleEn": "Perfect Tenses and Tense Consistency",
+      "titleVi": "Thì hoàn thành và nhất quán về thì",
+      "goalVi": "Sắp xếp các sự việc quá khứ bằng quá khứ hoàn thành.",
+      "area": "grammar.tenses",
+      "lesson": "iu-perfect-aspects",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-emergency",
+        "words": [
+          "emergency",
+          "ambulance",
+          "firefighter",
+          "injure",
+          "crash"
+        ],
+        "collocations": [
+          "call an ambulance",
+          "raise the alarm",
+          "save a life"
+        ]
+      },
+      "quiz": "iu-perfect-aspects-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-an-emergency"
+        ],
+        "tipVi": "Kể việc xảy ra trước bằng had + V3."
+      }
+    },
+    {
+      "day": 30,
+      "type": "learn",
+      "titleEn": "Advanced Future Forms",
+      "titleVi": "Các dạng tương lai nâng cao",
+      "goalVi": "Dự đoán bằng tương lai tiếp diễn và tương lai hoàn thành.",
+      "area": "grammar.tenses",
+      "lesson": "iu-future-forms-advanced",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-science-i",
+        "words": [
+          "invention",
+          "discover",
+          "chemical",
+          "genetic",
+          "clone"
+        ],
+        "collocations": [
+          "do an experiment",
+          "make a discovery",
+          "prove a theory"
+        ]
+      },
+      "quiz": "iu-future-forms-advanced-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p3-technology"
+        ],
+        "tipVi": "Đưa ra một dự đoán bắt đầu bằng By 2040…."
+      }
+    },
+    {
+      "day": 31,
+      "type": "learn",
+      "titleEn": "Advanced Relative Clauses",
+      "titleVi": "Mệnh đề quan hệ nâng cao",
+      "goalVi": "Bình luận cả câu bằng which, dùng whom sau giới từ.",
+      "area": "grammar.relative",
+      "lesson": "iu-relative-clauses-advanced",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-culture",
+        "words": [
+          "ceremony",
+          "folk",
+          "author",
+          "novel",
+          "poem"
+        ],
+        "collocations": [
+          "hold an exhibition",
+          "a live performance",
+          "pass on traditions"
+        ]
+      },
+      "quiz": "iu-relative-clauses-advanced-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p3-tourism"
+        ],
+        "tipVi": "Thêm một nhận xét bằng …, which means that…."
+      }
+    },
+    {
+      "day": 32,
+      "type": "learn",
+      "titleEn": "Participle Clauses",
+      "titleVi": "Mệnh đề phân từ",
+      "goalVi": "Rút gọn câu mà vẫn rõ chủ ngữ.",
+      "area": "grammar.relative",
+      "lesson": "iu-participle-clauses",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-community-i",
+        "words": [
+          "resident",
+          "vandalism",
+          "renovate",
+          "petition",
+          "neighbourly"
+        ],
+        "collocations": [
+          "community spirit",
+          "local council",
+          "lend a hand"
+        ]
+      },
+      "quiz": "iu-participle-clauses-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p1-community"
+        ],
+        "tipVi": "Mở một câu bằng Having + V3 hoặc V-ing."
+      }
+    },
+    {
+      "day": 33,
+      "type": "learn",
+      "titleEn": "Gerund or Infinitive: Changes in Meaning",
+      "titleVi": "V-ing hay to V: đổi nghĩa",
+      "goalVi": "Phân biệt stop doing và stop to do, remember doing và remember to do.",
+      "area": "grammar.gerund_infinitive",
+      "lesson": "iu-gerund-infinitive-meaning",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-sport",
+        "words": [
+          "athlete",
+          "tournament",
+          "opponent",
+          "stamina",
+          "injury"
+        ],
+        "collocations": [
+          "play a match",
+          "win a medal",
+          "break a record"
+        ]
+      },
+      "quiz": "iu-gerund-infinitive-meaning-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p1-health"
+        ],
+        "tipVi": "Nói về một thói quen bạn đã bỏ, dùng stop + V-ing."
+      }
+    },
+    {
+      "day": 34,
+      "type": "review",
+      "titleEn": "Weekly Revision 5",
+      "titleVi": "Ôn tập tuần 5",
+      "goalVi": "Ôn ngữ pháp phức của tuần.",
+      "review": {
+        "weeks": [
+          5
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ii-sp-p3-energy"
+        ],
+        "tipVi": "Mỗi câu trả lời Part 3 có ý chính, lý do và ví dụ."
+      }
+    },
+    {
+      "day": 35,
+      "type": "assessment",
+      "titleEn": "Weekly Assessment 5",
+      "titleVi": "Kiểm tra tuần 5",
+      "goalVi": "Kiểm tra thì hoàn thành, mệnh đề quan hệ và phân từ.",
+      "review": {
+        "weeks": [
+          5
+        ]
+      },
+      "quiz": "r90-w05-assessment",
+      "paraphrase": [
+        {
+          "en": "After I had finished my exams, I went travelling.",
+          "sample": "Having finished my exams, I went travelling.",
+          "noteVi": "After + had V3 = Having V3."
+        },
+        {
+          "en": "I forgot that I had met him before.",
+          "sample": "I did not remember meeting him before.",
+          "noteVi": "forgot that = did not remember + V-ing."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-advertisement"
+        ],
+        "tipVi": "Dùng quá khứ hoàn thành một lần khi kể lại quảng cáo."
+      }
+    }
+  ]
+}

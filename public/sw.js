@@ -12,7 +12,7 @@ const OFFLINE_URL = "/offline";
 
 const PRIVATE = [
   "/dashboard", "/review", "/notebook", "/mistakes", "/onboarding", "/settings",
-  "/attempts", "/tests/history", "/login", "/signup", "/forgot-password", "/auth", "/api",
+  "/attempts", "/tests/history", "/roadmap", "/login", "/signup", "/forgot-password", "/auth", "/api",
 ];
 const isPrivate = (path) => PRIVATE.some((p) => path === p || path.startsWith(p + "/"));
 

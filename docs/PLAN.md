@@ -478,6 +478,12 @@ Mỗi phase kết thúc bằng: kiểm tra code (lint, type-check), chạy thử
 
 Nội dung cho lớp 7–12 và các cấp IELTS còn lại sẽ được bổ sung song song từ Phase 3 trở đi theo từng đợt, mỗi đợt đều qua `content:validate`.
 
+### Phase 10: Lộ trình IELTS 90 ngày (band 5.0 → mục tiêu 6.5–7.0+)
+
+- **Đã có**: kiểm tra đầu vào 25 câu, 90 ngày học (12 tuần và 6 ngày cuối khoá), phiên học 30 phút có đồng hồ và lưu tiến độ, kiểm tra tuần, bài cuối khoá cùng 10 mảng với đầu vào, báo cáo tiến bộ, thẻ lộ trình trên Bảng điều khiển.
+- **Chưa làm, chờ duyệt**: AI Speaking Studio (ghi âm, nghe lại, chuyển giọng nói thành văn bản, tô lỗi theo màu, câu mẫu theo band, lịch sử nói), thư viện collocation theo loại, mở rộng các bài ngữ pháp cũ lên 15 ví dụ và 15–20 câu.
+- Lịch ôn từ dùng FSRS thay cho mốc cố định 1/3/7/14/30 ngày.
+
 ---
 
 ## 9. Offline và online

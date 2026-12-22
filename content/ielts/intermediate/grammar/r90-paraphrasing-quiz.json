@@ -1,0 +1,152 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-paraphrasing-quiz",
+  "title": "Kiểm tra: Diễn đạt lại và tránh lặp từ",
+  "focus": "grammar",
+  "instructions": "Chọn đáp án đúng, điền từ hoặc viết lại câu.",
+  "position": 114,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-paraphrasing-q1",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Choose the best paraphrase: “I like cooking.”",
+      "options": [
+        "I am used to cooking.",
+        "I am good at cooking.",
+        "I am keen on cooking.",
+        "I have to cook."
+      ],
+      "answer": "I am keen on cooking.",
+      "explanationVi": "keen on = thích. Các câu khác đổi nghĩa."
+    },
+    {
+      "key": "r90-paraphrasing-q2",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Choose the best paraphrase: “Not many people cycle to work.”",
+      "options": [
+        "A few people go to work by bike.",
+        "Most people cycle to work.",
+        "Nobody cycles to work.",
+        "Few people go to work by bike."
+      ],
+      "answer": "Few people go to work by bike.",
+      "explanationVi": "not many = few (ít). a few mang nghĩa tích cực: có một vài."
+    },
+    {
+      "key": "r90-paraphrasing-q3",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Choose the word that keeps the meaning: “Houses here are not expensive, so many families can live here.” → “Houses here are ___.”",
+      "options": [
+        "poor",
+        "affordable",
+        "worthless",
+        "small"
+      ],
+      "answer": "affordable",
+      "explanationVi": "affordable = giá vừa túi tiền; worthless nghĩa là vô giá trị."
+    },
+    {
+      "key": "r90-paraphrasing-q4",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Public transport is cheap; ___, almost everyone can use it.",
+      "options": [
+        "in other words",
+        "for example of",
+        "even so",
+        "on the other hand"
+      ],
+      "answer": "in other words",
+      "explanationVi": "in other words giới thiệu câu diễn đạt lại."
+    },
+    {
+      "key": "r90-paraphrasing-q5",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "The population grew rapidly. = There was a rapid ___ in the population. (grow)",
+      "answer": [
+        "growth"
+      ],
+      "explanationVi": "Đổi động từ grow thành danh từ growth."
+    },
+    {
+      "key": "r90-paraphrasing-q6",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "I wanted to buy a car, but I could not afford to do ___.",
+      "answer": [
+        "so"
+      ],
+      "explanationVi": "do so thay cho buy a car, tránh lặp."
+    },
+    {
+      "key": "r90-paraphrasing-q7",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "The weather was delicious, so we had lunch in the garden.",
+      "options": [
+        "weather",
+        "delicious",
+        "had",
+        "in the garden"
+      ],
+      "answer": "delicious",
+      "explanationVi": "delicious chỉ dùng cho đồ ăn, thức uống; nói lovely weather."
+    },
+    {
+      "key": "r90-paraphrasing-q8",
+      "skillTags": [
+        "grammar.paraphrase"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "They opened the new library last year.",
+      "lead": "The new library",
+      "answer": [
+        "The new library was opened last year"
+      ],
+      "explanationVi": "Đổi câu chủ động sang bị động mà giữ nguyên nghĩa."
+    }
+  ],
+  "lessonSlug": "r90-paraphrasing"
+}

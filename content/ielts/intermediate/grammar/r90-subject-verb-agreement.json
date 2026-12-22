@@ -1,0 +1,367 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "grammar",
+  "position": 52,
+  "estMinutes": 20,
+  "tags": [
+    "subject verb agreement",
+    "chủ ngữ",
+    "động từ số ít",
+    "động từ số nhiều"
+  ],
+  "slug": "r90-subject-verb-agreement",
+  "titleEn": "Subject–Verb Agreement",
+  "titleVi": "Sự hoà hợp giữa chủ ngữ và động từ",
+  "summary": "Tìm đúng danh từ chính của chủ ngữ rồi mới chia động từ, kể cả khi chủ ngữ dài hoặc có everyone, the number of, there is.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Vì sao cần học"
+    },
+    {
+      "type": "paragraph",
+      "text": "Đây là lỗi xuất hiện nhiều nhất trong bài nói band 5, vì động từ tiếng Việt không đổi theo chủ ngữ. Thiếu -s ở ngôi thứ ba số ít khiến điểm Grammatical Range and Accuracy khó lên 6."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lý thuyết"
+    },
+    {
+      "type": "formula",
+      "title": "Quy tắc gốc",
+      "rows": [
+        {
+          "label": "Số ít",
+          "parts": [
+            "He / She / It / danh từ số ít",
+            "V-s/es"
+          ]
+        },
+        {
+          "label": "Số nhiều",
+          "parts": [
+            "I / You / We / They / danh từ số nhiều",
+            "V"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Bước quan trọng nhất:** gạch bỏ phần bổ nghĩa đứng sau danh từ chính. Trong *The quality of the roads is poor*, danh từ chính là *quality*, không phải *roads*."
+    },
+    {
+      "type": "table",
+      "caption": "Các chủ ngữ dễ nhầm",
+      "headers": [
+        "Chủ ngữ",
+        "Động từ",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "everyone, someone, nobody, each, every + N",
+          "số ít",
+          "Everyone wants a good job."
+        ],
+        [
+          "the number of + N số nhiều",
+          "số ít",
+          "The number of cars is rising."
+        ],
+        [
+          "a number of + N số nhiều",
+          "số nhiều",
+          "A number of people are against it."
+        ],
+        [
+          "danh từ không đếm được: information, advice, equipment",
+          "số ít",
+          "The information was useful."
+        ],
+        [
+          "people, police, children",
+          "số nhiều",
+          "People here are friendly."
+        ],
+        [
+          "tiền, thời gian, khoảng cách xem như một khối",
+          "số ít",
+          "Two hours is enough."
+        ],
+        [
+          "either A or B / neither A nor B",
+          "theo danh từ gần động từ nhất",
+          "Neither my parents nor my brother likes cats."
+        ],
+        [
+          "V-ing làm chủ ngữ",
+          "số ít",
+          "Learning languages takes time."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "There is / There are",
+      "text": "Động từ hoà hợp với danh từ đứng ngay sau: *There is a park and two schools*, *There are two schools and a park*. Trong hội thoại, người bản ngữ hay nói *There’s lots of…*, nhưng khi thi bạn nên nói *There are lots of…*."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Danh từ tập hợp",
+      "text": "*family, team, government* thường đi với động từ số ít. Tiếng Anh Anh cũng chấp nhận số nhiều khi nghĩ đến từng thành viên: *My family are all tall.*"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Ví dụ"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cơ bản"
+    },
+    {
+      "type": "example",
+      "en": "My sister works in a hospital.",
+      "vi": "Chị tôi làm việc ở bệnh viện.",
+      "highlight": [
+        "sister works"
+      ],
+      "analysis": [],
+      "comment": "Chủ ngữ số ít, thêm -s."
+    },
+    {
+      "type": "example",
+      "en": "My parents live in the countryside.",
+      "vi": "Bố mẹ tôi sống ở quê.",
+      "highlight": [
+        "parents live"
+      ],
+      "analysis": [],
+      "comment": "Chủ ngữ số nhiều, không thêm -s."
+    },
+    {
+      "type": "example",
+      "en": "Everyone in my class likes our teacher.",
+      "vi": "Mọi người trong lớp tôi đều quý cô giáo.",
+      "highlight": [
+        "Everyone",
+        "likes"
+      ],
+      "analysis": [],
+      "comment": "everyone nghĩa là số nhiều nhưng ngữ pháp là số ít."
+    },
+    {
+      "type": "example",
+      "en": "There are many cafés near my house.",
+      "vi": "Gần nhà tôi có nhiều quán cà phê.",
+      "highlight": [
+        "are many cafés"
+      ],
+      "analysis": [],
+      "comment": "Danh từ sau there be là số nhiều."
+    },
+    {
+      "type": "example",
+      "en": "She does not eat meat.",
+      "vi": "Cô ấy không ăn thịt.",
+      "highlight": [
+        "does not eat"
+      ],
+      "analysis": [],
+      "comment": "does đã mang dấu hiệu số ít, nên eat ở dạng nguyên mẫu."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Trung cấp"
+    },
+    {
+      "type": "example",
+      "en": "The people in my neighbourhood are very helpful.",
+      "vi": "Người dân khu tôi rất hay giúp đỡ nhau.",
+      "highlight": [
+        "people",
+        "are"
+      ],
+      "analysis": [],
+      "comment": "people là số nhiều; bỏ qua cụm in my neighbourhood."
+    },
+    {
+      "type": "example",
+      "en": "The number of motorbikes in Hanoi is increasing.",
+      "vi": "Số lượng xe máy ở Hà Nội đang tăng.",
+      "highlight": [
+        "The number",
+        "is"
+      ],
+      "analysis": [],
+      "comment": "Danh từ chính là number nên động từ số ít."
+    },
+    {
+      "type": "example",
+      "en": "One of my best friends lives abroad.",
+      "vi": "Một trong những người bạn thân của tôi sống ở nước ngoài.",
+      "highlight": [
+        "One",
+        "lives"
+      ],
+      "analysis": [],
+      "comment": "Danh từ chính là One, dù friends đứng gần động từ."
+    },
+    {
+      "type": "example",
+      "en": "Watching films in English helps me learn new words.",
+      "vi": "Xem phim tiếng Anh giúp tôi học từ mới.",
+      "highlight": [
+        "Watching",
+        "helps"
+      ],
+      "analysis": [],
+      "comment": "Cụm V-ing làm chủ ngữ tính là số ít."
+    },
+    {
+      "type": "example",
+      "en": "The advice my teacher gave me was really useful.",
+      "vi": "Lời khuyên cô giáo cho tôi thật sự hữu ích.",
+      "highlight": [
+        "advice",
+        "was"
+      ],
+      "analysis": [],
+      "comment": "advice không đếm được, luôn đi với động từ số ít."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Nâng cao"
+    },
+    {
+      "type": "example",
+      "en": "What worries most parents is the amount of time their children spend online.",
+      "vi": "Điều khiến phần lớn phụ huynh lo là lượng thời gian con họ ở trên mạng.",
+      "highlight": [
+        "What worries most parents is"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề What… làm chủ ngữ tính là số ít."
+    },
+    {
+      "type": "example",
+      "en": "A growing number of young people are choosing to work freelance.",
+      "vi": "Ngày càng nhiều người trẻ chọn làm việc tự do.",
+      "highlight": [
+        "A growing number of young people are"
+      ],
+      "analysis": [],
+      "comment": "a number of = many, nên động từ số nhiều. Khác hẳn the number of."
+    },
+    {
+      "type": "example",
+      "en": "Neither the schools nor the government has found a good solution.",
+      "vi": "Cả nhà trường lẫn chính phủ đều chưa tìm ra giải pháp tốt.",
+      "highlight": [
+        "the government has"
+      ],
+      "analysis": [],
+      "comment": "Động từ theo danh từ gần nhất: the government."
+    },
+    {
+      "type": "example",
+      "en": "The benefits of living in a big city outweigh the drawbacks, in my opinion.",
+      "vi": "Theo tôi, lợi ích của việc sống ở thành phố lớn vượt trội so với bất lợi.",
+      "highlight": [
+        "benefits",
+        "outweigh"
+      ],
+      "analysis": [],
+      "comment": "Danh từ chính là benefits (số nhiều), không phải city."
+    },
+    {
+      "type": "example",
+      "en": "Each of these options has its own advantages, which makes the decision difficult.",
+      "vi": "Mỗi lựa chọn đều có ưu điểm riêng, khiến việc quyết định trở nên khó.",
+      "highlight": [
+        "Each",
+        "has",
+        "which makes"
+      ],
+      "analysis": [],
+      "comment": "Each là số ít; which thay cho cả mệnh đề trước nên cũng đi với makes."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi sai thường gặp của người Việt"
+    },
+    {
+      "type": "mistake",
+      "wrong": "My father like watching football.",
+      "right": "My father likes watching football.",
+      "explanation": "Ngôi thứ ba số ít ở hiện tại đơn cần -s. Hãy luyện phát âm rõ âm cuối này."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Everybody have a smartphone nowadays.",
+      "right": "Everybody has a smartphone nowadays.",
+      "explanation": "Tiếng Việt “mọi người” gợi số nhiều, nhưng everybody đi với động từ số ít."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The price of houses are too high.",
+      "right": "The price of houses is too high.",
+      "explanation": "Danh từ chính là price, không phải houses."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Dùng trong IELTS Speaking"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Phần",
+        "Câu hỏi",
+        "Trả lời mẫu"
+      ],
+      "rows": [
+        [
+          "Part 1",
+          "Tell me about your family.",
+          "There are four people in my family. My mother teaches maths, and my father runs a small shop."
+        ],
+        [
+          "Part 2",
+          "Describe a person you admire.",
+          "One of the things that impresses me most about her is how calm she always stays."
+        ],
+        [
+          "Part 3",
+          "Why do people move to cities?",
+          "I think the number of good jobs is the main reason, although the cost of living there keeps rising."
+        ]
+      ]
+    }
+  ]
+}

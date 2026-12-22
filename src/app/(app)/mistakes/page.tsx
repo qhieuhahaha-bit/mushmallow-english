@@ -8,7 +8,7 @@ import { MistakeReview } from "@/components/review/mistake-review";
 import { EmptyState } from "@/components/states/empty-state";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { exerciseHref } from "@/lib/content/repository";
+import { exerciseHref } from "@/lib/content/exercise-href";
 import { getMistakes } from "@/lib/learning/mistakes";
 
 export const metadata: Metadata = { title: "Sổ lỗi sai" };

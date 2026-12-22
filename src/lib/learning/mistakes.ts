@@ -4,8 +4,10 @@ import { cache } from "react";
 
 import { getCurrentUser } from "@/lib/auth/dal";
 import { getBundle, toPublicQuestion, type PublicQuestion } from "@/lib/content/repository";
+import { roadmapTestSlugs } from "@/lib/content/roadmap";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
+import { outsideSessions } from "./roadmap-core";
 import { minutesByDay, recommend, weakTags, type Recommendation } from "./mistakes-core";
 
 export interface MistakeItem {
@@ -79,23 +81,29 @@ export interface Analytics {
   dueCards: number;
 }
 
-/** Numbers for the dashboard; null for guests. Study time counts submitted attempts and games. */
+/** Numbers for the dashboard; null for guests. Study time counts the programme's timer, submitted attempts and games. */
 export const getAnalytics = cache(async (): Promise<Analytics | null> => {
   const user = await getCurrentUser();
   const supabase = await createSupabaseServerClient();
   if (!user || !supabase) return null;
   const since = new Date(Date.now() - 8 * 86400_000).toISOString();
-  const [attempts, games, stats, done, mistakes, cards] = await Promise.all([
+  const [attempts, games, stats, done, mistakes, cards, sessions] = await Promise.all([
     supabase.from("attempts").select("submitted_at, time_spent_s").eq("user_id", user.id).gte("submitted_at", since),
     supabase.from("game_sessions").select("created_at, duration_s").eq("user_id", user.id).gte("created_at", since),
     supabase.from("user_skill_stats").select("skill_tag, answered, correct").eq("user_id", user.id),
     supabase.from("attempts").select("exercises(slug)").eq("user_id", user.id).not("submitted_at", "is", null).limit(500),
     supabase.from("mistakes").select("next_review_at").eq("user_id", user.id).is("resolved_at", null),
     supabase.from("srs_cards").select("id", { count: "exact", head: true }).eq("user_id", user.id).lte("due", new Date().toISOString()),
+    supabase.from("study_sessions").select("started_at, ended_at").eq("user_id", user.id).not("ended_at", "is", null).gte("started_at", since),
   ]);
+  const spans = ((sessions.data ?? []) as { started_at: string; ended_at: string }[]).map((s) => ({ start: s.started_at, end: s.ended_at }));
 
   const rows = [
-    ...(attempts.data ?? []).flatMap((a) => (a.submitted_at ? [{ at: a.submitted_at as string, seconds: a.time_spent_s ?? 0 }] : [])),
+    ...outsideSessions(
+      (attempts.data ?? []).flatMap((a) => (a.submitted_at ? [{ at: a.submitted_at as string, seconds: a.time_spent_s ?? 0 }] : [])),
+      spans,
+    ),
+    ...spans.map((s) => ({ at: s.end, seconds: (new Date(s.end).getTime() - new Date(s.start).getTime()) / 1000 })),
     ...(games.data ?? []).map((g) => ({ at: g.created_at as string, seconds: g.duration_s ?? 0 })),
   ];
   const week = minutesByDay(rows, 7, new Date());
@@ -105,7 +113,7 @@ export const getAnalytics = cache(async (): Promise<Analytics | null> => {
   const doneSlugs = new Set(
     ((done.data ?? []) as unknown as { exercises: { slug: string } | null }[]).flatMap((r) => (r.exercises ? [r.exercises.slug] : [])),
   );
-  const partOfTest = new Set(getBundle().tests.flatMap((t) => t.parts));
+  const partOfTest = new Set([...getBundle().tests.flatMap((t) => t.parts), ...roadmapTestSlugs()]);
   const candidates = getBundle()
     .exercises.filter((e) => !partOfTest.has(e.slug))
     .map((e) => ({ slug: e.slug, title: e.title, tags: e.questions.flatMap((q) => q.skillTags ?? []) }));

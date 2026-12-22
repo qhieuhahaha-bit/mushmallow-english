@@ -540,6 +540,91 @@ export const promptFileSchema = z.object({
 });
 export type PromptFile = z.infer<typeof promptFileSchema>;
 
+/* --------------------------- 90-day IELTS programme -------------------------- */
+
+/** The whole programme: phases, the grammar areas it tracks and its opening and closing tests. */
+export const roadmapFileSchema = z.object({
+  kind: z.literal("roadmap"),
+  slug,
+  titleEn: text,
+  titleVi: text,
+  phases: z
+    .array(
+      z.object({
+        phase: z.number().int().min(1),
+        titleEn: text,
+        titleVi: text,
+        goalVi: text,
+        weeks: z.array(z.number().int().min(1)).min(1),
+      }),
+    )
+    .min(1),
+  /** Skill tags compared between the placement test and the final test. */
+  areas: z.array(z.object({ tag: text, titleVi: text })).min(1),
+  /** Exercise slugs. */
+  placement: slug,
+  final: slug,
+  meta: contentMetaSchema,
+});
+export type RoadmapFile = z.infer<typeof roadmapFileSchema>;
+
+export const ROADMAP_DAY_TYPES = [
+  "learn",
+  "vocabulary",
+  "review",
+  "assessment",
+  "consolidation",
+  "mock",
+  "final",
+] as const;
+
+export const roadmapDaySchema = z.object({
+  day: z.number().int().min(1).max(90),
+  type: z.enum(ROADMAP_DAY_TYPES),
+  titleEn: text,
+  titleVi: text,
+  goalVi: text,
+  /** Area (skill tag) this day trains, for recommendations after the placement test. */
+  area: z.string().optional(),
+  /** Lesson read in the grammar step, and lessons worth a look afterwards. */
+  lesson: slug.optional(),
+  related: z.array(slug).default([]),
+  /** Exercise done as the mini-test. */
+  quiz: slug.optional(),
+  /** New words of the day: headwords from one IELTS topic. */
+  vocab: z
+    .object({
+      level: levelCodeSchema,
+      topic: slug,
+      words: z.array(text).default([]),
+      collocations: z.array(text).default([]),
+      phrasalVerbs: z.array(text).default([]),
+    })
+    .optional(),
+  /** Weeks whose words are revised, optionally one kind only. */
+  review: z
+    .object({
+      weeks: z.array(z.number().int().min(1)).min(1),
+      only: z.enum(["words", "collocations"]).optional(),
+    })
+    .optional(),
+  /** Short writing task: say the same thing another way, then compare with a sample. */
+  paraphrase: z.array(z.object({ en: text, sample: text, noteVi: text })).default([]),
+  speaking: z.object({ prompts: z.array(slug).min(1), tipVi: text }).optional(),
+});
+export type RoadmapDay = z.infer<typeof roadmapDaySchema>;
+
+export const roadmapWeekFileSchema = z.object({
+  kind: z.literal("roadmap_week"),
+  roadmap: slug,
+  week: z.number().int().min(1),
+  titleEn: text,
+  titleVi: text,
+  days: z.array(roadmapDaySchema).min(1).max(7),
+  meta: contentMetaSchema,
+});
+export type RoadmapWeekFile = z.infer<typeof roadmapWeekFileSchema>;
+
 export const contentFileSchema = z.discriminatedUnion("kind", [
   unitsFileSchema,
   lessonFileSchema,
@@ -547,5 +632,7 @@ export const contentFileSchema = z.discriminatedUnion("kind", [
   exerciseFileSchema,
   testFileSchema,
   promptFileSchema,
+  roadmapFileSchema,
+  roadmapWeekFileSchema,
 ]);
 export type ContentFile = z.infer<typeof contentFileSchema>;

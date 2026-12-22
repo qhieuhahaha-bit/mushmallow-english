@@ -17,6 +17,7 @@ import {
   NotebookPen,
   PenLine,
   Repeat2,
+  Route,
   Settings,
   Shapes,
   Sparkles,
@@ -62,6 +63,14 @@ export const NAV_GROUPS: NavGroup[] = [
   {
     title: "Học tập",
     items: [
+      {
+        title: "Lộ trình 90 ngày",
+        keywords: ["roadmap", "90 day", "lộ trình", "speaking", "band 7", "hôm nay học gì"],
+        href: "/roadmap",
+        icon: Route,
+        tone: "butter",
+        phase: 10,
+      },
       {
         title: "English Foundation",
         keywords: ["tiếng anh phổ thông", "lớp 6", "lớp 12", "grade"],
@@ -145,10 +154,10 @@ export const ALL_NAV_ITEMS = NAV_GROUPS.flatMap((g) => g.items);
 /** Bottom navigation on phones: the five most used destinations. */
 export const MOBILE_NAV: Pick<NavItem, "title" | "href" | "icon">[] = [
   { title: "Tổng quan", href: "/dashboard", icon: LayoutDashboard },
+  { title: "Lộ trình", href: "/roadmap", icon: Route },
   { title: "Phổ thông", href: "/foundation", icon: BookOpenText },
   { title: "IELTS", href: "/ielts", icon: GraduationCap },
   { title: "Ôn tập", href: "/review", icon: Repeat2 },
-  { title: "Đề thi", href: "/tests", icon: ClipboardCheck },
 ];
 
 /* ---------------------------- English Foundation --------------------------- */
@@ -382,4 +391,5 @@ export const PHASES: Record<number, string> = {
   7: "AI Writing & Speaking Feedback",
   8: "Learning Analytics & Personalisation",
   9: "PWA, Responsive Optimization & Testing",
+  10: "90-Day IELTS Programme",
 };

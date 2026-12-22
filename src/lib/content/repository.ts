@@ -190,10 +190,3 @@ function shuffleStable<T>(items: T[], seed: string): T[] {
 }
 
 export type ExerciseSummary = Pick<ExerciseFile, "slug" | "title" | "focus" | "instructions"> & { count: number };
-
-/** URL of an exercise from its slug, wherever it lives. */
-export function exerciseHref(slug: string): string | null {
-  const e = getBundle().exercises.find((x) => x.slug === slug);
-  const grade = e && /^g(\d+)$/.exec(e.level)?.[1];
-  return grade ? `/foundation/${grade}/exercises/${slug}` : null;
-}

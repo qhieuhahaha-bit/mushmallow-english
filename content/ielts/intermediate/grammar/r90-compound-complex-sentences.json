@@ -1,0 +1,364 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "grammar",
+  "position": 56,
+  "estMinutes": 20,
+  "tags": [
+    "compound sentences",
+    "complex sentences",
+    "câu ghép",
+    "câu phức",
+    "mệnh đề phụ"
+  ],
+  "slug": "r90-compound-complex-sentences",
+  "titleEn": "Compound and Complex Sentences",
+  "titleVi": "Câu ghép và câu phức",
+  "summary": "Nối các câu đơn thành câu ghép và câu phức để trả lời dài hơn, rõ quan hệ ý hơn mà vẫn đúng ngữ pháp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Vì sao cần học"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mô tả công khai của IELTS yêu cầu “a mix of simple and complex structures” từ band 6. Chỉ dùng câu đơn sẽ giới hạn điểm, kể cả khi không có lỗi."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lý thuyết"
+    },
+    {
+      "type": "formula",
+      "title": "Công thức",
+      "rows": [
+        {
+          "label": "Câu ghép",
+          "parts": [
+            "Mệnh đề độc lập",
+            ", and / but / so / or",
+            "Mệnh đề độc lập"
+          ]
+        },
+        {
+          "label": "Câu phức (phụ đứng trước)",
+          "parts": [
+            "Because / Although / When / If + S + V",
+            ",",
+            "Mệnh đề chính"
+          ]
+        },
+        {
+          "label": "Câu phức (phụ đứng sau)",
+          "parts": [
+            "Mệnh đề chính",
+            "because / although / when / if + S + V"
+          ],
+          "note": "Thường không cần dấu phẩy"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Chọn liên từ theo quan hệ ý",
+      "headers": [
+        "Quan hệ",
+        "Câu ghép",
+        "Câu phức"
+      ],
+      "rows": [
+        [
+          "Thêm ý",
+          "and",
+          "(which, who…)"
+        ],
+        [
+          "Đối lập",
+          "but",
+          "although, even though, while, whereas"
+        ],
+        [
+          "Nguyên nhân",
+          "(so ở vế kết quả)",
+          "because, since, as"
+        ],
+        [
+          "Thời gian",
+          "and then",
+          "when, while, before, after, as soon as, until"
+        ],
+        [
+          "Điều kiện",
+          "or (= nếu không thì)",
+          "if, unless, as long as"
+        ],
+        [
+          "Mục đích",
+          "",
+          "so that"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**Cách mở rộng một câu trả lời:** bắt đầu bằng câu đơn, thêm lý do (*because*), rồi thêm đối lập hoặc kết quả (*although*, *so*). Mỗi câu chỉ nên có một hoặc hai mệnh đề phụ."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "although khác despite",
+      "text": "*although* + mệnh đề (S + V). *despite* + danh từ hoặc V-ing: *Although it rained…* nhưng *Despite the rain…*"
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Đừng nhồi câu phức",
+      "text": "Câu phức giúp ý rõ hơn, không phải để khoe. Xen kẽ câu ngắn và câu dài nghe tự nhiên hơn một chuỗi câu dài."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Ví dụ"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cơ bản"
+    },
+    {
+      "type": "example",
+      "en": "I was hungry, so I made a sandwich.",
+      "vi": "Tôi đói nên làm một cái bánh mì kẹp.",
+      "highlight": [
+        ", so"
+      ],
+      "analysis": [],
+      "comment": "Câu ghép chỉ kết quả."
+    },
+    {
+      "type": "example",
+      "en": "I like the city, but it is noisy.",
+      "vi": "Tôi thích thành phố, nhưng nó ồn.",
+      "highlight": [
+        ", but"
+      ],
+      "analysis": [],
+      "comment": "Câu ghép chỉ đối lập."
+    },
+    {
+      "type": "example",
+      "en": "I stayed at home because I was ill.",
+      "vi": "Tôi ở nhà vì bị ốm.",
+      "highlight": [
+        "because I was ill"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề phụ chỉ nguyên nhân đứng sau, không cần dấu phẩy."
+    },
+    {
+      "type": "example",
+      "en": "When I have free time, I read comics.",
+      "vi": "Khi rảnh tôi đọc truyện tranh.",
+      "highlight": [
+        "When I have free time,"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề phụ đứng trước, ngăn bằng dấu phẩy."
+    },
+    {
+      "type": "example",
+      "en": "You can take the bus, or you can walk.",
+      "vi": "Bạn có thể đi xe buýt hoặc đi bộ.",
+      "highlight": [
+        ", or"
+      ],
+      "analysis": [],
+      "comment": "Câu ghép chỉ lựa chọn."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Trung cấp"
+    },
+    {
+      "type": "example",
+      "en": "Although I live far from work, I never drive because parking is expensive.",
+      "vi": "Dù sống xa chỗ làm, tôi không bao giờ lái xe vì chỗ đỗ đắt.",
+      "highlight": [
+        "Although",
+        "because"
+      ],
+      "analysis": [],
+      "comment": "Một câu chính với hai mệnh đề phụ: vừa đủ, vẫn dễ theo dõi."
+    },
+    {
+      "type": "example",
+      "en": "I will call you as soon as I arrive.",
+      "vi": "Tôi sẽ gọi cho bạn ngay khi đến nơi.",
+      "highlight": [
+        "as soon as I arrive"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề thời gian chỉ tương lai dùng hiện tại đơn, không dùng will."
+    },
+    {
+      "type": "example",
+      "en": "My sister loves cooking, whereas I can barely boil an egg.",
+      "vi": "Chị tôi mê nấu ăn, còn tôi luộc trứng còn chưa xong.",
+      "highlight": [
+        "whereas"
+      ],
+      "analysis": [],
+      "comment": "whereas đối chiếu hai người, rất hợp Part 1."
+    },
+    {
+      "type": "example",
+      "en": "I save a little money every month so that I can travel in summer.",
+      "vi": "Tháng nào tôi cũng để dành một ít để hè đi du lịch.",
+      "highlight": [
+        "so that I can travel"
+      ],
+      "analysis": [],
+      "comment": "so that + S + can/could: chỉ mục đích."
+    },
+    {
+      "type": "example",
+      "en": "You will not improve unless you practise regularly.",
+      "vi": "Bạn sẽ không tiến bộ nếu không luyện đều đặn.",
+      "highlight": [
+        "unless"
+      ],
+      "analysis": [],
+      "comment": "unless = if … not, nên không thêm not ở vế này."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Nâng cao"
+    },
+    {
+      "type": "example",
+      "en": "Even though online courses are convenient, many students drop out because they lack discipline.",
+      "vi": "Dù khoá học trực tuyến tiện lợi, nhiều người bỏ dở vì thiếu kỷ luật.",
+      "highlight": [
+        "Even though",
+        "because"
+      ],
+      "analysis": [],
+      "comment": "Nhượng bộ rồi giải thích: mẫu lập luận cơ bản của Part 3."
+    },
+    {
+      "type": "example",
+      "en": "Since most families now have two working parents, children spend more time with their grandparents.",
+      "vi": "Vì phần lớn gia đình nay cả bố lẫn mẹ đều đi làm, trẻ em ở với ông bà nhiều hơn.",
+      "highlight": [
+        "Since"
+      ],
+      "analysis": [],
+      "comment": "since chỉ nguyên nhân mà người nghe đã biết."
+    },
+    {
+      "type": "example",
+      "en": "While I understand why people prefer cars, I think cities would be healthier if fewer people drove.",
+      "vi": "Tuy hiểu vì sao người ta thích ô tô, tôi nghĩ thành phố sẽ trong lành hơn nếu ít người lái xe hơn.",
+      "highlight": [
+        "While",
+        "if fewer people drove"
+      ],
+      "analysis": [],
+      "comment": "Nhượng bộ bằng while, kèm điều kiện loại 2."
+    },
+    {
+      "type": "example",
+      "en": "The museum, which reopened last year, has become so popular that you need to book in advance.",
+      "vi": "Bảo tàng mở lại năm ngoái và đông khách đến mức phải đặt vé trước.",
+      "highlight": [
+        "which reopened last year",
+        "so popular that"
+      ],
+      "analysis": [],
+      "comment": "Kết hợp mệnh đề quan hệ không xác định và so … that."
+    },
+    {
+      "type": "example",
+      "en": "As long as employees meet their deadlines, it should not matter where they work.",
+      "vi": "Miễn là nhân viên kịp hạn thì làm việc ở đâu cũng không quan trọng.",
+      "highlight": [
+        "As long as",
+        "where they work"
+      ],
+      "analysis": [],
+      "comment": "as long as nêu điều kiện; mệnh đề where làm chủ ngữ thật của it."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi sai thường gặp của người Việt"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Because I was busy so I did not go.",
+      "right": "Because I was busy, I did not go.",
+      "explanation": "Chỉ dùng một liên từ: because hoặc so."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Despite it was expensive, I bought it.",
+      "right": "Although it was expensive, I bought it.",
+      "explanation": "Sau despite là danh từ hoặc V-ing, không phải mệnh đề."
+    },
+    {
+      "type": "mistake",
+      "wrong": "When I will finish university, I will travel.",
+      "right": "When I finish university, I will travel.",
+      "explanation": "Mệnh đề thời gian chỉ tương lai dùng hiện tại đơn."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Dùng trong IELTS Speaking"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Phần",
+        "Câu hỏi",
+        "Trả lời mẫu"
+      ],
+      "rows": [
+        [
+          "Part 1",
+          "Do you prefer mornings or evenings?",
+          "I prefer evenings because I feel more creative then, although I have to get up early for work."
+        ],
+        [
+          "Part 2",
+          "Describe a skill you learnt.",
+          "When I first tried it, I kept making mistakes, but after I had practised for a month, it became much easier."
+        ],
+        [
+          "Part 3",
+          "Should children learn to cook?",
+          "Yes, since cooking teaches them responsibility. While some parents worry about safety, simple dishes are fine as long as an adult is there."
+        ]
+      ]
+    }
+  ]
+}

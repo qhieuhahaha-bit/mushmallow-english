@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 2,
+  "titleEn": "Essential Grammar",
+  "titleVi": "Ngữ pháp thiết yếu",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 8,
+      "type": "learn",
+      "titleEn": "Articles: a, an, the",
+      "titleVi": "Mạo từ a, an, the",
+      "goalVi": "Dùng đúng mạo từ, kể cả khi không cần mạo từ.",
+      "area": "grammar.articles",
+      "lesson": "ib-articles",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-jobs",
+        "words": [
+          "employer",
+          "employee",
+          "promotion",
+          "overtime",
+          "resign"
+        ],
+        "collocations": [
+          "apply for a job",
+          "go for an interview",
+          "hold a position"
+        ]
+      },
+      "quiz": "ib-articles-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-work"
+        ],
+        "tipVi": "Khi nói nghề nghiệp nhớ a/an: I am a nurse."
+      }
+    },
+    {
+      "day": 9,
+      "type": "learn",
+      "titleEn": "Countable Nouns and Quantifiers",
+      "titleVi": "Danh từ đếm được và lượng từ",
+      "goalVi": "Dùng much, many, few, little đúng loại danh từ.",
+      "area": "grammar.articles",
+      "lesson": "ib-countable-uncountable",
+      "related": [
+        "ii-quantifiers"
+      ],
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-food-i",
+        "words": [
+          "bitter",
+          "appetite",
+          "portion",
+          "organic",
+          "grill"
+        ],
+        "collocations": [
+          "a balanced meal",
+          "fresh ingredients",
+          "follow a recipe"
+        ]
+      },
+      "quiz": "ii-quantifiers-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-food"
+        ],
+        "tipVi": "Dùng ít nhất hai lượng từ khi nói về món ăn."
+      }
+    },
+    {
+      "day": 10,
+      "type": "learn",
+      "titleEn": "Prepositions of Time and Place",
+      "titleVi": "Giới từ chỉ thời gian và nơi chốn",
+      "goalVi": "Dùng in, on, at tự nhiên.",
+      "area": "grammar.prepositions",
+      "lesson": "ib-prepositions",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-nature-i",
+        "words": [
+          "coast",
+          "volcano",
+          "jungle",
+          "lake",
+          "scenery"
+        ],
+        "collocations": [
+          "stunning scenery",
+          "a tropical climate",
+          "protect wildlife"
+        ]
+      },
+      "quiz": "ib-prepositions-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-home"
+        ],
+        "tipVi": "Tả vị trí ngôi nhà và đồ vật bằng ít nhất bốn giới từ."
+      }
+    },
+    {
+      "day": 11,
+      "type": "learn",
+      "titleEn": "Prepositions after Adjectives and Verbs",
+      "titleVi": "Giới từ sau tính từ và động từ",
+      "goalVi": "Nói đúng cả cụm: interested in, depend on, good at.",
+      "area": "grammar.prepositions",
+      "lesson": "r90-dependent-prepositions",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-relationships",
+        "words": [
+          "relationship",
+          "neighbour",
+          "trust",
+          "argue",
+          "respect"
+        ],
+        "collocations": [
+          "get on well with",
+          "build a relationship",
+          "have an argument"
+        ]
+      },
+      "quiz": "r90-dependent-prepositions-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-friends"
+        ],
+        "tipVi": "Tả một người bạn bằng ba cụm tính từ + giới từ."
+      }
+    },
+    {
+      "day": 12,
+      "type": "learn",
+      "titleEn": "Modal Verbs",
+      "titleVi": "Động từ khuyết thiếu",
+      "goalVi": "Khuyên nhủ, nêu bổn phận và khả năng.",
+      "area": "grammar.modals",
+      "lesson": "ii-modal-verbs",
+      "related": [
+        "ib-modals-basic"
+      ],
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-health-i",
+        "words": [
+          "prevent",
+          "infection",
+          "allergy",
+          "sedentary",
+          "addiction"
+        ],
+        "collocations": [
+          "lead a healthy lifestyle",
+          "take regular exercise",
+          "lose weight"
+        ]
+      },
+      "quiz": "ii-modal-verbs-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-sleep"
+        ],
+        "tipVi": "Đưa ra một lời khuyên về giấc ngủ, dùng should hoặc have to."
+      }
+    },
+    {
+      "day": 13,
+      "type": "review",
+      "titleEn": "Weekly Revision 2",
+      "titleVi": "Ôn tập tuần 2",
+      "goalVi": "Ôn mạo từ, giới từ và từ vựng của tuần.",
+      "review": {
+        "weeks": [
+          2
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ib-sp-p1-housework"
+        ],
+        "tipVi": "Ghi lại mọi danh từ bạn nói và kiểm tra mạo từ."
+      }
+    },
+    {
+      "day": 14,
+      "type": "assessment",
+      "titleEn": "Weekly Assessment 2",
+      "titleVi": "Kiểm tra tuần 2",
+      "goalVi": "Kiểm tra mạo từ, lượng từ, giới từ và động từ khuyết thiếu.",
+      "review": {
+        "weeks": [
+          2
+        ]
+      },
+      "quiz": "r90-w02-assessment",
+      "paraphrase": [
+        {
+          "en": "There is not much space in my flat.",
+          "sample": "My flat is rather small.",
+          "noteVi": "not much space = rather small."
+        },
+        {
+          "en": "You must not use phones in class.",
+          "sample": "Phones are not allowed in class.",
+          "noteVi": "must not = are not allowed."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "ib-sp-p2-a-place"
+        ],
+        "tipVi": "Dùng giới từ nơi chốn để tả nơi đó thật cụ thể."
+      }
+    }
+  ]
+}

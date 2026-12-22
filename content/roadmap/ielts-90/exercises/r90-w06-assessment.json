@@ -1,0 +1,437 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w06-assessment",
+  "title": "Kiểm tra tuần 6: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w6g-01",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The ground is wet. It ___ have rained last night.",
+      "options": [
+        "should",
+        "must",
+        "would to",
+        "can"
+      ],
+      "answer": "must",
+      "explanationVi": "Suy luận chắc chắn về quá khứ: must have V3."
+    },
+    {
+      "key": "r90-w6g-02",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You ___ have told me earlier! Now it is too late.",
+      "options": [
+        "can",
+        "should",
+        "may",
+        "must"
+      ],
+      "answer": "should",
+      "explanationVi": "should have V3: trách việc đã không làm."
+    },
+    {
+      "key": "r90-w6g-03",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "She can't ___ finished already. She only started a minute ago.",
+      "answer": [
+        "have"
+      ],
+      "explanationVi": "can't have + V3."
+    },
+    {
+      "key": "r90-w6g-04",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "If I had taken that job, I ___ in Singapore now.",
+      "options": [
+        "would be living",
+        "will live",
+        "lived",
+        "would have lived"
+      ],
+      "answer": "would be living",
+      "explanationVi": "Điều kiện quá khứ, kết quả hiện tại: câu điều kiện hỗn hợp."
+    },
+    {
+      "key": "r90-w6g-05",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You can borrow my bike ___ you bring it back tonight.",
+      "options": [
+        "as long as",
+        "unless",
+        "in case of",
+        "otherwise"
+      ],
+      "answer": "as long as",
+      "explanationVi": "as long as = miễn là."
+    },
+    {
+      "key": "r90-w6g-06",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "___ I had more free time, I would volunteer.",
+      "answer": [
+        "If"
+      ],
+      "explanationVi": "Loại 2: If + quá khứ đơn."
+    },
+    {
+      "key": "r90-w6g-07",
+      "skillTags": [
+        "grammar.wish"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I wish I ___ speak French.",
+      "options": [
+        "will",
+        "am able to",
+        "could",
+        "can"
+      ],
+      "answer": "could",
+      "explanationVi": "Ước trái với hiện tại: wish + could."
+    },
+    {
+      "key": "r90-w6g-08",
+      "skillTags": [
+        "grammar.wish"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I wish I ___ that message yesterday.",
+      "options": [
+        "wouldn't send",
+        "hadn't sent",
+        "didn't send",
+        "haven't sent"
+      ],
+      "answer": "hadn't sent",
+      "explanationVi": "Tiếc việc đã qua: wish + had V3."
+    },
+    {
+      "key": "r90-w6g-09",
+      "skillTags": [
+        "grammar.concession"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ being tired, she finished the race.",
+      "options": [
+        "Although",
+        "However",
+        "Even though",
+        "Despite"
+      ],
+      "answer": "Despite",
+      "explanationVi": "despite + V-ing."
+    },
+    {
+      "key": "r90-w6g-10",
+      "skillTags": [
+        "grammar.concession"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "Even ___ the hotel was cheap, the service was excellent.",
+      "answer": [
+        "though"
+      ],
+      "explanationVi": "even though + mệnh đề."
+    },
+    {
+      "key": "r90-w6g-11",
+      "skillTags": [
+        "grammar.concession"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Some people love crowds, ___ others avoid them.",
+      "options": [
+        "however,",
+        "despite",
+        "whereas",
+        "because of"
+      ],
+      "answer": "whereas",
+      "explanationVi": "whereas nối hai mệnh đề đối chiếu."
+    },
+    {
+      "key": "r90-w6g-12",
+      "skillTags": [
+        "grammar.wish"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "I regret not studying harder.",
+      "lead": "I wish",
+      "answer": [
+        "I wish I had studied harder"
+      ],
+      "explanationVi": "Tiếc việc quá khứ: wish + had V3."
+    },
+    {
+      "key": "r90-w6v-01",
+      "type": "mcq",
+      "prompt": "___ costs the economy millions. (= sự tắc nghẽn)",
+      "options": [
+        "congestion",
+        "consumer",
+        "pesticide",
+        "expense"
+      ],
+      "answer": "congestion",
+      "explanationVi": "“congestion” nghĩa là sự tắc nghẽn. Câu đầy đủ: “Congestion costs the economy millions.” (Tắc nghẽn gây thiệt hại hàng triệu cho nền kinh tế.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6v-02",
+      "type": "mcq",
+      "prompt": "The city needs better ___. (= cơ sở hạ tầng)",
+      "options": [
+        "pesticide",
+        "infrastructure",
+        "greenhouse",
+        "consumer"
+      ],
+      "answer": "infrastructure",
+      "explanationVi": "“infrastructure” nghĩa là cơ sở hạ tầng. Câu đầy đủ: “The city needs better infrastructure.” (Thành phố cần cơ sở hạ tầng tốt hơn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6v-03",
+      "type": "mcq",
+      "prompt": "He received a ten-year ___. (= bản án)",
+      "options": [
+        "criminal",
+        "consumer",
+        "sentence",
+        "bargain"
+      ],
+      "answer": "sentence",
+      "explanationVi": "“sentence” nghĩa là bản án. Câu đầy đủ: “He received a ten-year sentence.” (Anh ta nhận bản án mười năm.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6v-04",
+      "type": "mcq",
+      "prompt": "Can I ___ your pen? (= mượn, vay)",
+      "options": [
+        "regenerate",
+        "lend",
+        "purchase",
+        "borrow"
+      ],
+      "answer": "borrow",
+      "explanationVi": "“borrow” nghĩa là mượn, vay. Câu đầy đủ: “Can I borrow your pen?” (Tôi mượn bút bạn được không?)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6v-05",
+      "type": "mcq",
+      "prompt": "___ laws limit tall buildings. (= phân vùng quy hoạch)",
+      "options": [
+        "zoning",
+        "pesticide",
+        "congestion",
+        "expense"
+      ],
+      "answer": "zoning",
+      "explanationVi": "“zoning” nghĩa là phân vùng quy hoạch. Câu đầy đủ: “Zoning laws limit tall buildings.” (Luật phân vùng hạn chế nhà cao tầng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6v-06",
+      "type": "mcq",
+      "prompt": "The shop made a good ___. (= lợi nhuận)",
+      "options": [
+        "income",
+        "profit",
+        "commuter",
+        "consumer"
+      ],
+      "answer": "profit",
+      "explanationVi": "“profit” nghĩa là lợi nhuận. Câu đầy đủ: “The shop made a good profit.” (Cửa hàng có lợi nhuận tốt.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6v-07",
+      "type": "mcq",
+      "prompt": "Forests are the ___ of many species. (= môi trường sống)",
+      "options": [
+        "bargain",
+        "habitat",
+        "infrastructure",
+        "profit"
+      ],
+      "answer": "habitat",
+      "explanationVi": "“habitat” nghĩa là môi trường sống. Câu đầy đủ: “Forests are the habitat of many species.” (Rừng là môi trường sống của nhiều loài.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6v-08",
+      "type": "mcq",
+      "prompt": "Farmers use less ___ now. (= thuốc trừ sâu)",
+      "options": [
+        "punishment",
+        "pesticide",
+        "witness",
+        "zoning"
+      ],
+      "answer": "pesticide",
+      "explanationVi": "“pesticide” nghĩa là thuốc trừ sâu. Câu đầy đủ: “Farmers use less pesticide now.” (Nông dân dùng ít thuốc trừ sâu hơn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6c-01",
+      "type": "mcq",
+      "prompt": "___ are changing. (= thói quen mua sắm)",
+      "options": [
+        "public transport system",
+        "shopping habits",
+        "urban sprawl",
+        "a money-back guarantee"
+      ],
+      "answer": "shopping habits",
+      "explanationVi": "“shopping habits” nghĩa là thói quen mua sắm. Câu đầy đủ: “Shopping habits are changing.” (Thói quen mua sắm thay đổi.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6c-02",
+      "type": "mcq",
+      "prompt": "The city has a good ___. (= hệ thống giao thông công cộng)",
+      "options": [
+        "a money-back guarantee",
+        "shopping habits",
+        "public transport system",
+        "urban sprawl"
+      ],
+      "answer": "public transport system",
+      "explanationVi": "“public transport system” nghĩa là hệ thống giao thông công cộng. Câu đầy đủ: “The city has a good public transport system.” (Thành phố có giao thông công cộng tốt.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6c-03",
+      "type": "mcq",
+      "prompt": "___ damages farmland. (= đô thị lan rộng)",
+      "options": [
+        "urban sprawl",
+        "shopping habits",
+        "a money-back guarantee",
+        "public transport system"
+      ],
+      "answer": "urban sprawl",
+      "explanationVi": "“urban sprawl” nghĩa là đô thị lan rộng. Câu đầy đủ: “Urban sprawl damages farmland.” (Đô thị lan rộng huỷ hoại đất nông nghiệp.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6c-04",
+      "type": "mcq",
+      "prompt": "We must ___. (= bảo vệ môi trường)",
+      "options": [
+        "reduce pollution",
+        "commit a crime",
+        "waste water",
+        "protect the environment"
+      ],
+      "answer": "protect the environment",
+      "explanationVi": "“protect the environment” nghĩa là bảo vệ môi trường. Câu đầy đủ: “We must protect the environment.” (Chúng ta phải bảo vệ môi trường.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w6c-05",
+      "type": "mcq",
+      "prompt": "Drivers who speed ___. (= vi phạm pháp luật)",
+      "options": [
+        "commit a crime",
+        "serve a sentence",
+        "spend money on",
+        "break the law"
+      ],
+      "answer": "break the law",
+      "explanationVi": "“break the law” nghĩa là vi phạm pháp luật. Câu đầy đủ: “Drivers who speed break the law.” (Tài xế chạy quá tốc độ vi phạm luật.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

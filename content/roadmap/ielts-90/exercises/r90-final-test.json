@@ -1,0 +1,430 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-final-test",
+  "title": "Kiểm tra cuối khoá: ngữ pháp",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-fg-01",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "My city ___ enormously since the new airport opened.",
+      "options": [
+        "changes",
+        "had changed",
+        "has changed",
+        "changed"
+      ],
+      "answer": "has changed",
+      "explanationVi": "since + mốc quá khứ, thay đổi kéo dài đến nay."
+    },
+    {
+      "key": "r90-fg-02",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "By the time we arrived, the film ___.",
+      "options": [
+        "already starts",
+        "was already starting to",
+        "had already started",
+        "has already started"
+      ],
+      "answer": "had already started",
+      "explanationVi": "Việc xảy ra trước một mốc quá khứ: quá khứ hoàn thành."
+    },
+    {
+      "key": "r90-fg-03",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "I ___ (meet) my best friend when we were at secondary school.",
+      "answer": [
+        "met"
+      ],
+      "explanationVi": "when we were… là mốc quá khứ nên dùng quá khứ đơn."
+    },
+    {
+      "key": "r90-fg-04",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The quality of the roads ___ improved a lot.",
+      "options": [
+        "has",
+        "are",
+        "were",
+        "have"
+      ],
+      "answer": "has",
+      "explanationVi": "Danh từ chính là quality (số ít)."
+    },
+    {
+      "key": "r90-fg-05",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A number of students ___ part-time jobs.",
+      "options": [
+        "has",
+        "have",
+        "having",
+        "is having"
+      ],
+      "answer": "have",
+      "explanationVi": "a number of = many, đi với động từ số nhiều."
+    },
+    {
+      "key": "r90-fg-06",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "He wants to become ___ engineer.",
+      "options": [
+        "a",
+        "the",
+        "(no article)",
+        "an"
+      ],
+      "answer": "an",
+      "explanationVi": "engineer bắt đầu bằng nguyên âm và là nghề nghiệp nên dùng an."
+    },
+    {
+      "key": "r90-fg-07",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ education should be free for everyone.",
+      "options": [
+        "A",
+        "An",
+        "(no article)",
+        "The"
+      ],
+      "answer": "(no article)",
+      "explanationVi": "Nói chung về education thì không dùng mạo từ."
+    },
+    {
+      "key": "r90-fg-08",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "I watched a film last night. ___ film was about a chef.",
+      "answer": [
+        "The"
+      ],
+      "explanationVi": "Nhắc lại lần hai nên dùng The."
+    },
+    {
+      "key": "r90-fg-09",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I usually go jogging ___ the morning.",
+      "options": [
+        "at",
+        "on",
+        "by",
+        "in"
+      ],
+      "answer": "in",
+      "explanationVi": "in the morning."
+    },
+    {
+      "key": "r90-fg-10",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She is responsible ___ training new staff.",
+      "options": [
+        "of",
+        "to",
+        "for",
+        "with"
+      ],
+      "answer": "for",
+      "explanationVi": "responsible for + V-ing."
+    },
+    {
+      "key": "r90-fg-11",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "Too much screen time can lead ___ poor sleep.",
+      "answer": [
+        "to"
+      ],
+      "explanationVi": "lead to = dẫn đến."
+    },
+    {
+      "key": "r90-fg-12",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You ___ smoke here. It is against the law.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "needn't",
+        "might not"
+      ],
+      "answer": "mustn't",
+      "explanationVi": "mustn't = cấm."
+    },
+    {
+      "key": "r90-fg-13",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She ___ have forgotten the meeting. She wrote it down in front of me.",
+      "options": [
+        "can't",
+        "must",
+        "needn't",
+        "should"
+      ],
+      "answer": "can't",
+      "explanationVi": "can't have V3: suy luận chắc chắn là không."
+    },
+    {
+      "key": "r90-fg-14",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "My uncle, ___ lives in Canada, is visiting us next month.",
+      "options": [
+        "that",
+        "whose",
+        "which",
+        "who"
+      ],
+      "answer": "who",
+      "explanationVi": "Mệnh đề không xác định (có dấu phẩy) không dùng that."
+    },
+    {
+      "key": "r90-fg-15",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "2020 was the year ___ I started university.",
+      "options": [
+        "whose",
+        "where",
+        "which",
+        "when"
+      ],
+      "answer": "when",
+      "explanationVi": "when thay cho thời gian."
+    },
+    {
+      "key": "r90-fg-16",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "The company ___ products I use every day is Vietnamese.",
+      "answer": [
+        "whose"
+      ],
+      "explanationVi": "whose chỉ sở hữu: sản phẩm của công ty đó."
+    },
+    {
+      "key": "r90-fg-17",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "If public transport ___ better, fewer people would drive.",
+      "options": [
+        "will be",
+        "were",
+        "had been",
+        "is"
+      ],
+      "answer": "were",
+      "explanationVi": "Loại 2: giả định trái với hiện tại."
+    },
+    {
+      "key": "r90-fg-18",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "If I had studied harder at school, I ___ a better job now.",
+      "options": [
+        "would have",
+        "had",
+        "would have had",
+        "will have"
+      ],
+      "answer": "would have",
+      "explanationVi": "Câu điều kiện hỗn hợp: điều kiện quá khứ, kết quả hiện tại (now)."
+    },
+    {
+      "key": "r90-fg-19",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I am looking forward to ___ you.",
+      "options": [
+        "be seeing",
+        "seeing",
+        "see",
+        "have seen"
+      ],
+      "answer": "seeing",
+      "explanationVi": "to trong look forward to là giới từ nên dùng V-ing."
+    },
+    {
+      "key": "r90-fg-20",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "I stopped ___ (eat) meat two years ago, and I feel healthier now.",
+      "answer": [
+        "eating"
+      ],
+      "explanationVi": "stop + V-ing = ngừng hẳn việc gì."
+    },
+    {
+      "key": "r90-fg-21",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ the heavy rain, the match continued.",
+      "options": [
+        "Although",
+        "Because",
+        "Despite",
+        "Even though"
+      ],
+      "answer": "Despite",
+      "explanationVi": "Sau chỗ trống là danh từ: Despite."
+    },
+    {
+      "key": "r90-fg-22",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "He was very tired, but he kept working.",
+      "lead": "Although",
+      "answer": [
+        "Although he was very tired, he kept working",
+        "Although he was very tired he kept working"
+      ],
+      "explanationVi": "Dùng Although và bỏ but."
+    },
+    {
+      "key": "r90-fg-23",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The new law had a ___ impact on small businesses.",
+      "options": [
+        "strongly",
+        "tall",
+        "significant",
+        "heavy"
+      ],
+      "answer": "significant",
+      "explanationVi": "significant impact là collocation."
+    },
+    {
+      "key": "r90-fg-24",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Schools should ___ more attention to mental health.",
+      "options": [
+        "pay",
+        "give up",
+        "make",
+        "do"
+      ],
+      "answer": "pay",
+      "explanationVi": "pay attention to là collocation."
+    },
+    {
+      "key": "r90-fg-25",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The company is trying to ___ its goals this year.",
+      "options": [
+        "succeed",
+        "achieve",
+        "arrive",
+        "win"
+      ],
+      "answer": "achieve",
+      "explanationVi": "achieve a goal là collocation."
+    }
+  ]
+}

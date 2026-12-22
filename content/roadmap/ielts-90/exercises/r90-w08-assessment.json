@@ -1,0 +1,437 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w08-assessment",
+  "title": "Kiểm tra tuần 8: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w8g-01",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "It ___ that the city will ban cars.",
+      "options": [
+        "said it",
+        "is said",
+        "says",
+        "is saying"
+      ],
+      "answer": "is said",
+      "explanationVi": "Cấu trúc tường thuật bị động: It is said that."
+    },
+    {
+      "key": "r90-w8g-02",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "She is believed ___ (be) the richest woman in the country.",
+      "answer": [
+        "to be"
+      ],
+      "explanationVi": "be believed + to V."
+    },
+    {
+      "key": "r90-w8g-03",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "He said he ___ the next day.",
+      "options": [
+        "comes",
+        "will come",
+        "has come",
+        "would come"
+      ],
+      "answer": "would come",
+      "explanationVi": "Lùi thì: will thành would."
+    },
+    {
+      "key": "r90-w8g-04",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She asked me where I ___.",
+      "options": [
+        "did live",
+        "lived",
+        "do I live",
+        "was I living"
+      ],
+      "answer": "lived",
+      "explanationVi": "Câu hỏi tường thuật dùng trật tự khẳng định, lùi thì."
+    },
+    {
+      "key": "r90-w8g-05",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "My mother told me ___ late.",
+      "options": [
+        "not to be",
+        "don't be",
+        "to not being",
+        "not being"
+      ],
+      "answer": "not to be",
+      "explanationVi": "tell + O + not to V."
+    },
+    {
+      "key": "r90-w8g-06",
+      "skillTags": [
+        "grammar.comparison"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Living here is ___ as expensive as living in the centre.",
+      "options": [
+        "much than",
+        "nowhere near",
+        "far more",
+        "by far"
+      ],
+      "answer": "nowhere near",
+      "explanationVi": "nowhere near as … as = kém xa."
+    },
+    {
+      "key": "r90-w8g-07",
+      "skillTags": [
+        "grammar.comparison"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "This is by ___ the best restaurant in town.",
+      "answer": [
+        "far"
+      ],
+      "explanationVi": "by far nhấn mạnh so sánh nhất."
+    },
+    {
+      "key": "r90-w8g-08",
+      "skillTags": [
+        "grammar.comparison"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "My rent is twice as ___ as it was in 2015.",
+      "options": [
+        "highest",
+        "more high",
+        "high",
+        "higher"
+      ],
+      "answer": "high",
+      "explanationVi": "twice as + tính từ nguyên cấp + as."
+    },
+    {
+      "key": "r90-w8g-09",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Social media ___ to make some people anxious.",
+      "options": [
+        "sure",
+        "must",
+        "tends",
+        "is tend"
+      ],
+      "answer": "tends",
+      "explanationVi": "tend to V: nói giảm mức chắc chắn."
+    },
+    {
+      "key": "r90-w8g-10",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "It is ___ (like) that prices will rise again.",
+      "answer": [
+        "likely"
+      ],
+      "explanationVi": "It is likely that = có khả năng."
+    },
+    {
+      "key": "r90-w8g-11",
+      "skillTags": [
+        "grammar.hedging"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which sentence is the most cautious?",
+      "options": [
+        "This always causes problems.",
+        "This causes problems.",
+        "This will definitely cause problems.",
+        "This may cause some problems."
+      ],
+      "answer": "This may cause some problems.",
+      "explanationVi": "may và some làm giảm mức chắc chắn."
+    },
+    {
+      "key": "r90-w8g-12",
+      "skillTags": [
+        "grammar.reported"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "“I am too busy to help,” Tom said.",
+      "lead": "Tom said that",
+      "answer": [
+        "Tom said that he was too busy to help"
+      ],
+      "explanationVi": "Đổi I thành he và am thành was."
+    },
+    {
+      "key": "r90-w8v-01",
+      "type": "mcq",
+      "prompt": "Her ___ takes an hour. (= quãng đường đi làm)",
+      "options": [
+        "profile",
+        "commute",
+        "punctuality",
+        "accent"
+      ],
+      "answer": "commute",
+      "explanationVi": "“commute” nghĩa là quãng đường đi làm. Câu đầy đủ: “Her commute takes an hour.” (Đi làm mất một tiếng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8v-02",
+      "type": "mcq",
+      "prompt": "The students carried out an ___. (= thí nghiệm)",
+      "options": [
+        "immigrant",
+        "accent",
+        "breakthrough",
+        "experiment"
+      ],
+      "answer": "experiment",
+      "explanationVi": "“experiment” nghĩa là thí nghiệm. Câu đầy đủ: “The students carried out an experiment.” (Học sinh tiến hành một thí nghiệm.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8v-03",
+      "type": "mcq",
+      "prompt": "There is strong ___ that exercise helps memory. (= bằng chứng)",
+      "options": [
+        "vocabulary",
+        "data",
+        "evidence",
+        "accent"
+      ],
+      "answer": "evidence",
+      "explanationVi": "“evidence” nghĩa là bằng chứng. Câu đầy đủ: “There is strong evidence that exercise helps memory.” (Có bằng chứng mạnh cho thấy tập thể dục giúp trí nhớ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8v-04",
+      "type": "mcq",
+      "prompt": "The bridge is a ___. (= điểm nghẽn)",
+      "options": [
+        "patronage",
+        "evidence",
+        "bottleneck",
+        "experiment"
+      ],
+      "answer": "bottleneck",
+      "explanationVi": "“bottleneck” nghĩa là điểm nghẽn. Câu đầy đủ: “The bridge is a bottleneck.” (Cây cầu là điểm nghẽn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8v-05",
+      "type": "mcq",
+      "prompt": "___ is illegal in many countries. (= sự phân biệt đối xử)",
+      "options": [
+        "data",
+        "discrimination",
+        "punctuality",
+        "urbanisation"
+      ],
+      "answer": "discrimination",
+      "explanationVi": "“discrimination” nghĩa là sự phân biệt đối xử. Câu đầy đủ: “Discrimination is illegal in many countries.” (Phân biệt đối xử là bất hợp pháp ở nhiều nước.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8v-06",
+      "type": "mcq",
+      "prompt": "A ___ on drivers funds buses. (= khoản thu, phí)",
+      "options": [
+        "influencer",
+        "levy",
+        "inequality",
+        "bottleneck"
+      ],
+      "answer": "levy",
+      "explanationVi": "“levy” nghĩa là khoản thu, phí. Câu đầy đủ: “A levy on drivers funds buses.” (Phí đánh vào người lái tài trợ xe buýt.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8v-07",
+      "type": "mcq",
+      "prompt": "I want to improve my ___. (= từ vựng)",
+      "options": [
+        "hypothesis",
+        "discrimination",
+        "vocabulary",
+        "profile"
+      ],
+      "answer": "vocabulary",
+      "explanationVi": "“vocabulary” nghĩa là từ vựng. Câu đầy đủ: “I want to improve my vocabulary.” (Tôi muốn cải thiện từ vựng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8v-08",
+      "type": "mcq",
+      "prompt": "Scientists announced a major ___. (= bước đột phá)",
+      "options": [
+        "breakthrough",
+        "patronage",
+        "tradition",
+        "commute"
+      ],
+      "answer": "breakthrough",
+      "explanationVi": "“breakthrough” nghĩa là bước đột phá. Câu đầy đủ: “Scientists announced a major breakthrough.” (Các nhà khoa học công bố một bước đột phá lớn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8c-01",
+      "type": "mcq",
+      "prompt": "Scientists ___ daily. (= tiến hành nghiên cứu)",
+      "options": [
+        "speak fluently",
+        "learn a language",
+        "conduct research",
+        "improve your vocabulary"
+      ],
+      "answer": "conduct research",
+      "explanationVi": "“conduct research” nghĩa là tiến hành nghiên cứu. Câu đầy đủ: “Scientists conduct research daily.” (Nhà khoa học nghiên cứu hằng ngày.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8c-02",
+      "type": "mcq",
+      "prompt": "Governments must ___. (= giải quyết bất bình đẳng)",
+      "options": [
+        "follow an account",
+        "tackle inequality",
+        "raise awareness",
+        "draw a conclusion"
+      ],
+      "answer": "tackle inequality",
+      "explanationVi": "“tackle inequality” nghĩa là giải quyết bất bình đẳng. Câu đầy đủ: “Governments must tackle inequality.” (Chính phủ phải giải quyết bất bình đẳng.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8c-03",
+      "type": "mcq",
+      "prompt": "___ is debated. (= thu phí đường bộ)",
+      "options": [
+        "road pricing",
+        "social cohesion",
+        "public transport provision",
+        "a modal shift"
+      ],
+      "answer": "road pricing",
+      "explanationVi": "“road pricing” nghĩa là thu phí đường bộ. Câu đầy đủ: “Road pricing is debated.” (Thu phí đường còn tranh cãi.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8c-04",
+      "type": "mcq",
+      "prompt": "We can ___ from the data. (= rút ra kết luận)",
+      "options": [
+        "raise awareness",
+        "draw a conclusion",
+        "improve your vocabulary",
+        "tackle inequality"
+      ],
+      "answer": "draw a conclusion",
+      "explanationVi": "“draw a conclusion” nghĩa là rút ra kết luận. Câu đầy đủ: “We can draw a conclusion from the data.” (Ta có thể rút ra kết luận từ dữ liệu.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w8c-05",
+      "type": "mcq",
+      "prompt": "The aim is ___. (= chuyển đổi phương thức đi lại)",
+      "options": [
+        "road pricing",
+        "public transport provision",
+        "social cohesion",
+        "a modal shift"
+      ],
+      "answer": "a modal shift",
+      "explanationVi": "“a modal shift” nghĩa là chuyển đổi phương thức đi lại. Câu đầy đủ: “The aim is a modal shift.” (Mục tiêu là đổi phương thức đi lại.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

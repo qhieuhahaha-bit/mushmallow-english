@@ -36,7 +36,19 @@ const RATING_HINT: Record<SrsRating, string> = {
  * Flip a card, then say how well you remembered it. For signed-in learners
  * each rating updates the word's FSRS schedule; guests can still practise.
  */
-export function FlashcardDeck({ items, emptyText }: { items: FlashcardItem[]; emptyText?: string }) {
+export function FlashcardDeck({
+  items,
+  emptyText,
+  keyboard = true,
+  onFinish,
+}: {
+  items: FlashcardItem[];
+  emptyText?: string;
+  /** Off while the deck is mounted but hidden, so shortcuts reach only the visible one. */
+  keyboard?: boolean;
+  /** Called when the last card has been rated. */
+  onFinish?: () => void;
+}) {
   const pathname = usePathname();
   const [order, setOrder] = useState(() => items.map((_, i) => i));
   const [index, setIndex] = useState(0);
@@ -63,23 +75,27 @@ export function FlashcardDeck({ items, emptyText }: { items: FlashcardItem[]; em
         setRatings((r) => [...r, rating]);
         setFlipped(false);
         setIndex((i) => i + 1);
+        if (index + 1 === order.length) onFinish?.();
       });
     },
-    [card, flipped, pending],
+    [card, flipped, pending, index, order.length, onFinish],
   );
 
   useEffect(() => {
+    if (!keyboard) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLElement && e.target.closest("input, textarea, select, [contenteditable]")) return;
       if (e.key === " " || e.key === "Enter") {
         if (!card) return;
+        // A focused button or link keeps its own Space and Enter.
+        if (e.target instanceof HTMLElement && e.target.closest("button, a, [role=button]")) return;
         e.preventDefault();
         setFlipped((f) => !f);
       } else if (["1", "2", "3", "4"].includes(e.key)) rate(Number(e.key) as SrsRating);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [card, rate]);
+  }, [card, rate, keyboard]);
 
   const restart = (shuffle: boolean) => {
     const next = items.map((_, i) => i);
@@ -131,7 +147,9 @@ export function FlashcardDeck({ items, emptyText }: { items: FlashcardItem[]; em
             aria-label={flipped ? "Mặt sau của thẻ. Bấm để lật lại" : "Mặt trước của thẻ. Bấm để lật"}
             onClick={() => setFlipped((f) => !f)}
             onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") e.stopPropagation();
+              if (e.target !== e.currentTarget || (e.key !== "Enter" && e.key !== " ")) return;
+              e.preventDefault();
+              setFlipped((f) => !f);
             }}
             className="min-h-64 cursor-pointer items-center justify-center gap-4 px-6 py-10 text-center select-none"
           >

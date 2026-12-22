@@ -1,0 +1,439 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w05-assessment",
+  "title": "Kiểm tra tuần 5: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w5g-01",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "When I got to the station, the train ___.",
+      "options": [
+        "has left",
+        "leaves",
+        "was left",
+        "had left"
+      ],
+      "answer": "had left",
+      "explanationVi": "Tàu rời đi trước khi tôi đến: quá khứ hoàn thành."
+    },
+    {
+      "key": "r90-w5g-02",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I ___ for two hours before I finally found the answer.",
+      "options": [
+        "had been searching",
+        "search",
+        "am searching",
+        "have been searching"
+      ],
+      "answer": "had been searching",
+      "explanationVi": "Hành động kéo dài trước một mốc quá khứ."
+    },
+    {
+      "key": "r90-w5g-03",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "This time next week, I will be ___ (lie) on a beach.",
+      "answer": [
+        "lying"
+      ],
+      "explanationVi": "Tương lai tiếp diễn: will be + V-ing."
+    },
+    {
+      "key": "r90-w5g-04",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "By 2030, the city ___ two new metro lines.",
+      "options": [
+        "will be build",
+        "builds",
+        "will have built",
+        "has built"
+      ],
+      "answer": "will have built",
+      "explanationVi": "By + mốc tương lai: will have + V3."
+    },
+    {
+      "key": "r90-w5g-05",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "He passed the exam, ___ surprised everyone.",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": "which",
+      "explanationVi": "which thay cho cả mệnh đề trước."
+    },
+    {
+      "key": "r90-w5g-06",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The people with ___ I work are very friendly.",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whom"
+      ],
+      "answer": "whom",
+      "explanationVi": "Sau giới từ dùng whom."
+    },
+    {
+      "key": "r90-w5g-07",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "She has two brothers, both of ___ live abroad.",
+      "answer": [
+        "whom"
+      ],
+      "explanationVi": "both of whom: thay cho người, sau giới từ of."
+    },
+    {
+      "key": "r90-w5g-08",
+      "skillTags": [
+        "grammar.participle"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ in the countryside, I love quiet places.",
+      "options": [
+        "To grow up",
+        "Grown up having",
+        "Having grown up",
+        "I grew up"
+      ],
+      "answer": "Having grown up",
+      "explanationVi": "Mệnh đề phân từ hoàn thành, cùng chủ ngữ I."
+    },
+    {
+      "key": "r90-w5g-09",
+      "skillTags": [
+        "grammar.participle"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The houses ___ near the river are often flooded.",
+      "options": [
+        "building",
+        "built",
+        "are built",
+        "which built"
+      ],
+      "answer": "built",
+      "explanationVi": "Rút gọn mệnh đề quan hệ bị động: (which are) built."
+    },
+    {
+      "key": "r90-w5g-10",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I stopped ___ a coffee on the way to work.",
+      "options": [
+        "for buying",
+        "buying",
+        "buy",
+        "to buy"
+      ],
+      "answer": "to buy",
+      "explanationVi": "stop to V = dừng lại để làm gì."
+    },
+    {
+      "key": "r90-w5g-11",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "I remember ___ (visit) this museum when I was five.",
+      "answer": [
+        "visiting"
+      ],
+      "explanationVi": "remember + V-ing: nhớ việc đã làm."
+    },
+    {
+      "key": "r90-w5g-12",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "He gave me some advice. It was very useful.",
+      "lead": "The advice",
+      "answer": [
+        "The advice he gave me was very useful",
+        "The advice that he gave me was very useful",
+        "The advice which he gave me was very useful"
+      ],
+      "explanationVi": "Gộp hai câu bằng mệnh đề quan hệ."
+    },
+    {
+      "key": "r90-w5v-01",
+      "type": "mcq",
+      "prompt": "It was a ___ gesture. (= thân thiện láng giềng)",
+      "options": [
+        "neighbourly",
+        "ceremony",
+        "genetic",
+        "folk"
+      ],
+      "answer": "neighbourly",
+      "explanationVi": "“neighbourly” nghĩa là thân thiện láng giềng. Câu đầy đủ: “It was a neighbourly gesture.” (Đó là cử chỉ láng giềng thân thiện.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5v-02",
+      "type": "mcq",
+      "prompt": "The ___ lives in Hue. (= tác giả)",
+      "options": [
+        "ambulance",
+        "emergency",
+        "novel",
+        "author"
+      ],
+      "answer": "author",
+      "explanationVi": "“author” nghĩa là tác giả. Câu đầy đủ: “The author lives in Hue.” (Tác giả sống ở Huế.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5v-03",
+      "type": "mcq",
+      "prompt": "Running builds ___. (= sức bền)",
+      "options": [
+        "invention",
+        "novel",
+        "ceremony",
+        "stamina"
+      ],
+      "answer": "stamina",
+      "explanationVi": "“stamina” nghĩa là sức bền. Câu đầy đủ: “Running builds stamina.” (Chạy bộ giúp tăng sức bền.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5v-04",
+      "type": "mcq",
+      "prompt": "We signed a ___. (= đơn kiến nghị)",
+      "options": [
+        "firefighter",
+        "petition",
+        "author",
+        "tournament"
+      ],
+      "answer": "petition",
+      "explanationVi": "“petition” nghĩa là đơn kiến nghị. Câu đầy đủ: “We signed a petition.” (Chúng tôi ký kiến nghị.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5v-05",
+      "type": "mcq",
+      "prompt": "The ___ arrived quickly. (= xe cấp cứu)",
+      "options": [
+        "athlete",
+        "firefighter",
+        "ambulance",
+        "crash"
+      ],
+      "answer": "ambulance",
+      "explanationVi": "“ambulance” nghĩa là xe cấp cứu. Câu đầy đủ: “The ambulance arrived quickly.” (Xe cấp cứu đến nhanh.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5v-06",
+      "type": "mcq",
+      "prompt": "She beat her ___ easily. (= đối thủ)",
+      "options": [
+        "opponent",
+        "poem",
+        "novel",
+        "vandalism"
+      ],
+      "answer": "opponent",
+      "explanationVi": "“opponent” nghĩa là đối thủ. Câu đầy đủ: “She beat her opponent easily.” (Cô ấy dễ dàng đánh bại đối thủ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5v-07",
+      "type": "mcq",
+      "prompt": "___ is a problem. (= hành vi phá hoại)",
+      "options": [
+        "invention",
+        "vandalism",
+        "crash",
+        "ambulance"
+      ],
+      "answer": "vandalism",
+      "explanationVi": "“vandalism” nghĩa là hành vi phá hoại. Câu đầy đủ: “Vandalism is a problem.” (Phá hoại là một vấn đề.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5v-08",
+      "type": "mcq",
+      "prompt": "The wedding ___ was beautiful. (= nghi lễ)",
+      "options": [
+        "tournament",
+        "firefighter",
+        "ceremony",
+        "stamina"
+      ],
+      "answer": "ceremony",
+      "explanationVi": "“ceremony” nghĩa là nghi lễ. Câu đầy đủ: “The wedding ceremony was beautiful.” (Lễ cưới rất đẹp.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5c-01",
+      "type": "mcq",
+      "prompt": "It was ___. (= buổi biểu diễn trực tiếp)",
+      "options": [
+        "a live performance",
+        "community spirit",
+        "lend a hand",
+        "local council"
+      ],
+      "answer": "a live performance",
+      "explanationVi": "“a live performance” nghĩa là buổi biểu diễn trực tiếp. Câu đầy đủ: “It was a live performance.” (Đó là buổi diễn trực tiếp.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5c-02",
+      "type": "mcq",
+      "prompt": "The ___ agreed. (= hội đồng địa phương)",
+      "options": [
+        "local council",
+        "call an ambulance",
+        "a live performance",
+        "community spirit"
+      ],
+      "answer": "local council",
+      "explanationVi": "“local council” nghĩa là hội đồng địa phương. Câu đầy đủ: “The local council agreed.” (Hội đồng đồng ý.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5c-03",
+      "type": "mcq",
+      "prompt": "They ___ today. (= chơi trận)",
+      "options": [
+        "play a match",
+        "save a life",
+        "pass on traditions",
+        "win a medal"
+      ],
+      "answer": "play a match",
+      "explanationVi": "“play a match” nghĩa là chơi trận. Câu đầy đủ: “They play a match today.” (Hôm nay họ đấu.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5c-04",
+      "type": "mcq",
+      "prompt": "The festival builds ___. (= tinh thần cộng đồng)",
+      "options": [
+        "community spirit",
+        "play a match",
+        "a live performance",
+        "local council"
+      ],
+      "answer": "community spirit",
+      "explanationVi": "“community spirit” nghĩa là tinh thần cộng đồng. Câu đầy đủ: “The festival builds community spirit.” (Lễ hội xây tinh thần cộng đồng.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w5c-05",
+      "type": "mcq",
+      "prompt": "___. (= chứng minh lý thuyết)",
+      "options": [
+        "do an experiment",
+        "raise the alarm",
+        "prove a theory",
+        "play a match"
+      ],
+      "answer": "prove a theory",
+      "explanationVi": "“prove a theory” nghĩa là chứng minh lý thuyết. Câu đầy đủ: “Prove a theory.” (Chứng minh lý thuyết.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

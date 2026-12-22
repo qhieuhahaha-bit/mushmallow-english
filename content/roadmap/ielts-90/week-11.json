@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 11,
+  "titleEn": "IELTS Speaking Development",
+  "titleVi": "Phát triển IELTS Speaking",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 71,
+      "type": "learn",
+      "titleEn": "Speaking Part 1 Strategies",
+      "titleVi": "Chiến lược Part 1",
+      "goalVi": "Trả lời gọn trong hai đến ba câu, có chi tiết riêng.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ad-speaking-part-1-precision",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-environment-u",
+        "words": [
+          "biodiversity",
+          "ecosystem",
+          "carbon footprint",
+          "mitigate",
+          "degradation"
+        ],
+        "collocations": [
+          "reduce carbon emissions",
+          "combat climate change",
+          "preserve biodiversity"
+        ]
+      },
+      "quiz": "r90-d71-vocab",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p1-money"
+        ],
+        "tipVi": "Mỗi câu trả lời: trả lời thẳng, lý do, chi tiết cá nhân."
+      }
+    },
+    {
+      "day": 72,
+      "type": "learn",
+      "titleEn": "Speaking Part 2: Cue Cards",
+      "titleVi": "Part 2: thẻ đề",
+      "goalVi": "Dùng một phút chuẩn bị để nói đủ hai phút.",
+      "area": "grammar.sentence_structure",
+      "lesson": "iu-speaking-part-2-developing",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-history",
+        "words": [
+          "civilisation",
+          "artefact",
+          "excavate",
+          "preserve",
+          "restore"
+        ],
+        "collocations": [
+          "shape history",
+          "a turning point",
+          "go down in history"
+        ]
+      },
+      "quiz": "r90-d72-vocab",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-a-trip"
+        ],
+        "tipVi": "Ghi chú tối đa mười từ khoá, không viết câu."
+      }
+    },
+    {
+      "day": 73,
+      "type": "learn",
+      "titleEn": "Speaking Part 3: Discussion",
+      "titleVi": "Part 3: thảo luận",
+      "goalVi": "Chuyển từ kinh nghiệm cá nhân sang ý khái quát.",
+      "area": "grammar.sentence_structure",
+      "lesson": "iu-speaking-part-3-discussion",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-management",
+        "words": [
+          "strategy",
+          "stakeholder",
+          "productivity",
+          "revenue",
+          "merger"
+        ],
+        "collocations": [
+          "gain a competitive edge",
+          "boost productivity",
+          "meet demand"
+        ]
+      },
+      "quiz": "r90-d73-vocab",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p3-research"
+        ],
+        "tipVi": "Trả lời về xã hội nói chung, không kể chuyện của mình."
+      }
+    },
+    {
+      "day": 74,
+      "type": "learn",
+      "titleEn": "Describing Experiences",
+      "titleVi": "Kể trải nghiệm",
+      "goalVi": "Dựng câu chuyện có bối cảnh, cao trào và cảm nhận.",
+      "area": "grammar.tenses",
+      "lesson": "ad-speaking-part-2-narrative",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-medicine",
+        "words": [
+          "diagnosis",
+          "symptom",
+          "prescription",
+          "vaccine",
+          "chronic"
+        ],
+        "collocations": [
+          "make a full recovery",
+          "undergo surgery",
+          "prescribe medication"
+        ]
+      },
+      "quiz": "r90-d74-vocab",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-an-emergency"
+        ],
+        "tipVi": "Làm lại đề ngày 29. Kết bằng cảm nhận hiện tại của bạn."
+      }
+    },
+    {
+      "day": 75,
+      "type": "learn",
+      "titleEn": "Developing Arguments and Comparing Perspectives",
+      "titleVi": "Lập luận và so sánh góc nhìn",
+      "goalVi": "Trình bày hai góc nhìn cân đối.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ad-parallelism-cohesion",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-literature",
+        "words": [
+          "narrative",
+          "protagonist",
+          "metaphor",
+          "autobiography",
+          "anthology"
+        ],
+        "collocations": [
+          "a gripping narrative",
+          "publish a novel",
+          "a literary masterpiece"
+        ]
+      },
+      "quiz": "ad-parallelism-cohesion-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p3-energy"
+        ],
+        "tipVi": "Dùng Some people …, while others …, rồi nêu ý của bạn."
+      }
+    },
+    {
+      "day": 76,
+      "type": "review",
+      "titleEn": "Weekly Revision 11",
+      "titleVi": "Ôn tập tuần 11",
+      "goalVi": "Ôn chiến lược ba phần Speaking.",
+      "review": {
+        "weeks": [
+          11
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ad-sp-p3-media"
+        ],
+        "tipVi": "Suy đoán về tương lai bằng may well và is likely to."
+      }
+    },
+    {
+      "day": 77,
+      "type": "assessment",
+      "titleEn": "Weekly Assessment 11",
+      "titleVi": "Kiểm tra tuần 11",
+      "goalVi": "Bài kiểm tra tuần cuối cùng trước giai đoạn củng cố.",
+      "review": {
+        "weeks": [
+          11
+        ]
+      },
+      "quiz": "r90-w11-assessment",
+      "paraphrase": [
+        {
+          "en": "Technology will probably change the way we work.",
+          "sample": "The way we work is likely to change because of technology.",
+          "noteVi": "probably = be likely to."
+        },
+        {
+          "en": "Older people often prefer face-to-face contact.",
+          "sample": "Face-to-face contact tends to be more popular with older people.",
+          "noteVi": "prefer = be more popular with."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "iu-sp-p2-a-tradition"
+        ],
+        "tipVi": "Nói đủ hai phút, không dừng quá ba giây."
+      }
+    }
+  ]
+}

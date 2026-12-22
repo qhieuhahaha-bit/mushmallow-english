@@ -1,0 +1,436 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w09-assessment",
+  "title": "Kiểm tra tuần 9: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w9g-01",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The government wants to ___ the education system.",
+      "options": [
+        "modernity",
+        "modernly",
+        "modern",
+        "modernise"
+      ],
+      "answer": "modernise",
+      "explanationVi": "Sau to cần động từ."
+    },
+    {
+      "key": "r90-w9g-02",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "type": "word_form",
+      "prompt": "His sudden ___ surprised everyone.",
+      "word": "arrive",
+      "answer": [
+        "arrival"
+      ],
+      "explanationVi": "Sau tính từ sudden cần danh từ."
+    },
+    {
+      "key": "r90-w9g-03",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "type": "word_form",
+      "prompt": "Online shopping is extremely ___.",
+      "word": "convenience",
+      "answer": [
+        "convenient"
+      ],
+      "explanationVi": "Sau extremely cần tính từ."
+    },
+    {
+      "key": "r90-w9g-04",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "type": "word_form",
+      "prompt": "Children need ___ to try new things.",
+      "word": "encourage",
+      "answer": [
+        "encouragement"
+      ],
+      "explanationVi": "Sau need cần danh từ: encouragement."
+    },
+    {
+      "key": "r90-w9g-05",
+      "skillTags": [
+        "vocab.nuance"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which word is neutral, not negative?",
+      "options": [
+        "scrawny",
+        "thin",
+        "bony",
+        "skinny"
+      ],
+      "answer": "thin",
+      "explanationVi": "thin trung tính; các từ còn lại mang ý chê."
+    },
+    {
+      "key": "r90-w9g-06",
+      "skillTags": [
+        "vocab.nuance"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I'm ___ about my exam results tomorrow.",
+      "options": [
+        "worry",
+        "nervous",
+        "anxiety",
+        "nervously"
+      ],
+      "answer": "nervous",
+      "explanationVi": "Sau am cần tính từ."
+    },
+    {
+      "key": "r90-w9g-07",
+      "skillTags": [
+        "vocab.nuance"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "“Kids” is most suitable for ___.",
+      "options": [
+        "a legal document",
+        "a job application letter",
+        "a chat about your family",
+        "a formal report"
+      ],
+      "answer": "a chat about your family",
+      "explanationVi": "kids là từ thân mật."
+    },
+    {
+      "key": "r90-w9g-08",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The factory was fined for ___ the law.",
+      "options": [
+        "damaging",
+        "breaking",
+        "destroying",
+        "cutting"
+      ],
+      "answer": "breaking",
+      "explanationVi": "break the law là collocation."
+    },
+    {
+      "key": "r90-w9g-09",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "We should ___ advantage of free online courses.",
+      "options": [
+        "do",
+        "get",
+        "take",
+        "make"
+      ],
+      "answer": "take",
+      "explanationVi": "take advantage of."
+    },
+    {
+      "key": "r90-w9g-10",
+      "skillTags": [
+        "vocab.phrasal_verb"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "I am trying to cut ___ on sugar.",
+      "answer": [
+        "down"
+      ],
+      "explanationVi": "cut down on = giảm bớt."
+    },
+    {
+      "key": "r90-w9g-11",
+      "skillTags": [
+        "vocab.phrasal_verb"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I ___ an old friend at the supermarket yesterday.",
+      "options": [
+        "ran up",
+        "ran into",
+        "ran over to",
+        "ran out of"
+      ],
+      "answer": "ran into",
+      "explanationVi": "run into = tình cờ gặp."
+    },
+    {
+      "key": "r90-w9g-12",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "They succeeded in finding a solution.",
+      "lead": "They were",
+      "answer": [
+        "They were successful in finding a solution"
+      ],
+      "explanationVi": "succeed in = be successful in."
+    },
+    {
+      "key": "r90-w9v-01",
+      "type": "mcq",
+      "prompt": "___ skills develop in childhood. (= thuộc nhận thức)",
+      "options": [
+        "cognitive",
+        "inevitable",
+        "addictive",
+        "controversial"
+      ],
+      "answer": "cognitive",
+      "explanationVi": "“cognitive” nghĩa là thuộc nhận thức. Câu đầy đủ: “Cognitive skills develop in childhood.” (Kỹ năng nhận thức phát triển thời thơ ấu.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9v-02",
+      "type": "mcq",
+      "prompt": "___ has changed the way we shop. (= toàn cầu hoá)",
+      "options": [
+        "offender",
+        "globalisation",
+        "inflation",
+        "anxiety"
+      ],
+      "answer": "globalisation",
+      "explanationVi": "“globalisation” nghĩa là toàn cầu hoá. Câu đầy đủ: “Globalisation has changed the way we shop.” (Toàn cầu hoá đã thay đổi cách chúng ta mua sắm.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9v-03",
+      "type": "mcq",
+      "prompt": "The ___ is a heavy fine. (= hình phạt)",
+      "options": [
+        "penalty",
+        "motivation",
+        "anxiety",
+        "algorithm"
+      ],
+      "answer": "penalty",
+      "explanationVi": "“penalty” nghĩa là hình phạt. Câu đầy đủ: “The penalty is a heavy fine.” (Hình phạt là khoản phạt nặng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9v-04",
+      "type": "mcq",
+      "prompt": "There is ___ support. (= phổ biến rộng rãi)",
+      "options": [
+        "controversial",
+        "inevitable",
+        "addictive",
+        "widespread"
+      ],
+      "answer": "widespread",
+      "explanationVi": "“widespread” nghĩa là phổ biến rộng rãi. Câu đầy đủ: “There is widespread support.” (Có sự ủng hộ rộng rãi.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9v-05",
+      "type": "mcq",
+      "prompt": "Prisons should focus on ___. (= cải tạo, phục hồi)",
+      "options": [
+        "rehabilitation",
+        "behaviour",
+        "offender",
+        "inflation"
+      ],
+      "answer": "rehabilitation",
+      "explanationVi": "“rehabilitation” nghĩa là cải tạo, phục hồi. Câu đầy đủ: “Prisons should focus on rehabilitation.” (Nhà tù nên tập trung vào cải tạo.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9v-06",
+      "type": "mcq",
+      "prompt": "The main ___ is the cost. (= nhược điểm)",
+      "options": [
+        "penalty",
+        "dependence",
+        "anxiety",
+        "drawback"
+      ],
+      "answer": "drawback",
+      "explanationVi": "“drawback” nghĩa là nhược điểm. Câu đầy đủ: “The main drawback is the cost.” (Nhược điểm chính là chi phí.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9v-07",
+      "type": "mcq",
+      "prompt": "___ harms teenagers. (= bắt nạt trên mạng)",
+      "options": [
+        "anxiety",
+        "rehabilitation",
+        "surveillance",
+        "cyberbullying"
+      ],
+      "answer": "cyberbullying",
+      "explanationVi": "“cyberbullying” nghĩa là bắt nạt trên mạng. Câu đầy đủ: “Cyberbullying harms teenagers.” (Bắt nạt trên mạng làm hại thanh thiếu niên.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9v-08",
+      "type": "mcq",
+      "prompt": "The ___ suggests videos. (= thuật toán)",
+      "options": [
+        "algorithm",
+        "corruption",
+        "drawback",
+        "globalisation"
+      ],
+      "answer": "algorithm",
+      "explanationVi": "“algorithm” nghĩa là thuật toán. Câu đầy đủ: “The algorithm suggests videos.” (Thuật toán gợi ý video.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9c-01",
+      "type": "mcq",
+      "prompt": "It's hard to ___. (= theo kịp công nghệ)",
+      "options": [
+        "impose a ban",
+        "enforce the law",
+        "raise concerns",
+        "keep up with technology"
+      ],
+      "answer": "keep up with technology",
+      "explanationVi": "“keep up with technology” nghĩa là theo kịp công nghệ. Câu đầy đủ: “It's hard to keep up with technology.” (Khó theo kịp công nghệ.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9c-02",
+      "type": "mcq",
+      "prompt": "How do you ___? (= đối phó căng thẳng)",
+      "options": [
+        "cope with stress",
+        "rely on technology",
+        "suffer from anxiety",
+        "enforce the law"
+      ],
+      "answer": "cope with stress",
+      "explanationVi": "“cope with stress” nghĩa là đối phó căng thẳng. Câu đầy đủ: “How do you cope with stress?” (Bạn đối phó căng thẳng thế nào?)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9c-03",
+      "type": "mcq",
+      "prompt": "___ it helps. (= về lâu dài)",
+      "options": [
+        "impose a ban",
+        "economic growth",
+        "in the long term",
+        "enforce the law"
+      ],
+      "answer": "in the long term",
+      "explanationVi": "“in the long term” nghĩa là về lâu dài. Câu đầy đủ: “In the long term it helps.” (Về lâu dài nó có ích.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9c-04",
+      "type": "mcq",
+      "prompt": "Firms ___ on hiring. (= cắt giảm)",
+      "options": [
+        "cut back",
+        "drop off",
+        "pay off",
+        "level off"
+      ],
+      "answer": "cut back",
+      "explanationVi": "“cut back” nghĩa là cắt giảm. Câu đầy đủ: “Firms cut back on hiring.” (Công ty cắt giảm tuyển dụng.)",
+      "skillTags": [
+        "vocab.phrasal_verb"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w9c-05",
+      "type": "mcq",
+      "prompt": "Technology is ___. (= con dao hai lưỡi)",
+      "options": [
+        "artificial intelligence",
+        "a double-edged sword",
+        "data protection",
+        "economic growth"
+      ],
+      "answer": "a double-edged sword",
+      "explanationVi": "“a double-edged sword” nghĩa là con dao hai lưỡi. Câu đầy đủ: “Technology is a double-edged sword.” (Công nghệ là dao hai lưỡi.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

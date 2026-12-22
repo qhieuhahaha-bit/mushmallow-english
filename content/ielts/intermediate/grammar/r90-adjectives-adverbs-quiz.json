@@ -1,0 +1,153 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-adjectives-adverbs-quiz",
+  "title": "Kiểm tra: Cách dùng tính từ và trạng từ",
+  "focus": "grammar",
+  "instructions": "Chọn đáp án đúng, điền từ hoặc viết lại câu.",
+  "position": 108,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-adjectives-adverbs-q1",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She answered all the questions ___.",
+      "options": [
+        "correcting",
+        "correctly",
+        "more correct",
+        "correct"
+      ],
+      "answer": "correctly",
+      "explanationVi": "Cần trạng từ để mô tả động từ answered."
+    },
+    {
+      "key": "r90-adjectives-adverbs-q2",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The soup smells ___.",
+      "options": [
+        "well",
+        "badly",
+        "deliciously",
+        "delicious"
+      ],
+      "answer": "delicious",
+      "explanationVi": "smell là động từ nối nên dùng tính từ."
+    },
+    {
+      "key": "r90-adjectives-adverbs-q3",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I was ___ by the news.",
+      "options": [
+        "shockingly",
+        "shock",
+        "shocking",
+        "shocked"
+      ],
+      "answer": "shocked",
+      "explanationVi": "Cảm xúc của người dùng -ed."
+    },
+    {
+      "key": "r90-adjectives-adverbs-q4",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "He worked so ___ that he became ill.",
+      "options": [
+        "hard",
+        "harden",
+        "harder than",
+        "hardly"
+      ],
+      "answer": "hard",
+      "explanationVi": "hard (adv) = chăm chỉ; hardly = hầu như không."
+    },
+    {
+      "key": "r90-adjectives-adverbs-q5",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "My English has improved ___ (slow) but steadily.",
+      "answer": [
+        "slowly"
+      ],
+      "explanationVi": "Trạng từ mô tả động từ has improved."
+    },
+    {
+      "key": "r90-adjectives-adverbs-q6",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "The lesson was so ___ (bore) that two students fell asleep.",
+      "answer": [
+        "boring"
+      ],
+      "explanationVi": "Bài học gây ra sự chán nên dùng -ing."
+    },
+    {
+      "key": "r90-adjectives-adverbs-q7",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "I very enjoy spending time with my close friends.",
+      "options": [
+        "very",
+        "spending",
+        "with",
+        "close"
+      ],
+      "answer": "very",
+      "explanationVi": "very không đứng trước động từ; dùng really enjoy."
+    },
+    {
+      "key": "r90-adjectives-adverbs-q8",
+      "skillTags": [
+        "grammar.adjective_adverb"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "She is a fluent speaker of French.",
+      "lead": "She speaks",
+      "answer": [
+        "She speaks French fluently",
+        "She speaks fluent French"
+      ],
+      "explanationVi": "Đổi tính từ fluent thành trạng từ fluently để mô tả speaks."
+    }
+  ],
+  "lessonSlug": "r90-adjectives-adverbs"
+}

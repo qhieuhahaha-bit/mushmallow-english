@@ -47,6 +47,11 @@ begin
   if (select (public.grade_exercise('ib-present-simple-continuous-quiz', '{}') ->> 'band')) is not null
     then raise exception 'IELTS GRADING TEST FAILED: band on a grammar quiz'; end if;
   raise notice 'ok - IELTS practice grading returns evidence and band';
+  -- The 90-day programme: placement and final tests are seeded and gradable.
+  if (select (public.grade_exercise('r90-placement', '{}') ->> 'max')::numeric) <> 25
+     or (select (public.grade_exercise('r90-final-test', '{}') ->> 'max')::numeric) <> 25
+    then raise exception 'ROADMAP TEST FAILED: placement or final test'; end if;
+  raise notice 'ok - roadmap tests are gradable';
   -- Test Center: whole tests graded as one attempt.
   if (select count(*) from public.tests) < 7 or (select scoring from public.tests where slug = 'g6-midterm-1') <> 'scale_10'
      or (select jsonb_array_length(blueprint -> 'parts') from public.tests where slug = 'ib-listening-test-1') <> 4

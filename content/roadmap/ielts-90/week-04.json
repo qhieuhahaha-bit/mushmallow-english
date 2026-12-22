@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 4,
+  "titleEn": "Speaking-oriented Structures",
+  "titleVi": "Cấu trúc cho Speaking",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 22,
+      "type": "learn",
+      "titleEn": "Conditionals 0, 1, 2 and 3",
+      "titleVi": "Câu điều kiện 0, 1, 2, 3",
+      "goalVi": "Nói về khả năng thật và giả định.",
+      "area": "grammar.conditionals",
+      "lesson": "ii-conditionals",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-holidays",
+        "words": [
+          "itinerary",
+          "reservation",
+          "resort",
+          "hostel",
+          "customs"
+        ],
+        "collocations": [
+          "go on holiday",
+          "book a room",
+          "miss a flight"
+        ]
+      },
+      "quiz": "ii-conditionals-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-travel"
+        ],
+        "tipVi": "Trả lời câu cuối bằng If I had …, I would …."
+      }
+    },
+    {
+      "day": 23,
+      "type": "learn",
+      "titleEn": "The Passive Voice",
+      "titleVi": "Câu bị động",
+      "goalVi": "Chuyển trọng tâm sang việc hoặc vật.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ii-passive-voice",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-entertainment",
+        "words": [
+          "episode",
+          "series",
+          "plot",
+          "scene",
+          "thriller"
+        ],
+        "collocations": [
+          "watch a series",
+          "a gripping plot",
+          "get good reviews"
+        ]
+      },
+      "quiz": "ii-passive-voice-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-films"
+        ],
+        "tipVi": "Dùng một câu bị động: It was directed by…, It is set in…."
+      }
+    },
+    {
+      "day": 24,
+      "type": "learn",
+      "titleEn": "Compound and Complex Sentences",
+      "titleVi": "Câu ghép và câu phức",
+      "goalVi": "Nối ý bằng because, although, so that thay vì nói từng câu đơn.",
+      "area": "grammar.sentence_structure",
+      "lesson": "r90-compound-complex-sentences",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-media",
+        "words": [
+          "advertisement",
+          "journalist",
+          "headline",
+          "audience",
+          "celebrity"
+        ],
+        "collocations": [
+          "watch the news",
+          "go viral",
+          "launch a campaign"
+        ]
+      },
+      "quiz": "r90-compound-complex-sentences-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p1-media"
+        ],
+        "tipVi": "Mỗi câu trả lời có một câu phức."
+      }
+    },
+    {
+      "day": 25,
+      "type": "learn",
+      "titleEn": "Linking Words",
+      "titleVi": "Từ nối",
+      "goalVi": "Dẫn dắt người nghe bằng từ nối đúng chỗ.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ii-linking-words",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-tech-daily",
+        "words": [
+          "update",
+          "virtual",
+          "privacy",
+          "addicted",
+          "automatic"
+        ],
+        "collocations": [
+          "send a message",
+          "surf the net",
+          "download a file"
+        ]
+      },
+      "quiz": "ii-linking-words-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-technology"
+        ],
+        "tipVi": "Dùng hai từ nối, đừng mở mọi câu bằng and."
+      }
+    },
+    {
+      "day": 26,
+      "type": "learn",
+      "titleEn": "Used to, Would and Be Used To",
+      "titleVi": "Thói quen xưa và nay",
+      "goalVi": "So sánh quá khứ với hiện tại.",
+      "area": "grammar.tenses",
+      "lesson": "ii-used-to-would",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-childhood",
+        "words": [
+          "rebel",
+          "mature",
+          "innocent",
+          "curfew",
+          "allowance"
+        ],
+        "collocations": [
+          "spoil a child",
+          "bring up a child",
+          "set rules"
+        ]
+      },
+      "quiz": "ii-used-to-would-quiz",
+      "speaking": {
+        "prompts": [
+          "r90-sp-p1-music"
+        ],
+        "tipVi": "Nói gu âm nhạc của bạn thay đổi ra sao bằng used to."
+      }
+    },
+    {
+      "day": 27,
+      "type": "review",
+      "titleEn": "Weekly Revision 4",
+      "titleVi": "Ôn tập tuần 4",
+      "goalVi": "Ôn cấu trúc cho Speaking trước bài kiểm tra giai đoạn 1.",
+      "review": {
+        "weeks": [
+          4
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-a-trip"
+        ],
+        "tipVi": "Kể chuyến đi, có một câu điều kiện loại 3."
+      }
+    },
+    {
+      "day": 28,
+      "type": "assessment",
+      "titleEn": "Phase 1 Assessment",
+      "titleVi": "Kiểm tra tuần 4 và kết thúc giai đoạn 1",
+      "goalVi": "Kiểm tra cấu trúc tuần 4, khép lại giai đoạn 1.",
+      "review": {
+        "weeks": [
+          4
+        ]
+      },
+      "quiz": "r90-w04-assessment",
+      "paraphrase": [
+        {
+          "en": "If you do not book early, you will not get a seat.",
+          "sample": "Unless you book early, you will not get a seat.",
+          "noteVi": "if … not = unless."
+        },
+        {
+          "en": "People grow a lot of coffee in Dak Lak.",
+          "sample": "A lot of coffee is grown in Dak Lak.",
+          "noteVi": "chủ động thành bị động."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "ii-sp-p2-a-skill"
+        ],
+        "tipVi": "So sánh bài nói này với bài nói ngày 7."
+      }
+    }
+  ]
+}

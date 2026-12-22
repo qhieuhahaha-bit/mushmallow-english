@@ -1,0 +1,152 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-subject-verb-agreement-practice",
+  "title": "Luyện thêm: Sự hoà hợp giữa chủ ngữ và động từ",
+  "focus": "grammar",
+  "instructions": "Chọn đáp án đúng, điền từ hoặc viết lại câu.",
+  "position": 105,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-subject-verb-agreement-p1",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A number of shops in my street ___ recently.",
+      "options": [
+        "closes",
+        "is closed",
+        "have closed",
+        "has closed"
+      ],
+      "answer": "have closed",
+      "explanationVi": "a number of = many, dùng động từ số nhiều: have closed."
+    },
+    {
+      "key": "r90-subject-verb-agreement-p2",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Neither my parents nor my sister ___ how to swim.",
+      "options": [
+        "are knowing",
+        "have known",
+        "know",
+        "knows"
+      ],
+      "answer": "knows",
+      "explanationVi": "Động từ theo danh từ gần nhất: my sister, nên dùng knows."
+    },
+    {
+      "key": "r90-subject-verb-agreement-p3",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Ten dollars ___ too much for a sandwich.",
+      "options": [
+        "were",
+        "have",
+        "are",
+        "is"
+      ],
+      "answer": "is",
+      "explanationVi": "Một khoản tiền xem như một khối nên dùng is."
+    },
+    {
+      "key": "r90-subject-verb-agreement-p4",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The police ___ looking for the driver.",
+      "options": [
+        "was",
+        "has been",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanationVi": "police luôn đi với động từ số nhiều."
+    },
+    {
+      "key": "r90-subject-verb-agreement-p5",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "Each of the rooms ___ (have) a balcony.",
+      "answer": [
+        "has"
+      ],
+      "explanationVi": "Each là số ít nên dùng has."
+    },
+    {
+      "key": "r90-subject-verb-agreement-p6",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "What I like most about my job ___ (be) the people I work with.",
+      "answer": [
+        "is"
+      ],
+      "explanationVi": "Mệnh đề What… làm chủ ngữ, dùng is."
+    },
+    {
+      "key": "r90-subject-verb-agreement-p7",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "The quality of public services in big cities have improved a lot.",
+      "options": [
+        "of public services",
+        "in big cities",
+        "have improved",
+        "a lot"
+      ],
+      "answer": "have improved",
+      "explanationVi": "Danh từ chính là quality (số ít), phải viết has improved."
+    },
+    {
+      "key": "r90-subject-verb-agreement-p8",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "Cars are the main cause of air pollution in my city.",
+      "lead": "The main cause",
+      "answer": [
+        "The main cause of air pollution in my city is cars"
+      ],
+      "explanationVi": "Chủ ngữ mới là the main cause (số ít) nên dùng is."
+    }
+  ],
+  "lessonSlug": "r90-subject-verb-agreement"
+}

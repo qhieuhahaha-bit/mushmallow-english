@@ -11,6 +11,7 @@ export const PROTECTED_PREFIXES = [
   "/onboarding",
   "/tests/history",
   "/attempts",
+  "/roadmap/report",
 ] as const;
 
 /** Pages that make no sense once signed in. */

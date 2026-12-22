@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 10,
+  "titleEn": "Advanced Expression",
+  "titleVi": "Diễn đạt nâng cao",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 64,
+      "type": "learn",
+      "titleEn": "Nominalisation",
+      "titleVi": "Danh từ hoá",
+      "goalVi": "Biến động từ thành danh từ để nói ý trừu tượng.",
+      "area": "grammar.sentence_structure",
+      "lesson": "iu-nominalisation",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-education-u",
+        "words": [
+          "dissertation",
+          "extracurricular",
+          "critical thinking",
+          "attainment",
+          "syllabus"
+        ],
+        "collocations": [
+          "tailor lessons to",
+          "academic performance",
+          "lifelong learning"
+        ]
+      },
+      "quiz": "iu-nominalisation-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p3-education"
+        ],
+        "tipVi": "Làm lại đề ngày 45, thêm hai cụm danh từ hoá."
+      }
+    },
+    {
+      "day": 65,
+      "type": "learn",
+      "titleEn": "Advanced Hedging",
+      "titleVi": "Nói giảm nâng cao",
+      "goalVi": "Diễn đạt lập trường thận trọng về vấn đề đạo đức.",
+      "area": "grammar.modals",
+      "lesson": "ad-hedging-modality",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-ethics",
+        "words": [
+          "ethical",
+          "dilemma",
+          "equality",
+          "justice",
+          "exploitation"
+        ],
+        "collocations": [
+          "fight for justice",
+          "tackle discrimination",
+          "a moral obligation"
+        ]
+      },
+      "quiz": "ad-hedging-modality-quiz",
+      "speaking": {
+        "prompts": [
+          "ad-sp-p3-science-ethics"
+        ],
+        "tipVi": "Phân biệt điều bạn tin chắc với điều chỉ có thể đúng."
+      }
+    },
+    {
+      "day": 66,
+      "type": "learn",
+      "titleEn": "Cleft Sentences and Focus",
+      "titleVi": "Câu chẻ và nhấn mạnh",
+      "goalVi": "Đưa ý quan trọng nhất lên trước.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ad-cleft-sentences",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-arts",
+        "words": [
+          "masterpiece",
+          "critic",
+          "rehearsal",
+          "genre",
+          "inspire"
+        ],
+        "collocations": [
+          "a thought-provoking film",
+          "pay admission",
+          "a creative outlet"
+        ]
+      },
+      "quiz": "ad-cleft-sentences-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p1-art"
+        ],
+        "tipVi": "Mở một câu bằng What I like most about … is…."
+      }
+    },
+    {
+      "day": 67,
+      "type": "learn",
+      "titleEn": "Complex Noun Phrases",
+      "titleVi": "Cụm danh từ phức",
+      "goalVi": "Diễn đạt ý trừu tượng gọn và rõ.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ad-complex-noun-phrases",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-demography",
+        "words": [
+          "birth rate",
+          "fertility",
+          "migration",
+          "dependant",
+          "pension"
+        ],
+        "collocations": [
+          "population growth",
+          "life expectancy",
+          "a declining birth rate"
+        ]
+      },
+      "quiz": "ad-complex-noun-phrases-quiz",
+      "speaking": {
+        "prompts": [
+          "ad-sp-p3-society"
+        ],
+        "tipVi": "Dùng một cụm kiểu a growing demand for…."
+      }
+    },
+    {
+      "day": 68,
+      "type": "learn",
+      "titleEn": "Natural Emphasis and Idiomatic Expression",
+      "titleVi": "Nhấn mạnh và diễn đạt tự nhiên",
+      "goalVi": "Nhấn mạnh như khi trò chuyện thật.",
+      "area": "grammar.sentence_structure",
+      "lesson": "iu-emphasis-do-what",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-global",
+        "words": [
+          "tariff",
+          "outsource",
+          "indigenous",
+          "refugee",
+          "integrate"
+        ],
+        "collocations": [
+          "global trade",
+          "cultural exchange",
+          "foreign direct investment"
+        ]
+      },
+      "quiz": "iu-emphasis-do-what-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p3-tourism"
+        ],
+        "tipVi": "Dùng do/does nhấn mạnh một lần. Tránh thành ngữ học thuộc."
+      }
+    },
+    {
+      "day": 69,
+      "type": "review",
+      "titleEn": "Weekly Revision 10",
+      "titleVi": "Ôn tập tuần 10",
+      "goalVi": "Ôn cách diễn đạt nâng cao.",
+      "review": {
+        "weeks": [
+          10
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ii-sp-p3-crime"
+        ],
+        "tipVi": "Làm lại đề ngày 36, thêm một câu chẻ."
+      }
+    },
+    {
+      "day": 70,
+      "type": "assessment",
+      "titleEn": "Weekly Assessment 10",
+      "titleVi": "Kiểm tra tuần 10",
+      "goalVi": "Kiểm tra danh từ hoá, câu chẻ và cụm danh từ.",
+      "review": {
+        "weeks": [
+          10
+        ]
+      },
+      "quiz": "r90-w10-assessment",
+      "paraphrase": [
+        {
+          "en": "The government decided to close the school, and people were angry.",
+          "sample": "The government’s decision to close the school angered local people.",
+          "noteVi": "danh từ hoá decide thành decision."
+        },
+        {
+          "en": "I admire her patience the most.",
+          "sample": "What I admire most is her patience.",
+          "noteVi": "câu chẻ với What."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "iu-sp-p2-a-decision"
+        ],
+        "tipVi": "Làm lại đề ngày 37 và so sánh hai lần nói."
+      }
+    }
+  ]
+}

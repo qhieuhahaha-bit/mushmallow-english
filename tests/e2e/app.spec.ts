@@ -36,6 +36,12 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner/listening/ib-listening-food-waste-project", heading: /^A Project on Food Waste$/ },
   { path: "/ielts/beginner/listening/ib-listening-history-of-tea", heading: /^The History of Tea$/ },
   { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
+  { path: "/roadmap", heading: /^Lộ trình IELTS 90 ngày$/ },
+  { path: "/roadmap/1", heading: /^Present Simple and Present Continuous$/ },
+  { path: "/roadmap/7", heading: /^Weekly Assessment 1$/ },
+  { path: "/roadmap/80", heading: /^Collocation Revision$/ },
+  { path: "/roadmap/90", heading: /Speaking Part 3 Simulation/ },
+  { path: "/roadmap/placement", heading: /^Kiểm tra đầu vào$/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },
   { path: "/settings", heading: /Cài đặt/ },
@@ -75,6 +81,9 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
     "/foundation/6/ipa/g6-present-simple",
     "/foundation/6/vocabulary/g6-u13-unknown",
     "/ielts/beginner/cooking",
+    "/roadmap/0",
+    "/roadmap/91",
+    "/roadmap/abc",
     "/ielts/beginner/reading/nope",
     // a listening set under the reading section
     "/ielts/beginner/reading/ib-listening-sports-centre",
@@ -585,4 +594,29 @@ test("IELTS writing and speaking are split by task and part", async ({ page }) =
   await page.getByRole("tab", { name: /Part 3/ }).click();
   await expect(page.getByRole("heading", { name: "Hướng dẫn Part 3" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Hướng dẫn Part 1" })).toHaveCount(0);
+});
+
+test("a guest can study a programme day step by step and finish it", async ({ page }) => {
+  await page.goto("/roadmap/1");
+  await expect(page.getByText("Bạn đang học thử")).toBeVisible();
+  await page.getByRole("button", { name: "Bắt đầu học" }).click();
+  await expect(page.getByRole("button", { name: /^Ôn từ đến hạn/ })).toHaveAttribute("aria-expanded", "true");
+  await expect(page.getByRole("button", { name: "Tạm dừng" })).toBeVisible();
+  await page.getByRole("button", { name: "Đánh dấu xong, sang bước tiếp" }).click();
+  await expect(page.getByRole("button", { name: /^Ngữ pháp/ })).toHaveAttribute("aria-expanded", "true");
+  await expect(page.getByRole("checkbox", { name: "Đã xong: Ôn từ đến hạn" })).toBeChecked();
+
+  // Answers survive switching to another step and back.
+  await page.getByRole("button", { name: /^Mini-test/ }).click();
+  const option = page.locator("#panel-quiz").getByRole("radio").first();
+  await option.click();
+  await page.getByRole("button", { name: /^Từ vựng mới/ }).click();
+  await expect(option).toBeHidden();
+  await page.getByRole("button", { name: /^Mini-test/ }).click();
+  await expect(option).toBeChecked();
+
+  await page.getByRole("button", { name: "Hoàn thành ngày 1" }).click();
+  await expect(page.getByText("Bạn đã hoàn thành ngày 1")).toBeVisible();
+  await page.getByRole("status").getByRole("link", { name: "Ngày 2" }).click();
+  await expect(page).toHaveURL(/\/roadmap\/2$/);
 });

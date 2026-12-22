@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-compound-complex-sentences-quiz",
+  "title": "Kiểm tra: Câu ghép và câu phức",
+  "focus": "grammar",
+  "instructions": "Chọn đáp án đúng, điền từ hoặc viết lại câu.",
+  "position": 112,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-compound-complex-sentences-q1",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I took an umbrella ___ it was raining.",
+      "options": [
+        "because",
+        "although",
+        "unless",
+        "so"
+      ],
+      "answer": "because",
+      "explanationVi": "Mệnh đề sau nêu nguyên nhân: because."
+    },
+    {
+      "key": "r90-compound-complex-sentences-q2",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ the exam was hard, most students passed.",
+      "options": [
+        "Despite",
+        "Because of",
+        "Although",
+        "So"
+      ],
+      "answer": "Although",
+      "explanationVi": "Sau chỗ trống là mệnh đề S + V và ý đối lập: Although."
+    },
+    {
+      "key": "r90-compound-complex-sentences-q3",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I will text you when I ___ home.",
+      "options": [
+        "get",
+        "got",
+        "will get",
+        "would get"
+      ],
+      "answer": "get",
+      "explanationVi": "Mệnh đề thời gian chỉ tương lai dùng hiện tại đơn."
+    },
+    {
+      "key": "r90-compound-complex-sentences-q4",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She speaks slowly ___ everyone can understand her.",
+      "options": [
+        "because of",
+        "so that",
+        "so as",
+        "in order"
+      ],
+      "answer": "so that",
+      "explanationVi": "so that + S + can chỉ mục đích."
+    },
+    {
+      "key": "r90-compound-complex-sentences-q5",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "You will miss the train ___ you leave now.",
+      "answer": [
+        "unless"
+      ],
+      "explanationVi": "unless = nếu không: bạn sẽ lỡ tàu nếu không đi ngay."
+    },
+    {
+      "key": "r90-compound-complex-sentences-q6",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "My brother is very outgoing, ___ I am quite shy.",
+      "answer": [
+        "whereas",
+        "while",
+        "but"
+      ],
+      "explanationVi": "Đối chiếu hai người: whereas, while hoặc but."
+    },
+    {
+      "key": "r90-compound-complex-sentences-q7",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "Despite he had no experience, he got the job.",
+      "options": [
+        "Despite",
+        "had",
+        "no experience",
+        "got"
+      ],
+      "answer": "Despite",
+      "explanationVi": "Sau despite không dùng mệnh đề; phải là Although he had…."
+    },
+    {
+      "key": "r90-compound-complex-sentences-q8",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "The weather was bad, but we enjoyed the trip.",
+      "lead": "Although",
+      "answer": [
+        "Although the weather was bad, we enjoyed the trip",
+        "Although the weather was bad we enjoyed the trip"
+      ],
+      "explanationVi": "Dùng Although + mệnh đề và bỏ but."
+    }
+  ],
+  "lessonSlug": "r90-compound-complex-sentences"
+}

@@ -1,0 +1,431 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-placement",
+  "title": "Bài kiểm tra đầu vào",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-pl-01",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I ___ to three different countries so far.",
+      "options": [
+        "have been",
+        "am going",
+        "went",
+        "was"
+      ],
+      "answer": "have been",
+      "explanationVi": "so far: tính đến nay, dùng hiện tại hoàn thành."
+    },
+    {
+      "key": "r90-pl-02",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "While I ___ dinner, the lights went out.",
+      "options": [
+        "cooked",
+        "am cooking",
+        "have cooked",
+        "was cooking"
+      ],
+      "answer": "was cooking",
+      "explanationVi": "Hành động đang diễn ra bị hành động khác xen vào: quá khứ tiếp diễn."
+    },
+    {
+      "key": "r90-pl-03",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "She ___ (move) to Hanoi in 2020 and still lives there.",
+      "answer": [
+        "moved"
+      ],
+      "explanationVi": "in 2020 là mốc đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "key": "r90-pl-04",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The number of visitors ___ every summer.",
+      "options": [
+        "rise",
+        "are rising",
+        "rises",
+        "have risen"
+      ],
+      "answer": "rises",
+      "explanationVi": "Danh từ chính là the number (số ít)."
+    },
+    {
+      "key": "r90-pl-05",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Everybody in my office ___ English.",
+      "options": [
+        "speak",
+        "have spoken",
+        "are speaking",
+        "speaks"
+      ],
+      "answer": "speaks",
+      "explanationVi": "everybody đi với động từ số ít."
+    },
+    {
+      "key": "r90-pl-06",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She is ___ honest person, so I trust her.",
+      "options": [
+        "the",
+        "(no article)",
+        "a",
+        "an"
+      ],
+      "answer": "an",
+      "explanationVi": "honest bắt đầu bằng nguyên âm /ɒ/ vì h câm, nên dùng an."
+    },
+    {
+      "key": "r90-pl-07",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ pollution is a serious problem in many cities.",
+      "options": [
+        "An",
+        "(no article)",
+        "The",
+        "A"
+      ],
+      "answer": "(no article)",
+      "explanationVi": "Nói chung về danh từ không đếm được thì không dùng mạo từ."
+    },
+    {
+      "key": "r90-pl-08",
+      "skillTags": [
+        "grammar.articles"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "There is a small lake near my house. ___ lake is beautiful in autumn.",
+      "answer": [
+        "The"
+      ],
+      "explanationVi": "Danh từ nhắc lại lần hai đã xác định nên dùng The."
+    },
+    {
+      "key": "r90-pl-09",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I was born ___ 12 March 2001.",
+      "options": [
+        "in",
+        "at",
+        "by",
+        "on"
+      ],
+      "answer": "on",
+      "explanationVi": "Ngày cụ thể đi với on."
+    },
+    {
+      "key": "r90-pl-10",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "My brother is really interested ___ astronomy.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "about"
+      ],
+      "answer": "in",
+      "explanationVi": "interested in."
+    },
+    {
+      "key": "r90-pl-11",
+      "skillTags": [
+        "grammar.prepositions"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "Our plans depend ___ the weather.",
+      "answer": [
+        "on"
+      ],
+      "explanationVi": "depend on."
+    },
+    {
+      "key": "r90-pl-12",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "You ___ bring any food. Lunch is provided.",
+      "options": [
+        "can't",
+        "don't have to",
+        "mustn't",
+        "shouldn't have"
+      ],
+      "answer": "don't have to",
+      "explanationVi": "don't have to = không cần; mustn't = cấm."
+    },
+    {
+      "key": "r90-pl-13",
+      "skillTags": [
+        "grammar.modals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "He isn't answering his phone. He ___ be asleep.",
+      "options": [
+        "might",
+        "must to",
+        "can",
+        "should to"
+      ],
+      "answer": "might",
+      "explanationVi": "might diễn tả khả năng chưa chắc chắn."
+    },
+    {
+      "key": "r90-pl-14",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The woman ___ lives next door is a nurse.",
+      "options": [
+        "which",
+        "whom",
+        "who",
+        "whose"
+      ],
+      "answer": "who",
+      "explanationVi": "who thay cho người và làm chủ ngữ."
+    },
+    {
+      "key": "r90-pl-15",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "That is the restaurant ___ we had our first date.",
+      "options": [
+        "that",
+        "when",
+        "where",
+        "which"
+      ],
+      "answer": "where",
+      "explanationVi": "where thay cho nơi chốn (we had our first date there)."
+    },
+    {
+      "key": "r90-pl-16",
+      "skillTags": [
+        "grammar.relative"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "I have a friend ___ mother is a famous singer.",
+      "answer": [
+        "whose"
+      ],
+      "explanationVi": "whose chỉ sở hữu: mẹ của người bạn đó."
+    },
+    {
+      "key": "r90-pl-17",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "If I ___ more time, I would learn the piano.",
+      "options": [
+        "would have",
+        "have",
+        "had",
+        "will have"
+      ],
+      "answer": "had",
+      "explanationVi": "Giả định trái với hiện tại: loại 2, if + quá khứ đơn."
+    },
+    {
+      "key": "r90-pl-18",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "If you ___ me, I would have helped you.",
+      "options": [
+        "would ask",
+        "asked",
+        "had asked",
+        "have asked"
+      ],
+      "answer": "had asked",
+      "explanationVi": "Giả định trái với quá khứ: loại 3, if + had V3."
+    },
+    {
+      "key": "r90-pl-19",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I avoid ___ in the rush hour.",
+      "options": [
+        "drive",
+        "to drive",
+        "to driving",
+        "driving"
+      ],
+      "answer": "driving",
+      "explanationVi": "avoid + V-ing."
+    },
+    {
+      "key": "r90-pl-20",
+      "skillTags": [
+        "grammar.gerund_infinitive"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "We decided ___ (stay) at home because of the rain.",
+      "answer": [
+        "to stay"
+      ],
+      "explanationVi": "decide + to V."
+    },
+    {
+      "key": "r90-pl-21",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ it was expensive, I bought the ticket.",
+      "options": [
+        "Although",
+        "But",
+        "However",
+        "Despite"
+      ],
+      "answer": "Although",
+      "explanationVi": "Sau chỗ trống là mệnh đề S + V: Although."
+    },
+    {
+      "key": "r90-pl-22",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "The test was difficult, but I passed it.",
+      "lead": "Although",
+      "answer": [
+        "Although the test was difficult, I passed it",
+        "Although the test was difficult I passed it",
+        "Although it was difficult, I passed the test"
+      ],
+      "explanationVi": "Dùng Although và bỏ but."
+    },
+    {
+      "key": "r90-pl-23",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I need to ___ a decision by Friday.",
+      "options": [
+        "do",
+        "take on",
+        "make",
+        "give"
+      ],
+      "answer": "make",
+      "explanationVi": "make a decision là collocation."
+    },
+    {
+      "key": "r90-pl-24",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "There was ___ traffic this morning, so I was late.",
+      "options": [
+        "strong",
+        "hard",
+        "heavy",
+        "big"
+      ],
+      "answer": "heavy",
+      "explanationVi": "heavy traffic là collocation."
+    },
+    {
+      "key": "r90-pl-25",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Regular exercise can ___ your health.",
+      "options": [
+        "increase",
+        "grow",
+        "raise",
+        "improve"
+      ],
+      "answer": "improve",
+      "explanationVi": "improve your health; health không đi với raise hay increase."
+    }
+  ]
+}

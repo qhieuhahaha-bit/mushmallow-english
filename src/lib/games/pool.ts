@@ -1,5 +1,6 @@
 import "server-only";
 
+import { roadmapTestSlugs } from "@/lib/content/roadmap";
 import { getBundle } from "@/lib/content/repository";
 import { programOfLevel, type LevelCode } from "@/lib/content/schema";
 import { allTests } from "@/lib/content/tests";
@@ -23,7 +24,7 @@ export interface GameSource {
 
 /** Questions inside tests are not given away as game material. */
 function testExerciseSlugs() {
-  return new Set(allTests().flatMap((t) => t.parts));
+  return new Set([...allTests().flatMap((t) => t.parts), ...roadmapTestSlugs()]);
 }
 
 const INCLUDED = new Set(["word", "collocation", "phrasal_verb", "idiom"]);

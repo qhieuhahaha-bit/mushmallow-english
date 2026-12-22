@@ -131,6 +131,29 @@ do $$ begin
 exception when insufficient_privilege then raise notice 'ok - A cannot write into B notebook';
 end $$;
 select pg_temp.expect((select count(*) from public.answer_keys) = 0, 'learner cannot read answer_keys');
+-- The 90-day programme.
+select public.log_roadmap_day(1, 60, 'grammar');
+select public.log_roadmap_day(1, 30, 'quiz');
+select public.log_roadmap_day(1, 0, 'quiz', false);
+select public.log_roadmap_day(1, 99999, null, true, true);
+select pg_temp.expect(
+  (select done_steps = '{grammar}' and time_spent_s = 990 and completed_at is not null from public.roadmap_days where day = 1),
+  'roadmap day keeps steps, adds capped time and closes');
+select public.log_roadmap_day(1, 10);
+select pg_temp.expect((select completed_at is not null and time_spent_s = 1000 from public.roadmap_days), 'more study time does not reopen a day');
+select pg_temp.expect(
+  (select count(*) = 1 and sum(extract(epoch from ended_at - started_at)) = 1000 from public.study_sessions where activity = 'roadmap'),
+  'roadmap study time is one session of active seconds');
+do $$ begin
+  perform public.log_roadmap_day(91);
+  raise exception 'RLS TEST FAILED: day 91 accepted';
+exception when check_violation then raise notice 'ok - only days 1 to 90';
+end $$;
+do $$ begin
+  insert into public.roadmap_days (user_id, day) values ('00000000-0000-0000-0000-00000000000b', 1);
+  raise exception 'RLS TEST FAILED: A wrote B roadmap';
+exception when insufficient_privilege then raise notice 'ok - A cannot write B roadmap';
+end $$;
 reset role;
 
 /* -------------------------------- Learner B -------------------------------- */
@@ -147,6 +170,7 @@ select pg_temp.expect((select count(*) from public.mistakes) = 0, 'B cannot read
 select pg_temp.expect((select count(*) from public.attempt_answers) = 0, 'B cannot read A answers');
 select pg_temp.expect((select count(*) from public.user_skill_stats) = 0, 'B cannot read A skill stats');
 select pg_temp.expect((select count(*) from public.user_stats) = 1, 'B sees only own stats');
+select pg_temp.expect((select count(*) from public.roadmap_days) = 0, 'B cannot read A roadmap');
 delete from public.notebook_entries;
 do $$ begin
   insert into public.review_logs (card_id, rating, state_before) values ('50000000-0000-0000-0000-000000000001', 1, 0);

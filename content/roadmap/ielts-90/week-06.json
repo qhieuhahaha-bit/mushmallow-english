@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 6,
+  "titleEn": "Opinions and Hypothetical Situations",
+  "titleVi": "Quan điểm và tình huống giả định",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 36,
+      "type": "learn",
+      "titleEn": "Modal Perfects and Speculation",
+      "titleVi": "Suy đoán với động từ khuyết thiếu",
+      "goalVi": "Suy đoán về quá khứ và nêu mức độ chắc chắn.",
+      "area": "grammar.modals",
+      "lesson": "ad-speculation-modal-perfects",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-crime",
+        "words": [
+          "criminal",
+          "punishment",
+          "sentence",
+          "victim",
+          "witness"
+        ],
+        "collocations": [
+          "commit a crime",
+          "break the law",
+          "serve a sentence"
+        ]
+      },
+      "quiz": "ad-speculation-modal-perfects-quiz",
+      "speaking": {
+        "prompts": [
+          "ii-sp-p3-crime"
+        ],
+        "tipVi": "Dùng might have hoặc could have khi bàn về nguyên nhân."
+      }
+    },
+    {
+      "day": 37,
+      "type": "learn",
+      "titleEn": "Mixed Conditionals",
+      "titleVi": "Câu điều kiện hỗn hợp",
+      "goalVi": "Nối nguyên nhân quá khứ với kết quả hiện tại.",
+      "area": "grammar.conditionals",
+      "lesson": "iu-mixed-conditionals",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-money",
+        "words": [
+          "expense",
+          "loan",
+          "borrow",
+          "lend",
+          "profit"
+        ],
+        "collocations": [
+          "spend money on",
+          "pay by credit card",
+          "open a bank account"
+        ]
+      },
+      "quiz": "iu-mixed-conditionals-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p2-a-decision"
+        ],
+        "tipVi": "Kết bài bằng If I had not …, I would … now."
+      }
+    },
+    {
+      "day": 38,
+      "type": "learn",
+      "titleEn": "Hypothetical Situations",
+      "titleVi": "Tình huống giả định",
+      "goalVi": "Đặt điều kiện mà không cần lặp lại if.",
+      "area": "grammar.conditionals",
+      "lesson": "iu-alternatives-to-if",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-environment-i",
+        "words": [
+          "pesticide",
+          "fossil fuel",
+          "emission",
+          "greenhouse",
+          "habitat"
+        ],
+        "collocations": [
+          "reduce pollution",
+          "protect the environment",
+          "waste water"
+        ]
+      },
+      "quiz": "iu-alternatives-to-if-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p3-waste"
+        ],
+        "tipVi": "Dùng as long as hoặc unless khi đề xuất giải pháp."
+      }
+    },
+    {
+      "day": 39,
+      "type": "learn",
+      "titleEn": "Wishes and Regrets",
+      "titleVi": "Ước muốn và nuối tiếc",
+      "goalVi": "Nói điều ước trái với hiện tại và quá khứ.",
+      "area": "grammar.conditionals",
+      "lesson": "ii-wish-if-only",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-shopping",
+        "words": [
+          "bargain",
+          "consumer",
+          "purchase",
+          "brand",
+          "income"
+        ],
+        "collocations": [
+          "a money-back guarantee",
+          "shop till you drop",
+          "shopping habits"
+        ]
+      },
+      "quiz": "ii-wish-if-only-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p1-money-habits"
+        ],
+        "tipVi": "Nói một điều bạn tiếc về cách tiêu tiền: I wish I had…."
+      }
+    },
+    {
+      "day": 40,
+      "type": "learn",
+      "titleEn": "Concession and Contrast",
+      "titleVi": "Nhượng bộ và đối lập",
+      "goalVi": "Thừa nhận mặt trái trước khi nêu ý chính.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ad-concession",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-urban",
+        "words": [
+          "congestion",
+          "infrastructure",
+          "commuter",
+          "zoning",
+          "regenerate"
+        ],
+        "collocations": [
+          "ease congestion",
+          "public transport system",
+          "urban sprawl"
+        ]
+      },
+      "quiz": "ad-concession-quiz",
+      "speaking": {
+        "prompts": [
+          "ib-sp-p3-cities"
+        ],
+        "tipVi": "Mỗi câu trả lời có một vế although hoặc while."
+      }
+    },
+    {
+      "day": 41,
+      "type": "review",
+      "titleEn": "Weekly Revision 6",
+      "titleVi": "Ôn tập tuần 6",
+      "goalVi": "Ôn giả định, ước muốn và nhượng bộ.",
+      "review": {
+        "weeks": [
+          6
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "iu-sp-p1-art"
+        ],
+        "tipVi": "Trả lời một câu bằng giả định loại 2."
+      }
+    },
+    {
+      "day": 42,
+      "type": "assessment",
+      "titleEn": "Weekly Assessment 6",
+      "titleVi": "Kiểm tra tuần 6",
+      "goalVi": "Kiểm tra cách nêu quan điểm và giả định.",
+      "review": {
+        "weeks": [
+          6
+        ]
+      },
+      "quiz": "r90-w06-assessment",
+      "paraphrase": [
+        {
+          "en": "It is possible that she missed the bus.",
+          "sample": "She might have missed the bus.",
+          "noteVi": "It is possible that + quá khứ = might have V3."
+        },
+        {
+          "en": "I am sorry I did not take your advice.",
+          "sample": "I wish I had taken your advice.",
+          "noteVi": "sorry I did not = wish I had V3."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "iu-sp-p2-a-tradition"
+        ],
+        "tipVi": "Thêm một nhận xét nhượng bộ về truyền thống đó."
+      }
+    }
+  ]
+}

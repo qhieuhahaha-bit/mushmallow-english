@@ -12,7 +12,15 @@ import {
 } from "./feedback-schema";
 import { callStructured } from "./provider";
 
-const COMMON = `You are an experienced IELTS teacher marking work from Vietnamese learners at BEGINNER level (target band 3.0 to 4.5).
+/** Who the prompt is written for, so feedback fits the learner's level. */
+const LEARNER: Partial<Record<PromptFile["level"], string>> = {
+  beginner: "BEGINNER level (target band 3.0 to 4.5)",
+  intermediate: "INTERMEDIATE level (target band 5.0 to 6.0)",
+  "upper-intermediate": "UPPER-INTERMEDIATE level (target band 6.0 to 7.5)",
+  advanced: "ADVANCED level (target band 7.5 or higher)",
+};
+
+export const commonRules = (level: PromptFile["level"]) => `You are an experienced IELTS teacher marking work from Vietnamese learners at ${LEARNER[level] ?? "an unknown level"}.
 - Be honest but encouraging. Bands are estimates on the 0 to 9 scale in steps of 0.5; do not inflate them, and remember a very short or off-topic answer scores low.
 - All explanations, comments and notes are written in VIETNAMESE. Corrections and rewrites are in English.
 - Every issue's "quote" must be copied EXACTLY, character for character, from the learner's text, and be as short as possible (a word or short phrase), never a whole paragraph.
@@ -31,7 +39,7 @@ export async function markWriting(prompt: PromptFile, text: string) {
       ? "Task Achievement (does it summarise the main features and make comparisons, with correct data?), Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy"
       : "Task Response (does it answer every part of the question with reasons and examples?), Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy";
   const { data, model, usage } = await callStructured({
-    system: `${COMMON}\nYou are marking IELTS Writing ${prompt.task === "task1" ? "Task 1" : "Task 2"}. Give a band for each of: ${criteria}. In "bands", taskResponse means Task Achievement for Task 1.`,
+    system: `${commonRules(prompt.level)}\nYou are marking IELTS Writing ${prompt.task === "task1" ? "Task 1" : "Task 2"}. Give a band for each of: ${criteria}. In "bands", taskResponse means Task Achievement for Task 1.`,
     user: `Question:\n${prompt.text}${visual}\n\nSuggested length: ${prompt.target.min}-${prompt.target.max} words.\n\n<learner_text>\n${quoted(text)}\n</learner_text>`,
     toolName: "submit_writing_feedback",
     toolDescription: "Return the marking of the learner's Writing answer.",
@@ -55,7 +63,7 @@ export async function markWriting(prompt: PromptFile, text: string) {
 /** Marks a Speaking answer from its transcript. Pronunciation cannot be judged from text. */
 export async function markSpeaking(prompt: PromptFile, transcript: string) {
   const { data, model, usage } = await callStructured({
-    system: `${COMMON}\nYou are marking an IELTS Speaking ${prompt.task.replace("part", "Part ")} answer from a TRANSCRIPT produced by speech recognition, so ignore punctuation, capital letters and small recognition slips, and do not judge pronunciation. Give a band for Fluency and Coherence (length, ideas, linking), Lexical Resource and Grammatical Range and Accuracy. Part 1 answers are short; Part 2 should last one to two minutes.`,
+    system: `${commonRules(prompt.level)}\nYou are marking an IELTS Speaking ${prompt.task.replace("part", "Part ")} answer from a TRANSCRIPT produced by speech recognition, so ignore punctuation, capital letters and small recognition slips, and do not judge pronunciation. Give a band for Fluency and Coherence (length, ideas, linking), Lexical Resource and Grammatical Range and Accuracy. Part 1 answers are short; Part 2 should last one to two minutes.`,
     user: `Question:\n${prompt.text}${prompt.cueCard ? `\nYou should say: ${prompt.cueCard.join("; ")}` : ""}\n\n<learner_text>\n${quoted(transcript)}\n</learner_text>`,
     toolName: "submit_speaking_feedback",
     toolDescription: "Return the marking of the learner's Speaking answer.",

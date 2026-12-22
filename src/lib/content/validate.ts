@@ -13,6 +13,8 @@ import {
   type LevelCode,
   type TestFile,
   type PromptFile,
+  type RoadmapFile,
+  type RoadmapWeekFile,
   type UnitsFile,
   type VocabularyFile,
   programOfLevel,
@@ -49,6 +51,8 @@ export interface ContentBundle {
   exercises: Placed<ExerciseFile>[];
   tests: (TestFile & { path: string })[];
   prompts: (PromptFile & { path: string })[];
+  /** The 90-day programme; null when content has none. */
+  roadmap: (RoadmapFile & { path: string; weeks: (RoadmapWeekFile & { path: string })[] }) | null;
 }
 
 function checkBlocks(path: string, blocks: Block[], problems: ContentProblem[]) {
@@ -83,8 +87,10 @@ function needsSources(path: string, where: string, meta: ContentMeta, problems: 
 
 export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle; problems: ContentProblem[] } {
   const problems: ContentProblem[] = [];
-  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [], prompts: [] };
-  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile | PromptFile> }[] =
+  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [], prompts: [], roadmap: null };
+  const roadmaps: (RoadmapFile & { path: string })[] = [];
+  const roadmapWeeks: (RoadmapWeekFile & { path: string })[] = [];
+  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile | PromptFile | RoadmapFile | RoadmapWeekFile> }[] =
     [];
 
   // Pass 1: parse everything and collect the unit lists.
@@ -111,6 +117,12 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
     } else if (file.kind === "test") {
       needsSources(path, "meta", file.meta, problems);
       bundle.tests.push({ ...file, path });
+    } else if (file.kind === "roadmap") {
+      needsSources(path, "meta", file.meta, problems);
+      roadmaps.push({ ...file, path });
+    } else if (file.kind === "roadmap_week") {
+      needsSources(path, "meta", file.meta, problems);
+      roadmapWeeks.push({ ...file, path });
     } else if (file.kind === "prompt") {
       needsSources(path, "meta", file.meta, problems);
       if (programOfLevel(file.level) !== "ielts") {
@@ -301,7 +313,72 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
     if (promptSlugs.has(pr.slug)) problems.push({ path: pr.path, where: "slug", message: `slug "${pr.slug}" đã được dùng` });
     promptSlugs.add(pr.slug);
   }
+  if (roadmaps.length > 1) problems.push({ path: roadmaps[1].path, where: "kind", message: "chỉ có một lộ trình" });
+  if (roadmaps[0]) {
+    bundle.roadmap = { ...roadmaps[0], weeks: roadmapWeeks.sort((a, b) => a.week - b.week) };
+    checkRoadmap(bundle, problems);
+  } else if (roadmapWeeks.length) {
+    problems.push({ path: roadmapWeeks[0].path, where: "roadmap", message: "tuần học không thuộc lộ trình nào" });
+  }
   return { bundle, problems };
+}
+
+/** The 90-day programme: days run 1–90 without gaps and everything they point at exists. */
+function checkRoadmap(bundle: ContentBundle, problems: ContentProblem[]) {
+  const map = bundle.roadmap!;
+  const lessons = new Set(bundle.lessons.map((l) => l.slug));
+  const exercises = new Map(bundle.exercises.map((e) => [e.slug, e]));
+  const speaking = new Set(bundle.prompts.filter((p) => p.skill === "speaking").map((p) => p.slug));
+  const tags = new Set(map.areas.map((a) => a.tag));
+  const weekNumbers = map.weeks.map((w) => w.week);
+
+  for (const where of ["placement", "final"] as const) {
+    const ex = exercises.get(map[where]);
+    if (!ex) problems.push({ path: map.path, where, message: `không có bài "${map[where]}"` });
+    for (const q of ex?.questions ?? []) {
+      if (!q.skillTags.some((t) => tags.has(t))) {
+        problems.push({ path: ex!.path, where: q.key, message: "câu hỏi cần gắn với một mảng kiến thức của lộ trình" });
+      }
+    }
+  }
+  const inPhases = map.phases.flatMap((p) => p.weeks);
+  if (inPhases.length !== weekNumbers.length || inPhases.some((w, i) => w !== weekNumbers[i])) {
+    problems.push({ path: map.path, where: "phases", message: "các giai đoạn phải chứa đủ các tuần, đúng thứ tự" });
+  }
+
+  let expected = 1;
+  for (const week of map.weeks) {
+    if (week.roadmap !== map.slug) problems.push({ path: week.path, where: "roadmap", message: `không có lộ trình "${week.roadmap}"` });
+    for (const d of week.days) {
+      const bad = (where: string, message: string) => problems.push({ path: week.path, where: `ngày ${d.day}, ${where}`, message });
+      if (d.day !== expected) bad("day", `cần là ngày ${expected}`);
+      expected = d.day + 1;
+      for (const l of [d.lesson, ...d.related]) if (l && !lessons.has(l)) bad("lesson", `không có bài học "${l}"`);
+      if (d.quiz && !exercises.has(d.quiz)) bad("quiz", `không có bài "${d.quiz}"`);
+      if (d.area && !tags.has(d.area)) bad("area", `không có mảng "${d.area}"`);
+      for (const p of d.speaking?.prompts ?? []) if (!speaking.has(p)) bad("speaking", `không có đề nói "${p}"`);
+      for (const w of d.review?.weeks ?? []) if (!weekNumbers.includes(w)) bad("review", `không có tuần ${w}`);
+      if (d.vocab) {
+        for (const [group, names] of [
+          ["vocabulary", d.vocab.words],
+          ["collocation", d.vocab.collocations],
+          ["phrasal_verb", d.vocab.phrasalVerbs],
+        ] as const) {
+          for (const name of names) {
+            const found = bundle.vocabulary.some(
+              (f) =>
+                f.level === d.vocab!.level &&
+                f.resolvedTopic?.slug === d.vocab!.topic &&
+                f.group === group &&
+                f.items.some((i) => i.headword === name),
+            );
+            if (!found) bad("vocab", `không có "${name}" trong chủ đề ${d.vocab.topic}`);
+          }
+        }
+      }
+    }
+  }
+  if (expected !== 91) problems.push({ path: map.path, where: "days", message: `lộ trình có ${expected - 1} ngày, cần 90` });
 }
 
 /** Tests: parts exist, are on the test's level, belong to one test only and suit its type. */

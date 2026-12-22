@@ -1,0 +1,236 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "roadmap_week",
+  "roadmap": "ielts-90",
+  "week": 8,
+  "titleEn": "Grammar in IELTS Context",
+  "titleVi": "Ngữ pháp trong ngữ cảnh IELTS",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "days": [
+    {
+      "day": 50,
+      "type": "learn",
+      "titleEn": "Passive in Different Contexts",
+      "titleVi": "Bị động trong nhiều ngữ cảnh",
+      "goalVi": "Dẫn ý kiến chung: It is said that…",
+      "area": "grammar.sentence_structure",
+      "lesson": "iu-passive-reporting",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-science",
+        "words": [
+          "hypothesis",
+          "breakthrough",
+          "experiment",
+          "evidence",
+          "data"
+        ],
+        "collocations": [
+          "conduct research",
+          "carry out an experiment",
+          "draw a conclusion"
+        ]
+      },
+      "quiz": "iu-passive-reporting-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p3-research"
+        ],
+        "tipVi": "Mở một ý bằng It is widely believed that…."
+      }
+    },
+    {
+      "day": 51,
+      "type": "learn",
+      "titleEn": "Reported Speech",
+      "titleVi": "Câu tường thuật",
+      "goalVi": "Thuật lại lời người khác đúng thì và trật tự từ.",
+      "area": "grammar.tenses",
+      "lesson": "ii-reported-speech",
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-social",
+        "words": [
+          "post",
+          "follower",
+          "viral",
+          "influencer",
+          "profile"
+        ],
+        "collocations": [
+          "post a comment",
+          "upload a video",
+          "follow an account"
+        ]
+      },
+      "quiz": "ii-reported-speech-quiz",
+      "speaking": {
+        "prompts": [
+          "ad-sp-p3-media"
+        ],
+        "tipVi": "Kể lại điều một người bạn đã nói về mạng xã hội."
+      }
+    },
+    {
+      "day": 52,
+      "type": "learn",
+      "titleEn": "Advanced Comparison",
+      "titleVi": "So sánh nâng cao",
+      "goalVi": "Nêu mức độ chênh lệch: by far, nowhere near, twice as.",
+      "area": "grammar.sentence_structure",
+      "lesson": "iu-advanced-comparison",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-transport-u",
+        "words": [
+          "commute",
+          "levy",
+          "punctuality",
+          "bottleneck",
+          "patronage"
+        ],
+        "collocations": [
+          "road pricing",
+          "a modal shift",
+          "public transport provision"
+        ]
+      },
+      "quiz": "iu-advanced-comparison-quiz",
+      "speaking": {
+        "prompts": [
+          "iu-sp-p3-tourism"
+        ],
+        "tipVi": "So sánh du lịch xưa và nay bằng hai mức độ khác nhau."
+      }
+    },
+    {
+      "day": 53,
+      "type": "learn",
+      "titleEn": "Hedging",
+      "titleVi": "Nói giảm mức chắc chắn",
+      "goalVi": "Tránh khẳng định tuyệt đối khi nói về cả xã hội.",
+      "area": "grammar.modals",
+      "lesson": "iu-hedging",
+      "vocab": {
+        "level": "upper-intermediate",
+        "topic": "ielts-society",
+        "words": [
+          "tradition",
+          "immigrant",
+          "urbanisation",
+          "inequality",
+          "discrimination"
+        ],
+        "collocations": [
+          "tackle inequality",
+          "social cohesion",
+          "raise awareness"
+        ]
+      },
+      "quiz": "iu-hedging-quiz",
+      "speaking": {
+        "prompts": [
+          "ad-sp-p3-society"
+        ],
+        "tipVi": "Thay all và always bằng tend to, in many cases."
+      }
+    },
+    {
+      "day": 54,
+      "type": "learn",
+      "titleEn": "Natural Spoken English",
+      "titleVi": "Tiếng Anh nói tự nhiên",
+      "goalVi": "Lược bỏ phần thừa như người bản ngữ.",
+      "area": "grammar.sentence_structure",
+      "lesson": "ad-ellipsis-substitution",
+      "related": [
+        "iu-speaking-part-1-natural"
+      ],
+      "vocab": {
+        "level": "intermediate",
+        "topic": "ielts-language",
+        "words": [
+          "fluent",
+          "accent",
+          "dialect",
+          "vocabulary",
+          "grammar"
+        ],
+        "collocations": [
+          "speak fluently",
+          "learn a language",
+          "improve your vocabulary"
+        ]
+      },
+      "quiz": "ad-ellipsis-substitution-quiz",
+      "speaking": {
+        "prompts": [
+          "ad-sp-p1-languages"
+        ],
+        "tipVi": "Trả lời ngắn gọn rồi mở rộng. Dùng so do I hoặc I hope so nếu hợp."
+      }
+    },
+    {
+      "day": 55,
+      "type": "review",
+      "titleEn": "Weekly Revision 8",
+      "titleVi": "Ôn tập tuần 8",
+      "goalVi": "Ôn ngữ pháp trong ngữ cảnh IELTS.",
+      "review": {
+        "weeks": [
+          8
+        ]
+      },
+      "speaking": {
+        "prompts": [
+          "ad-sp-p1-decisions"
+        ],
+        "tipVi": "Nghe lại và đếm số câu có hedging."
+      }
+    },
+    {
+      "day": 56,
+      "type": "assessment",
+      "titleEn": "Phase 2 Assessment",
+      "titleVi": "Kiểm tra tuần 8 và kết thúc giai đoạn 2",
+      "goalVi": "Kiểm tra tuần 8, khép lại giai đoạn 2.",
+      "review": {
+        "weeks": [
+          8
+        ]
+      },
+      "quiz": "r90-w08-assessment",
+      "paraphrase": [
+        {
+          "en": "People think that the painting is very old.",
+          "sample": "The painting is thought to be very old.",
+          "noteVi": "People think that = is thought to."
+        },
+        {
+          "en": "Trains are much faster than buses.",
+          "sample": "Buses are nowhere near as fast as trains.",
+          "noteVi": "đảo chiều so sánh."
+        }
+      ],
+      "speaking": {
+        "prompts": [
+          "iu-sp-p2-a-discovery"
+        ],
+        "tipVi": "So sánh với bài nói ngày 28: độ dài, số câu phức."
+      }
+    }
+  ]
+}

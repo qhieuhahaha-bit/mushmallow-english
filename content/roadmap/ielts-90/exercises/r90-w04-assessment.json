@@ -1,0 +1,438 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w04-assessment",
+  "title": "Kiểm tra tuần 4: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w4g-01",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "If it ___ tomorrow, we'll stay at home.",
+      "options": [
+        "would rain",
+        "will rain",
+        "rains",
+        "rained"
+      ],
+      "answer": "rains",
+      "explanationVi": "Loại 1: mệnh đề if dùng hiện tại đơn."
+    },
+    {
+      "key": "r90-w4g-02",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "If I ___ you, I would take the job.",
+      "options": [
+        "were",
+        "have been",
+        "am",
+        "will be"
+      ],
+      "answer": "were",
+      "explanationVi": "If I were you: lời khuyên, loại 2."
+    },
+    {
+      "key": "r90-w4g-03",
+      "skillTags": [
+        "grammar.conditionals"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "If she had left earlier, she would ___ caught the train.",
+      "answer": [
+        "have"
+      ],
+      "explanationVi": "Loại 3: would have + V3."
+    },
+    {
+      "key": "r90-w4g-04",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "This bridge ___ in 1902.",
+      "options": [
+        "built",
+        "was built",
+        "is built",
+        "has built"
+      ],
+      "answer": "was built",
+      "explanationVi": "Bị động quá khứ đơn: was built."
+    },
+    {
+      "key": "r90-w4g-05",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "A new hospital ___ in my district at the moment.",
+      "options": [
+        "has built",
+        "is being built",
+        "was built",
+        "is building"
+      ],
+      "answer": "is being built",
+      "explanationVi": "Bị động hiện tại tiếp diễn: is being built."
+    },
+    {
+      "key": "r90-w4g-06",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "English is ___ (speak) all over the world.",
+      "answer": [
+        "spoken"
+      ],
+      "explanationVi": "Bị động: is + V3."
+    },
+    {
+      "key": "r90-w4g-07",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I will wait here ___ you come back.",
+      "options": [
+        "so",
+        "despite",
+        "until",
+        "during"
+      ],
+      "answer": "until",
+      "explanationVi": "until = cho đến khi."
+    },
+    {
+      "key": "r90-w4g-08",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She saved money ___ she could travel.",
+      "options": [
+        "so that",
+        "in order to",
+        "despite",
+        "because of"
+      ],
+      "answer": "so that",
+      "explanationVi": "so that + S + could: mục đích."
+    },
+    {
+      "key": "r90-w4g-09",
+      "skillTags": [
+        "grammar.linking"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Living in a city is convenient. ___, it can be expensive.",
+      "options": [
+        "However",
+        "But that",
+        "Although",
+        "Because"
+      ],
+      "answer": "However",
+      "explanationVi": "However nối hai câu có ý đối lập, đứng trước dấu phẩy."
+    },
+    {
+      "key": "r90-w4g-10",
+      "skillTags": [
+        "grammar.linking"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "We cancelled the picnic because ___ the storm.",
+      "answer": [
+        "of"
+      ],
+      "explanationVi": "because of + danh từ."
+    },
+    {
+      "key": "r90-w4g-11",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "When I was a child, I ___ climb trees every day.",
+      "options": [
+        "used to",
+        "am used to",
+        "was used",
+        "use to"
+      ],
+      "answer": "used to",
+      "explanationVi": "used to + V: thói quen trong quá khứ."
+    },
+    {
+      "key": "r90-w4g-12",
+      "skillTags": [
+        "grammar.passive"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "People speak Spanish in Mexico.",
+      "lead": "Spanish",
+      "answer": [
+        "Spanish is spoken in Mexico",
+        "Spanish is spoken in Mexico by people"
+      ],
+      "explanationVi": "Câu bị động hiện tại đơn: is spoken."
+    },
+    {
+      "key": "r90-w4v-01",
+      "type": "mcq",
+      "prompt": "Online ___ is a growing concern. (= sự riêng tư)",
+      "options": [
+        "privacy",
+        "hostel",
+        "allowance",
+        "customs"
+      ],
+      "answer": "privacy",
+      "explanationVi": "“privacy” nghĩa là sự riêng tư. Câu đầy đủ: “Online privacy is a growing concern.” (Quyền riêng tư trực tuyến là mối quan tâm ngày càng tăng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4v-02",
+      "type": "mcq",
+      "prompt": "The ___ interviewed the mayor. (= nhà báo)",
+      "options": [
+        "journalist",
+        "privacy",
+        "audience",
+        "itinerary"
+      ],
+      "answer": "journalist",
+      "explanationVi": "“journalist” nghĩa là nhà báo. Câu đầy đủ: “The journalist interviewed the mayor.” (Nhà báo đã phỏng vấn thị trưởng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4v-03",
+      "type": "mcq",
+      "prompt": "I made a ___ at the hotel. (= sự đặt chỗ)",
+      "options": [
+        "itinerary",
+        "scene",
+        "episode",
+        "reservation"
+      ],
+      "answer": "reservation",
+      "explanationVi": "“reservation” nghĩa là sự đặt chỗ. Câu đầy đủ: “I made a reservation at the hotel.” (Tôi đã đặt phòng khách sạn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4v-04",
+      "type": "mcq",
+      "prompt": "An ___ child. (= ngây thơ)",
+      "options": [
+        "automatic",
+        "virtual",
+        "mature",
+        "innocent"
+      ],
+      "answer": "innocent",
+      "explanationVi": "“innocent” nghĩa là ngây thơ. Câu đầy đủ: “An innocent child.” (Đứa trẻ ngây thơ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4v-05",
+      "type": "mcq",
+      "prompt": "It is a popular ___. (= loạt phim)",
+      "options": [
+        "allowance",
+        "series",
+        "headline",
+        "reservation"
+      ],
+      "answer": "series",
+      "explanationVi": "“series” nghĩa là loạt phim. Câu đầy đủ: “It is a popular series.” (Đó là loạt phim nổi tiếng.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4v-06",
+      "type": "mcq",
+      "prompt": "The doors are ___. (= tự động)",
+      "options": [
+        "virtual",
+        "innocent",
+        "addicted",
+        "automatic"
+      ],
+      "answer": "automatic",
+      "explanationVi": "“automatic” nghĩa là tự động. Câu đầy đủ: “The doors are automatic.” (Cửa tự động.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4v-07",
+      "type": "mcq",
+      "prompt": "Teens often ___. (= nổi loạn)",
+      "options": [
+        "update",
+        "mature",
+        "rebel",
+        "thriller"
+      ],
+      "answer": "rebel",
+      "explanationVi": "“rebel” nghĩa là nổi loạn. Câu đầy đủ: “Teens often rebel.” (Thiếu niên thường nổi loạn.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4v-08",
+      "type": "mcq",
+      "prompt": "His ___ is ten. (= giờ giới nghiêm)",
+      "options": [
+        "celebrity",
+        "journalist",
+        "curfew",
+        "series"
+      ],
+      "answer": "curfew",
+      "explanationVi": "“curfew” nghĩa là giờ giới nghiêm. Câu đầy đủ: “His curfew is ten.” (Giờ giới nghiêm của cậu là mười giờ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4c-01",
+      "type": "mcq",
+      "prompt": "I ___ at night. (= xem tin tức)",
+      "options": [
+        "set rules",
+        "bring up a child",
+        "watch a series",
+        "watch the news"
+      ],
+      "answer": "watch the news",
+      "explanationVi": "“watch the news” nghĩa là xem tin tức. Câu đầy đủ: “I watch the news at night.” (Tôi xem tin tức buổi tối.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4c-02",
+      "type": "mcq",
+      "prompt": "We ___ in July. (= đi nghỉ)",
+      "options": [
+        "launch a campaign",
+        "miss a flight",
+        "download a file",
+        "go on holiday"
+      ],
+      "answer": "go on holiday",
+      "explanationVi": "“go on holiday” nghĩa là đi nghỉ. Câu đầy đủ: “We go on holiday in July.” (Chúng tôi đi nghỉ vào tháng Bảy.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4c-03",
+      "type": "mcq",
+      "prompt": "___. (= nuôi dạy trẻ)",
+      "options": [
+        "surf the net",
+        "miss a flight",
+        "bring up a child",
+        "get good reviews"
+      ],
+      "answer": "bring up a child",
+      "explanationVi": "“bring up a child” nghĩa là nuôi dạy trẻ. Câu đầy đủ: “Bring up a child.” (Nuôi dạy trẻ.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4c-04",
+      "type": "mcq",
+      "prompt": "Which phrase means “đặt ra quy tắc”?",
+      "options": [
+        "watch the news",
+        "send a message",
+        "book a room",
+        "set rules"
+      ],
+      "answer": "set rules",
+      "explanationVi": "“set rules” nghĩa là đặt ra quy tắc. Câu đầy đủ: “Parents set rules.” (Cha mẹ đặt quy tắc.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w4c-05",
+      "type": "mcq",
+      "prompt": "Which phrase means “xem phim bộ”?",
+      "options": [
+        "go on holiday",
+        "watch a series",
+        "miss a flight",
+        "get good reviews"
+      ],
+      "answer": "watch a series",
+      "explanationVi": "“watch a series” nghĩa là xem phim bộ. Câu đầy đủ: “I watch a series.” (Tôi xem phim bộ.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

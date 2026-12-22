@@ -1,0 +1,438 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-w01-assessment",
+  "title": "Kiểm tra tuần 1: ngữ pháp và từ vựng",
+  "focus": "mixed",
+  "instructions": "Làm bài không nhìn tài liệu. Nộp xong, đọc kỹ phần giải thích của cả câu đúng lẫn câu sai.",
+  "position": 0,
+  "timeLimitMin": 15,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-w1g-01",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She usually ___ to work, but today she is taking a taxi.",
+      "options": [
+        "is cycling",
+        "has cycled",
+        "cycles",
+        "cycle"
+      ],
+      "answer": "cycles",
+      "explanationVi": "usually: thói quen, dùng hiện tại đơn."
+    },
+    {
+      "key": "r90-w1g-02",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I ___ what you mean now.",
+      "options": [
+        "understand",
+        "am understanding",
+        "understanding",
+        "have been understanding"
+      ],
+      "answer": "understand",
+      "explanationVi": "understand là động từ trạng thái, không dùng tiếp diễn."
+    },
+    {
+      "key": "r90-w1g-03",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "We ___ TV when the phone rang.",
+      "options": [
+        "were watching",
+        "have watched",
+        "watched",
+        "are watching"
+      ],
+      "answer": "were watching",
+      "explanationVi": "Hành động đang diễn ra khi có việc xen vào."
+    },
+    {
+      "key": "r90-w1g-04",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "He ___ his job last month.",
+      "options": [
+        "was leaving yet",
+        "left",
+        "has left",
+        "leaves"
+      ],
+      "answer": "left",
+      "explanationVi": "last month đã kết thúc: quá khứ đơn."
+    },
+    {
+      "key": "r90-w1g-05",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I ___ never ___ a horse.",
+      "options": [
+        "did … ride",
+        "have … ridden",
+        "am … riding",
+        "have … rode"
+      ],
+      "answer": "have … ridden",
+      "explanationVi": "Trải nghiệm đến nay: have never ridden (V3 của ride)."
+    },
+    {
+      "key": "r90-w1g-06",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "They have lived here ___ 2015.",
+      "answer": [
+        "since"
+      ],
+      "explanationVi": "since + mốc thời gian."
+    },
+    {
+      "key": "r90-w1g-07",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "My father ___ (teach) maths when he was young.",
+      "answer": [
+        "taught"
+      ],
+      "explanationVi": "when he was young: giai đoạn đã qua."
+    },
+    {
+      "key": "r90-w1g-08",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "One of my classmates ___ from Japan.",
+      "options": [
+        "have come",
+        "are coming",
+        "comes",
+        "come"
+      ],
+      "answer": "comes",
+      "explanationVi": "Danh từ chính là One."
+    },
+    {
+      "key": "r90-w1g-09",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "There ___ too many cars in the city centre.",
+      "options": [
+        "is",
+        "has",
+        "be",
+        "are"
+      ],
+      "answer": "are",
+      "explanationVi": "cars là số nhiều."
+    },
+    {
+      "key": "r90-w1g-10",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "My mother ___ (not / drink) coffee.",
+      "answer": [
+        "does not drink",
+        "doesn't drink"
+      ],
+      "explanationVi": "Ngôi thứ ba số ít: does not + V."
+    },
+    {
+      "key": "r90-w1g-11",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "I have started learning English when I was ten.",
+      "options": [
+        "have started",
+        "learning",
+        "when",
+        "was"
+      ],
+      "answer": "have started",
+      "explanationVi": "when I was ten là mốc quá khứ nên dùng started."
+    },
+    {
+      "key": "r90-w1g-12",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "I met Lan five years ago, and we are still friends.",
+      "lead": "I have known",
+      "answer": [
+        "I have known Lan for five years"
+      ],
+      "explanationVi": "Quen từ đó đến nay: have known … for five years."
+    },
+    {
+      "key": "r90-w1v-01",
+      "type": "mcq",
+      "prompt": "The ___ increased the rent. (= chủ nhà (cho thuê))",
+      "options": [
+        "tutor",
+        "routine",
+        "landlord",
+        "collection"
+      ],
+      "answer": "landlord",
+      "explanationVi": "“landlord” nghĩa là chủ nhà (cho thuê). Câu đầy đủ: “The landlord increased the rent.” (Chủ nhà tăng tiền thuê.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1v-02",
+      "type": "mcq",
+      "prompt": "She has a stamp ___. (= bộ sưu tập)",
+      "options": [
+        "knitting",
+        "toy",
+        "mortgage",
+        "collection"
+      ],
+      "answer": "collection",
+      "explanationVi": "“collection” nghĩa là bộ sưu tập. Câu đầy đủ: “She has a stamp collection.” (Cô có bộ sưu tập tem.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1v-03",
+      "type": "mcq",
+      "prompt": "He had a strict ___. (= sự nuôi dạy)",
+      "options": [
+        "upbringing",
+        "pottery",
+        "scholarship",
+        "collection"
+      ],
+      "answer": "upbringing",
+      "explanationVi": "“upbringing” nghĩa là sự nuôi dạy. Câu đầy đủ: “He had a strict upbringing.” (Anh được nuôi dạy nghiêm.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1v-04",
+      "type": "mcq",
+      "prompt": "I need to ___ for the test. (= ôn tập)",
+      "options": [
+        "sketch",
+        "cheat",
+        "revise",
+        "exhausted"
+      ],
+      "answer": "revise",
+      "explanationVi": "“revise” nghĩa là ôn tập. Câu đầy đủ: “I need to revise for the test.” (Tôi cần ôn bài cho kỳ thi.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1v-05",
+      "type": "mcq",
+      "prompt": "Children are in the ___. (= sân chơi)",
+      "options": [
+        "playground",
+        "amateur",
+        "suburb",
+        "tutor"
+      ],
+      "answer": "playground",
+      "explanationVi": "“playground” nghĩa là sân chơi. Câu đầy đủ: “Children are in the playground.” (Trẻ ở sân chơi.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1v-06",
+      "type": "mcq",
+      "prompt": "Coffee keeps me ___. (= tỉnh táo)",
+      "options": [
+        "revise",
+        "nap",
+        "exhausted",
+        "alert"
+      ],
+      "answer": "alert",
+      "explanationVi": "“alert” nghĩa là tỉnh táo. Câu đầy đủ: “Coffee keeps me alert.” (Cà phê giúp tôi tỉnh táo.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1v-07",
+      "type": "mcq",
+      "prompt": "He goes to a ___ class. (= đồ gốm)",
+      "options": [
+        "nap",
+        "pottery",
+        "upbringing",
+        "scholarship"
+      ],
+      "answer": "pottery",
+      "explanationVi": "“pottery” nghĩa là đồ gốm. Câu đầy đủ: “He goes to a pottery class.” (Anh học lớp làm gốm.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1v-08",
+      "type": "mcq",
+      "prompt": "They took out a ___ to buy a flat. (= khoản vay mua nhà)",
+      "options": [
+        "nap",
+        "tenant",
+        "tutor",
+        "mortgage"
+      ],
+      "answer": "mortgage",
+      "explanationVi": "“mortgage” nghĩa là khoản vay mua nhà. Câu đầy đủ: “They took out a mortgage to buy a flat.” (Họ vay thế chấp để mua căn hộ.)",
+      "skillTags": [
+        "vocab.meaning"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1c-01",
+      "type": "mcq",
+      "prompt": "___ is strong. (= áp lực bạn bè)",
+      "options": [
+        "screen time",
+        "hand in an assignment",
+        "peer pressure",
+        "peace of mind"
+      ],
+      "answer": "peer pressure",
+      "explanationVi": "“peer pressure” nghĩa là áp lực bạn bè. Câu đầy đủ: “Peer pressure is strong.” (Áp lực bạn bè mạnh.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1c-02",
+      "type": "mcq",
+      "prompt": "Exercise gives me ___. (= sự an tâm)",
+      "options": [
+        "screen time",
+        "peer pressure",
+        "be keen on",
+        "peace of mind"
+      ],
+      "answer": "peace of mind",
+      "explanationVi": "“peace of mind” nghĩa là sự an tâm. Câu đầy đủ: “Exercise gives me peace of mind.” (Tập thể dục giúp tôi an tâm.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1c-03",
+      "type": "mcq",
+      "prompt": "Reduce ___ at night. (= thời gian dùng màn hình)",
+      "options": [
+        "peace of mind",
+        "screen time",
+        "peer pressure",
+        "be keen on"
+      ],
+      "answer": "screen time",
+      "explanationVi": "“screen time” nghĩa là thời gian dùng màn hình. Câu đầy đủ: “Reduce screen time at night.” (Giảm thời gian dùng màn hình buổi tối.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1c-04",
+      "type": "mcq",
+      "prompt": "What do you do ___? (= trong thời gian rảnh)",
+      "options": [
+        "buy a house",
+        "peer pressure",
+        "have a happy childhood",
+        "in your spare time"
+      ],
+      "answer": "in your spare time",
+      "explanationVi": "“in your spare time” nghĩa là trong thời gian rảnh. Câu đầy đủ: “What do you do in your spare time?” (Bạn làm gì lúc rảnh?)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "r90-w1c-05",
+      "type": "mcq",
+      "prompt": "Which phrase means “thức khuya”?",
+      "options": [
+        "sit an exam",
+        "have a happy childhood",
+        "grow up fast",
+        "stay up late"
+      ],
+      "answer": "stay up late",
+      "explanationVi": "“stay up late” nghĩa là thức khuya. Câu đầy đủ: “Don't stay up late.” (Đừng thức khuya.)",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

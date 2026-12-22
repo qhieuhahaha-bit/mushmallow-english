@@ -6,12 +6,13 @@ import { ArrowRight, BookCheck, Clock3, ListChecks, Target, TrendingDown, Triang
 import { Callout } from "@/components/content/callout";
 import { StatTile } from "@/components/dashboard/stat-tile";
 import { PageHeader } from "@/components/page-header";
+import { ProgrammeCard } from "@/components/roadmap/programme-card";
 import { EmptyState } from "@/components/states/empty-state";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { getCurrentUser, shortName } from "@/lib/auth/dal";
 import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { exerciseHref } from "@/lib/content/repository";
+import { exerciseHref } from "@/lib/content/exercise-href";
 import { getLearnerStats } from "@/lib/learning/progress";
 import { getAnalytics } from "@/lib/learning/mistakes";
 import { tagLabel } from "@/lib/learning/tag-labels";
@@ -34,7 +35,7 @@ async function Welcome() {
   return (
     <Callout tone="info" title={user ? `Chào ${shortName(user)}!` : "Bạn đang xem với tư cách khách"}>
       {user
-        ? "Số liệu bên dưới lấy từ bài học bạn đánh dấu đã học và bài tập bạn đã nộp."
+        ? "Số liệu bên dưới lấy từ bài học bạn đã học, bài tập đã nộp và thời gian học trong lộ trình."
         : "Đăng nhập để lưu tiến độ: các ô thống kê bên dưới chỉ hiện số liệu thật của bạn, không có số liệu mẫu."}
     </Callout>
   );
@@ -65,7 +66,7 @@ async function DailyGoal() {
             {pct >= 100 && " · Đạt mục tiêu!"}
           </p>
           <p className="text-sm text-muted-foreground">
-            Tính từ bài tập, đề kiểm tra và trò chơi bạn đã hoàn thành.
+            Tính từ lộ trình 90 ngày, bài tập, đề kiểm tra và trò chơi.
           </p>
         </div>
       </div>
@@ -146,7 +147,7 @@ async function Focus() {
               <ul className="mt-2 space-y-2 text-sm">
                 {a.recommendations.map((r) => (
                   <li key={r.slug}>
-                    <Link href={exerciseHref(r.slug) ?? "/foundation"} className="font-medium underline underline-offset-4">
+                    <Link href={exerciseHref(r.slug) ?? "/roadmap"} className="font-medium underline underline-offset-4">
                       {r.title}
                     </Link>
                     <span className="block text-muted-foreground">Luyện: {tagLabel(r.tag)} ({r.accuracy}%)</span>
@@ -183,7 +184,7 @@ async function Stats() {
   const time = stats && stats.studySeconds > 0 ? formatMinutes(stats.studySeconds) : null;
   return (
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-      <StatTile icon={Clock3} label="Thời gian làm bài" value={time?.value ?? null} unit={time?.unit} tone="sky" />
+      <StatTile icon={Clock3} label="Thời gian học" value={time?.value ?? null} unit={time?.unit} tone="sky" />
       <StatTile
         icon={BookCheck}
         label="Bài học đã học xong"
@@ -276,6 +277,12 @@ export default function DashboardPage() {
         title="Chào mừng đến với Mushmallow English"
         description="Theo dõi tiến độ, mục tiêu mỗi ngày và bài học tiếp theo ở đây."
       />
+
+      <section aria-label="Lộ trình IELTS 90 ngày">
+        <Suspense fallback={<Skeleton className="h-80 w-full" />}>
+          <ProgrammeCard />
+        </Suspense>
+      </section>
 
       <Suspense fallback={<Skeleton className="h-20 w-full" />}>
         <Welcome />

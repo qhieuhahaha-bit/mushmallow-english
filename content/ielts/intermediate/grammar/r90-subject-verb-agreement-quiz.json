@@ -1,0 +1,153 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-subject-verb-agreement-quiz",
+  "title": "Kiểm tra: Sự hoà hợp giữa chủ ngữ và động từ",
+  "focus": "grammar",
+  "instructions": "Chọn đáp án đúng, điền từ hoặc viết lại câu.",
+  "position": 104,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-subject-verb-agreement-q1",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Everyone in my family ___ coffee in the morning.",
+      "options": [
+        "are drinking",
+        "drinks",
+        "drink",
+        "have drunk"
+      ],
+      "answer": "drinks",
+      "explanationVi": "everyone đi với động từ số ít: drinks."
+    },
+    {
+      "key": "r90-subject-verb-agreement-q2",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "The number of students who study abroad ___ every year.",
+      "options": [
+        "are increasing",
+        "increase",
+        "increases",
+        "have increased"
+      ],
+      "answer": "increases",
+      "explanationVi": "Danh từ chính là the number nên động từ số ít."
+    },
+    {
+      "key": "r90-subject-verb-agreement-q3",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "One of my cousins ___ in Canada.",
+      "options": [
+        "living",
+        "are living",
+        "lives",
+        "live"
+      ],
+      "answer": "lives",
+      "explanationVi": "Danh từ chính là One, động từ số ít: lives."
+    },
+    {
+      "key": "r90-subject-verb-agreement-q4",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "There ___ a lot of traffic in the city centre.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "answer": "is",
+      "explanationVi": "traffic không đếm được nên dùng is."
+    },
+    {
+      "key": "r90-subject-verb-agreement-q5",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "The information on this website ___ (be) out of date, so please do not use it.",
+      "answer": [
+        "is"
+      ],
+      "explanationVi": "information không đếm được, luôn dùng động từ số ít: is."
+    },
+    {
+      "key": "r90-subject-verb-agreement-q6",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "My brother ___ (not / like) spicy food.",
+      "answer": [
+        "does not like",
+        "doesn't like"
+      ],
+      "explanationVi": "Ngôi thứ ba số ít: does not + động từ nguyên mẫu."
+    },
+    {
+      "key": "r90-subject-verb-agreement-q7",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "Playing video games are popular among teenagers.",
+      "options": [
+        "Playing",
+        "are",
+        "among",
+        "teenagers"
+      ],
+      "answer": "are",
+      "explanationVi": "Chủ ngữ là cụm V-ing Playing video games, tính là số ít: is."
+    },
+    {
+      "key": "r90-subject-verb-agreement-q8",
+      "skillTags": [
+        "grammar.agreement"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "Many people in my town are worried about pollution.",
+      "lead": "A number of",
+      "answer": [
+        "A number of people in my town are worried about pollution"
+      ],
+      "explanationVi": "a number of + danh từ số nhiều đi với động từ số nhiều: are."
+    }
+  ],
+  "lessonSlug": "r90-subject-verb-agreement"
+}

@@ -1,0 +1,154 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-past-simple-or-present-perfect-quiz",
+  "title": "Kiểm tra: Quá khứ đơn hay Hiện tại hoàn thành?",
+  "focus": "grammar",
+  "instructions": "Chọn đáp án đúng, điền từ hoặc viết lại câu.",
+  "position": 102,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-past-simple-or-present-perfect-q1",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "I ___ to Singapore in 2019.",
+      "options": [
+        "have been",
+        "went",
+        "go",
+        "have gone"
+      ],
+      "answer": "went",
+      "explanationVi": "in 2019 là mốc đã kết thúc nên dùng quá khứ đơn: went."
+    },
+    {
+      "key": "r90-past-simple-or-present-perfect-q2",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "She ___ English since she was six.",
+      "options": [
+        "has studied",
+        "is studying",
+        "studied",
+        "studies"
+      ],
+      "answer": "has studied",
+      "explanationVi": "since + mốc quá khứ; việc học còn tiếp tục nên dùng has studied."
+    },
+    {
+      "key": "r90-past-simple-or-present-perfect-q3",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "My grandfather ___ in this house until he died.",
+      "options": [
+        "lives",
+        "lived",
+        "has lived",
+        "has been living"
+      ],
+      "answer": "lived",
+      "explanationVi": "Ông đã mất, giai đoạn sống ở đây đã kết thúc nên dùng quá khứ đơn."
+    },
+    {
+      "key": "r90-past-simple-or-present-perfect-q4",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "This is the best coffee I ___.",
+      "options": [
+        "ever tasted",
+        "had ever taste",
+        "am ever tasting",
+        "have ever tasted"
+      ],
+      "answer": "have ever tasted",
+      "explanationVi": "So sánh nhất + ever đi với hiện tại hoàn thành khi câu chính ở hiện tại (This is…)."
+    },
+    {
+      "key": "r90-past-simple-or-present-perfect-q5",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "We ___ (not / see) each other since last Christmas.",
+      "answer": [
+        "have not seen",
+        "haven't seen"
+      ],
+      "explanationVi": "since last Christmas nối với hiện tại, nên dùng have not seen."
+    },
+    {
+      "key": "r90-past-simple-or-present-perfect-q6",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "When ___ you buy your first phone?",
+      "answer": [
+        "did"
+      ],
+      "explanationVi": "When hỏi thời điểm trong quá khứ nên dùng did + động từ nguyên mẫu."
+    },
+    {
+      "key": "r90-past-simple-or-present-perfect-q7",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "I have finished my project two days ago, so I am free now.",
+      "options": [
+        "have finished",
+        "two days ago",
+        "so",
+        "am free"
+      ],
+      "answer": "have finished",
+      "explanationVi": "two days ago là thời điểm đã qua, phải viết finished."
+    },
+    {
+      "key": "r90-past-simple-or-present-perfect-q8",
+      "skillTags": [
+        "grammar.tenses"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "I started working here three years ago, and I still work here.",
+      "lead": "I have",
+      "answer": [
+        "I have worked here for three years",
+        "I have been working here for three years"
+      ],
+      "explanationVi": "Việc bắt đầu trong quá khứ và còn tiếp tục: have worked / have been working … for three years."
+    }
+  ],
+  "lessonSlug": "r90-past-simple-or-present-perfect"
+}

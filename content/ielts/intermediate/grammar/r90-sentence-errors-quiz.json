@@ -1,0 +1,152 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "r90-sentence-errors-quiz",
+  "title": "Kiểm tra: Những lỗi câu thường gặp",
+  "focus": "grammar",
+  "instructions": "Chọn đáp án đúng, điền từ hoặc viết lại câu.",
+  "position": 110,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "r90-sentence-errors-q1",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "___ he was tired, he finished the report.",
+      "options": [
+        "Although that",
+        "Although",
+        "However",
+        "But"
+      ],
+      "answer": "Although",
+      "explanationVi": "Chỉ cần một liên từ Although nối hai mệnh đề."
+    },
+    {
+      "key": "r90-sentence-errors-q2",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "There are a lot of students ___ part-time.",
+      "options": [
+        "work",
+        "who work",
+        "they work",
+        "are work"
+      ],
+      "answer": "who work",
+      "explanationVi": "Động từ thứ hai cần đại từ quan hệ who."
+    },
+    {
+      "key": "r90-sentence-errors-q3",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Because the road was closed, ___.",
+      "options": [
+        "we took another route",
+        "so we took another route",
+        "and we took another route",
+        "but we took another route"
+      ],
+      "answer": "we took another route",
+      "explanationVi": "Đã có because thì không dùng so."
+    },
+    {
+      "key": "r90-sentence-errors-q4",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "mcq",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Very much I like this song.",
+        "I like very much this song.",
+        "I like this song very much.",
+        "I very like this song."
+      ],
+      "answer": "I like this song very much.",
+      "explanationVi": "very much đứng sau tân ngữ."
+    },
+    {
+      "key": "r90-sentence-errors-q5",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "___ takes me an hour to get to school.",
+      "answer": [
+        "It"
+      ],
+      "explanationVi": "Cần chủ ngữ giả It trong cấu trúc It takes + người + thời gian + to V."
+    },
+    {
+      "key": "r90-sentence-errors-q6",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "gap_fill",
+      "prompt": "My house ___ near a big market.",
+      "answer": [
+        "is"
+      ],
+      "explanationVi": "Tiếng Việt “nhà tôi gần chợ” không có “là”, nhưng tiếng Anh cần is."
+    },
+    {
+      "key": "r90-sentence-errors-q7",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "error_identification",
+      "prompt": "My parents they always support me when I have problems.",
+      "options": [
+        "they",
+        "always",
+        "support",
+        "when"
+      ],
+      "answer": "they",
+      "explanationVi": "Thừa chủ ngữ: My parents always support me."
+    },
+    {
+      "key": "r90-sentence-errors-q8",
+      "skillTags": [
+        "grammar.sentence_structure"
+      ],
+      "difficulty": 2,
+      "type": "sentence_transformation",
+      "prompt": "In my town there is a famous bridge.",
+      "lead": "My town",
+      "answer": [
+        "My town has a famous bridge"
+      ],
+      "explanationVi": "Đổi there is thành My town has."
+    }
+  ],
+  "lessonSlug": "r90-sentence-errors"
+}
