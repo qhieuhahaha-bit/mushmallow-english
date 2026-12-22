@@ -24,7 +24,7 @@ Chạy trong thư mục `mushmallow-chinese`.
 
    Có lỗi thì công cụ báo đúng dòng và **không ghi gì cả**. Sửa rồi chạy lại.
 
-4. **Đặt tên bài mới** trong `src/data/hsk4/04.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
+4. **Đặt tên bài mới** trong `src/data/hsk4/42.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
 
 5. **Kiểm tra:** `npm run check`
 

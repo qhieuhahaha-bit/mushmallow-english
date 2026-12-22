@@ -32,7 +32,7 @@ export function shuffle<T>(items: readonly T[], random: () => number): T[] {
 }
 
 /** Characters with several readings: a speech engine cannot know which one is meant when they stand alone. */
-const AMBIGUOUS_ALONE = new Set("得地还长只过着了教为干种分");
+const AMBIGUOUS_ALONE = new Set("得地还长只过着了教为干种分重空倒弹落数转背当量咳血");
 
 const sound = (word: Word) => word.pinyin.toLowerCase().replace(/[\s']/g, "");
 

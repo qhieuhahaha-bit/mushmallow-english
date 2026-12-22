@@ -4,5 +4,85 @@ import type { Unit } from "@/types/content";
 import unit01 from "./01.json";
 import unit02 from "./02.json";
 import unit03 from "./03.json";
+import unit04 from "./04.json";
+import unit05 from "./05.json";
+import unit06 from "./06.json";
+import unit07 from "./07.json";
+import unit08 from "./08.json";
+import unit09 from "./09.json";
+import unit10 from "./10.json";
+import unit11 from "./11.json";
+import unit12 from "./12.json";
+import unit13 from "./13.json";
+import unit14 from "./14.json";
+import unit15 from "./15.json";
+import unit16 from "./16.json";
+import unit17 from "./17.json";
+import unit18 from "./18.json";
+import unit19 from "./19.json";
+import unit20 from "./20.json";
+import unit21 from "./21.json";
+import unit22 from "./22.json";
+import unit23 from "./23.json";
+import unit24 from "./24.json";
+import unit25 from "./25.json";
+import unit26 from "./26.json";
+import unit27 from "./27.json";
+import unit28 from "./28.json";
+import unit29 from "./29.json";
+import unit30 from "./30.json";
+import unit31 from "./31.json";
+import unit32 from "./32.json";
+import unit33 from "./33.json";
+import unit34 from "./34.json";
+import unit35 from "./35.json";
+import unit36 from "./36.json";
+import unit37 from "./37.json";
+import unit38 from "./38.json";
+import unit39 from "./39.json";
+import unit40 from "./40.json";
+import unit41 from "./41.json";
 
-export const hsk4Units = [unit01, unit02, unit03] as Unit[];
+export const hsk4Units = [
+  unit01,
+  unit02,
+  unit03,
+  unit04,
+  unit05,
+  unit06,
+  unit07,
+  unit08,
+  unit09,
+  unit10,
+  unit11,
+  unit12,
+  unit13,
+  unit14,
+  unit15,
+  unit16,
+  unit17,
+  unit18,
+  unit19,
+  unit20,
+  unit21,
+  unit22,
+  unit23,
+  unit24,
+  unit25,
+  unit26,
+  unit27,
+  unit28,
+  unit29,
+  unit30,
+  unit31,
+  unit32,
+  unit33,
+  unit34,
+  unit35,
+  unit36,
+  unit37,
+  unit38,
+  unit39,
+  unit40,
+  unit41,
+] as Unit[];

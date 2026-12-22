@@ -57,7 +57,10 @@ describe("progress", () => {
     expect(next({ lastPath: "/nhap-mon/quy-tac" })).toBe("/nhap-mon/quy-tac");
     expect(next({ lastPath: "/nhap-mon/quy-tac", foundation: ["quy-tac"] })).toBe("/nhap-mon/net-chu");
     expect(next({ lastPath: "/hsk/2/1", units: { "hsk2-01": tabs } })).toBe("/hsk/2/2");
-    expect(next({ lastPath: "/hsk/4/3", units: { "hsk4-03": tabs } })).toBe("/nhap-mon/thanh-dieu");
+    const last = UNIT_OUTLINE.at(-1)!;
+    expect(next({ lastPath: `/hsk/${last.level}/${last.order}`, units: { [last.id]: tabs } })).toBe(
+      "/nhap-mon/thanh-dieu",
+    );
   });
 
   it("adds new words as due today without resetting ones already studied", () => {
