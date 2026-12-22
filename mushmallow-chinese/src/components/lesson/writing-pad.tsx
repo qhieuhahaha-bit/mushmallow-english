@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { PencilLine, Play } from "lucide-react";
+import { useEffect, useEffectEvent, useState } from "react";
+import { ArrowRight, PencilLine, Play } from "lucide-react";
 
 import { GridBox } from "@/components/chinese/grid-box";
 import { useHanziWriter } from "@/components/chinese/use-hanzi-writer";
@@ -10,39 +10,67 @@ import { Button } from "@/components/ui/button";
 const SIZE = 280;
 const HINT_AFTER_MISSES = 3;
 
-type Status = { kind: "idle" } | { kind: "writing" } | { kind: "done"; mistakes: number };
+/** While writing, nothing on the page may show the character. */
+export type WritingPhase = "watch" | "write" | "done";
 
 /** Watch a character being written, then write it from memory. Give it a `key` so it resets with the character. */
-export function WritingPad({ character, onWritten }: { character: string; onWritten: () => void }) {
-  const { box, writer, failed } = useHanziWriter(character, SIZE);
-  const [status, setStatus] = useState<Status>({ kind: "idle" });
+export function WritingPad({
+  character,
+  phase,
+  onPhase,
+  onNext,
+}: {
+  character: string;
+  phase: WritingPhase;
+  onPhase: (phase: WritingPhase) => void;
+  /** Go to the next character to write; left out when there is none. */
+  onNext?: () => void;
+}) {
+  // Opened in the middle of a writing round, the character must not flash up first.
+  const [hidden] = useState(phase !== "watch");
+  const { box, writer, failed, dark } = useHanziWriter(character, SIZE, { hidden });
+  const [attempt, setAttempt] = useState(0);
+  const [mistakes, setMistakes] = useState(0);
+
+  const finish = useEffectEvent((total: number) => {
+    setMistakes(total);
+    onPhase("done");
+  });
+
+  // Also runs again after a theme change, which rebuilds the writer.
+  useEffect(() => {
+    if (phase !== "write") return;
+    void writer.current?.hideOutline({ duration: 0 });
+    void writer.current?.quiz({
+      showHintAfterMisses: HINT_AFTER_MISSES,
+      highlightOnComplete: true,
+      onComplete: ({ totalMistakes }) => finish(totalMistakes),
+    });
+  }, [phase, attempt, dark, writer]);
 
   function watch() {
     writer.current?.cancelQuiz();
-    setStatus({ kind: "idle" });
+    onPhase("watch");
     void writer.current?.showOutline({ duration: 0 });
     void writer.current?.animateCharacter();
   }
 
   function write() {
-    setStatus({ kind: "writing" });
-    // Written from memory: the grid stays empty until a stroke is right.
-    void writer.current?.hideOutline({ duration: 0 });
-    void writer.current?.quiz({
-      showHintAfterMisses: HINT_AFTER_MISSES,
-      highlightOnComplete: true,
-      onComplete: ({ totalMistakes }) => {
-        setStatus({ kind: "done", mistakes: totalMistakes });
-        onWritten();
-      },
-    });
+    setAttempt((n) => n + 1);
+    onPhase("write");
   }
 
   return (
     <div className="grid w-fit gap-3">
       {/* Without this a finger drawing a stroke would scroll the page instead. */}
-      <div className={status.kind === "writing" ? "cursor-crosshair touch-none" : undefined}>
-        <GridBox box={box} character={character} size={SIZE} failed={failed} />
+      <div className={phase === "write" ? "cursor-crosshair touch-none" : undefined}>
+        <GridBox
+          box={box}
+          character={character}
+          label={phase === "write" ? "Ô viết chữ" : undefined}
+          size={SIZE}
+          failed={failed}
+        />
       </div>
       {failed ? (
         <p className="max-w-70 text-sm text-muted-foreground">
@@ -54,15 +82,20 @@ export function WritingPad({ character, onWritten }: { character: string; onWrit
             <Button variant="outline" onClick={watch}>
               <Play /> Xem viết
             </Button>
-            <Button onClick={write}>
-              <PencilLine /> {status.kind === "idle" ? "Tự viết" : "Viết lại"}
+            <Button variant={phase === "done" && onNext ? "outline" : "default"} onClick={write}>
+              <PencilLine /> {phase === "watch" ? "Tự viết" : "Viết lại"}
             </Button>
+            {phase === "done" && onNext && (
+              <Button autoFocus className="col-span-2" onClick={onNext}>
+                Chữ tiếp theo <ArrowRight />
+              </Button>
+            )}
           </div>
           <p role="status" className="min-h-12 max-w-70 text-sm text-muted-foreground">
-            {status.kind === "idle" && "Xem trước một lần, rồi bấm Tự viết để tự nhớ và vẽ từng nét vào ô trống."}
-            {status.kind === "writing" && `Vẽ từng nét theo đúng thứ tự. Sai ${HINT_AFTER_MISSES} lần sẽ có gợi ý.`}
-            {status.kind === "done" &&
-              (status.mistakes === 0 ? "Đúng hết, không sai nét nào!" : `Xong! Bạn vẽ sai ${status.mistakes} lần.`)}
+            {phase === "watch" && "Xem trước một lần, rồi bấm Tự viết để tự nhớ và vẽ từng nét vào ô trống."}
+            {phase === "write" && `Vẽ từng nét theo đúng thứ tự. Sai ${HINT_AFTER_MISSES} lần sẽ có gợi ý.`}
+            {phase === "done" &&
+              (mistakes === 0 ? "Đúng hết, không sai nét nào!" : `Xong! Bạn vẽ sai ${mistakes} lần.`)}
           </p>
         </>
       )}

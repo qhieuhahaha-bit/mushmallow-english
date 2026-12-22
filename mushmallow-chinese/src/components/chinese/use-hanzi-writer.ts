@@ -44,5 +44,5 @@ export function useHanziWriter(character: string, size: number, { hidden = false
     };
   }, [character, size, dark, hidden]);
 
-  return { box, writer, failed };
+  return { box, writer, failed, dark };
 }

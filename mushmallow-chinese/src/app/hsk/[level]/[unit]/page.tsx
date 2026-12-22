@@ -41,7 +41,8 @@ export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit
       </Link>
       <h1 className="mb-6 text-3xl font-bold tracking-tight text-balance">
         Bài {unit.order}. {unit.title}{" "}
-        <span lang="zh-CN" className="font-medium text-muted-foreground">
+        {/* Hidden while a character is being written from memory: it may be the answer. */}
+        <span lang="zh-CN" className="font-medium text-muted-foreground [main:has([data-writing])_&]:invisible">
           {unit.titleZh}
         </span>
       </h1>
