@@ -1,0 +1,359 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-volunteering",
+    "titleEn": "Volunteering and Charity",
+    "titleVi": "Tình nguyện và từ thiện",
+    "position": 27
+  },
+  "slug": "ii-reading-is-volunteering-selfless",
+  "title": "Is Volunteering Really Selfless?",
+  "focus": "reading",
+  "position": 13,
+  "part": 3,
+  "instructions": "Đọc bài và trả lời 14 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Is Volunteering Really Selfless?",
+    "introVi": "Bài đọc khoảng 180 từ. Đây là bài dạng Passage 3, có câu hỏi về quan điểm của người viết.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When people describe volunteering, they often use words such as sacrifice and generosity. The volunteer gives; someone else receives. This picture is appealing, but I suspect it is incomplete."
+      },
+      {
+        "label": "B",
+        "text": "Ask volunteers why they continue, and many mention friendship, new skills or a sense of purpose. A retired teacher who helps at a library may gain as much from the conversations as the readers gain from the help."
+      },
+      {
+        "label": "C",
+        "text": "Some critics argue that such rewards make volunteering less admirable. If you enjoy it, or if it improves your job applications, is it still a gift? I find this objection unconvincing. An action can benefit the person who performs it and still be valuable to others."
+      },
+      {
+        "label": "D",
+        "text": "The more serious concern is quality. Good intentions do not guarantee good results. Short visits by untrained helpers, for instance to children's homes abroad, may disrupt routines and leave behind confusion rather than support."
+      },
+      {
+        "label": "E",
+        "text": "Organisations therefore have responsibilities of their own. They should ask what a community actually needs, train volunteers properly and be honest when help is not useful. Enthusiasm is precious, but it needs direction."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "selfless",
+        "pos": "adj",
+        "ipa": "/ˈselfləs/",
+        "meaningVi": "vị tha",
+        "example": {
+          "ref": "A",
+          "quote": "sacrifice and generosity"
+        }
+      },
+      {
+        "term": "admirable",
+        "pos": "adj",
+        "ipa": "/ˈædmərəbl/",
+        "meaningVi": "đáng khâm phục",
+        "example": {
+          "ref": "C",
+          "quote": "less admirable"
+        }
+      },
+      {
+        "term": "intention",
+        "pos": "n",
+        "ipa": "/ɪnˈtenʃn/",
+        "meaningVi": "ý định",
+        "example": {
+          "ref": "D",
+          "quote": "Good intentions"
+        }
+      },
+      {
+        "term": "enthusiasm",
+        "pos": "n",
+        "ipa": "/ɪnˈθjuːziæzəm/",
+        "meaningVi": "sự nhiệt tình",
+        "example": {
+          "ref": "E",
+          "quote": "Enthusiasm is precious"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "may gain as much from ... as ...",
+        "explanationVi": "So sánh lợi ích hai phía.",
+        "example": {
+          "ref": "B",
+          "quote": "may gain as much from the conversations as the readers gain from the help"
+        },
+        "moreEn": "You learn as much from failure as from success.",
+        "mistakeVi": "As much ... as, không dùng than."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; lập luận là quan điểm trong bài, không phải số liệu thực tế."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-r13-01",
+      "type": "mcq",
+      "prompt": "What does the writer think about the usual picture of volunteering?",
+      "answer": "It does not tell the whole story",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "It does not tell the whole story",
+        "It is completely false",
+        "It is too negative",
+        "It applies only to teachers"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "I suspect it is incomplete"
+      },
+      "group": "Questions 1–4: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "ii-r13-02",
+      "type": "mcq",
+      "prompt": "The retired teacher is mentioned to show that",
+      "answer": "volunteers can also benefit",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "volunteers can also benefit",
+        "libraries need money",
+        "teachers retire early",
+        "readers dislike help"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "may gain as much from the conversations"
+      }
+    },
+    {
+      "key": "ii-r13-03",
+      "type": "mcq",
+      "prompt": "How does the writer view the critics' objection?",
+      "answer": "unconvincing",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "unconvincing",
+        "very strong",
+        "impossible to judge",
+        "humorous"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "I find this objection unconvincing"
+      }
+    },
+    {
+      "key": "ii-r13-04",
+      "type": "mcq",
+      "prompt": "What should organisations do first?",
+      "answer": "ask what a community needs",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "ask what a community needs",
+        "send as many people as possible",
+        "charge volunteers",
+        "avoid training"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "ask what a community actually needs"
+      }
+    },
+    {
+      "key": "ii-r13-05",
+      "type": "ynng",
+      "prompt": "Many volunteers gain something from what they do.",
+      "answer": "YES",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "many mention friendship, new skills or a sense of purpose"
+      },
+      "group": "Questions 5–9: Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+    },
+    {
+      "key": "ii-r13-06",
+      "type": "ynng",
+      "prompt": "Volunteering is worthless if the volunteer enjoys it.",
+      "answer": "NO",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "still be valuable to others"
+      }
+    },
+    {
+      "key": "ii-r13-07",
+      "type": "ynng",
+      "prompt": "Good intentions are enough to ensure good results.",
+      "answer": "NO",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Good intentions do not guarantee good results"
+      }
+    },
+    {
+      "key": "ii-r13-08",
+      "type": "ynng",
+      "prompt": "Most charities already train their volunteers well.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói thực trạng của đa số.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "ii-r13-09",
+      "type": "ynng",
+      "prompt": "Enthusiasm needs to be guided.",
+      "answer": "YES",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "but it needs direction"
+      }
+    },
+    {
+      "key": "ii-r13-10",
+      "type": "sentence_completion",
+      "prompt": "People often link volunteering with sacrifice and ___.",
+      "answer": [
+        "generosity"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "sacrifice and generosity"
+      },
+      "group": "Questions 10–14: Complete the sentences. Write ONE WORD ONLY from the passage."
+    },
+    {
+      "key": "ii-r13-11",
+      "type": "sentence_completion",
+      "prompt": "Some volunteers mention a sense of ___.",
+      "answer": [
+        "purpose"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "a sense of purpose"
+      }
+    },
+    {
+      "key": "ii-r13-12",
+      "type": "sentence_completion",
+      "prompt": "Volunteering may improve job ___.",
+      "answer": [
+        "applications"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "your job applications"
+      }
+    },
+    {
+      "key": "ii-r13-13",
+      "type": "sentence_completion",
+      "prompt": "Visits by untrained helpers may disrupt ___.",
+      "answer": [
+        "routines"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "disrupt routines"
+      }
+    },
+    {
+      "key": "ii-r13-14",
+      "type": "sentence_completion",
+      "prompt": "Organisations should ___ volunteers properly.",
+      "answer": [
+        "train"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "train volunteers properly"
+      }
+    }
+  ]
+}

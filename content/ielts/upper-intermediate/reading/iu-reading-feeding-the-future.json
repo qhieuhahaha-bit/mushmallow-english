@@ -1,0 +1,359 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-agriculture",
+    "titleEn": "Agriculture and Food Supply",
+    "titleVi": "Nông nghiệp và nguồn cung lương thực",
+    "position": 24
+  },
+  "slug": "iu-reading-feeding-the-future",
+  "title": "Feeding the Future",
+  "focus": "reading",
+  "position": 13,
+  "part": 3,
+  "instructions": "Đọc bài và trả lời 14 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Feeding the Future",
+    "introVi": "Bài đọc khoảng 202 từ. Đây là bài dạng Passage 3, có câu hỏi về quan điểm của người viết.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Discussions of future food supply tend to begin with a single question: how can farms produce more? It is a reasonable question, yet framing the problem solely in terms of output risks overlooking much of what determines whether people eat."
+      },
+      {
+        "label": "B",
+        "text": "Hunger frequently occurs in places where food is physically available. Households may be unable to afford it, roads may be impassable after rains, or conflict may cut off markets. A larger harvest elsewhere does little for a family with no income."
+      },
+      {
+        "label": "C",
+        "text": "Waste presents another paradox. Crops spoil for lack of dry storage in some regions, while in others edible food is discarded by retailers and consumers. Reducing these losses is less glamorous than breeding a new variety, but it may be cheaper."
+      },
+      {
+        "label": "D",
+        "text": "None of this implies that yields are unimportant. Population growth and a changing climate will put pressure on land and water. Better seeds, careful irrigation and access to advice can raise production, particularly on small farms."
+      },
+      {
+        "label": "E",
+        "text": "What I would resist is the assumption that technology alone will settle the matter. Innovations spread unevenly, and those with money or secure land rights are often first to benefit. Policy that ignores who gains may widen the very gaps it hopes to close."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "solely",
+        "pos": "adv",
+        "ipa": "/ˈsəʊlli/",
+        "meaningVi": "chỉ riêng",
+        "example": {
+          "ref": "A",
+          "quote": "solely in terms of"
+        }
+      },
+      {
+        "term": "impassable",
+        "pos": "adj",
+        "ipa": "/ɪmˈpɑːsəbl/",
+        "meaningVi": "không đi qua được",
+        "example": {
+          "ref": "B",
+          "quote": "be impassable"
+        }
+      },
+      {
+        "term": "edible",
+        "pos": "adj",
+        "ipa": "/ˈedəbl/",
+        "meaningVi": "ăn được",
+        "example": {
+          "ref": "C",
+          "quote": "edible food"
+        }
+      },
+      {
+        "term": "yield",
+        "pos": "n",
+        "ipa": "/jiːld/",
+        "meaningVi": "năng suất",
+        "example": {
+          "ref": "D",
+          "quote": "yields are unimportant"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "What I would resist is ...",
+        "explanationVi": "Nêu điều người viết phản đối một cách dè dặt.",
+        "example": {
+          "ref": "E",
+          "quote": "What I would resist is the assumption"
+        },
+        "moreEn": "What I would question is the timing.",
+        "mistakeVi": "Sau is có thể là cụm danh từ hoặc that-clause."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; lập luận là quan điểm trong bài, không phải số liệu thực tế."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-r13-01",
+      "type": "mcq",
+      "prompt": "What is the writer's concern in paragraph A?",
+      "answer": "Focusing only on output misses other factors",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Focusing only on output misses other factors",
+        "Farms produce too much",
+        "The question is never asked",
+        "Food prices are falling"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "framing the problem solely in terms of output"
+      },
+      "group": "Questions 1–4: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "iu-r13-02",
+      "type": "mcq",
+      "prompt": "Why can hunger exist where food is available?",
+      "answer": "People may not be able to obtain it",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "People may not be able to obtain it",
+        "The food is always unsafe",
+        "Farmers refuse to work",
+        "Markets have too much choice"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "may be unable to afford it"
+      }
+    },
+    {
+      "key": "iu-r13-03",
+      "type": "mcq",
+      "prompt": "What does the writer say about reducing losses?",
+      "answer": "It may be cheaper than new varieties",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "It may be cheaper than new varieties",
+        "It is more exciting",
+        "It is impossible",
+        "It only matters in shops"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "but it may be cheaper"
+      }
+    },
+    {
+      "key": "iu-r13-04",
+      "type": "mcq",
+      "prompt": "Who often benefits first from innovations?",
+      "answer": "those with money or secure land",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "those with money or secure land",
+        "the poorest households",
+        "retailers only",
+        "consumers abroad"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "those with money or secure land rights"
+      }
+    },
+    {
+      "key": "iu-r13-05",
+      "type": "ynng",
+      "prompt": "A bigger harvest solves hunger for families without income.",
+      "answer": "NO",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "does little for a family with no income"
+      },
+      "group": "Questions 5–9: Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+    },
+    {
+      "key": "iu-r13-06",
+      "type": "ynng",
+      "prompt": "Some food is thrown away by shops and consumers.",
+      "answer": "YES",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "discarded by retailers and consumers"
+      }
+    },
+    {
+      "key": "iu-r13-07",
+      "type": "ynng",
+      "prompt": "Raising yields is unnecessary.",
+      "answer": "NO",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "None of this implies that yields are unimportant"
+      }
+    },
+    {
+      "key": "iu-r13-08",
+      "type": "ynng",
+      "prompt": "Small farms produce most of the world's food.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không đưa tỷ lệ.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "iu-r13-09",
+      "type": "ynng",
+      "prompt": "Technology by itself will not resolve the problem.",
+      "answer": "YES",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "E",
+        "quote": "the assumption that technology alone will settle the matter"
+      }
+    },
+    {
+      "key": "iu-r13-10",
+      "type": "sentence_completion",
+      "prompt": "Roads may be ___ after rains.",
+      "answer": [
+        "impassable"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "roads may be impassable"
+      },
+      "group": "Questions 10–14: Complete the sentences. Write ONE WORD ONLY from the passage."
+    },
+    {
+      "key": "iu-r13-11",
+      "type": "sentence_completion",
+      "prompt": "Crops spoil for lack of dry ___.",
+      "answer": [
+        "storage"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "dry storage"
+      }
+    },
+    {
+      "key": "iu-r13-12",
+      "type": "sentence_completion",
+      "prompt": "A changing ___ will put pressure on land and water.",
+      "answer": [
+        "climate"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "a changing climate"
+      }
+    },
+    {
+      "key": "iu-r13-13",
+      "type": "sentence_completion",
+      "prompt": "Careful ___ can raise production.",
+      "answer": [
+        "irrigation"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "careful irrigation"
+      }
+    },
+    {
+      "key": "iu-r13-14",
+      "type": "sentence_completion",
+      "prompt": "Innovations spread ___.",
+      "answer": [
+        "unevenly"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "spread unevenly"
+      }
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-politics",
+    "titleEn": "Politics and Governance",
+    "titleVi": "Chính trị và quản trị",
+    "position": 2
+  },
+  "slug": "ad-reading-limits-of-consultation",
+  "title": "The Limits of Consultation",
+  "focus": "reading",
+  "position": 13,
+  "part": 3,
+  "instructions": "Đọc bài và trả lời 14 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "The Limits of Consultation",
+    "introVi": "Bài đọc khoảng 220 từ. Đây là bài dạng Passage 3, có câu hỏi về quan điểm của người viết.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Few phrases in public life attract less dissent than the promise to consult. Governments invite comments on draft laws, councils hold meetings about new roads, and agencies publish surveys. That participation is desirable is rarely disputed; what it achieves is another matter."
+      },
+      {
+        "label": "B",
+        "text": "Consultation is frequently organised after the decisive choices have been made. Residents may be asked where a facility should have its entrance, but not whether it should be built. In such cases the exercise confers an appearance of consent without the substance."
+      },
+      {
+        "label": "C",
+        "text": "Even open processes are skewed. Those who attend evening hearings tend to have time, confidence and a direct stake, so their views can be mistaken for those of the community as a whole. Officials who count submissions may be measuring organisation rather than opinion."
+      },
+      {
+        "label": "D",
+        "text": "Some reformers propose citizens' assemblies, in which members chosen by lot study an issue over several weeks before making recommendations. The model has much to commend it, although random selection does not ensure that those invited will accept, nor that their advice will be followed."
+      },
+      {
+        "label": "E",
+        "text": "I would not conclude that consultation is worthless. Its value depends on candour about what remains open, on reaching people who would not otherwise speak, and on explaining afterwards why suggestions were accepted or rejected. Without that last step, the public learns only that speaking changes nothing."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "dissent",
+        "pos": "n",
+        "ipa": "/dɪˈsent/",
+        "meaningVi": "sự phản đối",
+        "example": {
+          "ref": "A",
+          "quote": "less dissent"
+        }
+      },
+      {
+        "term": "confer",
+        "pos": "v",
+        "ipa": "/kənˈfɜː(r)/",
+        "meaningVi": "trao, mang lại",
+        "example": {
+          "ref": "B",
+          "quote": "confers an appearance"
+        }
+      },
+      {
+        "term": "skewed",
+        "pos": "adj",
+        "ipa": "/skjuːd/",
+        "meaningVi": "bị lệch",
+        "example": {
+          "ref": "C",
+          "quote": "are skewed"
+        }
+      },
+      {
+        "term": "candour",
+        "pos": "n",
+        "ipa": "/ˈkændə(r)/",
+        "meaningVi": "sự thẳng thắn",
+        "example": {
+          "ref": "E",
+          "quote": "on candour"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "That + clause làm chủ ngữ",
+        "explanationVi": "Mệnh đề that đứng đầu câu làm chủ ngữ.",
+        "example": {
+          "ref": "A",
+          "quote": "That participation is desirable is rarely disputed"
+        },
+        "moreEn": "That he was late surprised nobody.",
+        "mistakeVi": "Không bỏ that ở đầu câu."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; lập luận là quan điểm trong bài, không phải số liệu thực tế."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-r12-01",
+      "type": "mcq",
+      "prompt": "What is the writer's point in paragraph A?",
+      "answer": "Support for participation does not show that it is effective",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "Support for participation does not show that it is effective",
+        "Few governments consult",
+        "Surveys are illegal",
+        "Meetings are always popular"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "what it achieves is another matter"
+      },
+      "group": "Questions 1–4: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "ad-r12-02",
+      "type": "mcq",
+      "prompt": "The example of the entrance illustrates",
+      "answer": "consultation on minor details only",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "consultation on minor details only",
+        "good planning",
+        "a lack of residents",
+        "financial limits"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "but not whether it should be built"
+      }
+    },
+    {
+      "key": "ad-r12-03",
+      "type": "mcq",
+      "prompt": "According to paragraph C, counting submissions may reveal",
+      "answer": "how organised groups are",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "how organised groups are",
+        "what most people think",
+        "how long meetings last",
+        "who holds office"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "measuring organisation rather than opinion"
+      }
+    },
+    {
+      "key": "ad-r12-04",
+      "type": "mcq",
+      "prompt": "What is said about citizens' assemblies?",
+      "answer": "They have merits but also limits",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 4,
+      "options": [
+        "They have merits but also limits",
+        "They guarantee action",
+        "They replace elections",
+        "Members are elected"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "The model has much to commend it"
+      }
+    },
+    {
+      "key": "ad-r12-05",
+      "type": "ynng",
+      "prompt": "Consultation after key decisions can give a false impression of agreement.",
+      "answer": "YES",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "an appearance of consent without the substance"
+      },
+      "group": "Questions 5–9: Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+    },
+    {
+      "key": "ad-r12-06",
+      "type": "ynng",
+      "prompt": "People who attend hearings represent the whole community accurately.",
+      "answer": "NO",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "can be mistaken for those of the community as a whole"
+      }
+    },
+    {
+      "key": "ad-r12-07",
+      "type": "ynng",
+      "prompt": "Random selection guarantees that advice is followed.",
+      "answer": "NO",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "nor that their advice will be followed"
+      }
+    },
+    {
+      "key": "ad-r12-08",
+      "type": "ynng",
+      "prompt": "Citizens' assemblies cost less than surveys.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói về chi phí.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "ad-r12-09",
+      "type": "ynng",
+      "prompt": "Officials should explain why ideas were rejected.",
+      "answer": "YES",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "E",
+        "quote": "explaining afterwards why suggestions were accepted or rejected"
+      }
+    },
+    {
+      "key": "ad-r12-10",
+      "type": "sentence_completion",
+      "prompt": "The promise to consult attracts little ___.",
+      "answer": [
+        "dissent"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "attract less dissent"
+      },
+      "group": "Questions 10–14: Complete the sentences. Write ONE WORD ONLY from the passage."
+    },
+    {
+      "key": "ad-r12-11",
+      "type": "sentence_completion",
+      "prompt": "A late exercise gives an appearance of ___.",
+      "answer": [
+        "consent"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "an appearance of consent"
+      }
+    },
+    {
+      "key": "ad-r12-12",
+      "type": "sentence_completion",
+      "prompt": "Those attending often have a direct ___.",
+      "answer": [
+        "stake"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "a direct stake"
+      }
+    },
+    {
+      "key": "ad-r12-13",
+      "type": "sentence_completion",
+      "prompt": "Assembly members are chosen by ___.",
+      "answer": [
+        "lot"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "chosen by lot"
+      }
+    },
+    {
+      "key": "ad-r12-14",
+      "type": "sentence_completion",
+      "prompt": "Value depends on ___ about what remains open.",
+      "answer": [
+        "candour"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "on candour about"
+      }
+    }
+  ]
+}
