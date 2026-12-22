@@ -31,7 +31,9 @@ export function parseProgress(saved: unknown): ProgressState {
   return {
     version: 1,
     lastPath: typeof value.lastPath === "string" ? value.lastPath : null,
+    ...(typeof value.lastPathAt === "string" && { lastPathAt: value.lastPathAt }),
     foundation: FOUNDATION_SECTIONS.map((s) => s.id).filter((id) => list(value.foundation).includes(id)),
+    foundationChangedAt: entries(value.foundationChangedAt, (at) => typeof at === "string"),
     units: entries(value.units, isUnit) as Record<string, UnitProgress>,
     cards: entries(value.cards, isCard) as Record<string, SrsCard>,
     activeDays: list(value.activeDays).filter((d): d is DayKey => typeof d === "string"),
@@ -50,6 +52,8 @@ function withActivity(state: ProgressState, today: DayKey): ProgressState {
   return state.activeDays.includes(today) ? state : { ...state, activeDays: [...state.activeDays, today] };
 }
 
+const now = () => new Date().toISOString();
+
 /** Count today towards the streak. Call it for any real learning action. */
 export function recordActivity() {
   const today = todayKey();
@@ -57,13 +61,15 @@ export function recordActivity() {
 }
 
 export function rememberPath(path: string) {
-  if (progressStore.get().lastPath !== path) progressStore.set((s) => ({ ...s, lastPath: path }));
+  if (progressStore.get().lastPath !== path) progressStore.set((s) => ({ ...s, lastPath: path, lastPathAt: now() }));
 }
 
 export function setSectionDone(id: FoundationSectionId, done: boolean) {
   progressStore.set((s) => {
     const rest = s.foundation.filter((other) => other !== id);
-    return done ? withActivity({ ...s, foundation: [...rest, id] }, todayKey()) : { ...s, foundation: rest };
+    const foundation = done ? [...rest, id] : rest;
+    const next = { ...s, foundation, foundationChangedAt: { ...s.foundationChangedAt, [id]: now() } };
+    return done ? withActivity(next, todayKey()) : next;
   });
 }
 
@@ -84,7 +90,7 @@ export const isUnitDone = (progress: UnitProgress | undefined) =>
   LESSON_TABS.every((tab) => progress?.completedTabs.includes(tab));
 
 export function openTab(unitId: string, tab: LessonTab) {
-  progressStore.set((s) => updateUnit(s, unitId, { lastTab: tab }));
+  progressStore.set((s) => updateUnit(s, unitId, { lastTab: tab, openedAt: now() }));
 }
 
 /** New words are due at once, so they appear in today's review. */
@@ -125,7 +131,8 @@ export function recordReview(wordId: string, rating: SrsRating) {
   progressStore.set((s) => {
     const card = s.cards[wordId];
     if (!card) return s;
-    return withActivity({ ...s, cards: { ...s.cards, [wordId]: reviewCard(card, rating, today) } }, today);
+    const reviewed = { ...reviewCard(card, rating, today), lastReviewed: now() };
+    return withActivity({ ...s, cards: { ...s.cards, [wordId]: reviewed } }, today);
   });
 }
 
@@ -133,7 +140,7 @@ export function recordReview(wordId: string, rating: SrsRating) {
 export function recordExam(attempt: ExamAttempt) {
   progressStore.set((s) => {
     const others = s.exams.filter((e) => e.examId !== attempt.examId || e.finishedAt !== attempt.finishedAt);
-    return withActivity({ ...s, exams: [...others, attempt] }, todayKey());
+    return withActivity({ ...s, exams: [...others, { ...attempt, savedAt: now() }] }, todayKey());
   });
 }
 

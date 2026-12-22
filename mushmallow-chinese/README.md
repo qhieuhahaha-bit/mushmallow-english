@@ -25,7 +25,7 @@ npm run dev      # http://localhost:3000
 - [x] Giai đoạn 3: bài học HSK 1–4, tập viết, bài tập, dữ liệu mẫu
 - [x] Giai đoạn 4: Flashcard SRS và thi thử
 - [ ] Giai đoạn 5: kiểm tra tổng thể
-- [ ] Sau đó: đồng bộ giữa các thiết bị bằng tài khoản, dùng chung Supabase với Mushmallow English. Không bắt buộc đăng nhập, lưu trên máy trước, gộp tiến độ chứ không ghi đè
+- [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 
 ## Thêm từ vựng
 
@@ -44,7 +44,7 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 - Nội dung học nằm trong `src/data/`, theo kiểu ở `src/types/content.ts`. Không viết nội dung bài học trong component.
 - `id` của bài và từ không được đổi sau khi phát hành, vì tiến độ người học trỏ tới `id`.
 - Phần tử chứa chữ Hán có `lang="zh-CN"`; Pinyin có `lang="zh-Latn-pinyin"`.
-- Dữ liệu người học chỉ lưu trong trình duyệt, đọc và ghi qua `createPersistentStore` (`src/lib/storage.ts`).
+- Dữ liệu người học lưu trong trình duyệt trước, có tài khoản thì được đồng bộ; đọc và ghi qua `createPersistentStore` (`src/lib/storage.ts`).
 - Số từ mỗi cấp theo HSK 3.0 (tổng 300 / 500 / 1.000 / 2.000 từ ở HSK 1 / 2 / 3 / 4), khai báo trong `src/data/levels.ts`. `id` của từ bắt đầu bằng cấp độ, ví dụ `hsk1-ni-hao`.
 - Dữ liệu nét chữ (`public/strokes/`) được `npm run strokes` chép từ gói `hanzi-writer-data` cho mọi chữ có trong `src/data/`. Lệnh này tự chạy trước `dev` và `build`.
 - Unit test đối chiếu Pinyin trong dữ liệu với từ điển `pinyin-pro`.

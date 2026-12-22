@@ -1,6 +1,6 @@
 import type { FoundationSectionId } from "./content";
 
-/** Learner state, stored only in this browser. */
+/** Learner state, kept in this browser and, for signed-in learners, copied to their account. */
 
 /** Local calendar day, "YYYY-MM-DD". */
 export type DayKey = string;
@@ -19,6 +19,8 @@ export interface UnitProgress {
   completedTabs: LessonTab[];
   /** Best practice result, 0–100; null until practice is finished once. */
   bestScore: number | null;
+  /** ISO time `lastTab` was opened. */
+  openedAt?: string;
 }
 
 export type SrsRating = "again" | "hard" | "good" | "easy";
@@ -32,7 +34,8 @@ export interface SrsCard {
   repetitions: number;
   lapses: number;
   due: DayKey;
-  lastReviewed: DayKey | null;
+  /** ISO time; data saved by the first versions holds only the day. */
+  lastReviewed: string | null;
 }
 
 export interface ProgressState {
@@ -40,8 +43,11 @@ export interface ProgressState {
   version: 1;
   /** Where "Học tiếp" leads; null before the first lesson. */
   lastPath: string | null;
+  /** The times below (ISO) tell which device changed something last when two states are merged. */
+  lastPathAt?: string;
   /** Foundation sections the learner marked as finished. */
   foundation: FoundationSectionId[];
+  foundationChangedAt?: Partial<Record<FoundationSectionId, string>>;
   units: Record<string, UnitProgress>;
   cards: Record<string, SrsCard>;
   /** Days with at least one learning action; the streak is derived from it. */
@@ -54,4 +60,6 @@ export interface ExamAttempt {
   finishedAt: string;
   correct: number;
   total: number;
+  /** ISO time of the last change; marking free writing changes the score. */
+  savedAt?: string;
 }

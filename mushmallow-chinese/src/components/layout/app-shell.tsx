@@ -8,8 +8,8 @@ function Logo() {
   return (
     <Link href="/" className="flex items-center gap-2.5 font-bold tracking-tight">
       <GridMark char="汉" className="size-10" />
-      {/* Too narrow for the name beside the controls on the smallest phones. */}
-      <span className="leading-tight max-[379px]:sr-only">
+      {/* Too narrow for the name beside the controls on phones. */}
+      <span className="leading-tight max-[429px]:sr-only">
         Mushmallow <span className="block">Chinese</span>
       </span>
     </Link>

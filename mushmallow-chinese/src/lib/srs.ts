@@ -31,7 +31,6 @@ export function reviewCard(card: SrsCard, rating: SrsRating, today: DayKey): Srs
     repetitions: forgot ? 0 : card.repetitions + 1,
     lapses: card.lapses + (forgot && card.repetitions > 0 ? 1 : 0),
     due: addDays(today, intervalDays),
-    lastReviewed: today,
   };
 }
 

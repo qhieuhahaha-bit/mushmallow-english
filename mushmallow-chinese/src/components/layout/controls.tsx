@@ -2,6 +2,7 @@
 
 import { Moon, Sun } from "lucide-react";
 
+import { AccountLink } from "@/components/account/account-link";
 import { Button } from "@/components/ui/button";
 import { settingsStore, useSettings } from "@/lib/settings";
 import { toggleTheme } from "@/lib/theme";
@@ -34,6 +35,7 @@ export function Controls() {
         <Sun className="hidden dark:block" />
         <Moon className="dark:hidden" />
       </Button>
+      <AccountLink />
     </div>
   );
 }
