@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* Dark mode follows the `.dark` class on <html>, set before paint by the theme script. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Jade for actions and progress; seal red only for the practice grid and errors. */
+:root {
+  color-scheme: light;
+  --background: #f5f8f7;
+  --foreground: #16211f;
+  --card: #ffffff;
+  --card-foreground: #16211f;
+  --primary: #0b6b5b;
+  --primary-foreground: #ffffff;
+  --secondary: #e0eeea;
+  --secondary-foreground: #0d4d42;
+  --muted: #e8eeec;
+  --muted-foreground: #53625f;
+  --accent: #e4f0ed;
+  --accent-foreground: #0d4d42;
+  --border: #d5dfdc;
+  --ring: #0b6b5b;
+  --seal: #c23b2c;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #0f1715;
+  --foreground: #e6eeec;
+  --card: #17211f;
+  --card-foreground: #e6eeec;
+  --primary: #63cdb6;
+  --primary-foreground: #06231d;
+  --secondary: #21352f;
+  --secondary-foreground: #b5e6da;
+  --muted: #202c29;
+  --muted-foreground: #9dafab;
+  --accent: #1f312c;
+  --accent-foreground: #b5e6da;
+  --border: #2b3a36;
+  --ring: #63cdb6;
+  --seal: #f0806f;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), var(--font-noto-sc), system-ui, sans-serif;
+  --font-zh: var(--font-noto-sc), "PingFang SC", "Microsoft YaHei", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-seal: var(--seal);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  :lang(zh-CN) {
+    font-family: var(--font-zh);
+  }
+  /* Pinyin is Latin text: Inter draws its tone marks better than the Chinese font. */
+  :lang(zh-Latn) {
+    font-family: var(--font-sans);
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
