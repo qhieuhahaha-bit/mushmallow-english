@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-question-words-quiz",
+  "title": "Kiểm tra: Từ để hỏi: what, where, when, who, why, how",
+  "focus": "grammar",
+  "lessonSlug": "ib-question-words",
+  "position": 13,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-g13-01",
+      "type": "mcq",
+      "prompt": "___ is your birthday? — It's in May.",
+      "answer": "When",
+      "explanationVi": "Hỏi thời gian.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2,
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "Why"
+      ]
+    },
+    {
+      "key": "ib-g13-02",
+      "type": "mcq",
+      "prompt": "___ do you live? — In Hanoi.",
+      "answer": "Where",
+      "explanationVi": "Hỏi nơi chốn.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Where",
+        "Who",
+        "When",
+        "What"
+      ]
+    },
+    {
+      "key": "ib-g13-03",
+      "type": "mcq",
+      "prompt": "___ is that man? — He is my uncle.",
+      "answer": "Who",
+      "explanationVi": "Hỏi người.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Who",
+        "What",
+        "Where",
+        "How"
+      ]
+    },
+    {
+      "key": "ib-g13-04",
+      "type": "mcq",
+      "prompt": "___ are you sad? — Because I lost my phone.",
+      "answer": "Why",
+      "explanationVi": "Hỏi lý do.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Why",
+        "When",
+        "Who",
+        "Where"
+      ]
+    },
+    {
+      "key": "ib-g13-05",
+      "type": "mcq",
+      "prompt": "How ___ brothers do you have?",
+      "answer": "many",
+      "explanationVi": "Danh từ đếm được.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2,
+      "options": [
+        "many",
+        "much",
+        "long",
+        "old"
+      ]
+    },
+    {
+      "key": "ib-g13-06",
+      "type": "mcq",
+      "prompt": "Which is correct?",
+      "answer": "What do you do?",
+      "explanationVi": "Wh + do + S + V.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2,
+      "options": [
+        "What you do?",
+        "What do you do?",
+        "What does you do?",
+        "What do you does?"
+      ]
+    },
+    {
+      "key": "ib-g13-07",
+      "type": "gap_fill",
+      "prompt": "___ is your name? Write one word.",
+      "answer": [
+        "What"
+      ],
+      "explanationVi": "What.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-g13-08",
+      "type": "gap_fill",
+      "prompt": "How ___ water do you drink? Write one word.",
+      "answer": [
+        "much"
+      ],
+      "explanationVi": "Danh từ không đếm được.",
+      "skillTags": [
+        "grammar.wh_questions"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

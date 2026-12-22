@@ -1,0 +1,109 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 11,
+  "estMinutes": 20,
+  "tags": [
+    "relative clauses",
+    "advanced"
+  ],
+  "slug": "iu-relative-clauses-advanced",
+  "titleEn": "Advanced Relative Clauses",
+  "titleVi": "Mệnh đề quan hệ nâng cao: whose, which (cả câu), giới từ + whom, rút gọn",
+  "summary": "Dùng whose, giới từ + whom/which, mệnh đề quan hệ không xác định và dạng rút gọn để viết câu ngắn gọn, học thuật.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Các dạng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dạng",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "whose",
+          "The author, whose book won a prize, spoke at the event."
+        ],
+        [
+          "giới từ + whom/which",
+          "The people with whom she worked were helpful."
+        ],
+        [
+          "which = cả mệnh đề trước",
+          "Prices fell, which pleased consumers."
+        ],
+        [
+          "rút gọn V-ing",
+          "Students studying abroad often feel homesick."
+        ],
+        [
+          "rút gọn V3",
+          "The report published last year is controversial."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The research, which was funded by the government, took five years.",
+      "vi": "Nghiên cứu, được chính phủ tài trợ, kéo dài năm năm.",
+      "highlight": [
+        "which was funded by the government"
+      ],
+      "analysis": [],
+      "comment": "Mệnh đề không xác định cần dấu phẩy."
+    },
+    {
+      "type": "example",
+      "en": "Unemployment rose, which worried many economists.",
+      "vi": "Thất nghiệp tăng, điều khiến nhiều nhà kinh tế lo ngại.",
+      "highlight": [
+        "which worried many economists"
+      ],
+      "analysis": [],
+      "comment": "Which nhắc lại cả mệnh đề trước."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Cẩn thận với that",
+      "text": "Không dùng *that* trong mệnh đề không xác định (có dấu phẩy) và sau giới từ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "The man that I spoke to him is kind.",
+      "right": "The man to whom I spoke is kind.",
+      "explanation": "Không lặp đại từ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "My brother, that lives in Paris, is a chef.",
+      "right": "My brother, who lives in Paris, is a chef.",
+      "explanation": "Không dùng that khi có dấu phẩy."
+    }
+  ]
+}
