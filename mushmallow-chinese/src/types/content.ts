@@ -110,51 +110,85 @@ export interface Unit {
 /** 0 is the neutral tone. */
 export type Tone = 0 | 1 | 2 | 3 | 4;
 
+/** A short Chinese item used as an illustration. */
+export interface Sample {
+  hanzi: string;
+  pinyin: string;
+  meaning: string;
+  note?: string;
+}
+
 export interface PinyinSound {
   /** As written in pinyin, e.g. "zh" or "üe". */
   symbol: string;
-  kind: "initial" | "final";
-  group: string;
   /** How to pronounce it, explained through Vietnamese sounds. */
   tip: string;
   /** Speech engines cannot read a bare initial or final, so a real syllable is spoken instead. */
-  sample: { hanzi: string; pinyin: string; meaning: string };
+  sample: Sample;
+}
+
+export interface PinyinGroup {
+  title: string;
+  sounds: PinyinSound[];
 }
 
 export interface ToneInfo {
   tone: Tone;
   name: string;
-  /** Pitch on the 1–5 scale, e.g. "55" or "214". */
-  contour: string;
+  /** Pitch over time on the 1 (low) to 5 (high) scale, e.g. [2, 1, 4]. */
+  contour: number[];
   tip: string;
-  sample: { hanzi: string; pinyin: string; meaning: string };
+  sample: Sample;
 }
 
-/** A pronunciation or writing rule, such as the tone change of 一. */
+/** A pronunciation or spelling rule, such as the tone change of 一. */
 export interface Rule {
   id: string;
   title: string;
-  explanation: string;
-  examples: { hanzi: string; pinyin: string; meaning: string; note?: string }[];
+  cases: { when: string; result: string; examples: Sample[] }[];
 }
 
+/** One of the eight basic strokes, shown highlighted inside a real character. */
 export interface Stroke {
-  /** The stroke itself, e.g. "㇏". */
-  symbol: string;
+  id: string;
   name: string;
   nameZh: string;
-  direction: string;
-  example: string;
+  pinyin: string;
+  description: string;
+  character: string;
+  /** Position of the stroke in the character's writing order, from 0. */
+  strokeIndex: number;
+}
+
+export interface StrokeOrderRule {
+  title: string;
+  character: string;
+  explanation: string;
 }
 
 export interface Radical {
-  id: string;
   hanzi: string;
   /** Form used inside characters, e.g. 氵 for 水. */
   variant?: string;
   pinyin: string;
-  /** Vietnamese name, e.g. "Bộ Thủy". */
+  /** Vietnamese name without "Bộ", e.g. "Thủy". */
   name: string;
   meaning: string;
-  examples: { hanzi: string; pinyin: string; meaning: string }[];
+  /** true when it is never used as a word by itself, so speech engines may not read it. */
+  componentOnly?: boolean;
+  examples: Sample[];
+}
+
+export interface RadicalGroup {
+  title: string;
+  radicals: Radical[];
+}
+
+export type FoundationSectionId = "thanh-dieu" | "pinyin" | "quy-tac" | "net-chu" | "bo-thu";
+
+export interface FoundationSection {
+  id: FoundationSectionId;
+  title: string;
+  mark: string;
+  summary: string;
 }

@@ -1,17 +1,14 @@
 "use client";
 
-import { useState } from "react";
 import { Volume2 } from "lucide-react";
 
+import { useSpeak } from "@/components/chinese/use-speak";
 import { Button } from "@/components/ui/button";
-import { useSettings } from "@/lib/settings";
-import { speak, useVoiceStatus } from "@/lib/speech";
+import { useVoiceStatus } from "@/lib/speech";
 import { cn } from "@/lib/utils";
 
 export function SpeakButton({ text, className }: { text: string; className?: string }) {
-  const { speechRate } = useSettings();
-  const status = useVoiceStatus();
-  const [playing, setPlaying] = useState(false);
+  const { play, playing, supported } = useSpeak();
 
   return (
     <Button
@@ -19,11 +16,8 @@ export function SpeakButton({ text, className }: { text: string; className?: str
       size="icon"
       className={cn("rounded-full", playing && "bg-primary text-primary-foreground hover:bg-primary", className)}
       aria-label={`Nghe phát âm: ${text}`}
-      disabled={status === "unsupported"}
-      onClick={() => {
-        setPlaying(true);
-        speak(text, speechRate, () => setPlaying(false));
-      }}
+      disabled={!supported}
+      onClick={() => play(text)}
     >
       <Volume2 />
     </Button>

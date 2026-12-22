@@ -5,9 +5,9 @@ import { HSK_LEVELS, parseLevel } from "@/data/hsk-levels";
 import { STAGES } from "@/data/levels";
 
 describe("curriculum data", () => {
-  it("has one stage per HSK level, adding up to 1,200 words", () => {
+  it("has one stage per HSK level, adding up to 2,000 words", () => {
     expect(STAGES.flatMap((s) => s.level ?? [])).toEqual(HSK_LEVELS);
-    expect(STAGES.reduce((sum, s) => sum + (s.newWords ?? 0), 0)).toBe(1200);
+    expect(STAGES.reduce((sum, s) => sum + (s.newWords ?? 0), 0)).toBe(2000);
   });
 
   it("only accepts levels 1 to 4 in URLs", () => {

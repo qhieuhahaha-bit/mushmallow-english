@@ -1,9 +1,8 @@
 import type { Stage } from "@/types/content";
 
 /**
- * Word targets follow HSK 2.0 (cumulative 150 / 300 / 600 / 1.200).
- * To move to HSK 3.0 (cumulative 300 / 500 / 1.000 / 2.000), change `newWords` here
- * and the word lists in the hskN folders.
+ * Word targets follow the HSK 3.0 syllabus (published November 2025, in force from July 2026):
+ * 300 / 500 / 1.000 / 2.000 words in total by the end of HSK 1 / 2 / 3 / 4.
  */
 export const STAGES: Stage[] = [
   {
@@ -22,7 +21,7 @@ export const STAGES: Stage[] = [
     summary: "Chào hỏi, giới thiệu bản thân, số đếm, gia đình.",
     href: "/hsk/1",
     level: 1,
-    newWords: 150,
+    newWords: 300,
   },
   {
     id: "hsk2",
@@ -31,7 +30,7 @@ export const STAGES: Stage[] = [
     summary: "Mua sắm, đi lại, sức khỏe, thói quen hằng ngày.",
     href: "/hsk/2",
     level: 2,
-    newWords: 150,
+    newWords: 200,
   },
   {
     id: "hsk3",
@@ -40,7 +39,7 @@ export const STAGES: Stage[] = [
     summary: "Học tập, công việc, du lịch, so sánh và kể chuyện.",
     href: "/hsk/3",
     level: 3,
-    newWords: 300,
+    newWords: 500,
   },
   {
     id: "hsk4",
@@ -49,6 +48,6 @@ export const STAGES: Stage[] = [
     summary: "Nêu ý kiến, trao đổi về xã hội, văn hóa và cảm xúc.",
     href: "/hsk/4",
     level: 4,
-    newWords: 600,
+    newWords: 1000,
   },
 ];

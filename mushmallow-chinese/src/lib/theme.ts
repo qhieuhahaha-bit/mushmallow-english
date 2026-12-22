@@ -11,3 +11,11 @@ export function toggleTheme() {
     /* storage blocked: the choice lasts for this page only */
   }
 }
+
+export const isDark = () => document.documentElement.classList.contains("dark");
+
+export function subscribeDark(listener: () => void) {
+  const observer = new MutationObserver(listener);
+  observer.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  return () => observer.disconnect();
+}

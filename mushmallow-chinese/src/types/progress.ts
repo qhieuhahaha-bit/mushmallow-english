@@ -1,3 +1,5 @@
+import type { FoundationSectionId } from "./content";
+
 /** Learner state, stored only in this browser. */
 
 /** Local calendar day, "YYYY-MM-DD". */
@@ -38,6 +40,8 @@ export interface ProgressState {
   version: 1;
   /** Where "Học tiếp" leads; null before the first lesson. */
   lastPath: string | null;
+  /** Foundation sections the learner marked as finished. */
+  foundation: FoundationSectionId[];
   units: Record<string, UnitProgress>;
   cards: Record<string, SrsCard>;
   /** Days with at least one learning action; the streak is derived from it. */

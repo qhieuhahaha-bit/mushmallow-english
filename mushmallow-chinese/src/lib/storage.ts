@@ -62,3 +62,8 @@ export function createPersistentStore<T>(key: string, parse: (saved: unknown) =>
 export function useStore<T>(store: PersistentStore<T>, serverValue: T): T {
   return useSyncExternalStore(store.subscribe, store.get, () => serverValue);
 }
+
+/** Like `useStore`, but null until the page is hydrated, so saved numbers never flash as zero. */
+export function useStoredValue<T>(store: PersistentStore<T>): T | null {
+  return useSyncExternalStore<T | null>(store.subscribe, store.get, () => null);
+}
