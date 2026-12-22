@@ -1,0 +1,320 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-art-i",
+    "titleEn": "Art and Museums",
+    "titleVi": "Nghệ thuật và bảo tàng",
+    "position": 64
+  },
+  "slug": "ii-listening-museum-tour",
+  "title": "A Museum Welcome Talk",
+  "focus": "listening",
+  "position": 10,
+  "instructions": "Section 2: một người nói về đời sống. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: hướng dẫn viên giới thiệu bảo tàng.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome to the Harbour Museum. Before you go in, a few things."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The building used to be a customs house and became a museum in 1976."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "The permanent collection is on the ground floor, and entry to it is free."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "This month's exhibition of photographs is upstairs. Tickets cost six pounds."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "You may take pictures downstairs, but please do not use a flash."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "Cameras are not allowed at all in the upstairs exhibition."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Large bags should be left in the lockers next to the entrance."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "There is a guided tour at half past two, lasting about forty-five minutes."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "Finally, the café closes at four, half an hour before the museum."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "exhibition",
+        "pos": "n",
+        "ipa": "/ˌeksɪˈbɪʃn/",
+        "meaningVi": "triển lãm",
+        "example": {
+          "ref": "s4",
+          "quote": "exhibition of photographs"
+        }
+      },
+      {
+        "term": "locker",
+        "pos": "n",
+        "ipa": "/ˈlɒkə(r)/",
+        "meaningVi": "tủ khoá",
+        "example": {
+          "ref": "s7",
+          "quote": "in the lockers"
+        }
+      },
+      {
+        "term": "permanent",
+        "pos": "adj",
+        "ipa": "/ˈpɜːmənənt/",
+        "meaningVi": "cố định",
+        "example": {
+          "ref": "s3",
+          "quote": "The permanent collection"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-lmuseum-tour-01",
+      "type": "sentence_completion",
+      "prompt": "The building was once a ___ house.",
+      "answer": [
+        "customs"
+      ],
+      "explanationVi": "Nhà hải quan.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a customs house"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ii-lmuseum-tour-02",
+      "type": "sentence_completion",
+      "prompt": "The museum opened in ___.",
+      "answer": [
+        "1976"
+      ],
+      "explanationVi": "Năm 1976.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "in 1976"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmuseum-tour-03",
+      "type": "sentence_completion",
+      "prompt": "Exhibition tickets cost £___.",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "explanationVi": "6 bảng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "six pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmuseum-tour-04",
+      "type": "sentence_completion",
+      "prompt": "Large bags go in the ___.",
+      "answer": [
+        "lockers"
+      ],
+      "explanationVi": "Tủ khoá.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "in the lockers"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmuseum-tour-05",
+      "type": "sentence_completion",
+      "prompt": "The tour lasts about ___ minutes.",
+      "answer": [
+        "45",
+        "forty-five"
+      ],
+      "explanationVi": "45 phút.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "about forty-five minutes"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ii-lmuseum-tour-06",
+      "type": "mcq",
+      "prompt": "Where is the permanent collection?",
+      "answer": "on the ground floor",
+      "explanationVi": "Tầng trệt.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "on the ground floor"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "on the ground floor",
+        "upstairs",
+        "in the café"
+      ]
+    },
+    {
+      "key": "ii-lmuseum-tour-07",
+      "type": "mcq",
+      "prompt": "What is shown upstairs?",
+      "answer": "photographs",
+      "explanationVi": "Ảnh.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "exhibition of photographs"
+      },
+      "options": [
+        "photographs",
+        "sculptures",
+        "maps"
+      ]
+    },
+    {
+      "key": "ii-lmuseum-tour-08",
+      "type": "mcq",
+      "prompt": "What is forbidden downstairs?",
+      "answer": "using a flash",
+      "explanationVi": "Đèn flash.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "do not use a flash"
+      },
+      "options": [
+        "using a flash",
+        "taking pictures",
+        "talking"
+      ]
+    },
+    {
+      "key": "ii-lmuseum-tour-09",
+      "type": "mcq",
+      "prompt": "When is the guided tour?",
+      "answer": "2.30",
+      "explanationVi": "Hai rưỡi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "at half past two"
+      },
+      "options": [
+        "2.30",
+        "3.30",
+        "4.00"
+      ]
+    },
+    {
+      "key": "ii-lmuseum-tour-10",
+      "type": "mcq",
+      "prompt": "What time does the museum close?",
+      "answer": "4.30",
+      "explanationVi": "Bốn rưỡi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "the café closes at four, half an hour before the museum"
+      },
+      "options": [
+        "4.00",
+        "4.30",
+        "5.00"
+      ]
+    }
+  ]
+}

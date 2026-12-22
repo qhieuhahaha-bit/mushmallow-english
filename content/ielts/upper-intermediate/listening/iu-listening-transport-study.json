@@ -1,0 +1,354 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-transport-u",
+    "titleEn": "Transport Planning",
+    "titleVi": "Quy hoạch giao thông",
+    "position": 64
+  },
+  "slug": "iu-listening-transport-study",
+  "title": "Discussing a Traffic Study",
+  "focus": "listening",
+  "position": 10,
+  "instructions": "Section 3: một cuộc thảo luận học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: hai sinh viên và giảng viên bàn về đề tài giao thông.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Tutor",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "nina",
+        "name": "Nina",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "omar",
+        "name": "Omar",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "How is the traffic study going?"
+      },
+      {
+        "id": "s2",
+        "speaker": "nina",
+        "text": "We chose the bridge near the station, because it's a well-known bottleneck."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "How are you collecting data?"
+      },
+      {
+        "id": "s4",
+        "speaker": "omar",
+        "text": "We counted vehicles between seven and nine on three weekdays."
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "Only mornings? Evening patterns may be different."
+      },
+      {
+        "id": "s6",
+        "speaker": "nina",
+        "text": "We could add one evening, say Thursday."
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "Good. Also record the weather, since rain affects how people travel."
+      },
+      {
+        "id": "s8",
+        "speaker": "omar",
+        "text": "Should we interview drivers?"
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "That would need ethical approval, which takes about three weeks. A short online questionnaire is simpler."
+      },
+      {
+        "id": "s10",
+        "speaker": "nina",
+        "text": "We'd like to recommend a bus lane."
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "You can, but compare it with at least one alternative, such as changing the signal timing."
+      },
+      {
+        "id": "s12",
+        "speaker": "omar",
+        "text": "When is the report due?"
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "On the twelfth of May, and it shouldn't exceed two thousand words."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "bottleneck",
+        "pos": "n",
+        "ipa": "/ˈbɒtlnek/",
+        "meaningVi": "điểm nghẽn",
+        "example": {
+          "ref": "s2",
+          "quote": "bottleneck"
+        }
+      },
+      {
+        "term": "approval",
+        "pos": "n",
+        "ipa": "/əˈpruːvl/",
+        "meaningVi": "sự phê duyệt",
+        "example": {
+          "ref": "s9",
+          "quote": "ethical approval"
+        }
+      },
+      {
+        "term": "alternative",
+        "pos": "n",
+        "ipa": "/ɔːlˈtɜːnətɪv/",
+        "meaningVi": "phương án khác",
+        "example": {
+          "ref": "s11",
+          "quote": "at least one alternative"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-ltransport-study-01",
+      "type": "sentence_completion",
+      "prompt": "The bridge is a well-known ___.",
+      "answer": [
+        "bottleneck"
+      ],
+      "explanationVi": "Điểm nghẽn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a well-known bottleneck"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-ltransport-study-02",
+      "type": "sentence_completion",
+      "prompt": "They counted vehicles on ___ weekdays.",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "explanationVi": "Ba ngày.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "on three weekdays"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltransport-study-03",
+      "type": "sentence_completion",
+      "prompt": "They should also record the ___.",
+      "answer": [
+        "weather"
+      ],
+      "explanationVi": "Thời tiết.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "record the weather"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltransport-study-04",
+      "type": "sentence_completion",
+      "prompt": "Ethical approval takes about ___ weeks.",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "explanationVi": "Ba tuần.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "about three weeks"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltransport-study-05",
+      "type": "sentence_completion",
+      "prompt": "The report must not exceed ___ words.",
+      "answer": [
+        "2000",
+        "2,000",
+        "two thousand"
+      ],
+      "explanationVi": "2000 từ.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "two thousand words"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-ltransport-study-06",
+      "type": "mcq",
+      "prompt": "What is the tutor's concern about the data?",
+      "answer": "It covers only mornings.",
+      "explanationVi": "Chỉ buổi sáng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Only mornings"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "It covers only mornings.",
+        "It is too old.",
+        "It was copied."
+      ]
+    },
+    {
+      "key": "iu-ltransport-study-07",
+      "type": "mcq",
+      "prompt": "Which evening do they suggest adding?",
+      "answer": "Thursday",
+      "explanationVi": "Thứ Năm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "say Thursday"
+      },
+      "options": [
+        "Thursday",
+        "Monday",
+        "Saturday"
+      ]
+    },
+    {
+      "key": "iu-ltransport-study-08",
+      "type": "mcq",
+      "prompt": "What does the tutor suggest instead of interviews?",
+      "answer": "an online questionnaire",
+      "explanationVi": "Bảng hỏi trực tuyến.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "A short online questionnaire is simpler"
+      },
+      "options": [
+        "an online questionnaire",
+        "a video",
+        "a focus group"
+      ]
+    },
+    {
+      "key": "iu-ltransport-study-09",
+      "type": "mcq",
+      "prompt": "What should the bus lane be compared with?",
+      "answer": "an alternative such as signal timing",
+      "explanationVi": "Phương án khác.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "changing the signal timing"
+      },
+      "options": [
+        "an alternative such as signal timing",
+        "a new bridge",
+        "a tram"
+      ]
+    },
+    {
+      "key": "iu-ltransport-study-10",
+      "type": "mcq",
+      "prompt": "When is the report due?",
+      "answer": "12 May",
+      "explanationVi": "12 tháng 5.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "On the twelfth of May"
+      },
+      "options": [
+        "12 May",
+        "20 May",
+        "2 May"
+      ]
+    }
+  ]
+}

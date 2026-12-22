@@ -1,0 +1,359 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-money-b",
+    "titleEn": "Money and Prices",
+    "titleVi": "Tiền và giá cả",
+    "position": 62
+  },
+  "slug": "ib-listening-gift-shop",
+  "title": "Buying a Present",
+  "focus": "listening",
+  "position": 13,
+  "instructions": "Section 1: một cuộc hội thoại đời thường. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: một khách mua quà ở cửa hàng.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Assistant",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "caller",
+        "name": "Sam",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Hello, can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "caller",
+        "text": "Yes, I am looking for a present for my sister."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "How much do you want to spend?"
+      },
+      {
+        "id": "s4",
+        "speaker": "caller",
+        "text": "About fifteen pounds."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "We have this blue wallet for twelve pounds."
+      },
+      {
+        "id": "s6",
+        "speaker": "caller",
+        "text": "It is nice, but she likes green."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "There is a green one, too. It is the same price."
+      },
+      {
+        "id": "s8",
+        "speaker": "caller",
+        "text": "Great. Can I have a gift box?"
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "A box costs one pound."
+      },
+      {
+        "id": "s10",
+        "speaker": "caller",
+        "text": "Fine. Can I pay by card?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "Yes. Please keep the receipt. You can change it within fourteen days."
+      },
+      {
+        "id": "s12",
+        "speaker": "caller",
+        "text": "Thank you. Where is the bus stop?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Just outside the bank, on the left."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "present",
+        "pos": "n",
+        "ipa": "/ˈpreznt/",
+        "meaningVi": "món quà",
+        "example": {
+          "ref": "s2",
+          "quote": "a present"
+        }
+      },
+      {
+        "term": "wallet",
+        "pos": "n",
+        "ipa": "/ˈwɒlɪt/",
+        "meaningVi": "cái ví",
+        "example": {
+          "ref": "s5",
+          "quote": "this blue wallet"
+        }
+      },
+      {
+        "term": "receipt",
+        "pos": "n",
+        "ipa": "/rɪˈsiːt/",
+        "meaningVi": "biên lai",
+        "example": {
+          "ref": "s11",
+          "quote": "keep the receipt"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "How much do you want to + V?",
+        "explanationVi": "Hỏi mức tiền muốn chi.",
+        "example": {
+          "ref": "s3",
+          "quote": "How much do you want to spend"
+        },
+        "moreEn": "How much do you want to pay?",
+        "mistakeVi": "How much dùng cho tiền, how many dùng cho vật đếm được."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-lgift-shop-01",
+      "type": "sentence_completion",
+      "prompt": "The present is for his ___.",
+      "answer": [
+        "sister"
+      ],
+      "explanationVi": "Cho chị gái.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a present for my sister"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ib-lgift-shop-02",
+      "type": "sentence_completion",
+      "prompt": "He wants to spend about £___.",
+      "answer": [
+        "15",
+        "fifteen"
+      ],
+      "explanationVi": "15 bảng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "About fifteen pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lgift-shop-03",
+      "type": "sentence_completion",
+      "prompt": "The wallet costs £___.",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "explanationVi": "12 bảng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "for twelve pounds"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lgift-shop-04",
+      "type": "sentence_completion",
+      "prompt": "The box costs £___.",
+      "answer": [
+        "1",
+        "one"
+      ],
+      "explanationVi": "1 bảng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "one pound"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lgift-shop-05",
+      "type": "sentence_completion",
+      "prompt": "He can change it within ___ days.",
+      "answer": [
+        "14",
+        "fourteen"
+      ],
+      "explanationVi": "14 ngày.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "within fourteen days"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lgift-shop-06",
+      "type": "mcq",
+      "prompt": "What colour does his sister like?",
+      "answer": "green",
+      "explanationVi": "Màu xanh lá.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "she likes green"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "blue",
+        "green",
+        "red"
+      ]
+    },
+    {
+      "key": "ib-lgift-shop-07",
+      "type": "mcq",
+      "prompt": "How much is the green wallet?",
+      "answer": "the same as the blue one",
+      "explanationVi": "Cùng giá.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "the same price"
+      },
+      "options": [
+        "the same as the blue one",
+        "more",
+        "less"
+      ]
+    },
+    {
+      "key": "ib-lgift-shop-08",
+      "type": "mcq",
+      "prompt": "How will he pay?",
+      "answer": "by card",
+      "explanationVi": "Bằng thẻ.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "pay by card"
+      },
+      "options": [
+        "by card",
+        "in cash",
+        "later"
+      ]
+    },
+    {
+      "key": "ib-lgift-shop-09",
+      "type": "mcq",
+      "prompt": "What should he keep?",
+      "answer": "the receipt",
+      "explanationVi": "Biên lai.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "keep the receipt"
+      },
+      "options": [
+        "the receipt",
+        "the bag",
+        "the box"
+      ]
+    },
+    {
+      "key": "ib-lgift-shop-10",
+      "type": "mcq",
+      "prompt": "Where is the bus stop?",
+      "answer": "outside the bank",
+      "explanationVi": "Ngoài ngân hàng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "outside the bank"
+      },
+      "options": [
+        "outside the bank",
+        "inside the shop",
+        "behind the school"
+      ]
+    }
+  ]
+}
