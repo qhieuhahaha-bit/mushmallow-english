@@ -1,0 +1,359 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-festivals",
+    "titleEn": "Festivals and Celebrations",
+    "titleVi": "Lễ hội và ngày kỷ niệm",
+    "position": 25
+  },
+  "slug": "ib-reading-why-festivals-matter",
+  "title": "Why Festivals Matter",
+  "focus": "reading",
+  "position": 13,
+  "part": 3,
+  "instructions": "Đọc bài và trả lời 14 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Why Festivals Matter",
+    "introVi": "Bài đọc khoảng 174 từ. Đây là bài dạng Passage 3, có câu hỏi về quan điểm của người viết.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Almost every country has festivals. Some celebrate the new year, some thank farmers for the harvest, and others remember important people. I believe that festivals are not just holidays. They bring people together."
+      },
+      {
+        "label": "B",
+        "text": "During a festival, families who live far apart often travel home. They cook special food, clean their houses and visit older relatives. For many children, these days are the happiest memories of the year."
+      },
+      {
+        "label": "C",
+        "text": "Festivals also teach young people about the past. A child who helps to make a traditional cake learns something that no textbook can give. However, this only happens if adults take time to explain the meaning."
+      },
+      {
+        "label": "D",
+        "text": "Some people complain that festivals have become too commercial. Shops start selling decorations very early, and people feel they must buy expensive gifts. I think this is a real problem, but the answer is not to stop celebrating."
+      },
+      {
+        "label": "E",
+        "text": "We can keep festivals simple. A home-made meal, a walk together or a phone call to a grandparent costs very little. What matters is the time we share, not the money we spend."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "harvest",
+        "pos": "n",
+        "ipa": "/ˈhɑːvɪst/",
+        "meaningVi": "mùa gặt",
+        "example": {
+          "ref": "A",
+          "quote": "the harvest"
+        }
+      },
+      {
+        "term": "relative",
+        "pos": "n",
+        "ipa": "/ˈrelətɪv/",
+        "meaningVi": "họ hàng",
+        "example": {
+          "ref": "B",
+          "quote": "older relatives"
+        }
+      },
+      {
+        "term": "commercial",
+        "pos": "adj",
+        "ipa": "/kəˈmɜːʃl/",
+        "meaningVi": "thương mại hoá",
+        "example": {
+          "ref": "D",
+          "quote": "too commercial"
+        }
+      },
+      {
+        "term": "decoration",
+        "pos": "n",
+        "ipa": "/ˌdekəˈreɪʃn/",
+        "meaningVi": "đồ trang trí",
+        "example": {
+          "ref": "D",
+          "quote": "selling decorations"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "What matters is ...",
+        "explanationVi": "Nhấn mạnh điều quan trọng.",
+        "example": {
+          "ref": "E",
+          "quote": "What matters is the time we share"
+        },
+        "moreEn": "What matters is your health.",
+        "mistakeVi": "Sau What matters dùng is."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; lập luận là quan điểm trong bài, không phải số liệu thực tế."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-r12-01",
+      "type": "mcq",
+      "prompt": "What is the writer's main point in paragraph A?",
+      "answer": "Festivals do more than give people a day off",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Festivals do more than give people a day off",
+        "All festivals are about farming",
+        "Only old countries have festivals",
+        "Holidays should be longer"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "festivals are not just holidays"
+      },
+      "group": "Questions 1–4: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "ib-r12-02",
+      "type": "mcq",
+      "prompt": "What do many families do during a festival?",
+      "answer": "travel home",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "travel home",
+        "stay at work",
+        "move abroad",
+        "close their houses"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "often travel home"
+      }
+    },
+    {
+      "key": "ib-r12-03",
+      "type": "mcq",
+      "prompt": "When do children learn from traditions?",
+      "answer": "when adults explain the meaning",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "when adults explain the meaning",
+        "when they read a textbook only",
+        "when shops open early",
+        "when they receive gifts"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "if adults take time to explain the meaning"
+      }
+    },
+    {
+      "key": "ib-r12-04",
+      "type": "mcq",
+      "prompt": "What problem is described in paragraph D?",
+      "answer": "Festivals are becoming commercial",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 2,
+      "options": [
+        "Festivals are becoming commercial",
+        "Festivals are too short",
+        "Food is not safe",
+        "Shops close early"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "festivals have become too commercial"
+      }
+    },
+    {
+      "key": "ib-r12-05",
+      "type": "ynng",
+      "prompt": "Festivals help to bring people together.",
+      "answer": "YES",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "They bring people together"
+      },
+      "group": "Questions 5–9: Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+    },
+    {
+      "key": "ib-r12-06",
+      "type": "ynng",
+      "prompt": "A textbook can teach everything that making a traditional cake teaches.",
+      "answer": "NO",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "learns something that no textbook can give"
+      }
+    },
+    {
+      "key": "ib-r12-07",
+      "type": "ynng",
+      "prompt": "People should stop celebrating festivals because of shops.",
+      "answer": "NO",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "the answer is not to stop celebrating"
+      }
+    },
+    {
+      "key": "ib-r12-08",
+      "type": "ynng",
+      "prompt": "Festivals today are longer than in the past.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không so sánh độ dài.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "ib-r12-09",
+      "type": "ynng",
+      "prompt": "Spending a lot of money is what makes a festival special.",
+      "answer": "NO",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "not the money we spend"
+      }
+    },
+    {
+      "key": "ib-r12-10",
+      "type": "sentence_completion",
+      "prompt": "Some festivals thank farmers for the ___.",
+      "answer": [
+        "harvest"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "for the harvest"
+      },
+      "group": "Questions 10–14: Complete the sentences. Write ONE WORD ONLY from the passage."
+    },
+    {
+      "key": "ib-r12-11",
+      "type": "sentence_completion",
+      "prompt": "Families cook special food and clean their ___.",
+      "answer": [
+        "houses"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "clean their houses"
+      }
+    },
+    {
+      "key": "ib-r12-12",
+      "type": "sentence_completion",
+      "prompt": "A child may help to make a traditional ___.",
+      "answer": [
+        "cake"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "a traditional cake"
+      }
+    },
+    {
+      "key": "ib-r12-13",
+      "type": "sentence_completion",
+      "prompt": "Shops start selling ___ very early.",
+      "answer": [
+        "decorations"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "selling decorations"
+      }
+    },
+    {
+      "key": "ib-r12-14",
+      "type": "sentence_completion",
+      "prompt": "A phone call to a ___ costs very little.",
+      "answer": [
+        "grandparent"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "to a grandparent"
+      }
+    }
+  ]
+}
