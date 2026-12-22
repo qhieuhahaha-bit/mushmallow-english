@@ -142,254 +142,257 @@
   },
   "questions": [
     {
-      "key": "ii-r03-01",
+      "key": "ii-r03h-01",
       "type": "tfng",
-      "prompt": "Psychologists agree that boredom is always harmful.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "All psychologists now regard boredom as useful.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn A: một số nhà tâm lý cho rằng buồn chán có ích.",
+      "explanationVi": "Chỉ một số ngày càng nhiều.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
-      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
       "evidence": {
         "ref": "A",
-        "quote": "boredom is not simply a problem to be solved"
+        "quote": "a growing number of psychologists argue"
       }
     },
     {
-      "key": "ii-r03-02",
+      "key": "ii-r03h-02",
+      "prompt": "People who only read the directory produced more ideas than those who copied it.",
       "type": "tfng",
-      "prompt": "The volunteers copied numbers for fifteen minutes.",
       "answer": "TRUE",
-      "explanationVi": "Đoạn B: copy numbers ... for fifteen minutes.",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "copy numbers from a telephone directory for fifteen minutes"
+        "quote": "these people did better still"
       }
     },
     {
-      "key": "ii-r03-03",
+      "key": "ii-r03h-03",
+      "prompt": "The volunteers in the experiment were university students.",
       "type": "tfng",
-      "prompt": "The control group produced more ideas than the volunteers who copied numbers.",
-      "answer": "FALSE",
-      "explanationVi": "Nhóm copy số tạo nhiều ý tưởng hơn nhóm đối chứng.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói là sinh viên.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "produced more ideas than a control group"
+        "quote": "volunteers were asked to copy numbers"
       }
     },
     {
-      "key": "ii-r03-04",
+      "key": "ii-r03h-04",
+      "prompt": "Later studies have always confirmed the results.",
       "type": "tfng",
-      "prompt": "Most people have their best ideas while sitting at a desk.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn C: ý tưởng hay đến khi đi bộ, rửa bát, chờ xe, chứ không phải khi cố nghĩ.",
+      "explanationVi": "Không phải luôn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "have not always been successful"
+      }
+    },
+    {
+      "key": "ii-r03h-05",
+      "prompt": "Some brain areas stay active during rest.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "rather than when they are trying hard to think"
+        "quote": "several regions remain busy"
       }
     },
     {
-      "key": "ii-r03-05",
-      "type": "tfng",
-      "prompt": "Boredom is more common among young people than among older people.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh độ tuổi.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ii-r03h-06",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "The writer compares boredom with ___ as a useful discomfort.",
+      "answer": [
+        "hunger"
       ],
-      "difficulty": 3
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cơn đói.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "in the same way that hunger is uncomfortable"
+      }
     },
     {
-      "key": "ii-r03-06",
-      "type": "sentence_completion",
-      "prompt": "When attention is not needed, the brain makes unexpected ___ between ideas.",
+      "key": "ii-r03h-07",
+      "prompt": "A mind without demands begins to make unexpected ___.",
+      "type": "summary_completion",
       "answer": [
         "connections"
       ],
-      "explanationVi": "Đoạn C: unexpected connections.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Liên tưởng.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "C",
-        "quote": "unexpected connections between ideas"
-      },
-      "group": "Questions 6–9: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ii-r03-07",
-      "type": "sentence_completion",
-      "prompt": "People bored because their work is too easy may become more ___ if given a challenge.",
-      "answer": [
-        "motivated"
-      ],
-      "explanationVi": "Đoạn D: may become more motivated.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "may become more motivated"
+        "quote": "make unexpected connections between ideas"
       }
     },
     {
-      "key": "ii-r03-08",
-      "type": "sentence_completion",
-      "prompt": "Those who feel their tasks are ___ often lose energy.",
+      "key": "ii-r03h-08",
+      "prompt": "Ideas from daydreaming must still be ___.",
+      "type": "summary_completion",
       "answer": [
-        "meaningless"
+        "tested"
       ],
-      "explanationVi": "Đoạn D: feel their tasks are meaningless.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kiểm chứng.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
-        "ref": "D",
-        "quote": "feel their tasks are meaningless"
+        "ref": "C",
+        "quote": "the ideas must still be tested"
       }
     },
     {
-      "key": "ii-r03-09",
-      "type": "sentence_completion",
-      "prompt": "Experts suggest a walk without ___.",
+      "key": "ii-r03h-09",
+      "prompt": "Some people leave the phone in another room during ___.",
+      "type": "summary_completion",
       "answer": [
-        "headphones"
+        "meals"
       ],
-      "explanationVi": "Đoạn F: a walk without headphones.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bữa ăn.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "F",
-        "quote": "a walk without headphones"
+        "quote": "during meals"
       }
     },
     {
-      "key": "ii-r03-10",
+      "key": "ii-r03h-10",
       "type": "mcq",
-      "prompt": "What is the main purpose of paragraph B?",
-      "answer": "to describe an experiment about boredom",
-      "explanationVi": "Đoạn B mô tả thí nghiệm và kết quả.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What might improve motivation in people whose work is too easy?",
+      "answer": "a more demanding task",
+      "options": [
+        "a new workplace",
+        "longer breaks",
+        "a more demanding task"
+      ],
+      "explanationVi": "Thử thách.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "to describe an experiment about boredom",
-        "to explain how to copy numbers",
-        "to criticise telephone directories",
-        "to compare two creative tasks"
-      ],
-      "evidence": {
-        "ref": "B",
-        "quote": "In one well-known experiment"
-      },
-      "group": "Questions 10–14: Choose the correct letter."
-    },
-    {
-      "key": "ii-r03-11",
-      "type": "mcq",
-      "prompt": "According to paragraph C, why might a dull task help creativity?",
-      "answer": "It lets the mind wander and connect ideas.",
-      "explanationVi": "Đoạn C: the mind free to wander.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 3,
-      "options": [
-        "It makes people work harder.",
-        "It lets the mind wander and connect ideas.",
-        "It teaches new skills.",
-        "It reduces stress."
-      ],
-      "evidence": {
-        "ref": "C",
-        "quote": "leaves the mind free to wander"
-      }
-    },
-    {
-      "key": "ii-r03-12",
-      "type": "mcq",
-      "prompt": "What does paragraph D say about boredom?",
-      "answer": "It can make people curious or unhappy.",
-      "explanationVi": "Đoạn D phân biệt hai loại buồn chán.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 3,
-      "options": [
-        "All types are equally useful.",
-        "It can make people curious or unhappy.",
-        "It only affects workers.",
-        "It always makes people leave jobs."
-      ],
       "evidence": {
         "ref": "D",
-        "quote": "boredom that makes people curious and boredom that makes them feel restless and unhappy"
+        "quote": "if they are given a challenge"
       }
     },
     {
-      "key": "ii-r03-13",
+      "key": "ii-r03h-11",
+      "prompt": "Why is the screen-watching employee mentioned?",
       "type": "mcq",
-      "prompt": "What concern does paragraph E describe?",
-      "answer": "Constant checking may harm concentration.",
-      "explanationVi": "Đoạn E: kiểm tra điện thoại liên tục làm khó tập trung.",
+      "answer": "to show that freedom to respond matters",
+      "options": [
+        "to praise long shifts",
+        "to show that screens cause boredom",
+        "to show that freedom to respond matters"
+      ],
+      "explanationVi": "Không được làm gì khác.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "has no such choice"
+      }
+    },
+    {
+      "key": "ii-r03h-12",
+      "prompt": "What does the writer say about phones and concentration?",
+      "type": "mcq",
+      "answer": "The direction of cause is not yet clear.",
       "options": [
-        "Phones are too expensive.",
-        "Constant checking may harm concentration.",
-        "Teachers use phones too much.",
-        "Students read too much."
+        "The direction of cause is not yet clear.",
+        "Phones have been proved harmful.",
+        "There is no link at all."
       ],
+      "explanationVi": "Chưa rõ nhân quả.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "find it harder to concentrate later"
+        "quote": "further research is needed to separate cause from effect"
       }
     },
     {
-      "key": "ii-r03-14",
+      "key": "ii-r03h-13",
+      "prompt": "What do experts suggest?",
       "type": "mcq",
-      "prompt": "What do experts recommend in paragraph F?",
-      "answer": "leaving small gaps in the day",
-      "explanationVi": "Đoạn F: không khuyên cố tình tìm sự buồn chán; chỉ để các khoảng trống nhỏ.",
+      "answer": "allowing short unfilled moments",
+      "options": [
+        "giving up phones entirely",
+        "allowing short unfilled moments",
+        "seeking long periods of boredom"
+      ],
+      "explanationVi": "Khoảng trống nhỏ.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
-      "options": [
-        "seeking boredom on purpose",
-        "avoiding all phones",
-        "leaving small gaps in the day",
-        "working harder"
-      ],
       "evidence": {
         "ref": "F",
         "quote": "leaving small gaps in the day"
+      }
+    },
+    {
+      "key": "ii-r03h-14",
+      "prompt": "What should people expect from quiet moments?",
+      "type": "mcq",
+      "answer": "not necessarily a brilliant idea",
+      "options": [
+        "a solution every time",
+        "lasting discomfort",
+        "not necessarily a brilliant idea"
+      ],
+      "explanationVi": "Không phải lần nào cũng có.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "F",
+        "quote": "Not every quiet moment will produce a brilliant idea"
       }
     }
   ]

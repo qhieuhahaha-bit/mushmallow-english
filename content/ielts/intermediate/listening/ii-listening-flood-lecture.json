@@ -118,200 +118,212 @@
   },
   "questions": [
     {
-      "key": "ii-lflood-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Floods affect around ___ million people every year.",
-      "answer": [
-        "200",
-        "two hundred"
+      "key": "ii-lflood-lectureh-01",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "How do floods differ from earthquakes?",
+      "answer": "They allow time to prepare.",
+      "options": [
+        "They allow time to prepare.",
+        "They are less common.",
+        "They cause less damage."
       ],
-      "explanationVi": "Khoảng 200 triệu.",
+      "explanationVi": "Động đất gần như không báo trước.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s1",
+        "quote": "Floods are different, and that difference gives communities a real chance to act."
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-02",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Floods affect around two hundred ___ people a year.",
+      "answer": [
+        "million"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "200 triệu.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "around two hundred million people"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "ii-lflood-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "Wetlands ___ water.",
+      "key": "ii-lflood-lectureh-03",
+      "prompt": "Wetlands help because they ___ water.",
+      "type": "form_completion",
       "answer": [
         "absorb"
       ],
-      "explanationVi": "Hấp thụ nước.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hút nước.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
         "quote": "which absorb water"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lflood-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "Modern systems use satellites and river ___.",
+      "key": "ii-lflood-lectureh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is one drawback of walls?",
+      "answer": "They may increase flooding elsewhere.",
+      "options": [
+        "They damage wetlands completely.",
+        "They may increase flooding elsewhere.",
+        "They are unpopular with residents."
+      ],
+      "explanationVi": "Đẩy nước xuống hạ lưu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "send more water to the next one downstream"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Flood forecasts use satellites and river ___.",
       "answer": [
         "sensors"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Cảm biến.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "satellites and river sensors"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lflood-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Local ___ are often the first to arrive.",
-      "answer": [
-        "volunteers"
+      "key": "ii-lflood-lectureh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What can make people ignore a warning?",
+      "answer": "earlier alerts that proved wrong",
+      "options": [
+        "earlier alerts that proved wrong",
+        "messages in several languages",
+        "warnings sent by text"
       ],
-      "explanationVi": "Tình nguyện viên.",
+      "explanationVi": "Báo động giả.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "If there have been several false alarms"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A painted ___ by a river can show the water level.",
+      "answer": [
+        "post"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cột sơn.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s5",
-        "quote": "Local volunteers"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s4",
+        "quote": "a painted post by the river"
+      }
     },
     {
-      "key": "ii-lflood-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "The summary should be no more than ___ words.",
-      "answer": [
-        "200",
-        "two hundred"
+      "key": "ii-lflood-lectureh-08",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why do poorer communities recover slowly?",
+      "answer": "They have little money saved or insured.",
+      "options": [
+        "Their buildings are older.",
+        "They receive no volunteers.",
+        "They have little money saved or insured."
       ],
-      "explanationVi": "Không quá 200 từ.",
+      "explanationVi": "Thiếu dự phòng.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "they have fewer savings and little insurance"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-09",
+      "prompt": "What should other places copy from the coastal town?",
+      "type": "mcq",
+      "answer": "its method of involving residents",
+      "options": [
+        "its method of involving residents",
+        "its first aid courses only",
+        "its exact shelter design"
+      ],
+      "explanationVi": "Cách làm, không phải thiết kế.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "the approach of planning with residents rather than for them"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-10",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The summary should be no longer than ___ words.",
+      "answer": [
+        "200"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Two hundred.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
         "quote": "no more than two hundred words"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ii-lflood-lecture-06",
-      "type": "mcq",
-      "prompt": "What is the first stage of preparation?",
-      "answer": "prevention",
-      "explanationVi": "Phòng ngừa.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "The first is prevention"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "warning",
-        "prevention",
-        "response"
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-07",
-      "type": "mcq",
-      "prompt": "How can text messages help?",
-      "answer": "They reach people within minutes.",
-      "explanationVi": "Đến tay người dân trong vài phút.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "reach people within minutes"
-      },
-      "options": [
-        "They reach people within minutes.",
-        "They stop floods.",
-        "They build walls."
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-08",
-      "type": "mcq",
-      "prompt": "Which communities recover more slowly?",
-      "answer": "poorer communities",
-      "explanationVi": "Cộng đồng nghèo.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "Poorer communities generally recover more slowly"
-      },
-      "options": [
-        "richer communities",
-        "poorer communities",
-        "coastal towns"
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-09",
-      "type": "mcq",
-      "prompt": "What did the coastal town build?",
-      "answer": "raised shelters",
-      "explanationVi": "Nhà trú nâng cao.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "built raised shelters"
-      },
-      "options": [
-        "raised shelters",
-        "a dam",
-        "a bridge"
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-10",
-      "type": "mcq",
-      "prompt": "What must students read for next week?",
-      "answer": "an article on early warning systems",
-      "explanationVi": "Bài về cảnh báo sớm.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "the article on early warning systems"
-      },
-      "options": [
-        "a book",
-        "an article on early warning systems",
-        "a report on insurance"
-      ]
+      }
     }
   ]
 }

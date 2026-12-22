@@ -138,231 +138,238 @@
   },
   "questions": [
     {
-      "key": "ii-r02-01",
+      "key": "ii-r02h-01",
       "type": "tfng",
-      "prompt": "In the past, people in the Mekong Delta disliked the annual flood.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Farmers used to regard the yearly flood as a catastrophe.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn A: lũ hằng năm từng được chào đón (welcomed).",
+      "explanationVi": "Không coi là thảm hoạ.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
-      "group": "Questions 1–5: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
       "evidence": {
         "ref": "A",
-        "quote": "this annual flood was welcomed"
+        "quote": "did not speak of the floods as a disaster"
       }
     },
     {
-      "key": "ii-r02-02",
+      "key": "ii-r02h-02",
+      "prompt": "A very dry year could worry farmers.",
       "type": "tfng",
-      "prompt": "Pumping groundwater is one reason the land is sinking.",
       "answer": "TRUE",
-      "explanationVi": "Đoạn B: partly because farmers and factories pump large amounts of water.",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "A year with very little flooding was a cause for worry"
+      }
+    },
+    {
+      "key": "ii-r02h-03",
+      "prompt": "Dams upstream reduce the amount of mud reaching the delta.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "partly because farmers and factories pump large amounts of water from under the ground"
+        "quote": "Dams built upstream hold back water and mud"
       }
     },
     {
-      "key": "ii-r02-03",
+      "key": "ii-r02h-04",
+      "prompt": "Shrimp farming now earns more than rice everywhere in the delta.",
       "type": "tfng",
-      "prompt": "Dykes always make flooding better for everyone.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn C: có thể làm lũ tệ hơn ở nơi không được bảo vệ.",
+      "explanationVi": "Không phải luôn.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
-        "ref": "C",
-        "quote": "they can make flooding worse in places that have no protection"
+        "ref": "D",
+        "quote": "The income is not always higher than from rice"
       }
     },
     {
-      "key": "ii-r02-04",
+      "key": "ii-r02h-05",
+      "prompt": "Most young people who leave go abroad.",
       "type": "tfng",
-      "prompt": "The government plans to move people away from the delta.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nhắc đến việc di dời dân.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3
-    },
-    {
-      "key": "ii-r02-05",
-      "type": "tfng",
-      "prompt": "Houses built on tall posts are expensive to construct.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: các thay đổi này tốn ít chi phí (cost little).",
+      "explanationVi": "Không nói ra nước ngoài.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
-      "evidence": {
-        "ref": "D",
-        "quote": "These changes cost little"
-      }
-    },
-    {
-      "key": "ii-r02-06",
-      "type": "sentence_completion",
-      "prompt": "Dams upstream hold back water and ___.",
-      "answer": [
-        "mud"
-      ],
-      "explanationVi": "Đoạn B: hold back water and mud.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "hold back water and mud"
-      },
-      "group": "Questions 6–9: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ii-r02-07",
-      "type": "sentence_completion",
-      "prompt": "Some areas are sinking by two ___ a year.",
-      "answer": [
-        "centimetres",
-        "centimeters"
-      ],
-      "explanationVi": "Đoạn B: two centimetres a year.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "two centimetres a year"
-      }
-    },
-    {
-      "key": "ii-r02-08",
-      "type": "sentence_completion",
-      "prompt": "In one province, farmers replaced a third rice crop with fish and ___ farming.",
-      "answer": [
-        "shrimp"
-      ],
-      "explanationVi": "Đoạn D: fish and shrimp farming.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "fish and shrimp farming"
-      }
-    },
-    {
-      "key": "ii-r02-09",
-      "type": "sentence_completion",
-      "prompt": "Schools keep ___ ready in case roads become impassable.",
-      "answer": [
-        "boats"
-      ],
-      "explanationVi": "Đoạn D: schools keep boats ready.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "schools keep boats ready"
-      }
-    },
-    {
-      "key": "ii-r02-10",
-      "type": "mcq",
-      "prompt": "Why do engineers say dykes alone cannot solve the problem?",
-      "answer": "They push water towards unprotected areas and cost a lot.",
-      "explanationVi": "Đoạn C: đắt để duy trì và đẩy nước sang nơi không có đê.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 3,
-      "options": [
-        "They are too low.",
-        "They push water towards unprotected areas and cost a lot.",
-        "They are not popular with farmers.",
-        "They were built by foreign companies."
-      ],
-      "evidence": {
-        "ref": "C",
-        "quote": "they are expensive to maintain"
-      },
-      "group": "Questions 10–13: Choose the correct letter."
-    },
-    {
-      "key": "ii-r02-11",
-      "type": "mcq",
-      "prompt": "What does the writer say about the changes in paragraph D?",
-      "answer": "They are cheap and match local traditions.",
-      "explanationVi": "Đoạn D: cost little and fit local traditions.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 3,
-      "options": [
-        "They need new technology.",
-        "They are cheap and match local traditions.",
-        "They have failed in most places.",
-        "They are only used in cities."
-      ],
-      "evidence": {
-        "ref": "D",
-        "quote": "fit local traditions"
-      }
-    },
-    {
-      "key": "ii-r02-12",
-      "type": "mcq",
-      "prompt": "What do experts agree on, according to paragraph E?",
-      "answer": "No single solution will work everywhere.",
-      "explanationVi": "Đoạn E: no single solution will work everywhere.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 3,
-      "options": [
-        "Dykes will end flooding.",
-        "One solution will work everywhere.",
-        "No single solution will work everywhere.",
-        "Floods will stop soon."
-      ],
       "evidence": {
         "ref": "E",
-        "quote": "no single solution will work everywhere"
+        "quote": "Young people sometimes leave to look for work in cities"
       }
     },
     {
-      "key": "ii-r02-13",
+      "key": "ii-r02h-06",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Pumping underground water is one reason the land is ___.",
+      "answer": [
+        "sinking"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sụt lún.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "the land itself is slowly sinking"
+      }
+    },
+    {
+      "key": "ii-r02h-07",
+      "prompt": "Removing ___ from the riverbed increases erosion.",
+      "type": "summary_completion",
+      "answer": [
+        "sand"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Khai thác cát.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Sand taken from the riverbed"
+      }
+    },
+    {
+      "key": "ii-r02h-08",
+      "prompt": "Behind dykes, farmers may need more ___.",
+      "type": "summary_completion",
+      "answer": [
+        "fertiliser"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phân bón.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "may need more fertiliser"
+      }
+    },
+    {
+      "key": "ii-r02h-09",
+      "prompt": "Some farmers now grow ___, which likes deep water.",
+      "type": "summary_completion",
+      "answer": [
+        "lotus"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sen.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "grow lotus"
+      }
+    },
+    {
+      "key": "ii-r02h-10",
       "type": "mcq",
-      "prompt": "What is the main idea of the passage?",
-      "answer": "People are learning to live with changing floods in different ways.",
-      "explanationVi": "Bài mô tả thay đổi của lũ và các cách ứng phó khác nhau.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "How can dykes affect unprotected places?",
+      "answer": "They can receive more water.",
+      "options": [
+        "They are not affected.",
+        "They can receive more water.",
+        "They become richer in soil."
+      ],
+      "explanationVi": "Nước bị đẩy sang.",
       "skillTags": [
         "reading.mcq"
       ],
       "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "because the water is pushed towards them"
+      }
+    },
+    {
+      "key": "ii-r02h-11",
+      "prompt": "Why can a dyke break be especially harmful?",
+      "type": "mcq",
+      "answer": "People may no longer be prepared.",
       "options": [
-        "Floods can be completely prevented.",
-        "People are learning to live with changing floods in different ways.",
-        "The Mekong Delta is no longer suitable for farming.",
-        "Dams are the main cause of all floods."
-      ]
+        "Walls are rarely repaired.",
+        "People may no longer be prepared.",
+        "It happens at night."
+      ],
+      "explanationVi": "Chủ quan.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "people who feel protected have often stopped preparing"
+      }
+    },
+    {
+      "key": "ii-r02h-12",
+      "prompt": "What often persuades farmers most?",
+      "type": "mcq",
+      "answer": "a neighbour's success",
+      "options": [
+        "a neighbour's success",
+        "a government order",
+        "an expert report"
+      ],
+      "explanationVi": "Thấy tận mắt.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Seeing a neighbour earn a living in this way"
+      }
+    },
+    {
+      "key": "ii-r02h-13",
+      "prompt": "What must future plans include besides engineering?",
+      "type": "mcq",
+      "answer": "employment and services",
+      "options": [
+        "more tourism",
+        "new dams",
+        "employment and services"
+      ],
+      "explanationVi": "Việc làm và dịch vụ.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "consider jobs and public services"
+      }
     }
   ]
 }

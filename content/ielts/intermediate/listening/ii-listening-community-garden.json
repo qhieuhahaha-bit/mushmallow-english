@@ -153,202 +153,206 @@
   },
   "questions": [
     {
-      "key": "ii-lcommunity-garden-01",
-      "type": "sentence_completion",
-      "prompt": "The garden was built on land that used to be a ___.",
+      "key": "ii-lcommunity-gardenh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Before the garden, the land was a car ___.",
       "answer": [
-        "car park"
+        "park"
       ],
-      "explanationVi": "Đoạn đầu: used to be a car park.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bãi đỗ xe cũ.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "used to be a car park"
-      },
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "a piece of land that used to be a car park"
+      }
     },
     {
-      "key": "ii-lcommunity-garden-02",
-      "type": "sentence_completion",
-      "prompt": "Annual membership costs £___.",
+      "key": "ii-lcommunity-gardenh-02",
+      "prompt": "Yearly membership: £___",
+      "type": "form_completion",
       "answer": [
-        "25",
-        "twenty-five",
-        "twenty five"
+        "25"
       ],
-      "explanationVi": "twenty-five pounds a year.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Gồm dụng cụ, hạt giống.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "twenty-five pounds a year"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Membership costs twenty-five pounds a year"
+      }
     },
     {
-      "key": "ii-lcommunity-garden-03",
-      "type": "sentence_completion",
-      "prompt": "Members must visit at least ___ times a month.",
+      "key": "ii-lcommunity-gardenh-03",
+      "prompt": "Members must come at least ___ a month.",
+      "type": "form_completion",
       "answer": [
-        "2",
-        "two",
         "twice"
       ],
-      "explanationVi": "at least twice a month.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nếu không mất ô đất.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
         "quote": "at least twice a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lcommunity-garden-04",
-      "type": "sentence_completion",
-      "prompt": "The shop is open on ___ only.",
+      "key": "ii-lcommunity-gardenh-04",
+      "prompt": "The shop sells vegetables and ___.",
+      "type": "form_completion",
       "answer": [
-        "Saturdays",
-        "Saturday"
+        "honey"
       ],
-      "explanationVi": "only open on Saturdays.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mật ong.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "only open on Saturdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "where we sell vegetables and honey"
+      }
     },
     {
-      "key": "ii-lcommunity-garden-05",
-      "type": "sentence_completion",
-      "prompt": "Dogs must be kept on a ___.",
-      "answer": [
-        "lead",
-        "leash"
-      ],
-      "explanationVi": "must be kept on a lead.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "they must be kept on a lead"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ii-lcommunity-garden-06",
+      "key": "ii-lcommunity-gardenh-05",
       "type": "mcq",
-      "prompt": "Why must dogs be kept on a lead?",
-      "answer": "because of the ducks",
-      "explanationVi": "Vì có ao nhỏ với vịt (small pond with ducks).",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why must dogs be on a lead?",
+      "answer": "There are birds on the water.",
+      "options": [
+        "Children are afraid of them.",
+        "They dig up plots.",
+        "There are birds on the water."
       ],
-      "difficulty": 2,
+      "explanationVi": "Có vịt.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s5",
         "quote": "we have a small pond with ducks"
-      },
-      "group": "Questions 6–8: Choose the correct letter, A, B or C.",
-      "options": [
-        "because of the ducks",
-        "because of the children",
-        "because of the vegetables"
-      ]
+      }
     },
     {
-      "key": "ii-lcommunity-garden-07",
-      "type": "mcq",
-      "prompt": "The compost is made from garden waste and",
-      "answer": "fruit peel",
-      "explanationVi": "Bẫy: chỉ nhắc fruit peel từ nhà các thành viên.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ii-lcommunity-gardenh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The greenhouse was paid for by a grant from a ___.",
+      "answer": [
+        "bank"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "fruit peel that members bring from home"
-      },
-      "options": [
-        "fruit peel",
-        "paper",
-        "grass cut by the council"
-      ]
-    },
-    {
-      "key": "ii-lcommunity-garden-08",
-      "type": "mcq",
-      "prompt": "Who paid for the greenhouse?",
-      "answer": "a bank",
-      "explanationVi": "Greenhouse paid for by a grant from a local bank. Bẫy: council chỉ cho thuê đất.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngân hàng địa phương.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "paid for by a grant from a local bank"
-      },
-      "options": [
-        "the council",
-        "a bank",
-        "the members"
-      ]
+        "quote": "a grant from a local bank"
+      }
     },
     {
-      "key": "ii-lcommunity-garden-09",
-      "type": "sentence_completion",
-      "prompt": "Next week's workshop is about growing ___.",
-      "answer": [
-        "herbs"
+      "key": "ii-lcommunity-gardenh-07",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Where is the children's area?",
+      "answer": "beside the pond",
+      "options": [
+        "beside the pond",
+        "next to the tool shed",
+        "beyond the greenhouse"
       ],
-      "explanationVi": "workshop about growing herbs.",
+      "explanationVi": "Bên phải.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "The children's area is on the right, next to the pond."
+      }
+    },
+    {
+      "key": "ii-lcommunity-gardenh-08",
+      "prompt": "What will visitors learn in October?",
+      "type": "mcq",
+      "answer": "making jam",
+      "options": [
+        "keeping bees",
+        "growing herbs",
+        "making jam"
+      ],
+      "explanationVi": "Thảo mộc là tuần tới.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "in October we will learn how to make jam"
+      }
+    },
+    {
+      "key": "ii-lcommunity-gardenh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Visitors pay £___ for a workshop.",
+      "answer": [
+        "5",
+        "five"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thành viên miễn phí.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "Next week's workshop is about growing herbs"
-      },
-      "group": "Questions 9–10: Complete the sentences. Write ONE WORD AND/OR A NUMBER.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "visitors pay five pounds"
+      }
     },
     {
-      "key": "ii-lcommunity-garden-10",
-      "type": "sentence_completion",
-      "prompt": "To join, you need to bring one ___.",
+      "key": "ii-lcommunity-gardenh-10",
+      "prompt": "Newcomers need to bring one ___.",
+      "type": "form_completion",
       "answer": [
-        "photograph",
-        "photo"
+        "photograph"
       ],
-      "explanationVi": "bring one photograph.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một ảnh.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "you will need to bring one photograph"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "bring one photograph"
+      }
     }
   ]
 }

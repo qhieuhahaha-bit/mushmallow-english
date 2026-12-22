@@ -215,206 +215,212 @@
   },
   "questions": [
     {
-      "key": "ii-lhobby-project-01",
-      "type": "sentence_completion",
-      "prompt": "The students will survey about ___ students.",
-      "answer": [
-        "100",
-        "one hundred"
+      "key": "ii-lhobby-projecth-01",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What made the students choose this topic?",
+      "answer": "friends saying they had dropped pastimes",
+      "options": [
+        "complaints from club leaders",
+        "a lecture on student health",
+        "friends saying they had dropped pastimes"
       ],
-      "explanationVi": "khoảng một trăm.",
+      "explanationVi": "Bạn bè bỏ sở thích.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "they've given up things they used to love"
+      }
+    },
+    {
+      "key": "ii-lhobby-projecth-02",
+      "prompt": "What does Mr Bell advise at the top of the survey?",
+      "type": "mcq",
+      "answer": "some examples of hobbies",
+      "options": [
+        "a space for names",
+        "some examples of hobbies",
+        "a definition of free time"
+      ],
+      "explanationVi": "Để so sánh được.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Give a few examples at the top of the survey."
+      }
+    },
+    {
+      "key": "ii-lhobby-projecth-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The survey will go to about ___ students.",
+      "answer": [
+        "100"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "One hundred.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "about one hundred students"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "sent to about one hundred students"
+      }
     },
     {
-      "key": "ii-lhobby-project-02",
-      "type": "sentence_completion",
-      "prompt": "The students should ask people from different ___.",
+      "key": "ii-lhobby-projecth-04",
+      "prompt": "Ask students from different ___.",
+      "type": "form_completion",
       "answer": [
         "faculties"
       ],
-      "explanationVi": "nhiều khoa khác nhau.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Khoa.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s10",
-        "quote": "different faculties"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "students from different faculties"
+      }
     },
     {
-      "key": "ii-lhobby-project-03",
-      "type": "sentence_completion",
-      "prompt": "They may interview two or three club ___.",
-      "answer": [
-        "leaders"
+      "key": "ii-lhobby-projecth-05",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What must the students do before recording?",
+      "answer": "obtain agreement",
+      "options": [
+        "obtain agreement",
+        "delete old files",
+        "pay the leader"
       ],
-      "explanationVi": "trưởng câu lạc bộ.",
+      "explanationVi": "Xin phép.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s11",
-        "quote": "two or three club leaders"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s12",
+        "quote": "always ask permission first"
+      }
     },
     {
-      "key": "ii-lhobby-project-04",
-      "type": "sentence_completion",
-      "prompt": "The report should be about ___ words.",
+      "key": "ii-lhobby-projecth-06",
+      "prompt": "How should spending be asked about?",
+      "type": "mcq",
+      "answer": "in bands",
+      "options": [
+        "not at all",
+        "as an exact sum",
+        "in bands"
+      ],
+      "explanationVi": "\"bands\" = ranges.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "use ranges rather than asking for an exact figure"
+      }
+    },
+    {
+      "key": "ii-lhobby-projecth-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The report should be about ___ words long.",
       "answer": [
         "2000",
-        "two thousand",
         "2,000"
       ],
-      "explanationVi": "hai nghìn từ.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Two thousand.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s18",
         "quote": "About two thousand words"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lhobby-project-05",
-      "type": "sentence_completion",
-      "prompt": "The deadline is the ___ of April.",
+      "key": "ii-lhobby-projecth-08",
+      "prompt": "Hand-in date: ___ April",
+      "type": "form_completion",
       "answer": [
         "25th",
-        "twenty-fifth",
         "25",
-        "the 25th",
-        "the twenty-fifth"
+        "twenty-fifth"
       ],
-      "explanationVi": "ngày 25.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hạn nộp.",
       "skillTags": [
-        "listening.completion",
-        "listening.dates"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s18",
         "quote": "the twenty-fifth of April"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lhobby-project-06",
-      "type": "mcq",
-      "prompt": "What is the main aim of the project?",
-      "answer": "to find which hobbies are popular",
-      "explanationVi": "Tìm sở thích phổ biến.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ii-lhobby-projecth-09",
+      "prompt": "Upload the report before ___.",
+      "type": "form_completion",
+      "answer": [
+        "noon"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "which hobbies are most popular on campus"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "to start a new club",
-        "to find which hobbies are popular",
-        "to sell equipment"
-      ]
-    },
-    {
-      "key": "ii-lhobby-project-07",
-      "type": "mcq",
-      "prompt": "When should they record an interview?",
-      "answer": "only if the person agrees",
-      "explanationVi": "Chỉ khi người đó đồng ý.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trước 12 giờ trưa.",
       "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s12",
-        "quote": "only if the person agrees"
-      },
-      "options": [
-        "always",
-        "only if the person agrees",
-        "never"
-      ]
-    },
-    {
-      "key": "ii-lhobby-project-08",
-      "type": "mcq",
-      "prompt": "Why does the tutor suggest asking about cost?",
-      "answer": "Equipment is often too expensive.",
-      "explanationVi": "Dụng cụ đắt.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s15",
-        "quote": "equipment is too expensive"
-      },
-      "options": [
-        "Equipment is often too expensive.",
-        "Clubs are free.",
-        "Prices have fallen."
-      ]
-    },
-    {
-      "key": "ii-lhobby-project-09",
-      "type": "mcq",
-      "prompt": "What must the report include?",
-      "answer": "at least two charts",
-      "explanationVi": "Ít nhất hai biểu đồ.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s18",
-        "quote": "at least two charts"
-      },
-      "options": [
-        "at least two charts",
-        "a video",
-        "a poster"
-      ]
-    },
-    {
-      "key": "ii-lhobby-project-10",
-      "type": "mcq",
-      "prompt": "How must the report be submitted?",
-      "answer": "online before noon",
-      "explanationVi": "Tải lên trước trưa.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s20",
-        "quote": "upload it to the course page before noon"
-      },
+        "quote": "before noon"
+      }
+    },
+    {
+      "key": "ii-lhobby-projecth-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What may the students do with a video?",
+      "answer": "show a short part in class",
       "options": [
-        "on paper",
-        "online before noon",
-        "by email at night"
-      ]
+        "show a short part in class",
+        "film without consent",
+        "hand it in instead of charts"
+      ],
+      "explanationVi": "Cần đồng ý bằng văn bản.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s24",
+        "quote": "you could show a minute of it in class"
+      }
     }
   ]
 }

@@ -205,200 +205,215 @@
   },
   "questions": [
     {
-      "key": "ii-lsleep-presentation-01",
-      "type": "sentence_completion",
-      "prompt": "The students surveyed ___ classmates.",
+      "key": "ii-lsleep-presentationh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Number of classmates surveyed: ___",
       "answer": [
         "30",
         "thirty"
       ],
-      "explanationVi": "Ba mươi bạn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ba mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "thirty classmates"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "a short survey of thirty classmates"
+      }
     },
     {
-      "key": "ii-lsleep-presentation-02",
-      "type": "sentence_completion",
-      "prompt": "Less than six hours of sleep makes it harder to ___.",
-      "answer": [
-        "concentrate"
+      "key": "ii-lsleep-presentationh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why does the tutor warn about general conclusions?",
+      "answer": "The group is small and similar.",
+      "options": [
+        "The questions were too long.",
+        "The answers were not anonymous.",
+        "The group is small and similar."
       ],
-      "explanationVi": "Tập trung.",
+      "explanationVi": "Mẫu không đại diện.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "they may not be typical of students in general"
+      }
+    },
+    {
+      "key": "ii-lsleep-presentationh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Students sleeping under ___ hours report poorer focus.",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu giờ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "harder to concentrate"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "less than six hours"
+      }
     },
     {
-      "key": "ii-lsleep-presentation-03",
-      "type": "sentence_completion",
-      "prompt": "Advice should include a regular ___.",
-      "answer": [
-        "bedtime"
+      "key": "ii-lsleep-presentationh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is the weakness of the survey data?",
+      "answer": "People may not report sleep accurately.",
+      "options": [
+        "It ignored phone use.",
+        "People may not report sleep accurately.",
+        "Some forms were lost."
       ],
-      "explanationVi": "Giờ đi ngủ đều đặn.",
+      "explanationVi": "Tự khai báo.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "People often remember their sleep wrongly"
+      }
+    },
+    {
+      "key": "ii-lsleep-presentationh-05",
+      "prompt": "How does the tutor contrast the articles with the survey?",
+      "type": "mcq",
+      "answer": "The articles used controlled tests.",
+      "options": [
+        "The articles are older.",
+        "The survey is larger.",
+        "The articles used controlled tests."
+      ],
+      "explanationVi": "Khác bản chất.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "Theirs was an experiment with controlled conditions"
+      }
+    },
+    {
+      "key": "ii-lsleep-presentationh-06",
+      "prompt": "What kind of advice should be given?",
+      "type": "mcq",
+      "answer": "a few realistic changes",
+      "options": [
+        "a few realistic changes",
+        "a ban on phones",
+        "a strict sleep timetable"
+      ],
+      "explanationVi": "Thiết thực.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s10",
-        "quote": "a regular bedtime"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Choose two or three small changes that they might really try."
+      }
     },
     {
-      "key": "ii-lsleep-presentation-04",
-      "type": "sentence_completion",
-      "prompt": "The talk should last ___ minutes.",
+      "key": "ii-lsleep-presentationh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The talk lasts ___ minutes.",
       "answer": [
         "8",
         "eight"
       ],
-      "explanationVi": "Tám phút.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sau đó 3 phút hỏi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s12",
-        "quote": "Eight minutes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Eight minutes, followed by three minutes of questions."
+      }
     },
     {
-      "key": "ii-lsleep-presentation-05",
-      "type": "sentence_completion",
-      "prompt": "The slides must be sent by ___.",
+      "key": "ii-lsleep-presentationh-08",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should they do if they cannot answer a question?",
+      "answer": "admit it and say how to find out",
+      "options": [
+        "ask the audience",
+        "guess an answer",
+        "admit it and say how to find out"
+      ],
+      "explanationVi": "Thừa nhận.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "It's fine to say you don't know."
+      }
+    },
+    {
+      "key": "ii-lsleep-presentationh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Any video should be no longer than ___ minute.",
       "answer": [
-        "Wednesday"
+        "1",
+        "one"
       ],
-      "explanationVi": "Thứ Tư.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một phút.",
       "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s17",
-        "quote": "by Wednesday"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ii-lsleep-presentation-06",
-      "type": "mcq",
-      "prompt": "What does the tutor warn about?",
-      "answer": "The sample is small.",
-      "explanationVi": "Mẫu nhỏ.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "Thirty is small"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "The sample is small.",
-        "The topic is old.",
-        "The articles are wrong."
-      ]
-    },
-    {
-      "key": "ii-lsleep-presentation-07",
-      "type": "mcq",
-      "prompt": "What is the problem with the survey results?",
-      "answer": "They are self-reported.",
-      "explanationVi": "Do người trả lời tự khai.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "that is self-reported"
-      },
-      "options": [
-        "They are self-reported.",
-        "They are too long.",
-        "They are secret."
-      ]
-    },
-    {
-      "key": "ii-lsleep-presentation-08",
-      "type": "mcq",
-      "prompt": "Where did the articles come from?",
-      "answer": "a university website",
-      "explanationVi": "Trang đại học.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "from a university website"
-      },
-      "options": [
-        "a university website",
-        "a newspaper",
-        "a blog"
-      ]
-    },
-    {
-      "key": "ii-lsleep-presentation-09",
-      "type": "mcq",
-      "prompt": "How long is the question time?",
-      "answer": "three minutes",
-      "explanationVi": "Ba phút.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s12",
-        "quote": "three minutes of questions"
-      },
-      "options": [
-        "three minutes",
-        "five minutes",
-        "eight minutes"
-      ]
-    },
-    {
-      "key": "ii-lsleep-presentation-10",
-      "type": "mcq",
-      "prompt": "What does the tutor say about video?",
-      "answer": "One minute at most.",
-      "explanationVi": "Tối đa một phút.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s17",
         "quote": "no longer than one minute"
-      },
-      "options": [
-        "No videos.",
-        "One minute at most.",
-        "At least five minutes."
-      ]
+      }
+    },
+    {
+      "key": "ii-lsleep-presentationh-10",
+      "prompt": "Send the slides by ___.",
+      "type": "form_completion",
+      "answer": [
+        "Wednesday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thứ Tư.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s17",
+        "quote": "send me your slides by Wednesday"
+      }
     }
   ]
 }
