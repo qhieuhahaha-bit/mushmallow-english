@@ -299,198 +299,211 @@
   },
   "questions": [
     {
-      "key": "ib-l03-01",
-      "type": "mcq",
-      "prompt": "Where will the tour finish?",
-      "answer": "at the tourist office",
-      "explanationVi": "\"we'll finish here at the tourist office\".",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ib-l03h-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The guide will carry a yellow ___.",
+      "answer": [
+        "umbrella"
       ],
-      "difficulty": 1,
-      "options": [
-        "at the castle",
-        "at the tourist office",
-        "at the museum"
-      ],
-      "group": "Questions 1–4: Choose the correct letter, A, B or C.",
-      "evidence": {
-        "ref": "s1",
-        "quote": "we'll finish here at the tourist office"
-      }
-    },
-    {
-      "key": "ib-l03-02",
-      "type": "mcq",
-      "prompt": "Where are the public toilets?",
-      "answer": "next to the car park",
-      "explanationVi": "\"public toilets next to the car park, just behind this building\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dễ nhận ra.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "options": [
-        "inside the tourist office",
-        "next to the car park",
-        "near the bridge"
-      ],
       "evidence": {
         "ref": "s2",
-        "quote": "there are public toilets next to the car park"
+        "quote": "a yellow umbrella"
       }
     },
     {
-      "key": "ib-l03-03",
-      "type": "mcq",
-      "prompt": "Who can use the bridge today?",
-      "answer": "people walking and cycling",
-      "explanationVi": "Cầu vẫn được người đi bộ và đi xe đạp dùng; ô tô bị cấm từ 1985.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "options": [
-        "cars and buses",
-        "people walking and cycling",
-        "nobody"
-      ],
-      "evidence": {
-        "ref": "s3",
-        "quote": "it's still used by people walking and cycling"
-      }
-    },
-    {
-      "key": "ib-l03-04",
-      "type": "mcq",
-      "prompt": "Why does the guide suggest bringing cameras to the castle?",
-      "answer": "for the view of the valley",
-      "explanationVi": "Từ trên tường thành có \"the best view of the river valley\".",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "options": [
-        "for the old walls",
-        "for the view of the valley",
-        "for the castle gardens"
-      ],
-      "evidence": {
-        "ref": "s4",
-        "quote": "you get the best view of the river valley"
-      }
-    },
-    {
-      "key": "ib-l03-05",
-      "type": "sentence_completion",
+      "key": "ib-l03h-02",
       "prompt": "The bridge was built in ___.",
+      "type": "form_completion",
       "answer": [
         "1390"
       ],
-      "explanationVi": "Bẫy: 1985 là năm cấm ô tô.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hơn 600 năm.",
       "skillTags": [
-        "listening.notes",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "group": "Questions 5–10: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "evidence": {
         "ref": "s3",
         "quote": "in 1390"
       }
     },
     {
-      "key": "ib-l03-06",
-      "type": "sentence_completion",
-      "prompt": "The market is open on Wednesday and ___.",
-      "answer": [
-        "Saturday",
-        "Saturdays"
+      "key": "ib-l03h-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Who is no longer allowed on the old bridge?",
+      "answer": "drivers",
+      "options": [
+        "walkers",
+        "cyclists",
+        "drivers"
       ],
-      "explanationVi": "\"every Wednesday and Saturday\".",
+      "explanationVi": "Cấm ô tô.",
       "skillTags": [
-        "listening.notes"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 3,
       "evidence": {
-        "ref": "s5",
-        "quote": "The market is open every Wednesday and Saturday"
+        "ref": "s3",
+        "quote": "haven't been allowed on it since 1985"
       }
     },
     {
-      "key": "ib-l03-07",
-      "type": "sentence_completion",
-      "prompt": "The guide recommends the apple ___.",
+      "key": "ib-l03h-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The castle climb takes about ___ minutes.",
       "answer": [
-        "cake"
+        "15",
+        "fifteen"
       ],
-      "explanationVi": "\"I really recommend trying the apple cake\".",
-      "skillTags": [
-        "listening.notes"
-      ],
-      "difficulty": 1,
       "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Có chỗ nghỉ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
-        "ref": "s5",
-        "quote": "I really recommend trying the apple cake"
+        "ref": "s4",
+        "quote": "about fifteen minutes"
       }
     },
     {
-      "key": "ib-l03-08",
-      "type": "sentence_completion",
+      "key": "ib-l03h-05",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What can people do if they do not want to climb?",
+      "answer": "wait in a tea room",
+      "options": [
+        "wait in a tea room",
+        "go to the museum early",
+        "take a boat"
+      ],
+      "explanationVi": "Ở chân đồi.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "anyone who'd rather not climb can wait in the tea room"
+      }
+    },
+    {
+      "key": "ib-l03h-06",
+      "prompt": "Why is the group lucky to visit the market?",
+      "type": "mcq",
+      "answer": "It is one of the two market days.",
+      "options": [
+        "It is one of the two market days.",
+        "There is a special cake contest.",
+        "Entry is free today."
+      ],
+      "explanationVi": "Chợ mở thứ Tư và thứ Bảy.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "today is Saturday"
+      }
+    },
+    {
+      "key": "ib-l03h-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The museum building was once a ___.",
       "answer": [
         "school"
       ],
-      "explanationVi": "\"It used to be a school\".",
-      "skillTags": [
-        "listening.notes"
-      ],
-      "difficulty": 1,
       "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trước đây là trường.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "s6",
         "quote": "It used to be a school"
       }
     },
     {
-      "key": "ib-l03-09",
-      "type": "sentence_completion",
-      "prompt": "With a tour ticket, entry to the museum is ___.",
-      "answer": [
-        "free"
-      ],
-      "explanationVi": "Bình thường 5 bảng nhưng có vé tour thì miễn phí. Bẫy: nghe thấy số 5 nhưng đó là giá vé thường.",
-      "skillTags": [
-        "listening.notes",
-        "listening.numbers"
-      ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "evidence": {
-        "ref": "s6",
-        "quote": "with your tour ticket it's free"
-      }
-    },
-    {
-      "key": "ib-l03-10",
-      "type": "sentence_completion",
-      "prompt": "A boat trip ticket costs £___.",
+      "key": "ib-l03h-08",
+      "prompt": "Boat tickets cost £___.",
+      "type": "form_completion",
       "answer": [
         "8",
         "eight"
       ],
-      "explanationVi": "\"tickets cost eight pounds\".",
-      "skillTags": [
-        "listening.notes",
-        "listening.numbers"
-      ],
-      "difficulty": 1,
       "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mua ở văn phòng du lịch.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "s7",
         "quote": "tickets cost eight pounds"
+      }
+    },
+    {
+      "key": "ib-l03h-09",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should walkers be careful about?",
+      "answer": "uneven surfaces",
+      "options": [
+        "uneven surfaces",
+        "busy boats",
+        "wet stairs"
+      ],
+      "explanationVi": "Vỉa hè gồ ghề.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "the pavements in the old town are uneven"
+      }
+    },
+    {
+      "key": "ib-l03h-10",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Free music starts at ___ this evening.",
+      "answer": [
+        "7",
+        "seven"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "7 giờ tối.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "free music in the market square from seven"
       }
     }
   ]

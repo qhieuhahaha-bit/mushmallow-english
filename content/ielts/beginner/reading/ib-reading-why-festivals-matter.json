@@ -108,251 +108,256 @@
   },
   "questions": [
     {
-      "key": "ib-r12-01",
+      "key": "ib-r12h-01",
       "type": "mcq",
-      "prompt": "What is the writer's main point in paragraph A?",
-      "answer": "Festivals do more than give people a day off",
-      "explanationVi": "Đoạn A.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What do festivals have in common, according to the writer?",
+      "answer": "Normal daily life pauses.",
+      "options": [
+        "They last a whole week.",
+        "They are held on fixed dates.",
+        "Normal daily life pauses."
+      ],
+      "explanationVi": "Nhịp thường ngày dừng lại.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 2,
-      "options": [
-        "Festivals do more than give people a day off",
-        "All festivals are about farming",
-        "Only old countries have festivals",
-        "Holidays should be longer"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "festivals are not just holidays"
-      },
-      "group": "Questions 1–4: Choose the correct letter, A, B, C or D."
+        "quote": "ordinary routines stop for a while"
+      }
     },
     {
-      "key": "ib-r12-02",
+      "key": "ib-r12h-02",
+      "prompt": "What does the writer say about people without family nearby?",
       "type": "mcq",
-      "prompt": "What do many families do during a festival?",
-      "answer": "travel home",
-      "explanationVi": "Đoạn B.",
+      "answer": "Communities often invite them.",
+      "options": [
+        "They prefer to be alone.",
+        "Communities often invite them.",
+        "They usually travel abroad."
+      ],
+      "explanationVi": "Được mời.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 2,
-      "options": [
-        "travel home",
-        "stay at work",
-        "move abroad",
-        "close their houses"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "often travel home"
+        "quote": "neighbours and community groups invite those who live alone"
       }
     },
     {
-      "key": "ib-r12-03",
+      "key": "ib-r12h-03",
+      "prompt": "When can a custom become merely a duty?",
       "type": "mcq",
-      "prompt": "When do children learn from traditions?",
-      "answer": "when adults explain the meaning",
-      "explanationVi": "Đoạn C.",
+      "answer": "when nobody explains its meaning",
+      "options": [
+        "when children help to cook",
+        "when schools discuss it",
+        "when nobody explains its meaning"
+      ],
+      "explanationVi": "Thiếu giải thích.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 2,
-      "options": [
-        "when adults explain the meaning",
-        "when they read a textbook only",
-        "when shops open early",
-        "when they receive gifts"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "if adults take time to explain the meaning"
+        "quote": "Without explanation, a custom can become just a task"
       }
     },
     {
-      "key": "ib-r12-04",
+      "key": "ib-r12h-04",
+      "prompt": "What is the writer's view of the cause of festival waste?",
       "type": "mcq",
-      "prompt": "What problem is described in paragraph D?",
-      "answer": "Festivals are becoming commercial",
-      "explanationVi": "Đoạn D.",
+      "answer": "It comes from people's own choices.",
+      "options": [
+        "It is the fault of shops alone.",
+        "It comes from people's own choices.",
+        "It is unavoidable."
+      ],
+      "explanationVi": "Do cách ta tổ chức.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 2,
-      "options": [
-        "Festivals are becoming commercial",
-        "Festivals are too short",
-        "Food is not safe",
-        "Shops close early"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "festivals have become too commercial"
+        "quote": "caused by the way we choose to celebrate"
       }
     },
     {
-      "key": "ib-r12-05",
+      "key": "ib-r12h-05",
       "type": "ynng",
-      "prompt": "Festivals help to bring people together.",
+      "group": "Do the statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "prompt": "Festivals are more than days off work.",
       "answer": "YES",
-      "explanationVi": "Đoạn A.",
+      "explanationVi": "Quan điểm tác giả.",
       "skillTags": [
         "reading.ynng"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "They bring people together"
-      },
-      "group": "Questions 5–9: Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
-    },
-    {
-      "key": "ib-r12-06",
-      "type": "ynng",
-      "prompt": "A textbook can teach everything that making a traditional cake teaches.",
-      "answer": "NO",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.ynng"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "C",
-        "quote": "learns something that no textbook can give"
+        "quote": "I believe that festivals are not just holidays."
       }
     },
     {
-      "key": "ib-r12-07",
+      "key": "ib-r12h-06",
+      "prompt": "Commercial pressure is a good reason to stop celebrating.",
       "type": "ynng",
-      "prompt": "People should stop celebrating festivals because of shops.",
       "answer": "NO",
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Không nên bỏ.",
       "skillTags": [
         "reading.ynng"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
         "quote": "the answer is not to stop celebrating"
       }
     },
     {
-      "key": "ib-r12-08",
+      "key": "ib-r12h-07",
+      "prompt": "Governments should limit early festival advertising.",
       "type": "ynng",
-      "prompt": "Festivals today are longer than in the past.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh độ dài.",
+      "explanationVi": "Không đề cập chính phủ.",
       "skillTags": [
         "reading.ynng"
       ],
-      "difficulty": 2
-    },
-    {
-      "key": "ib-r12-09",
-      "type": "ynng",
-      "prompt": "Spending a lot of money is what makes a festival special.",
-      "answer": "NO",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.ynng"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "E",
-        "quote": "not the money we spend"
-      }
-    },
-    {
-      "key": "ib-r12-10",
-      "type": "sentence_completion",
-      "prompt": "Some festivals thank farmers for the ___.",
-      "answer": [
-        "harvest"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "for the harvest"
-      },
-      "group": "Questions 10–14: Complete the sentences. Write ONE WORD ONLY from the passage."
-    },
-    {
-      "key": "ib-r12-11",
-      "type": "sentence_completion",
-      "prompt": "Families cook special food and clean their ___.",
-      "answer": [
-        "houses"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "clean their houses"
-      }
-    },
-    {
-      "key": "ib-r12-12",
-      "type": "sentence_completion",
-      "prompt": "A child may help to make a traditional ___.",
-      "answer": [
-        "cake"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "a traditional cake"
-      }
-    },
-    {
-      "key": "ib-r12-13",
-      "type": "sentence_completion",
-      "prompt": "Shops start selling ___ very early.",
-      "answer": [
-        "decorations"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "selling decorations"
+        "quote": "Shops start selling decorations very early"
       }
     },
     {
-      "key": "ib-r12-14",
-      "type": "sentence_completion",
-      "prompt": "A phone call to a ___ costs very little.",
-      "answer": [
-        "grandparent"
-      ],
-      "explanationVi": "Đoạn E.",
+      "key": "ib-r12h-08",
+      "prompt": "Families should feel embarrassed if they cannot afford expensive gifts.",
+      "type": "ynng",
+      "answer": "NO",
+      "explanationVi": "Không có gì xấu hổ.",
       "skillTags": [
-        "reading.completion"
+        "reading.ynng"
       ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "is not something to be ashamed of"
+      }
+    },
+    {
+      "key": "ib-r12h-09",
+      "prompt": "Shared time is more important than spending.",
+      "type": "ynng",
+      "answer": "YES",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "to a grandparent"
+        "quote": "What matters is the time we share, not the money we spend."
+      }
+    },
+    {
+      "key": "ib-r12h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Train and bus ___ can be hard to get during festivals.",
+      "answer": [
+        "tickets"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vé.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "tickets may be hard to find"
+      }
+    },
+    {
+      "key": "ib-r12h-11",
+      "prompt": "Schools can ask students to ___ family members.",
+      "type": "summary_completion",
+      "answer": [
+        "interview"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phỏng vấn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "asking students to interview members of their family"
+      }
+    },
+    {
+      "key": "ib-r12h-12",
+      "prompt": "Some parents ___ money to buy presents.",
+      "type": "summary_completion",
+      "answer": [
+        "borrow"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vay.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Parents may borrow"
+      }
+    },
+    {
+      "key": "ib-r12h-13",
+      "prompt": "Some families set a small ___ on what gifts cost.",
+      "type": "summary_completion",
+      "answer": [
+        "limit"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Giới hạn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "a small limit for gifts"
+      }
+    },
+    {
+      "key": "ib-r12h-14",
+      "prompt": "Others collect food or ___ for people in need.",
+      "type": "summary_completion",
+      "answer": [
+        "clothes"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Quần áo.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "collect food or clothes"
       }
     }
   ]

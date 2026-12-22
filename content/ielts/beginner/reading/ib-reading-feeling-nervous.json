@@ -118,229 +118,267 @@
   },
   "questions": [
     {
-      "key": "ib-r06-01",
+      "key": "ib-r06h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "When people feel nervous",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "answer": "A common and sometimes useful feeling",
       "options": [
-        "When people feel nervous",
-        "Why the body reacts",
-        "Ways to feel calmer",
-        "Exercise and stress",
-        "When to ask for help",
-        "Famous people who feel nervous"
+        "A common and sometimes useful feeling",
+        "What happens inside us",
+        "Techniques for staying calm",
+        "The value of being active",
+        "When support is needed",
+        "Medicines for anxiety",
+        "Why adults never worry",
+        "Exams should be banned"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+      "explanationVi": "Bình thường và có ích.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "A small amount of nervousness can actually be useful"
+      }
     },
     {
-      "key": "ib-r06-02",
-      "type": "matching_headings",
+      "key": "ib-r06h-02",
       "prompt": "Paragraph B",
-      "answer": "Why the body reacts",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "type": "matching_headings",
+      "answer": "What happens inside us",
       "options": [
-        "When people feel nervous",
-        "Why the body reacts",
-        "Ways to feel calmer",
-        "Exercise and stress",
-        "When to ask for help",
-        "Famous people who feel nervous"
-      ]
+        "A common and sometimes useful feeling",
+        "What happens inside us",
+        "Techniques for staying calm",
+        "The value of being active",
+        "When support is needed",
+        "Medicines for anxiety",
+        "Why adults never worry",
+        "Exams should be banned"
+      ],
+      "explanationVi": "Phản ứng cơ thể.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "our body prepares to act"
+      }
     },
     {
-      "key": "ib-r06-03",
-      "type": "matching_headings",
+      "key": "ib-r06h-03",
       "prompt": "Paragraph C",
-      "answer": "Ways to feel calmer",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "type": "matching_headings",
+      "answer": "Techniques for staying calm",
       "options": [
-        "When people feel nervous",
-        "Why the body reacts",
-        "Ways to feel calmer",
-        "Exercise and stress",
-        "When to ask for help",
-        "Famous people who feel nervous"
-      ]
+        "A common and sometimes useful feeling",
+        "What happens inside us",
+        "Techniques for staying calm",
+        "The value of being active",
+        "When support is needed",
+        "Medicines for anxiety",
+        "Why adults never worry",
+        "Exams should be banned"
+      ],
+      "explanationVi": "Cách bình tĩnh.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "There are simple ways to feel calmer."
+      }
     },
     {
-      "key": "ib-r06-04",
-      "type": "matching_headings",
+      "key": "ib-r06h-04",
       "prompt": "Paragraph D",
-      "answer": "Exercise and stress",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "When people feel nervous",
-        "Why the body reacts",
-        "Ways to feel calmer",
-        "Exercise and stress",
-        "When to ask for help",
-        "Famous people who feel nervous"
-      ]
-    },
-    {
-      "key": "ib-r06-05",
       "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "When to ask for help",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "answer": "The value of being active",
       "options": [
-        "When people feel nervous",
-        "Why the body reacts",
-        "Ways to feel calmer",
-        "Exercise and stress",
-        "When to ask for help",
-        "Famous people who feel nervous"
-      ]
-    },
-    {
-      "key": "ib-r06-06",
-      "type": "tfng",
-      "prompt": "Your heart may beat faster when you are nervous.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
+        "A common and sometimes useful feeling",
+        "What happens inside us",
+        "Techniques for staying calm",
+        "The value of being active",
+        "When support is needed",
+        "Medicines for anxiety",
+        "Why adults never worry",
+        "Exams should be banned"
+      ],
+      "explanationVi": "Vận động.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "A",
-        "quote": "Your heart beats faster"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ib-r06-07",
-      "type": "tfng",
-      "prompt": "Feeling nervous is always a sign of illness.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn A: cảm giác này bình thường.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "A",
-        "quote": "These feelings are normal"
-      }
-    },
-    {
-      "key": "ib-r06-08",
-      "type": "tfng",
-      "prompt": "You should breathe in for four seconds.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "C",
-        "quote": "take a deep breath in for four seconds"
-      }
-    },
-    {
-      "key": "ib-r06-09",
-      "type": "tfng",
-      "prompt": "Eating chocolate makes you less nervous.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nhắc đến sô-cô-la.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2
-    },
-    {
-      "key": "ib-r06-10",
-      "type": "sentence_completion",
-      "prompt": "Sharing a worry often makes it ___.",
-      "answer": [
-        "smaller"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "makes it smaller"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ib-r06-11",
-      "type": "sentence_completion",
-      "prompt": "A short walk can reduce ___.",
-      "answer": [
-        "stress"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "can reduce stress"
+        "quote": "Exercise also helps."
       }
     },
     {
-      "key": "ib-r06-12",
-      "type": "sentence_completion",
-      "prompt": "After exercise, many people ___ better at night.",
-      "answer": [
-        "sleep"
+      "key": "ib-r06h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "When support is needed",
+      "options": [
+        "A common and sometimes useful feeling",
+        "What happens inside us",
+        "Techniques for staying calm",
+        "The value of being active",
+        "When support is needed",
+        "Medicines for anxiety",
+        "Why adults never worry",
+        "Exams should be banned"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Khi cần giúp.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "sleep better at night"
-      }
-    },
-    {
-      "key": "ib-r06-13",
-      "type": "sentence_completion",
-      "prompt": "A doctor or a ___ can give you advice.",
-      "answer": [
-        "teacher"
-      ],
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "A doctor or a teacher"
+        "quote": "you should ask for help"
+      }
+    },
+    {
+      "key": "ib-r06h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Performers who look confident never feel anxious.",
+      "answer": "FALSE",
+      "explanationVi": "Họ vẫn lo.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "Singers may feel sick before they walk on to the stage"
+      }
+    },
+    {
+      "key": "ib-r06h-07",
+      "prompt": "Digestion slows when the body prepares to act.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The stomach, which is not needed for running, works more slowly"
+      }
+    },
+    {
+      "key": "ib-r06h-08",
+      "prompt": "Breathing out should take longer than breathing in.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "4 và 6.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "take a deep breath in for four seconds and breathe out for six"
+      }
+    },
+    {
+      "key": "ib-r06h-09",
+      "prompt": "Running reduces stress more than dancing does.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không so sánh.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "A short walk or a quick run can reduce stress"
+      }
+    },
+    {
+      "key": "ib-r06h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Nervousness helps us check our work ___.",
+      "answer": [
+        "carefully"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cẩn thận.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "check our work carefully"
+      }
+    },
+    {
+      "key": "ib-r06h-11",
+      "prompt": "The body sends extra ___ to the muscles.",
+      "type": "summary_completion",
+      "answer": [
+        "energy"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Năng lượng.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "sends extra energy to the muscles"
+      }
+    },
+    {
+      "key": "ib-r06h-12",
+      "prompt": "It is easier to learn a new habit before you are already ___.",
+      "type": "summary_completion",
+      "answer": [
+        "upset"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thử vào ngày bình thường.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "harder to learn when you are already upset"
+      }
+    },
+    {
+      "key": "ib-r06h-13",
+      "prompt": "Many schools employ a ___ who listens to students.",
+      "type": "summary_completion",
+      "answer": [
+        "counsellor"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tư vấn viên.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "Many schools have a counsellor"
       }
     }
   ]

@@ -159,208 +159,211 @@
   },
   "questions": [
     {
-      "key": "ib-lopen-day-01",
-      "type": "sentence_completion",
-      "prompt": "The school has about ___ students.",
+      "key": "ib-lopen-dayh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Number of students: about ___",
       "answer": [
-        "600",
-        "six hundred"
+        "600"
       ],
-      "explanationVi": "six hundred.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu trăm.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "about six hundred students"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "ib-lopen-day-02",
-      "type": "sentence_completion",
-      "prompt": "The school was built in ___.",
+      "key": "ib-lopen-dayh-02",
+      "prompt": "The ___ was opened only three years ago.",
+      "type": "form_completion",
       "answer": [
-        "1975",
-        "nineteen seventy-five"
+        "library"
       ],
-      "explanationVi": "nineteen seventy-five.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trường xây 1975.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "built in nineteen seventy-five"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "the library was opened only three years ago"
+      }
     },
     {
-      "key": "ib-lopen-day-03",
-      "type": "sentence_completion",
-      "prompt": "Lessons finish at ___ p.m.",
+      "key": "ib-lopen-dayh-03",
+      "prompt": "Each lesson lasts ___ minutes.",
+      "type": "form_completion",
       "answer": [
-        "3.15",
-        "3:15",
-        "three fifteen",
-        "quarter past three"
+        "50",
+        "fifty"
       ],
-      "explanationVi": "three fifteen.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không phải 45.",
       "skillTags": [
-        "listening.completion",
-        "listening.time"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "finish at three fifteen"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Each lesson lasts fifty minutes"
+      }
     },
     {
-      "key": "ib-lopen-day-04",
-      "type": "sentence_completion",
-      "prompt": "Students study ___ subjects.",
-      "answer": [
-        "12",
-        "twelve"
+      "key": "ib-lopen-dayh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What happens with extra help?",
+      "answer": "It is offered on a particular weekday.",
+      "options": [
+        "It costs a small fee.",
+        "It is only for second-year students.",
+        "It is offered on a particular weekday."
       ],
-      "explanationVi": "twelve subjects.",
+      "explanationVi": "Thứ Ba.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "study twelve subjects"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "there is extra help on Tuesdays"
+      }
     },
     {
-      "key": "ib-lopen-day-05",
-      "type": "sentence_completion",
-      "prompt": "The school shop is open on ___.",
+      "key": "ib-lopen-dayh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The science laboratories are on the ___ floor.",
       "answer": [
-        "Wednesdays",
-        "Wednesday"
+        "second"
       ],
-      "explanationVi": "on Wednesdays.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tầng hai.",
       "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "open on Wednesdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lopen-day-06",
-      "type": "mcq",
-      "prompt": "Where is the canteen?",
-      "answer": "in the basement",
-      "explanationVi": "Căng-tin ở tầng hầm.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "The canteen is in the basement"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "in the basement",
-        "on the second floor",
-        "next to the gym"
-      ]
+        "quote": "the science laboratories are on the second floor"
+      }
     },
     {
-      "key": "ib-lopen-day-07",
+      "key": "ib-lopen-dayh-06",
       "type": "mcq",
-      "prompt": "What colour is the uniform?",
-      "answer": "green and grey",
-      "explanationVi": "Xanh lá và xám.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What may visitors do today?",
+      "answer": "taste food at no cost",
+      "options": [
+        "paint in the corridor",
+        "taste food at no cost",
+        "use the changing rooms"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "a green and grey uniform"
-      },
-      "options": [
-        "blue and white",
-        "green and grey",
-        "black and red"
-      ]
-    },
-    {
-      "key": "ib-lopen-day-08",
-      "type": "mcq",
-      "prompt": "Parents may park until",
-      "answer": "9 o'clock",
-      "explanationVi": "Đỗ xe đến chín giờ.",
+      "explanationVi": "Súp miễn phí.",
       "skillTags": [
         "listening.mcq",
-        "listening.time"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s7",
-        "quote": "only until nine o'clock"
-      },
-      "options": [
-        "8 o'clock",
-        "9 o'clock",
-        "10 o'clock"
-      ]
+        "ref": "s5",
+        "quote": "the soup, which we'll be serving free to visitors"
+      }
     },
     {
-      "key": "ib-lopen-day-09",
+      "key": "ib-lopen-dayh-07",
+      "prompt": "What is said about buying uniform?",
       "type": "mcq",
-      "prompt": "When must the form be returned?",
-      "answer": "before the end of March",
-      "explanationVi": "Trước cuối tháng Ba.",
+      "answer": "Used items are also available.",
+      "options": [
+        "The shop opens every day.",
+        "Used items are also available.",
+        "Jackets are free."
+      ],
+      "explanationVi": "\"Used\" = second-hand.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "We have a second-hand rail there as well"
+      }
+    },
+    {
+      "key": "ib-lopen-dayh-08",
+      "prompt": "What must cycling students do?",
+      "type": "mcq",
+      "answer": "wear head protection",
+      "options": [
+        "wear head protection",
+        "pay for a course",
+        "park by nine o'clock"
+      ],
+      "explanationVi": "Mũ bảo hiểm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Students who cycle must wear a helmet"
+      }
+    },
+    {
+      "key": "ib-lopen-dayh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Return application forms before the end of ___.",
+      "answer": [
+        "March"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thư gửi tháng Tư.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
         "quote": "before the end of March"
-      },
-      "options": [
-        "before the end of March",
-        "in April",
-        "next week"
-      ]
+      }
     },
     {
-      "key": "ib-lopen-day-10",
+      "key": "ib-lopen-dayh-10",
       "type": "mcq",
-      "prompt": "What will the group see first?",
-      "answer": "the library",
-      "explanationVi": "Thư viện.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "start with the library"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "How are new students helped in the first week?",
+      "answer": "An older pupil helps them find rooms.",
       "options": [
-        "the library",
-        "the canteen",
-        "the sports hall"
-      ]
+        "A teacher walks them home.",
+        "An older pupil helps them find rooms.",
+        "They start a week early."
+      ],
+      "explanationVi": "Có bạn lớn đồng hành.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "every new student has an older student to help them find the classrooms"
+      }
     }
   ]
 }
