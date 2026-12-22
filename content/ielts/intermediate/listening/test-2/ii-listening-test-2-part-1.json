@@ -1,0 +1,343 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-sport",
+    "titleEn": "Sport and Fitness",
+    "titleVi": "Thể thao và sức khoẻ thể chất",
+    "position": 4
+  },
+  "slug": "ii-listening-test-2-part-1",
+  "title": "Part 1: Joining a Sports Centre",
+  "focus": "listening",
+  "position": 21,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: một người đăng ký thẻ thành viên trung tâm thể thao.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "man",
+        "name": "Man",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Good morning, Riverside Sports Centre. How can I help?"
+      },
+      {
+        "id": "s2",
+        "speaker": "man",
+        "text": "I'd like to become a member."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Of course. What's your surname?"
+      },
+      {
+        "id": "s4",
+        "speaker": "man",
+        "text": "It's Carter, C-A-R-T-E-R."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "And how often do you plan to come?"
+      },
+      {
+        "id": "s6",
+        "speaker": "man",
+        "text": "About three times a week, mainly to swim."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "The swimming membership is twenty-four pounds a month."
+      },
+      {
+        "id": "s8",
+        "speaker": "man",
+        "text": "Does that include the gym?"
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "No, the gym is an extra ten pounds. The sauna is free for all members."
+      },
+      {
+        "id": "s10",
+        "speaker": "man",
+        "text": "When is the pool quietest?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "Usually on Tuesday afternoons."
+      },
+      {
+        "id": "s12",
+        "speaker": "man",
+        "text": "Fine. What should I bring on my first visit?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "Please bring a photo and your bank details."
+      },
+      {
+        "id": "s14",
+        "speaker": "man",
+        "text": "Is there parking?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "Yes, behind the library, and it's free for two hours."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "membership",
+        "pos": "n",
+        "ipa": "/ˈmembəʃɪp/",
+        "meaningVi": "tư cách hội viên",
+        "example": {
+          "ref": "s7",
+          "quote": "swimming membership"
+        }
+      },
+      {
+        "term": "include",
+        "pos": "v",
+        "ipa": "/ɪnˈkluːd/",
+        "meaningVi": "bao gồm",
+        "example": {
+          "ref": "s8",
+          "quote": "include the gym"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ii-l1-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Carter"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “It's Carter”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "It's Carter"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ii-l1-02",
+      "type": "sentence_completion",
+      "prompt": "Visits per week: ___",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “three times a week”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "three times a week"
+      }
+    },
+    {
+      "key": "t2-ii-l1-03",
+      "type": "sentence_completion",
+      "prompt": "Swimming membership: £___ a month",
+      "answer": [
+        "twenty-four",
+        "24"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “twenty-four pounds a month”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "twenty-four pounds a month"
+      }
+    },
+    {
+      "key": "t2-ii-l1-04",
+      "type": "sentence_completion",
+      "prompt": "The gym costs an extra £___",
+      "answer": [
+        "10",
+        "ten"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “extra ten pounds”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "extra ten pounds"
+      }
+    },
+    {
+      "key": "t2-ii-l1-05",
+      "type": "sentence_completion",
+      "prompt": "Quietest time: ___ afternoons",
+      "answer": [
+        "Tuesday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “on Tuesday afternoons”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "on Tuesday afternoons"
+      }
+    },
+    {
+      "key": "t2-ii-l1-06",
+      "type": "mcq",
+      "prompt": "What does the man mainly want to do?",
+      "options": [
+        "use the gym",
+        "swim",
+        "play tennis"
+      ],
+      "answer": "swim",
+      "explanationVi": "Trong bài: “mainly to swim”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "mainly to swim"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ii-l1-07",
+      "type": "mcq",
+      "prompt": "What is free for all members?",
+      "options": [
+        "the gym",
+        "the café",
+        "the sauna"
+      ],
+      "answer": "the sauna",
+      "explanationVi": "Trong bài: “The sauna is free for all members”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "The sauna is free for all members"
+      }
+    },
+    {
+      "key": "t2-ii-l1-08",
+      "type": "mcq",
+      "prompt": "What should he bring?",
+      "options": [
+        "a photo and bank details",
+        "a passport and a towel",
+        "a form and cash"
+      ],
+      "answer": "a photo and bank details",
+      "explanationVi": "Trong bài: “a photo and your bank details”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "a photo and your bank details"
+      }
+    },
+    {
+      "key": "t2-ii-l1-09",
+      "type": "mcq",
+      "prompt": "Where is the parking?",
+      "options": [
+        "under the centre",
+        "behind the library",
+        "next to the pool"
+      ],
+      "answer": "behind the library",
+      "explanationVi": "Trong bài: “behind the library”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "behind the library"
+      }
+    },
+    {
+      "key": "t2-ii-l1-10",
+      "type": "mcq",
+      "prompt": "How long is parking free?",
+      "options": [
+        "one hour",
+        "all day",
+        "two hours"
+      ],
+      "answer": "two hours",
+      "explanationVi": "Trong bài: “free for two hours”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "free for two hours"
+      }
+    }
+  ]
+}

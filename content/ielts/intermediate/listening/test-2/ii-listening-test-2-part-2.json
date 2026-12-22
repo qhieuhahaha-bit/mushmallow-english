@@ -1,0 +1,305 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-shopping",
+    "titleEn": "Shopping and Money",
+    "titleVi": "Mua sắm và tiền bạc",
+    "position": 3
+  },
+  "slug": "ii-listening-test-2-part-2",
+  "title": "Part 2: A Talk about a City Market",
+  "focus": "listening",
+  "position": 22,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: phát thanh giới thiệu khu chợ mới.",
+    "speakers": [
+      {
+        "id": "speaker",
+        "name": "Speaker",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "speaker",
+        "text": "The new Station Market opens this Saturday, and here is what you need to know."
+      },
+      {
+        "id": "s2",
+        "speaker": "speaker",
+        "text": "The market has around sixty stalls, most of them run by local families."
+      },
+      {
+        "id": "s3",
+        "speaker": "speaker",
+        "text": "It will be open from Wednesday to Sunday, so not on Mondays or Tuesdays."
+      },
+      {
+        "id": "s4",
+        "speaker": "speaker",
+        "text": "The food section is at the north end, near the old clock tower."
+      },
+      {
+        "id": "s5",
+        "speaker": "speaker",
+        "text": "If you like second-hand books, look for the green tents by the river."
+      },
+      {
+        "id": "s6",
+        "speaker": "speaker",
+        "text": "Visitors are asked to bring their own bags, because plastic bags are not provided."
+      },
+      {
+        "id": "s7",
+        "speaker": "speaker",
+        "text": "Dogs are welcome, but they must be kept on a lead."
+      },
+      {
+        "id": "s8",
+        "speaker": "speaker",
+        "text": "On the opening day there will be free music from midday."
+      },
+      {
+        "id": "s9",
+        "speaker": "speaker",
+        "text": "Finally, the best way to get there is by tram, since parking is very limited."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "stall",
+        "pos": "n",
+        "ipa": "/stɔːl/",
+        "meaningVi": "quầy hàng",
+        "example": {
+          "ref": "s2",
+          "quote": "sixty stalls"
+        }
+      },
+      {
+        "term": "limited",
+        "pos": "adj",
+        "ipa": "/ˈlɪmɪtɪd/",
+        "meaningVi": "hạn chế",
+        "example": {
+          "ref": "s9",
+          "quote": "parking is very limited"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ii-l2-01",
+      "type": "sentence_completion",
+      "prompt": "The market has about ___ stalls.",
+      "answer": [
+        "sixty",
+        "60"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “around sixty stalls”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "around sixty stalls"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ii-l2-02",
+      "type": "sentence_completion",
+      "prompt": "Most stalls are run by local ___.",
+      "answer": [
+        "families"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “local families”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "local families"
+      }
+    },
+    {
+      "key": "t2-ii-l2-03",
+      "type": "sentence_completion",
+      "prompt": "The food section is near the old ___ tower.",
+      "answer": [
+        "clock"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “old clock tower”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "old clock tower"
+      }
+    },
+    {
+      "key": "t2-ii-l2-04",
+      "type": "sentence_completion",
+      "prompt": "Book sellers are in ___ tents.",
+      "answer": [
+        "green"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “the green tents”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the green tents"
+      }
+    },
+    {
+      "key": "t2-ii-l2-05",
+      "type": "sentence_completion",
+      "prompt": "Dogs must be kept on a ___.",
+      "answer": [
+        "lead"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “on a lead”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "on a lead"
+      }
+    },
+    {
+      "key": "t2-ii-l2-06",
+      "type": "mcq",
+      "prompt": "When is the market closed?",
+      "options": [
+        "Saturday and Sunday",
+        "Wednesday and Thursday",
+        "Monday and Tuesday"
+      ],
+      "answer": "Monday and Tuesday",
+      "explanationVi": "Trong bài: “not on Mondays or Tuesdays”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "not on Mondays or Tuesdays"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ii-l2-07",
+      "type": "mcq",
+      "prompt": "Where are the second-hand books?",
+      "options": [
+        "by the river",
+        "near the station",
+        "at the north end"
+      ],
+      "answer": "by the river",
+      "explanationVi": "Trong bài: “by the river”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "by the river"
+      }
+    },
+    {
+      "key": "t2-ii-l2-08",
+      "type": "mcq",
+      "prompt": "Why should visitors bring bags?",
+      "options": [
+        "The stalls are expensive.",
+        "Plastic bags are not given out.",
+        "It will rain."
+      ],
+      "answer": "Plastic bags are not given out.",
+      "explanationVi": "Trong bài: “plastic bags are not provided”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "plastic bags are not provided"
+      }
+    },
+    {
+      "key": "t2-ii-l2-09",
+      "type": "mcq",
+      "prompt": "What happens on the opening day?",
+      "options": [
+        "a cooking class",
+        "a parade",
+        "free music"
+      ],
+      "answer": "free music",
+      "explanationVi": "Trong bài: “free music from midday”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "free music from midday"
+      }
+    },
+    {
+      "key": "t2-ii-l2-10",
+      "type": "mcq",
+      "prompt": "How should visitors travel?",
+      "options": [
+        "by tram",
+        "by car",
+        "by boat"
+      ],
+      "answer": "by tram",
+      "explanationVi": "Trong bài: “by tram”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "by tram"
+      }
+    }
+  ]
+}

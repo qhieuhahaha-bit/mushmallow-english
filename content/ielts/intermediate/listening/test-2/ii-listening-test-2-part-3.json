@@ -1,0 +1,337 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-education-i",
+    "titleEn": "Education and Learning",
+    "titleVi": "Giáo dục và học tập",
+    "position": 10
+  },
+  "slug": "ii-listening-test-2-part-3",
+  "title": "Part 3: Planning a Survey Project",
+  "focus": "listening",
+  "position": 23,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: hai sinh viên và giảng viên bàn dự án khảo sát.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Tutor",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "anna",
+        "name": "Anna",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "ben",
+        "name": "Ben",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "So, Anna and Ben, have you chosen a topic?"
+      },
+      {
+        "id": "s2",
+        "speaker": "anna",
+        "text": "Yes, we want to look at how students use the library."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "Good. How will you collect information?"
+      },
+      {
+        "id": "s4",
+        "speaker": "ben",
+        "text": "First we thought of interviews, but they take too long, so we'll use a questionnaire."
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "Sensible. How many people will you ask?"
+      },
+      {
+        "id": "s6",
+        "speaker": "anna",
+        "text": "We're aiming for eighty."
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "Remember to test it on a small group first. Five students would be enough."
+      },
+      {
+        "id": "s8",
+        "speaker": "ben",
+        "text": "Should we ask about opening hours?"
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "Yes, and about noise, which students often mention."
+      },
+      {
+        "id": "s10",
+        "speaker": "anna",
+        "text": "When should we hand in the report?"
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "By the end of March. Include a short chart for each result."
+      },
+      {
+        "id": "s12",
+        "speaker": "ben",
+        "text": "Can we get help with the charts?"
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "The computer room runs a workshop every Friday."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "questionnaire",
+        "pos": "n",
+        "ipa": "/ˌkwestʃəˈneə(r)/",
+        "meaningVi": "bảng câu hỏi",
+        "example": {
+          "ref": "s4",
+          "quote": "a questionnaire"
+        }
+      },
+      {
+        "term": "sensible",
+        "pos": "adj",
+        "ipa": "/ˈsensəbl/",
+        "meaningVi": "hợp lý",
+        "example": {
+          "ref": "s5",
+          "quote": "Sensible"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ii-l3-01",
+      "type": "sentence_completion",
+      "prompt": "They want to study how students use the ___.",
+      "answer": [
+        "library"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “use the library”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "use the library"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ii-l3-02",
+      "type": "sentence_completion",
+      "prompt": "They will use a ___.",
+      "answer": [
+        "questionnaire"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “a questionnaire”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "a questionnaire"
+      }
+    },
+    {
+      "key": "t2-ii-l3-03",
+      "type": "sentence_completion",
+      "prompt": "They aim to ask ___ people.",
+      "answer": [
+        "eighty",
+        "80"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “aiming for eighty”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "aiming for eighty"
+      }
+    },
+    {
+      "key": "t2-ii-l3-04",
+      "type": "sentence_completion",
+      "prompt": "They should ask about opening hours and ___.",
+      "answer": [
+        "noise"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “about noise”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "about noise"
+      }
+    },
+    {
+      "key": "t2-ii-l3-05",
+      "type": "sentence_completion",
+      "prompt": "The report is due at the end of ___.",
+      "answer": [
+        "March"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “end of March”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "end of March"
+      }
+    },
+    {
+      "key": "t2-ii-l3-06",
+      "type": "mcq",
+      "prompt": "Why did they decide against interviews?",
+      "options": [
+        "They take too long.",
+        "They cost money.",
+        "The tutor forbids them."
+      ],
+      "answer": "They take too long.",
+      "explanationVi": "Trong bài: “they take too long”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "they take too long"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ii-l3-07",
+      "type": "mcq",
+      "prompt": "How many students should test the questionnaire?",
+      "options": [
+        "fifteen",
+        "five",
+        "fifty"
+      ],
+      "answer": "five",
+      "explanationVi": "Trong bài: “Five students would be enough”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Five students would be enough"
+      }
+    },
+    {
+      "key": "t2-ii-l3-08",
+      "type": "mcq",
+      "prompt": "What should the report include for each result?",
+      "options": [
+        "a photo",
+        "an interview",
+        "a chart"
+      ],
+      "answer": "a chart",
+      "explanationVi": "Trong bài: “a short chart for each result”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "a short chart for each result"
+      }
+    },
+    {
+      "key": "t2-ii-l3-09",
+      "type": "mcq",
+      "prompt": "Where is help with charts available?",
+      "options": [
+        "in the computer room",
+        "in the library",
+        "online only"
+      ],
+      "answer": "in the computer room",
+      "explanationVi": "Trong bài: “The computer room runs a workshop”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "The computer room runs a workshop"
+      }
+    },
+    {
+      "key": "t2-ii-l3-10",
+      "type": "mcq",
+      "prompt": "How often is the workshop?",
+      "options": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "answer": "weekly",
+      "explanationVi": "Trong bài: “every Friday”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "every Friday"
+      }
+    }
+  ]
+}

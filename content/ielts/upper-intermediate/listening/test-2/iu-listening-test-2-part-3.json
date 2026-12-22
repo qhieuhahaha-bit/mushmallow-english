@@ -1,0 +1,327 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-advertising-u",
+    "titleEn": "Advertising and Consumers",
+    "titleVi": "Quảng cáo và người tiêu dùng",
+    "position": 48
+  },
+  "slug": "iu-listening-test-2-part-3",
+  "title": "Part 3: Discussing a Marketing Case Study",
+  "focus": "listening",
+  "position": 23,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: hai sinh viên bàn bài phân tích quảng cáo.",
+    "speakers": [
+      {
+        "id": "tom",
+        "name": "Tom",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "nina",
+        "name": "Nina",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tom",
+        "text": "Shall we start the case study on the drinks company?"
+      },
+      {
+        "id": "s2",
+        "speaker": "nina",
+        "text": "Yes. I think their campaign worked because of social media rather than television."
+      },
+      {
+        "id": "s3",
+        "speaker": "tom",
+        "text": "The figures show sales rose by eight per cent, though."
+      },
+      {
+        "id": "s4",
+        "speaker": "nina",
+        "text": "True, but the report says a competitor closed two factories that year."
+      },
+      {
+        "id": "s5",
+        "speaker": "tom",
+        "text": "So the rise may not be due to the advertising at all."
+      },
+      {
+        "id": "s6",
+        "speaker": "nina",
+        "text": "Exactly. We should mention that as a limitation."
+      },
+      {
+        "id": "s7",
+        "speaker": "tom",
+        "text": "What about the target audience?"
+      },
+      {
+        "id": "s8",
+        "speaker": "nina",
+        "text": "Mainly people aged eighteen to thirty, according to the company."
+      },
+      {
+        "id": "s9",
+        "speaker": "tom",
+        "text": "I'd like to interview a few of them."
+      },
+      {
+        "id": "s10",
+        "speaker": "nina",
+        "text": "We only have two weeks. Secondary sources would be more realistic."
+      },
+      {
+        "id": "s11",
+        "speaker": "tom",
+        "text": "All right. You do the introduction and I'll handle the data."
+      },
+      {
+        "id": "s12",
+        "speaker": "nina",
+        "text": "Fine, and let's meet on Thursday to check each other's work."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "competitor",
+        "pos": "n",
+        "ipa": "/kəmˈpetɪtə(r)/",
+        "meaningVi": "đối thủ",
+        "example": {
+          "ref": "s4",
+          "quote": "a competitor"
+        }
+      },
+      {
+        "term": "limitation",
+        "pos": "n",
+        "ipa": "/ˌlɪmɪˈteɪʃn/",
+        "meaningVi": "hạn chế",
+        "example": {
+          "ref": "s6",
+          "quote": "as a limitation"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-iu-l3-01",
+      "type": "sentence_completion",
+      "prompt": "The campaign is about a ___ company.",
+      "answer": [
+        "drinks"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “the drinks company”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s1",
+        "quote": "the drinks company"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-iu-l3-02",
+      "type": "sentence_completion",
+      "prompt": "Sales rose by ___ per cent.",
+      "answer": [
+        "eight",
+        "8"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “eight per cent”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "eight per cent"
+      }
+    },
+    {
+      "key": "t2-iu-l3-03",
+      "type": "sentence_completion",
+      "prompt": "A competitor closed two ___.",
+      "answer": [
+        "factories"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “two factories”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "two factories"
+      }
+    },
+    {
+      "key": "t2-iu-l3-04",
+      "type": "sentence_completion",
+      "prompt": "This should be mentioned as a ___.",
+      "answer": [
+        "limitation"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “as a limitation”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "as a limitation"
+      }
+    },
+    {
+      "key": "t2-iu-l3-05",
+      "type": "sentence_completion",
+      "prompt": "They have ___ weeks.",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “two weeks”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "two weeks"
+      }
+    },
+    {
+      "key": "t2-iu-l3-06",
+      "type": "mcq",
+      "prompt": "What does Nina think made the campaign work?",
+      "options": [
+        "social media",
+        "television",
+        "price cuts"
+      ],
+      "answer": "social media",
+      "explanationVi": "Trong bài: “because of social media”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "because of social media"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-iu-l3-07",
+      "type": "mcq",
+      "prompt": "Why might the sales rise be misleading?",
+      "options": [
+        "The figures were invented.",
+        "A rival closed factories.",
+        "The report is old."
+      ],
+      "answer": "A rival closed factories.",
+      "explanationVi": "Trong bài: “a competitor closed two factories”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "a competitor closed two factories"
+      }
+    },
+    {
+      "key": "t2-iu-l3-08",
+      "type": "mcq",
+      "prompt": "Who was the target audience?",
+      "options": [
+        "children",
+        "retired people",
+        "people aged 18 to 30"
+      ],
+      "answer": "people aged 18 to 30",
+      "explanationVi": "Trong bài: “eighteen to thirty”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "eighteen to thirty"
+      }
+    },
+    {
+      "key": "t2-iu-l3-09",
+      "type": "mcq",
+      "prompt": "What does Nina prefer to interviews?",
+      "options": [
+        "secondary sources",
+        "a survey",
+        "an experiment"
+      ],
+      "answer": "secondary sources",
+      "explanationVi": "Trong bài: “Secondary sources would be more realistic”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "Secondary sources would be more realistic"
+      }
+    },
+    {
+      "key": "t2-iu-l3-10",
+      "type": "mcq",
+      "prompt": "When will they meet?",
+      "options": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "answer": "Thursday",
+      "explanationVi": "Trong bài: “on Thursday”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s12",
+        "quote": "on Thursday"
+      }
+    }
+  ]
+}

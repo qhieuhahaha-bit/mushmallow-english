@@ -1,0 +1,341 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-urban",
+    "titleEn": "Urban Planning and Transport",
+    "titleVi": "Quy hoạch đô thị và giao thông",
+    "position": 6
+  },
+  "slug": "iu-listening-test-2-part-1",
+  "title": "Part 1: Reporting a Problem with a Flat",
+  "focus": "listening",
+  "position": 21,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: người thuê nhà gọi báo sự cố.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "caller",
+        "name": "Caller",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Harper Lettings, good morning."
+      },
+      {
+        "id": "s2",
+        "speaker": "caller",
+        "text": "Hello, I rent a flat from you and the heating has stopped working."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "I'm sorry to hear that. What's the address?"
+      },
+      {
+        "id": "s4",
+        "speaker": "caller",
+        "text": "It's flat seven, Kingsley Court."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "When did the problem start?"
+      },
+      {
+        "id": "s6",
+        "speaker": "caller",
+        "text": "On Monday evening, so three days ago."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "Have you checked the boiler?"
+      },
+      {
+        "id": "s8",
+        "speaker": "caller",
+        "text": "Yes, a red light is flashing and there's a code, E4."
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "That usually means low pressure. I'll send an engineer."
+      },
+      {
+        "id": "s10",
+        "speaker": "caller",
+        "text": "I work during the day, though."
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "He could come after five, on Friday."
+      },
+      {
+        "id": "s12",
+        "speaker": "caller",
+        "text": "That suits me. Will I be charged?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "No, repairs to the boiler are covered by the landlord."
+      },
+      {
+        "id": "s14",
+        "speaker": "caller",
+        "text": "Could he also look at the window? The lock is broken."
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "I'll add it to the job. Please send us a photo by email."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "landlord",
+        "pos": "n",
+        "ipa": "/ˈlændlɔːd/",
+        "meaningVi": "chủ nhà",
+        "example": {
+          "ref": "s13",
+          "quote": "the landlord"
+        }
+      },
+      {
+        "term": "engineer",
+        "pos": "n",
+        "ipa": "/ˌendʒɪˈnɪə(r)/",
+        "meaningVi": "thợ kỹ thuật",
+        "example": {
+          "ref": "s9",
+          "quote": "send an engineer"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-iu-l1-01",
+      "type": "sentence_completion",
+      "prompt": "The flat is number ___, Kingsley Court.",
+      "answer": [
+        "seven",
+        "7"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “flat seven”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "flat seven"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-iu-l1-02",
+      "type": "sentence_completion",
+      "prompt": "The problem began on ___ evening.",
+      "answer": [
+        "Monday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “On Monday evening”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "On Monday evening"
+      }
+    },
+    {
+      "key": "t2-iu-l1-03",
+      "type": "sentence_completion",
+      "prompt": "The boiler shows a ___ light.",
+      "answer": [
+        "red"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “a red light”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "a red light"
+      }
+    },
+    {
+      "key": "t2-iu-l1-04",
+      "type": "sentence_completion",
+      "prompt": "The code suggests low ___.",
+      "answer": [
+        "pressure"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “low pressure”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "low pressure"
+      }
+    },
+    {
+      "key": "t2-iu-l1-05",
+      "type": "sentence_completion",
+      "prompt": "The engineer can come on ___.",
+      "answer": [
+        "Friday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “on Friday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s11",
+        "quote": "on Friday"
+      }
+    },
+    {
+      "key": "t2-iu-l1-06",
+      "type": "mcq",
+      "prompt": "What is the main problem?",
+      "options": [
+        "The roof leaks.",
+        "The heating has failed.",
+        "The door is stuck."
+      ],
+      "answer": "The heating has failed.",
+      "explanationVi": "Trong bài: “the heating has stopped working”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "the heating has stopped working"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-iu-l1-07",
+      "type": "mcq",
+      "prompt": "When can the engineer visit?",
+      "options": [
+        "in the morning",
+        "at lunchtime",
+        "after five"
+      ],
+      "answer": "after five",
+      "explanationVi": "Trong bài: “after five”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s11",
+        "quote": "after five"
+      }
+    },
+    {
+      "key": "t2-iu-l1-08",
+      "type": "mcq",
+      "prompt": "Who pays for the boiler repair?",
+      "options": [
+        "the landlord",
+        "the tenant",
+        "the engineer"
+      ],
+      "answer": "the landlord",
+      "explanationVi": "Trong bài: “covered by the landlord”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s13",
+        "quote": "covered by the landlord"
+      }
+    },
+    {
+      "key": "t2-iu-l1-09",
+      "type": "mcq",
+      "prompt": "What else needs attention?",
+      "options": [
+        "a light switch",
+        "a window lock",
+        "a tap"
+      ],
+      "answer": "a window lock",
+      "explanationVi": "Trong bài: “The lock is broken”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s14",
+        "quote": "The lock is broken"
+      }
+    },
+    {
+      "key": "t2-iu-l1-10",
+      "type": "mcq",
+      "prompt": "What should the caller send?",
+      "options": [
+        "a cheque",
+        "a form",
+        "a photo"
+      ],
+      "answer": "a photo",
+      "explanationVi": "Trong bài: “send us a photo”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "send us a photo"
+      }
+    }
+  ]
+}

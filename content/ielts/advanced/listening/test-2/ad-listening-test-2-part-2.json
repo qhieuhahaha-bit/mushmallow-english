@@ -1,0 +1,306 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-history-a",
+    "titleEn": "Historical Analysis",
+    "titleVi": "Phân tích lịch sử",
+    "position": 15
+  },
+  "slug": "ad-listening-test-2-part-2",
+  "title": "Part 2: An Induction for Museum Volunteers",
+  "focus": "listening",
+  "position": 22,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: giới thiệu công việc cho tình nguyện viên bảo tàng.",
+    "speakers": [
+      {
+        "id": "speaker",
+        "name": "Speaker",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "speaker",
+        "text": "Thank you all for joining our volunteer programme."
+      },
+      {
+        "id": "s2",
+        "speaker": "speaker",
+        "text": "Most of you will be stationed in the galleries, where your main role is to welcome visitors rather than to lecture them."
+      },
+      {
+        "id": "s3",
+        "speaker": "speaker",
+        "text": "If someone asks a question you cannot answer, direct them to the information desk; please don't guess."
+      },
+      {
+        "id": "s4",
+        "speaker": "speaker",
+        "text": "Shifts run for four hours, with a twenty-minute break in the middle."
+      },
+      {
+        "id": "s5",
+        "speaker": "speaker",
+        "text": "Photography is permitted in the permanent collection but not in the temporary exhibition."
+      },
+      {
+        "id": "s6",
+        "speaker": "speaker",
+        "text": "You'll each receive a badge, which must be worn at all times and returned when you leave."
+      },
+      {
+        "id": "s7",
+        "speaker": "speaker",
+        "text": "Bags should be left in the staff lockers on the lower ground floor."
+      },
+      {
+        "id": "s8",
+        "speaker": "speaker",
+        "text": "Training in first aid is optional, although we strongly encourage it."
+      },
+      {
+        "id": "s9",
+        "speaker": "speaker",
+        "text": "Finally, travel expenses can be claimed monthly, up to a limit of thirty pounds."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "station",
+        "pos": "v",
+        "ipa": "/ˈsteɪʃn/",
+        "meaningVi": "bố trí",
+        "example": {
+          "ref": "s2",
+          "quote": "stationed in the galleries"
+        }
+      },
+      {
+        "term": "encourage",
+        "pos": "v",
+        "ipa": "/ɪnˈkʌrɪdʒ/",
+        "meaningVi": "khuyến khích",
+        "example": {
+          "ref": "s8",
+          "quote": "strongly encourage"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ad-l2-01",
+      "type": "sentence_completion",
+      "prompt": "Volunteers mainly work in the ___.",
+      "answer": [
+        "galleries"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “in the galleries”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s2",
+        "quote": "in the galleries"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ad-l2-02",
+      "type": "sentence_completion",
+      "prompt": "Unanswered questions should go to the information ___.",
+      "answer": [
+        "desk"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “information desk”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s3",
+        "quote": "information desk"
+      }
+    },
+    {
+      "key": "t2-ad-l2-03",
+      "type": "sentence_completion",
+      "prompt": "Each shift lasts ___ hours.",
+      "answer": [
+        "four",
+        "4"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “four hours”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s4",
+        "quote": "four hours"
+      }
+    },
+    {
+      "key": "t2-ad-l2-04",
+      "type": "sentence_completion",
+      "prompt": "Bags go in the staff ___.",
+      "answer": [
+        "lockers"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “staff lockers”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s7",
+        "quote": "staff lockers"
+      }
+    },
+    {
+      "key": "t2-ad-l2-05",
+      "type": "sentence_completion",
+      "prompt": "Travel expenses are limited to £___.",
+      "answer": [
+        "thirty",
+        "30"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “thirty pounds”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s9",
+        "quote": "thirty pounds"
+      }
+    },
+    {
+      "key": "t2-ad-l2-06",
+      "type": "mcq",
+      "prompt": "What is the main role of volunteers?",
+      "options": [
+        "giving lectures",
+        "selling tickets",
+        "welcoming visitors"
+      ],
+      "answer": "welcoming visitors",
+      "explanationVi": "Trong bài: “to welcome visitors”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s2",
+        "quote": "to welcome visitors"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ad-l2-07",
+      "type": "mcq",
+      "prompt": "Where is photography not allowed?",
+      "options": [
+        "the temporary exhibition",
+        "the permanent collection",
+        "the lockers"
+      ],
+      "answer": "the temporary exhibition",
+      "explanationVi": "Trong bài: “not in the temporary exhibition”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s5",
+        "quote": "not in the temporary exhibition"
+      }
+    },
+    {
+      "key": "t2-ad-l2-08",
+      "type": "mcq",
+      "prompt": "What must be returned on leaving?",
+      "options": [
+        "the locker key",
+        "the badge",
+        "the training book"
+      ],
+      "answer": "the badge",
+      "explanationVi": "Trong bài: “returned when you leave”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s6",
+        "quote": "returned when you leave"
+      }
+    },
+    {
+      "key": "t2-ad-l2-09",
+      "type": "mcq",
+      "prompt": "What is said about first aid training?",
+      "options": [
+        "It is compulsory.",
+        "It is not offered.",
+        "It is encouraged but not required."
+      ],
+      "answer": "It is encouraged but not required.",
+      "explanationVi": "Trong bài: “optional, although we strongly encourage it”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s8",
+        "quote": "optional, although we strongly encourage it"
+      }
+    },
+    {
+      "key": "t2-ad-l2-10",
+      "type": "mcq",
+      "prompt": "How often can expenses be claimed?",
+      "options": [
+        "monthly",
+        "weekly",
+        "yearly"
+      ],
+      "answer": "monthly",
+      "explanationVi": "Trong bài: “claimed monthly”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s9",
+        "quote": "claimed monthly"
+      }
+    }
+  ]
+}

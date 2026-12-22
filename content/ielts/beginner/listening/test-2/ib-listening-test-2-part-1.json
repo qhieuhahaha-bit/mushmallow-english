@@ -1,0 +1,345 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-education",
+    "titleEn": "Education",
+    "titleVi": "Giáo dục",
+    "position": 3
+  },
+  "slug": "ib-listening-test-2-part-1",
+  "title": "Part 1: Signing Up for a Library Card",
+  "focus": "listening",
+  "position": 21,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: một bạn làm thẻ thư viện.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Hello. Do you want a library card?"
+      },
+      {
+        "id": "s2",
+        "speaker": "sam",
+        "text": "Yes, please. My name is Sam Reed."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "How do you spell your surname?"
+      },
+      {
+        "id": "s4",
+        "speaker": "sam",
+        "text": "R-E-E-D. Reed."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "How old are you?"
+      },
+      {
+        "id": "s6",
+        "speaker": "sam",
+        "text": "I'm fifteen."
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "Where do you live?"
+      },
+      {
+        "id": "s8",
+        "speaker": "sam",
+        "text": "At twenty Park Street."
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "You can take six books at one time."
+      },
+      {
+        "id": "s10",
+        "speaker": "sam",
+        "text": "How long can I keep them?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "For two weeks. The card is free."
+      },
+      {
+        "id": "s12",
+        "speaker": "sam",
+        "text": "What time do you close?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "We close at seven on weekdays."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "surname",
+        "pos": "n",
+        "ipa": "/ˈsɜːneɪm/",
+        "meaningVi": "họ",
+        "example": {
+          "ref": "s3",
+          "quote": "your surname"
+        }
+      },
+      {
+        "term": "weekday",
+        "pos": "n",
+        "ipa": "/ˈwiːkdeɪ/",
+        "meaningVi": "ngày trong tuần",
+        "example": {
+          "ref": "s13",
+          "quote": "weekdays"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "How long can I + V?",
+        "explanationVi": "Hỏi được làm trong bao lâu.",
+        "example": {
+          "ref": "s10",
+          "quote": "How long can I keep them"
+        },
+        "moreEn": "How long can I stay?",
+        "mistakeVi": "How long hỏi khoảng thời gian."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ib-l1-01",
+      "type": "sentence_completion",
+      "prompt": "Surname: ___",
+      "answer": [
+        "Reed"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “Reed”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Reed"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ib-l1-02",
+      "type": "sentence_completion",
+      "prompt": "Age: ___",
+      "answer": [
+        "fifteen",
+        "15"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “fifteen”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s6",
+        "quote": "fifteen"
+      }
+    },
+    {
+      "key": "t2-ib-l1-03",
+      "type": "sentence_completion",
+      "prompt": "Address: ___ Park Street",
+      "answer": [
+        "twenty",
+        "20"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “twenty Park Street”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s8",
+        "quote": "twenty Park Street"
+      }
+    },
+    {
+      "key": "t2-ib-l1-04",
+      "type": "sentence_completion",
+      "prompt": "Books at one time: ___",
+      "answer": [
+        "six",
+        "6"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “six books”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s9",
+        "quote": "six books"
+      }
+    },
+    {
+      "key": "t2-ib-l1-05",
+      "type": "sentence_completion",
+      "prompt": "Keep books for ___ weeks",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “two weeks”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s11",
+        "quote": "two weeks"
+      }
+    },
+    {
+      "key": "t2-ib-l1-06",
+      "type": "mcq",
+      "prompt": "What does Sam want?",
+      "options": [
+        "a new book bag",
+        "a library card",
+        "a bus ticket"
+      ],
+      "answer": "a library card",
+      "explanationVi": "Trong bài: “a library card”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s1",
+        "quote": "a library card"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ib-l1-07",
+      "type": "mcq",
+      "prompt": "How much is the card?",
+      "options": [
+        "two pounds",
+        "six pounds",
+        "It is free."
+      ],
+      "answer": "It is free.",
+      "explanationVi": "Trong bài: “The card is free”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s11",
+        "quote": "The card is free"
+      }
+    },
+    {
+      "key": "t2-ib-l1-08",
+      "type": "mcq",
+      "prompt": "When does the library close on weekdays?",
+      "options": [
+        "at seven",
+        "at five",
+        "at nine"
+      ],
+      "answer": "at seven",
+      "explanationVi": "Trong bài: “at seven on weekdays”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s13",
+        "quote": "at seven on weekdays"
+      }
+    },
+    {
+      "key": "t2-ib-l1-09",
+      "type": "mcq",
+      "prompt": "How long can he keep books?",
+      "options": [
+        "one week",
+        "two weeks",
+        "a month"
+      ],
+      "answer": "two weeks",
+      "explanationVi": "Trong bài: “For two weeks”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s11",
+        "quote": "For two weeks"
+      }
+    },
+    {
+      "key": "t2-ib-l1-10",
+      "type": "mcq",
+      "prompt": "What is Sam's first name?",
+      "options": [
+        "Reed",
+        "Park",
+        "Sam"
+      ],
+      "answer": "Sam",
+      "explanationVi": "Trong bài: “My name is Sam Reed”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s2",
+        "quote": "My name is Sam Reed"
+      }
+    }
+  ]
+}
