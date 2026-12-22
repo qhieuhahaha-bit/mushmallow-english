@@ -1,0 +1,100 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 14,
+  "estMinutes": 20,
+  "tags": [
+    "reduction",
+    "adverbial clauses",
+    "academic"
+  ],
+  "slug": "ad-reduced-adverbial-clauses",
+  "titleEn": "Reduced Adverbial Clauses",
+  "titleVi": "Rút gọn mệnh đề trạng ngữ",
+  "summary": "Sau when, while, if, although, unless, once có thể lược chủ ngữ và be khi hai mệnh đề cùng chủ ngữ.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Mẫu rút gọn"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đầy đủ",
+        "Rút gọn"
+      ],
+      "rows": [
+        [
+          "While she was studying abroad, she ...",
+          "While studying abroad, she ..."
+        ],
+        [
+          "If it is used carefully, the tool ...",
+          "If used carefully, the tool ..."
+        ],
+        [
+          "Although it was criticised, the policy ...",
+          "Although criticised, the policy ..."
+        ],
+        [
+          "When it is necessary, ...",
+          "When necessary, ..."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Although widely criticised, the policy remained in place for a decade.",
+      "vi": "Dù bị chỉ trích rộng rãi, chính sách vẫn được duy trì suốt một thập kỷ.",
+      "highlight": [
+        "Although widely criticised"
+      ],
+      "analysis": [],
+      "comment": "Chủ ngữ ẩn là the policy."
+    },
+    {
+      "type": "example",
+      "en": "Unless otherwise stated, all figures refer to adults.",
+      "vi": "Trừ khi có ghi khác, mọi số liệu đều về người trưởng thành.",
+      "highlight": [
+        "Unless otherwise stated"
+      ],
+      "analysis": [],
+      "comment": "Cụm cố định trong văn học thuật."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "While walking to work, the idea came to me.",
+      "right": "While walking to work, I had an idea.",
+      "explanation": "Chủ ngữ mệnh đề chính phải là người đi bộ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "If using carefully, the tool is safe.",
+      "right": "If used carefully, the tool is safe.",
+      "explanation": "Công cụ được dùng nên là bị động."
+    }
+  ]
+}
