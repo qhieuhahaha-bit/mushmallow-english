@@ -24,8 +24,8 @@ npm run dev      # http://localhost:3000
 - [x] Giai đoạn 2: Nhập môn và Dashboard
 - [x] Giai đoạn 3: bài học HSK 1–4, tập viết, bài tập, dữ liệu mẫu
 - [x] Giai đoạn 4: Flashcard SRS và thi thử
-- [x] Nội dung HSK 1 (300/300 từ, 26 bài) và HSK 2 (200/200 từ, 18 bài)
-- [ ] Nội dung HSK 3 (24/500 từ) và HSK 4 (24/1000 từ)
+- [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
+- [ ] Nội dung HSK 4 (24/1000 từ)
 - [ ] Giai đoạn 5: kiểm tra tổng thể
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 

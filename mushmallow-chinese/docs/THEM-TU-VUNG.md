@@ -6,25 +6,25 @@ Bạn chỉ cần điền **nghĩa** và **câu ví dụ**. Pinyin, loại từ,
 
 Chạy trong thư mục `mushmallow-chinese`.
 
-1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 3 (HSK 1 và 2 đã đủ):
+1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 4 (HSK 1, 2 và 3 đã đủ):
 
    ```bash
-   npm run words:todo -- 3
+   npm run words:todo -- 4
    ```
 
-   File `data-import/hsk3-con-thieu.csv` được tạo, mở bằng Excel hoặc Google Sheets. Chạy lại lệnh này sẽ ghi đè file, nên hãy nạp phần đã điền trước.
+   File `data-import/hsk4-con-thieu.csv` được tạo, mở bằng Excel hoặc Google Sheets. Chạy lại lệnh này sẽ ghi đè file, nên hãy nạp phần đã điền trước.
 
 2. **Điền các cột** `meaning`, `example_hanzi`, `example_vi`. Sửa cột `unit` nếu muốn xếp từ theo chủ đề. Dòng nào chưa có `meaning` sẽ được bỏ qua, nên bạn có thể điền dần.
 
 3. **Nạp vào app:**
 
    ```bash
-   npm run words:import -- data-import/hsk3-con-thieu.csv
+   npm run words:import -- data-import/hsk4-con-thieu.csv
    ```
 
    Có lỗi thì công cụ báo đúng dòng và **không ghi gì cả**. Sửa rồi chạy lại.
 
-4. **Đặt tên bài mới** trong `src/data/hsk3/04.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
+4. **Đặt tên bài mới** trong `src/data/hsk4/04.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
 
 5. **Kiểm tra:** `npm run check`
 

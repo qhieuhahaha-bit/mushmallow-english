@@ -1,0 +1,194 @@
+{
+  "id": "hsk3-12",
+  "level": 3,
+  "order": 12,
+  "title": "Trên bàn ăn",
+  "titleZh": "吃饱了",
+  "mark": "碗",
+  "description": "Gọi tên bát đũa, nói đói, no, khát.",
+  "words": [
+    {
+      "id": "hsk3-wan",
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "meaning": "bát",
+      "hanViet": "oản",
+      "pos": ["noun"],
+      "example": { "hanzi": "我吃了两碗米饭。", "pinyin": "Wǒ chī le liǎng wǎn mǐfàn.", "vi": "Tôi ăn hai bát cơm." }
+    },
+    {
+      "id": "hsk3-kuaizi",
+      "hanzi": "筷子",
+      "pinyin": "kuàizi",
+      "meaning": "đũa",
+      "pos": ["noun"],
+      "example": { "hanzi": "你会用筷子吗？", "pinyin": "Nǐ huì yòng kuàizi ma?", "vi": "Bạn biết dùng đũa không?" }
+    },
+    {
+      "id": "hsk3-shaozi",
+      "hanzi": "勺子",
+      "pinyin": "sháozi",
+      "meaning": "thìa",
+      "hanViet": "chước tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "请给我一个勺子。", "pinyin": "Qǐng gěi wǒ yí gè sháozi.", "vi": "Cho tôi một cái thìa." }
+    },
+    {
+      "id": "hsk3-panzi",
+      "hanzi": "盘子",
+      "pinyin": "pánzi",
+      "meaning": "đĩa",
+      "hanViet": "bàn tử",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "盘子里有几个饺子。",
+        "pinyin": "Pánzi lǐ yǒu jǐ gè jiǎozi.",
+        "vi": "Trong đĩa có mấy cái sủi cảo."
+      }
+    },
+    {
+      "id": "hsk3-pingzi",
+      "hanzi": "瓶子",
+      "pinyin": "píngzi",
+      "meaning": "chai, lọ",
+      "hanViet": "bình tử",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个瓶子是干什么用的？",
+        "pinyin": "Zhège píngzi shì gàn shénme yòng de?",
+        "vi": "Cái chai này dùng để làm gì?"
+      }
+    },
+    {
+      "id": "hsk3-caidan",
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "meaning": "thực đơn",
+      "hanViet": "thái đơn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "服务员，请给我菜单。",
+        "pinyin": "Fúwùyuán, qǐng gěi wǒ càidān.",
+        "vi": "Phục vụ ơi, cho tôi thực đơn."
+      }
+    },
+    {
+      "id": "hsk3-e",
+      "hanzi": "饿",
+      "pinyin": "è",
+      "meaning": "đói",
+      "hanViet": "ngạ",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "我饿了，想吃东西。",
+        "pinyin": "Wǒ è le, xiǎng chī dōngxi.",
+        "vi": "Tôi đói rồi, muốn ăn gì đó."
+      }
+    },
+    {
+      "id": "hsk3-bao",
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "meaning": "no",
+      "hanViet": "bão",
+      "pos": ["adjective"],
+      "example": { "hanzi": "我吃饱了，谢谢。", "pinyin": "Wǒ chī bǎo le, xièxie.", "vi": "Tôi ăn no rồi, cảm ơn." }
+    },
+    {
+      "id": "hsk3-ke",
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "meaning": "khát",
+      "hanViet": "khát",
+      "pos": ["adjective"],
+      "example": { "hanzi": "走了半天，我渴了。", "pinyin": "Zǒu le bàntiān, wǒ kě le.", "vi": "Đi mãi, tôi khát rồi." }
+    },
+    {
+      "id": "hsk3-chang",
+      "hanzi": "尝",
+      "pinyin": "cháng",
+      "meaning": "nếm thử",
+      "hanViet": "thường",
+      "pos": ["verb"],
+      "example": { "hanzi": "你尝尝这个菜。", "pinyin": "Nǐ chángchang zhège cài.", "vi": "Bạn nếm thử món này đi." }
+    },
+    {
+      "id": "hsk3-tang",
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "meaning": "đường, kẹo",
+      "hanViet": "đường",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "咖啡里要放糖吗？",
+        "pinyin": "Kāfēi lǐ yào fàng táng ma?",
+        "vi": "Cà phê có cho đường không?"
+      }
+    },
+    {
+      "id": "hsk3-tian",
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "meaning": "ngọt",
+      "hanViet": "điềm",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个蛋糕太甜了。",
+        "pinyin": "Zhège dàngāo tài tián le.",
+        "vi": "Cái bánh kem này ngọt quá."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-12-g1",
+      "title": "Dùng gì để làm gì: 用",
+      "structure": "A + 用 + công cụ + động từ",
+      "explanation": "Công cụ đứng trước động từ chính.",
+      "pitfall": "Tiếng Việt nói “ăn bằng đũa”, tiếng Trung nói 用筷子吃.",
+      "examples": [
+        {
+          "hanzi": "中国人用筷子吃饭。",
+          "pinyin": "Zhōngguó rén yòng kuàizi chī fàn.",
+          "vi": "Người Trung Quốc ăn cơm bằng đũa."
+        },
+        {
+          "hanzi": "我用手机学汉语。",
+          "pinyin": "Wǒ yòng shǒujī xué Hànyǔ.",
+          "vi": "Tôi học tiếng Trung bằng điện thoại."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-12-g2",
+      "title": "Đồ đựng làm lượng từ",
+      "structure": "Số + 碗 / 杯 / 盘 / 瓶 + món",
+      "explanation": "Đồ đựng dùng trực tiếp làm đơn vị và bỏ chữ 子.",
+      "examples": [
+        { "hanzi": "请给我一瓶水。", "pinyin": "Qǐng gěi wǒ yì píng shuǐ.", "vi": "Cho tôi một chai nước." },
+        { "hanzi": "他喝了三杯茶。", "pinyin": "Tā hē le sān bēi chá.", "vi": "Anh ấy uống ba cốc trà." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-12-o1",
+      "tokens": ["你", "会", "用", "筷子", "吗"],
+      "sentence": { "hanzi": "你会用筷子吗？", "pinyin": "Nǐ huì yòng kuàizi ma?", "vi": "Bạn biết dùng đũa không?" }
+    },
+    {
+      "id": "hsk3-12-o2",
+      "tokens": ["我", "吃", "了", "两", "碗", "米饭"],
+      "sentence": { "hanzi": "我吃了两碗米饭。", "pinyin": "Wǒ chī le liǎng wǎn mǐfàn.", "vi": "Tôi ăn hai bát cơm." }
+    },
+    {
+      "id": "hsk3-12-o3",
+      "tokens": ["咖啡", "里", "要", "放", "糖", "吗"],
+      "sentence": {
+        "hanzi": "咖啡里要放糖吗？",
+        "pinyin": "Kāfēi lǐ yào fàng táng ma?",
+        "vi": "Cà phê có cho đường không?"
+      }
+    }
+  ]
+}

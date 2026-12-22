@@ -1,0 +1,186 @@
+{
+  "id": "hsk3-21",
+  "level": 3,
+  "order": 21,
+  "title": "Lo lắng và cẩn thận",
+  "titleZh": "别着急",
+  "mark": "心",
+  "description": "Dặn dò, trấn an và xử lý khi mất đồ.",
+  "words": [
+    {
+      "id": "hsk3-xiaoxin",
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "meaning": "cẩn thận",
+      "hanViet": "tiểu tâm",
+      "pos": ["verb", "adjective"],
+      "example": { "hanzi": "路上小心！", "pinyin": "Lùshang xiǎoxīn!", "vi": "Đi đường cẩn thận nhé!" }
+    },
+    {
+      "id": "hsk3-anquan",
+      "hanzi": "安全",
+      "pinyin": "ānquán",
+      "meaning": "an toàn",
+      "hanViet": "an toàn",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这个地方很安全。", "pinyin": "Zhège dìfang hěn ānquán.", "vi": "Nơi này rất an toàn." }
+    },
+    {
+      "id": "hsk3-zhuyi",
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "meaning": "chú ý",
+      "hanViet": "chú ý",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "过马路要注意安全。",
+        "pinyin": "Guò mǎlù yào zhùyì ānquán.",
+        "vi": "Qua đường phải chú ý an toàn."
+      }
+    },
+    {
+      "id": "hsk3-danxin",
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "meaning": "lo lắng (cho ai, việc gì)",
+      "hanViet": "đảm tâm",
+      "pos": ["verb"],
+      "example": { "hanzi": "别担心，我没事。", "pinyin": "Bié dānxīn, wǒ méishì.", "vi": "Đừng lo, tôi không sao." }
+    },
+    {
+      "id": "hsk3-fangxin",
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "meaning": "yên tâm",
+      "hanViet": "phóng tâm",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "你放心，我会照顾他。",
+        "pinyin": "Nǐ fàngxīn, wǒ huì zhàogù tā.",
+        "vi": "Bạn yên tâm, tôi sẽ chăm sóc cậu ấy."
+      }
+    },
+    {
+      "id": "hsk3-zhaoji",
+      "hanzi": "着急",
+      "pinyin": "zháojí",
+      "meaning": "sốt ruột, cuống lên",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "别着急，慢慢说。",
+        "pinyin": "Bié zháojí, mànmàn shuō.",
+        "vi": "Đừng cuống, nói từ từ thôi."
+      }
+    },
+    {
+      "id": "hsk3-ji-3",
+      "hanzi": "急",
+      "pinyin": "jí",
+      "meaning": "gấp, vội",
+      "hanViet": "cấp",
+      "pos": ["adjective", "verb"],
+      "example": { "hanzi": "这件事很急。", "pinyin": "Zhè jiàn shì hěn jí.", "vi": "Việc này rất gấp." }
+    },
+    {
+      "id": "hsk3-pa-2",
+      "hanzi": "怕",
+      "pinyin": "pà",
+      "meaning": "sợ",
+      "hanViet": "phạ",
+      "pos": ["verb"],
+      "example": { "hanzi": "我不怕冷。", "pinyin": "Wǒ bú pà lěng.", "vi": "Tôi không sợ lạnh." }
+    },
+    {
+      "id": "hsk3-haipa",
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "meaning": "sợ",
+      "hanViet": "hại phạ",
+      "pos": ["verb"],
+      "example": { "hanzi": "她害怕一个人走路。", "pinyin": "Tā hàipà yí gè rén zǒulù.", "vi": "Cô ấy sợ đi một mình." }
+    },
+    {
+      "id": "hsk3-diu",
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "meaning": "mất, làm mất",
+      "hanViet": "đâu",
+      "pos": ["verb"],
+      "example": { "hanzi": "我的手机丢了。", "pinyin": "Wǒ de shǒujī diū le.", "vi": "Tôi mất điện thoại rồi." }
+    },
+    {
+      "id": "hsk3-bujian",
+      "hanzi": "不见",
+      "pinyin": "bújiàn",
+      "meaning": "không thấy đâu, biến mất",
+      "hanViet": "bất kiến",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我的钱包不见了。",
+        "pinyin": "Wǒ de qiánbāo bújiàn le.",
+        "vi": "Ví của tôi biến đâu mất rồi."
+      }
+    },
+    {
+      "id": "hsk3-zenme-ban",
+      "hanzi": "怎么办",
+      "pinyin": "zěnme bàn",
+      "meaning": "làm thế nào bây giờ",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "下雨了，怎么办？",
+        "pinyin": "Xià yǔ le, zěnme bàn?",
+        "vi": "Mưa rồi, làm thế nào bây giờ?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-21-g1",
+      "title": "Đừng: 别……(了)",
+      "structure": "别 + động từ / tính từ",
+      "explanation": "Trấn an hoặc ngăn ai làm gì. Thêm 了 khi việc đang diễn ra.",
+      "examples": [
+        { "hanzi": "别怕，我在这儿。", "pinyin": "Bié pà, wǒ zài zhèr.", "vi": "Đừng sợ, có tôi đây." },
+        { "hanzi": "别哭了。", "pinyin": "Bié kū le.", "vi": "Đừng khóc nữa." }
+      ]
+    },
+    {
+      "id": "hsk3-21-g2",
+      "title": "Lo và sợ có tân ngữ",
+      "structure": "担心 / 怕 + việc",
+      "explanation": "Sau 担心, 怕 là cả một câu nói điều mình lo.",
+      "pitfall": "着急 không mang tân ngữ: nói 我很着急, muốn nói lo cho ai thì dùng 担心.",
+      "examples": [
+        { "hanzi": "妈妈担心我迟到。", "pinyin": "Māma dānxīn wǒ chídào.", "vi": "Mẹ lo tôi đến muộn." },
+        { "hanzi": "我怕他不来。", "pinyin": "Wǒ pà tā bù lái.", "vi": "Tôi sợ anh ấy không đến." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-21-o1",
+      "tokens": ["过", "马路", "要", "注意", "安全"],
+      "sentence": {
+        "hanzi": "过马路要注意安全。",
+        "pinyin": "Guò mǎlù yào zhùyì ānquán.",
+        "vi": "Qua đường phải chú ý an toàn."
+      }
+    },
+    {
+      "id": "hsk3-21-o2",
+      "tokens": ["妈妈", "担心", "我", "迟到"],
+      "sentence": { "hanzi": "妈妈担心我迟到。", "pinyin": "Māma dānxīn wǒ chídào.", "vi": "Mẹ lo tôi đến muộn." }
+    },
+    {
+      "id": "hsk3-21-o3",
+      "tokens": ["你", "放心", "我", "会", "照顾", "他"],
+      "alternatives": [["我", "会", "照顾", "他", "你", "放心"]],
+      "sentence": {
+        "hanzi": "你放心我会照顾他。",
+        "pinyin": "Nǐ fàngxīn wǒ huì zhàogù tā.",
+        "vi": "Bạn yên tâm, tôi sẽ chăm sóc cậu ấy."
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "hsk3-37",
+  "level": 3,
+  "order": 37,
+  "title": "Giống và khác",
+  "titleZh": "一样不一样",
+  "mark": "比",
+  "description": "So sánh hơn, kém, bằng và ước lượng.",
+  "words": [
+    {
+      "id": "hsk3-bijiao",
+      "hanzi": "比较",
+      "pinyin": "bǐjiào",
+      "meaning": "khá, tương đối; so sánh",
+      "hanViet": "tỷ giảo",
+      "pos": ["verb", "preposition", "adverb"],
+      "example": { "hanzi": "今天比较冷。", "pinyin": "Jīntiān bǐjiào lěng.", "vi": "Hôm nay khá lạnh." }
+    },
+    {
+      "id": "hsk3-geng",
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "meaning": "còn hơn nữa",
+      "hanViet": "cánh",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "他高，他哥哥更高。",
+        "pinyin": "Tā gāo, tā gēge gèng gāo.",
+        "vi": "Cậu ấy cao, anh trai cậu ấy còn cao hơn."
+      }
+    },
+    {
+      "id": "hsk3-yiyang",
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "meaning": "giống nhau, như nhau",
+      "hanViet": "nhất dạng",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "我们两个人一样高。",
+        "pinyin": "Wǒmen liǎng gè rén yíyàng gāo.",
+        "vi": "Hai chúng tôi cao bằng nhau."
+      }
+    },
+    {
+      "id": "hsk3-bu-tong",
+      "hanzi": "不同",
+      "pinyin": "bù tóng",
+      "meaning": "khác nhau",
+      "hanViet": "bất đồng",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "每个人的习惯都不同。",
+        "pinyin": "Měi gè rén de xíguàn dōu bù tóng.",
+        "vi": "Thói quen của mỗi người đều khác nhau."
+      }
+    },
+    {
+      "id": "hsk3-chabuduo",
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "meaning": "gần như, xấp xỉ",
+      "pos": ["adjective", "adverb"],
+      "example": { "hanzi": "我们差不多大。", "pinyin": "Wǒmen chàbuduō dà.", "vi": "Chúng tôi xấp xỉ tuổi nhau." }
+    },
+    {
+      "id": "hsk3-ting",
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "meaning": "khá là, rất (khẩu ngữ)",
+      "hanViet": "đĩnh",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "这个地方挺安静的。",
+        "pinyin": "Zhège dìfang tǐng ānjìng de.",
+        "vi": "Chỗ này khá là yên tĩnh."
+      }
+    },
+    {
+      "id": "hsk3-yue",
+      "hanzi": "越",
+      "pinyin": "yuè",
+      "meaning": "càng",
+      "hanViet": "việt",
+      "pos": ["adverb"],
+      "example": { "hanzi": "他越说越快。", "pinyin": "Tā yuè shuō yuè kuài.", "vi": "Anh ấy càng nói càng nhanh." }
+    },
+    {
+      "id": "hsk3-yishang",
+      "hanzi": "以上",
+      "pinyin": "yǐshàng",
+      "meaning": "trở lên, trên",
+      "hanViet": "dĩ thượng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "十八岁以上可以开车。",
+        "pinyin": "Shíbā suì yǐshàng kěyǐ kāichē.",
+        "vi": "Từ mười tám tuổi trở lên được lái xe."
+      }
+    },
+    {
+      "id": "hsk3-yixia",
+      "hanzi": "以下",
+      "pinyin": "yǐxià",
+      "meaning": "trở xuống, dưới",
+      "hanViet": "dĩ hạ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "六岁以下的孩子不用买票。",
+        "pinyin": "Liù suì yǐxià de háizi búyòng mǎi piào.",
+        "vi": "Trẻ em từ sáu tuổi trở xuống không cần mua vé."
+      }
+    },
+    {
+      "id": "hsk3-fenkai",
+      "hanzi": "分开",
+      "pinyin": "fēnkāi",
+      "meaning": "tách ra, chia ra",
+      "hanViet": "phân khai",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请把大的和小的分开放。",
+        "pinyin": "Qǐng bǎ dà de hé xiǎo de fēnkāi fàng.",
+        "vi": "Hãy để riêng cái to và cái nhỏ."
+      }
+    },
+    {
+      "id": "hsk3-daxiao",
+      "hanzi": "大小",
+      "pinyin": "dàxiǎo",
+      "meaning": "kích cỡ, to nhỏ",
+      "hanViet": "đại tiểu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这两个房间大小一样。",
+        "pinyin": "Zhè liǎng gè fángjiān dàxiǎo yíyàng.",
+        "vi": "Hai phòng này to bằng nhau."
+      }
+    },
+    {
+      "id": "hsk3-dagai",
+      "hanzi": "大概",
+      "pinyin": "dàgài",
+      "meaning": "khoảng, đại khái",
+      "hanViet": "đại khái",
+      "pos": ["adjective", "adverb"],
+      "example": {
+        "hanzi": "从这儿走大概十分钟。",
+        "pinyin": "Cóng zhèr zǒu dàgài shí fēnzhōng.",
+        "vi": "Từ đây đi bộ khoảng mười phút."
+      }
+    },
+    {
+      "id": "hsk3-chang-jian",
+      "hanzi": "常见",
+      "pinyin": "cháng jiàn",
+      "meaning": "thường gặp",
+      "hanViet": "thường kiến",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "感冒是常见的病。",
+        "pinyin": "Gǎnmào shì cháng jiàn de bìng.",
+        "vi": "Cảm là bệnh thường gặp."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-37-g1",
+      "title": "Bằng nhau: 跟……一样",
+      "structure": "A + 跟 / 和 + B + 一样 + (tính từ)",
+      "explanation": "Tính từ đứng sau 一样.",
+      "pitfall": "“Cao bằng tôi” là 跟我一样高, không nói 高一样我.",
+      "examples": [
+        { "hanzi": "他跟我一样高。", "pinyin": "Tā gēn wǒ yíyàng gāo.", "vi": "Anh ấy cao bằng tôi." },
+        {
+          "hanzi": "我的习惯和你的不一样。",
+          "pinyin": "Wǒ de xíguàn hé nǐ de bù yíyàng.",
+          "vi": "Thói quen của tôi khác bạn."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-37-g2",
+      "title": "Càng … càng: 越……越……",
+      "structure": "越 + A + 越 + B",
+      "explanation": "B tăng theo A. Khác 越来越 là tăng dần theo thời gian.",
+      "examples": [
+        { "hanzi": "雨越下越大。", "pinyin": "Yǔ yuè xià yuè dà.", "vi": "Mưa càng lúc càng to." },
+        {
+          "hanzi": "你越练习，说得越好。",
+          "pinyin": "Nǐ yuè liànxí, shuō de yuè hǎo.",
+          "vi": "Bạn càng luyện thì nói càng hay."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-37-o1",
+      "tokens": ["他", "跟", "我", "一样", "高"],
+      "alternatives": [["我", "跟", "他", "一样", "高"]],
+      "sentence": { "hanzi": "他跟我一样高。", "pinyin": "Tā gēn wǒ yíyàng gāo.", "vi": "Anh ấy cao bằng tôi." }
+    },
+    {
+      "id": "hsk3-37-o2",
+      "tokens": ["雨", "越", "下", "越", "大"],
+      "sentence": { "hanzi": "雨越下越大。", "pinyin": "Yǔ yuè xià yuè dà.", "vi": "Mưa càng lúc càng to." }
+    },
+    {
+      "id": "hsk3-37-o3",
+      "tokens": ["这", "个", "地方", "挺", "安静", "的"],
+      "sentence": {
+        "hanzi": "这个地方挺安静的。",
+        "pinyin": "Zhège dìfang tǐng ānjìng de.",
+        "vi": "Chỗ này khá là yên tĩnh."
+      }
+    }
+  ]
+}

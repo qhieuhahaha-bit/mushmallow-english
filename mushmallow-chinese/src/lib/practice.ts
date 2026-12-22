@@ -31,14 +31,20 @@ export function shuffle<T>(items: readonly T[], random: () => number): T[] {
   return result;
 }
 
+/** Characters with several readings: a speech engine cannot know which one is meant when they stand alone. */
+const AMBIGUOUS_ALONE = new Set("得地还长只过着了教为干种分");
+
 const sound = (word: Word) => word.pinyin.toLowerCase().replace(/[\s']/g, "");
 
-/** No two options share a meaning or a sound, so only one is right and none looks like a repeat. */
+/** No two options share a meaning, a sound or a character, so only one is right and none looks like a repeat. */
 function pickOptions(word: Word, pool: readonly Word[], random: () => number): Word[] {
   const options = [word];
   for (const other of shuffle(pool, random)) {
     if (options.length === OPTION_COUNT) break;
-    if (options.every((o) => o.meaning !== other.meaning && sound(o) !== sound(other))) options.push(other);
+    const isDistinct = options.every(
+      (o) => o.meaning !== other.meaning && sound(o) !== sound(other) && o.hanzi !== other.hanzi,
+    );
+    if (isDistinct) options.push(other);
   }
   return shuffle(options, random);
 }
@@ -58,7 +64,10 @@ export function buildSession(
   { audio, random = Math.random }: { audio: boolean; random?: () => number },
 ): Question[] {
   const choice = (type: ChoiceQuestion["type"], count: number): ChoiceQuestion[] =>
-    shuffle(unit.words, random)
+    shuffle(
+      unit.words.filter((word) => type === "meaning" || !AMBIGUOUS_ALONE.has(word.hanzi)),
+      random,
+    )
       .slice(0, count)
       .map((word) => ({ type, id: `${type}-${word.id}`, word, options: pickOptions(word, unit.words, random) }));
 

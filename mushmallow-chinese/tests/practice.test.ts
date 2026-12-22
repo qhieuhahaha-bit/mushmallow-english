@@ -21,7 +21,9 @@ describe("buildSession", () => {
             expect([...q.tokens].sort()).toEqual([...q.exercise.tokens].sort());
             expect(isOrderCorrect(q.exercise, q.tokens)).toBe(false);
           } else {
-            expect(new Set(q.options.map((o) => (q.type === "meaning" ? o.meaning : o.hanzi))).size).toBe(4);
+            expect(new Set(q.options.map((o) => o.meaning)).size).toBe(4);
+            expect(new Set(q.options.map((o) => o.hanzi)).size).toBe(4);
+            if (q.type === "listening") expect(q.word.hanzi).not.toMatch(/^[得还长只地]$/);
             expect(q.options.filter((o) => o.id === q.word.id)).toHaveLength(1);
           }
         }
