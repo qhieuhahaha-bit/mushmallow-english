@@ -115,6 +115,118 @@
       "example": { "hanzi": "大家好！", "pinyin": "Dàjiā hǎo!", "vi": "Chào mọi người!" }
     }
   ],
+  "extra": [
+    {
+      "id": "plus1-zan",
+      "hanzi": "咱",
+      "pinyin": "zán",
+      "meaning": "chúng mình (gồm cả người nghe)",
+      "hanViet": "ta",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "咱一起去吧！", "pinyin": "Zán yìqǐ qù ba!", "vi": "Chúng mình cùng đi đi!" }
+    },
+    {
+      "id": "plus1-an",
+      "hanzi": "俺",
+      "pinyin": "ǎn",
+      "meaning": "tôi, tui (khẩu ngữ miền Bắc)",
+      "hanViet": "yêm",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "俺是山东人。", "pinyin": "Ǎn shì Shāndōng rén.", "vi": "Tui là người Sơn Đông." }
+    },
+    {
+      "id": "plus1-benren",
+      "hanzi": "本人",
+      "pinyin": "běnrén",
+      "meaning": "bản thân tôi, chính người đó",
+      "hanViet": "bản nhân",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "请您本人来。", "pinyin": "Qǐng nín běnrén lái.", "vi": "Mời chính ngài đến ạ." }
+    },
+    {
+      "id": "plus1-liang-ge-ren",
+      "hanzi": "两个人",
+      "pinyin": "liǎng gè rén",
+      "meaning": "hai người",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我们两个人都是学生。",
+        "pinyin": "Wǒmen liǎng gè rén dōu shì xuéshēng.",
+        "vi": "Hai chúng tôi đều là học sinh."
+      }
+    },
+    {
+      "id": "plus1-suoyouren",
+      "hanzi": "所有人",
+      "pinyin": "suǒyǒurén",
+      "meaning": "tất cả mọi người",
+      "hanViet": "sở hữu nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "所有人都来了。", "pinyin": "Suǒyǒurén dōu lái le.", "vi": "Tất cả mọi người đều đến rồi." }
+    },
+    {
+      "id": "plus1-dahuor",
+      "hanzi": "大伙儿",
+      "pinyin": "dàhuǒr",
+      "meaning": "mọi người (khẩu ngữ)",
+      "hanViet": "đại hỏa nhi",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "大伙儿都很高兴。", "pinyin": "Dàhuǒr dōu hěn gāoxìng.", "vi": "Mọi người đều rất vui." }
+    },
+    {
+      "id": "plus1-renjia",
+      "hanzi": "人家",
+      "pinyin": "rénjia",
+      "meaning": "người ta",
+      "hanViet": "nhân gia",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "人家已经走了。", "pinyin": "Rénjia yǐjīng zǒu le.", "vi": "Người ta đi rồi." }
+    },
+    {
+      "id": "plus1-renmen",
+      "hanzi": "人们",
+      "pinyin": "rénmen",
+      "meaning": "mọi người, người ta (nói chung)",
+      "hanViet": "nhân môn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "人们都喜欢春天。",
+        "pinyin": "Rénmen dōu xǐhuan chūntiān.",
+        "vi": "Ai cũng thích mùa xuân."
+      }
+    },
+    {
+      "id": "plus1-mouren",
+      "hanzi": "某人",
+      "pinyin": "mǒurén",
+      "meaning": "người nào đó",
+      "hanViet": "mỗ nhân",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "他在等某人的电话。",
+        "pinyin": "Tā zài děng mǒurén de diànhuà.",
+        "vi": "Anh ấy đang chờ điện thoại của ai đó."
+      }
+    },
+    {
+      "id": "plus1-moshengren",
+      "hanzi": "陌生人",
+      "pinyin": "mòshēngrén",
+      "meaning": "người lạ",
+      "hanViet": "mạch sinh nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "不要跟陌生人走。", "pinyin": "Búyào gēn mòshēngrén zǒu.", "vi": "Đừng đi theo người lạ." }
+    },
+    {
+      "id": "plus1-shuren",
+      "hanzi": "熟人",
+      "pinyin": "shúrén",
+      "meaning": "người quen",
+      "hanViet": "thục nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "他是我的熟人。", "pinyin": "Tā shì wǒ de shúrén.", "vi": "Anh ấy là người quen của tôi." }
+    }
+  ],
   "grammar": [
     {
       "id": "hsk1-04-g1",

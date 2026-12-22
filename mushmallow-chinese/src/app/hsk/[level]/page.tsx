@@ -24,11 +24,13 @@ export default async function LevelPage({ params }: PageProps<"/hsk/[level]">) {
   const units = UNIT_OUTLINE.filter((unit) => unit.level === level);
   const words = units.reduce((sum, unit) => sum + unit.wordCount, 0);
 
+  const extra = units.reduce((sum, unit) => sum + unit.extraCount, 0);
+
   return (
     <>
       <PageHeader
         title={stage.title}
-        description={`${stage.summary} Hiện có ${words.toLocaleString("vi-VN")}/${stage.newWords?.toLocaleString("vi-VN")} từ của cấp này.`}
+        description={`${stage.summary} Hiện có ${words.toLocaleString("vi-VN")}/${stage.newWords?.toLocaleString("vi-VN")} từ của cấp này, thêm ${extra.toLocaleString("vi-VN")} từ mở rộng ngoài đề cương.`}
       />
       <UnitList units={units} />
     </>

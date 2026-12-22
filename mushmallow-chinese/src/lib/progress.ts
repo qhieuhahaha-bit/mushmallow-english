@@ -115,6 +115,12 @@ export function finishWords(unitId: string, wordIds: readonly string[]) {
   progressStore.set((s) => withActivity(addCards(withTabDone(s, unitId, "words"), wordIds, today), today));
 }
 
+/** Extra words only enter the review list when the learner asks for them. */
+export function addExtraWords(wordIds: readonly string[]) {
+  const today = todayKey();
+  progressStore.set((s) => withActivity(addCards(s, wordIds, today), today));
+}
+
 export function finishTab(unitId: string, tab: LessonTab) {
   progressStore.set((s) => withActivity(withTabDone(s, unitId, tab), todayKey()));
 }

@@ -117,6 +117,165 @@
       "example": { "hanzi": "我去书店买书。", "pinyin": "Wǒ qù shūdiàn mǎi shū.", "vi": "Tôi đi hiệu sách mua sách." }
     }
   ],
+  "extra": [
+    {
+      "id": "plus1-dianhua-haoma",
+      "hanzi": "电话号码",
+      "pinyin": "diànhuà hàomǎ",
+      "meaning": "số điện thoại",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "你的电话号码是多少？",
+        "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+        "vi": "Số điện thoại của bạn là bao nhiêu?"
+      }
+    },
+    {
+      "id": "plus1-zhanxian",
+      "hanzi": "占线",
+      "pinyin": "zhànxiàn",
+      "meaning": "máy bận",
+      "hanViet": "chiếm tuyến",
+      "pos": ["verb"],
+      "example": { "hanzi": "他的电话占线。", "pinyin": "Tā de diànhuà zhànxiàn.", "vi": "Máy anh ấy đang bận." }
+    },
+    {
+      "id": "plus1-guaduan",
+      "hanzi": "挂断",
+      "pinyin": "guàduàn",
+      "meaning": "cúp máy",
+      "hanViet": "quải đoạn",
+      "pos": ["verb"],
+      "example": { "hanzi": "她挂断了电话。", "pinyin": "Tā guàduàn le diànhuà.", "vi": "Cô ấy cúp máy rồi." }
+    },
+    {
+      "id": "plus1-laidian",
+      "hanzi": "来电",
+      "pinyin": "láidiàn",
+      "meaning": "cuộc gọi đến",
+      "hanViet": "lai điện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我没看见你的来电。",
+        "pinyin": "Wǒ méi kànjiàn nǐ de láidiàn.",
+        "vi": "Tôi không thấy cuộc gọi của bạn."
+      }
+    },
+    {
+      "id": "plus1-weijie-laidian",
+      "hanzi": "未接来电",
+      "pinyin": "wèijiē láidiàn",
+      "meaning": "cuộc gọi nhỡ",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我有三个未接来电。",
+        "pinyin": "Wǒ yǒu sān gè wèijiē láidiàn.",
+        "vi": "Tôi có ba cuộc gọi nhỡ."
+      }
+    },
+    {
+      "id": "plus1-weixin",
+      "hanzi": "微信",
+      "pinyin": "Wēixìn",
+      "meaning": "WeChat",
+      "hanViet": "vi tín",
+      "pos": ["noun"],
+      "example": { "hanzi": "你有微信吗？", "pinyin": "Nǐ yǒu Wēixìn ma?", "vi": "Bạn có WeChat không?" }
+    },
+    {
+      "id": "plus1-yuyin",
+      "hanzi": "语音",
+      "pinyin": "yǔyīn",
+      "meaning": "tin nhắn thoại",
+      "hanViet": "ngữ âm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我给你发语音了。",
+        "pinyin": "Wǒ gěi nǐ fā yǔyīn le.",
+        "vi": "Tôi gửi tin nhắn thoại cho bạn rồi."
+      }
+    },
+    {
+      "id": "plus1-liuyan",
+      "hanzi": "留言",
+      "pinyin": "liúyán",
+      "meaning": "để lại lời nhắn",
+      "hanViet": "lưu ngôn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他不在，请留言。",
+        "pinyin": "Tā bú zài, qǐng liúyán.",
+        "vi": "Anh ấy không có ở đây, xin để lại lời nhắn."
+      }
+    },
+    {
+      "id": "plus1-mianti",
+      "hanzi": "免提",
+      "pinyin": "miǎntí",
+      "meaning": "loa ngoài",
+      "hanViet": "miễn đề",
+      "pos": ["noun"],
+      "example": { "hanzi": "请开一下免提。", "pinyin": "Qǐng kāi yíxià miǎntí.", "vi": "Bật loa ngoài giúp tôi." }
+    },
+    {
+      "id": "plus1-zuoji",
+      "hanzi": "座机",
+      "pinyin": "zuòjī",
+      "meaning": "điện thoại bàn",
+      "hanViet": "tọa cơ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们家没有座机。",
+        "pinyin": "Wǒmen jiā méiyǒu zuòjī.",
+        "vi": "Nhà tôi không có điện thoại bàn."
+      }
+    },
+    {
+      "id": "plus1-dacuo",
+      "hanzi": "打错",
+      "pinyin": "dǎcuò",
+      "meaning": "gọi nhầm số",
+      "hanViet": "đả thác",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "对不起，我打错了。",
+        "pinyin": "Duìbuqǐ, wǒ dǎcuò le.",
+        "vi": "Xin lỗi, tôi gọi nhầm rồi."
+      }
+    },
+    {
+      "id": "plus1-mei-xinhao",
+      "hanzi": "没信号",
+      "pinyin": "méi xìnhào",
+      "meaning": "mất sóng",
+      "pos": ["phrase"],
+      "example": { "hanzi": "这儿没信号。", "pinyin": "Zhèr méi xìnhào.", "vi": "Ở đây mất sóng." }
+    },
+    {
+      "id": "plus1-shao-deng",
+      "hanzi": "稍等",
+      "pinyin": "shāo děng",
+      "meaning": "xin đợi một chút",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "请稍等，他马上来。",
+        "pinyin": "Qǐng shāo děng, tā mǎshàng lái.",
+        "vi": "Xin đợi một chút, anh ấy đến ngay."
+      }
+    },
+    {
+      "id": "plus1-shipin-tonghua",
+      "hanzi": "视频通话",
+      "pinyin": "shìpín tōnghuà",
+      "meaning": "gọi video",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我和妈妈视频通话。",
+        "pinyin": "Wǒ hé māma shìpín tōnghuà.",
+        "vi": "Tôi gọi video với mẹ."
+      }
+    }
+  ],
   "grammar": [
     {
       "id": "hsk1-25-g1",

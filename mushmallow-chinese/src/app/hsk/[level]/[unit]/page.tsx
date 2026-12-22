@@ -8,6 +8,7 @@ import { Lesson } from "@/components/lesson/lesson";
 import { getUnits } from "@/data";
 import { parseLevel } from "@/data/hsk-levels";
 import { UNIT_OUTLINE } from "@/data/outline";
+import { getUnitNotes } from "@/data/word-notes";
 
 export const dynamicParams = false;
 
@@ -49,7 +50,7 @@ export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit
       <div className="mb-6 empty:hidden">
         <VoiceNotice />
       </div>
-      <Lesson key={unit.id} unit={unit} next={next} />
+      <Lesson key={unit.id} unit={unit} notes={getUnitNotes(unit)} next={next} />
     </>
   );
 }

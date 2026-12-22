@@ -4,6 +4,9 @@ import { getUnits } from "@/data";
 import { EXAMS, getExam } from "@/data/exams";
 import { HSK_LEVELS, parseLevel } from "@/data/hsk-levels";
 import { STAGES } from "@/data/levels";
+import relations from "@/data/relations.json";
+import { getUnitNotes } from "@/data/word-notes";
+import { WORDS } from "@/data/words";
 import icons from "@/data/exams/icons.json";
 import { countChars, partQuestions, questionNumber } from "@/lib/exam";
 import type { ExamScene, ExamText } from "@/types/exam";
@@ -25,13 +28,13 @@ describe("curriculum data", () => {
     const units = HSK_LEVELS.flatMap(getUnits);
     for (const level of HSK_LEVELS)
       expect(getUnits(level).map((u) => u.order)).toEqual(getUnits(level).map((_, i) => i + 1));
-    const ids = [...units.map((u) => u.id), ...units.flatMap((u) => u.words.map((w) => w.id))];
+    const ids = [...units.map((u) => u.id), ...units.flatMap((u) => [...u.words, ...u.extra].map((w) => w.id))];
     expect(new Set(ids).size).toBe(ids.length);
   });
 
   const units = HSK_LEVELS.flatMap(getUnits);
   const sentences = units.flatMap((u) => [
-    ...u.words.map((w) => w.example),
+    ...[...u.words, ...u.extra].map((w) => w.example),
     ...u.grammar.flatMap((g) => g.examples),
     ...u.ordering.map((o) => o.sentence),
   ]);
@@ -44,8 +47,41 @@ describe("curriculum data", () => {
     }
   });
 
+  it("adds extra words to every unit, none of them from the HSK list", () => {
+    const core = new Set(units.flatMap((u) => u.words.map((w) => w.hanzi)));
+    const extra = units.flatMap((u) => u.extra);
+    for (const unit of units) {
+      expect(unit.extra.length, unit.id).toBeGreaterThanOrEqual(8);
+      for (const word of unit.extra) expect(word.id.startsWith(`plus${unit.level}-`), word.id).toBe(true);
+    }
+    expect(extra.filter((w) => core.has(w.hanzi)).map((w) => w.hanzi)).toEqual([]);
+    expect(new Set(extra.map((w) => w.hanzi)).size).toBe(extra.length);
+    expect(extra.filter((w) => !w.example.hanzi.includes(w.hanzi.replace(/儿$/, ""))).map((w) => w.hanzi)).toEqual([]);
+  });
+
+  it("only relates words that exist, and never a word to itself", () => {
+    const pairs = [...relations.antonyms, ...relations.synonyms];
+    const ids = [...pairs.flat(), ...Object.keys(relations.measures)];
+    expect(ids.filter((id) => !WORDS.has(id))).toEqual([]);
+    expect(pairs.filter(([a, b]) => a === b)).toEqual([]);
+  });
+
+  it("finds related words that share a character and its reading", () => {
+    const note = (hanzi: string) => {
+      const unit = units.find((u) => u.words.some((w) => w.hanzi === hanzi))!;
+      return getUnitNotes(unit)[unit.words.find((w) => w.hanzi === hanzi)!.id]!;
+    };
+    expect(note("大").antonyms.map((w) => w.hanzi)).toEqual(["小"]);
+    expect(note("书").measures).toEqual(["本"]);
+    expect(note("学校").family.map((w) => w.hanzi)).toContain("学生");
+    // 银行 (háng) must not bring in 行李 (xíng).
+    expect(note("银行").family.some((w) => w.hanzi.startsWith("行"))).toBe(false);
+  });
+
   it("gives every word and sentence pinyin that fits its characters", () => {
-    const wrong = [...units.flatMap((u) => u.words), ...sentences].filter((s) => !pinyinMatches(s.hanzi, s.pinyin));
+    const wrong = [...units.flatMap((u) => [...u.words, ...u.extra]), ...sentences].filter(
+      (s) => !pinyinMatches(s.hanzi, s.pinyin),
+    );
     expect(wrong).toEqual([]);
   });
 

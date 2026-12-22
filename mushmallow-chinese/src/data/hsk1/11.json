@@ -108,6 +108,146 @@
       "example": { "hanzi": "我住在北京。", "pinyin": "Wǒ zhù zài Běijīng.", "vi": "Tôi sống ở Bắc Kinh." }
     }
   ],
+  "extra": [
+    {
+      "id": "plus1-na-bian",
+      "hanzi": "哪边",
+      "pinyin": "nǎ biān",
+      "meaning": "bên nào",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "请问，车站在哪边？",
+        "pinyin": "Qǐngwèn, chēzhàn zài nǎ biān?",
+        "vi": "Xin hỏi, bến xe ở bên nào?"
+      }
+    },
+    {
+      "id": "plus1-wuli",
+      "hanzi": "屋里",
+      "pinyin": "wūlǐ",
+      "meaning": "trong nhà, trong phòng",
+      "hanViet": "ốc lý",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他在屋里看书。",
+        "pinyin": "Tā zài wūlǐ kàn shū.",
+        "vi": "Anh ấy đang đọc sách trong phòng."
+      }
+    },
+    {
+      "id": "plus1-gebi",
+      "hanzi": "隔壁",
+      "pinyin": "gébì",
+      "meaning": "bên cạnh, sát vách",
+      "hanViet": "cách bích",
+      "pos": ["noun"],
+      "example": { "hanzi": "他住在我隔壁。", "pinyin": "Tā zhù zài wǒ gébì.", "vi": "Anh ấy sống sát vách nhà tôi." }
+    },
+    {
+      "id": "plus1-loushang",
+      "hanzi": "楼上",
+      "pinyin": "lóushàng",
+      "meaning": "tầng trên",
+      "hanViet": "lâu thượng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的房间在楼上。",
+        "pinyin": "Wǒ de fángjiān zài lóushàng.",
+        "vi": "Phòng tôi ở tầng trên."
+      }
+    },
+    {
+      "id": "plus1-louxia",
+      "hanzi": "楼下",
+      "pinyin": "lóuxià",
+      "meaning": "tầng dưới",
+      "hanViet": "lâu hạ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "楼下有一个超市。",
+        "pinyin": "Lóuxià yǒu yí gè chāoshì.",
+        "vi": "Dưới nhà có một siêu thị."
+      }
+    },
+    {
+      "id": "plus1-jiali",
+      "hanzi": "家里",
+      "pinyin": "jiālǐ",
+      "meaning": "trong nhà, ở nhà",
+      "hanViet": "gia lý",
+      "pos": ["noun"],
+      "example": { "hanzi": "家里没有人。", "pinyin": "Jiālǐ méiyǒu rén.", "vi": "Trong nhà không có ai." }
+    },
+    {
+      "id": "plus1-weizhi",
+      "hanzi": "位置",
+      "pinyin": "wèizhì",
+      "meaning": "vị trí",
+      "hanViet": "vị trí",
+      "pos": ["noun"],
+      "example": { "hanzi": "这个位置很好。", "pinyin": "Zhège wèizhì hěn hǎo.", "vi": "Vị trí này rất tốt." }
+    },
+    {
+      "id": "plus1-weiyu",
+      "hanzi": "位于",
+      "pinyin": "wèiyú",
+      "meaning": "nằm ở",
+      "hanViet": "vị vu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "河内位于越南北部。",
+        "pinyin": "Hénèi wèiyú Yuènán běibù.",
+        "vi": "Hà Nội nằm ở miền Bắc Việt Nam."
+      }
+    },
+    {
+      "id": "plus1-zhuzhi",
+      "hanzi": "住址",
+      "pinyin": "zhùzhǐ",
+      "meaning": "địa chỉ nhà",
+      "hanViet": "trú chỉ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请写一下你的住址。",
+        "pinyin": "Qǐng xiě yíxià nǐ de zhùzhǐ.",
+        "vi": "Hãy viết địa chỉ nhà bạn."
+      }
+    },
+    {
+      "id": "plus1-jiaoluo",
+      "hanzi": "角落",
+      "pinyin": "jiǎoluò",
+      "meaning": "góc",
+      "hanViet": "giác lạc",
+      "pos": ["noun"],
+      "example": { "hanzi": "椅子在房间的角落。", "pinyin": "Yǐzi zài fángjiān de jiǎoluò.", "vi": "Ghế ở góc phòng." }
+    },
+    {
+      "id": "plus1-chu",
+      "hanzi": "处",
+      "pinyin": "chù",
+      "meaning": "nơi, chỗ",
+      "hanViet": "xứ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这是我的住处，不是别处。",
+        "pinyin": "Zhè shì wǒ de zhùchù, bú shì bié chù.",
+        "vi": "Đây là chỗ ở của tôi, không phải nơi khác."
+      }
+    },
+    {
+      "id": "plus1-dao-jia",
+      "hanzi": "到家",
+      "pinyin": "dào jiā",
+      "meaning": "về đến nhà",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我晚上八点到家。",
+        "pinyin": "Wǒ wǎnshang bā diǎn dào jiā.",
+        "vi": "Tám giờ tối tôi về đến nhà."
+      }
+    }
+  ],
   "grammar": [
     {
       "id": "hsk1-11-g1",

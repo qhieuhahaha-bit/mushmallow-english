@@ -41,6 +41,7 @@ Tạo project trên Vercel từ repo này, đặt **Root Directory** là `mushma
 - [x] Giai đoạn 4: Flashcard SRS và thi thử
 - [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
+- [x] 1.869 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 - [x] Giai đoạn 5: kiểm tra tổng thể
 
@@ -61,6 +62,7 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 - Nội dung học nằm trong `src/data/`, theo kiểu ở `src/types/content.ts`. Không viết nội dung bài học trong component.
 - `id` của bài và từ không được đổi sau khi phát hành, vì tiến độ người học trỏ tới `id`.
 - Phần tử chứa chữ Hán có `lang="zh-CN"`; Pinyin có `lang="zh-Latn-pinyin"`.
+- Từ mở rộng nằm trong `extra` của từng bài, `id` bắt đầu bằng `plus`, không tính vào tiến độ HSK. Trái nghĩa, gần nghĩa, lượng từ nằm trong `src/data/relations.json`; từ cùng chữ và câu ví dụ thêm được tự tìm trong `src/data/word-notes.ts`.
 - Dữ liệu người học lưu trong trình duyệt trước, có tài khoản thì được đồng bộ; đọc và ghi qua `createPersistentStore` (`src/lib/storage.ts`).
 - Số từ mỗi cấp theo HSK 3.0 (tổng 300 / 500 / 1.000 / 2.000 từ ở HSK 1 / 2 / 3 / 4), khai báo trong `src/data/levels.ts`. `id` của từ bắt đầu bằng cấp độ, ví dụ `hsk1-ni-hao`.
 - Dữ liệu nét chữ (`public/strokes/`) được `npm run strokes` chép từ gói `hanzi-writer-data` cho mọi chữ có trong `src/data/`. Lệnh này tự chạy trước `dev` và `build`.

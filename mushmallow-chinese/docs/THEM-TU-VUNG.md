@@ -53,3 +53,4 @@ File mẫu: `data-import/mau.csv`.
 - Không sửa tay `id`, và không sửa `src/data/hskN/index.ts` (file này tự tạo).
 - Câu trắc nghiệm và câu nghe được tự tạo từ danh sách từ. Dữ liệu nét chữ cũng tự chép khi chạy `dev` hoặc `build`.
 - Danh sách đề cương lấy từ gói mã nguồn mở `hsk3.1-syllabus`, không phải file của đơn vị tổ chức thi. Đã đối chiếu 2.000 từ HSK 1–4 (chữ, pinyin, cấp) với [đề cương HSK chính thức](https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf): trùng khớp.
+- Từ mở rộng (ngoài đề cương) thì thêm tay vào `extra` trong file JSON của bài, `id` dạng `plus4-ten-pinyin`. `npm run check` sẽ báo nếu trùng từ hoặc sai pinyin.

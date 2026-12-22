@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 
+import { ExtraWords } from "@/components/lesson/extra-words";
 import { GrammarTab } from "@/components/lesson/grammar-tab";
 import { PracticeTab } from "@/components/lesson/practice-tab";
 import { WordsTab } from "@/components/lesson/words-tab";
@@ -12,7 +13,7 @@ import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { finishTab, finishWords, LESSON_TABS, openTab, rememberPath, useProgress } from "@/lib/progress";
 import { unitHref } from "@/lib/routes";
-import type { Unit, UnitOutline } from "@/types/content";
+import type { Unit, UnitOutline, WordNote } from "@/types/content";
 import type { LessonTab } from "@/types/progress";
 
 const TAB_LABELS: Record<LessonTab, string> = {
@@ -24,7 +25,15 @@ const TAB_LABELS: Record<LessonTab, string> = {
 
 const isLessonTab = (value: string): value is LessonTab => value in TAB_LABELS;
 
-export function Lesson({ unit, next }: { unit: Unit; next: UnitOutline | null }) {
+export function Lesson({
+  unit,
+  notes,
+  next,
+}: {
+  unit: Unit;
+  notes: Record<string, WordNote>;
+  next: UnitOutline | null;
+}) {
   const progress = useProgress();
   const saved = progress?.units[unit.id];
   const [chosen, setChosen] = useState<LessonTab | null>(null);
@@ -64,7 +73,8 @@ export function Lesson({ unit, next }: { unit: Unit; next: UnitOutline | null })
           ))}
         </TabsList>
         <TabsContent value="words">
-          <WordsTab words={unit.words} />
+          <WordsTab words={unit.words} notes={notes} />
+          <ExtraWords words={unit.extra} />
         </TabsContent>
         <TabsContent value="writing">
           <WritingTab words={unit.words} />
@@ -86,7 +96,7 @@ export function Lesson({ unit, next }: { unit: Unit; next: UnitOutline | null })
               <p className="text-sm text-muted-foreground">
                 {isDone("words")
                   ? "Các từ này đã có trong danh sách ôn tập."
-                  : `Bấm xong sẽ thêm ${unit.words.length} từ vào danh sách ôn tập.`}
+                  : `Bấm xong sẽ thêm ${unit.words.length} từ HSK vào danh sách ôn tập.`}
               </p>
             )}
           </>

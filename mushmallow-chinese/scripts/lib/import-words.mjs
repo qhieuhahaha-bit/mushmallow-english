@@ -80,6 +80,7 @@ export function importWords(existing, rows) {
         mark: [...row.hanzi][0],
         description: "",
         words: [],
+        extra: [],
         grammar: [],
         ordering: [],
       };

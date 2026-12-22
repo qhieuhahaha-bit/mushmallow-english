@@ -30,7 +30,7 @@ export function UnitList({ units }: { units: UnitOutline[] }) {
                   </span>
                 </span>
                 <span className="block text-muted-foreground">
-                  {unit.wordCount} từ. {unit.description}
+                  {unit.wordCount} từ HSK, thêm {unit.extraCount} từ mở rộng. {unit.description}
                 </span>
               </span>
               {isUnitDone(saved) ? (

@@ -20,6 +20,7 @@ export type Question = ChoiceQuestion | OrderingQuestion;
 
 const MEANING_COUNT = 5;
 const LISTENING_COUNT = 4;
+const EXTRA_COUNT = 4;
 const OPTION_COUNT = 4;
 
 export function shuffle<T>(items: readonly T[], random: () => number): T[] {
@@ -60,7 +61,7 @@ function shuffleTokens(exercise: OrderingExercise, random: () => number): string
 
 /** One practice round. Listening is left out when the device cannot speak Chinese. */
 export function buildSession(
-  unit: Pick<Unit, "words" | "ordering">,
+  unit: Pick<Unit, "words" | "extra" | "ordering">,
   { audio, random = Math.random }: { audio: boolean; random?: () => number },
 ): Question[] {
   const choice = (type: ChoiceQuestion["type"], count: number): ChoiceQuestion[] =>
@@ -71,8 +72,18 @@ export function buildSession(
       .slice(0, count)
       .map((word) => ({ type, id: `${type}-${word.id}`, word, options: pickOptions(word, unit.words, random) }));
 
+  const extra = shuffle(unit.extra, random)
+    .slice(0, EXTRA_COUNT)
+    .map((word): ChoiceQuestion => ({
+      type: "meaning",
+      id: `meaning-${word.id}`,
+      word,
+      options: pickOptions(word, unit.extra, random),
+    }));
+
   return [
     ...choice("meaning", MEANING_COUNT),
+    ...extra,
     ...(audio ? choice("listening", LISTENING_COUNT) : []),
     ...unit.ordering.map((exercise): OrderingQuestion => ({
       type: "ordering",

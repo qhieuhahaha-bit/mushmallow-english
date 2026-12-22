@@ -12,4 +12,5 @@ export const UNIT_OUTLINE: UnitOutline[] = HSK_LEVELS.flatMap(getUnits).map((uni
   mark: unit.mark,
   description: unit.description,
   wordCount: unit.words.length,
+  extraCount: unit.extra.length,
 }));

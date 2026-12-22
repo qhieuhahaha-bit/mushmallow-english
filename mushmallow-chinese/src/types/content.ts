@@ -53,6 +53,21 @@ export interface Word {
   example: Sentence;
 }
 
+/** A word as it is mentioned next to another one. */
+export type WordLink = Pick<Word, "id" | "hanzi" | "pinyin" | "meaning">;
+
+/** What the rest of the vocabulary says about a word. */
+export interface WordNote {
+  antonyms: WordLink[];
+  synonyms: WordLink[];
+  /** Other words written with one of its characters, read the same way. */
+  family: WordLink[];
+  /** Measure words that go with it, e.g. "本". */
+  measures: string[];
+  /** Sentences from other places in the course that use it. */
+  sentences: Sentence[];
+}
+
 export interface GrammarPoint {
   id: string;
   title: string;
@@ -87,6 +102,8 @@ export interface Unit {
   mark: string;
   description: string;
   words: Word[];
+  /** Words on the same topic from outside the HSK 1–4 list. Optional for the learner; ids start with "plus". */
+  extra: Word[];
   grammar: GrammarPoint[];
   /** Meaning and listening questions are generated from `words`, so only these are written by hand. */
   ordering: OrderingExercise[];
@@ -95,6 +112,7 @@ export interface Unit {
 /** What lists and the dashboard need to know about a unit, without its content. */
 export type UnitOutline = Pick<Unit, "id" | "level" | "order" | "title" | "titleZh" | "mark" | "description"> & {
   wordCount: number;
+  extraCount: number;
 };
 
 /** 0 is the neutral tone. */

@@ -116,6 +116,135 @@
       "example": { "hanzi": "我有两个妹妹。", "pinyin": "Wǒ yǒu liǎng gè mèimei.", "vi": "Tôi có hai em gái." }
     }
   ],
+  "extra": [
+    {
+      "id": "plus1-diyi",
+      "hanzi": "第一",
+      "pinyin": "dìyī",
+      "meaning": "thứ nhất, đầu tiên",
+      "hanViet": "đệ nhất",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "今天是上课的第一天。",
+        "pinyin": "Jīntiān shì shàngkè de dìyī tiān.",
+        "vi": "Hôm nay là ngày đầu tiên đi học."
+      }
+    },
+    {
+      "id": "plus1-jianfa",
+      "hanzi": "减法",
+      "pinyin": "jiǎnfǎ",
+      "meaning": "phép trừ",
+      "hanViet": "giảm pháp",
+      "pos": ["noun"],
+      "example": { "hanzi": "孩子在学减法。", "pinyin": "Háizi zài xué jiǎnfǎ.", "vi": "Con đang học phép trừ." }
+    },
+    {
+      "id": "plus1-jiafa",
+      "hanzi": "加法",
+      "pinyin": "jiāfǎ",
+      "meaning": "phép cộng",
+      "hanViet": "gia pháp",
+      "pos": ["noun"],
+      "example": { "hanzi": "加法不难。", "pinyin": "Jiāfǎ bù nán.", "vi": "Phép cộng không khó." }
+    },
+    {
+      "id": "plus1-dengyu",
+      "hanzi": "等于",
+      "pinyin": "děngyú",
+      "meaning": "bằng (kết quả phép tính)",
+      "hanViet": "đẳng vu",
+      "pos": ["verb"],
+      "example": { "hanzi": "三加五等于八。", "pinyin": "Sān jiā wǔ děngyú bā.", "vi": "Ba cộng năm bằng tám." }
+    },
+    {
+      "id": "plus1-chengfa",
+      "hanzi": "乘法",
+      "pinyin": "chéngfǎ",
+      "meaning": "phép nhân",
+      "hanViet": "thừa pháp",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们今天学乘法。",
+        "pinyin": "Wǒmen jīntiān xué chéngfǎ.",
+        "vi": "Hôm nay chúng tôi học phép nhân."
+      }
+    },
+    {
+      "id": "plus1-shuangshu",
+      "hanzi": "双数",
+      "pinyin": "shuāngshù",
+      "meaning": "số chẵn",
+      "hanViet": "song số",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "二、四、六都是双数。",
+        "pinyin": "Èr, sì, liù dōu shì shuāngshù.",
+        "vi": "Hai, bốn, sáu đều là số chẵn."
+      }
+    },
+    {
+      "id": "plus1-danshu",
+      "hanzi": "单数",
+      "pinyin": "dānshù",
+      "meaning": "số lẻ",
+      "hanViet": "đơn số",
+      "pos": ["noun"],
+      "example": { "hanzi": "七是单数。", "pinyin": "Qī shì dānshù.", "vi": "Bảy là số lẻ." }
+    },
+    {
+      "id": "plus1-yao",
+      "hanzi": "幺",
+      "pinyin": "yāo",
+      "meaning": "số 1 (cách đọc số điện thoại, số phòng)",
+      "hanViet": "yêu",
+      "pos": ["numeral"],
+      "example": {
+        "hanzi": "我住三幺二房间。",
+        "pinyin": "Wǒ zhù sān yāo èr fángjiān.",
+        "vi": "Tôi ở phòng ba một hai."
+      }
+    },
+    {
+      "id": "plus1-shushu",
+      "hanzi": "数数",
+      "pinyin": "shǔshù",
+      "meaning": "đếm số",
+      "hanViet": "số số",
+      "pos": ["verb"],
+      "example": { "hanzi": "妹妹会数数了。", "pinyin": "Mèimei huì shǔshù le.", "vi": "Em gái biết đếm số rồi." }
+    },
+    {
+      "id": "plus1-lingdian",
+      "hanzi": "零点",
+      "pinyin": "língdiǎn",
+      "meaning": "0 giờ, nửa đêm",
+      "hanViet": "linh điểm",
+      "pos": ["noun"],
+      "example": { "hanzi": "火车零点开。", "pinyin": "Huǒchē língdiǎn kāi.", "vi": "Tàu chạy lúc 0 giờ." }
+    },
+    {
+      "id": "plus1-sa",
+      "hanzi": "仨",
+      "pinyin": "sā",
+      "meaning": "ba (người, cái; khẩu ngữ)",
+      "pos": ["numeral"],
+      "example": { "hanzi": "我们仨是好朋友。", "pinyin": "Wǒmen sā shì hǎo péngyou.", "vi": "Ba đứa tôi là bạn thân." }
+    },
+    {
+      "id": "plus1-di-er",
+      "hanzi": "第二",
+      "pinyin": "dì'èr",
+      "meaning": "thứ hai, thứ nhì",
+      "hanViet": "đệ nhị",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这是我第二次来。",
+        "pinyin": "Zhè shì wǒ dì'èr cì lái.",
+        "vi": "Đây là lần thứ hai tôi đến."
+      }
+    }
+  ],
   "grammar": [
     {
       "id": "hsk1-06-g1",
