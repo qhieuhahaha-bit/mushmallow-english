@@ -164,207 +164,206 @@
   },
   "questions": [
     {
-      "key": "ad-lmock-1-1-01",
-      "type": "sentence_completion",
+      "key": "ad-lmock-1-1h-01",
+      "type": "form_completion",
+      "group": "Questions 1–5: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "Surname: ___",
       "answer": [
         "Duarte"
       ],
-      "explanationVi": "D-U-A-R-T-E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần, không có E cuối.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "That's D-U-A-R-T-E"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "D-U-A-R-T-E."
+      }
     },
     {
-      "key": "ad-lmock-1-1-02",
-      "type": "sentence_completion",
-      "prompt": "Standard membership: £___ a month",
+      "key": "ad-lmock-1-1h-02",
+      "prompt": "Monthly cost of the plan without classes: £___",
+      "type": "form_completion",
       "answer": [
-        "38",
-        "thirty-eight",
-        "thirty eight"
+        "38"
       ],
-      "explanationVi": "ba mươi tám bảng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "55 là gói premium.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "thirty-eight pounds a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The standard one costs thirty-eight pounds a month"
+      }
     },
     {
-      "key": "ad-lmock-1-1-03",
-      "type": "sentence_completion",
-      "prompt": "Premium membership: £___ a month",
+      "key": "ad-lmock-1-1h-03",
+      "prompt": "One-off joining fee: £___",
+      "type": "form_completion",
       "answer": [
-        "55",
-        "fifty-five",
-        "fifty five"
+        "20"
       ],
-      "explanationVi": "năm mươi lăm bảng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Được miễn nếu đăng ký trước cuối tháng.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "fifty-five pounds a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lmock-1-1-04",
-      "type": "sentence_completion",
-      "prompt": "Joining fee: £___",
-      "answer": [
-        "20",
-        "twenty"
-      ],
-      "explanationVi": "hai mươi bảng.",
-      "skillTags": [
-        "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "a one-off fee of twenty pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "There is a one-off fee of twenty pounds"
+      }
     },
     {
-      "key": "ad-lmock-1-1-05",
-      "type": "sentence_completion",
-      "prompt": "Weekday opening time: ___ a.m.",
+      "key": "ad-lmock-1-1h-04",
+      "prompt": "Notice needed to cancel: one ___",
+      "type": "form_completion",
       "answer": [
-        "6",
-        "six"
+        "month"
       ],
-      "explanationVi": "sáu giờ sáng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Báo trước một tháng.",
       "skillTags": [
         "listening.form",
-        "listening.times"
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "you can cancel with one month's notice"
+      }
+    },
+    {
+      "key": "ad-lmock-1-1h-05",
+      "prompt": "Pool closed for cleaning on the first ___ morning of the month",
+      "type": "form_completion",
+      "answer": [
+        "Monday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thứ Hai đầu tháng.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s11",
-        "quote": "open at six in the morning on weekdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "on the first Monday morning of each month"
+      }
     },
     {
-      "key": "ad-lmock-1-1-06",
-      "type": "sentence_completion",
-      "prompt": "Weekend closing time: ___ p.m.",
-      "answer": [
-        "6",
-        "six"
-      ],
-      "explanationVi": "Bẫy: 10 giờ là ngày thường; cuối tuần đóng cửa lúc 6.",
-      "skillTags": [
-        "listening.form",
-        "listening.times"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s11",
-        "quote": "close at six"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lmock-1-1-07",
+      "key": "ad-lmock-1-1h-06",
       "type": "mcq",
-      "prompt": "How long is the free induction session?",
-      "answer": "45 minutes",
-      "explanationVi": "Bốn mươi lăm phút.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "prompt": "What must new members do before using the gym?",
+      "answer": "attend a session with a trainer",
+      "options": [
+        "have a medical check",
+        "book classes on the app",
+        "attend a session with a trainer"
       ],
-      "difficulty": 2,
+      "explanationVi": "Vì lý do an toàn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s13",
-        "quote": "forty-five minute session"
-      },
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "30 minutes",
-        "45 minutes",
-        "60 minutes"
-      ]
+        "quote": "every new member gets a free forty-five minute session with a trainer"
+      }
     },
     {
-      "key": "ad-lmock-1-1-08",
+      "key": "ad-lmock-1-1h-07",
+      "prompt": "What is said about Saturdays?",
       "type": "mcq",
-      "prompt": "Where must the induction be booked?",
-      "answer": "at the front desk",
-      "explanationVi": "Đặt ở quầy lễ tân.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "The gym is usually quieter after midday.",
+      "options": [
+        "The gym is usually quieter after midday.",
+        "Mid-morning is the best time.",
+        "The pool is closed."
       ],
-      "difficulty": 2,
+      "explanationVi": "\"calmer\" = quieter.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s13",
-        "quote": "book it at the front desk"
-      },
-      "options": [
-        "online",
-        "at the front desk",
-        "by phone"
-      ]
+        "ref": "s14",
+        "quote": "it's usually calmer after twelve"
+      }
     },
     {
-      "key": "ad-lmock-1-1-09",
+      "key": "ad-lmock-1-1h-08",
+      "prompt": "What can a recent bill be used for?",
       "type": "mcq",
-      "prompt": "Which membership includes classes?",
-      "answer": "premium",
-      "explanationVi": "Gói premium mới có lớp học.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "to show where Ana lives",
+      "options": [
+        "to get a student discount",
+        "to show where Ana lives",
+        "to prove who Ana is"
       ],
-      "difficulty": 2,
+      "explanationVi": "\"the second\" = proof of address.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s7",
-        "quote": "also gives you access to all the classes"
-      },
-      "options": [
-        "standard",
-        "premium",
-        "both"
-      ]
+        "ref": "s15",
+        "quote": "a recent bill for the second"
+      }
     },
     {
-      "key": "ad-lmock-1-1-10",
+      "key": "ad-lmock-1-1h-09",
+      "prompt": "What is an advantage of signing up in person?",
       "type": "mcq",
-      "prompt": "When will Ana visit the centre?",
-      "answer": "Saturday morning",
-      "explanationVi": "Thứ Bảy buổi sáng.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "A photo can be taken then.",
+      "options": [
+        "No identification is needed.",
+        "The joining fee is lower.",
+        "A photo can be taken then."
       ],
-      "difficulty": 2,
+      "explanationVi": "Chụp ảnh luôn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "we can take your photograph at the same time"
+      }
+    },
+    {
+      "key": "ad-lmock-1-1h-10",
+      "prompt": "What does the man confirm about bicycles?",
+      "type": "mcq",
+      "answer": "There is a lit space near the door.",
+      "options": [
+        "A lock is provided.",
+        "There is a lit space near the door.",
+        "They must be left at the station."
+      ],
+      "explanationVi": "Cạnh lối vào, có đèn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s16",
-        "quote": "I'll come in on Saturday morning"
-      },
-      "options": [
-        "Friday evening",
-        "Saturday morning",
-        "Sunday afternoon"
-      ]
+        "quote": "right beside the entrance, under a light"
+      }
     }
   ]
 }

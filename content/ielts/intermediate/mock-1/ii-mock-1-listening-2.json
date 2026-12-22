@@ -133,206 +133,206 @@
   },
   "questions": [
     {
-      "key": "ii-lmock-1-2-01",
+      "key": "ii-lmock-1-2h-01",
       "type": "mcq",
-      "prompt": "Where is the main exhibition?",
-      "answer": "on the first floor",
-      "explanationVi": "main exhibition ... on the first floor.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "The main exhibition about the history of the port is on the first floor"
-      },
       "group": "Questions 11–14: Choose the correct letter, A, B or C.",
+      "prompt": "What was the building used for originally?",
+      "answer": "storing a food product",
       "options": [
-        "on the ground floor",
-        "on the first floor",
-        "on the second floor"
-      ]
-    },
-    {
-      "key": "ii-lmock-1-2-02",
-      "type": "mcq",
-      "prompt": "Why does the guide recommend visiting the shipwreck exhibition in the afternoon?",
-      "answer": "It is quieter.",
-      "explanationVi": "afternoon, when it is quieter.",
-      "skillTags": [
-        "listening.mcq"
+        "storing a food product",
+        "housing sailors",
+        "repairing ships"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "when it is quieter"
-      },
-      "options": [
-        "It is cheaper.",
-        "It is quieter.",
-        "It is open longer."
-      ]
-    },
-    {
-      "key": "ii-lmock-1-2-03",
-      "type": "mcq",
-      "prompt": "How long does the short tour last?",
-      "answer": "40 minutes",
-      "explanationVi": "The short tour lasts forty minutes. Bẫy: 90 phút là tour dài.",
+      "explanationVi": "Kho thóc.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s5",
-        "quote": "The short tour lasts forty minutes"
-      },
-      "options": [
-        "30 minutes",
-        "40 minutes",
-        "90 minutes"
-      ]
+        "ref": "s2",
+        "quote": "once a warehouse for storing grain"
+      }
     },
     {
-      "key": "ii-lmock-1-2-04",
+      "key": "ii-lmock-1-2h-02",
+      "prompt": "Why does the guide advise an afternoon visit to the shipwreck exhibition?",
       "type": "mcq",
-      "prompt": "What must visitors do to join the long tour?",
-      "answer": "book in advance",
-      "explanationVi": "book it at the ticket office at least a day in advance.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "you need to book it at the ticket office at least a day in advance"
-      },
+      "answer": "There are fewer people.",
       "options": [
-        "pay by card",
-        "book in advance",
-        "bring a guide book"
-      ]
-    },
-    {
-      "key": "ii-lmock-1-2-05",
-      "type": "sentence_completion",
-      "prompt": "The shipwreck exhibition finishes at the end of ___.",
-      "answer": [
-        "November"
+        "The lighting is better.",
+        "School groups give talks then.",
+        "There are fewer people."
       ],
-      "explanationVi": "the end of November.",
+      "explanationVi": "Ít người hơn.",
       "skillTags": [
-        "listening.completion",
-        "listening.dates"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "finishes at the end of November"
-      },
-      "group": "Questions 15–20: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "visiting in the afternoon, when it is quieter"
+      }
     },
     {
-      "key": "ii-lmock-1-2-06",
-      "type": "sentence_completion",
-      "prompt": "Children under ___ must be with an adult.",
-      "answer": [
-        "5",
-        "five"
+      "key": "ii-lmock-1-2h-03",
+      "prompt": "What does the guide say about the volunteers in the children's room?",
+      "type": "mcq",
+      "answer": "They have interesting experiences to share.",
+      "options": [
+        "They have interesting experiences to share.",
+        "They look after children under five.",
+        "They write the information on the walls."
       ],
-      "explanationVi": "under five.",
+      "explanationVi": "Thuỷ thủ về hưu.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "they have far better stories than anything written on the walls"
+      }
+    },
+    {
+      "key": "ii-lmock-1-2h-04",
+      "prompt": "What is different about the long tour?",
+      "type": "mcq",
+      "answer": "It shows areas normally closed to visitors.",
+      "options": [
+        "It shows areas normally closed to visitors.",
+        "It begins every hour.",
+        "It costs extra."
+      ],
+      "explanationVi": "Cả hai tour đều gồm trong vé.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "The longer one goes into the storerooms, which the public don't otherwise see."
+      }
+    },
+    {
+      "key": "ii-lmock-1-2h-05",
+      "type": "form_completion",
+      "group": "Questions 15–20: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The long tour must be booked at least a ___ before.",
+      "answer": [
+        "day"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đặt trước một ngày.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s4",
-        "quote": "Children under five must be accompanied by an adult"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s5",
+        "quote": "at least a day in advance"
+      }
     },
     {
-      "key": "ii-lmock-1-2-07",
-      "type": "sentence_completion",
-      "prompt": "Audio guides cost £___.",
+      "key": "ii-lmock-1-2h-06",
+      "prompt": "Audio guides are offered in ___ languages.",
+      "type": "form_completion",
       "answer": [
-        "3",
-        "three"
+        "6",
+        "six"
       ],
-      "explanationVi": "three pounds.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu ngôn ngữ.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "They cost three pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Audio guides are available in six languages"
+      }
     },
     {
-      "key": "ii-lmock-1-2-08",
-      "type": "sentence_completion",
-      "prompt": "Students can get a ___ on audio guides.",
+      "key": "ii-lmock-1-2h-07",
+      "prompt": "A cheaper price is given to people with a ___ card.",
+      "type": "form_completion",
       "answer": [
-        "discount"
+        "student"
       ],
-      "explanationVi": "a discount if you show a student card.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thẻ sinh viên.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
         "quote": "you get a discount if you show a student card"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lmock-1-2-09",
-      "type": "sentence_completion",
-      "prompt": "Do not use a ___ in the shipwreck exhibition.",
+      "key": "ii-lmock-1-2h-08",
+      "prompt": "The path to the lighthouse follows the harbour ___.",
+      "type": "form_completion",
       "answer": [
-        "flash"
+        "wall"
       ],
-      "explanationVi": "do not use a flash.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đi khoảng mười phút.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "walk along the harbour wall"
+      }
+    },
+    {
+      "key": "ii-lmock-1-2h-09",
+      "prompt": "Flash is banned because strong light makes old ___ lose colour.",
+      "type": "form_completion",
+      "answer": [
+        "fabrics"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"them\" = fabrics.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "please do not use a flash"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Some of the fabrics are more than two hundred years old, and strong light fades them very quickly"
+      }
     },
     {
-      "key": "ii-lmock-1-2-10",
-      "type": "sentence_completion",
-      "prompt": "The last entry is at ___ p.m.",
+      "key": "ii-lmock-1-2h-10",
+      "prompt": "Latest time to enter the museum: ___",
+      "type": "form_completion",
       "answer": [
         "4.30",
-        "4:30",
-        "half past four",
-        "4.30pm",
-        "4:30pm",
-        "four thirty"
+        "4:30"
       ],
-      "explanationVi": "last entry is at four thirty.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "5.30 là giờ đóng cửa.",
       "skillTags": [
-        "listening.completion",
-        "listening.time"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
         "quote": "the last entry is at four thirty"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     }
   ]
 }

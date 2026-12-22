@@ -107,234 +107,267 @@
   },
   "questions": [
     {
-      "key": "ii-mock1-r-01",
+      "key": "ii-mock1-rh-01",
       "type": "matching_headings",
+      "group": "Questions 1–5: Choose the correct heading for paragraphs A–E.",
       "prompt": "Paragraph A",
-      "answer": "A story about the discovery of coffee",
-      "explanationVi": "Đoạn A kể truyền thuyết người chăn dê.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
+      "answer": "Legend and early use",
       "options": [
-        "The rise of coffee houses in Europe",
-        "A story about the discovery of coffee",
-        "Why coffee prices are rising",
-        "Coffee crossing the Arab world",
-        "Growing coffee in new places",
-        "Problems for the future of coffee",
-        "The best way to prepare coffee"
+        "Legend and early use",
+        "A social drink spreads through Arab cities",
+        "Meeting places for European minds and businesses",
+        "New plantations and their human cost",
+        "An uncertain future for growers and plants",
+        "The science of roasting",
+        "Why governments banned coffee for good",
+        "The health effects of caffeine"
       ],
-      "group": "Questions 21–25: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ii-mock1-r-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Coffee crossing the Arab world",
-      "explanationVi": "Đoạn B: Yemen, Mecca, Cairo và các quán cà phê.",
+      "explanationVi": "Truyền thuyết và cách dùng đầu tiên.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
       "difficulty": 3,
-      "options": [
-        "The rise of coffee houses in Europe",
-        "A story about the discovery of coffee",
-        "Why coffee prices are rising",
-        "Coffee crossing the Arab world",
-        "Growing coffee in new places",
-        "Problems for the future of coffee",
-        "The best way to prepare coffee"
-      ]
-    },
-    {
-      "key": "ii-mock1-r-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "The rise of coffee houses in Europe",
-      "explanationVi": "Đoạn C: quán cà phê ở Venice, London, Paris.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "The rise of coffee houses in Europe",
-        "A story about the discovery of coffee",
-        "Why coffee prices are rising",
-        "Coffee crossing the Arab world",
-        "Growing coffee in new places",
-        "Problems for the future of coffee",
-        "The best way to prepare coffee"
-      ]
-    },
-    {
-      "key": "ii-mock1-r-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Growing coffee in new places",
-      "explanationVi": "Đoạn D: cây cà phê được mang đến các vùng mới.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "The rise of coffee houses in Europe",
-        "A story about the discovery of coffee",
-        "Why coffee prices are rising",
-        "Coffee crossing the Arab world",
-        "Growing coffee in new places",
-        "Problems for the future of coffee",
-        "The best way to prepare coffee"
-      ]
-    },
-    {
-      "key": "ii-mock1-r-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Problems for the future of coffee",
-      "explanationVi": "Đoạn E: khó khăn hiện nay.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 3,
-      "options": [
-        "The rise of coffee houses in Europe",
-        "A story about the discovery of coffee",
-        "Why coffee prices are rising",
-        "Coffee crossing the Arab world",
-        "Growing coffee in new places",
-        "Problems for the future of coffee",
-        "The best way to prepare coffee"
-      ]
-    },
-    {
-      "key": "ii-mock1-r-06",
-      "type": "tfng",
-      "prompt": "The legend says a goat herder discovered coffee in Ethiopia.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A: an Ethiopian goat herder.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 3,
-      "group": "Questions 26–29: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
       "evidence": {
         "ref": "A",
         "quote": "an Ethiopian goat herder noticed"
       }
     },
     {
-      "key": "ii-mock1-r-07",
+      "key": "ii-mock1-rh-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "A social drink spreads through Arab cities",
+      "options": [
+        "Legend and early use",
+        "A social drink spreads through Arab cities",
+        "Meeting places for European minds and businesses",
+        "New plantations and their human cost",
+        "An uncertain future for growers and plants",
+        "The science of roasting",
+        "Why governments banned coffee for good",
+        "The health effects of caffeine"
+      ],
+      "explanationVi": "Cấm chỉ tạm thời nên \"for good\" sai.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Coffee houses opened and quickly became popular places"
+      }
+    },
+    {
+      "key": "ii-mock1-rh-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Meeting places for European minds and businesses",
+      "options": [
+        "Legend and early use",
+        "A social drink spreads through Arab cities",
+        "Meeting places for European minds and businesses",
+        "New plantations and their human cost",
+        "An uncertain future for growers and plants",
+        "The science of roasting",
+        "Why governments banned coffee for good",
+        "The health effects of caffeine"
+      ],
+      "explanationVi": "Quán cà phê châu Âu.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Some important businesses began in this way."
+      }
+    },
+    {
+      "key": "ii-mock1-rh-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "New plantations and their human cost",
+      "options": [
+        "Legend and early use",
+        "A social drink spreads through Arab cities",
+        "Meeting places for European minds and businesses",
+        "New plantations and their human cost",
+        "An uncertain future for growers and plants",
+        "The science of roasting",
+        "Why governments banned coffee for good",
+        "The health effects of caffeine"
+      ],
+      "explanationVi": "Đồn điền và lao động nô lệ.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "The expansion had a terrible human cost."
+      }
+    },
+    {
+      "key": "ii-mock1-rh-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "An uncertain future for growers and plants",
+      "options": [
+        "Legend and early use",
+        "A social drink spreads through Arab cities",
+        "Meeting places for European minds and businesses",
+        "New plantations and their human cost",
+        "An uncertain future for growers and plants",
+        "The science of roasting",
+        "Why governments banned coffee for good",
+        "The health effects of caffeine"
+      ],
+      "explanationVi": "Thách thức hiện nay.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "the industry faces serious challenges"
+      }
+    },
+    {
+      "key": "ii-mock1-rh-06",
       "type": "tfng",
-      "prompt": "All officials supported the opening of coffee houses.",
+      "group": "Questions 6–9: TRUE, FALSE or NOT GIVEN?",
+      "prompt": "The goat story was recorded soon after it was supposed to have happened.",
       "answer": "FALSE",
-      "explanationVi": "Đoạn B: một số quan chức lo ngại và cố đóng cửa.",
+      "explanationVi": "Nhiều thế kỷ sau.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
-        "ref": "B",
-        "quote": "a few tried to close them"
+        "ref": "A",
+        "quote": "The story was not written down until many centuries after the events"
       }
     },
     {
-      "key": "ii-mock1-r-08",
+      "key": "ii-mock1-rh-07",
+      "prompt": "Europeans welcomed coffee enthusiastically as soon as it arrived.",
       "type": "tfng",
-      "prompt": "Coffee houses in Paris were larger than those in London.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh kích thước.",
+      "answer": "FALSE",
+      "explanationVi": "Ban đầu nghi ngờ.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 3
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "At first some people in Europe regarded the dark liquid with suspicion"
+      }
     },
     {
-      "key": "ii-mock1-r-09",
+      "key": "ii-mock1-rh-08",
+      "prompt": "Edward Lloyd charged ship owners a fee to share news in his coffee house.",
       "type": "tfng",
-      "prompt": "Brazil grows about a third of the world's coffee today.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn D: about a third of the world's coffee.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói về phí.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "A London coffee house kept by Edward Lloyd, where ship owners exchanged news"
+      }
+    },
+    {
+      "key": "ii-mock1-rh-09",
+      "prompt": "Today Brazil produces more coffee than it did in the nineteenth century.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không so sánh sản lượng giữa hai thời kỳ.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "about a third of the world's coffee today"
+        "quote": "it still grows about a third of the world's coffee today"
       }
     },
     {
-      "key": "ii-mock1-r-10",
-      "type": "sentence_completion",
-      "prompt": "In England, coffee houses were sometimes called 'penny ___'.",
+      "key": "ii-mock1-rh-10",
+      "type": "summary_completion",
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD from the passage for each answer.",
+      "prompt": "Early Ethiopians mixed crushed berries with animal ___ as travel food.",
       "answer": [
-        "universities"
+        "fat"
       ],
-      "explanationVi": "Đoạn C: penny universities.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mỡ động vật.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
-        "ref": "C",
-        "quote": "penny universities"
-      },
-      "group": "Questions 30–33: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "ref": "A",
+        "quote": "mixing the crushed berries with animal fat"
+      }
     },
     {
-      "key": "ii-mock1-r-11",
-      "type": "sentence_completion",
-      "prompt": "Coffee houses became places to play ___ and listen to music.",
+      "key": "ii-mock1-rh-11",
+      "prompt": "Some officials feared that coffee houses encouraged talk about ___.",
+      "type": "summary_completion",
       "answer": [
-        "chess"
+        "politics"
       ],
-      "explanationVi": "Đoạn B: play chess.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bàn chính trị.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "B",
-        "quote": "play chess"
+        "quote": "encouraged people to discuss politics"
       }
     },
     {
-      "key": "ii-mock1-r-12",
-      "type": "sentence_completion",
-      "prompt": "Many coffee farmers earn very ___.",
+      "key": "ii-mock1-rh-12",
+      "prompt": "On some plantations the ___ became worn out after several years.",
+      "type": "summary_completion",
       "answer": [
-        "little"
+        "soil"
       ],
-      "explanationVi": "Đoạn E: earn very little.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"worn out\" = exhausted.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
-        "ref": "E",
-        "quote": "earn very little"
+        "ref": "D",
+        "quote": "the soil became exhausted"
       }
     },
     {
-      "key": "ii-mock1-r-13",
-      "type": "sentence_completion",
-      "prompt": "Researchers are working on plants that can survive in a warmer ___.",
+      "key": "ii-mock1-rh-13",
+      "prompt": "A fungus known as leaf ___ has damaged crops in several countries.",
+      "type": "summary_completion",
       "answer": [
-        "climate"
+        "rust"
       ],
-      "explanationVi": "Đoạn E: a warmer climate.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bệnh gỉ sắt lá.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 3,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "a warmer climate"
+        "quote": "a fungus called leaf rust"
       }
     }
   ]

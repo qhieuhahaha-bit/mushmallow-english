@@ -97,229 +97,267 @@
   },
   "questions": [
     {
-      "key": "ad-mock1-r-01",
+      "key": "ad-mock1-rh-01",
       "type": "matching_headings",
+      "group": "Questions 1–5: Choose the correct heading for paragraphs A–E.",
       "prompt": "Paragraph A",
-      "answer": "The popular claim and scientists' response",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Widely repeated but rejected",
       "options": [
-        "Why the belief remains popular",
-        "The popular claim and scientists' response",
-        "Where the idea may have come from",
-        "An argument from biology and energy",
-        "Evidence from imaging and injury",
-        "Why the claim is partly true"
+        "Widely repeated but rejected",
+        "What scans and injuries reveal",
+        "The cost of an idle organ",
+        "Fragments that grew into a legend",
+        "Why correction struggles to compete",
+        "Einstein's original research",
+        "How to train unused neurons",
+        "Sleep and the growth of intelligence"
       ],
-      "group": "Questions 21–25: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-mock1-r-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Evidence from imaging and injury",
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Đoạn A: niềm tin phổ biến và phản bác.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Why the belief remains popular",
-        "The popular claim and scientists' response",
-        "Where the idea may have come from",
-        "An argument from biology and energy",
-        "Evidence from imaging and injury",
-        "Why the claim is partly true"
-      ]
-    },
-    {
-      "key": "ad-mock1-r-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "An argument from biology and energy",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why the belief remains popular",
-        "The popular claim and scientists' response",
-        "Where the idea may have come from",
-        "An argument from biology and energy",
-        "Evidence from imaging and injury",
-        "Why the claim is partly true"
-      ]
-    },
-    {
-      "key": "ad-mock1-r-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Where the idea may have come from",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why the belief remains popular",
-        "The popular claim and scientists' response",
-        "Where the idea may have come from",
-        "An argument from biology and energy",
-        "Evidence from imaging and injury",
-        "Why the claim is partly true"
-      ]
-    },
-    {
-      "key": "ad-mock1-r-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Why the belief remains popular",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why the belief remains popular",
-        "The popular claim and scientists' response",
-        "Where the idea may have come from",
-        "An argument from biology and energy",
-        "Evidence from imaging and injury",
-        "Why the claim is partly true"
-      ]
-    },
-    {
-      "key": "ad-mock1-r-06",
-      "type": "tfng",
-      "prompt": "Neuroscientists regard the ten per cent claim as a myth.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "Yet neuroscientists regard it as a myth"
-      },
-      "group": "Questions 26–29: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-mock1-r-07",
-      "type": "tfng",
-      "prompt": "Many brain regions stop working completely during sleep.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B: nhiều vùng vẫn hoạt động.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "many areas continue to function"
+        "quote": "neuroscientists regard it as a myth"
       }
     },
     {
-      "key": "ad-mock1-r-08",
-      "type": "tfng",
-      "prompt": "The brain uses roughly twenty per cent of the body's energy.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "ad-mock1-rh-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "What scans and injuries reveal",
+      "options": [
+        "Widely repeated but rejected",
+        "What scans and injuries reveal",
+        "The cost of an idle organ",
+        "Fragments that grew into a legend",
+        "Why correction struggles to compete",
+        "Einstein's original research",
+        "How to train unused neurons",
+        "Sleep and the growth of intelligence"
       ],
-      "difficulty": 4,
+      "explanationVi": "Đoạn B: chụp não và tổn thương.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "virtually every region of the brain is active"
+      }
+    },
+    {
+      "key": "ad-mock1-rh-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "The cost of an idle organ",
+      "options": [
+        "Widely repeated but rejected",
+        "What scans and injuries reveal",
+        "The cost of an idle organ",
+        "Fragments that grew into a legend",
+        "Why correction struggles to compete",
+        "Einstein's original research",
+        "How to train unused neurons",
+        "Sleep and the growth of intelligence"
+      ],
+      "explanationVi": "Đoạn C: lý lẽ sinh học.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
         "quote": "consumes roughly twenty per cent of the body's energy"
       }
     },
     {
-      "key": "ad-mock1-r-09",
+      "key": "ad-mock1-rh-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Fragments that grew into a legend",
+      "options": [
+        "Widely repeated but rejected",
+        "What scans and injuries reveal",
+        "The cost of an idle organ",
+        "Fragments that grew into a legend",
+        "Why correction struggles to compete",
+        "Einstein's original research",
+        "How to train unused neurons",
+        "Sleep and the growth of intelligence"
+      ],
+      "explanationVi": "Đoạn D: nguồn gốc.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "they tend to accumulate from fragments of real findings"
+      }
+    },
+    {
+      "key": "ad-mock1-rh-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Why correction struggles to compete",
+      "options": [
+        "Widely repeated but rejected",
+        "What scans and injuries reveal",
+        "The cost of an idle organ",
+        "Fragments that grew into a legend",
+        "Why correction struggles to compete",
+        "Einstein's original research",
+        "How to train unused neurons",
+        "Sleep and the growth of intelligence"
+      ],
+      "explanationVi": "Đoạn E: vì sao khó sửa.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "Corrective information, by contrast, is rarely as appealing"
+      }
+    },
+    {
+      "key": "ad-mock1-rh-06",
       "type": "tfng",
-      "prompt": "The myth began in a single scientific paper published in 1950.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nêu một bài báo cụ thể.",
+      "group": "Questions 6–9: TRUE, FALSE or NOT GIVEN?",
+      "prompt": "There is a trustworthy record of Einstein making the ten per cent claim.",
+      "answer": "FALSE",
+      "explanationVi": "Không có ghi chép đáng tin.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "no reliable record shows that he ever said it"
+      }
     },
     {
-      "key": "ad-mock1-r-10",
-      "type": "sentence_completion",
-      "prompt": "Damage to almost any part of the brain tends to cause some form of ___.",
-      "answer": [
-        "impairment"
-      ],
-      "explanationVi": "Đoạn B.",
+      "key": "ad-mock1-rh-07",
+      "prompt": "It would be a sign of good health if all neurons fired together.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Đó là động kinh.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "some form of impairment"
-      },
-      "group": "Questions 30–33: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "something resembling simultaneous firing occurs during a seizure"
+      }
     },
     {
-      "key": "ad-mock1-r-11",
-      "type": "sentence_completion",
-      "prompt": "The brain accounts for about two per cent of body ___.",
-      "answer": [
-        "weight"
-      ],
-      "explanationVi": "Đoạn C.",
+      "key": "ad-mock1-rh-08",
+      "prompt": "The brain's energy consumption doubles during difficult tasks.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Chỉ tăng nhẹ.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "two per cent of body weight"
+        "quote": "the rate of consumption rises only modestly during demanding tasks"
       }
     },
     {
-      "key": "ad-mock1-r-12",
-      "type": "sentence_completion",
-      "prompt": "Only a fraction of ___ were seen to respond to a stimulus.",
-      "answer": [
-        "neurons"
-      ],
-      "explanationVi": "Đoạn D.",
+      "key": "ad-mock1-rh-09",
+      "prompt": "Glial cells were first identified by early twentieth-century writers on mental potential.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói ai phát hiện.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "only a fraction of neurons"
+        "quote": "nerve cells are greatly outnumbered by, or at least matched by, supporting cells known as glia"
       }
     },
     {
-      "key": "ad-mock1-r-13",
-      "type": "sentence_completion",
-      "prompt": "Debunking a belief is often harder than ___ it.",
+      "key": "ad-mock1-rh-10",
+      "type": "summary_completion",
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD from the passage for each answer.",
+      "prompt": "Surgeons stimulating the brain have found no large ___ areas.",
       "answer": [
-        "spreading"
+        "silent"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"areas\" = territories.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "have not discovered large silent territories"
+      }
+    },
+    {
+      "key": "ad-mock1-rh-11",
+      "prompt": "Circuits that get no ___ tend to be taken over for other uses.",
+      "type": "summary_completion",
+      "answer": [
+        "input"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không nhận tín hiệu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "neural circuits which receive no input"
+      }
+    },
+    {
+      "key": "ad-mock1-rh-12",
+      "prompt": "The myth's message is simple and ___.",
+      "type": "summary_completion",
+      "answer": [
+        "optimistic"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lạc quan.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "harder than spreading it"
+        "quote": "a simple, optimistic message"
+      }
+    },
+    {
+      "key": "ad-mock1-rh-13",
+      "prompt": "The writer suggests scientists should offer an ___ rather than only deny the myth.",
+      "type": "summary_completion",
+      "answer": [
+        "alternative"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đưa thông điệp thay thế.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "may do better by offering this alternative"
       }
     }
   ]

@@ -143,201 +143,221 @@
   },
   "questions": [
     {
-      "key": "t1-iu-lnature-reserve-01",
-      "type": "sentence_completion",
-      "prompt": "The reserve was established in ___.",
-      "answer": [
-        "1968",
-        "nineteen sixty-eight"
-      ],
-      "explanationVi": "nineteen sixty-eight.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "established in nineteen sixty-eight"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "t1-iu-lnature-reserve-02",
-      "type": "sentence_completion",
-      "prompt": "It protects a ___ that is home to over 200 bird species.",
-      "answer": [
-        "wetland"
-      ],
-      "explanationVi": "to protect the wetland.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "to protect the wetland"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-iu-lnature-reserve-03",
-      "type": "sentence_completion",
-      "prompt": "The red trail is ___ kilometres long.",
-      "answer": [
-        "2",
-        "two"
-      ],
-      "explanationVi": "two kilometres.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "at two kilometres"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-iu-lnature-reserve-04",
-      "type": "sentence_completion",
-      "prompt": "The yellow trail climbs to the viewpoint on ___ Hill.",
-      "answer": [
-        "Heron"
-      ],
-      "explanationVi": "Heron Hill.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "viewpoint on Heron Hill"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-iu-lnature-reserve-05",
-      "type": "sentence_completion",
-      "prompt": "Repairs to the blue trail should finish by the end of next ___.",
-      "answer": [
-        "month"
-      ],
-      "explanationVi": "the end of next month.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "by the end of next month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-iu-lnature-reserve-06",
+      "key": "t1-iu-lnature-reserveh-01",
       "type": "mcq",
-      "prompt": "Which trail is suitable for wheelchairs?",
-      "answer": "the red trail",
-      "explanationVi": "Đường đỏ.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "it is suitable for wheelchairs"
-      },
-      "group": "Questions 16–20: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why was the reserve created?",
+      "answer": "to stop a wetland from being turned into farmland",
       "options": [
-        "the red trail",
-        "the blue trail",
-        "the yellow trail"
-      ]
-    },
-    {
-      "key": "t1-iu-lnature-reserve-07",
-      "type": "mcq",
-      "prompt": "When is the best time to see otters?",
-      "answer": "at dawn or dusk",
-      "explanationVi": "Bình minh hoặc hoàng hôn.",
-      "skillTags": [
-        "listening.mcq"
+        "to stop a wetland from being turned into farmland",
+        "to provide grazing for cattle",
+        "to protect land damaged by floods"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "at dawn or dusk"
-      },
-      "options": [
-        "at midday",
-        "at dawn or dusk",
-        "at night"
-      ]
-    },
-    {
-      "key": "t1-iu-lnature-reserve-08",
-      "type": "mcq",
-      "prompt": "Who is the smaller bird hide reserved for?",
-      "answer": "photographers",
-      "explanationVi": "Dành cho nhiếp ảnh gia.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "reserved for photographers"
-      },
-      "options": [
-        "children",
-        "photographers",
-        "school groups"
-      ]
-    },
-    {
-      "key": "t1-iu-lnature-reserve-09",
-      "type": "mcq",
-      "prompt": "Why should visitors take their rubbish home?",
-      "answer": "There are no bins on the trails.",
-      "explanationVi": "Không có thùng rác.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "there are no bins on the trails"
-      },
-      "options": [
-        "There are no bins on the trails.",
-        "It is a fine.",
-        "Birds may eat it."
-      ]
-    },
-    {
-      "key": "t1-iu-lnature-reserve-10",
-      "type": "mcq",
-      "prompt": "What time does the visitor centre close in summer?",
-      "answer": "6 p.m.",
-      "explanationVi": "Mùa hè đóng cửa lúc sáu giờ; 4.30 là mùa đông.",
+      "explanationVi": "Chiến dịch chặn việc rút nước làm ruộng.",
       "skillTags": [
         "listening.mcq",
-        "listening.times"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "much of the land was being drained for farming"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-02",
+      "prompt": "What is the purpose of the cattle?",
+      "type": "mcq",
+      "answer": "They prevent plants from covering the water.",
+      "options": [
+        "They keep visitors away from nests.",
+        "They prevent plants from covering the water.",
+        "They are bred to raise money."
+      ],
+      "explanationVi": "Bò gặm lau sậy.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "their grazing stops the reeds from taking over the open water"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-03",
+      "prompt": "What does the guide say about the diversion?",
+      "type": "mcq",
+      "answer": "It makes the walk slightly longer.",
+      "options": [
+        "It is suitable for wheelchairs.",
+        "It makes the walk slightly longer.",
+        "It follows the fence."
+      ],
+      "explanationVi": "Lầy lội ở vài chỗ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "It adds about ten minutes"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-04",
+      "prompt": "What does the guide suggest about seeing otters?",
+      "type": "mcq",
+      "answer": "It is uncommon, even for staff.",
+      "options": [
+        "It is easiest from the car park hide.",
+        "It is certain in early spring.",
+        "It is uncommon, even for staff."
+      ],
+      "explanationVi": "Rất hiếm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "I can count my sightings on two hands"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-05",
+      "type": "matching_features",
+      "group": "What is said about each hide? Choose the correct answer.",
+      "prompt": "the larger hide",
+      "answer": "space for up to twenty people",
+      "options": [
+        "space for up to twenty people",
+        "must be reserved in advance",
+        "protected against rain",
+        "costs nothing",
+        "is lent for a deposit",
+        "can be hired by groups"
+      ],
+      "explanationVi": "Lều lớn cạnh hồ chính.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "holds up to twenty people"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-06",
+      "prompt": "the smaller hide",
+      "type": "matching_features",
+      "answer": "must be reserved in advance",
+      "options": [
+        "space for up to twenty people",
+        "must be reserved in advance",
+        "protected against rain",
+        "costs nothing",
+        "is lent for a deposit",
+        "can be hired by groups"
+      ],
+      "explanationVi": "Dành cho người chụp ảnh.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "you need to book it in advance"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-07",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why are dogs excluded?",
+      "answer": "Some birds build nests where dogs could disturb them.",
+      "options": [
+        "There is nowhere to put their waste.",
+        "Some birds build nests where dogs could disturb them.",
+        "Dogs frighten the cattle."
+      ],
+      "explanationVi": "Chim làm tổ dưới đất.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "several species here nest on the ground and are easily frightened"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-08",
+      "prompt": "What is special about the maps on sale?",
+      "type": "mcq",
+      "answer": "They can survive wet weather.",
+      "options": [
+        "They show the best places to see otters.",
+        "They can survive wet weather.",
+        "They are free to visitors."
+      ],
+      "explanationVi": "\"waterproof\" = chịu được mưa.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s8",
-        "quote": "at six during the summer months"
-      },
+        "quote": "The maps are printed on waterproof paper"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-09",
+      "prompt": "At what time does the centre close in winter?",
+      "type": "mcq",
+      "answer": "4.30",
       "options": [
-        "4.30 p.m.",
-        "6 p.m.",
-        "9 p.m."
-      ]
+        "9.00",
+        "4.30",
+        "6.00"
+      ],
+      "explanationVi": "6 giờ là mùa hè.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "It opens at nine and closes at four thirty in winter"
+      }
+    },
+    {
+      "key": "t1-iu-lnature-reserveh-10",
+      "prompt": "Where should you go to phone if you have a problem at the east lake?",
+      "type": "mcq",
+      "answer": "back towards the hide",
+      "options": [
+        "up to the viewpoint",
+        "to the visitor centre",
+        "back towards the hide"
+      ],
+      "explanationVi": "Sóng yếu ở hồ phía đông.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "walk back towards the hide before you ring"
+      }
     }
   ]
 }

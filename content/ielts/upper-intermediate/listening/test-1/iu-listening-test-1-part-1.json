@@ -189,206 +189,208 @@
   },
   "questions": [
     {
-      "key": "t1-iu-lconference-registration-01",
-      "type": "sentence_completion",
+      "key": "t1-iu-lconference-registrationh-01",
+      "type": "form_completion",
+      "group": "Complete the form. Write ONE WORD AND/OR A NUMBER.",
       "prompt": "Surname: ___",
       "answer": [
         "Kowalski"
       ],
-      "explanationVi": "K-O-W-A-L-S-K-I.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần K-O-W-A-L-S-K-I.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "That's K-O-W-A-L-S-K-I"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–6: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "Lena Kowalski."
+      }
     },
     {
-      "key": "t1-iu-lconference-registration-02",
-      "type": "sentence_completion",
+      "key": "t1-iu-lconference-registrationh-02",
       "prompt": "Organisation: Northern Institute of ___",
+      "type": "form_completion",
       "answer": [
         "Design"
       ],
-      "explanationVi": "Northern Institute of Design.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tên cũ là Northern Design School.",
       "skillTags": [
-        "listening.form"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "Northern Institute of Design"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "I'm a researcher at the Northern Institute of Design."
+      }
     },
     {
-      "key": "t1-iu-lconference-registration-03",
-      "type": "sentence_completion",
-      "prompt": "Conference dates: ___ to 6 November (start date)",
-      "answer": [
-        "4",
-        "4th",
-        "fourth",
-        "the 4th",
-        "the fourth"
+      "key": "t1-iu-lconference-registrationh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why does Lena attend only two days?",
+      "answer": "She has a teaching commitment.",
+      "options": [
+        "She has a teaching commitment.",
+        "The third day is fully booked.",
+        "Her department will not pay for it."
       ],
-      "explanationVi": "from the fourth.",
+      "explanationVi": "Lịch dạy ngày 6.",
       "skillTags": [
-        "listening.form",
-        "listening.dates"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s7",
-        "quote": "from the fourth to the sixth of November"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s8",
+        "quote": "I've got teaching on the sixth that I can't move"
+      }
     },
     {
-      "key": "t1-iu-lconference-registration-04",
-      "type": "sentence_completion",
-      "prompt": "Ticket chosen: ___-day ticket",
+      "key": "t1-iu-lconference-registrationh-04",
+      "type": "form_completion",
+      "group": "Complete the form. Write ONE WORD AND/OR A NUMBER.",
+      "prompt": "Price of the ticket she chooses: £___",
       "answer": [
-        "two",
-        "2"
+        "180"
       ],
-      "explanationVi": "the two-day ticket.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "240 là vé ba ngày.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s10",
-        "quote": "I'll take the two-day ticket"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-iu-lconference-registration-05",
-      "type": "sentence_completion",
-      "prompt": "Price: £___",
-      "answer": [
-        "180",
-        "one hundred and eighty",
-        "a hundred and eighty"
-      ],
-      "explanationVi": "one hundred and eighty pounds. Bẫy: 240 là vé đủ ba ngày.",
-      "skillTags": [
-        "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "one hundred and eighty pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "the two-day ticket is one hundred and eighty pounds"
+      }
     },
     {
-      "key": "t1-iu-lconference-registration-06",
-      "type": "sentence_completion",
-      "prompt": "Workshop: urban ___",
+      "key": "t1-iu-lconference-registrationh-05",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the man say about the dinner?",
+      "answer": "It is not included in the ticket price.",
+      "options": [
+        "It has already sold out.",
+        "It is not included in the ticket price.",
+        "It is compulsory for delegates."
+      ],
+      "explanationVi": "\"charged separately\" = không gồm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "which is charged separately"
+      }
+    },
+    {
+      "key": "t1-iu-lconference-registrationh-06",
+      "type": "form_completion",
+      "group": "Complete the form. Write ONE WORD AND/OR A NUMBER.",
+      "prompt": "Workshop chosen: urban ___",
       "answer": [
         "gardens"
       ],
-      "explanationVi": "urban gardens.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ba chủ đề khác bị bỏ qua.",
       "skillTags": [
-        "listening.form"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s11",
-        "quote": "urban gardens"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The most popular is on urban gardens"
+      }
     },
     {
-      "key": "t1-iu-lconference-registration-07",
-      "type": "mcq",
-      "prompt": "When is the urban gardens workshop?",
-      "answer": "the afternoon of the fifth",
-      "explanationVi": "Workshop vào chiều ngày 5.",
-      "skillTags": [
-        "listening.mcq",
-        "listening.dates"
+      "key": "t1-iu-lconference-registrationh-07",
+      "prompt": "Allergy: ___",
+      "type": "form_completion",
+      "answer": [
+        "nuts"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s11",
-        "quote": "the afternoon of the fifth"
-      },
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "the morning of the fourth",
-        "the afternoon of the fifth",
-        "the morning of the sixth"
-      ]
-    },
-    {
-      "key": "t1-iu-lconference-registration-08",
-      "type": "mcq",
-      "prompt": "What are Lena's dietary requirements?",
-      "answer": "vegetarian and allergic to nuts",
-      "explanationVi": "Ăn chay và dị ứng hạt.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ăn chay không phải dị ứng.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s14",
-        "quote": "I'm vegetarian, and I'm allergic to nuts"
-      },
-      "options": [
-        "vegetarian and allergic to nuts",
-        "vegan",
-        "gluten-free"
-      ]
+        "quote": "I'm allergic to nuts."
+      }
     },
     {
-      "key": "t1-iu-lconference-registration-09",
-      "type": "mcq",
-      "prompt": "What does the hotel offer to delegates?",
-      "answer": "a discount",
-      "explanationVi": "Giảm giá cho đại biểu.",
+      "key": "t1-iu-lconference-registrationh-08",
+      "prompt": "Hotel code: G-C-___",
+      "type": "form_completion",
+      "answer": [
+        "742"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Seven four two.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s15",
-        "quote": "offers a discount for delegates"
-      },
-      "options": [
-        "free breakfast",
-        "a discount",
-        "free parking"
-      ]
+        "quote": "which is G-C-seven-four-two"
+      }
     },
     {
-      "key": "t1-iu-lconference-registration-10",
+      "key": "t1-iu-lconference-registrationh-09",
       "type": "mcq",
-      "prompt": "When will the confirmation email arrive?",
-      "answer": "within two days",
-      "explanationVi": "Trong hai ngày.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What must Lena do to get the hotel reduction?",
+      "answer": "quote the code while making the reservation",
+      "options": [
+        "quote the code while making the reservation",
+        "show her badge on arrival",
+        "book through the conference office"
       ],
-      "difficulty": 2,
+      "explanationVi": "Phải đưa mã ngay khi đặt.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "the reduction only applies if you give the code at the time of booking"
+      }
+    },
+    {
+      "key": "t1-iu-lconference-registrationh-10",
+      "prompt": "What should Lena do if no confirmation comes?",
+      "type": "mcq",
+      "answer": "telephone and give the date of this call",
+      "options": [
+        "wait for the programme to arrive",
+        "fill in the online form again",
+        "telephone and give the date of this call"
+      ],
+      "explanationVi": "Gọi và nêu ngày hôm nay.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s17",
-        "quote": "within two days"
-      },
-      "options": [
-        "today",
-        "within two days",
-        "next week"
-      ]
+        "quote": "give us a call and quote today's date"
+      }
     }
   ]
 }

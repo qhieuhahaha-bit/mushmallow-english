@@ -384,212 +384,209 @@
   },
   "questions": [
     {
-      "key": "ib-lt1-21",
+      "key": "ib-lt1h-21",
       "type": "mcq",
-      "prompt": "How many students answered the questionnaire?",
-      "answer": "120",
-      "explanationVi": "Hai bạn hỏi 120 sinh viên. Bẫy: 200 là con số dự định ban đầu.",
-      "skillTags": [
-        "listening.mcq",
-        "listening.numbers",
-        "listening.distractor"
-      ],
-      "difficulty": 2,
+      "group": "Questions 21–24: Choose the correct letter, A, B or C.",
+      "prompt": "Why did the students question fewer people than planned?",
+      "answer": "They ran short of time.",
       "options": [
-        "100",
-        "120",
-        "200"
+        "The tutor advised a smaller number.",
+        "Many people refused to answer.",
+        "They ran short of time."
       ],
-      "group": "Questions 21–25: Choose the correct letter, A, B or C.",
-      "evidence": {
-        "ref": "s2",
-        "quote": "we asked one hundred and twenty students"
-      }
-    },
-    {
-      "key": "ib-lt1-22",
-      "type": "mcq",
-      "prompt": "How do most students travel to college?",
-      "answer": "by bus",
-      "explanationVi": "\"the biggest group, about forty percent, come by bus\". Bẫy: hai bạn từng nghĩ đa số đi bộ.",
+      "explanationVi": "Kế hoạch 200 người.",
       "skillTags": [
         "listening.mcq",
         "listening.distractor"
-      ],
-      "difficulty": 2,
-      "options": [
-        "on foot",
-        "by bus",
-        "by bicycle"
-      ],
-      "evidence": {
-        "ref": "s5",
-        "quote": "the biggest group, about forty percent, come by bus"
-      }
-    },
-    {
-      "key": "ib-lt1-23",
-      "type": "mcq",
-      "prompt": "What is the main reason students do not cycle?",
-      "answer": "The roads are not safe.",
-      "explanationVi": "\"the roads are too dangerous\". Chỗ để xe \"wasn't the main reason\".",
-      "skillTags": [
-        "listening.mcq",
-        "listening.paraphrase"
       ],
       "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "but we didn't have enough time"
+      }
+    },
+    {
+      "key": "ib-lt1h-22",
+      "prompt": "What surprised the students about their results?",
+      "type": "mcq",
+      "answer": "Bus travel was more common than walking.",
       "options": [
-        "The college is too far away.",
-        "The roads are not safe.",
-        "There is nowhere to leave bikes."
+        "Cycling was the most popular choice.",
+        "Nobody travelled by car.",
+        "Bus travel was more common than walking."
       ],
+      "explanationVi": "40% đi xe buýt, chỉ 25% đi bộ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "We were surprised, because we thought most students would walk."
+      }
+    },
+    {
+      "key": "ib-lt1h-23",
+      "prompt": "What is the main thing that stops students cycling?",
+      "type": "mcq",
+      "answer": "concern about safety",
+      "options": [
+        "concern about safety",
+        "nowhere to leave bicycles",
+        "the steep road home"
+      ],
+      "explanationVi": "Chỗ để xe và đồi chỉ là lý do phụ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s8",
         "quote": "Most of them said the roads are too dangerous."
       }
     },
     {
-      "key": "ib-lt1-24",
-      "type": "mcq",
+      "key": "ib-lt1h-24",
       "prompt": "Why do some students drive?",
-      "answer": "Buses to their homes are not frequent.",
-      "explanationVi": "\"the buses don't run very often\" = xe buýt không chạy thường xuyên (not frequent).",
+      "type": "mcq",
+      "answer": "Public transport from where they live is infrequent.",
+      "options": [
+        "The college offers free parking.",
+        "They live too close to use the bus.",
+        "Public transport from where they live is infrequent."
+      ],
+      "explanationVi": "\"infrequent\" = don't run very often.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
       "difficulty": 3,
-      "options": [
-        "They live in the town centre.",
-        "Buses to their homes are not frequent.",
-        "They have early classes."
-      ],
       "evidence": {
         "ref": "s11",
-        "quote": "the buses don't run very often"
+        "quote": "villages where the buses don't run very often"
       }
     },
     {
-      "key": "ib-lt1-25",
-      "type": "mcq",
-      "prompt": "How will they show their results?",
-      "answer": "in a pie chart",
-      "explanationVi": "Cả hai chọn biểu đồ tròn; bảng \"would have too many numbers\".",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 1,
+      "key": "ib-lt1h-25",
+      "type": "matching_features",
+      "group": "Questions 25–30: Who does or did each of the following? Choose Tom, Lisa or both.",
+      "prompt": "suggesting the type of graphic",
+      "answer": "Tom",
       "options": [
-        "in a table",
-        "in a pie chart",
-        "in a bar chart"
+        "Tom",
+        "Lisa",
+        "both Tom and Lisa"
       ],
+      "explanationVi": "Tom nói trước, Lisa đồng ý.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s13",
         "quote": "I think we should use a pie chart."
       }
     },
     {
-      "key": "ib-lt1-26",
+      "key": "ib-lt1h-26",
+      "prompt": "writing the opening section",
       "type": "matching_features",
-      "prompt": "write the introduction",
       "answer": "Lisa",
-      "explanationVi": "Lisa: \"I'll write the introduction\".",
-      "skillTags": [
-        "listening.matching"
-      ],
-      "difficulty": 1,
       "options": [
         "Tom",
         "Lisa",
-        "Tom and Lisa together"
+        "both Tom and Lisa"
       ],
-      "group": "Questions 26–30: Who will do each task? Choose A, B or C.",
+      "explanationVi": "Người viết bảng hỏi là Lisa (lời của Lisa).",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s16",
-        "quote": "I'll write the introduction"
+        "quote": "I'll write the introduction, because I wrote the questionnaire."
       }
     },
     {
-      "key": "ib-lt1-27",
+      "key": "ib-lt1h-27",
+      "prompt": "producing the chart",
       "type": "matching_features",
-      "prompt": "make the chart",
       "answer": "Tom",
-      "explanationVi": "Tom: \"I'll make the pie chart.\"",
-      "skillTags": [
-        "listening.matching"
-      ],
-      "difficulty": 1,
       "options": [
         "Tom",
         "Lisa",
-        "Tom and Lisa together"
+        "both Tom and Lisa"
       ],
+      "explanationVi": "Tom nói mình dùng phần mềm giỏi hơn Lisa, nên Tom vẽ.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s17",
-        "quote": "I'll make the pie chart."
+        "quote": "I'm better with the computer program than Lisa."
       }
     },
     {
-      "key": "ib-lt1-28",
+      "key": "ib-lt1h-28",
+      "prompt": "writing the final section",
       "type": "matching_features",
-      "prompt": "write the conclusion",
-      "answer": "Tom and Lisa together",
-      "explanationVi": "\"We'll write the conclusion together\".",
+      "answer": "both Tom and Lisa",
+      "options": [
+        "Tom",
+        "Lisa",
+        "both Tom and Lisa"
+      ],
+      "explanationVi": "Cả hai cùng viết.",
       "skillTags": [
         "listening.matching"
       ],
-      "difficulty": 2,
-      "options": [
-        "Tom",
-        "Lisa",
-        "Tom and Lisa together"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s18",
-        "quote": "We'll write the conclusion together"
+        "quote": "We'll write the conclusion together, I think."
       }
     },
     {
-      "key": "ib-lt1-29",
+      "key": "ib-lt1h-29",
+      "prompt": "giving the talk to the class",
       "type": "matching_features",
-      "prompt": "give the presentation",
       "answer": "Lisa",
-      "explanationVi": "Tom nói \"Lisa is going to give the presentation\". Người nói là Tom nhưng người làm là Lisa.",
-      "skillTags": [
-        "listening.matching",
-        "listening.distractor"
-      ],
-      "difficulty": 2,
       "options": [
         "Tom",
         "Lisa",
-        "Tom and Lisa together"
+        "both Tom and Lisa"
       ],
+      "explanationVi": "Lisa nói tốt hơn.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s21",
         "quote": "Lisa is going to give the presentation."
       }
     },
     {
-      "key": "ib-lt1-30",
+      "key": "ib-lt1h-30",
+      "prompt": "dealing with the audience's questions",
       "type": "matching_features",
-      "prompt": "answer questions from the class",
       "answer": "Tom",
-      "explanationVi": "Lisa nói \"Tom will answer the questions at the end\".",
-      "skillTags": [
-        "listening.matching",
-        "listening.distractor"
-      ],
-      "difficulty": 2,
       "options": [
         "Tom",
         "Lisa",
-        "Tom and Lisa together"
+        "both Tom and Lisa"
       ],
+      "explanationVi": "Tom hiểu số liệu nhất.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s22",
-        "quote": "Tom will answer the questions at the end"
+        "quote": "But Tom will answer the questions at the end"
       }
     }
   ]

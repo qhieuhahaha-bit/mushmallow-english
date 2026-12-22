@@ -310,206 +310,207 @@
   },
   "questions": [
     {
-      "key": "ib-mk1-01",
+      "key": "ib-mk1h-01",
       "type": "form_completion",
+      "group": "Questions 1–5: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "Surname: ___",
       "answer": [
         "Okafor"
       ],
-      "explanationVi": "Đánh vần O-K-A-F-O-R.",
-      "skillTags": [
-        "listening.form",
-        "listening.spelling"
-      ],
-      "difficulty": 2,
-      "group": "Questions 1–6: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "evidence": {
-        "ref": "s4",
-        "quote": "O-K-A-F-O-R"
-      }
-    },
-    {
-      "key": "ib-mk1-02",
-      "type": "form_completion",
-      "prompt": "Address: 42 ___ Lane",
-      "answer": [
-        "Marsh"
-      ],
-      "explanationVi": "Bẫy: Ben nói rõ không phải March mà là Marsh (S-H).",
+      "explanationVi": "Đánh vần, không có chữ C.",
       "skillTags": [
         "listening.form",
-        "listening.spelling",
         "listening.distractor"
       ],
       "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "O-K-A-F-O-R."
+      }
+    },
+    {
+      "key": "ib-mk1h-02",
+      "prompt": "Address: 42 ___ Lane",
+      "type": "form_completion",
+      "answer": [
+        "Marsh"
+      ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Marsh, không phải March.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "s6",
         "quote": "Not March, Marsh, with an S-H."
       }
     },
     {
-      "key": "ib-mk1-03",
+      "key": "ib-mk1h-03",
+      "prompt": "Proof of address shown today: a ___ bill",
       "type": "form_completion",
-      "prompt": "Date of birth: 14th ___ 2006",
-      "answer": [
-        "May"
-      ],
-      "explanationVi": "\"The 14th of May, 2006.\"",
-      "skillTags": [
-        "listening.form",
-        "listening.dates"
-      ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "evidence": {
-        "ref": "s10",
-        "quote": "The 14th of May, 2006."
-      }
-    },
-    {
-      "key": "ib-mk1-04",
-      "type": "form_completion",
-      "prompt": "Proof of address: a ___ bill",
       "answer": [
         "gas"
       ],
-      "explanationVi": "Thủ thư nêu hai ví dụ (bank letter, gas bill); Ben đưa gas bill.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thư ngân hàng cũng được nhưng anh mang hoá đơn gas.",
       "skillTags": [
         "listening.form",
         "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "evidence": {
         "ref": "s12",
         "quote": "I've got a gas bill with me."
       }
     },
     {
-      "key": "ib-mk1-05",
+      "key": "ib-mk1h-04",
+      "prompt": "Maximum number of books on an adult card: ___",
       "type": "form_completion",
-      "prompt": "Maximum number of books: ___",
       "answer": [
         "12",
         "twelve"
       ],
-      "explanationVi": "\"you can borrow up to twelve books at a time\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"up to\" = tối đa.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 2,
       "evidence": {
         "ref": "s13",
-        "quote": "you can borrow up to twelve books at a time"
+        "quote": "borrow up to twelve books at a time"
       }
     },
     {
-      "key": "ib-mk1-06",
-      "type": "form_completion",
+      "key": "ib-mk1h-05",
       "prompt": "Loan period: ___ weeks",
+      "type": "form_completion",
       "answer": [
         "3",
         "three"
       ],
-      "explanationVi": "\"Three weeks.\"",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ba tuần, gia hạn online.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 2,
       "evidence": {
         "ref": "s15",
         "quote": "Three weeks."
       }
     },
     {
-      "key": "ib-mk1-07",
+      "key": "ib-mk1h-06",
       "type": "mcq",
-      "prompt": "How much does it cost to borrow a DVD?",
-      "answer": "£1.50",
-      "explanationVi": "\"DVDs cost one pound fifty each for a week\".",
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "prompt": "When can a book NOT be renewed?",
+      "answer": "when another reader is waiting for it",
+      "options": [
+        "when it was borrowed from another branch",
+        "when another reader is waiting for it",
+        "after it has been renewed once"
+      ],
+      "explanationVi": "\"reserved\" = người khác đang chờ.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 1,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "If somebody else has reserved the book"
+      }
+    },
+    {
+      "key": "ib-mk1h-07",
+      "prompt": "What does the woman say about DVDs?",
+      "type": "mcq",
+      "answer": "There is a charge for borrowing them.",
       "options": [
-        "£1.00",
-        "£1.50",
-        "£5.00"
+        "They are kept for three weeks.",
+        "There is a charge for borrowing them.",
+        "Few of them are in other languages."
       ],
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "explanationVi": "Mất phí, mượn một tuần.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s17",
-        "quote": "DVDs cost one pound fifty each for a week."
+        "quote": "DVDs cost one pound fifty each for a week"
       }
     },
     {
-      "key": "ib-mk1-08",
+      "key": "ib-mk1h-08",
+      "prompt": "What is the best advice about the study room?",
       "type": "mcq",
-      "prompt": "Where is the study room?",
-      "answer": "next to the computer room",
-      "explanationVi": "\"next to the computer room, not the café\".",
+      "answer": "arrive early to get a preferred seat",
+      "options": [
+        "bring food for long sessions",
+        "reserve a seat online",
+        "arrive early to get a preferred seat"
+      ],
+      "explanationVi": "Không cần đặt, không được ăn.",
       "skillTags": [
         "listening.mcq",
         "listening.distractor"
       ],
-      "difficulty": 2,
-      "options": [
-        "next to the café",
-        "next to the computer room",
-        "on the ground floor"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s19",
-        "quote": "It's next to the computer room, not the café"
+        "quote": "it gets busy after school, so come early"
       }
     },
     {
-      "key": "ib-mk1-09",
+      "key": "ib-mk1h-09",
+      "prompt": "What can Ben do on a Sunday?",
       "type": "mcq",
-      "prompt": "When is the library open on Sundays?",
-      "answer": "from 1 p.m. to 5 p.m.",
-      "explanationVi": "\"Only in the afternoon, from one until five.\" 8 giờ là giờ đóng cửa ngày thường.",
+      "answer": "visit the library for part of the day",
+      "options": [
+        "visit the library for part of the day",
+        "only return books",
+        "use it until eight in the evening"
+      ],
+      "explanationVi": "Chỉ buổi chiều.",
       "skillTags": [
         "listening.mcq",
-        "listening.time",
         "listening.distractor"
       ],
-      "difficulty": 2,
-      "options": [
-        "all day",
-        "from 1 p.m. to 5 p.m.",
-        "until 8 p.m."
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s21",
         "quote": "Only in the afternoon, from one until five."
       }
     },
     {
-      "key": "ib-mk1-10",
+      "key": "ib-mk1h-10",
+      "prompt": "Why does Ben choose the book club?",
       "type": "mcq",
-      "prompt": "Which club will Ben probably join?",
-      "answer": "the book club",
-      "explanationVi": "Ben chơi cờ không giỏi nên chọn book club.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
+      "answer": "He does not feel confident about the other activity.",
       "options": [
-        "the chess club",
-        "the book club",
-        "a film club"
+        "He does not feel confident about the other activity.",
+        "The other club does not accept beginners.",
+        "It meets on a more convenient day."
       ],
+      "explanationVi": "Câu lạc bộ cờ vẫn dạy người mới.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s24",
-        "quote": "I think I'll try the book club."
+        "quote": "I'm not very good at chess. I think I'll try the book club."
       }
     }
   ]

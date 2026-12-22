@@ -368,202 +368,204 @@
   },
   "questions": [
     {
-      "key": "ib-lt1-01",
+      "key": "ib-lt1h-01",
       "type": "form_completion",
-      "prompt": "Type of class: ___ cooking",
+      "group": "Questions 1–6: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Style of food chosen: ___",
       "answer": [
         "Thai"
       ],
-      "explanationVi": "Anna chọn lớp Thái. Bẫy: \"Italian\" được nhắc trước nhưng chị đã học năm ngoái.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Italian được nhắc nhưng chị đã học năm ngoái.",
       "skillTags": [
         "listening.form",
         "listening.distractor"
       ],
-      "difficulty": 1,
-      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "I'd like the Thai class this time"
       }
     },
     {
-      "key": "ib-lt1-02",
+      "key": "ib-lt1h-02",
+      "prompt": "Evening of the class: ___",
       "type": "form_completion",
-      "prompt": "Day: ___ evenings",
       "answer": [
         "Wednesday"
       ],
-      "explanationVi": "Bẫy: poster ghi Tuesday nhưng kỳ này đổi sang Wednesday.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Poster ghi Tuesday nhưng đã đổi.",
       "skillTags": [
         "listening.form",
         "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "evidence": {
         "ref": "s7",
         "quote": "but now it's Wednesday"
       }
     },
     {
-      "key": "ib-lt1-03",
+      "key": "ib-lt1h-03",
+      "prompt": "First lesson: ___ October",
       "type": "form_completion",
-      "prompt": "Length of course: ___ weeks",
       "answer": [
-        "6",
-        "six"
+        "3rd",
+        "3"
       ],
-      "explanationVi": "\"It's six weeks.\"",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"6\" là số tuần, không phải ngày.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "It's six weeks."
+        "quote": "The first class is on the 3rd of October."
       }
     },
     {
-      "key": "ib-lt1-04",
+      "key": "ib-lt1h-04",
+      "prompt": "Total fee: £___",
       "type": "form_completion",
-      "prompt": "Cost: £___",
       "answer": [
-        "85",
-        "eighty-five"
+        "85"
       ],
-      "explanationVi": "\"The full course is 85 pounds.\"",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Giá trọn khoá, gồm nguyên liệu.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "difficulty": 2,
       "evidence": {
         "ref": "s11",
         "quote": "The full course is 85 pounds."
       }
     },
     {
-      "key": "ib-lt1-05",
+      "key": "ib-lt1h-05",
+      "prompt": "Item students must bring: an ___",
       "type": "form_completion",
-      "prompt": "Students must bring: an ___",
       "answer": [
         "apron"
       ],
-      "explanationVi": "\"Just an apron, please.\" Dao và nồi chảo đã có sẵn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dao và nồi đã có sẵn.",
       "skillTags": [
-        "listening.form"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "evidence": {
         "ref": "s13",
         "quote": "Just an apron, please."
       }
     },
     {
-      "key": "ib-lt1-06",
+      "key": "ib-lt1h-06",
+      "prompt": "Room is located behind the ___ hall",
       "type": "form_completion",
-      "prompt": "Surname: ___",
       "answer": [
-        "Brennan"
+        "sports"
       ],
-      "explanationVi": "Đánh vần B-R-E-N-N-A-N (hai chữ N ở giữa).",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không phải toà nhà chính.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "evidence": {
-        "ref": "s18",
-        "quote": "B-R-E-N-N-A-N"
-      }
-    },
-    {
-      "key": "ib-lt1-07",
-      "type": "mcq",
-      "prompt": "Where is the class?",
-      "answer": "in the kitchen behind the sports hall",
-      "explanationVi": "Bẫy: Anna đoán \"main building\" nhưng lễ tân nói \"No\".",
-      "skillTags": [
-        "listening.mcq",
         "listening.distractor"
       ],
       "difficulty": 2,
-      "options": [
-        "in the main building",
-        "in the sports hall",
-        "in the kitchen behind the sports hall"
-      ],
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
       "evidence": {
         "ref": "s15",
-        "quote": "it's in the kitchen behind the sports hall"
+        "quote": "in the kitchen behind the sports hall"
       }
     },
     {
-      "key": "ib-lt1-08",
+      "key": "ib-lt1h-07",
       "type": "mcq",
-      "prompt": "How did Anna first hear about the class?",
-      "answer": "from her neighbour",
-      "explanationVi": "\"my neighbour told me about it first\". Poster là nguồn thứ hai.",
+      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
+      "prompt": "What does the receptionist say about places on the course?",
+      "answer": "Only a few are left.",
+      "options": [
+        "There is already a waiting list.",
+        "It has just become full.",
+        "Only a few are left."
+      ],
+      "explanationVi": "Danh sách chờ là chuyện hồi mùa xuân.",
       "skillTags": [
         "listening.mcq",
         "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s17",
+        "quote": "We've only got three places left"
+      }
+    },
+    {
+      "key": "ib-lt1h-08",
+      "prompt": "How did Anna first learn about the class?",
+      "type": "mcq",
+      "answer": "through someone living near her",
       "options": [
-        "from a poster",
-        "from her neighbour",
-        "from the website"
+        "through someone living near her",
+        "from the centre's website",
+        "from an advertisement on a wall"
       ],
+      "explanationVi": "\"neighbour\" = người sống gần; poster đến sau.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s22",
         "quote": "my neighbour told me about it first"
       }
     },
     {
-      "key": "ib-lt1-09",
+      "key": "ib-lt1h-09",
+      "prompt": "What will the teacher do for Anna?",
       "type": "mcq",
-      "prompt": "What food can Anna not eat?",
-      "answer": "peanuts",
-      "explanationVi": "\"I can't eat peanuts.\"",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 1,
+      "answer": "prepare another version of some dishes",
       "options": [
-        "fish",
-        "peanuts",
-        "eggs"
+        "give her a list of foods to avoid",
+        "ask her to bring her own ingredients",
+        "prepare another version of some dishes"
       ],
+      "explanationVi": "Vì chị dị ứng lạc.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s24",
-        "quote": "I can't eat peanuts."
+        "ref": "s25",
+        "quote": "so he'll make a different version for you"
       }
     },
     {
-      "key": "ib-lt1-10",
+      "key": "ib-lt1h-10",
+      "prompt": "When must Anna pay?",
       "type": "mcq",
-      "prompt": "How will Anna pay?",
-      "answer": "online",
-      "explanationVi": "\"I'll pay online tonight\". Bẫy: không được trả vào buổi học đầu.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
+      "answer": "before the course begins",
       "options": [
-        "online",
-        "at the desk",
-        "on the first evening"
+        "by the end of the first week",
+        "before the course begins",
+        "at the first lesson"
       ],
+      "explanationVi": "Không được trả vào buổi đầu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s28",
-        "quote": "I'll pay online tonight"
+        "ref": "s27",
+        "quote": "you need to pay before the first class"
       }
     }
   ]

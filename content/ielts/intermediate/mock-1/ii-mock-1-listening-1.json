@@ -179,209 +179,211 @@
   },
   "questions": [
     {
-      "key": "ii-lmock-1-1-01",
-      "type": "sentence_completion",
+      "key": "ii-lmock-1-1h-01",
+      "type": "form_completion",
+      "group": "Questions 1–5: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "Surname: ___",
       "answer": [
         "Hargreaves"
       ],
-      "explanationVi": "H-A-R-G-R-E-A-V-E-S.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Có chữ E thứ hai.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "it's Tom Hargreaves"
-      },
-      "group": "Questions 1–6: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "it's Tom Hargreaves."
+      }
     },
     {
-      "key": "ii-lmock-1-1-02",
-      "type": "sentence_completion",
-      "prompt": "Street: ___ Road",
-      "answer": [
-        "Orchard"
-      ],
-      "explanationVi": "Orchard Road.",
-      "skillTags": [
-        "listening.form",
-        "listening.spelling"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "flat fourteen, Orchard Road"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ii-lmock-1-1-03",
-      "type": "sentence_completion",
-      "prompt": "Flat number: ___",
+      "key": "ii-lmock-1-1h-02",
+      "prompt": "Address: flat ___, Orchard Road",
+      "type": "form_completion",
       "answer": [
         "14",
         "fourteen"
       ],
-      "explanationVi": "flat fourteen.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Fourteen, không phải forty.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "flat fourteen"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "It's flat fourteen, Orchard Road."
+      }
     },
     {
-      "key": "ii-lmock-1-1-04",
-      "type": "sentence_completion",
+      "key": "ii-lmock-1-1h-03",
       "prompt": "Date of birth: ___ May 1994",
+      "type": "form_completion",
       "answer": [
-        "3",
         "3rd",
-        "third",
-        "the third",
-        "the 3rd"
+        "3",
+        "third"
       ],
-      "explanationVi": "the third of May.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày 3.",
       "skillTags": [
         "listening.form",
-        "listening.dates"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "The third of May"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The third of May, nineteen ninety-four."
+      }
     },
     {
-      "key": "ii-lmock-1-1-05",
-      "type": "sentence_completion",
-      "prompt": "Maximum number of books: ___",
+      "key": "ii-lmock-1-1h-04",
+      "prompt": "Maximum number of books on loan: ___",
+      "type": "form_completion",
       "answer": [
         "8",
         "eight"
       ],
-      "explanationVi": "up to eight books.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phim và tạp chí tính riêng.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "up to eight books at a time"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "borrow up to eight books at a time"
+      }
     },
     {
-      "key": "ii-lmock-1-1-06",
-      "type": "sentence_completion",
-      "prompt": "Loan period: ___ weeks",
+      "key": "ii-lmock-1-1h-05",
+      "prompt": "Daily fine per late book: ___ pence",
+      "type": "form_completion",
       "answer": [
-        "3",
-        "three"
+        "20",
+        "twenty"
       ],
-      "explanationVi": "Three weeks.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "20 pence.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s11",
-        "quote": "Three weeks"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "there's a fine of twenty pence per day"
+      }
     },
     {
-      "key": "ii-lmock-1-1-07",
+      "key": "ii-lmock-1-1h-06",
       "type": "mcq",
-      "prompt": "How much is the late fine for each book per day?",
-      "answer": "20p",
-      "explanationVi": "twenty pence per day.",
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "prompt": "What does the librarian say about fines?",
+      "answer": "They cannot rise above a certain level.",
+      "options": [
+        "They also apply to children's books.",
+        "They cannot rise above a certain level.",
+        "They are sent out by text."
+      ],
+      "explanationVi": "Có mức trần.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s11",
-        "quote": "a fine of twenty pence per day"
-      },
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "10p",
-        "20p",
-        "50p"
-      ]
+        "quote": "the charge does stop at a maximum amount"
+      }
     },
     {
-      "key": "ii-lmock-1-1-08",
+      "key": "ii-lmock-1-1h-07",
+      "prompt": "What is a rule for the study rooms?",
       "type": "mcq",
-      "prompt": "How can Tom book a study room?",
-      "answer": "online",
-      "explanationVi": "you must do it online.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "They must be reserved on the internet.",
+      "options": [
+        "Bookings last all afternoon.",
+        "They must be reserved on the internet.",
+        "Drinks of any kind are banned."
       ],
-      "difficulty": 2,
+      "explanationVi": "Được mang nước.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s13",
-        "quote": "you must do it online"
-      },
-      "options": [
-        "at the desk",
-        "by phone",
-        "online"
-      ]
+        "quote": "but you must do it online"
+      }
     },
     {
-      "key": "ii-lmock-1-1-09",
+      "key": "ii-lmock-1-1h-08",
+      "prompt": "What happens if someone is late for a room booking?",
       "type": "mcq",
-      "prompt": "What time does the library close on Saturdays?",
-      "answer": "5 p.m.",
-      "explanationVi": "Saturdays we close at five. Bẫy: 8 p.m. là ngày thường.",
+      "answer": "Another person may be given the room.",
+      "options": [
+        "The booking is moved to the next hour.",
+        "A fine must be paid.",
+        "Another person may be given the room."
+      ],
+      "explanationVi": "Quá 15 phút.",
       "skillTags": [
         "listening.mcq",
-        "listening.times"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s15",
-        "quote": "on Saturdays we close at five"
-      },
-      "options": [
-        "5 p.m.",
-        "6 p.m.",
-        "8 p.m."
-      ]
+        "ref": "s13",
+        "quote": "the room goes to someone else"
+      }
     },
     {
-      "key": "ii-lmock-1-1-10",
+      "key": "ii-lmock-1-1h-09",
+      "prompt": "What can Tom do when the library is shut?",
       "type": "mcq",
-      "prompt": "When will Tom get his card?",
-      "answer": "within five working days",
-      "explanationVi": "by post within five working days.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "return books",
+      "options": [
+        "collect reservations",
+        "return books",
+        "use a study room"
       ],
-      "difficulty": 2,
+      "explanationVi": "Hộp trả sách.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "There's a box outside the main door where you can return books"
+      }
+    },
+    {
+      "key": "ii-lmock-1-1h-10",
+      "prompt": "What should Tom do if the card does not arrive?",
+      "type": "mcq",
+      "answer": "bring proof of address to the library",
+      "options": [
+        "send an email from the website",
+        "bring proof of address to the library",
+        "wait another five days"
+      ],
+      "explanationVi": "Sẽ in thẻ tạm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s17",
-        "quote": "within five working days"
-      },
-      "options": [
-        "today",
-        "within five working days",
-        "next month"
-      ]
+        "quote": "come in with something that shows your address"
+      }
     }
   ]
 }
