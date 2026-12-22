@@ -215,203 +215,218 @@
   },
   "questions": [
     {
-      "key": "iu-ltourism-survey-01",
-      "type": "sentence_completion",
-      "prompt": "Priya wants to find out whether residents think tourism has done more ___ than harm.",
-      "answer": [
-        "good"
+      "key": "iu-ltourism-surveyh-01",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is the tutor's point about \"harm\"?",
+      "answer": "Its different forms should be asked about separately.",
+      "options": [
+        "It should not be studied.",
+        "Its different forms should be asked about separately.",
+        "It means only traffic."
       ],
-      "explanationVi": "more good than harm.",
+      "explanationVi": "Tách riêng.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s2",
-        "quote": "more good than harm"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "ref": "s5",
+        "quote": "you may want to ask about them separately"
+      }
     },
     {
-      "key": "iu-ltourism-survey-02",
-      "type": "sentence_completion",
-      "prompt": "The students plan to ask about ___ people.",
+      "key": "iu-ltourism-surveyh-02",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Number of people to be surveyed: about ___",
       "answer": [
         "50",
         "fifty"
       ],
-      "explanationVi": "khoảng năm mươi người.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Năm mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "About fifty people altogether"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "About fifty people altogether."
+      }
     },
     {
-      "key": "iu-ltourism-survey-03",
-      "type": "sentence_completion",
-      "prompt": "People who work in tourism may be ___.",
-      "answer": [
-        "biased"
+      "key": "iu-ltourism-surveyh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why should not only tourism workers be asked?",
+      "answer": "Their views may be one-sided.",
+      "options": [
+        "Their views may be one-sided.",
+        "They live elsewhere.",
+        "They are too busy."
       ],
-      "explanationVi": "có thể thiên lệch.",
+      "explanationVi": "Thiên lệch.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s8",
-        "quote": "they may be biased"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "because they may be biased"
+      }
     },
     {
-      "key": "iu-ltourism-survey-04",
-      "type": "sentence_completion",
-      "prompt": "They will stand near the ___ to approach residents.",
+      "key": "iu-ltourism-surveyh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The students could stand near the ___.",
       "answer": [
         "market"
       ],
-      "explanationVi": "gần chợ.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chợ.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
         "quote": "stand near the market"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "iu-ltourism-survey-05",
-      "type": "sentence_completion",
-      "prompt": "The plan must be handed in by the ___ of November.",
-      "answer": [
-        "12th",
-        "twelfth",
-        "12",
-        "the 12th",
-        "the twelfth"
-      ],
-      "explanationVi": "ngày mười hai.",
-      "skillTags": [
-        "listening.completion",
-        "listening.dates"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s17",
-        "quote": "By the twelfth of November"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-ltourism-survey-06",
+      "key": "iu-ltourism-surveyh-05",
       "type": "mcq",
-      "prompt": "Why does the tutor suggest different days and times?",
-      "answer": "to reach a wider range of people",
-      "explanationVi": "Để có nhiều đối tượng hơn.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s10",
-        "quote": "a wider range of people"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is paper preferred?",
+      "answer": "Some older people may not use computers.",
       "options": [
-        "to reduce costs",
-        "to reach a wider range of people",
-        "to avoid bad weather"
-      ]
-    },
-    {
-      "key": "iu-ltourism-survey-07",
-      "type": "mcq",
-      "prompt": "Why does the tutor prefer a paper questionnaire?",
-      "answer": "Older residents may not use computers.",
+        "Some older people may not use computers.",
+        "Online forms are not allowed.",
+        "It is cheaper."
+      ],
       "explanationVi": "Người lớn tuổi.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s12",
+        "quote": "Paper is better for older residents"
+      }
+    },
+    {
+      "key": "iu-ltourism-surveyh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The paper form should be only one ___.",
+      "answer": [
+        "page"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một trang.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s12",
-        "quote": "older residents, who may not use computers"
-      },
-      "options": [
-        "It is cheaper.",
-        "Older residents may not use computers.",
-        "It is shorter."
-      ]
+        "quote": "Keep it to one page"
+      }
     },
     {
-      "key": "iu-ltourism-survey-08",
+      "key": "iu-ltourism-surveyh-07",
       "type": "mcq",
-      "prompt": "What does the tutor say about the questions?",
-      "answer": "They should not only be yes or no.",
-      "explanationVi": "Tránh câu chỉ có/không.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s12",
-        "quote": "avoid questions with only yes or no as the answer"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What must participants be told?",
+      "answer": "that they may withdraw whenever they wish",
       "options": [
-        "They should all be yes or no.",
-        "They should not only be yes or no.",
-        "They should be very long."
-      ]
-    },
-    {
-      "key": "iu-ltourism-survey-09",
-      "type": "mcq",
-      "prompt": "What must the students tell the participants?",
-      "answer": "The answers are anonymous.",
-      "explanationVi": "Câu trả lời ẩn danh.",
-      "skillTags": [
-        "listening.mcq"
+        "that the council pays",
+        "that names will be published",
+        "that they may withdraw whenever they wish"
       ],
-      "difficulty": 2,
+      "explanationVi": "Quyền dừng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s14",
-        "quote": "their answers are anonymous"
-      },
-      "options": [
-        "The answers are anonymous.",
-        "The survey is paid.",
-        "The results are public names."
-      ]
+        "quote": "they can stop at any point"
+      }
     },
     {
-      "key": "iu-ltourism-survey-10",
-      "type": "mcq",
-      "prompt": "How long will they have to collect the data?",
-      "answer": "three weeks",
-      "explanationVi": "Ba tuần.",
+      "key": "iu-ltourism-surveyh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Plan due: ___ November",
+      "answer": [
+        "12th",
+        "12",
+        "twelfth"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hạn kế hoạch.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s17",
-        "quote": "three weeks to collect the data"
-      },
+        "quote": "the twelfth of November"
+      }
+    },
+    {
+      "key": "iu-ltourism-surveyh-09",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What would the tutor do first?",
+      "answer": "chat with a few residents",
       "options": [
-        "one week",
-        "three weeks",
-        "three months"
-      ]
+        "write all the questions",
+        "chat with a few residents",
+        "collect official figures"
+      ],
+      "explanationVi": "Trò chuyện trước.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s21",
+        "quote": "I'd talk informally to three or four residents"
+      }
+    },
+    {
+      "key": "iu-ltourism-surveyh-10",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The residents' coffee morning is on ___.",
+      "answer": [
+        "Fridays",
+        "Friday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thứ Sáu.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s22",
+        "quote": "coffee morning on Fridays"
+      }
     }
   ]
 }

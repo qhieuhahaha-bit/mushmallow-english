@@ -220,200 +220,215 @@
   },
   "questions": [
     {
-      "key": "iu-ltransport-study-01",
-      "type": "sentence_completion",
-      "prompt": "The bridge is a well-known ___.",
+      "key": "iu-ltransport-studyh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The chosen site is the ___ near the station.",
       "answer": [
-        "bottleneck"
+        "bridge"
       ],
-      "explanationVi": "Điểm nghẽn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nút cổ chai.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "a well-known bottleneck"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "We chose the bridge near the station"
+      }
     },
     {
-      "key": "iu-ltransport-study-02",
-      "type": "sentence_completion",
-      "prompt": "They counted vehicles on ___ weekdays.",
-      "answer": [
-        "3",
-        "three"
-      ],
-      "explanationVi": "Ba ngày.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "on three weekdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-ltransport-study-03",
-      "type": "sentence_completion",
-      "prompt": "They should also record the ___.",
-      "answer": [
-        "weather"
-      ],
-      "explanationVi": "Thời tiết.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s12",
-        "quote": "record the weather"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-ltransport-study-04",
-      "type": "sentence_completion",
-      "prompt": "Ethical approval takes about ___ weeks.",
-      "answer": [
-        "3",
-        "three"
-      ],
-      "explanationVi": "Ba tuần.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s14",
-        "quote": "about three weeks"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-ltransport-study-05",
-      "type": "sentence_completion",
-      "prompt": "The report must not exceed ___ words.",
-      "answer": [
-        "2000",
-        "2,000",
-        "two thousand"
-      ],
-      "explanationVi": "2000 từ.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s19",
-        "quote": "two thousand words"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-ltransport-study-06",
+      "key": "iu-ltransport-studyh-02",
       "type": "mcq",
-      "prompt": "What is the tutor's concern about the data?",
-      "answer": "It covers only mornings.",
-      "explanationVi": "Chỉ buổi sáng.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why was the site chosen?",
+      "answer": "Delays would be easy to observe.",
+      "options": [
+        "It is far from college.",
+        "It has several lanes.",
+        "Delays would be easy to observe."
+      ],
+      "explanationVi": "Một làn mỗi chiều.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "we thought any delay there would be easy to see"
+      }
+    },
+    {
+      "key": "iu-ltransport-studyh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Vehicles were recorded in blocks of ___ minutes.",
+      "answer": [
+        "15",
+        "fifteen"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "15 phút.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "in fifteen-minute blocks"
+      }
+    },
+    {
+      "key": "iu-ltransport-studyh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is counting only mornings a problem?",
+      "answer": "Traffic later in the day may differ.",
+      "options": [
+        "Weather is worse.",
+        "Traffic later in the day may differ.",
+        "Mornings are too quiet."
+      ],
+      "explanationVi": "Mẫu lệch.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s9",
-        "quote": "Only mornings"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "It covers only mornings.",
-        "It is too old.",
-        "It was copied."
-      ]
+        "quote": "Evening patterns may be different"
+      }
     },
     {
-      "key": "iu-ltransport-study-07",
-      "type": "mcq",
-      "prompt": "Which evening do they suggest adding?",
-      "answer": "Thursday",
-      "explanationVi": "Thứ Năm.",
+      "key": "iu-ltransport-studyh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Extra counting day suggested: ___",
+      "answer": [
+        "Thursday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Buổi tối.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s10",
         "quote": "say Thursday"
-      },
-      "options": [
-        "Thursday",
-        "Monday",
-        "Saturday"
-      ]
+      }
     },
     {
-      "key": "iu-ltransport-study-08",
+      "key": "iu-ltransport-studyh-06",
       "type": "mcq",
-      "prompt": "What does the tutor suggest instead of interviews?",
-      "answer": "an online questionnaire",
-      "explanationVi": "Bảng hỏi trực tuyến.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is an online questionnaire preferred to interviews?",
+      "answer": "Interviews would need slower approval.",
+      "options": [
+        "It gives longer answers.",
+        "Interviews would need slower approval.",
+        "Drivers cannot speak."
       ],
-      "difficulty": 2,
+      "explanationVi": "Đơn giản hơn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s14",
-        "quote": "A short online questionnaire is simpler"
-      },
-      "options": [
-        "an online questionnaire",
-        "a video",
-        "a focus group"
-      ]
+        "quote": "That would need ethical approval"
+      }
     },
     {
-      "key": "iu-ltransport-study-09",
+      "key": "iu-ltransport-studyh-07",
+      "prompt": "What concern is raised about a bus lane?",
       "type": "mcq",
-      "prompt": "What should the bus lane be compared with?",
-      "answer": "an alternative such as signal timing",
-      "explanationVi": "Phương án khác.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "It might worsen travel for other road users.",
+      "options": [
+        "It might worsen travel for other road users.",
+        "It cannot be built.",
+        "Buses do not use the bridge."
       ],
-      "difficulty": 2,
+      "explanationVi": "Được và mất.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s16",
-        "quote": "changing the signal timing"
-      },
-      "options": [
-        "an alternative such as signal timing",
-        "a new bridge",
-        "a tram"
-      ]
+        "quote": "it could make things worse for everyone except bus passengers"
+      }
     },
     {
-      "key": "iu-ltransport-study-10",
-      "type": "mcq",
-      "prompt": "When is the report due?",
-      "answer": "12 May",
-      "explanationVi": "12 tháng 5.",
+      "key": "iu-ltransport-studyh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Report deadline: ___ May",
+      "answer": [
+        "12th",
+        "12",
+        "twelfth"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày 12.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s19",
         "quote": "On the twelfth of May"
-      },
+      }
+    },
+    {
+      "key": "iu-ltransport-studyh-09",
+      "prompt": "Full counts should go in an ___.",
+      "type": "form_completion",
+      "answer": [
+        "appendix"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phụ lục.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s23",
+        "quote": "the full counts in an appendix"
+      }
+    },
+    {
+      "key": "iu-ltransport-studyh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should the students avoid?",
+      "answer": "claiming more than a few days can show",
       "options": [
-        "12 May",
-        "20 May",
-        "2 May"
-      ]
+        "sharing with the council",
+        "mentioning limits",
+        "claiming more than a few days can show"
+      ],
+      "explanationVi": "Đừng nói quá.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s25",
+        "quote": "don't claim more than three or four days of observation can show"
+      }
     }
   ]
 }

@@ -118,234 +118,267 @@
   },
   "questions": [
     {
-      "key": "iu-r08-01",
+      "key": "iu-r08h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A romantic image that hides reality",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Survival figures that need careful reading",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+      "explanationVi": "Ý chính đoạn A.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "Figures of this kind need to be interpreted with care."
+      }
     },
     {
-      "key": "iu-r08-02",
-      "type": "matching_headings",
+      "key": "iu-r08h-02",
       "prompt": "Paragraph B",
-      "answer": "Common reasons for failure",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "type": "matching_headings",
+      "answer": "More than a shortage of money",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "rarely the whole story"
+      }
     },
     {
-      "key": "iu-r08-03",
-      "type": "matching_headings",
+      "key": "iu-r08h-03",
       "prompt": "Paragraph C",
-      "answer": "Features of businesses that succeed",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "type": "matching_headings",
+      "answer": "Ingredients linked to success",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "depend on a combination of factors"
+      }
     },
     {
-      "key": "iu-r08-04",
-      "type": "matching_headings",
+      "key": "iu-r08h-04",
       "prompt": "Paragraph D",
-      "answer": "The uncertain effects of public help",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
-    },
-    {
-      "key": "iu-r08-05",
       "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Redefining what success means",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "The uncertain effect of public support",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
-    },
-    {
-      "key": "iu-r08-06",
-      "type": "tfng",
-      "prompt": "Most new businesses grow into global companies.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn A: phần lớn nhỏ và nhiều cái thất bại.",
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "A",
-        "quote": "Most new businesses are small, and many fail"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "iu-r08-07",
-      "type": "tfng",
-      "prompt": "Founders often underestimate how long it takes to attract customers.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "underestimate how long it takes to attract customers"
-      }
-    },
-    {
-      "key": "iu-r08-08",
-      "type": "tfng",
-      "prompt": "Lone founders always perform better than teams.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: ngược lại.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "Teams with complementary skills"
-      }
-    },
-    {
-      "key": "iu-r08-09",
-      "type": "tfng",
-      "prompt": "Tax breaks have been tried in more than twenty countries.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Không có con số.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r08-10",
-      "type": "sentence_completion",
-      "prompt": "Around half of new businesses do not survive beyond five ___.",
-      "answer": [
-        "years"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "beyond five years"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r08-11",
-      "type": "sentence_completion",
-      "prompt": "Founders run out of ___ before revenue arrives.",
-      "answer": [
-        "capital"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "run out of capital"
-      }
-    },
-    {
-      "key": "iu-r08-12",
-      "type": "sentence_completion",
-      "prompt": "Success depends on the ability to ___ when the first plan proves wrong.",
-      "answer": [
-        "adapt"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "the ability to adapt"
-      }
-    },
-    {
-      "key": "iu-r08-13",
-      "type": "sentence_completion",
-      "prompt": "Support can keep weak businesses alive ___.",
-      "answer": [
-        "artificially"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "alive artificially"
+        "quote": "The results are mixed."
+      }
+    },
+    {
+      "key": "iu-r08h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Deciding what success means",
+      "options": [
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "what counts as success"
+      }
+    },
+    {
+      "key": "iu-r08h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Every business that closes has failed.",
+      "answer": "FALSE",
+      "explanationVi": "Không hẳn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "none of these is necessarily a failure"
+      }
+    },
+    {
+      "key": "iu-r08h-07",
+      "prompt": "A profitable company can still go under through late payments.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "A profitable firm can still collapse"
+      }
+    },
+    {
+      "key": "iu-r08h-08",
+      "prompt": "Lone founders raise less money than teams.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói vốn huy động.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "appear to perform better than lone founders"
+      }
+    },
+    {
+      "key": "iu-r08h-09",
+      "prompt": "All owners want their firms to grow large.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Không phải.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "many owners have no wish to manage a large workforce"
+      }
+    },
+    {
+      "key": "iu-r08h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Waiting sixty days for an ___ to be paid can be decisive.",
+      "answer": [
+        "invoice"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hoá đơn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "to pay an invoice"
+      }
+    },
+    {
+      "key": "iu-r08h-11",
+      "prompt": "___ in the industry appears to help founders.",
+      "type": "summary_completion",
+      "answer": [
+        "Experience"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kinh nghiệm.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Experience in the industry"
+      }
+    },
+    {
+      "key": "iu-r08h-12",
+      "prompt": "Some researchers think advice and ___ are worth more than money.",
+      "type": "summary_completion",
+      "answer": [
+        "contacts"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Quan hệ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "advice and contacts"
+      }
+    },
+    {
+      "key": "iu-r08h-13",
+      "prompt": "Governments could simplify ___ and tax rules.",
+      "type": "summary_completion",
+      "answer": [
+        "registration"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đăng ký.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "simplify registration and tax rules"
       }
     }
   ]

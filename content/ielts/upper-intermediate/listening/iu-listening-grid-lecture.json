@@ -123,199 +123,213 @@
   },
   "questions": [
     {
-      "key": "iu-lgrid-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "A coal station built today may still operate in ___ years.",
+      "key": "iu-lgrid-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A coal station built now may still operate in ___ years.",
       "answer": [
         "40",
         "forty"
       ],
-      "explanationVi": "40 năm.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bốn mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "in forty years"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "iu-lgrid-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "Solar and wind are intermittent, so the system needs ___.",
-      "answer": [
-        "backup"
+      "key": "iu-lgrid-lectureh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is closing a plant early costly?",
+      "answer": "Borrowed money has not yet been earned back.",
+      "options": [
+        "Demolition is illegal.",
+        "Workers must be paid for forty years.",
+        "Borrowed money has not yet been earned back."
       ],
-      "explanationVi": "Nguồn dự phòng.",
+      "explanationVi": "Chưa thu hồi vốn.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "closing it early means a loss that someone has to bear"
+      }
+    },
+    {
+      "key": "iu-lgrid-lectureh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The problem that sun and wind are not constant is called ___.",
+      "answer": [
+        "intermittency"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tính gián đoạn.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "needs backup"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The second reason is intermittency."
+      }
     },
     {
-      "key": "iu-lgrid-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "One option is connections to ___ countries.",
-      "answer": [
-        "neighbouring",
-        "neighboring"
+      "key": "iu-lgrid-lectureh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Which situation is hardest for the system?",
+      "answer": "a still, dull winter week",
+      "options": [
+        "a sunny midday",
+        "a still, dull winter week",
+        "a windy summer day"
       ],
-      "explanationVi": "Nước láng giềng.",
+      "explanationVi": "Cầu cao, cung thấp.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "A calm, dark week in winter is the difficult case"
+      }
+    },
+    {
+      "key": "iu-lgrid-lectureh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Most large batteries supply power for only a few ___.",
+      "answer": [
+        "hours"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vài giờ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "to neighbouring countries"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "for only a few hours"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Pumped storage moves water ___.",
+      "key": "iu-lgrid-lectureh-06",
+      "prompt": "Pumped storage moves water ___ when power is spare.",
+      "type": "form_completion",
       "answer": [
         "uphill"
       ],
-      "explanationVi": "Lên cao.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lên đồi.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "move water uphill"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "to move water uphill"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "Lines were designed for a few large ___.",
+      "key": "iu-lgrid-lectureh-07",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is a drawback of pumped storage?",
+      "answer": "Some energy is lost.",
+      "options": [
+        "It is untested.",
+        "Some energy is lost.",
+        "It needs no water."
+      ],
+      "explanationVi": "Hao hụt.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "more electricity goes in than comes out"
+      }
+    },
+    {
+      "key": "iu-lgrid-lectureh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Lines were built to carry power from a few large ___.",
       "answer": [
         "stations"
       ],
-      "explanationVi": "Nhà máy lớn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trạm lớn.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "a few large stations"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "from a few large stations"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-06",
+      "key": "iu-lgrid-lectureh-09",
       "type": "mcq",
-      "prompt": "What is the lecture mainly about?",
-      "answer": "why electricity systems are hard to change",
-      "explanationVi": "Vì sao khó đổi.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s1",
-        "quote": "why electricity systems are difficult to change"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about new power lines?",
+      "answer": "People may oppose them nearby despite supporting the idea.",
       "options": [
-        "why electricity systems are hard to change",
-        "how to build a dam",
-        "why coal is cheap"
-      ]
-    },
-    {
-      "key": "iu-lgrid-lecture-07",
-      "type": "mcq",
-      "prompt": "What releases the stored water's energy?",
-      "answer": "turbines",
-      "explanationVi": "Tuabin.",
-      "skillTags": [
-        "listening.mcq"
+        "They need no consultation.",
+        "People may oppose them nearby despite supporting the idea.",
+        "Everyone rejects them."
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "releases it through turbines"
-      },
-      "options": [
-        "turbines",
-        "batteries",
-        "solar panels"
-      ]
-    },
-    {
-      "key": "iu-lgrid-lecture-08",
-      "type": "mcq",
-      "prompt": "Where does rooftop power cause difficulty?",
-      "answer": "in the grid",
-      "explanationVi": "Lưới điện.",
+      "explanationVi": "Gần nhà thì phản đối.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "A third issue is the grid itself"
-      },
-      "options": [
-        "in the grid",
-        "in coal mines",
-        "in the sea"
-      ]
-    },
-    {
-      "key": "iu-lgrid-lecture-09",
-      "type": "mcq",
-      "prompt": "Why do reforms face opposition?",
-      "answer": "They affect different groups.",
-      "explanationVi": "Ảnh hưởng khác nhau.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "affect different groups"
-      },
-      "options": [
-        "They affect different groups.",
-        "They are too cheap.",
-        "They are secret."
-      ]
+        "quote": "object to them near their own homes"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-10",
+      "key": "iu-lgrid-lectureh-10",
+      "prompt": "What should students prepare for the seminar?",
       "type": "mcq",
-      "prompt": "What should planners think about?",
-      "answer": "whole systems",
-      "explanationVi": "Cả hệ thống.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "in terms of systems"
-      },
+      "answer": "one main obstacle in one country",
       "options": [
-        "whole systems",
-        "a single technology",
-        "only prices"
-      ]
+        "one main obstacle in one country",
+        "a graph for several countries",
+        "a list of every obstacle"
+      ],
+      "explanationVi": "Chỉ một trở ngại.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "pick the single obstacle from today"
+      }
     }
   ]
 }

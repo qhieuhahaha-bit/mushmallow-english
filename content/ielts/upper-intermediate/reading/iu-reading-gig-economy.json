@@ -118,229 +118,267 @@
   },
   "questions": [
     {
-      "key": "iu-r04-01",
+      "key": "iu-r04h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A definition and a fast-growing trend",
-      "explanationVi": "Đoạn A định nghĩa và nói về tốc độ phát triển.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "New technology changes an old pattern of work",
       "options": [
-        "Government attempts to regulate",
-        "Disagreement about the future",
-        "Why the system appeals to workers and firms",
-        "A definition and a fast-growing trend",
-        "Problems hidden behind flexibility",
-        "Why companies are leaving the market"
+        "Different legal responses",
+        "Hidden insecurity behind the freedom",
+        "How apps are programmed",
+        "New technology changes an old pattern of work",
+        "The appeal of choosing one's hours",
+        "The decline of freelance musicians",
+        "The end of permanent jobs",
+        "Uncertain forecasts and weak data"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-r04-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Why the system appeals to workers and firms",
-      "explanationVi": "Đoạn B: sức hấp dẫn.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Government attempts to regulate",
-        "Disagreement about the future",
-        "Why the system appeals to workers and firms",
-        "A definition and a fast-growing trend",
-        "Problems hidden behind flexibility",
-        "Why companies are leaving the market"
-      ]
-    },
-    {
-      "key": "iu-r04-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Problems hidden behind flexibility",
-      "explanationVi": "Đoạn C: vấn đề.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Government attempts to regulate",
-        "Disagreement about the future",
-        "Why the system appeals to workers and firms",
-        "A definition and a fast-growing trend",
-        "Problems hidden behind flexibility",
-        "Why companies are leaving the market"
-      ]
-    },
-    {
-      "key": "iu-r04-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Government attempts to regulate",
-      "explanationVi": "Đoạn D: chính phủ.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Government attempts to regulate",
-        "Disagreement about the future",
-        "Why the system appeals to workers and firms",
-        "A definition and a fast-growing trend",
-        "Problems hidden behind flexibility",
-        "Why companies are leaving the market"
-      ]
-    },
-    {
-      "key": "iu-r04-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Disagreement about the future",
-      "explanationVi": "Đoạn E: các nhà kinh tế bất đồng.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Government attempts to regulate",
-        "Disagreement about the future",
-        "Why the system appeals to workers and firms",
-        "A definition and a fast-growing trend",
-        "Problems hidden behind flexibility",
-        "Why companies are leaving the market"
-      ]
-    },
-    {
-      "key": "iu-r04-06",
-      "type": "tfng",
-      "prompt": "Gig workers are usually classified as self-employed.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "usually classified as self-employed"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "iu-r04-07",
-      "type": "tfng",
-      "prompt": "All governments have decided that platform workers are employees.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: chỉ một số.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "Some have ruled that certain platform workers should be treated as employees"
-      }
-    },
-    {
-      "key": "iu-r04-08",
-      "type": "tfng",
-      "prompt": "Gig workers always earn more than permanent employees.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh mức thu nhập tổng thể.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r04-09",
-      "type": "tfng",
-      "prompt": "Income from gig work can change sharply from week to week.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "Income can fluctuate sharply from week to week"
-      }
-    },
-    {
-      "key": "iu-r04-10",
-      "type": "sentence_completion",
-      "prompt": "Digital platforms connect customers with drivers, delivery riders and freelance ___.",
-      "answer": [
-        "designers"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "freelance designers"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "What has changed is the scale and the method."
+      }
     },
     {
-      "key": "iu-r04-11",
-      "type": "sentence_completion",
-      "prompt": "Companies value being able to expand or reduce their ___ according to demand.",
-      "answer": [
-        "workforce"
+      "key": "iu-r04h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "The appeal of choosing one's hours",
+      "options": [
+        "Different legal responses",
+        "Hidden insecurity behind the freedom",
+        "How apps are programmed",
+        "New technology changes an old pattern of work",
+        "The appeal of choosing one's hours",
+        "The decline of freelance musicians",
+        "The end of permanent jobs",
+        "Uncertain forecasts and weak data"
       ],
-      "explanationVi": "Đoạn B.",
+      "explanationVi": "Ý chính đoạn B.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "expand or reduce their workforce"
+        "quote": "the attraction is flexibility"
       }
     },
     {
-      "key": "iu-r04-12",
-      "type": "sentence_completion",
-      "prompt": "Gig workers typically receive no sick pay, paid holiday or ___ contributions.",
-      "answer": [
-        "pension"
+      "key": "iu-r04h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Hidden insecurity behind the freedom",
+      "options": [
+        "Different legal responses",
+        "Hidden insecurity behind the freedom",
+        "How apps are programmed",
+        "New technology changes an old pattern of work",
+        "The appeal of choosing one's hours",
+        "The decline of freelance musicians",
+        "The end of permanent jobs",
+        "Uncertain forecasts and weak data"
       ],
-      "explanationVi": "Đoạn C.",
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "pension contributions"
+        "quote": "this flexibility is often illusory"
       }
     },
     {
-      "key": "iu-r04-13",
-      "type": "sentence_completion",
-      "prompt": "Pessimists fear a growing class of workers with little ___.",
-      "answer": [
-        "security"
+      "key": "iu-r04h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Different legal responses",
+      "options": [
+        "Different legal responses",
+        "Hidden insecurity behind the freedom",
+        "How apps are programmed",
+        "New technology changes an old pattern of work",
+        "The appeal of choosing one's hours",
+        "The decline of freelance musicians",
+        "The end of permanent jobs",
+        "Uncertain forecasts and weak data"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Governments have responded unevenly."
+      }
+    },
+    {
+      "key": "iu-r04h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Uncertain forecasts and weak data",
+      "options": [
+        "Different legal responses",
+        "Hidden insecurity behind the freedom",
+        "How apps are programmed",
+        "New technology changes an old pattern of work",
+        "The appeal of choosing one's hours",
+        "The decline of freelance musicians",
+        "The end of permanent jobs",
+        "Uncertain forecasts and weak data"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "little security"
+        "quote": "Economists remain divided"
+      }
+    },
+    {
+      "key": "iu-r04h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Short-term work is a completely new phenomenon.",
+      "answer": "FALSE",
+      "explanationVi": "Không mới.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "Working in this way is not new"
+      }
+    },
+    {
+      "key": "iu-r04h-07",
+      "prompt": "Customers may wait less and pay less.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "shorter waiting times and, in many cases, lower prices"
+      }
+    },
+    {
+      "key": "iu-r04h-08",
+      "prompt": "Most gig workers have joined associations.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói đa số.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Some workers have formed associations"
+      }
+    },
+    {
+      "key": "iu-r04h-09",
+      "prompt": "A platform may suspend a worker without saying much about why.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "sometimes with little explanation"
+      }
+    },
+    {
+      "key": "iu-r04h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Workers usually pay costs such as fuel, repairs and ___.",
+      "answer": [
+        "insurance"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bảo hiểm.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "fuel, repairs and insurance"
+      }
+    },
+    {
+      "key": "iu-r04h-11",
+      "prompt": "One proposal is a ___ category between employee and self-employed.",
+      "type": "summary_completion",
+      "answer": [
+        "third"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Loại thứ ba.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "create a third category"
+      }
+    },
+    {
+      "key": "iu-r04h-12",
+      "prompt": "Courts often look at how much ___ a company has over workers.",
+      "type": "summary_completion",
+      "answer": [
+        "control"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Quyền kiểm soát.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "how much control a company actually exercises"
+      }
+    },
+    {
+      "key": "iu-r04h-13",
+      "prompt": "Official surveys may miss ___ earnings.",
+      "type": "summary_completion",
+      "answer": [
+        "occasional"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thu nhập lẻ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "miss occasional earnings"
       }
     }
   ]

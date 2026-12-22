@@ -108,251 +108,256 @@
   },
   "questions": [
     {
-      "key": "iu-r13-01",
+      "key": "iu-r13h-01",
       "type": "mcq",
-      "prompt": "What is the writer's concern in paragraph A?",
-      "answer": "Focusing only on output misses other factors",
-      "explanationVi": "Đoạn A.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is the writer's concern about striking production figures?",
+      "answer": "They can narrow the debate.",
+      "options": [
+        "They are always false.",
+        "They can narrow the debate.",
+        "They discourage research."
+      ],
+      "explanationVi": "Thu hẹp tranh luận.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "Focusing only on output misses other factors",
-        "Farms produce too much",
-        "The question is never asked",
-        "Food prices are falling"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "framing the problem solely in terms of output"
-      },
-      "group": "Questions 1–4: Choose the correct letter, A, B, C or D."
-    },
-    {
-      "key": "iu-r13-02",
-      "type": "mcq",
-      "prompt": "Why can hunger exist where food is available?",
-      "answer": "People may not be able to obtain it",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 4,
-      "options": [
-        "People may not be able to obtain it",
-        "The food is always unsafe",
-        "Farmers refuse to work",
-        "Markets have too much choice"
-      ],
-      "evidence": {
-        "ref": "B",
-        "quote": "may be unable to afford it"
+        "quote": "push questions of income, distribution and political power to the edge"
       }
     },
     {
-      "key": "iu-r13-03",
+      "key": "iu-r13h-02",
+      "prompt": "Why can a bigger harvest fail to help some families?",
       "type": "mcq",
-      "prompt": "What does the writer say about reducing losses?",
-      "answer": "It may be cheaper than new varieties",
-      "explanationVi": "Đoạn C.",
+      "answer": "They have no money to buy food.",
+      "options": [
+        "Food is banned.",
+        "They have no money to buy food.",
+        "Harvests rot everywhere."
+      ],
+      "explanationVi": "Không có thu nhập.",
       "skillTags": [
         "reading.mcq"
       ],
-      "difficulty": 4,
-      "options": [
-        "It may be cheaper than new varieties",
-        "It is more exciting",
-        "It is impossible",
-        "It only matters in shops"
-      ],
-      "evidence": {
-        "ref": "C",
-        "quote": "but it may be cheaper"
-      }
-    },
-    {
-      "key": "iu-r13-04",
-      "type": "mcq",
-      "prompt": "Who often benefits first from innovations?",
-      "answer": "those with money or secure land",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.mcq"
-      ],
-      "difficulty": 4,
-      "options": [
-        "those with money or secure land",
-        "the poorest households",
-        "retailers only",
-        "consumers abroad"
-      ],
-      "evidence": {
-        "ref": "E",
-        "quote": "those with money or secure land rights"
-      }
-    },
-    {
-      "key": "iu-r13-05",
-      "type": "ynng",
-      "prompt": "A bigger harvest solves hunger for families without income.",
-      "answer": "NO",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.ynng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
         "quote": "does little for a family with no income"
-      },
-      "group": "Questions 5–9: Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+      }
     },
     {
-      "key": "iu-r13-06",
-      "type": "ynng",
-      "prompt": "Some food is thrown away by shops and consumers.",
-      "answer": "YES",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.ynng"
+      "key": "iu-r13h-03",
+      "prompt": "Why might a farmer sell straight after harvest?",
+      "type": "mcq",
+      "answer": "There is nowhere safe to store the crop.",
+      "options": [
+        "There is nowhere safe to store the crop.",
+        "Prices are highest then.",
+        "The law requires it."
       ],
-      "difficulty": 4,
+      "explanationVi": "Thiếu kho.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "discarded by retailers and consumers"
+        "quote": "A farmer without a sealed container may have to sell immediately"
       }
     },
     {
-      "key": "iu-r13-07",
-      "type": "ynng",
-      "prompt": "Raising yields is unnecessary.",
-      "answer": "NO",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.ynng"
+      "key": "iu-r13h-04",
+      "prompt": "What does the writer argue about new varieties?",
+      "type": "mcq",
+      "answer": "Their benefits may not reach everyone.",
+      "options": [
+        "They should be rejected.",
+        "They have never raised harvests.",
+        "Their benefits may not reach everyone."
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "None of this implies that yields are unimportant"
-      }
-    },
-    {
-      "key": "iu-r13-08",
-      "type": "ynng",
-      "prompt": "Small farms produce most of the world's food.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không đưa tỷ lệ.",
+      "explanationVi": "Không đều.",
       "skillTags": [
-        "reading.ynng"
+        "reading.mcq"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r13-09",
-      "type": "ynng",
-      "prompt": "Technology by itself will not resolve the problem.",
-      "answer": "YES",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.ynng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "the assumption that technology alone will settle the matter"
+        "quote": "leaving some growers behind"
       }
     },
     {
-      "key": "iu-r13-10",
-      "type": "sentence_completion",
-      "prompt": "Roads may be ___ after rains.",
-      "answer": [
-        "impassable"
-      ],
-      "explanationVi": "Đoạn B.",
+      "key": "iu-r13h-05",
+      "type": "ynng",
+      "group": "Do the statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "prompt": "Cutting waste is often less attractive than developing new crops, yet may cost less.",
+      "answer": "YES",
+      "explanationVi": "Đúng.",
       "skillTags": [
-        "reading.completion"
+        "reading.ynng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "less glamorous than breeding a new variety, but it may be cheaper"
+      }
+    },
+    {
+      "key": "iu-r13h-06",
+      "prompt": "Raising yields is unimportant.",
+      "type": "ynng",
+      "answer": "NO",
+      "explanationVi": "Tác giả bác bỏ.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "None of this implies that yields are unimportant."
+      }
+    },
+    {
+      "key": "iu-r13h-07",
+      "prompt": "Advice to farmers should include women.",
+      "type": "ynng",
+      "answer": "YES",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "offered to women as well as men"
+      }
+    },
+    {
+      "key": "iu-r13h-08",
+      "prompt": "Large farms should receive less public money.",
+      "type": "ynng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không đề cập.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "on small farms"
+      }
+    },
+    {
+      "key": "iu-r13h-09",
+      "prompt": "Technology on its own will solve the problem.",
+      "type": "ynng",
+      "answer": "NO",
+      "explanationVi": "Tác giả phản đối.",
+      "skillTags": [
+        "reading.ynng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "What I would resist is the assumption that technology alone will settle the matter."
+      }
+    },
+    {
+      "key": "iu-r13h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Families may swap nourishing foods for cheaper ones when ___ rise suddenly.",
+      "answer": [
+        "prices"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Giá.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "B",
-        "quote": "roads may be impassable"
-      },
-      "group": "Questions 10–14: Complete the sentences. Write ONE WORD ONLY from the passage."
+        "quote": "Prices matter enormously"
+      }
     },
     {
-      "key": "iu-r13-11",
-      "type": "sentence_completion",
-      "prompt": "Crops spoil for lack of dry ___.",
+      "key": "iu-r13h-11",
+      "prompt": "Clearer date ___ can reduce losses.",
+      "type": "summary_completion",
       "answer": [
-        "storage"
+        "labels"
       ],
-      "explanationVi": "Đoạn C.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nhãn.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "C",
-        "quote": "dry storage"
+        "quote": "clearer date labels"
       }
     },
     {
-      "key": "iu-r13-12",
-      "type": "sentence_completion",
-      "prompt": "A changing ___ will put pressure on land and water.",
+      "key": "iu-r13h-12",
+      "prompt": "___ is often the barrier, since improvements cost money first.",
+      "type": "summary_completion",
       "answer": [
-        "climate"
+        "Credit"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tín dụng.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
-        "quote": "a changing climate"
+        "quote": "Credit is often the obstacle"
       }
     },
     {
-      "key": "iu-r13-13",
-      "type": "sentence_completion",
-      "prompt": "Careful ___ can raise production.",
+      "key": "iu-r13h-13",
+      "prompt": "Research on crops that survive ___ or floods deserves support.",
+      "type": "summary_completion",
       "answer": [
-        "irrigation"
+        "drought"
       ],
-      "explanationVi": "Đoạn D.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hạn hán.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "D",
-        "quote": "careful irrigation"
+        "quote": "tolerate drought or floods"
       }
     },
     {
-      "key": "iu-r13-14",
-      "type": "sentence_completion",
-      "prompt": "Innovations spread ___.",
+      "key": "iu-r13h-14",
+      "prompt": "Success should be judged by whether people are better ___.",
+      "type": "summary_completion",
       "answer": [
-        "unevenly"
+        "fed"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Được ăn tốt hơn.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 2,
       "evidence": {
         "ref": "E",
-        "quote": "spread unevenly"
+        "quote": "better fed"
       }
     }
   ]

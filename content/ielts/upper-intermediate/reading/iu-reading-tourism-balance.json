@@ -118,234 +118,267 @@
   },
   "questions": [
     {
-      "key": "iu-r06-01",
+      "key": "iu-r06h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "Growth that may bring unintended change",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Rapid growth and a sudden shock",
       "options": [
-        "Growth that may bring unintended change",
-        "Why the money does not always stay",
-        "The environmental price of popular sites",
-        "Effects on housing and local shops",
-        "A more sustainable approach",
-        "How airlines are reducing emissions",
-        "The history of the hotel"
+        "Changes to community life",
+        "Choosing a holiday",
+        "Pressure on nature and ways to limit it",
+        "Rapid growth and a sudden shock",
+        "The future of air travel technology",
+        "Turning a slogan into something measurable",
+        "Where the money goes",
+        "Why hotels are closing"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-r06-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Why the money does not always stay",
-      "explanationVi": "Đoạn B: tiền chảy ra nước ngoài.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Growth that may bring unintended change",
-        "Why the money does not always stay",
-        "The environmental price of popular sites",
-        "Effects on housing and local shops",
-        "A more sustainable approach",
-        "How airlines are reducing emissions",
-        "The history of the hotel"
-      ]
-    },
-    {
-      "key": "iu-r06-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "The environmental price of popular sites",
-      "explanationVi": "Đoạn C: tác động môi trường.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Growth that may bring unintended change",
-        "Why the money does not always stay",
-        "The environmental price of popular sites",
-        "Effects on housing and local shops",
-        "A more sustainable approach",
-        "How airlines are reducing emissions",
-        "The history of the hotel"
-      ]
-    },
-    {
-      "key": "iu-r06-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Effects on housing and local shops",
-      "explanationVi": "Đoạn D: nhà ở và cửa hàng.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Growth that may bring unintended change",
-        "Why the money does not always stay",
-        "The environmental price of popular sites",
-        "Effects on housing and local shops",
-        "A more sustainable approach",
-        "How airlines are reducing emissions",
-        "The history of the hotel"
-      ]
-    },
-    {
-      "key": "iu-r06-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "A more sustainable approach",
-      "explanationVi": "Đoạn E: du lịch bền vững.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Growth that may bring unintended change",
-        "Why the money does not always stay",
-        "The environmental price of popular sites",
-        "Effects on housing and local shops",
-        "A more sustainable approach",
-        "How airlines are reducing emissions",
-        "The history of the hotel"
-      ]
-    },
-    {
-      "key": "iu-r06-06",
-      "type": "tfng",
-      "prompt": "Tourism is the largest source of income in every country.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn A: chỉ là một trong những nguồn lớn nhất ở nhiều nước.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "one of the largest sources of income and employment"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "has grown from a few million arrivals"
+      }
     },
     {
-      "key": "iu-r06-07",
-      "type": "tfng",
-      "prompt": "Foreign ownership of hotels can reduce the benefit to the local economy.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "iu-r06h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Where the money goes",
+      "options": [
+        "Changes to community life",
+        "Choosing a holiday",
+        "Pressure on nature and ways to limit it",
+        "Rapid growth and a sudden shock",
+        "The future of air travel technology",
+        "Turning a slogan into something measurable",
+        "Where the money goes",
+        "Why hotels are closing"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "foreign companies own the hotels"
+        "quote": "The economic case for tourism is strong."
       }
     },
     {
-      "key": "iu-r06-08",
-      "type": "tfng",
-      "prompt": "All destinations that charge entrance fees have solved their environmental problems.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: hiệu quả còn bị tranh cãi.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "iu-r06h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "Pressure on nature and ways to limit it",
+      "options": [
+        "Changes to community life",
+        "Choosing a holiday",
+        "Pressure on nature and ways to limit it",
+        "Rapid growth and a sudden shock",
+        "The future of air travel technology",
+        "Turning a slogan into something measurable",
+        "Where the money goes",
+        "Why hotels are closing"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "Whether such measures are enough is disputed"
+        "quote": "Environmental costs are equally debated."
       }
     },
     {
-      "key": "iu-r06-09",
-      "type": "tfng",
-      "prompt": "Short-term rentals are banned in every historic city.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài chỉ nói 'một vài nơi' hạn chế.",
+      "key": "iu-r06h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Changes to community life",
+      "options": [
+        "Changes to community life",
+        "Choosing a holiday",
+        "Pressure on nature and ways to limit it",
+        "Rapid growth and a sudden shock",
+        "The future of air travel technology",
+        "Turning a slogan into something measurable",
+        "Where the money goes",
+        "Why hotels are closing"
+      ],
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r06-10",
-      "type": "sentence_completion",
-      "prompt": "Thousands of feet wear down paths, causing ___.",
-      "answer": [
-        "erosion"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "suffer from erosion"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r06-11",
-      "type": "sentence_completion",
-      "prompt": "Some destinations use entrance fees to pay for ___.",
-      "answer": [
-        "conservation"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "pay for conservation"
-      }
-    },
-    {
-      "key": "iu-r06-12",
-      "type": "sentence_completion",
-      "prompt": "Residents say rentals replace ordinary shops with ___ stalls.",
-      "answer": [
-        "souvenir"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "souvenir stalls"
+        "quote": "Social effects are harder to assess."
       }
     },
     {
-      "key": "iu-r06-13",
-      "type": "sentence_completion",
-      "prompt": "Sceptics suspect sustainable tourism may be only a more attractive ___.",
-      "answer": [
-        "label"
+      "key": "iu-r06h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Turning a slogan into something measurable",
+      "options": [
+        "Changes to community life",
+        "Choosing a holiday",
+        "Pressure on nature and ways to limit it",
+        "Rapid growth and a sudden shock",
+        "The future of air travel technology",
+        "Turning a slogan into something measurable",
+        "Where the money goes",
+        "Why hotels are closing"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "a more attractive label"
+        "quote": "many planners now speak of sustainable tourism"
+      }
+    },
+    {
+      "key": "iu-r06h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Some workers did not return to tourism after the pandemic.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "did not return"
+      }
+    },
+    {
+      "key": "iu-r06h-07",
+      "prompt": "Package tourists usually help local households more than guesthouse visitors.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Ngược lại.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "contributes much less"
+      }
+    },
+    {
+      "key": "iu-r06h-08",
+      "prompt": "Entrance fees have solved the problem of erosion.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Còn tranh cãi.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Whether such measures are enough is disputed."
+      }
+    },
+    {
+      "key": "iu-r06h-09",
+      "prompt": "Holiday rental rules are enforced more strictly in small towns.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không so sánh.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "enforcement is often difficult"
+      }
+    },
+    {
+      "key": "iu-r06h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Heavy reliance on tourism can leave a region ___ to distant events.",
+      "answer": [
+        "vulnerable"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dễ tổn thương.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "become vulnerable"
+      }
+    },
+    {
+      "key": "iu-r06h-11",
+      "prompt": "A large hotel may use much more ___ per person than homes.",
+      "type": "summary_completion",
+      "answer": [
+        "water"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nước.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Water is a particular concern"
+      }
+    },
+    {
+      "key": "iu-r06h-12",
+      "prompt": "Frequent performances may make a ceremony lose its ___.",
+      "type": "summary_completion",
+      "answer": [
+        "meaning"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ý nghĩa.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "lose its original meaning"
+      }
+    },
+    {
+      "key": "iu-r06h-13",
+      "prompt": "Counting ___ alone does not show success.",
+      "type": "summary_completion",
+      "answer": [
+        "arrivals"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lượt đến.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "counting arrivals is not enough"
       }
     }
   ]
