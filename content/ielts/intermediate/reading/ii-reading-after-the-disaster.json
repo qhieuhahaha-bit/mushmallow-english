@@ -1,0 +1,357 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-disasters-i",
+    "titleEn": "Natural Disasters and Emergencies",
+    "titleVi": "Thiên tai và tình huống khẩn cấp",
+    "position": 59
+  },
+  "slug": "ii-reading-after-the-disaster",
+  "title": "When Disaster Strikes",
+  "focus": "reading",
+  "position": 10,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "When Disaster Strikes",
+    "introVi": "Bài đọc khoảng 207 từ. Độ khó trung bình.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When a natural disaster strikes, the first hours are the most important. Rescue teams search for survivors, medical staff treat the injured, and local authorities decide whether residents must leave their homes. Communities that have prepared in advance usually respond faster."
+      },
+      {
+        "label": "B",
+        "text": "Warning systems save lives. For earthquakes, sensors can detect the first weak waves and send an alert a few seconds before strong shaking arrives. For hurricanes, forecasters can warn people days ahead, which gives time to evacuate. Not every country can afford such technology, however."
+      },
+      {
+        "label": "C",
+        "text": "Evacuation itself can be difficult. Roads become crowded, and some people refuse to leave because they worry about their property or pets. Planners therefore prepare shelters that accept animals and organise buses for people without cars."
+      },
+      {
+        "label": "D",
+        "text": "In the weeks after a disaster, humanitarian aid becomes essential. Food, clean water and medicine are needed first, followed by temporary housing. Aid agencies note that cash payments, when markets are working, can be more efficient than sending goods, because families buy what they need."
+      },
+      {
+        "label": "E",
+        "text": "Recovery takes much longer than the emergency. Rebuilding homes and schools may take years, and many survivors experience stress long after the event. Experts advise that rebuilding should make communities safer, for example by avoiding construction on land that floods."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "strike",
+        "pos": "v",
+        "ipa": "/straɪk/",
+        "meaningVi": "xảy ra đột ngột",
+        "example": {
+          "ref": "A",
+          "quote": "a natural disaster strikes"
+        }
+      },
+      {
+        "term": "alert",
+        "pos": "n",
+        "ipa": "/əˈlɜːt/",
+        "meaningVi": "cảnh báo",
+        "example": {
+          "ref": "B",
+          "quote": "send an alert"
+        }
+      },
+      {
+        "term": "property",
+        "pos": "n",
+        "ipa": "/ˈprɒpəti/",
+        "meaningVi": "tài sản",
+        "example": {
+          "ref": "C",
+          "quote": "their property"
+        }
+      },
+      {
+        "term": "humanitarian",
+        "pos": "adj",
+        "ipa": "/hjuːˌmænɪˈteəriən/",
+        "meaningVi": "nhân đạo",
+        "example": {
+          "ref": "D",
+          "quote": "humanitarian aid"
+        }
+      },
+      {
+        "term": "recovery",
+        "pos": "n",
+        "ipa": "/rɪˈkʌvəri/",
+        "meaningVi": "sự phục hồi",
+        "example": {
+          "ref": "E",
+          "quote": "Recovery takes much longer"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "followed by",
+        "explanationVi": "Chỉ thứ tự trước sau.",
+        "example": {
+          "ref": "D",
+          "quote": "followed by temporary housing"
+        },
+        "moreEn": "The talk was followed by questions.",
+        "mistakeVi": "Followed by + danh từ."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; mô tả chung, không trích số liệu cụ thể."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-r10-01",
+      "type": "mcq",
+      "prompt": "What is most important after a disaster?",
+      "answer": "the first hours",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "the first hours",
+        "the first year",
+        "the next season",
+        "the final report"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "the first hours are the most important"
+      },
+      "group": "Questions 1–5: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "ii-r10-02",
+      "type": "mcq",
+      "prompt": "What can earthquake sensors do?",
+      "answer": "send an alert before strong shaking arrives",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "stop the shaking",
+        "send an alert before strong shaking arrives",
+        "repair roads",
+        "measure rainfall"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "send an alert a few seconds before strong shaking arrives"
+      }
+    },
+    {
+      "key": "ii-r10-03",
+      "type": "mcq",
+      "prompt": "Why do some people refuse to evacuate?",
+      "answer": "They worry about property or pets",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "They worry about property or pets",
+        "They like storms",
+        "They have no phones",
+        "They are told to stay"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "worry about their property or pets"
+      }
+    },
+    {
+      "key": "ii-r10-04",
+      "type": "mcq",
+      "prompt": "According to aid agencies, cash payments can be",
+      "answer": "more efficient than goods when markets work",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "more efficient than goods when markets work",
+        "illegal",
+        "always dangerous",
+        "slower than goods"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "can be more efficient than sending goods"
+      }
+    },
+    {
+      "key": "ii-r10-05",
+      "type": "mcq",
+      "prompt": "What do experts advise about rebuilding?",
+      "answer": "Make communities safer",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "Build in the same places",
+        "Make communities safer",
+        "Wait ten years",
+        "Use cheap materials"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "rebuilding should make communities safer"
+      }
+    },
+    {
+      "key": "ii-r10-06",
+      "type": "tfng",
+      "prompt": "Communities that prepared in advance usually respond faster.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "usually respond faster"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ii-r10-07",
+      "type": "tfng",
+      "prompt": "Every country can afford early warning technology.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: không phải nước nào cũng đủ khả năng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Not every country can afford such technology"
+      }
+    },
+    {
+      "key": "ii-r10-08",
+      "type": "tfng",
+      "prompt": "Planners prepare shelters that accept animals.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "shelters that accept animals"
+      }
+    },
+    {
+      "key": "ii-r10-09",
+      "type": "tfng",
+      "prompt": "Most survivors recover completely within a month.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không đưa số liệu.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "ii-r10-10",
+      "type": "sentence_completion",
+      "prompt": "Rescue teams search for ___.",
+      "answer": [
+        "survivors"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "search for survivors"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ii-r10-11",
+      "type": "sentence_completion",
+      "prompt": "Planners organise ___ for people without cars.",
+      "answer": [
+        "buses"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "organise buses"
+      }
+    },
+    {
+      "key": "ii-r10-12",
+      "type": "sentence_completion",
+      "prompt": "After a disaster, food, clean water and ___ are needed first.",
+      "answer": [
+        "medicine"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "Food, clean water and medicine"
+      }
+    },
+    {
+      "key": "ii-r10-13",
+      "type": "sentence_completion",
+      "prompt": "Many survivors experience ___ long after the event.",
+      "answer": [
+        "stress"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "experience stress long after the event"
+      }
+    }
+  ]
+}

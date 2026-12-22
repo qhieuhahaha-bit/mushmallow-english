@@ -1,0 +1,352 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-genetics-a",
+    "titleEn": "Genetics and Biotechnology",
+    "titleVi": "Di truyền và công nghệ sinh học",
+    "position": 16
+  },
+  "slug": "ad-reading-genetic-testing",
+  "title": "Genes, Tests and Their Limits",
+  "focus": "reading",
+  "position": 9,
+  "part": 2,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Genes, Tests and Their Limits",
+    "introVi": "Bài đọc khoảng 229 từ. Độ khó cao (C1).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The cost of sequencing a human genome has fallen dramatically, from billions of dollars to a few hundred within two decades. This has made it possible to offer genetic tests directly to consumers, who send a saliva sample and receive a report on their ancestry and their risk of certain diseases."
+      },
+      {
+        "label": "B",
+        "text": "Such reports are easily misunderstood. Most common conditions, such as heart disease and diabetes, are influenced by many genes, each of small effect, together with diet, exercise and environment. A high-risk result does not mean that disease is certain, and a low-risk result does not guarantee protection."
+      },
+      {
+        "label": "C",
+        "text": "Medical use is more established. In a small number of conditions, a single mutation largely determines risk, and testing allows early monitoring or preventive treatment. Doctors emphasise, however, that testing should be accompanied by counselling, since results can have emotional consequences for entire families."
+      },
+      {
+        "label": "D",
+        "text": "Privacy raises a separate concern. Genetic data are uniquely personal, and a person's results reveal information about relatives who have not consented to be tested. Some countries restrict insurers from using such data, but legislation varies, and enforcement is uneven."
+      },
+      {
+        "label": "E",
+        "text": "Looking ahead, gene-editing techniques may allow some inherited conditions to be corrected before birth. Supporters see an opportunity to prevent suffering; critics fear a slide towards selecting traits for reasons unrelated to health. Most scientists agree that public debate must precede, rather than follow, any widespread use."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "sequencing",
+        "pos": "n",
+        "ipa": "/ˈsiːkwənsɪŋ/",
+        "meaningVi": "giải trình tự",
+        "example": {
+          "ref": "A",
+          "quote": "cost of sequencing"
+        }
+      },
+      {
+        "term": "saliva",
+        "pos": "n",
+        "ipa": "/səˈlaɪvə/",
+        "meaningVi": "nước bọt",
+        "example": {
+          "ref": "A",
+          "quote": "a saliva sample"
+        }
+      },
+      {
+        "term": "counselling",
+        "pos": "n",
+        "ipa": "/ˈkaʊnsəlɪŋ/",
+        "meaningVi": "tư vấn",
+        "example": {
+          "ref": "C",
+          "quote": "accompanied by counselling"
+        }
+      },
+      {
+        "term": "consent",
+        "pos": "v",
+        "ipa": "/kənˈsent/",
+        "meaningVi": "đồng ý",
+        "example": {
+          "ref": "D",
+          "quote": "have not consented"
+        }
+      },
+      {
+        "term": "precede",
+        "pos": "v",
+        "ipa": "/prɪˈsiːd/",
+        "meaningVi": "đi trước",
+        "example": {
+          "ref": "E",
+          "quote": "must precede"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "rather than (đi sau)",
+        "explanationVi": "Đối lập hai lựa chọn.",
+        "example": {
+          "ref": "E",
+          "quote": "must precede, rather than follow, any widespread use"
+        },
+        "moreEn": "Act now, rather than wait.",
+        "mistakeVi": "Rather than + động từ cùng dạng."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; mô tả khái quát về xét nghiệm gen và chỉnh sửa gen, người duyệt nên đối chiếu nguồn y khoa."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-r09-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "A technology that has become affordable",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A technology that has become affordable",
+        "Why the results are easy to misread",
+        "Where testing is clearly useful",
+        "Questions about confidentiality",
+        "Possibilities and fears about editing",
+        "Why genes are unimportant",
+        "A history of laboratory instruments"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "ad-r09-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Why the results are easy to misread",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A technology that has become affordable",
+        "Why the results are easy to misread",
+        "Where testing is clearly useful",
+        "Questions about confidentiality",
+        "Possibilities and fears about editing",
+        "Why genes are unimportant",
+        "A history of laboratory instruments"
+      ]
+    },
+    {
+      "key": "ad-r09-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Where testing is clearly useful",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A technology that has become affordable",
+        "Why the results are easy to misread",
+        "Where testing is clearly useful",
+        "Questions about confidentiality",
+        "Possibilities and fears about editing",
+        "Why genes are unimportant",
+        "A history of laboratory instruments"
+      ]
+    },
+    {
+      "key": "ad-r09-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Questions about confidentiality",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A technology that has become affordable",
+        "Why the results are easy to misread",
+        "Where testing is clearly useful",
+        "Questions about confidentiality",
+        "Possibilities and fears about editing",
+        "Why genes are unimportant",
+        "A history of laboratory instruments"
+      ]
+    },
+    {
+      "key": "ad-r09-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Possibilities and fears about editing",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A technology that has become affordable",
+        "Why the results are easy to misread",
+        "Where testing is clearly useful",
+        "Questions about confidentiality",
+        "Possibilities and fears about editing",
+        "Why genes are unimportant",
+        "A history of laboratory instruments"
+      ]
+    },
+    {
+      "key": "ad-r09-06",
+      "type": "tfng",
+      "prompt": "A high-risk result means that disease is certain.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: không có nghĩa chắc chắn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "does not mean that disease is certain"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ad-r09-07",
+      "type": "tfng",
+      "prompt": "In a few conditions a single mutation largely determines risk.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "C",
+        "quote": "a single mutation largely determines risk"
+      }
+    },
+    {
+      "key": "ad-r09-08",
+      "type": "tfng",
+      "prompt": "Results reveal information about relatives who have not consented.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "relatives who have not consented to be tested"
+      }
+    },
+    {
+      "key": "ad-r09-09",
+      "type": "tfng",
+      "prompt": "Gene editing is already widely used before birth.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài chỉ nói 'có thể trong tương lai'.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "ad-r09-10",
+      "type": "sentence_completion",
+      "prompt": "Consumers send a ___ sample.",
+      "answer": [
+        "saliva"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "send a saliva sample"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ad-r09-11",
+      "type": "sentence_completion",
+      "prompt": "Common conditions are influenced by many ___.",
+      "answer": [
+        "genes"
+      ],
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "B",
+        "quote": "influenced by many genes"
+      }
+    },
+    {
+      "key": "ad-r09-12",
+      "type": "sentence_completion",
+      "prompt": "Testing should be accompanied by ___.",
+      "answer": [
+        "counselling"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "accompanied by counselling"
+      }
+    },
+    {
+      "key": "ad-r09-13",
+      "type": "sentence_completion",
+      "prompt": "Public debate must ___ any widespread use.",
+      "answer": [
+        "precede"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "must precede"
+      }
+    }
+  ]
+}
