@@ -44,7 +44,7 @@
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "When a forager finds good flowers, she returns and performs a dance. The direction of the dance shows the other bees where the flowers are, and the speed shows how far away they are."
+        "text": "When a forager finds good flowers, she returns and performs a dance. The direction of the dance shows the other bees where the flowers are, and the length of each run shows how far away they are."
       },
       {
         "id": "s5",
@@ -205,11 +205,11 @@
     {
       "key": "ii-lhoneybees-lecture-04",
       "type": "sentence_completion",
-      "prompt": "The ___ of the dance shows how far away the flowers are.",
+      "prompt": "The ___ of each run in the dance shows how far away the flowers are.",
       "answer": [
-        "speed"
+        "length"
       ],
-      "explanationVi": "Direction chỉ hướng; speed chỉ khoảng cách.",
+      "explanationVi": "Hướng nhảy chỉ phương hướng; độ dài mỗi đoạn chạy chỉ khoảng cách.",
       "skillTags": [
         "listening.completion",
         "listening.paraphrase"
@@ -217,7 +217,7 @@
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "the speed shows how far away they are"
+        "quote": "the length of each run shows how far away they are"
       },
       "wordLimit": "ONE WORD AND/OR A NUMBER"
     },
