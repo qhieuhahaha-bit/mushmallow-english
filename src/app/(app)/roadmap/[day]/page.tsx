@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { IELTS_SKILL_OF_LESSON_KIND } from "@/lib/content/ielts";
 import { findPrompt } from "@/lib/content/prompts";
+import { toStudioPrompt } from "@/lib/speaking/content";
 import { getBundle, toPublicQuestion } from "@/lib/content/repository";
 import { dayItems, findDay, getRoadmap, roadmapDays, weekItems, weekMistakes, type PlacedDay } from "@/lib/content/roadmap";
 import { getRoadmapProgress } from "@/lib/learning/roadmap";
@@ -66,19 +67,7 @@ function dayContent(d: PlacedDay): DayContent {
     speaking: d.speaking
       ? {
           tip: d.speaking.tipVi,
-          prompts: d.speaking.prompts.map((slug) => {
-            const p = findPrompt(slug)!;
-            return {
-              slug: p.slug,
-              skill: p.skill,
-              title: p.title,
-              part: p.task.replace("part", "Part "),
-              text: p.text,
-              cueCard: p.cueCard,
-              target: p.target,
-              timeLimitMin: p.timeLimitMin,
-            };
-          }),
+          prompts: d.speaking.prompts.map((slug) => toStudioPrompt(findPrompt(slug)!)),
         }
       : null,
   };

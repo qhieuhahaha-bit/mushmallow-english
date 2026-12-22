@@ -13,7 +13,7 @@ import { Kbd } from "@/components/ui/kbd";
 import { Progress } from "@/components/ui/progress";
 import { RATING_LABEL, type SrsRating } from "@/lib/learning/srs";
 import type { FlashcardItem } from "@/lib/learning/vocab";
-import { reviewWord } from "@/lib/learning/vocab-actions";
+import { reviewEntry, reviewWord } from "@/lib/learning/vocab-actions";
 import { cn } from "@/lib/utils";
 
 import { SpeakButton } from "./speak-button";
@@ -65,7 +65,7 @@ export function FlashcardDeck({
     (rating: SrsRating) => {
       if (!card || !flipped || pending) return;
       startTransition(async () => {
-        const res = await reviewWord(card.ref, rating);
+        const res = card.entryId ? await reviewEntry(card.entryId, rating) : await reviewWord(card.ref, rating);
         if (res.ok) setSaved(`Lần ôn tiếp theo của “${card.ref.headword}”: ${res.next}.`);
         else {
           setSaved(null);
@@ -178,7 +178,7 @@ export function FlashcardDeck({
                     <p lang="en" className="font-medium">
                       {card.example.en}
                     </p>
-                    <p className="text-sm text-muted-foreground">{card.example.vi}</p>
+                    {card.example.vi && <p className="text-sm text-muted-foreground">{card.example.vi}</p>}
                   </div>
                 )}
               </div>

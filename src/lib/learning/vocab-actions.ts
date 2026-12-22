@@ -5,6 +5,7 @@ import { z } from "zod";
 import { getCurrentUser } from "@/lib/auth/dal";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
+import { CATEGORIES, type EntryDetails } from "./notebook-core";
 import { formatInterval, schedule, type SrsCardRow, type SrsRating } from "./srs";
 
 const wordRef = z.object({
@@ -95,10 +96,21 @@ export async function saveToNotebook(input: WordRef): Promise<NotebookResult> {
   if (!s) return GUEST;
   const id = await itemId(s.supabase, ref.data);
   if (!id) return MISSING;
+  const { data: existing } = await s.supabase
+    .from("notebook_entries")
+    .select("id")
+    .eq("user_id", s.user.id)
+    .eq("item_id", id)
+    .maybeSingle();
+  if (existing) return { ok: true };
   const { error } = await s.supabase
     .from("notebook_entries")
-    .upsert({ user_id: s.user.id, item_id: id }, { onConflict: "user_id,item_id", ignoreDuplicates: true });
-  return error ? ERROR : { ok: true };
+    .insert({ user_id: s.user.id, item_id: id, category: ref.data.type === "collocation" ? "collocation" : "vocabulary" });
+  // 23505: another tab saved the same word a moment ago.
+  if (error && error.code !== "23505") return ERROR;
+  // A saved word goes on the review schedule at once.
+  await s.supabase.from("srs_cards").upsert({ user_id: s.user.id, item_id: id }, { onConflict: "user_id,item_id", ignoreDuplicates: true });
+  return { ok: true };
 }
 
 const entryId = z.uuid();
@@ -111,17 +123,106 @@ export async function removeFromNotebook(id: string): Promise<NotebookResult> {
   return error ? ERROR : { ok: true };
 }
 
-const noteInput = z.object({ id: z.uuid(), note: z.string().max(2000) });
+/* ------------------------------ Entries of the learner's own ----------------------------- */
 
-export async function updateNotebookNote(id: string, note: string): Promise<NotebookResult> {
-  const parsed = noteInput.safeParse({ id, note });
+const short = (max: number) => z.string().trim().max(max);
+const detailsInput = z.object({
+  ipa: short(150).optional(),
+  meaningVi: short(1200).optional(),
+  better: short(1200).optional(),
+  example: short(800).optional(),
+  usageVi: short(1200).optional(),
+  topic: short(100).optional(),
+  cefr: short(4).optional(),
+  fromAi: z.boolean().optional(),
+}) satisfies z.ZodType<EntryDetails>;
+const entryInput = z.object({
+  text: short(500).min(1),
+  note: short(2000).default(""),
+  category: z.enum(CATEGORIES),
+  tags: z.array(short(30).min(1)).max(10).default([]),
+  details: detailsInput.default({}),
+});
+export type EntryInput = z.input<typeof entryInput>;
+
+/** Adds an entry the learner wrote, or one offered by a correction. The same text is saved once per category. */
+export async function addNotebookEntry(raw: EntryInput): Promise<NotebookResult> {
+  const parsed = entryInput.safeParse(raw);
+  if (!parsed.success) return { ...ERROR, message: "Nội dung chưa hợp lệ: mục cần có nội dung và không quá 500 ký tự." };
+  const s = await session();
+  if (!s) return GUEST;
+  const { text, note, category, tags, details } = parsed.data;
+  const { data: same } = await s.supabase
+    .from("notebook_entries")
+    .select("id")
+    .eq("user_id", s.user.id)
+    .eq("category", category)
+    .eq("custom_text", text)
+    .limit(1);
+  if (same?.length) return { ok: true };
+  const { error } = await s.supabase.from("notebook_entries").insert({
+    user_id: s.user.id,
+    custom_text: text,
+    note: note || null,
+    category,
+    tags,
+    details,
+    due: new Date().toISOString(),
+  });
+  return error ? ERROR : { ok: true };
+}
+
+const entryPatch = z.object({
+  id: z.uuid(),
+  text: short(500).min(1).optional(),
+  note: short(2000).optional(),
+  category: z.enum(CATEGORIES).optional(),
+  tags: z.array(short(30).min(1)).max(10).optional(),
+  details: detailsInput.optional(),
+});
+
+export async function editNotebookEntry(raw: z.input<typeof entryPatch>): Promise<NotebookResult> {
+  const parsed = entryPatch.safeParse(raw);
   if (!parsed.success) return ERROR;
+  const s = await session();
+  if (!s) return GUEST;
+  const { id, text, note, ...rest } = parsed.data;
+  const { data, error } = await s.supabase
+    .from("notebook_entries")
+    .update({ ...rest, ...(text !== undefined && { custom_text: text }), ...(note !== undefined && { note: note || null }) })
+    .eq("id", id)
+    .eq("user_id", s.user.id)
+    .select("id");
+  return error || !data?.length ? ERROR : { ok: true };
+}
+
+/** A learned entry stops coming back for review until it is unmarked. */
+export async function setEntryLearned(id: string, learned: boolean): Promise<NotebookResult> {
+  if (!entryId.safeParse(id).success) return ERROR;
   const s = await session();
   if (!s) return GUEST;
   const { error } = await s.supabase
     .from("notebook_entries")
-    .update({ note: parsed.data.note.trim() || null })
+    .update({ learned_at: learned ? new Date().toISOString() : null })
     .eq("id", id)
     .eq("user_id", s.user.id);
   return error ? ERROR : { ok: true };
+}
+
+/** Rates an entry of the learner's own, on the same schedule as library words. */
+export async function reviewEntry(id: string, rating: SrsRating): Promise<ReviewResult> {
+  if (!entryId.safeParse(id).success || ![1, 2, 3, 4].includes(rating)) return ERROR;
+  const s = await session();
+  if (!s) return GUEST;
+  const { data } = await s.supabase
+    .from("notebook_entries")
+    .select("srs")
+    .eq("id", id)
+    .eq("user_id", s.user.id)
+    .maybeSingle<{ srs: SrsCardRow | null }>();
+  if (!data) return MISSING;
+  const { stateBefore: _ignored, ...next } = schedule(data.srs, rating);
+  void _ignored;
+  const { error } = await s.supabase.from("notebook_entries").update({ srs: next, due: next.due }).eq("id", id).eq("user_id", s.user.id);
+  return error ? ERROR : { ok: true, due: next.due, next: formatInterval(next.due) };
 }

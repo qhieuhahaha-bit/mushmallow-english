@@ -242,8 +242,11 @@ Nguyên tắc chính:
                                 Sentence Building, Word Scramble, Spelling Challenge,
                                 Grammar Challenge, Listening Quiz, Vocabulary Race
 
-/review                         Ôn tập hôm nay (SRS)
-/notebook                       Sổ từ vựng
+/review                         Trung tâm ôn tập: hôm nay, quá hạn, từ khó, ngữ pháp khó, đã nhớ chắc
+/notebook                       Sổ tay: từ, collocation, quy tắc, câu nói đã sửa, lỗi hay mắc
+/speaking                       Speaking Studio: ngân hàng câu hỏi, /mock, /examiner, /history, /demo
+/collocations/[pattern]         Thư viện collocation theo mẫu ghép
+/progress                       Tiến độ ngày, tuần, 30 ngày và lịch học
 /mistakes                       Sổ lỗi sai
 /profile  /settings             Mục tiêu hằng ngày, giọng đọc, dark mode, xuất dữ liệu
 
@@ -485,6 +488,19 @@ Nội dung cho lớp 7–12 và các cấp IELTS còn lại sẽ được bổ s
 - Lịch ôn từ dùng FSRS thay cho mốc cố định 1/3/7/14/30 ngày.
 
 ---
+
+### Phase 11: AI Speaking Studio
+
+- Luyện từng câu (ghi, tạm dừng, nghe lại, ghi lại, gợi ý từ), thi thử có giờ, giám khảo AI theo lượt (không phải thoại thời gian thực), lịch sử và lỗi lặp lại.
+- Chuyển giọng nói thành văn bản: Azure Speech nếu có `AZURE_SPEECH_KEY` + `AZURE_SPEECH_REGION`, nếu không thì bộ nhận dạng của trình duyệt, cuối cùng là tự gõ. Văn bản gốc luôn được giữ riêng với bản sửa.
+- Phát âm chỉ có điểm khi Azure phân tích âm thanh (30 giây đầu, thang 100, không quy đổi ra band).
+- Phân tích và câu trả lời mẫu cần `ANTHROPIC_API_KEY`. Không có khoá thì trang nói rõ; `/speaking/demo` là ví dụ soạn sẵn có nhãn.
+- Lệnh gọi thật tới AI và Azure chưa được chạy thử vì môi trường phát triển không có khoá.
+
+### Phase 12: Collocation, sổ tay, tiến độ
+
+- Thư viện 8 mẫu ghép. 51 cụm mới có đủ cách dùng, cách nói khác, lỗi thường gặp; phần lớn cụm cũ mới có nghĩa, định nghĩa và ví dụ.
+- Sổ tay nhận mục tự viết, vào chung lịch ôn FSRS. Trang tiến độ đọc từ `learning_days` và `skill_accuracy`.
 
 ## 9. Offline và online
 

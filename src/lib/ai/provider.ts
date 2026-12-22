@@ -42,6 +42,11 @@ export interface StructuredResult<T> {
 const API = "https://api.anthropic.com/v1/messages";
 export const DEFAULT_MODEL = "claude-haiku-5-5";
 
+/** Whether AI marking can run on this server at all. */
+export function aiConfigured(): boolean {
+  return (process.env.AI_PROVIDER || "anthropic").toLowerCase() === "anthropic" && Boolean(process.env.ANTHROPIC_API_KEY);
+}
+
 /**
  * Asks Claude for a JSON object that matches `schema`, by forcing one tool call
  * (structured output). Provider and model come from AI_PROVIDER and AI_MODEL, so

@@ -5,6 +5,7 @@
  */
 import {
   BookOpenText,
+  ChartLine,
   ClipboardCheck,
   Gamepad2,
   GraduationCap,
@@ -87,11 +88,27 @@ export const NAV_GROUPS: NavGroup[] = [
         tone: "sky",
         phase: 4,
       },
+      {
+        title: "Thư viện collocation",
+        keywords: ["collocation", "cụm từ", "verb noun"],
+        href: "/collocations",
+        icon: Waypoints,
+        tone: "lavender",
+        phase: 12,
+      },
     ],
   },
   {
     title: "Luyện tập",
     items: [
+      {
+        title: "Speaking Studio",
+        keywords: ["speaking", "luyện nói", "ghi âm", "mock test", "giám khảo", "record"],
+        href: "/speaking",
+        icon: Mic,
+        tone: "butter",
+        phase: 11,
+      },
       {
         title: "Test Center",
         keywords: ["đề kiểm tra", "đề thi", "mock test", "giữa kì", "cuối kì"],
@@ -109,8 +126,8 @@ export const NAV_GROUPS: NavGroup[] = [
         phase: 6,
       },
       {
-        title: "Ôn tập hôm nay",
-        keywords: ["review", "flashcard", "spaced repetition", "srs"],
+        title: "Trung tâm ôn tập",
+        keywords: ["review", "ôn tập hôm nay", "đến hạn", "flashcard", "spaced repetition", "srs"],
         href: "/review",
         icon: Repeat2,
         tone: "butter",
@@ -122,8 +139,16 @@ export const NAV_GROUPS: NavGroup[] = [
     title: "Cá nhân",
     items: [
       {
-        title: "Sổ từ vựng",
-        keywords: ["vocabulary notebook", "notebook"],
+        title: "Tiến độ học tập",
+        keywords: ["progress", "thống kê", "biểu đồ", "heatmap"],
+        href: "/progress",
+        icon: ChartLine,
+        tone: "sky",
+        phase: 12,
+      },
+      {
+        title: "Sổ tay của tôi",
+        keywords: ["sổ từ vựng", "vocabulary notebook", "notebook"],
         href: "/notebook",
         icon: NotebookPen,
         tone: "sage",
@@ -361,7 +386,7 @@ export const IELTS_SKILLS: (SectionDef & { ipaOnly?: boolean })[] = [
     slug: "writing",
     title: "Writing",
     titleEn: "Writing",
-    description: "Task 1, Task 2: hướng dẫn, bài mẫu (AI chữa bài ở Phase 7)",
+    description: "Task 1, Task 2: hướng dẫn, bài mẫu và AI chữa bài",
     icon: PenLine,
     tone: "blush",
   },
@@ -369,7 +394,7 @@ export const IELTS_SKILLS: (SectionDef & { ipaOnly?: boolean })[] = [
     slug: "speaking",
     title: "Speaking",
     titleEn: "Speaking",
-    description: "Part 1–3: cấu trúc, câu trả lời mẫu (ghi âm, AI nhận xét ở Phase 7)",
+    description: "Part 1–3: cấu trúc, câu trả lời mẫu ghi âm và AI nhận xét",
     icon: Mic,
     tone: "butter",
   },
@@ -392,4 +417,6 @@ export const PHASES: Record<number, string> = {
   8: "Learning Analytics & Personalisation",
   9: "PWA, Responsive Optimization & Testing",
   10: "90-Day IELTS Programme",
+  11: "AI Speaking Studio",
+  12: "Collocations, Notebook & Progress Tracker",
 };

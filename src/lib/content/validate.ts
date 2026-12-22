@@ -21,6 +21,12 @@ import {
   testSkill,
 } from "./schema";
 
+/** The separate questions inside a speaking prompt: its bullet points, or its sentences ending in "?". */
+export function promptQuestions(text: string): string[] {
+  const bullets = text.split("\n").flatMap((l) => (l.trim().startsWith("•") ? [l.replace("•", "").trim()] : []));
+  return bullets.length ? bullets : (text.match(/[^.?!\n]+(?:\.[^.?!\n]+)*\?/g) ?? []).map((q) => q.trim());
+}
+
 export interface RawContentFile {
   path: string;
   data: unknown;
@@ -308,10 +314,25 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
     }
   }
   checkTests(bundle, problems);
+  const vocabTopics = new Set(bundle.vocabulary.map((v) => v.resolvedTopic?.slug));
+  for (const v of bundle.vocabulary) {
+    if (programOfLevel(v.level) !== "ielts") continue;
+    for (const item of v.items) {
+      if (item.type === "collocation" && !item.pattern) {
+        problems.push({ path: v.path, where: item.headword, message: "collocation IELTS cần trường pattern" });
+      }
+    }
+  }
   const promptSlugs = new Set<string>();
   for (const pr of bundle.prompts) {
     if (promptSlugs.has(pr.slug)) problems.push({ path: pr.path, where: "slug", message: `slug "${pr.slug}" đã được dùng` });
     promptSlugs.add(pr.slug);
+    for (const t of pr.vocabTopics ?? []) {
+      if (!vocabTopics.has(t)) problems.push({ path: pr.path, where: "vocabTopics", message: `không có chủ đề từ vựng "${t}"` });
+    }
+    if (pr.questionTypes && pr.questionTypes.length !== promptQuestions(pr.text).length) {
+      problems.push({ path: pr.path, where: "questionTypes", message: "phải có đúng một dạng cho mỗi câu hỏi" });
+    }
   }
   if (roadmaps.length > 1) problems.push({ path: roadmaps[1].path, where: "kind", message: "chỉ có một lộ trình" });
   if (roadmaps[0]) {

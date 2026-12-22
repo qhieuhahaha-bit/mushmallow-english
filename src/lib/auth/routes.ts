@@ -12,6 +12,8 @@ export const PROTECTED_PREFIXES = [
   "/tests/history",
   "/attempts",
   "/roadmap/report",
+  "/progress",
+  "/speaking/history",
 ] as const;
 
 /** Pages that make no sense once signed in. */

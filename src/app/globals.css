@@ -51,6 +51,16 @@
   --lavender: #dcd3ee;
   --lavender-soft: #f3f0fa;
   --lavender-ink: #54447d;
+  --peach: #f7cfae;
+  --peach-soft: #fdeadb;
+  --peach-ink: #85420f;
+
+  /* Charts: one saturated blue for data, and a one-hue ramp for the heatmap (checked for contrast on --card). */
+  --chart: #2676b8;
+  --heat-1: #93b9d9;
+  --heat-2: #5f93bf;
+  --heat-3: #38699a;
+  --heat-4: #1f4466;
 
   --sidebar: #dfeaf6;
   --sidebar-foreground: #2f2a26;
@@ -95,6 +105,15 @@
   --lavender: #a497c4;
   --lavender-soft: #2e2a39;
   --lavender-ink: #dbd2f0;
+  --peach: #cf9a6b;
+  --peach-soft: #3b2c20;
+  --peach-ink: #f6cfac;
+
+  --chart: #4f9bdc;
+  --heat-1: #4a6f91;
+  --heat-2: #6b97bd;
+  --heat-3: #93b8d8;
+  --heat-4: #c3dcf1;
 
   --sidebar: #1a222c;
   --sidebar-foreground: #e8edf3;
@@ -148,6 +167,10 @@
   --color-lavender: var(--lavender);
   --color-lavender-soft: var(--lavender-soft);
   --color-lavender-ink: var(--lavender-ink);
+  --color-peach: var(--peach);
+  --color-peach-soft: var(--peach-soft);
+  --color-peach-ink: var(--peach-ink);
+  --color-chart: var(--chart);
 
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);

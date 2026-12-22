@@ -154,6 +154,34 @@ do $$ begin
   raise exception 'RLS TEST FAILED: A wrote B roadmap';
 exception when insufficient_privilege then raise notice 'ok - A cannot write B roadmap';
 end $$;
+-- Speaking Studio: the learner stores the answer, only the server functions add marking.
+insert into public.speaking_submissions (id, transcript, transcript_edited, mode, duration_s, audio_path)
+values ('60000000-0000-0000-0000-000000000001', 'i like tea', 'I like tea.', 'practice', 20, '00000000-0000-0000-0000-00000000000a/x.webm');
+do $$ begin
+  insert into public.speaking_submissions (transcript, corrected_transcript) values ('x', 'y');
+  raise exception 'RLS TEST FAILED: learner wrote a correction';
+exception when insufficient_privilege then raise notice 'ok - learner cannot write AI corrections';
+end $$;
+do $$ begin
+  insert into public.speaking_submissions (transcript, audio_path) values ('x', '00000000-0000-0000-0000-00000000000b/x.webm');
+  raise exception 'RLS TEST FAILED: audio path of another learner';
+exception when insufficient_privilege then raise notice 'ok - audio path must be in own folder';
+end $$;
+select pg_temp.expect(public.save_speaking_result('60000000-0000-0000-0000-000000000001', '{"overall":5.5}', 'I like tea.'), 'marking is saved on own answer');
+select pg_temp.expect((select transcript = 'i like tea' and transcript_edited = 'I like tea.' and corrected_transcript = 'I like tea.'
+  from public.speaking_submissions where id = '60000000-0000-0000-0000-000000000001'), 'original, sent and corrected transcripts stay separate');
+insert into storage.objects (bucket_id, name) values ('speaking-audio', '00000000-0000-0000-0000-00000000000a/x.webm');
+do $$ begin
+  insert into storage.objects (bucket_id, name) values ('speaking-audio', '00000000-0000-0000-0000-00000000000b/x.webm');
+  raise exception 'RLS TEST FAILED: A uploaded into B folder';
+exception when insufficient_privilege then raise notice 'ok - A cannot upload into B folder';
+end $$;
+select pg_temp.expect((public.use_ai_quota('speech', 1) ->> 'allowed')::boolean, 'speech quota is available');
+select pg_temp.expect(not (public.use_ai_quota('speech', 1) ->> 'allowed')::boolean, 'speech quota has a limit');
+insert into public.notebook_entries (custom_text, note, category, due) values ('I am agree', 'I agree', 'mistake', now());
+select pg_temp.expect(
+  (select sum(speaking) = 1 and avg(speaking_band) = 5.5 and sum(seconds) = 1000 from public.learning_days(current_date - 1)),
+  'daily totals come from the learner''s own rows');
 reset role;
 
 /* -------------------------------- Learner B -------------------------------- */
@@ -171,6 +199,10 @@ select pg_temp.expect((select count(*) from public.attempt_answers) = 0, 'B cann
 select pg_temp.expect((select count(*) from public.user_skill_stats) = 0, 'B cannot read A skill stats');
 select pg_temp.expect((select count(*) from public.user_stats) = 1, 'B sees only own stats');
 select pg_temp.expect((select count(*) from public.roadmap_days) = 0, 'B cannot read A roadmap');
+select pg_temp.expect((select count(*) from public.speaking_submissions) = 0, 'B cannot read A speaking');
+select pg_temp.expect((select count(*) from storage.objects) = 0, 'B cannot read A recordings');
+select pg_temp.expect(not public.save_speaking_result('60000000-0000-0000-0000-000000000001', '{"overall":9}'), 'B cannot mark A answer');
+select pg_temp.expect((select count(*) from public.learning_days(current_date - 30)) = 0, 'B has no totals from A');
 delete from public.notebook_entries;
 do $$ begin
   insert into public.review_logs (card_id, rating, state_before) values ('50000000-0000-0000-0000-000000000001', 1, 0);
@@ -178,7 +210,7 @@ do $$ begin
 exception when insufficient_privilege then raise notice 'ok - B cannot log reviews on A card';
 end $$;
 reset role;
-select pg_temp.expect((select count(*) from public.notebook_entries) = 1, 'B delete did not touch A notebook');
+select pg_temp.expect((select count(*) from public.notebook_entries) = 2, 'B delete did not touch A notebook');
 
 /* --------------------------------- Editor --------------------------------- */
 set local role authenticated;

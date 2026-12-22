@@ -1,0 +1,112 @@
+{
+  "$comment": "Ví dụ minh hoạ do người biên soạn viết sẵn cho trang /speaking/demo. Không phải kết quả AI, không áp dụng cho bài của người học.",
+  "question": "Do you enjoy studying English?",
+  "text": "I very like studying English because it give me many opportunities. I started learn it when I was ten years old. Last year I join an English club at my school and I met a lot of new friends. Sometimes speaking is difficult for me, but I think English is very important for my future job.",
+  "marking": {
+    "bands": { "fluency": 5.5, "lexical": 5.0, "grammar": 5.0 },
+    "commentsVi": {
+      "fluency": "Trả lời đúng câu hỏi, có lý do và một trải nghiệm riêng. Các câu nối với nhau chủ yếu bằng and, but.",
+      "lexical": "Từ vựng đủ dùng nhưng khá chung chung: many opportunities, a lot of new friends, very important.",
+      "grammar": "Có câu phức với because và when, nhưng còn lỗi thì quá khứ và hoà hợp chủ ngữ – động từ."
+    },
+    "summaryVi": "Câu trả lời có ý rõ ràng và có ví dụ thật. Sửa chắc động từ trước, sau đó thay vài từ chung chung bằng cụm cụ thể hơn.",
+    "strengthsVi": ["Trả lời thẳng vào câu hỏi rồi mới giải thích.", "Có ví dụ cá nhân: câu lạc bộ tiếng Anh ở trường."],
+    "weaknessesVi": ["Quên chia động từ ở quá khứ khi kể chuyện năm ngoái.", "Dùng very trước động từ."],
+    "prioritiesVi": ["Thì quá khứ đơn khi có last year.", "Thêm -s cho động từ sau it.", "Mẫu start + V-ing hoặc to V."],
+    "goalsVi": ["Kể một việc trong quá khứ với ít nhất ba động từ chia đúng.", "Dùng hai collocation về học tập.", "Nối câu bằng which hoặc although một lần."],
+    "corrected": "I really like studying English because it gives me many opportunities. I started learning it when I was ten years old. Last year I joined an English club at my school and I met a lot of new friends. Sometimes speaking is difficult for me, but I think English is very important for my future job.",
+    "issues": [
+      {
+        "quote": "very like",
+        "kind": "unnatural",
+        "tag": "word_order",
+        "explanationVi": "Very không đứng trước động từ. Muốn nhấn mạnh like, dùng really like, hoặc đổi sang enjoy.",
+        "corrected": "I really like studying English because it give me many opportunities.",
+        "natural": "I really enjoy studying English because it gives me a lot of opportunities.",
+        "advanced": "I find learning English particularly rewarding because it opens up a wide range of opportunities.",
+        "example": "I really enjoy cooking at the weekend."
+      },
+      {
+        "quote": "it give",
+        "kind": "grammar",
+        "tag": "agreement",
+        "explanationVi": "Chủ ngữ it là ngôi thứ ba số ít nên động từ ở hiện tại đơn thêm -s: it gives.",
+        "corrected": "I very like studying English because it gives me many opportunities.",
+        "natural": "I really enjoy studying English because it gives me a lot of opportunities.",
+        "advanced": "I find learning English particularly rewarding because it opens up a wide range of opportunities.",
+        "example": "My job gives me the chance to travel."
+      },
+      {
+        "quote": "started learn",
+        "kind": "grammar",
+        "tag": "verb_form",
+        "explanationVi": "Sau start là V-ing hoặc to V, không dùng động từ nguyên mẫu trần.",
+        "corrected": "I started learning it when I was ten years old.",
+        "natural": "I started learning it when I was ten.",
+        "advanced": "I've been learning it since I was about ten.",
+        "example": "She started playing the piano at the age of six."
+      },
+      {
+        "quote": "I join",
+        "kind": "grammar",
+        "tag": "tense",
+        "explanationVi": "Last year chỉ thời điểm đã kết thúc nên dùng quá khứ đơn: joined.",
+        "corrected": "Last year I joined an English club at my school and I met a lot of new friends.",
+        "natural": "I joined an English club at school last year and made a lot of new friends.",
+        "advanced": "Joining my school's English club last year was a turning point, and I made some close friends there.",
+        "example": "Last month I moved to a new flat."
+      },
+      {
+        "quote": "met a lot of new friends",
+        "kind": "vocabulary",
+        "tag": "collocation",
+        "explanationVi": "Kết bạn mới là make friends. Meet dùng khi gặp một người, chưa nói thành bạn.",
+        "corrected": "Last year I join an English club at my school and I made a lot of new friends.",
+        "natural": "I joined an English club at school last year and made a lot of new friends.",
+        "advanced": "I ended up making some close friends through the club.",
+        "example": "It's easy to make friends when you play a team sport."
+      },
+      {
+        "quote": "very important",
+        "kind": "improvement",
+        "tag": "word_choice",
+        "explanationVi": "Đúng ngữ pháp, nhưng cụm essential for cụ thể và mạnh hơn very important.",
+        "corrected": "Sometimes speaking is difficult for me, but I think English is essential for my future job.",
+        "natural": "Speaking is hard for me sometimes, but I think I'll really need English for my future job.",
+        "advanced": "Although I sometimes struggle with speaking, I see English as essential to the career I want.",
+        "example": "Good communication skills are essential for this job."
+      }
+    ],
+    "vocabulary": [
+      {
+        "original": "give me many opportunities",
+        "suggestion": "open up opportunities",
+        "ipa": "/ˈəʊpən ʌp ˌɒpəˈtjuːnətiz/",
+        "meaningVi": "mở ra cơ hội",
+        "explanationVi": "Cụm này nói rõ rằng tiếng Anh tạo ra những cơ hội trước đó chưa có.",
+        "example": "Speaking a second language can open up opportunities abroad.",
+        "topic": "Education",
+        "usageVi": "Dùng được cả khi nói và viết, thường đi với học tập, công việc.",
+        "cefr": "B2"
+      }
+    ]
+  },
+  "modelAnswers": {
+    "6.0": {
+      "answer": "Yes, I really like studying English because it gives me a lot of opportunities. I started learning it when I was ten. Last year I joined an English club at my school and made a lot of new friends. Speaking is sometimes difficult for me, but I think English is very important for my future job.",
+      "changesVi": ["Sửa hết lỗi chia động từ: gives, started learning, joined.", "Đổi met friends thành made friends."]
+    },
+    "6.5": {
+      "answer": "Yes, I really enjoy it, mainly because it gives me a lot of opportunities. I've been learning it since I was ten, and last year I joined an English club at school, where I made a lot of new friends. I still find speaking quite difficult, but I know I'll need English for my future job.",
+      "changesVi": ["Thêm hiện tại hoàn thành tiếp diễn: I've been learning.", "Nối câu bằng mệnh đề quan hệ với where.", "Dùng find + tân ngữ + tính từ."]
+    },
+    "7.0": {
+      "answer": "I do, yes. I've been learning English since I was ten, and what I like most is that it opens up opportunities. Joining the English club at my school last year made a real difference, because I made some good friends there. Speaking is still the part I struggle with, but it's essential for the kind of job I want.",
+      "changesVi": ["Mở đầu tự nhiên bằng I do, yes.", "Dùng mệnh đề what I like most is that.", "Thay từ chung bằng collocation: open up opportunities, make a real difference, struggle with."]
+    },
+    "7.5": {
+      "answer": "I do, actually. I find it really rewarding, partly because it opens up so many opportunities. I've been learning it since I was about ten, but it only started to feel useful last year, when I joined the English club at my school and ended up making some close friends. Speaking still doesn't come easily to me, though I'm working on it, because I'll definitely need it for the career I have in mind.",
+      "changesVi": ["Nhịp nói linh hoạt hơn với actually, partly because, though.", "Tương phản hai mốc thời gian trong một câu phức.", "Cụm tự nhiên: ended up making, doesn't come easily to me, have in mind."]
+    }
+  }
+}

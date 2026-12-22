@@ -14,12 +14,13 @@ import type { PublicQuestion } from "@/lib/content/repository";
 import { setLessonCompleted } from "@/lib/learning/actions";
 import { logRoadmapDay } from "@/lib/learning/roadmap-actions";
 import { PROGRAMME_DAYS, type StepId, type StepInfo } from "@/lib/learning/roadmap-core";
+import type { StudioPrompt } from "@/lib/speaking/prompt";
 import type { FlashcardItem } from "@/lib/learning/vocab";
 import { cn } from "@/lib/utils";
 
 import { DueCards } from "./due-cards";
 import { ParaphraseTask } from "./paraphrase-task";
-import { SpeakingStep, type SpeakingPrompt } from "./speaking-step";
+import { SpeakingStep } from "./speaking-step";
 import { clock, useStudyTimer } from "./use-study-timer";
 
 export interface DayContent {
@@ -30,7 +31,7 @@ export interface DayContent {
   words: FlashcardItem[];
   collocations: FlashcardItem[];
   paraphrase: { en: string; sample: string; noteVi: string }[];
-  speaking: { prompts: SpeakingPrompt[]; tip: string } | null;
+  speaking: { prompts: StudioPrompt[]; tip: string } | null;
 }
 
 export interface DayState {

@@ -149,11 +149,17 @@ export type Lesson = z.infer<typeof lessonSchema>;
 
 /* ----------------------------- Vocabulary item ----------------------------- */
 
+/** How the words of a collocation combine; the collocation library is organised by this. */
+export const COLLOCATION_PATTERNS = ["verb_noun", "adj_noun", "noun_noun", "adv_adj", "verb_adv", "adj_prep", "verb_prep", "other"] as const;
+export type CollocationPattern = (typeof COLLOCATION_PATTERNS)[number];
+
 export const lexicalItemSchema = z.object({
   headword: text,
   type: z.enum(["word", "collocation", "phrasal_verb", "idiom"]),
   ipa: z.object({ uk: ipaText, us: ipaText.optional() }),
   pos: text, // e.g. "n", "v", "adj", "phrasal verb"
+  /** Required for IELTS collocations. */
+  pattern: z.enum(COLLOCATION_PATTERNS).optional(),
   meaningVi: text,
   definitionEn: z.string().optional(),
   usageVi: z.string().optional(),
@@ -512,6 +518,10 @@ export type TestFile = z.infer<typeof testFileSchema>;
  * An IELTS Writing or Speaking prompt the learner answers and the AI marks.
  * Writing task 1 may carry a table of data; speaking part 2 a cue card.
  */
+/** What a Speaking Part 3 question asks the learner to do. */
+export const QUESTION_TYPES = ["explanation", "comparison", "evaluation", "speculation", "cause_effect", "abstract"] as const;
+export type QuestionType = (typeof QUESTION_TYPES)[number];
+
 export const promptFileSchema = z.object({
   kind: z.literal("prompt"),
   level: levelCodeSchema,
@@ -533,6 +543,10 @@ export const promptFileSchema = z.object({
     .optional(),
   /** Speaking part 2: "You should say" points. */
   cueCard: z.array(text).optional(),
+  /** Speaking: vocabulary topics (slugs) whose words help with this question. */
+  vocabTopics: z.array(slug).optional(),
+  /** Speaking part 3: the kind of each question, in order. */
+  questionTypes: z.array(z.enum(QUESTION_TYPES)).optional(),
   /** Suggested length: words for writing, seconds for speaking. */
   target: z.object({ min: z.number().int().positive(), max: z.number().int().positive() }),
   timeLimitMin: z.number().int().positive().optional(),

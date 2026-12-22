@@ -12,7 +12,7 @@ test("manifest, icons and offline page are served", async ({ request }) => {
 
 test("the service worker never caches personal or API routes", async ({ request }) => {
   const sw = await (await request.get("/sw.js")).text();
-  for (const p of ["/dashboard", "/roadmap", "/mistakes", "/api", "/login", "/attempts"]) expect(sw).toContain(`"${p}"`);
+  for (const p of ["/dashboard", "/roadmap", "/speaking", "/progress", "/mistakes", "/api", "/login", "/attempts"]) expect(sw).toContain(`"${p}"`);
   expect(sw).toContain('req.method !== "GET"');
 });
 
@@ -41,6 +41,12 @@ const PAGES = [
   "/ielts/beginner/writing/ib-wp-t2-homework",
   "/games",
   "/roadmap",
+  "/speaking",
+  "/speaking/demo",
+  "/speaking/mock",
+  "/ielts/beginner/speaking/ib-sp-p2-a-teacher",
+  "/collocations",
+  "/collocations/adverb-adjective",
   "/roadmap/1",
   "/roadmap/placement",
   "/tests",

@@ -87,11 +87,9 @@ const squash = (s: string) => s.replace(/\s+/g, " ").trim().toLowerCase();
  * wrong words. Quotes that cannot be found are dropped, and overlapping ones
  * are kept in order of position, the first one winning.
  */
-export function locateIssues(
-  text: string,
-  issues: z.infer<typeof issueSchema>[],
-): Issue[] {
-  const found: Issue[] = [];
+export function locateIssues<T extends { quote: string }>(text: string, issues: T[]): (T & { start: number; end: number })[] {
+  type Found = T & { start: number; end: number };
+  const found: Found[] = [];
   const lower = text.toLowerCase();
   for (const issue of issues) {
     let start = text.indexOf(issue.quote);
@@ -111,7 +109,7 @@ export function locateIssues(
     if (start >= 0) found.push({ ...issue, start, end: start + len });
   }
   found.sort((a, b) => a.start - b.start || b.end - a.end);
-  const out: Issue[] = [];
+  const out: Found[] = [];
   for (const f of found) {
     if (out.length && f.start < out[out.length - 1].end) continue;
     out.push(f);

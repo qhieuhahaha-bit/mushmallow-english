@@ -10,22 +10,19 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { NotebookList } from "@/components/vocab/notebook-list";
 import { getNotebook } from "@/lib/learning/vocab";
 
-export const metadata: Metadata = { title: "Sổ từ vựng" };
+export const metadata: Metadata = { title: "Sổ tay của tôi" };
 
 async function Entries() {
   const entries = await getNotebook();
   if (!entries) {
-    return <EmptyState icon={NotebookPen} title="Cần đăng nhập" description="Đăng nhập để xem sổ từ của bạn." />;
-  }
-  if (entries.length === 0) {
     return (
       <EmptyState
         icon={NotebookPen}
-        title="Sổ từ đang trống"
-        description="Bấm “Lưu vào sổ” trên thẻ từ ở bất kỳ bài từ vựng nào để thêm từ vào đây."
+        title="Cần đăng nhập"
+        description="Đăng nhập để xem sổ tay của bạn."
         action={
-          <Button asChild variant="sage">
-            <Link href="/ielts/beginner/vocabulary">Xem từ vựng IELTS</Link>
+          <Button asChild>
+            <Link href="/login?next=/notebook">Đăng nhập</Link>
           </Button>
         }
       />
@@ -39,8 +36,8 @@ export default function Page() {
     <div className="space-y-8">
       <PageHeader
         eyebrow="Cá nhân"
-        title="Sổ từ vựng"
-        description="Các từ, collocation và phrasal verb bạn đã lưu, kèm ghi chú riêng. Ôn chúng bằng flashcard ngay trên trang này."
+        title="Sổ tay của tôi"
+        description="Từ vựng, collocation, quy tắc, câu nói đã sửa và lỗi hay mắc. Mục chưa đánh dấu “Đã thuộc” sẽ quay lại trong Trung tâm ôn tập."
       />
       <Suspense fallback={<Skeleton className="h-64 w-full" />}>
         <Entries />

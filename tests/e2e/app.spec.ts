@@ -465,12 +465,6 @@ test("writing practice lists prompts and a guest is asked to sign in", async ({ 
   await expect(page.locator("#main").getByRole("link", { name: "Đăng nhập" })).toBeVisible();
 });
 
-test("a speaking prompt shows the cue card and the pronunciation note", async ({ page }) => {
-  await page.goto("/ielts/beginner/speaking/ib-sp-p2-a-teacher");
-  await expect(page.getByRole("button", { name: "Gửi cho AI chấm" })).toBeVisible();
-  await expect(page.getByText("Phát âm chưa được đánh giá")).toBeVisible();
-});
-
 test("the mistake notebook is private: a guest is sent to sign in", async ({ page }) => {
   await page.goto("/mistakes");
   await expect(page).toHaveURL(/\/login\?next=%2Fmistakes/);
