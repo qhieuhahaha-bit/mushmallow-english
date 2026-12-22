@@ -3,30 +3,30 @@
   "kind": "exercise",
   "level": "beginner",
   "topic": {
-    "slug": "ielts-education",
-    "titleEn": "Education",
-    "titleVi": "Giáo dục",
-    "position": 3
+    "slug": "ielts-travel",
+    "titleEn": "Travel and Holidays",
+    "titleVi": "Du lịch và kỳ nghỉ",
+    "position": 7
   },
   "slug": "ib-listening-test-2-part-1",
-  "title": "Part 1: Signing Up for a Library Card",
+  "title": "Part 1: Booking a Holiday Cottage",
   "focus": "listening",
   "position": 21,
-  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "instructions": "Part của đề thi thử, độ khó và cấu trúc theo đề IELTS thật. Đọc trước câu hỏi và chỉ nghe một lần.",
   "timeLimitMin": 12,
   "listening": {
     "section": 1,
-    "contextVi": "Section 1: một bạn làm thẻ thư viện.",
+    "contextVi": "Một người gọi điện hỏi thuê nhà nghỉ cho kỳ nghỉ gia đình.",
     "speakers": [
       {
-        "id": "staff",
-        "name": "Staff",
+        "id": "agent",
+        "name": "Agent",
         "gender": "female",
         "accent": "en-GB"
       },
       {
-        "id": "sam",
-        "name": "Sam",
+        "id": "caller",
+        "name": "Caller",
         "gender": "male",
         "accent": "en-GB"
       }
@@ -34,104 +34,314 @@
     "segments": [
       {
         "id": "s1",
-        "speaker": "staff",
-        "text": "Hello. Do you want a library card?"
+        "speaker": "agent",
+        "text": "Hello, Coastline Cottages, this is Jenny. How can I help?"
       },
       {
         "id": "s2",
-        "speaker": "sam",
-        "text": "Yes, please. My name is Sam Reed."
+        "speaker": "caller",
+        "text": "Hello. I saw one of your cottages online and I wanted to ask about it. It's for a family holiday."
       },
       {
         "id": "s3",
-        "speaker": "staff",
-        "text": "How do you spell your surname?"
+        "speaker": "agent",
+        "text": "Lovely. We've got about thirty properties along this part of the coast, so there's plenty of choice."
       },
       {
         "id": "s4",
-        "speaker": "sam",
-        "text": "R-E-E-D. Reed."
+        "speaker": "caller",
+        "text": "My wife and I came to the area years ago, before we had children, and we've wanted to come back ever since."
       },
       {
         "id": "s5",
-        "speaker": "staff",
-        "text": "How old are you?"
+        "speaker": "agent",
+        "text": "Well, it hasn't changed very much, you'll be pleased to hear."
       },
       {
         "id": "s6",
-        "speaker": "sam",
-        "text": "I'm fifteen."
+        "speaker": "agent",
+        "text": "Of course. Which one were you looking at?"
       },
       {
         "id": "s7",
-        "speaker": "staff",
-        "text": "Where do you live?"
+        "speaker": "caller",
+        "text": "I think it was called Rose Cottage, the one with the red door."
       },
       {
         "id": "s8",
-        "speaker": "sam",
-        "text": "At twenty Park Street."
+        "speaker": "agent",
+        "text": "The one with the red door is actually Puffin Cottage. Rose Cottage is the large farmhouse."
       },
       {
         "id": "s9",
-        "speaker": "staff",
-        "text": "You can take six books at one time."
+        "speaker": "caller",
+        "text": "Puffin, then. Sorry. I had several pages open at once."
       },
       {
         "id": "s10",
-        "speaker": "sam",
-        "text": "How long can I keep them?"
+        "speaker": "agent",
+        "text": "That's easily done. Puffin is a lovely choice. It's in the village of Saltby, about five minutes' walk from the beach. Let me take some details. What's your name?"
       },
       {
         "id": "s11",
-        "speaker": "staff",
-        "text": "For two weeks. The card is free."
+        "speaker": "caller",
+        "text": "Mark Pemberton."
       },
       {
         "id": "s12",
-        "speaker": "sam",
-        "text": "What time do you close?"
+        "speaker": "agent",
+        "text": "Could you spell your surname?"
       },
       {
         "id": "s13",
-        "speaker": "staff",
-        "text": "We close at seven on weekdays."
+        "speaker": "caller",
+        "text": "P, E, M, B, E, R, T, O, N."
+      },
+      {
+        "id": "s14",
+        "speaker": "agent",
+        "text": "Thank you. And when would you like to come?"
+      },
+      {
+        "id": "s15",
+        "speaker": "caller",
+        "text": "We were hoping for the last week of July, but my wife has just been told she can't get that week off work. So it'll have to be August, starting on the ninth."
+      },
+      {
+        "id": "s16",
+        "speaker": "agent",
+        "text": "The ninth of August is a Saturday, and that works well, because Saturday is our changeover day. For one week?"
+      },
+      {
+        "id": "s17",
+        "speaker": "caller",
+        "text": "What time could we get there on the Saturday?"
+      },
+      {
+        "id": "s18",
+        "speaker": "agent",
+        "text": "The cleaners need until the middle of the afternoon, so please don't turn up in the morning."
+      },
+      {
+        "id": "s19",
+        "speaker": "caller",
+        "text": "Yes, one week."
+      },
+      {
+        "id": "s20",
+        "speaker": "agent",
+        "text": "And how many of you will there be?"
+      },
+      {
+        "id": "s21",
+        "speaker": "caller",
+        "text": "Two adults and three children. Oh, and my mother might come, so let's say six altogether."
+      },
+      {
+        "id": "s22",
+        "speaker": "agent",
+        "text": "Six is the maximum for Puffin, so that's fine. There are three bedrooms. One has a double bed, one has two single beds and the smallest has bunk beds."
+      },
+      {
+        "id": "s23",
+        "speaker": "caller",
+        "text": "Is there a bedroom downstairs? My mother doesn't like stairs much."
+      },
+      {
+        "id": "s24",
+        "speaker": "agent",
+        "text": "I'm afraid not. All the bedrooms are upstairs, but there's a sofa bed in the sitting room if she'd prefer that."
+      },
+      {
+        "id": "s25",
+        "speaker": "caller",
+        "text": "I'll ask her. What's the price?"
+      },
+      {
+        "id": "s26",
+        "speaker": "agent",
+        "text": "In August it's six hundred and fifty pounds for the week. In July it would have been more."
+      },
+      {
+        "id": "s27",
+        "speaker": "caller",
+        "text": "Does that include everything?"
+      },
+      {
+        "id": "s28",
+        "speaker": "agent",
+        "text": "It includes electricity and water, and we provide bed linen. You'll need to bring your own towels."
+      },
+      {
+        "id": "s29",
+        "speaker": "caller",
+        "text": "What about the heating? The evenings can be chilly by the sea."
+      },
+      {
+        "id": "s30",
+        "speaker": "agent",
+        "text": "There's central heating, and also a wood stove in the sitting room. We leave one basket of logs to get you started."
+      },
+      {
+        "id": "s31",
+        "speaker": "caller",
+        "text": "And is there a washing machine? With three children we'll certainly need one."
+      },
+      {
+        "id": "s32",
+        "speaker": "agent",
+        "text": "Yes, in the kitchen, along with a dishwasher and a microwave."
+      },
+      {
+        "id": "s33",
+        "speaker": "caller",
+        "text": "Towels. Right. And is there a garden?"
+      },
+      {
+        "id": "s34",
+        "speaker": "agent",
+        "text": "There's a small one at the back with a table, and the owners have just put in a barbecue."
+      },
+      {
+        "id": "s35",
+        "speaker": "caller",
+        "text": "The children will love that. We have a dog as well. Is that all right?"
+      },
+      {
+        "id": "s36",
+        "speaker": "agent",
+        "text": "One dog is welcome. There's an extra charge of twenty pounds, and we ask that it doesn't go upstairs."
+      },
+      {
+        "id": "s37",
+        "speaker": "caller",
+        "text": "Are dogs allowed on the beach there?"
+      },
+      {
+        "id": "s38",
+        "speaker": "agent",
+        "text": "Not on the main beach in summer, but there's a smaller one past the harbour where they can run about all year."
+      },
+      {
+        "id": "s39",
+        "speaker": "caller",
+        "text": "That's fine. She's too old to climb them anyway. Where can we park?"
+      },
+      {
+        "id": "s40",
+        "speaker": "agent",
+        "text": "There isn't a space at the cottage itself, because the lane is very narrow. You'll use the car park behind the church, which is free for our guests."
+      },
+      {
+        "id": "s41",
+        "speaker": "caller",
+        "text": "And how do we get the key?"
+      },
+      {
+        "id": "s42",
+        "speaker": "agent",
+        "text": "There's no need to come to our office. You collect it from the post office in the village, any time after four."
+      },
+      {
+        "id": "s43",
+        "speaker": "caller",
+        "text": "What if we arrive late?"
+      },
+      {
+        "id": "s44",
+        "speaker": "agent",
+        "text": "If it's after six, the post office will be closed, so give me a ring and I'll arrange for it to be left with a neighbour."
+      },
+      {
+        "id": "s45",
+        "speaker": "caller",
+        "text": "Lovely. Do I pay it all now?"
+      },
+      {
+        "id": "s46",
+        "speaker": "agent",
+        "text": "No, just a deposit of one hundred pounds today. The rest is due a month before you arrive."
+      },
+      {
+        "id": "s47",
+        "speaker": "caller",
+        "text": "Can I pay by card?"
+      },
+      {
+        "id": "s48",
+        "speaker": "agent",
+        "text": "Certainly. I'll send you a link by email, and a map with the directions."
+      },
+      {
+        "id": "s49",
+        "speaker": "caller",
+        "text": "Is there anything nearby for children if it rains?"
+      },
+      {
+        "id": "s50",
+        "speaker": "agent",
+        "text": "There's a small aquarium at the harbour and an indoor pool in the next town. You'll find leaflets about both in the cottage, on the shelf by the front door."
+      },
+      {
+        "id": "s51",
+        "speaker": "caller",
+        "text": "And a shop?"
+      },
+      {
+        "id": "s52",
+        "speaker": "agent",
+        "text": "There's one in the village that sells the basics. For a big shop you'd need to drive, I'm afraid."
+      },
+      {
+        "id": "s53",
+        "speaker": "caller",
+        "text": "Thanks very much for your help."
       }
     ]
   },
   "study": {
     "vocab": [
       {
-        "term": "surname",
+        "term": "cottage",
         "pos": "n",
-        "ipa": "/ˈsɜːneɪm/",
-        "meaningVi": "họ",
+        "ipa": "/ˈkɒtɪdʒ/",
+        "meaningVi": "nhà nhỏ ở quê",
         "example": {
-          "ref": "s3",
-          "quote": "your surname"
+          "ref": "s2",
+          "quote": "your cottages online"
         }
       },
       {
-        "term": "weekday",
+        "term": "linen",
         "pos": "n",
-        "ipa": "/ˈwiːkdeɪ/",
-        "meaningVi": "ngày trong tuần",
+        "ipa": "/ˈlɪnɪn/",
+        "meaningVi": "chăn ga",
         "example": {
-          "ref": "s13",
-          "quote": "weekdays"
+          "ref": "s28",
+          "quote": "we provide bed linen"
+        }
+      },
+      {
+        "term": "deposit",
+        "pos": "n",
+        "ipa": "/dɪˈpɒzɪt/",
+        "meaningVi": "tiền đặt cọc",
+        "example": {
+          "ref": "s46",
+          "quote": "just a deposit"
         }
       }
     ],
     "structures": [
       {
-        "pattern": "How long can I + V?",
-        "explanationVi": "Hỏi được làm trong bao lâu.",
+        "pattern": "So it'll have to be + N",
+        "explanationVi": "Nói phương án buộc phải đổi sang.",
         "example": {
-          "ref": "s10",
-          "quote": "How long can I keep them"
+          "ref": "s15",
+          "quote": "So it'll have to be August"
         },
-        "moreEn": "How long can I stay?",
-        "mistakeVi": "How long hỏi khoảng thời gian."
+        "moreEn": "So it'll have to be Friday.",
+        "mistakeVi": "Sau have to be là danh từ hoặc tính từ."
       }
     ]
   },
@@ -140,206 +350,197 @@
     "author": "Claude (bản nháp AI)",
     "sources": [
       {
-        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+        "title": "Bài nghe mới do AI soạn theo cấu trúc IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
       }
     ]
   },
   "questions": [
     {
-      "key": "t2-ib-l1-01",
-      "type": "sentence_completion",
-      "prompt": "Surname: ___",
+      "key": "t2r-ib-l1-01",
+      "type": "form_completion",
+      "prompt": "Name of property: ___ Cottage",
       "answer": [
-        "Reed"
+        "Puffin"
       ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “Reed”.",
+      "explanationVi": "Trong bài: “is actually Puffin Cottage”.",
       "skillTags": [
         "listening.completion"
       ],
-      "difficulty": 1,
-      "evidence": {
-        "ref": "s4",
-        "quote": "Reed"
-      },
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "t2-ib-l1-02",
-      "type": "sentence_completion",
-      "prompt": "Age: ___",
-      "answer": [
-        "fifteen",
-        "15"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “fifteen”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 1,
-      "evidence": {
-        "ref": "s6",
-        "quote": "fifteen"
-      }
-    },
-    {
-      "key": "t2-ib-l1-03",
-      "type": "sentence_completion",
-      "prompt": "Address: ___ Park Street",
-      "answer": [
-        "twenty",
-        "20"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “twenty Park Street”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 1,
       "evidence": {
         "ref": "s8",
-        "quote": "twenty Park Street"
-      }
-    },
-    {
-      "key": "t2-ib-l1-04",
-      "type": "sentence_completion",
-      "prompt": "Books at one time: ___",
-      "answer": [
-        "six",
-        "6"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “six books”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 1,
-      "evidence": {
-        "ref": "s9",
-        "quote": "six books"
-      }
-    },
-    {
-      "key": "t2-ib-l1-05",
-      "type": "sentence_completion",
-      "prompt": "Keep books for ___ weeks",
-      "answer": [
-        "two",
-        "2"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “two weeks”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 1,
-      "evidence": {
-        "ref": "s11",
-        "quote": "two weeks"
-      }
-    },
-    {
-      "key": "t2-ib-l1-06",
-      "type": "mcq",
-      "prompt": "What does Sam want?",
-      "options": [
-        "a new book bag",
-        "a library card",
-        "a bus ticket"
-      ],
-      "answer": "a library card",
-      "explanationVi": "Trong bài: “a library card”.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 1,
-      "evidence": {
-        "ref": "s1",
-        "quote": "a library card"
+        "quote": "is actually Puffin Cottage"
       },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+      "group": "Questions 1–10: Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "difficulty": 3
     },
     {
-      "key": "t2-ib-l1-07",
-      "type": "mcq",
-      "prompt": "How much is the card?",
-      "options": [
-        "two pounds",
-        "six pounds",
-        "It is free."
+      "key": "t2r-ib-l1-02",
+      "type": "form_completion",
+      "prompt": "Village: ___",
+      "answer": [
+        "Saltby"
       ],
-      "answer": "It is free.",
-      "explanationVi": "Trong bài: “The card is free”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “village of Saltby”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 1,
+      "evidence": {
+        "ref": "s10",
+        "quote": "village of Saltby"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ib-l1-03",
+      "type": "form_completion",
+      "prompt": "Customer's surname: ___",
+      "answer": [
+        "Pemberton"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “Mark Pemberton”.",
+      "skillTags": [
+        "listening.completion"
+      ],
       "evidence": {
         "ref": "s11",
-        "quote": "The card is free"
-      }
+        "quote": "Mark Pemberton"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-ib-l1-08",
-      "type": "mcq",
-      "prompt": "When does the library close on weekdays?",
-      "options": [
-        "at seven",
-        "at five",
-        "at nine"
+      "key": "t2r-ib-l1-04",
+      "type": "form_completion",
+      "prompt": "Arrival date: 9th ___",
+      "answer": [
+        "August"
       ],
-      "answer": "at seven",
-      "explanationVi": "Trong bài: “at seven on weekdays”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “So it'll have to be August”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 1,
       "evidence": {
-        "ref": "s13",
-        "quote": "at seven on weekdays"
-      }
+        "ref": "s15",
+        "quote": "So it'll have to be August"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-ib-l1-09",
-      "type": "mcq",
-      "prompt": "How long can he keep books?",
-      "options": [
-        "one week",
-        "two weeks",
-        "a month"
+      "key": "t2r-ib-l1-05",
+      "type": "form_completion",
+      "prompt": "Number of people: ___",
+      "answer": [
+        "6",
+        "six"
       ],
-      "answer": "two weeks",
-      "explanationVi": "Trong bài: “For two weeks”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “let's say six altogether”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 1,
       "evidence": {
-        "ref": "s11",
-        "quote": "For two weeks"
-      }
+        "ref": "s21",
+        "quote": "let's say six altogether"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-ib-l1-10",
-      "type": "mcq",
-      "prompt": "What is Sam's first name?",
-      "options": [
-        "Reed",
-        "Park",
-        "Sam"
+      "key": "t2r-ib-l1-06",
+      "type": "form_completion",
+      "prompt": "Guests need to bring their own ___",
+      "answer": [
+        "towels"
       ],
-      "answer": "Sam",
-      "explanationVi": "Trong bài: “My name is Sam Reed”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “bring your own towels”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 1,
       "evidence": {
-        "ref": "s2",
-        "quote": "My name is Sam Reed"
-      }
+        "ref": "s28",
+        "quote": "bring your own towels"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ib-l1-07",
+      "type": "form_completion",
+      "prompt": "Extra charge for dog: £___",
+      "answer": [
+        "20",
+        "twenty"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “an extra charge of twenty pounds”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s36",
+        "quote": "an extra charge of twenty pounds"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ib-l1-08",
+      "type": "form_completion",
+      "prompt": "Car park is behind the ___",
+      "answer": [
+        "church"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “behind the church”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s40",
+        "quote": "behind the church"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ib-l1-09",
+      "type": "form_completion",
+      "prompt": "Collect key from the ___ office",
+      "answer": [
+        "post"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “from the post office”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s42",
+        "quote": "from the post office"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ib-l1-10",
+      "type": "form_completion",
+      "prompt": "A ___ with directions will be sent by email",
+      "answer": [
+        "map"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “a map with the directions”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s48",
+        "quote": "a map with the directions"
+      },
+      "difficulty": 3
     }
   ]
 }
