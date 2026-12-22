@@ -77,7 +77,7 @@ describe("content search", () => {
   });
 
   it("only links to pages that are generated", () => {
-    expect(searchDocs().some((d) => d.href.startsWith("/ielts/advanced/ipa"))).toBe(false);
+    expect(searchDocs().some((d) => d.href.startsWith("/ielts/advanced/ipa/"))).toBe(true);
     expect(searchDocs().some((d) => d.href.startsWith("/ielts/upper-intermediate/ipa"))).toBe(false);
   });
 
