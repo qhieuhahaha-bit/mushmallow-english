@@ -1,0 +1,352 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-genetics-a",
+    "titleEn": "Genetics and Biotechnology",
+    "titleVi": "Di truyền và công nghệ sinh học",
+    "position": 16
+  },
+  "slug": "ad-listening-genetic-testing",
+  "title": "Planning a Seminar on Genetic Testing",
+  "focus": "listening",
+  "position": 10,
+  "instructions": "Section 3: một cuộc thảo luận học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: giảng viên và hai sinh viên bàn bài thuyết trình về xét nghiệm di truyền.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Dr Khan",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "aisha",
+        "name": "Aisha",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "ben",
+        "name": "Ben",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "Let's discuss your seminar on genetic testing. Aisha, what is your central argument?"
+      },
+      {
+        "id": "s2",
+        "speaker": "aisha",
+        "text": "That consumer genetic tests give people a false sense of certainty, because most conditions depend on many genes and on lifestyle."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "That's a good point. Do you have data?"
+      },
+      {
+        "id": "s4",
+        "speaker": "ben",
+        "text": "We found a review of several studies showing that the same test can give different risk estimates for the same person, depending on the company."
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "Make sure you cite the original paper, not just a news report about it. Journalists sometimes simplify the statistics."
+      },
+      {
+        "id": "s6",
+        "speaker": "aisha",
+        "text": "Should we discuss privacy too?"
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "Briefly. The main concern is that insurers or employers might obtain genetic data. Several countries have passed laws to prevent this, but the rules differ."
+      },
+      {
+        "id": "s8",
+        "speaker": "ben",
+        "text": "We could compare two countries."
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "Good idea, but limit it to one slide. Spend more time on the limits of prediction."
+      },
+      {
+        "id": "s10",
+        "speaker": "aisha",
+        "text": "How long is the seminar?"
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "Twenty minutes for the presentation and ten for discussion. Please send me the slides by Monday at noon."
+      },
+      {
+        "id": "s12",
+        "speaker": "ben",
+        "text": "And do we need a handout?"
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "A one-page summary is enough, with the full reference list on the back."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "estimate",
+        "pos": "n",
+        "ipa": "/ˈestɪmət/",
+        "meaningVi": "ước tính",
+        "example": {
+          "ref": "s4",
+          "quote": "risk estimates"
+        }
+      },
+      {
+        "term": "insurer",
+        "pos": "n",
+        "ipa": "/ɪnˈʃʊərə(r)/",
+        "meaningVi": "công ty bảo hiểm",
+        "example": {
+          "ref": "s7",
+          "quote": "insurers or employers"
+        }
+      },
+      {
+        "term": "handout",
+        "pos": "n",
+        "ipa": "/ˈhændaʊt/",
+        "meaningVi": "tài liệu phát tay",
+        "example": {
+          "ref": "s12",
+          "quote": "do we need a handout"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-lgenetic-testing-01",
+      "type": "sentence_completion",
+      "prompt": "Aisha argues that tests give a false sense of ___.",
+      "answer": [
+        "certainty"
+      ],
+      "explanationVi": "Sự chắc chắn giả tạo.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a false sense of certainty"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ad-lgenetic-testing-02",
+      "type": "sentence_completion",
+      "prompt": "The same test can give different ___ estimates.",
+      "answer": [
+        "risk"
+      ],
+      "explanationVi": "Ước lượng rủi ro.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "different risk estimates"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lgenetic-testing-03",
+      "type": "sentence_completion",
+      "prompt": "The students should cite the original ___.",
+      "answer": [
+        "paper"
+      ],
+      "explanationVi": "Bài báo gốc.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "cite the original paper"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lgenetic-testing-04",
+      "type": "sentence_completion",
+      "prompt": "Insurers or ___ might obtain genetic data.",
+      "answer": [
+        "employers"
+      ],
+      "explanationVi": "Nhà tuyển dụng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "insurers or employers"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lgenetic-testing-05",
+      "type": "sentence_completion",
+      "prompt": "The presentation lasts ___ minutes.",
+      "answer": [
+        "20",
+        "twenty"
+      ],
+      "explanationVi": "Hai mươi phút.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "Twenty minutes for the presentation"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ad-lgenetic-testing-06",
+      "type": "mcq",
+      "prompt": "Why should students cite the original paper?",
+      "answer": "News reports may simplify the statistics.",
+      "explanationVi": "Báo chí đơn giản hoá số liệu.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Journalists sometimes simplify the statistics"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "News reports may simplify the statistics.",
+        "It is shorter.",
+        "The tutor wrote it."
+      ]
+    },
+    {
+      "key": "ad-lgenetic-testing-07",
+      "type": "mcq",
+      "prompt": "What does the tutor say about privacy?",
+      "answer": "Discuss it briefly.",
+      "explanationVi": "Nói ngắn gọn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Briefly"
+      },
+      "options": [
+        "Discuss it briefly.",
+        "Ignore it.",
+        "Make it the main topic."
+      ]
+    },
+    {
+      "key": "ad-lgenetic-testing-08",
+      "type": "mcq",
+      "prompt": "How much space should the country comparison take?",
+      "answer": "one slide",
+      "explanationVi": "Một slide.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "limit it to one slide"
+      },
+      "options": [
+        "one slide",
+        "five slides",
+        "none"
+      ]
+    },
+    {
+      "key": "ad-lgenetic-testing-09",
+      "type": "mcq",
+      "prompt": "When must the slides be sent?",
+      "answer": "Monday at noon",
+      "explanationVi": "Thứ Hai trưa.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "by Monday at noon"
+      },
+      "options": [
+        "Monday at noon",
+        "Friday evening",
+        "Wednesday morning"
+      ]
+    },
+    {
+      "key": "ad-lgenetic-testing-10",
+      "type": "mcq",
+      "prompt": "What goes on the back of the handout?",
+      "answer": "the reference list",
+      "explanationVi": "Danh sách tài liệu tham khảo.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "full reference list on the back"
+      },
+      "options": [
+        "the reference list",
+        "the slides",
+        "the data"
+      ]
+    }
+  ]
+}

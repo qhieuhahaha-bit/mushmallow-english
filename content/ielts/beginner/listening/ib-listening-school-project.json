@@ -1,0 +1,362 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-school-supplies",
+    "titleEn": "School Things and Stationery",
+    "titleVi": "Đồ dùng học tập",
+    "position": 58
+  },
+  "slug": "ib-listening-school-project",
+  "title": "A Class Project on School Supplies",
+  "focus": "listening",
+  "position": 11,
+  "instructions": "Section 3: một cuộc thảo luận. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: giáo viên và hai học sinh bàn dự án khảo sát đồ dùng học tập.",
+    "speakers": [
+      {
+        "id": "teacher",
+        "name": "Ms Green",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "mia",
+        "name": "Mia",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "tom",
+        "name": "Tom",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "teacher",
+        "text": "Good morning, Mia and Tom. Let's talk about your class project on school supplies."
+      },
+      {
+        "id": "s2",
+        "speaker": "mia",
+        "text": "We want to find out how much students spend on pens and notebooks each year."
+      },
+      {
+        "id": "s3",
+        "speaker": "teacher",
+        "text": "That is a good idea. How will you get the information?"
+      },
+      {
+        "id": "s4",
+        "speaker": "tom",
+        "text": "We will ask twenty students in our class and write the answers in a table."
+      },
+      {
+        "id": "s5",
+        "speaker": "teacher",
+        "text": "Good. Remember to ask the same questions to everyone. Please use short questions."
+      },
+      {
+        "id": "s6",
+        "speaker": "mia",
+        "text": "Should we also ask about backpacks?"
+      },
+      {
+        "id": "s7",
+        "speaker": "teacher",
+        "text": "Yes, but only one question about backpacks. Too many questions will make the survey long."
+      },
+      {
+        "id": "s8",
+        "speaker": "tom",
+        "text": "When do we need to finish?"
+      },
+      {
+        "id": "s9",
+        "speaker": "teacher",
+        "text": "You have two weeks. Please bring your table on Friday the ninth."
+      },
+      {
+        "id": "s10",
+        "speaker": "mia",
+        "text": "Can we use a computer to make a chart?"
+      },
+      {
+        "id": "s11",
+        "speaker": "teacher",
+        "text": "Yes, but also bring a paper copy, because the printer in Room Five is sometimes broken."
+      },
+      {
+        "id": "s12",
+        "speaker": "tom",
+        "text": "Thank you. We will start today."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "survey",
+        "pos": "n",
+        "ipa": "/ˈsɜːveɪ/",
+        "meaningVi": "khảo sát",
+        "example": {
+          "ref": "s7",
+          "quote": "will make the survey long"
+        }
+      },
+      {
+        "term": "table",
+        "pos": "n",
+        "ipa": "/ˈteɪbl/",
+        "meaningVi": "bảng",
+        "example": {
+          "ref": "s4",
+          "quote": "in a table"
+        }
+      },
+      {
+        "term": "chart",
+        "pos": "n",
+        "ipa": "/tʃɑːt/",
+        "meaningVi": "biểu đồ",
+        "example": {
+          "ref": "s10",
+          "quote": "make a chart"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Should we + V?",
+        "explanationVi": "Hỏi xin ý kiến, đề nghị.",
+        "example": {
+          "ref": "s6",
+          "quote": "Should we also ask about backpacks"
+        },
+        "moreEn": "Should we start now?",
+        "mistakeVi": "Sau Should we dùng động từ nguyên mẫu."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-lschool-project-01",
+      "type": "sentence_completion",
+      "prompt": "The project is about school ___.",
+      "answer": [
+        "supplies"
+      ],
+      "explanationVi": "Đồ dùng học tập.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "school supplies"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "ib-lschool-project-02",
+      "type": "sentence_completion",
+      "prompt": "The students will ask ___ students.",
+      "answer": [
+        "20",
+        "twenty"
+      ],
+      "explanationVi": "Hai mươi bạn.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "ask twenty students"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lschool-project-03",
+      "type": "sentence_completion",
+      "prompt": "They will write the answers in a ___.",
+      "answer": [
+        "table"
+      ],
+      "explanationVi": "Một bảng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "in a table"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lschool-project-04",
+      "type": "sentence_completion",
+      "prompt": "They should ask only ___ question about backpacks.",
+      "answer": [
+        "1",
+        "one"
+      ],
+      "explanationVi": "Chỉ một câu.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "only one question about backpacks"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lschool-project-05",
+      "type": "sentence_completion",
+      "prompt": "They have ___ weeks.",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "explanationVi": "Hai tuần.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "two weeks"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "ib-lschool-project-06",
+      "type": "mcq",
+      "prompt": "What do Mia and Tom want to find out?",
+      "answer": "how much students spend",
+      "explanationVi": "Học sinh chi bao nhiêu.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "how much students spend"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "how much students spend",
+        "where students buy bags",
+        "what students like"
+      ]
+    },
+    {
+      "key": "ib-lschool-project-07",
+      "type": "mcq",
+      "prompt": "What should they do with the questions?",
+      "answer": "ask the same questions to everyone",
+      "explanationVi": "Hỏi cùng câu hỏi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "ask the same questions to everyone"
+      },
+      "options": [
+        "ask the same questions to everyone",
+        "change them each time",
+        "use long questions"
+      ]
+    },
+    {
+      "key": "ib-lschool-project-08",
+      "type": "mcq",
+      "prompt": "On which day must they bring the table?",
+      "answer": "Friday",
+      "explanationVi": "Thứ Sáu.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "on Friday the ninth"
+      },
+      "options": [
+        "Thursday",
+        "Friday",
+        "Monday"
+      ]
+    },
+    {
+      "key": "ib-lschool-project-09",
+      "type": "mcq",
+      "prompt": "Why must they bring a paper copy?",
+      "answer": "The printer is sometimes broken.",
+      "explanationVi": "Máy in hay hỏng.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "the printer in Room Five is sometimes broken"
+      },
+      "options": [
+        "The printer is sometimes broken.",
+        "The teacher likes paper.",
+        "There is no computer."
+      ]
+    },
+    {
+      "key": "ib-lschool-project-10",
+      "type": "mcq",
+      "prompt": "When will the students start?",
+      "answer": "today",
+      "explanationVi": "Hôm nay.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s12",
+        "quote": "We will start today"
+      },
+      "options": [
+        "next week",
+        "today",
+        "on Friday"
+      ]
+    }
+  ]
+}
