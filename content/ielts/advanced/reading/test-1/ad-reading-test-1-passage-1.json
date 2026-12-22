@@ -17,103 +17,101 @@
   "timeLimitMin": 20,
   "passage": {
     "title": "Who Decides? Algorithms and Fairness",
-    "introVi": "Bài đọc khoảng 345 từ. Độ khó cao (C1).",
+    "introVi": "Bài đọc khoảng 874 từ, độ dài và độ khó theo IELTS Academic Reading.",
     "paragraphs": [
       {
         "label": "A",
-        "text": "Decisions once made by clerks, loan officers and magistrates are increasingly delegated to algorithms. Banks use statistical models to judge whether an applicant is likely to repay a loan; some employers screen thousands of applications with software before a human reads a single one; and in a number of jurisdictions, risk scores inform decisions about bail. The appeal is obvious: machines are fast, consistent and, so the argument goes, free from the prejudices that colour human judgement."
+        "text": "Decisions that were once taken by a clerk, a loan officer or a recruiting manager are increasingly shaped by software that has learned from past examples. Such systems rank job applications, estimate the likelihood that a borrower will default and suggest which households an inspector should visit. Their appeal is obvious. A program does not tire late in the afternoon, favour a candidate who attended the same university or change its standards according to its mood. It applies the same procedure to the ten-thousandth case as to the first. Consistency, however, is not the same thing as fairness, and much of the recent controversy arises from the difference between them. For organisations facing thousands of applications, a method that is quick, cheap and apparently impartial is difficult to refuse."
       },
       {
         "label": "B",
-        "text": "That last assumption, however, deserves scrutiny. An algorithm learns from historical data, and historical data reflect historical behaviour. If past hiring favoured certain groups, a model trained on those records may reproduce the pattern while appearing neutral. Because the calculation is hidden inside software, the bias can be more difficult to detect than the prejudice of an individual, and the sheer scale at which the system operates means that errors are replicated thousands of times before anyone notices."
+        "text": "A system of this kind is not given rules in the ordinary sense. It is shown a large collection of earlier cases, together with what happened in each, and it searches for patterns that predict the outcome. If the past was unfair, the patterns will reflect it. Suppose a firm has for years promoted men more readily than equally capable women. A model trained to identify the kind of employee who gets promoted may conclude that being a man is a sign of promise. Deleting the column that records sex does not necessarily help, because other details, such as membership of particular societies or gaps in employment, can stand in for it. The problem is aggravated by the way outcomes are recorded. A lender learns whether approved borrowers repay, but never discovers what would have happened to those it turned away, so that an early prejudice can be preserved indefinitely by the absence of evidence against it."
       },
       {
         "label": "C",
-        "text": "A second concern is opacity. Many modern systems, particularly those based on deep learning, arrive at conclusions through millions of internal parameters that even their designers struggle to interpret. When a person is refused a mortgage, the explanation 'the model predicted a high risk' is scarcely satisfactory. Legal scholars argue that fairness requires reasons that can be understood and, where necessary, challenged, and several regulators now demand that automated decisions affecting individuals be explainable."
+        "text": "The difficulty runs deeper than contaminated data. Even with accurate records, there are several reasonable meanings of equal treatment, and they cannot generally all be satisfied at once. One might demand that a given risk score should mean the same thing for every group, so that among people scored as high risk the same proportion go on to offend or default. One might instead demand that the errors be shared equally, so that a harmless person in one group is no more likely to be wrongly flagged than a harmless person in another. Researchers have shown mathematically that when the underlying rates differ between groups, a system cannot ordinarily achieve both. Choosing between them is not a technical matter. It is a judgement about which mistakes a society is prepared to tolerate, and on whom they should fall. A well-publicised dispute in the United States over software used to estimate reoffending turned on precisely this point: the two sides were each measuring a kind of fairness, and each could show that its measure told a defensible story."
       },
       {
         "label": "D",
-        "text": "Defenders of automation respond that human decision-makers are neither transparent nor consistent. Research has shown that judges can be influenced by fatigue, and that interviewers tend to favour candidates who resemble themselves. A well-designed algorithm, they contend, can at least be audited, tested against benchmarks and corrected, which is more than can be said for the unconscious preferences of a tired official."
+        "text": "It follows that the demand that algorithms be made neutral is confused. Every design embodies priorities: what to predict, which cases to count as success, where to set the threshold at which a person is refused. These choices are often made by developers or purchasers who do not think of themselves as making policy. A model intended to find patients who need extra care might, for instance, use past medical spending as a measure of need. Where some groups have had poorer access to treatment, and have therefore spent less, the system will conclude that they are healthier than they are. To ask who made these choices, and with whose interests in mind, is therefore to ask a political question, even when it is posed about a piece of engineering."
       },
       {
         "label": "E",
-        "text": "Most specialists therefore advocate neither wholesale adoption nor outright prohibition, but a middle course: using algorithms to support rather than replace human judgement, publishing the criteria on which they operate, and testing them regularly for discriminatory outcomes. Whether such safeguards will be adopted as quickly as the technology itself spreads remains an open question."
+        "text": "Transparency is frequently proposed as the remedy. Publishing the computer code, however, may reveal very little, since the behaviour of a large model is determined by millions of numerical weights that no reader can interpret. More useful is a right to know that an automated system was used, to learn the main factors in one's own case and to have the result reviewed by someone with the authority to overturn it. The last condition matters. A human who is asked to approve hundreds of recommendations an hour, and who must justify any departure from them, is unlikely to depart often."
+      },
+      {
+        "label": "F",
+        "text": "Independent auditing offers a further safeguard. Outsiders can test a system by submitting applications that differ in a single respect, much as investigators have long sent matched letters to employers in order to detect discrimination. Such tests require access, and organisations that have something to lose may be reluctant to grant it. Auditors can also examine whether a system continues to behave as promised after it has been introduced, since the population it is applied to may change."
+      },
+      {
+        "label": "G",
+        "text": "It would be wrong to conclude that the older way was better. Human judgement is affected by prejudice, fatigue and vanity, and it leaves even fewer traces that can be examined. One advantage of an explicit system is that its priorities can, at least in principle, be written down, measured and disputed. The opportunity is real only if someone is obliged to take it. Where responsibility is divided among the vendor who built the tool, the agency that bought it and the official who signs the letter, the person affected may find that no one is prepared to answer the simplest question: why?"
       }
     ]
   },
   "study": {
     "vocab": [
       {
-        "term": "scrutiny",
-        "pos": "n",
-        "ipa": "/ˈskruːtəni/",
-        "meaningVi": "sự xem xét kỹ",
-        "example": {
-          "ref": "B",
-          "quote": "deserves scrutiny"
-        }
-      },
-      {
-        "term": "opacity",
-        "pos": "n",
-        "ipa": "/əʊˈpæsəti/",
-        "meaningVi": "sự thiếu minh bạch",
-        "example": {
-          "ref": "C",
-          "quote": "opacity"
-        }
-      },
-      {
-        "term": "explainable",
-        "pos": "adj",
-        "ipa": "/ɪkˈspleɪnəbl/",
-        "meaningVi": "có thể giải thích",
-        "example": {
-          "ref": "C",
-          "quote": "be explainable"
-        }
-      },
-      {
-        "term": "audit",
+        "term": "default",
         "pos": "v",
-        "ipa": "/ˈɔːdɪt/",
-        "meaningVi": "kiểm toán, kiểm tra",
+        "ipa": "/dɪˈfɔːlt/",
+        "meaningVi": "vỡ nợ",
+        "example": {
+          "ref": "A",
+          "quote": "a borrower will default"
+        }
+      },
+      {
+        "term": "threshold",
+        "pos": "n",
+        "ipa": "/ˈθreʃhəʊld/",
+        "meaningVi": "ngưỡng",
         "example": {
           "ref": "D",
-          "quote": "can at least be audited"
+          "quote": "set the threshold"
         }
       },
       {
-        "term": "discriminatory",
-        "pos": "adj",
-        "ipa": "/dɪˈskrɪmɪnətri/",
-        "meaningVi": "mang tính phân biệt",
+        "term": "overturn",
+        "pos": "v",
+        "ipa": "/ˌəʊvəˈtɜːn/",
+        "meaningVi": "lật lại, huỷ bỏ",
         "example": {
           "ref": "E",
-          "quote": "discriminatory outcomes"
+          "quote": "authority to overturn it"
+        }
+      },
+      {
+        "term": "vendor",
+        "pos": "n",
+        "ipa": "/ˈvendə(r)/",
+        "meaningVi": "bên cung cấp",
+        "example": {
+          "ref": "G",
+          "quote": "the vendor who built the tool"
         }
       }
     ],
     "structures": [
       {
-        "pattern": "so the argument goes",
-        "explanationVi": "Chèn lập luận của người khác với thái độ hơi dè dặt.",
+        "pattern": "It follows that ...",
+        "explanationVi": "Rút ra hệ quả logic.",
         "example": {
-          "ref": "A",
-          "quote": "so the argument goes"
+          "ref": "D",
+          "quote": "It follows that the demand"
         },
-        "moreEn": "The scheme is cheaper, so the argument goes.",
-        "mistakeVi": "Không nhầm với khẳng định của chính tác giả."
+        "moreEn": "It follows that prices will rise.",
+        "mistakeVi": "Sau that là mệnh đề."
       },
       {
-        "pattern": "neither … but …",
-        "explanationVi": "Phủ định hai cực để dẫn tới giải pháp trung dung.",
+        "pattern": "much as + clause",
+        "explanationVi": "Giống như cách mà.",
         "example": {
-          "ref": "E",
-          "quote": "neither wholesale adoption nor outright prohibition, but a middle course"
+          "ref": "F",
+          "quote": "much as investigators have long sent matched letters"
         },
-        "moreEn": "He wanted neither praise nor money, but respect.",
-        "mistakeVi": "Sau neither dùng nor, không dùng or."
+        "moreEn": "We test it, much as doctors test a drug.",
+        "mistakeVi": "Ở đây much as nghĩa là 'giống như'."
       }
     ]
   },
@@ -128,230 +126,253 @@
   },
   "questions": [
     {
-      "key": "t1-ad-r01-01",
+      "key": "t1r-ad-r1-01",
       "type": "matching_headings",
       "prompt": "Paragraph A",
-      "answer": "The attraction of automated decisions",
-      "explanationVi": "Đoạn A: sức hấp dẫn của việc giao quyết định cho thuật toán.",
+      "options": [
+        "The attraction of consistent machines",
+        "How past unfairness is inherited",
+        "Competing ideas of equal treatment",
+        "Hidden choices in system design",
+        "What openness can and cannot achieve",
+        "Testing from outside",
+        "Comparing software with people",
+        "The cost of developing software",
+        "Why code should be kept secret"
+      ],
+      "answer": "The attraction of consistent machines",
+      "explanationVi": "Ý chính của đoạn A: The attraction of consistent machines.",
       "skillTags": [
         "reading.headings"
       ],
       "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+      "group": "Questions 1–7: The passage has several paragraphs. Choose the correct heading for each paragraph."
     },
     {
-      "key": "t1-ad-r01-02",
+      "key": "t1r-ad-r1-02",
       "type": "matching_headings",
       "prompt": "Paragraph B",
-      "answer": "How past data can pass on bias",
-      "explanationVi": "Đoạn B: dữ liệu quá khứ truyền lại thiên lệch.",
+      "options": [
+        "The attraction of consistent machines",
+        "How past unfairness is inherited",
+        "Competing ideas of equal treatment",
+        "Hidden choices in system design",
+        "What openness can and cannot achieve",
+        "Testing from outside",
+        "Comparing software with people",
+        "The cost of developing software",
+        "Why code should be kept secret"
+      ],
+      "answer": "How past unfairness is inherited",
+      "explanationVi": "Ý chính của đoạn B: How past unfairness is inherited.",
       "skillTags": [
         "reading.headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
+      "difficulty": 4
     },
     {
-      "key": "t1-ad-r01-03",
+      "key": "t1r-ad-r1-03",
       "type": "matching_headings",
       "prompt": "Paragraph C",
-      "answer": "Hidden reasoning that is hard to explain",
-      "explanationVi": "Đoạn C: tính không minh bạch.",
+      "options": [
+        "The attraction of consistent machines",
+        "How past unfairness is inherited",
+        "Competing ideas of equal treatment",
+        "Hidden choices in system design",
+        "What openness can and cannot achieve",
+        "Testing from outside",
+        "Comparing software with people",
+        "The cost of developing software",
+        "Why code should be kept secret"
+      ],
+      "answer": "Competing ideas of equal treatment",
+      "explanationVi": "Ý chính của đoạn C: Competing ideas of equal treatment.",
       "skillTags": [
         "reading.headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
+      "difficulty": 4
     },
     {
-      "key": "t1-ad-r01-04",
+      "key": "t1r-ad-r1-04",
       "type": "matching_headings",
       "prompt": "Paragraph D",
-      "answer": "Human judgement is not perfect either",
-      "explanationVi": "Đoạn D: người cũng không hoàn hảo.",
+      "options": [
+        "The attraction of consistent machines",
+        "How past unfairness is inherited",
+        "Competing ideas of equal treatment",
+        "Hidden choices in system design",
+        "What openness can and cannot achieve",
+        "Testing from outside",
+        "Comparing software with people",
+        "The cost of developing software",
+        "Why code should be kept secret"
+      ],
+      "answer": "Hidden choices in system design",
+      "explanationVi": "Ý chính của đoạn D: Hidden choices in system design.",
       "skillTags": [
         "reading.headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
+      "difficulty": 4
     },
     {
-      "key": "t1-ad-r01-05",
+      "key": "t1r-ad-r1-05",
       "type": "matching_headings",
       "prompt": "Paragraph E",
-      "answer": "A balanced way forward",
-      "explanationVi": "Đoạn E: giải pháp trung dung.",
+      "options": [
+        "The attraction of consistent machines",
+        "How past unfairness is inherited",
+        "Competing ideas of equal treatment",
+        "Hidden choices in system design",
+        "What openness can and cannot achieve",
+        "Testing from outside",
+        "Comparing software with people",
+        "The cost of developing software",
+        "Why code should be kept secret"
+      ],
+      "answer": "What openness can and cannot achieve",
+      "explanationVi": "Ý chính của đoạn E: What openness can and cannot achieve.",
       "skillTags": [
         "reading.headings"
       ],
-      "difficulty": 4,
+      "difficulty": 4
+    },
+    {
+      "key": "t1r-ad-r1-06",
+      "type": "matching_headings",
+      "prompt": "Paragraph F",
       "options": [
-        "Hidden reasoning that is hard to explain",
-        "The attraction of automated decisions",
-        "Why machines are always more accurate",
-        "A balanced way forward",
-        "Human judgement is not perfect either",
-        "How past data can pass on bias"
-      ]
+        "The attraction of consistent machines",
+        "How past unfairness is inherited",
+        "Competing ideas of equal treatment",
+        "Hidden choices in system design",
+        "What openness can and cannot achieve",
+        "Testing from outside",
+        "Comparing software with people",
+        "The cost of developing software",
+        "Why code should be kept secret"
+      ],
+      "answer": "Testing from outside",
+      "explanationVi": "Ý chính của đoạn F: Testing from outside.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
     },
     {
-      "key": "t1-ad-r01-06",
+      "key": "t1r-ad-r1-07",
+      "type": "matching_headings",
+      "prompt": "Paragraph G",
+      "options": [
+        "The attraction of consistent machines",
+        "How past unfairness is inherited",
+        "Competing ideas of equal treatment",
+        "Hidden choices in system design",
+        "What openness can and cannot achieve",
+        "Testing from outside",
+        "Comparing software with people",
+        "The cost of developing software",
+        "Why code should be kept secret"
+      ],
+      "answer": "Comparing software with people",
+      "explanationVi": "Ý chính của đoạn G: Comparing software with people.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t1r-ad-r1-08",
       "type": "tfng",
-      "prompt": "Some risk scores are used to inform decisions about bail.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
+      "prompt": "Removing information about sex from the data is enough to prevent bias against women.",
+      "answer": "FALSE",
+      "explanationVi": "Thông tin khác thay thế được. Trong bài: “does not necessarily help”.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "A",
-        "quote": "risk scores inform decisions about bail"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "t1-ad-r01-07",
-      "type": "tfng",
-      "prompt": "An algorithm trained on biased records may copy the bias.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
       "evidence": {
         "ref": "B",
-        "quote": "may reproduce the pattern while appearing neutral"
-      }
+        "quote": "does not necessarily help"
+      },
+      "difficulty": 4,
+      "group": "Questions 8–11: Do the statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN."
     },
     {
-      "key": "t1-ad-r01-08",
+      "key": "t1r-ad-r1-09",
       "type": "tfng",
-      "prompt": "All regulators have banned automated decisions about individuals.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: chỉ yêu cầu giải thích được.",
+      "prompt": "It is usually impossible to satisfy both definitions of fairness when groups have different base rates.",
+      "answer": "TRUE",
+      "explanationVi": "Đúng. Trong bài: “a system cannot ordinarily achieve both”.",
       "skillTags": [
         "reading.tfng"
       ],
-      "difficulty": 4,
       "evidence": {
         "ref": "C",
-        "quote": "demand that automated decisions affecting individuals be explainable"
-      }
+        "quote": "a system cannot ordinarily achieve both"
+      },
+      "difficulty": 4
     },
     {
-      "key": "t1-ad-r01-09",
+      "key": "t1r-ad-r1-10",
       "type": "tfng",
-      "prompt": "Algorithms are cheaper than human decision-makers.",
+      "prompt": "Courts have ruled that publishing code is compulsory.",
       "answer": "NOT GIVEN",
-      "explanationVi": "Bài không đề cập chi phí.",
+      "explanationVi": "Không nhắc toà án.",
       "skillTags": [
         "reading.tfng"
       ],
       "difficulty": 4
     },
     {
-      "key": "t1-ad-r01-10",
-      "type": "sentence_completion",
-      "prompt": "Errors in a system that operates at scale may be ___ thousands of times.",
-      "answer": [
-        "replicated"
-      ],
-      "explanationVi": "Đoạn B.",
+      "key": "t1r-ad-r1-11",
+      "type": "tfng",
+      "prompt": "Spending on health care can be a misleading measure of how ill people are.",
+      "answer": "TRUE",
+      "explanationVi": "Chi ít không có nghĩa khoẻ. Trong bài: “the system will conclude that they are healthier than they are”.",
       "skillTags": [
-        "reading.completion"
+        "reading.tfng"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "replicated thousands of times"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "t1-ad-r01-11",
-      "type": "sentence_completion",
-      "prompt": "Many modern systems arrive at conclusions through millions of internal ___.",
-      "answer": [
-        "parameters"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "millions of internal parameters"
-      }
-    },
-    {
-      "key": "t1-ad-r01-12",
-      "type": "sentence_completion",
-      "prompt": "Research suggests that judges can be influenced by ___.",
-      "answer": [
-        "fatigue"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "D",
-        "quote": "influenced by fatigue"
-      }
+        "quote": "the system will conclude that they are healthier than they are"
+      },
+      "difficulty": 4
     },
     {
-      "key": "t1-ad-r01-13",
+      "key": "t1r-ad-r1-12",
       "type": "sentence_completion",
-      "prompt": "Specialists advocate using algorithms to support rather than replace human ___.",
+      "prompt": "Deciding where to set the ___ determines who is refused.",
       "answer": [
-        "judgement"
+        "threshold"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD ONLY",
+      "explanationVi": "Trong bài: “where to set the threshold”.",
       "skillTags": [
         "reading.completion"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
-        "ref": "E",
-        "quote": "support rather than replace human judgement"
-      }
+        "ref": "D",
+        "quote": "where to set the threshold"
+      },
+      "difficulty": 4,
+      "group": "Questions 12–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "t1r-ad-r1-13",
+      "type": "sentence_completion",
+      "prompt": "Organisations may be unwilling to allow auditors ___.",
+      "answer": [
+        "access"
+      ],
+      "wordLimit": "ONE WORD ONLY",
+      "explanationVi": "Trong bài: “Such tests require access”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "evidence": {
+        "ref": "F",
+        "quote": "Such tests require access"
+      },
+      "difficulty": 4
     }
   ]
 }
