@@ -101,9 +101,10 @@ type AssessedWord = {
 export async function assessPronunciation(wav: ArrayBuffer): Promise<PronunciationResult> {
   const c = config();
   if (!c) throw new SpeechError("not_configured");
-  const params = { GradingSystem: "HundredMark", Granularity: "Phoneme", Dimension: "Comprehensive", EnableProsodyAssessment: "True" };
+  // An empty reference text means free speech rather than reading aloud.
+  const params = { ReferenceText: "", GradingSystem: "HundredMark", Granularity: "Phoneme", Dimension: "Comprehensive", EnableProsodyAssessment: "True" };
   const json = (await post(
-    `https://${c.region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=en-US&format=detailed`,
+    `https://${c.region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=en-US&format=detailed&profanity=raw`,
     {
       headers: {
         "Ocp-Apim-Subscription-Key": c.key,
