@@ -1,0 +1,299 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-economy-a",
+    "titleEn": "Economics and Inequality",
+    "titleVi": "Kinh tế và bất bình đẳng",
+    "position": 4
+  },
+  "slug": "ad-listening-test-2-part-4",
+  "title": "Part 4: A Lecture on Why Forecasts Fail",
+  "focus": "listening",
+  "position": 24,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về dự báo.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "Forecasts are often judged harshly, so it is worth asking what they can reasonably do."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "A forecast is a conditional statement: it says what is likely if certain assumptions hold."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "When those assumptions change, for instance after a sudden shock, the estimate may be badly wrong."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "A second difficulty is that people react to predictions, which can alter the very outcome predicted."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "There is also a tendency to report a single figure and to omit the range around it."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "Such precision looks impressive but conveys false certainty."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Good practice is to publish the range, state the assumptions and review past errors openly."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "None of this makes forecasting useless; it makes it a tool for preparation rather than prophecy."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "conditional",
+        "pos": "adj",
+        "ipa": "/kənˈdɪʃənl/",
+        "meaningVi": "có điều kiện",
+        "example": {
+          "ref": "s2",
+          "quote": "conditional statement"
+        }
+      },
+      {
+        "term": "prophecy",
+        "pos": "n",
+        "ipa": "/ˈprɒfəsi/",
+        "meaningVi": "lời tiên tri",
+        "example": {
+          "ref": "s8",
+          "quote": "rather than prophecy"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ad-l4-01",
+      "type": "sentence_completion",
+      "prompt": "A forecast is a ___ statement.",
+      "answer": [
+        "conditional"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “a conditional statement”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a conditional statement"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ad-l4-02",
+      "type": "sentence_completion",
+      "prompt": "A sudden ___ can change the assumptions.",
+      "answer": [
+        "shock"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “a sudden shock”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s3",
+        "quote": "a sudden shock"
+      }
+    },
+    {
+      "key": "t2-ad-l4-03",
+      "type": "sentence_completion",
+      "prompt": "Predictions can alter the ___.",
+      "answer": [
+        "outcome"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “the very outcome”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s4",
+        "quote": "the very outcome"
+      }
+    },
+    {
+      "key": "t2-ad-l4-04",
+      "type": "sentence_completion",
+      "prompt": "Reports often omit the ___ around a figure.",
+      "answer": [
+        "range"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “the range around it”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the range around it"
+      }
+    },
+    {
+      "key": "t2-ad-l4-05",
+      "type": "sentence_completion",
+      "prompt": "Good practice includes reviewing past ___.",
+      "answer": [
+        "errors"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “review past errors”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s7",
+        "quote": "review past errors"
+      }
+    },
+    {
+      "key": "t2-ad-l4-06",
+      "type": "mcq",
+      "prompt": "Why are single figures a problem?",
+      "options": [
+        "They are hard to calculate.",
+        "They suggest false certainty.",
+        "They are too vague."
+      ],
+      "answer": "They suggest false certainty.",
+      "explanationVi": "Trong bài: “conveys false certainty”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s6",
+        "quote": "conveys false certainty"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ad-l4-07",
+      "type": "mcq",
+      "prompt": "How can people affect forecasts?",
+      "options": [
+        "by ignoring the data",
+        "by refusing to publish",
+        "by reacting to them"
+      ],
+      "answer": "by reacting to them",
+      "explanationVi": "Trong bài: “people react to predictions”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s4",
+        "quote": "people react to predictions"
+      }
+    },
+    {
+      "key": "t2-ad-l4-08",
+      "type": "mcq",
+      "prompt": "What should forecasters state?",
+      "options": [
+        "their assumptions",
+        "their salaries",
+        "their sources of funding"
+      ],
+      "answer": "their assumptions",
+      "explanationVi": "Trong bài: “state the assumptions”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s7",
+        "quote": "state the assumptions"
+      }
+    },
+    {
+      "key": "t2-ad-l4-09",
+      "type": "mcq",
+      "prompt": "How does the lecturer view forecasting?",
+      "options": [
+        "completely useless",
+        "useful for preparation",
+        "always accurate"
+      ],
+      "answer": "useful for preparation",
+      "explanationVi": "Trong bài: “a tool for preparation”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s8",
+        "quote": "a tool for preparation"
+      }
+    },
+    {
+      "key": "t2-ad-l4-10",
+      "type": "mcq",
+      "prompt": "What is the lecture mainly about?",
+      "options": [
+        "how to sell products",
+        "the history of banking",
+        "the limits of forecasts"
+      ],
+      "answer": "the limits of forecasts",
+      "explanationVi": "Trong bài: “what they can reasonably do”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s1",
+        "quote": "what they can reasonably do"
+      }
+    }
+  ]
+}

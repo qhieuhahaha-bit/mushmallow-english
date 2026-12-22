@@ -1,0 +1,311 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-environment",
+    "titleEn": "Environment",
+    "titleVi": "Môi trường",
+    "position": 1
+  },
+  "slug": "ib-listening-test-2-part-4",
+  "title": "Part 4: A Short Talk about Water",
+  "focus": "listening",
+  "position": 24,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài nói ngắn về nước.",
+    "speakers": [
+      {
+        "id": "speaker",
+        "name": "Speaker",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "speaker",
+        "text": "Today I will talk about saving water at home."
+      },
+      {
+        "id": "s2",
+        "speaker": "speaker",
+        "text": "We use water to drink, to cook and to wash."
+      },
+      {
+        "id": "s3",
+        "speaker": "speaker",
+        "text": "A long shower uses a lot, so try to finish in five minutes."
+      },
+      {
+        "id": "s4",
+        "speaker": "speaker",
+        "text": "Turn off the tap when you brush your teeth."
+      },
+      {
+        "id": "s5",
+        "speaker": "speaker",
+        "text": "A dripping tap wastes many litres, so fix it quickly."
+      },
+      {
+        "id": "s6",
+        "speaker": "speaker",
+        "text": "Wash clothes only when the machine is full."
+      },
+      {
+        "id": "s7",
+        "speaker": "speaker",
+        "text": "In the garden, water plants in the evening, when it is cool."
+      },
+      {
+        "id": "s8",
+        "speaker": "speaker",
+        "text": "You can also collect rain in a bucket."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "litre",
+        "pos": "n",
+        "ipa": "/ˈliːtə(r)/",
+        "meaningVi": "lít",
+        "example": {
+          "ref": "s5",
+          "quote": "many litres"
+        }
+      },
+      {
+        "term": "bucket",
+        "pos": "n",
+        "ipa": "/ˈbʌkɪt/",
+        "meaningVi": "cái xô",
+        "example": {
+          "ref": "s8",
+          "quote": "a bucket"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Try to + V",
+        "explanationVi": "Khuyên nên cố làm gì.",
+        "example": {
+          "ref": "s3",
+          "quote": "try to finish in five minutes"
+        },
+        "moreEn": "Try to sleep early.",
+        "mistakeVi": "Try to + V nguyên mẫu."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ib-l4-01",
+      "type": "sentence_completion",
+      "prompt": "Try to shower in ___ minutes.",
+      "answer": [
+        "five",
+        "5"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “five minutes”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s3",
+        "quote": "five minutes"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ib-l4-02",
+      "type": "sentence_completion",
+      "prompt": "Turn off the ___ when brushing teeth.",
+      "answer": [
+        "tap"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “the tap”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "the tap"
+      }
+    },
+    {
+      "key": "t2-ib-l4-03",
+      "type": "sentence_completion",
+      "prompt": "Wash clothes when the machine is ___.",
+      "answer": [
+        "full"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “is full”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s6",
+        "quote": "is full"
+      }
+    },
+    {
+      "key": "t2-ib-l4-04",
+      "type": "sentence_completion",
+      "prompt": "Water plants in the ___.",
+      "answer": [
+        "evening"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “in the evening”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s7",
+        "quote": "in the evening"
+      }
+    },
+    {
+      "key": "t2-ib-l4-05",
+      "type": "sentence_completion",
+      "prompt": "Collect rain in a ___.",
+      "answer": [
+        "bucket"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “a bucket”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s8",
+        "quote": "a bucket"
+      }
+    },
+    {
+      "key": "t2-ib-l4-06",
+      "type": "mcq",
+      "prompt": "What is the talk about?",
+      "options": [
+        "cooking food",
+        "saving water",
+        "growing fruit"
+      ],
+      "answer": "saving water",
+      "explanationVi": "Trong bài: “saving water”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s1",
+        "quote": "saving water"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ib-l4-07",
+      "type": "mcq",
+      "prompt": "What should you do with a dripping tap?",
+      "options": [
+        "leave it",
+        "paint it",
+        "fix it quickly"
+      ],
+      "answer": "fix it quickly",
+      "explanationVi": "Trong bài: “fix it quickly”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s5",
+        "quote": "fix it quickly"
+      }
+    },
+    {
+      "key": "t2-ib-l4-08",
+      "type": "mcq",
+      "prompt": "Why water plants in the evening?",
+      "options": [
+        "It is cool.",
+        "It is dark.",
+        "It is windy."
+      ],
+      "answer": "It is cool.",
+      "explanationVi": "Trong bài: “when it is cool”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s7",
+        "quote": "when it is cool"
+      }
+    },
+    {
+      "key": "t2-ib-l4-09",
+      "type": "mcq",
+      "prompt": "Which use of water is mentioned?",
+      "options": [
+        "swimming",
+        "washing",
+        "fishing"
+      ],
+      "answer": "washing",
+      "explanationVi": "Trong bài: “to wash”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s2",
+        "quote": "to wash"
+      }
+    },
+    {
+      "key": "t2-ib-l4-10",
+      "type": "mcq",
+      "prompt": "What wastes many litres?",
+      "options": [
+        "a full machine",
+        "a bucket",
+        "a dripping tap"
+      ],
+      "answer": "a dripping tap",
+      "explanationVi": "Trong bài: “A dripping tap wastes many litres”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s5",
+        "quote": "A dripping tap wastes many litres"
+      }
+    }
+  ]
+}

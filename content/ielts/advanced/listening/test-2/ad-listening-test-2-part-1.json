@@ -1,0 +1,343 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-economy-a",
+    "titleEn": "Economics and Inequality",
+    "titleVi": "Kinh tế và bất bình đẳng",
+    "position": 4
+  },
+  "slug": "ad-listening-test-2-part-1",
+  "title": "Part 1: Arranging a Venue for a Conference",
+  "focus": "listening",
+  "position": 21,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 1,
+    "contextVi": "Section 1: một người đặt địa điểm tổ chức hội thảo.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Staff",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "caller",
+        "name": "Caller",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Conference bookings, how can I help?"
+      },
+      {
+        "id": "s2",
+        "speaker": "caller",
+        "text": "I'd like to reserve a room for a two-day seminar in April."
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Certainly. How many delegates are you expecting?"
+      },
+      {
+        "id": "s4",
+        "speaker": "caller",
+        "text": "Around one hundred and twenty."
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "Then I'd suggest the Ashworth Suite, which holds up to one hundred and fifty."
+      },
+      {
+        "id": "s6",
+        "speaker": "caller",
+        "text": "Which dates are free?"
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "The twelfth and thirteenth of April are still available."
+      },
+      {
+        "id": "s8",
+        "speaker": "caller",
+        "text": "Good. We'll need a projector and, ideally, a microphone for questions."
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "Both are included, though interpreting booths are charged separately."
+      },
+      {
+        "id": "s10",
+        "speaker": "caller",
+        "text": "And catering?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "A buffet lunch is eighteen pounds per head."
+      },
+      {
+        "id": "s12",
+        "speaker": "caller",
+        "text": "Several people are vegetarian."
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "That's no problem, provided we hear by the end of March."
+      },
+      {
+        "id": "s14",
+        "speaker": "caller",
+        "text": "Is a deposit required?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "Yes, twenty per cent, refundable up to four weeks before the event."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "delegate",
+        "pos": "n",
+        "ipa": "/ˈdelɪɡət/",
+        "meaningVi": "đại biểu",
+        "example": {
+          "ref": "s3",
+          "quote": "delegates"
+        }
+      },
+      {
+        "term": "refundable",
+        "pos": "adj",
+        "ipa": "/rɪˈfʌndəbl/",
+        "meaningVi": "được hoàn lại",
+        "example": {
+          "ref": "s15",
+          "quote": "refundable"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ad-l1-01",
+      "type": "sentence_completion",
+      "prompt": "The seminar lasts ___ days.",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “two-day seminar”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s2",
+        "quote": "two-day seminar"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ad-l1-02",
+      "type": "sentence_completion",
+      "prompt": "Recommended room: the ___ Suite",
+      "answer": [
+        "Ashworth"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “the Ashworth Suite”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the Ashworth Suite"
+      }
+    },
+    {
+      "key": "t2-ad-l1-03",
+      "type": "sentence_completion",
+      "prompt": "Available from the twelfth of ___",
+      "answer": [
+        "April"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “of April”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s7",
+        "quote": "of April"
+      }
+    },
+    {
+      "key": "t2-ad-l1-04",
+      "type": "sentence_completion",
+      "prompt": "Buffet lunch: £___ per head",
+      "answer": [
+        "eighteen",
+        "18"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “eighteen pounds per head”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s11",
+        "quote": "eighteen pounds per head"
+      }
+    },
+    {
+      "key": "t2-ad-l1-05",
+      "type": "sentence_completion",
+      "prompt": "Deposit: ___ per cent",
+      "answer": [
+        "twenty",
+        "20"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “twenty per cent”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s15",
+        "quote": "twenty per cent"
+      }
+    },
+    {
+      "key": "t2-ad-l1-06",
+      "type": "mcq",
+      "prompt": "How many delegates are expected?",
+      "options": [
+        "about 150",
+        "about 120",
+        "about 80"
+      ],
+      "answer": "about 120",
+      "explanationVi": "Trong bài: “one hundred and twenty”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s4",
+        "quote": "one hundred and twenty"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ad-l1-07",
+      "type": "mcq",
+      "prompt": "What costs extra?",
+      "options": [
+        "the projector",
+        "the microphone",
+        "interpreting booths"
+      ],
+      "answer": "interpreting booths",
+      "explanationVi": "Trong bài: “interpreting booths are charged separately”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s9",
+        "quote": "interpreting booths are charged separately"
+      }
+    },
+    {
+      "key": "t2-ad-l1-08",
+      "type": "mcq",
+      "prompt": "What is the condition for vegetarian meals?",
+      "options": [
+        "notice by the end of March",
+        "an extra payment",
+        "a minimum of twenty people"
+      ],
+      "answer": "notice by the end of March",
+      "explanationVi": "Trong bài: “by the end of March”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s13",
+        "quote": "by the end of March"
+      }
+    },
+    {
+      "key": "t2-ad-l1-09",
+      "type": "mcq",
+      "prompt": "Until when is the deposit refundable?",
+      "options": [
+        "the day of the event",
+        "four weeks before the event",
+        "two months before"
+      ],
+      "answer": "four weeks before the event",
+      "explanationVi": "Trong bài: “up to four weeks before”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s15",
+        "quote": "up to four weeks before"
+      }
+    },
+    {
+      "key": "t2-ad-l1-10",
+      "type": "mcq",
+      "prompt": "What is the caller organising?",
+      "options": [
+        "a wedding",
+        "a concert",
+        "a seminar"
+      ],
+      "answer": "a seminar",
+      "explanationVi": "Trong bài: “a two-day seminar”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a two-day seminar"
+      }
+    }
+  ]
+}

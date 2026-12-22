@@ -1,0 +1,306 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-education-u",
+    "titleEn": "Education and Academic Life",
+    "titleVi": "Giáo dục và đời sống học thuật",
+    "position": 7
+  },
+  "slug": "iu-listening-test-2-part-2",
+  "title": "Part 2: A Guide to a New Library",
+  "focus": "listening",
+  "position": 22,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: giới thiệu thư viện mới của trường.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome, everyone. This building replaced the old library last September."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The ground floor is a social study area, where talking is allowed."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "Silent study is on the third floor, and we ask you to switch phones off there."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "You can borrow up to fifteen books for three weeks."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "Laptops can be borrowed from the help desk for four hours at a time."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "Printing is paid for with your student card, not with cash."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Group rooms must be booked online at least one day ahead."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "During exam weeks we stay open around the clock."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "If you lose your card, report it at the desk immediately so that it can be blocked."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "replace",
+        "pos": "v",
+        "ipa": "/rɪˈpleɪs/",
+        "meaningVi": "thay thế",
+        "example": {
+          "ref": "s1",
+          "quote": "replaced the old library"
+        }
+      },
+      {
+        "term": "immediately",
+        "pos": "adv",
+        "ipa": "/ɪˈmiːdiətli/",
+        "meaningVi": "ngay lập tức",
+        "example": {
+          "ref": "s9",
+          "quote": "immediately"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-iu-l2-01",
+      "type": "sentence_completion",
+      "prompt": "Talking is allowed on the ___ floor.",
+      "answer": [
+        "ground"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “The ground floor”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "The ground floor"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-iu-l2-02",
+      "type": "sentence_completion",
+      "prompt": "Silent study is on the ___ floor.",
+      "answer": [
+        "third"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “on the third floor”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "on the third floor"
+      }
+    },
+    {
+      "key": "t2-iu-l2-03",
+      "type": "sentence_completion",
+      "prompt": "Students can borrow up to ___ books.",
+      "answer": [
+        "fifteen",
+        "15"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “up to fifteen books”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "up to fifteen books"
+      }
+    },
+    {
+      "key": "t2-iu-l2-04",
+      "type": "sentence_completion",
+      "prompt": "Laptops can be borrowed for ___ hours.",
+      "answer": [
+        "four",
+        "4"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “for four hours”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "for four hours"
+      }
+    },
+    {
+      "key": "t2-iu-l2-05",
+      "type": "sentence_completion",
+      "prompt": "Printing is paid with a student ___.",
+      "answer": [
+        "card"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “your student card”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "your student card"
+      }
+    },
+    {
+      "key": "t2-iu-l2-06",
+      "type": "mcq",
+      "prompt": "What did the building replace?",
+      "options": [
+        "a car park",
+        "a sports hall",
+        "the old library"
+      ],
+      "answer": "the old library",
+      "explanationVi": "Trong bài: “replaced the old library”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s1",
+        "quote": "replaced the old library"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-iu-l2-07",
+      "type": "mcq",
+      "prompt": "How far ahead must group rooms be booked?",
+      "options": [
+        "one day",
+        "one week",
+        "one hour"
+      ],
+      "answer": "one day",
+      "explanationVi": "Trong bài: “at least one day ahead”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "at least one day ahead"
+      }
+    },
+    {
+      "key": "t2-iu-l2-08",
+      "type": "mcq",
+      "prompt": "When is the library always open?",
+      "options": [
+        "every weekend",
+        "in exam weeks",
+        "in summer"
+      ],
+      "answer": "in exam weeks",
+      "explanationVi": "Trong bài: “During exam weeks”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "During exam weeks"
+      }
+    },
+    {
+      "key": "t2-iu-l2-09",
+      "type": "mcq",
+      "prompt": "How is a group room booked?",
+      "options": [
+        "by phone",
+        "at the café",
+        "online"
+      ],
+      "answer": "online",
+      "explanationVi": "Trong bài: “booked online”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "booked online"
+      }
+    },
+    {
+      "key": "t2-iu-l2-10",
+      "type": "mcq",
+      "prompt": "What should you do if you lose your card?",
+      "options": [
+        "report it at once",
+        "buy a new one online",
+        "wait a week"
+      ],
+      "answer": "report it at once",
+      "explanationVi": "Trong bài: “report it at the desk immediately”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "report it at the desk immediately"
+      }
+    }
+  ]
+}

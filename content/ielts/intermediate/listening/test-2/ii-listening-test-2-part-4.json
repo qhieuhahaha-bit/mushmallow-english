@@ -1,0 +1,304 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-nature-i",
+    "titleEn": "Nature and Geography",
+    "titleVi": "Thiên nhiên và địa lý",
+    "position": 26
+  },
+  "slug": "ii-listening-test-2-part-4",
+  "title": "Part 4: A Lecture on Honeybees",
+  "focus": "listening",
+  "position": 24,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về ong mật.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "Today I want to talk about honeybees and why they matter."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "A single colony may contain tens of thousands of bees, but only one queen."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "Workers are all female, and their tasks change as they get older."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "Young workers clean the hive and feed the larvae, while older ones fly out to collect nectar."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "When a bee finds flowers, it performs a dance that tells others the direction and distance."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "Bees are important pollinators, helping many fruit crops to produce."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "In recent years some colonies have declined, and researchers point to several causes, including disease, pesticides and loss of habitat."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "Gardeners can help by planting flowers that bloom at different times of the year."
+      },
+      {
+        "id": "s9",
+        "speaker": "lecturer",
+        "text": "A shallow dish of water with stones in it also gives bees a safe place to drink."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "colony",
+        "pos": "n",
+        "ipa": "/ˈkɒləni/",
+        "meaningVi": "đàn, tập đoàn",
+        "example": {
+          "ref": "s2",
+          "quote": "A single colony"
+        }
+      },
+      {
+        "term": "decline",
+        "pos": "v",
+        "ipa": "/dɪˈklaɪn/",
+        "meaningVi": "suy giảm",
+        "example": {
+          "ref": "s7",
+          "quote": "have declined"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ii-l4-01",
+      "type": "sentence_completion",
+      "prompt": "A colony has only one ___.",
+      "answer": [
+        "queen"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “only one queen”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "only one queen"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ii-l4-02",
+      "type": "sentence_completion",
+      "prompt": "All workers are ___.",
+      "answer": [
+        "female"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “all female”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "all female"
+      }
+    },
+    {
+      "key": "t2-ii-l4-03",
+      "type": "sentence_completion",
+      "prompt": "Older workers collect ___.",
+      "answer": [
+        "nectar"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “collect nectar”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "collect nectar"
+      }
+    },
+    {
+      "key": "t2-ii-l4-04",
+      "type": "sentence_completion",
+      "prompt": "A bee communicates by performing a ___.",
+      "answer": [
+        "dance"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “performs a dance”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "performs a dance"
+      }
+    },
+    {
+      "key": "t2-ii-l4-05",
+      "type": "sentence_completion",
+      "prompt": "Bees help fruit ___ to produce.",
+      "answer": [
+        "crops"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “fruit crops”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "fruit crops"
+      }
+    },
+    {
+      "key": "t2-ii-l4-06",
+      "type": "mcq",
+      "prompt": "What do young workers do?",
+      "options": [
+        "collect nectar",
+        "feed the larvae",
+        "guard the flowers"
+      ],
+      "answer": "feed the larvae",
+      "explanationVi": "Trong bài: “feed the larvae”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "feed the larvae"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ii-l4-07",
+      "type": "mcq",
+      "prompt": "What does the dance show?",
+      "options": [
+        "colour and smell",
+        "weather and time",
+        "direction and distance"
+      ],
+      "answer": "direction and distance",
+      "explanationVi": "Trong bài: “the direction and distance”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the direction and distance"
+      }
+    },
+    {
+      "key": "t2-ii-l4-08",
+      "type": "mcq",
+      "prompt": "Which is mentioned as a cause of decline?",
+      "options": [
+        "pesticides",
+        "cold winters",
+        "traffic"
+      ],
+      "answer": "pesticides",
+      "explanationVi": "Trong bài: “pesticides”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "pesticides"
+      }
+    },
+    {
+      "key": "t2-ii-l4-09",
+      "type": "mcq",
+      "prompt": "How can gardeners help?",
+      "options": [
+        "use more pesticides",
+        "plant flowers that bloom at different times",
+        "keep the garden bare"
+      ],
+      "answer": "plant flowers that bloom at different times",
+      "explanationVi": "Trong bài: “flowers that bloom at different times”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "flowers that bloom at different times"
+      }
+    },
+    {
+      "key": "t2-ii-l4-10",
+      "type": "mcq",
+      "prompt": "Why add stones to a water dish?",
+      "options": [
+        "to keep the water warm",
+        "to stop birds",
+        "to give bees a safe place to drink"
+      ],
+      "answer": "to give bees a safe place to drink",
+      "explanationVi": "Trong bài: “a safe place to drink”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "a safe place to drink"
+      }
+    }
+  ]
+}

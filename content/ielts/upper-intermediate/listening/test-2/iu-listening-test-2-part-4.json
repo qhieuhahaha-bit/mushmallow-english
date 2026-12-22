@@ -1,0 +1,299 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-psychology",
+    "titleEn": "Psychology and Behaviour",
+    "titleVi": "Tâm lý và hành vi",
+    "position": 14
+  },
+  "slug": "iu-listening-test-2-part-4",
+  "title": "Part 4: A Lecture on Memory and Learning",
+  "focus": "listening",
+  "position": 24,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về ghi nhớ và học tập.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "This session looks at what research suggests about studying effectively."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "Many students reread their notes, which feels comfortable but produces weak learning."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "A stronger method is retrieval, that is, trying to recall information without looking."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "Testing yourself shows gaps that rereading tends to hide."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "A second principle is spacing: several short sessions are usually better than one long one."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "Sleep also matters, since memories are consolidated while we rest."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Mixing different kinds of problems, known as interleaving, can feel harder yet often improves later performance."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "None of these is a shortcut; each demands effort, which is partly why they work."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "retrieval",
+        "pos": "n",
+        "ipa": "/rɪˈtriːvl/",
+        "meaningVi": "sự truy xuất",
+        "example": {
+          "ref": "s3",
+          "quote": "retrieval"
+        }
+      },
+      {
+        "term": "consolidate",
+        "pos": "v",
+        "ipa": "/kənˈsɒlɪdeɪt/",
+        "meaningVi": "củng cố",
+        "example": {
+          "ref": "s6",
+          "quote": "are consolidated"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-iu-l4-01",
+      "type": "sentence_completion",
+      "prompt": "Many students simply ___ their notes.",
+      "answer": [
+        "reread"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “reread their notes”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "reread their notes"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-iu-l4-02",
+      "type": "sentence_completion",
+      "prompt": "Recalling information without looking is called ___.",
+      "answer": [
+        "retrieval"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “retrieval”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "retrieval"
+      }
+    },
+    {
+      "key": "t2-iu-l4-03",
+      "type": "sentence_completion",
+      "prompt": "Testing yourself shows ___ in knowledge.",
+      "answer": [
+        "gaps"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “shows gaps”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "shows gaps"
+      }
+    },
+    {
+      "key": "t2-iu-l4-04",
+      "type": "sentence_completion",
+      "prompt": "Several short sessions are better than one ___ one.",
+      "answer": [
+        "long"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “one long one”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "one long one"
+      }
+    },
+    {
+      "key": "t2-iu-l4-05",
+      "type": "sentence_completion",
+      "prompt": "Memories are consolidated during ___.",
+      "answer": [
+        "rest"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “while we rest”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "while we rest"
+      }
+    },
+    {
+      "key": "t2-iu-l4-06",
+      "type": "mcq",
+      "prompt": "How does rereading feel?",
+      "options": [
+        "difficult",
+        "comfortable",
+        "stressful"
+      ],
+      "answer": "comfortable",
+      "explanationVi": "Trong bài: “feels comfortable”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "feels comfortable"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-iu-l4-07",
+      "type": "mcq",
+      "prompt": "What is interleaving?",
+      "options": [
+        "sleeping after study",
+        "copying notes",
+        "mixing kinds of problems"
+      ],
+      "answer": "mixing kinds of problems",
+      "explanationVi": "Trong bài: “Mixing different kinds of problems”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Mixing different kinds of problems"
+      }
+    },
+    {
+      "key": "t2-iu-l4-08",
+      "type": "mcq",
+      "prompt": "What is said about spacing?",
+      "options": [
+        "Short repeated sessions help.",
+        "One long session is best.",
+        "It only helps children."
+      ],
+      "answer": "Short repeated sessions help.",
+      "explanationVi": "Trong bài: “several short sessions are usually better”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "several short sessions are usually better"
+      }
+    },
+    {
+      "key": "t2-iu-l4-09",
+      "type": "mcq",
+      "prompt": "Why do these methods work, partly?",
+      "options": [
+        "They are fast.",
+        "They require effort.",
+        "They are fun."
+      ],
+      "answer": "They require effort.",
+      "explanationVi": "Trong bài: “each demands effort”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "each demands effort"
+      }
+    },
+    {
+      "key": "t2-iu-l4-10",
+      "type": "mcq",
+      "prompt": "What is the lecture about?",
+      "options": [
+        "the history of schools",
+        "brain surgery",
+        "studying effectively"
+      ],
+      "answer": "studying effectively",
+      "explanationVi": "Trong bài: “studying effectively”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s1",
+        "quote": "studying effectively"
+      }
+    }
+  ]
+}

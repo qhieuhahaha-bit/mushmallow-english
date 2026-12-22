@@ -1,0 +1,311 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-travel",
+    "titleEn": "Travel and Holidays",
+    "titleVi": "Du lịch và kỳ nghỉ",
+    "position": 7
+  },
+  "slug": "ib-listening-test-2-part-2",
+  "title": "Part 2: A Message about a School Trip",
+  "focus": "listening",
+  "position": 22,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Section 2: thông báo về chuyến đi của trường.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Listen, please. Our trip to the farm is on Friday."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "The bus leaves school at eight o'clock, so don't be late."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "Please wear old shoes because the ground can be muddy."
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "Bring a sandwich and a bottle of water for lunch."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "You don't need money, because the ticket is paid."
+      },
+      {
+        "id": "s6",
+        "speaker": "guide",
+        "text": "In the morning we will see the cows and feed the sheep."
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "After lunch we will pick some apples."
+      },
+      {
+        "id": "s8",
+        "speaker": "guide",
+        "text": "We will be back at school at four."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "muddy",
+        "pos": "adj",
+        "ipa": "/ˈmʌdi/",
+        "meaningVi": "lầy lội",
+        "example": {
+          "ref": "s3",
+          "quote": "muddy"
+        }
+      },
+      {
+        "term": "feed",
+        "pos": "v",
+        "ipa": "/fiːd/",
+        "meaningVi": "cho ăn",
+        "example": {
+          "ref": "s6",
+          "quote": "feed the sheep"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "We will + V",
+        "explanationVi": "Nói về kế hoạch trong tương lai.",
+        "example": {
+          "ref": "s7",
+          "quote": "we will pick some apples"
+        },
+        "moreEn": "We will visit the zoo.",
+        "mistakeVi": "Sau will là động từ nguyên mẫu."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ib-l2-01",
+      "type": "sentence_completion",
+      "prompt": "The trip is to a ___.",
+      "answer": [
+        "farm"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “to the farm”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s1",
+        "quote": "to the farm"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ib-l2-02",
+      "type": "sentence_completion",
+      "prompt": "The bus leaves at ___ o'clock.",
+      "answer": [
+        "eight",
+        "8"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “at eight o'clock”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s2",
+        "quote": "at eight o'clock"
+      }
+    },
+    {
+      "key": "t2-ib-l2-03",
+      "type": "sentence_completion",
+      "prompt": "Wear old ___.",
+      "answer": [
+        "shoes"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “old shoes”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s3",
+        "quote": "old shoes"
+      }
+    },
+    {
+      "key": "t2-ib-l2-04",
+      "type": "sentence_completion",
+      "prompt": "Bring a sandwich and a bottle of ___.",
+      "answer": [
+        "water"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “bottle of water”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "bottle of water"
+      }
+    },
+    {
+      "key": "t2-ib-l2-05",
+      "type": "sentence_completion",
+      "prompt": "After lunch, pick some ___.",
+      "answer": [
+        "apples"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “some apples”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s7",
+        "quote": "some apples"
+      }
+    },
+    {
+      "key": "t2-ib-l2-06",
+      "type": "mcq",
+      "prompt": "Which day is the trip?",
+      "options": [
+        "Monday",
+        "Sunday",
+        "Friday"
+      ],
+      "answer": "Friday",
+      "explanationVi": "Trong bài: “on Friday”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s1",
+        "quote": "on Friday"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ib-l2-07",
+      "type": "mcq",
+      "prompt": "Why wear old shoes?",
+      "options": [
+        "The ground can be muddy.",
+        "They are cheap.",
+        "It is hot."
+      ],
+      "answer": "The ground can be muddy.",
+      "explanationVi": "Trong bài: “can be muddy”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s3",
+        "quote": "can be muddy"
+      }
+    },
+    {
+      "key": "t2-ib-l2-08",
+      "type": "mcq",
+      "prompt": "What animals will they feed?",
+      "options": [
+        "ducks",
+        "sheep",
+        "horses"
+      ],
+      "answer": "sheep",
+      "explanationVi": "Trong bài: “feed the sheep”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s6",
+        "quote": "feed the sheep"
+      }
+    },
+    {
+      "key": "t2-ib-l2-09",
+      "type": "mcq",
+      "prompt": "Do students need money?",
+      "options": [
+        "Yes, for lunch.",
+        "Yes, for the bus.",
+        "No, the ticket is paid."
+      ],
+      "answer": "No, the ticket is paid.",
+      "explanationVi": "Trong bài: “You don't need money”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s5",
+        "quote": "You don't need money"
+      }
+    },
+    {
+      "key": "t2-ib-l2-10",
+      "type": "mcq",
+      "prompt": "What time will they return?",
+      "options": [
+        "at four",
+        "at two",
+        "at six"
+      ],
+      "answer": "at four",
+      "explanationVi": "Trong bài: “at four”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s8",
+        "quote": "at four"
+      }
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-education-a",
+    "titleEn": "Higher Education and Research",
+    "titleVi": "Giáo dục đại học và nghiên cứu",
+    "position": 20
+  },
+  "slug": "ad-listening-test-2-part-3",
+  "title": "Part 3: Refining a Dissertation Proposal",
+  "focus": "listening",
+  "position": 23,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: sinh viên trao đổi với giảng viên hướng dẫn.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Tutor",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "I've read your proposal, Sam. The topic is promising but rather broad."
+      },
+      {
+        "id": "s2",
+        "speaker": "sam",
+        "text": "I thought comparing three cities would make it more convincing."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "It might, but with twelve weeks you'd be spreading yourself thinly. Two would be wiser."
+      },
+      {
+        "id": "s4",
+        "speaker": "sam",
+        "text": "Which ones would you keep?"
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "The two with published transport data, since you can't collect your own."
+      },
+      {
+        "id": "s6",
+        "speaker": "sam",
+        "text": "What about the theoretical framework?"
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "You list four theories but apply none of them. Choose one and use it consistently."
+      },
+      {
+        "id": "s8",
+        "speaker": "sam",
+        "text": "I was leaning towards the accessibility model."
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "That fits. Also, your literature review mostly summarises; it needs to evaluate."
+      },
+      {
+        "id": "s10",
+        "speaker": "sam",
+        "text": "Should I add interviews?"
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "Only if you can obtain ethical approval, which takes about six weeks."
+      },
+      {
+        "id": "s12",
+        "speaker": "sam",
+        "text": "Then I'll leave them out."
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "Sensible. Send me a revised outline by Monday."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "framework",
+        "pos": "n",
+        "ipa": "/ˈfreɪmwɜːk/",
+        "meaningVi": "khung lý thuyết",
+        "example": {
+          "ref": "s6",
+          "quote": "theoretical framework"
+        }
+      },
+      {
+        "term": "consistently",
+        "pos": "adv",
+        "ipa": "/kənˈsɪstəntli/",
+        "meaningVi": "một cách nhất quán",
+        "example": {
+          "ref": "s7",
+          "quote": "use it consistently"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ad-l3-01",
+      "type": "sentence_completion",
+      "prompt": "The topic is promising but too ___.",
+      "answer": [
+        "broad"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “rather broad”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s1",
+        "quote": "rather broad"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ad-l3-02",
+      "type": "sentence_completion",
+      "prompt": "The study should compare ___ cities.",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “Two would be wiser”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s3",
+        "quote": "Two would be wiser"
+      }
+    },
+    {
+      "key": "t2-ad-l3-03",
+      "type": "sentence_completion",
+      "prompt": "Sam should use only ___ theory.",
+      "answer": [
+        "one",
+        "1"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “Choose one”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Choose one"
+      }
+    },
+    {
+      "key": "t2-ad-l3-04",
+      "type": "sentence_completion",
+      "prompt": "Ethical approval takes about ___ weeks.",
+      "answer": [
+        "six",
+        "6"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “about six weeks”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s11",
+        "quote": "about six weeks"
+      }
+    },
+    {
+      "key": "t2-ad-l3-05",
+      "type": "sentence_completion",
+      "prompt": "A revised outline is due by ___.",
+      "answer": [
+        "Monday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “by Monday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s13",
+        "quote": "by Monday"
+      }
+    },
+    {
+      "key": "t2-ad-l3-06",
+      "type": "mcq",
+      "prompt": "Why should the number of cities be reduced?",
+      "options": [
+        "There is limited time.",
+        "The data are secret.",
+        "The cities are similar."
+      ],
+      "answer": "There is limited time.",
+      "explanationVi": "Trong bài: “with twelve weeks”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s3",
+        "quote": "with twelve weeks"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ad-l3-07",
+      "type": "mcq",
+      "prompt": "Which cities should be kept?",
+      "options": [
+        "the largest ones",
+        "those with published data",
+        "the nearest ones"
+      ],
+      "answer": "those with published data",
+      "explanationVi": "Trong bài: “published transport data”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s5",
+        "quote": "published transport data"
+      }
+    },
+    {
+      "key": "t2-ad-l3-08",
+      "type": "mcq",
+      "prompt": "What is wrong with the literature review?",
+      "options": [
+        "It is too critical.",
+        "It is too short.",
+        "It does not evaluate enough."
+      ],
+      "answer": "It does not evaluate enough.",
+      "explanationVi": "Trong bài: “it needs to evaluate”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s9",
+        "quote": "it needs to evaluate"
+      }
+    },
+    {
+      "key": "t2-ad-l3-09",
+      "type": "mcq",
+      "prompt": "What does Sam decide about interviews?",
+      "options": [
+        "to leave them out",
+        "to do them next week",
+        "to replace the data"
+      ],
+      "answer": "to leave them out",
+      "explanationVi": "Trong bài: “I'll leave them out”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s12",
+        "quote": "I'll leave them out"
+      }
+    },
+    {
+      "key": "t2-ad-l3-10",
+      "type": "mcq",
+      "prompt": "Which model is Sam considering?",
+      "options": [
+        "the growth model",
+        "the accessibility model",
+        "the cost model"
+      ],
+      "answer": "the accessibility model",
+      "explanationVi": "Trong bài: “the accessibility model”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "s8",
+        "quote": "the accessibility model"
+      }
+    }
+  ]
+}

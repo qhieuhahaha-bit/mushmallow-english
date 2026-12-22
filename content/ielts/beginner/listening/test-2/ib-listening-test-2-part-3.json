@@ -1,0 +1,348 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "topic": {
+    "slug": "ielts-free-time",
+    "titleEn": "Free Time and Hobbies",
+    "titleVi": "Thời gian rảnh và sở thích",
+    "position": 2
+  },
+  "slug": "ib-listening-test-2-part-3",
+  "title": "Part 3: Choosing a Club",
+  "focus": "listening",
+  "position": 23,
+  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 3,
+    "contextVi": "Section 3: hai bạn và cô giáo nói về câu lạc bộ.",
+    "speakers": [
+      {
+        "id": "tutor",
+        "name": "Tutor",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "lucy",
+        "name": "Lucy",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "ben",
+        "name": "Ben",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tutor",
+        "text": "Which club would you like to join, Lucy?"
+      },
+      {
+        "id": "s2",
+        "speaker": "lucy",
+        "text": "I like drawing, so maybe the art club."
+      },
+      {
+        "id": "s3",
+        "speaker": "tutor",
+        "text": "Art is on Mondays. What about you, Ben?"
+      },
+      {
+        "id": "s4",
+        "speaker": "ben",
+        "text": "I want to play chess."
+      },
+      {
+        "id": "s5",
+        "speaker": "tutor",
+        "text": "The chess club meets on Wednesdays in Room Three."
+      },
+      {
+        "id": "s6",
+        "speaker": "lucy",
+        "text": "Is it free?"
+      },
+      {
+        "id": "s7",
+        "speaker": "tutor",
+        "text": "Art costs two pounds for paper. Chess is free."
+      },
+      {
+        "id": "s8",
+        "speaker": "ben",
+        "text": "What time does chess start?"
+      },
+      {
+        "id": "s9",
+        "speaker": "tutor",
+        "text": "At four. It finishes at five."
+      },
+      {
+        "id": "s10",
+        "speaker": "lucy",
+        "text": "Can I bring a friend?"
+      },
+      {
+        "id": "s11",
+        "speaker": "tutor",
+        "text": "Yes, but your friend must write their name on the list."
+      },
+      {
+        "id": "s12",
+        "speaker": "ben",
+        "text": "Where is the list?"
+      },
+      {
+        "id": "s13",
+        "speaker": "tutor",
+        "text": "It is next to the office door."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "join",
+        "pos": "v",
+        "ipa": "/dʒɔɪn/",
+        "meaningVi": "tham gia",
+        "example": {
+          "ref": "s1",
+          "quote": "to join"
+        }
+      },
+      {
+        "term": "list",
+        "pos": "n",
+        "ipa": "/lɪst/",
+        "meaningVi": "danh sách",
+        "example": {
+          "ref": "s11",
+          "quote": "on the list"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Which ... would you like to + V?",
+        "explanationVi": "Hỏi lựa chọn một cách lịch sự.",
+        "example": {
+          "ref": "s1",
+          "quote": "Which club would you like to join"
+        },
+        "moreEn": "Which film would you like to watch?",
+        "mistakeVi": "Would like đi với to V."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2-ib-l3-01",
+      "type": "sentence_completion",
+      "prompt": "Lucy likes ___.",
+      "answer": [
+        "drawing"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “I like drawing”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I like drawing"
+      },
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "t2-ib-l3-02",
+      "type": "sentence_completion",
+      "prompt": "The art club is on ___.",
+      "answer": [
+        "Mondays"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “on Mondays”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s3",
+        "quote": "on Mondays"
+      }
+    },
+    {
+      "key": "t2-ib-l3-03",
+      "type": "sentence_completion",
+      "prompt": "Ben wants to play ___.",
+      "answer": [
+        "chess"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “play chess”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "play chess"
+      }
+    },
+    {
+      "key": "t2-ib-l3-04",
+      "type": "sentence_completion",
+      "prompt": "Chess is in Room ___.",
+      "answer": [
+        "three",
+        "3"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “Room Three”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Room Three"
+      }
+    },
+    {
+      "key": "t2-ib-l3-05",
+      "type": "sentence_completion",
+      "prompt": "The list is next to the ___ door.",
+      "answer": [
+        "office"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “office door”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s13",
+        "quote": "office door"
+      }
+    },
+    {
+      "key": "t2-ib-l3-06",
+      "type": "mcq",
+      "prompt": "How much is art?",
+      "options": [
+        "two pounds",
+        "five pounds",
+        "It is free."
+      ],
+      "answer": "two pounds",
+      "explanationVi": "Trong bài: “two pounds for paper”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s7",
+        "quote": "two pounds for paper"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+    },
+    {
+      "key": "t2-ib-l3-07",
+      "type": "mcq",
+      "prompt": "When does chess start?",
+      "options": [
+        "at three",
+        "at four",
+        "at five"
+      ],
+      "answer": "at four",
+      "explanationVi": "Trong bài: “At four”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s9",
+        "quote": "At four"
+      }
+    },
+    {
+      "key": "t2-ib-l3-08",
+      "type": "mcq",
+      "prompt": "Which day is chess?",
+      "options": [
+        "Monday",
+        "Friday",
+        "Wednesday"
+      ],
+      "answer": "Wednesday",
+      "explanationVi": "Trong bài: “on Wednesdays”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s5",
+        "quote": "on Wednesdays"
+      }
+    },
+    {
+      "key": "t2-ib-l3-09",
+      "type": "mcq",
+      "prompt": "What must a friend do?",
+      "options": [
+        "write their name",
+        "pay two pounds",
+        "bring paper"
+      ],
+      "answer": "write their name",
+      "explanationVi": "Trong bài: “write their name on the list”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s11",
+        "quote": "write their name on the list"
+      }
+    },
+    {
+      "key": "t2-ib-l3-10",
+      "type": "mcq",
+      "prompt": "What is the money for?",
+      "options": [
+        "the room",
+        "paper",
+        "the teacher"
+      ],
+      "answer": "paper",
+      "explanationVi": "Trong bài: “for paper”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s7",
+        "quote": "for paper"
+      }
+    }
+  ]
+}
