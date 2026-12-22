@@ -4,11 +4,13 @@ import { GridLines } from "@/components/chinese/grid-lines";
 export function GridBox({
   box,
   character,
+  label = `Chữ ${character}`,
   size,
   failed,
 }: {
   box: React.Ref<HTMLDivElement>;
   character: string;
+  label?: string;
   size: number;
   failed: boolean;
 }) {
@@ -17,7 +19,7 @@ export function GridBox({
       <svg viewBox="0 0 100 100" className="absolute inset-0 size-full" aria-hidden>
         <GridLines />
       </svg>
-      <div ref={box} role="img" aria-label={`Chữ ${character}`} className="relative" />
+      <div ref={box} role="img" aria-label={label} className="relative" />
       {failed && (
         <span lang="zh-CN" className="absolute inset-0 grid place-items-center" style={{ fontSize: size * 0.6 }}>
           {character}

@@ -4,7 +4,9 @@ import { getUnits } from "@/data";
 import { EXAMS, getExam } from "@/data/exams";
 import { HSK_LEVELS, parseLevel } from "@/data/hsk-levels";
 import { STAGES } from "@/data/levels";
-import { splitCloze } from "@/lib/exam";
+import icons from "@/data/exams/icons.json";
+import { countChars, partQuestions, questionNumber } from "@/lib/exam";
+import type { ExamScene, ExamText } from "@/types/exam";
 
 import { pinyinMatches } from "../scripts/lib/pinyin.mjs";
 
@@ -54,17 +56,75 @@ describe("curriculum data", () => {
     }
   });
 
-  it("has a valid mock exam for every level", () => {
-    for (const level of HSK_LEVELS) expect(getExam(level)?.id).toBe(`hsk${level}-de-1`);
-    const questions = EXAMS.flatMap((exam) => exam.sections.flatMap((section) => section.questions));
-    expect(new Set(questions.map((q) => q.id)).size).toBe(questions.length);
-    for (const question of questions) {
-      const { id, sentence, options, answer } = question;
-      expect(pinyinMatches(sentence.hanzi, sentence.pinyin), id).toBe(true);
-      expect(new Set(options).size, id).toBe(options.length);
-      expect(options[answer], id).toBeTruthy();
-      if (question.type === "cloze") expect(splitCloze(question).join(options[answer]), id).toBe(sentence.hanzi);
-      if (question.type === "cloze") expect(sentence.hanzi.split(options[answer]!).length, id).toBe(2);
+  it("has a mock exam per level with the parts of the official 2026 paper", () => {
+    const counts = HSK_LEVELS.map((level) =>
+      getExam(level)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length)),
+    );
+    expect(counts).toEqual([
+      [
+        [5, 5, 5, 5],
+        [5, 5, 5, 5],
+      ],
+      [
+        [5, 10, 10],
+        [5, 5, 10, 5],
+        [5, 5],
+      ],
+      [
+        [10, 10, 10],
+        [10, 10, 10],
+        [5, 5],
+      ],
+      [
+        [14, 18],
+        [10, 15, 7],
+        [5, 1],
+      ],
+    ]);
+    expect(EXAMS.map((exam) => exam.sections.map((section) => section.minutes))).toEqual([
+      [12, 20],
+      [17, 25, 10],
+      [23, 30, 20],
+      [20, 30, 25],
+    ]);
+  });
+
+  it("numbers exam questions in order and gives each a possible answer", () => {
+    for (const exam of EXAMS) {
+      const parts = exam.sections.flatMap((section) => section.parts);
+      expect(parts.flatMap(partQuestions).map(questionNumber)).toEqual(
+        parts.flatMap(partQuestions).map((_, i) => i + 1),
+      );
+      for (const group of parts.flatMap((part) => part.groups)) {
+        // Shared options are used once each, the example included.
+        if (group.bank) {
+          const used = [...group.questions.map((q) => q.answer), ...(group.example ? [group.example.answer] : [])];
+          expect([...used].sort(), group.questions[0]?.id).toEqual(group.bank.map((_, i) => i));
+        }
+        for (const question of group.questions) {
+          const options = question.options ?? group.bank;
+          if (options) expect(options[question.answer as number], question.id).toBeDefined();
+          if (options) expect(new Set(options.map((o) => JSON.stringify(o))).size, question.id).toBe(options.length);
+          if (question.answer === null) expect(question.sample, question.id).toBeDefined();
+          if (question.word) expect(question.sample?.hanzi, question.id).toContain(question.word.hanzi);
+          if (question.minChars) expect(countChars(question.sample!.hanzi)).toBeGreaterThanOrEqual(question.minChars);
+        }
+      }
     }
+  });
+
+  it("prints pinyin at HSK 1–2 that fits the characters, and only draws pictures it has", () => {
+    const texts: ExamText[] = [];
+    const scenes: ExamScene[] = [];
+    JSON.stringify(EXAMS, (_, value) => {
+      if (value?.icons) scenes.push(value);
+      if (value?.pinyin) texts.push(value);
+      return value;
+    });
+    expect(texts.filter((t) => !pinyinMatches(t.hanzi.replaceAll("{}", ""), t.pinyin!.replaceAll("{}", "")))).toEqual(
+      [],
+    );
+    expect(texts.length).toBeGreaterThan(200);
+    expect(scenes.flatMap((scene) => scene.icons).filter((name) => !(name in icons))).toEqual([]);
   });
 });

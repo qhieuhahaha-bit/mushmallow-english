@@ -129,11 +129,11 @@ export function recordReview(wordId: string, rating: SrsRating) {
   });
 }
 
-/** Two open tabs can finish the same exam when time runs out; it is saved once. */
+/** Saving the same sitting again replaces it: two tabs can finish it, and marking the writing changes the score. */
 export function recordExam(attempt: ExamAttempt) {
   progressStore.set((s) => {
-    const saved = s.exams.some((e) => e.examId === attempt.examId && e.finishedAt === attempt.finishedAt);
-    return saved ? s : withActivity({ ...s, exams: [...s.exams, attempt] }, todayKey());
+    const others = s.exams.filter((e) => e.examId !== attempt.examId || e.finishedAt !== attempt.finishedAt);
+    return withActivity({ ...s, exams: [...others, attempt] }, todayKey());
   });
 }
 

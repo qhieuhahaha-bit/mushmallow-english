@@ -1,23 +1,24 @@
-import { scoreQuestions, type Answers } from "@/lib/exam";
+import { scoreQuestions, sectionQuestions, type Answers, type Marks } from "@/lib/exam";
 import { recordExam } from "@/lib/progress";
 import { createPersistentStore, useStoredValue } from "@/lib/storage";
 import type { ExamSection, MockExam } from "@/types/exam";
 
+type SectionId = ExamSection["id"];
+
 /** One sitting. Saved while it runs, so reloading the page neither loses answers nor stops the clock. */
 export interface ExamRun {
   /** Listening is left out when the device has no Mandarin voice. */
-  sectionIds: ExamSection["id"][];
+  sectionIds: SectionId[];
   /** Index into `sectionIds`. */
   current: number;
   /** When the current section ends, in epoch milliseconds. */
   deadline: number;
   answers: Answers;
-  /** How often each listening question has been played. */
-  plays: Record<string, number>;
+  /** Listening questions whose recording is over. They are played in order, and only once each. */
+  heard: number;
+  marks: Marks;
   finishedAt: string | null;
 }
-
-export const MAX_PLAYS = 2;
 
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === "object" && value !== null;
 
@@ -26,9 +27,10 @@ export function parseRuns(saved: unknown): Record<string, ExamRun> {
     isRecord(run) &&
     Array.isArray(run.sectionIds) &&
     Number.isInteger(run.current) &&
+    Number.isInteger(run.heard) &&
     Number.isFinite(run.deadline) &&
     isRecord(run.answers) &&
-    isRecord(run.plays) &&
+    isRecord(run.marks) &&
     (run.finishedAt === null || typeof run.finishedAt === "string");
   return Object.fromEntries(Object.entries(isRecord(saved) ? saved : {}).filter(([, run]) => isRun(run))) as Record<
     string,
@@ -53,7 +55,8 @@ export function createRun(exam: MockExam, withListening: boolean, now: number): 
     current: 0,
     deadline: endOf(sections[0], now),
     answers: {},
-    plays: {},
+    heard: 0,
+    marks: {},
     finishedAt: null,
   };
 }
@@ -73,27 +76,26 @@ export function applyClock(exam: MockExam, run: ExamRun, now: number): ExamRun {
   return result;
 }
 
-export function scoreRun(exam: MockExam, run: ExamRun) {
-  return scoreQuestions(
-    runSections(exam, run).flatMap((section) => section.questions),
-    run.answers,
-  );
+export const scoreRun = (exam: MockExam, run: ExamRun) =>
+  scoreQuestions(runSections(exam, run).flatMap(sectionQuestions), run.answers, run.marks);
+
+function save(exam: MockExam, run: ExamRun) {
+  runStore.set((runs) => ({ ...runs, [exam.id]: run }));
+  // A sitting nobody answered was abandoned, so it is not a result.
+  if (run.finishedAt !== null && Object.keys(run.answers).length > 0) {
+    recordExam({ examId: exam.id, finishedAt: run.finishedAt, ...scoreRun(exam, run) });
+  }
 }
 
 function change(exam: MockExam, update: (run: ExamRun) => ExamRun) {
   const before = runStore.get()[exam.id];
   if (!before || before.finishedAt !== null) return;
   const after = update(applyClock(exam, before, Date.now()));
-  if (after === before) return;
-  runStore.set((runs) => ({ ...runs, [exam.id]: after }));
-  // A sitting nobody answered was abandoned, so it is not a result.
-  if (after.finishedAt !== null && Object.keys(after.answers).length > 0) {
-    recordExam({ examId: exam.id, finishedAt: after.finishedAt, ...scoreRun(exam, after) });
-  }
+  if (after !== before) save(exam, after);
 }
 
 export function startExam(exam: MockExam, withListening: boolean) {
-  runStore.set((runs) => ({ ...runs, [exam.id]: createRun(exam, withListening, Date.now()) }));
+  save(exam, createRun(exam, withListening, Date.now()));
 }
 
 export function closeExam(exam: MockExam) {
@@ -103,26 +105,25 @@ export function closeExam(exam: MockExam) {
 export const tickExam = (exam: MockExam) => change(exam, (run) => run);
 
 /** `sectionId` guards against a click landing just after the clock moved on. */
-const inSection = (sectionId: ExamSection["id"], update: (run: ExamRun) => ExamRun) => (run: ExamRun) =>
+const inSection = (sectionId: SectionId, update: (run: ExamRun) => ExamRun) => (run: ExamRun) =>
   run.finishedAt === null && run.sectionIds[run.current] === sectionId ? update(run) : run;
 
-export const submitSection = (exam: MockExam, sectionId: ExamSection["id"]) =>
-  change(
-    exam,
-    inSection(sectionId, (run) => nextSection(exam, run, Date.now())),
-  );
+export function submitSection(exam: MockExam, sectionId: SectionId) {
+  const submit = inSection(sectionId, (run) => nextSection(exam, run, Date.now()));
+  change(exam, submit);
+}
 
-export const answerQuestion = (exam: MockExam, sectionId: ExamSection["id"], questionId: string, option: number) =>
-  change(
-    exam,
-    inSection(sectionId, (run) => ({ ...run, answers: { ...run.answers, [questionId]: option } })),
-  );
+export function answerQuestion(exam: MockExam, sectionId: SectionId, questionId: string, answer: number | string) {
+  const write = inSection(sectionId, (run) => ({ ...run, answers: { ...run.answers, [questionId]: answer } }));
+  change(exam, write);
+}
 
-export const countPlay = (exam: MockExam, sectionId: ExamSection["id"], questionId: string) =>
-  change(
-    exam,
-    inSection(sectionId, (run) => ({
-      ...run,
-      plays: { ...run.plays, [questionId]: (run.plays[questionId] ?? 0) + 1 },
-    })),
-  );
+export function finishRecording(exam: MockExam, index: number) {
+  const next = inSection("listening", (run) => (run.heard === index ? { ...run, heard: index + 1 } : run));
+  change(exam, next);
+}
+
+export function markWriting(exam: MockExam, questionId: string, passed: boolean) {
+  const run = runStore.get()[exam.id];
+  if (run?.finishedAt) save(exam, { ...run, marks: { ...run.marks, [questionId]: passed } });
+}

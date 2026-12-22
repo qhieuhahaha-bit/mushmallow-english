@@ -1,34 +1,59 @@
-import type { ExamQuestion, ExamSection } from "@/types/exam";
+import type { ExamPart, ExamQuestion, ExamSection, MockExam } from "@/types/exam";
 
-/** The real HSK also passes at 60% of the points. */
+/** Our own yardstick: 60% was enough on the previous HSK. */
 export const PASS_PERCENT = 60;
 
-/** Chosen option index by question id. */
-export type Answers = Readonly<Record<string, number>>;
+export const SECTION_TITLES: Record<ExamSection["id"], string> = {
+  listening: "Nghe hiểu",
+  reading: "Đọc hiểu",
+  writing: "Viết",
+};
+
+/** By question id: the chosen option index, or the text that was written. */
+export type Answers = Readonly<Record<string, number | string>>;
+/** The learner's own verdict on free writing, by question id. */
+export type Marks = Readonly<Record<string, boolean>>;
 
 export interface Score {
   correct: number;
   total: number;
 }
 
-export const isCorrect = (question: ExamQuestion, answers: Answers) => answers[question.id] === question.answer;
+export const partQuestions = (part: ExamPart) => part.groups.flatMap((group) => group.questions);
+export const sectionQuestions = (section: ExamSection) => section.parts.flatMap(partQuestions);
 
-export function scoreQuestions(questions: readonly ExamQuestion[], answers: Answers): Score {
-  return { correct: questions.filter((q) => isCorrect(q, answers)).length, total: questions.length };
+/** Position in the whole paper, taken from the id so it stays right when listening is left out. */
+export const questionNumber = (question: ExamQuestion) => Number(question.id.slice(-2));
+
+export const isAnswered = (question: ExamQuestion, answers: Answers) =>
+  String(answers[question.id] ?? "").trim() !== "";
+
+/** null: free writing that still has to be marked by the learner. */
+export function isCorrect(question: ExamQuestion, answers: Answers, marks: Marks): boolean | null {
+  if (!isAnswered(question, answers)) return false;
+  if (question.answer === null) return marks[question.id] ?? null;
+  const given = answers[question.id];
+  return (typeof given === "string" ? given.trim() : given) === question.answer;
+}
+
+/** Writing that is not marked yet counts neither for nor against. */
+export function scoreQuestions(questions: readonly ExamQuestion[], answers: Answers, marks: Marks): Score {
+  const results = questions.map((question) => isCorrect(question, answers, marks)).filter((r) => r !== null);
+  return { correct: results.filter(Boolean).length, total: results.length };
 }
 
 export const toPercent = ({ correct, total }: Score) => (total === 0 ? 0 : Math.round((correct / total) * 100));
 
-export const totalMinutes = (sections: readonly ExamSection[]) => sections.reduce((sum, s) => sum + s.minutes, 0);
+export const totalMinutes = (sections: MockExam["sections"]) => sections.reduce((sum, s) => sum + s.minutes, 0);
 
 export function formatClock(milliseconds: number): string {
   const seconds = Math.max(0, Math.ceil(milliseconds / 1000));
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 }
 
-/** The sentence around the blank of a cloze question. */
-export function splitCloze(question: ExamQuestion): [string, string] {
-  const word = question.options[question.answer] ?? "";
-  const at = question.sentence.hanzi.indexOf(word);
-  return [question.sentence.hanzi.slice(0, at), question.sentence.hanzi.slice(at + word.length)];
-}
+/** Put the answers into the blanks of a text: `{}` or `{0}` takes the first one, `{1}` the second. */
+export const fillBlanks = (text: string, answers: readonly string[]) =>
+  text.replace(/\{(\d?)\}/g, (blank, index: string) => answers[Number(index)] ?? blank);
+
+/** Length of a text as HSK counts it: every character and punctuation mark, but no spaces. */
+export const countChars = (text: string) => [...text.replace(/\s/g, "")].length;

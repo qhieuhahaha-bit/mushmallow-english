@@ -6,8 +6,11 @@ import HanziWriter from "hanzi-writer";
 import { loadStrokes } from "@/lib/strokes";
 import { isDark, subscribeDark } from "@/lib/theme";
 
-/** Draw a character into `box`. The writer is rebuilt when the character, size or theme changes. */
-export function useHanziWriter(character: string, size: number) {
+/**
+ * Draw a character into `box`. The writer is rebuilt when the character, size or theme changes.
+ * With `hidden`, nothing shows until the learner writes it, for writing from memory.
+ */
+export function useHanziWriter(character: string, size: number, { hidden = false } = {}) {
   const box = useRef<HTMLDivElement>(null);
   const writer = useRef<HanziWriter | null>(null);
   const [failed, setFailed] = useState(false);
@@ -23,6 +26,8 @@ export function useHanziWriter(character: string, size: number) {
       width: size,
       height: size,
       padding: size * 0.08,
+      showCharacter: !hidden,
+      showOutline: !hidden,
       strokeColor: colour("--foreground"),
       outlineColor: colour("--border"),
       drawingColor: colour("--primary"),
@@ -37,7 +42,7 @@ export function useHanziWriter(character: string, size: number) {
       writer.current = null;
       element.replaceChildren();
     };
-  }, [character, size, dark]);
+  }, [character, size, dark, hidden]);
 
   return { box, writer, failed };
 }

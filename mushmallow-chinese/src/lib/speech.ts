@@ -80,6 +80,53 @@ export function speak(text: string, rate: SpeechRate, onEnd?: () => void) {
   speechSynthesis.speak(utterance);
 }
 
-export function stopSpeaking() {
-  if ("speechSynthesis" in window) speechSynthesis.cancel();
+export interface SpokenLine {
+  text: string;
+  /** Tells speakers apart when the device has a single Mandarin voice. */
+  pitch: number;
+}
+
+/** Read lines one after another. Returns a function that stops the reading without calling `onEnd`. */
+export function speakLines(lines: readonly SpokenLine[], rate: number, onEnd: () => void): () => void {
+  // Chrome cuts utterances off after about 15 seconds, so read sentence by sentence.
+  const queue = lines.flatMap(({ text, pitch }) =>
+    (text.match(/[^。！？]+[。！？”]*/g) ?? []).map((sentence, i, all) => ({
+      sentence,
+      pitch,
+      pause: i === all.length - 1 ? 600 : 200,
+    })),
+  );
+  let active = true;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+
+  const read = (index: number) => {
+    if (!active) return;
+    const item = queue[index];
+    if (!item) return onEnd();
+    const utterance = new SpeechSynthesisUtterance(item.sentence);
+    utterance.lang = "zh-CN";
+    if (voice) utterance.voice = voice;
+    utterance.rate = rate;
+    utterance.pitch = item.pitch;
+    let done = false;
+    const next = () => {
+      if (done || !active) return;
+      done = true;
+      clearTimeout(timer);
+      timer = setTimeout(() => read(index + 1), item.pause);
+    };
+    utterance.onend = utterance.onerror = next;
+    // Some browsers never report the end; do not let that stop the exam.
+    timer = setTimeout(next, 5000 + (item.sentence.length * 600) / rate);
+    current = utterance;
+    speechSynthesis.speak(utterance);
+  };
+
+  speechSynthesis.cancel();
+  read(0);
+  return () => {
+    active = false;
+    clearTimeout(timer);
+    speechSynthesis.cancel();
+  };
 }

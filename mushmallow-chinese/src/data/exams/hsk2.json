@@ -1,268 +1,1311 @@
 {
-  "id": "hsk2-de-1",
+  "id": "hsk2-chuan-1",
   "level": 2,
+  "audio": { "plays": 2, "gapSeconds": 14, "rate": 0.85 },
   "sections": [
     {
       "id": "listening",
-      "title": "Nghe hiểu",
-      "minutes": 6,
-      "questions": [
+      "minutes": 17,
+      "parts": [
         {
-          "id": "hsk2-de-1-01",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "从我家到公司坐地铁要半个小时。",
-            "pinyin": "Cóng wǒ jiā dào gōngsī zuò dìtiě yào bàn gè xiǎoshí.",
-            "vi": "Từ nhà tôi đến công ty đi tàu điện ngầm mất nửa tiếng."
-          },
-          "question": "Đi từ nhà đến công ty mất bao lâu?",
-          "options": ["一个小时", "十分钟", "半个小时"],
-          "answer": 2,
-          "explanation": "半个小时 là nửa tiếng."
+          "kind": "pick",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-01",
+                  "lines": [
+                    {
+                      "hanzi": "他最喜欢打篮球。",
+                      "pinyin": "Tā zuì xǐhuan dǎ lánqiú.",
+                      "vi": "Anh ấy thích chơi bóng rổ nhất."
+                    }
+                  ],
+                  "options": [
+                    { "icons": ["soccer-ball"], "alt": "Bóng đá" },
+                    { "icons": ["tennis"], "alt": "Quần vợt" },
+                    { "icons": ["basketball"], "alt": "Bóng rổ" }
+                  ],
+                  "answer": 2,
+                  "explanation": "篮球 là bóng rổ, 足球 là bóng đá."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-02",
+                  "lines": [
+                    {
+                      "hanzi": "我的手表坏了。",
+                      "pinyin": "Wǒ de shǒubiǎo huài le.",
+                      "vi": "Đồng hồ đeo tay của tôi hỏng rồi."
+                    }
+                  ],
+                  "options": [
+                    { "icons": ["mobile-phone"], "alt": "Điện thoại" },
+                    { "icons": ["backpack"], "alt": "Cặp sách" },
+                    { "icons": ["watch"], "alt": "Đồng hồ đeo tay" }
+                  ],
+                  "answer": 2,
+                  "explanation": "手表 là đồng hồ đeo tay, 手机 là điện thoại."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-03",
+                  "lines": [
+                    {
+                      "hanzi": "外面是晴天，我们出去玩儿吧。",
+                      "pinyin": "Wàimiàn shì qíngtiān, wǒmen chūqù wánr ba.",
+                      "vi": "Bên ngoài trời nắng, chúng ta ra ngoài chơi đi."
+                    }
+                  ],
+                  "options": [
+                    { "icons": ["cloud-with-rain"], "alt": "Trời mưa" },
+                    { "icons": ["sun"], "alt": "Trời nắng" },
+                    { "icons": ["cloud-with-snow"], "alt": "Tuyết rơi" }
+                  ],
+                  "answer": 1,
+                  "explanation": "晴天 là trời nắng."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-04",
+                  "lines": [
+                    {
+                      "hanzi": "她昨天买了一条裤子。",
+                      "pinyin": "Tā zuótiān mǎi le yì tiáo kùzi.",
+                      "vi": "Hôm qua cô ấy mua một chiếc quần."
+                    }
+                  ],
+                  "options": [
+                    { "icons": ["jeans"], "alt": "Chiếc quần" },
+                    { "icons": ["t-shirt"], "alt": "Chiếc áo" },
+                    { "icons": ["running-shoe"], "alt": "Chiếc giày" }
+                  ],
+                  "answer": 0,
+                  "explanation": "裤子 là quần, lượng từ là 条."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-05",
+                  "lines": [
+                    {
+                      "hanzi": "从这里坐地铁去很快。",
+                      "pinyin": "Cóng zhèlǐ zuò dìtiě qù hěn kuài.",
+                      "vi": "Từ đây đi tàu điện ngầm rất nhanh."
+                    }
+                  ],
+                  "options": [
+                    { "icons": ["metro"], "alt": "Tàu điện ngầm" },
+                    { "icons": ["oncoming-bus"], "alt": "Xe buýt" },
+                    { "icons": ["airplane"], "alt": "Máy bay" }
+                  ],
+                  "answer": 0,
+                  "explanation": "地铁 là tàu điện ngầm."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk2-de-1-02",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "哥哥比我大三岁，我今年二十岁。",
-            "pinyin": "Gēge bǐ wǒ dà sān suì, wǒ jīnnián èrshí suì.",
-            "vi": "Anh trai hơn tôi ba tuổi, năm nay tôi hai mươi."
-          },
-          "question": "Anh trai bao nhiêu tuổi?",
-          "options": ["二十岁", "十七岁", "二十三岁"],
-          "answer": 2,
-          "explanation": "Anh hơn 3 tuổi (比我大三岁), nên 20 + 3 = 23."
+          "kind": "bank",
+          "groups": [
+            {
+              "bank": [
+                { "icons": ["wrapped-gift"], "alt": "Hộp quà" },
+                { "icons": ["woman-artist", "bird"], "alt": "Người phụ nữ vẽ chim" },
+                { "icons": ["hot-beverage"], "alt": "Cốc cà phê" },
+                { "icons": ["eye"], "alt": "Con mắt" },
+                { "icons": ["oncoming-bus"], "alt": "Xe buýt" },
+                { "icons": ["man-running"], "alt": "Người đàn ông chạy bộ" }
+              ],
+              "example": {
+                "lines": [
+                  { "who": "男", "hanzi": "你在画什么？", "pinyin": "Nǐ zài huà shénme?", "vi": "Bạn đang vẽ gì thế?" },
+                  {
+                    "who": "女",
+                    "hanzi": "我在画小鸟。",
+                    "pinyin": "Wǒ zài huà xiǎo niǎo.",
+                    "vi": "Tôi đang vẽ chim nhỏ."
+                  }
+                ],
+                "answer": 1
+              },
+              "questions": [
+                {
+                  "id": "hsk2-c1-06",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "你的眼睛怎么了？",
+                      "pinyin": "Nǐ de yǎnjing zěnme le?",
+                      "vi": "Mắt bạn sao thế?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "有点儿疼，我想去看医生。",
+                      "pinyin": "Yǒudiǎnr téng, wǒ xiǎng qù kàn yīshēng.",
+                      "vi": "Hơi đau, tôi muốn đi khám bác sĩ."
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "眼睛 là mắt."
+                },
+                {
+                  "id": "hsk2-c1-07",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "生日快乐！这是送给你的。",
+                      "pinyin": "Shēngrì kuàilè! Zhè shì sòng gěi nǐ de.",
+                      "vi": "Chúc mừng sinh nhật! Cái này tặng bạn."
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "谢谢，我可以打开吗？",
+                      "pinyin": "Xièxie, wǒ kěyǐ dǎkāi ma?",
+                      "vi": "Cảm ơn, tôi mở được không?"
+                    }
+                  ],
+                  "answer": 0,
+                  "explanation": "送给你 là tặng bạn, 打开 là mở ra."
+                },
+                {
+                  "id": "hsk2-c1-08",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "你跑了多长时间？",
+                      "pinyin": "Nǐ pǎo le duō cháng shíjiān?",
+                      "vi": "Bạn chạy bao lâu rồi?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "半个小时，太累了。",
+                      "pinyin": "Bàn gè xiǎoshí, tài lèi le.",
+                      "vi": "Nửa tiếng, mệt quá."
+                    }
+                  ],
+                  "answer": 5,
+                  "explanation": "跑 là chạy."
+                },
+                {
+                  "id": "hsk2-c1-09",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "你想喝点儿什么？",
+                      "pinyin": "Nǐ xiǎng hē diǎnr shénme?",
+                      "vi": "Bạn muốn uống gì?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "我想喝咖啡。",
+                      "pinyin": "Wǒ xiǎng hē kāfēi.",
+                      "vi": "Tôi muốn uống cà phê."
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "咖啡 là cà phê."
+                },
+                {
+                  "id": "hsk2-c1-10",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "你们怎么去学校？",
+                      "pinyin": "Nǐmen zěnme qù xuéxiào?",
+                      "vi": "Các bạn đến trường bằng gì?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "我们坐公交车去。",
+                      "pinyin": "Wǒmen zuò gōngjiāochē qù.",
+                      "vi": "Chúng tôi đi xe buýt."
+                    }
+                  ],
+                  "answer": 4,
+                  "explanation": "公交车 là xe buýt."
+                }
+              ]
+            },
+            {
+              "bank": [
+                { "icons": ["woman-cook"], "alt": "Người phụ nữ nấu ăn" },
+                { "icons": ["woman-dancing"], "alt": "Người phụ nữ đang nhảy" },
+                { "icons": ["person-in-bed", "alarm-clock"], "alt": "Người nằm trên giường và đồng hồ báo thức" },
+                { "icons": ["woman-swimming"], "alt": "Người phụ nữ đang bơi" },
+                { "icons": ["fish"], "alt": "Con cá" }
+              ],
+              "questions": [
+                {
+                  "id": "hsk2-c1-11",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "你会游泳吗？",
+                      "pinyin": "Nǐ huì yóuyǒng ma?",
+                      "vi": "Bạn biết bơi không?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "会，我每个星期都去游。",
+                      "pinyin": "Huì, wǒ měi gè xīngqī dōu qù yóu.",
+                      "vi": "Biết, tuần nào tôi cũng đi bơi."
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "游泳 là bơi."
+                },
+                {
+                  "id": "hsk2-c1-12",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "妈妈在做什么呢？",
+                      "pinyin": "Māma zài zuò shénme ne?",
+                      "vi": "Mẹ đang làm gì thế?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "她在给我们做饭。",
+                      "pinyin": "Tā zài gěi wǒmen zuò fàn.",
+                      "vi": "Mẹ đang nấu cơm cho chúng ta."
+                    }
+                  ],
+                  "answer": 0,
+                  "explanation": "做饭 là nấu cơm."
+                },
+                {
+                  "id": "hsk2-c1-13",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "你今天买了什么？",
+                      "pinyin": "Nǐ jīntiān mǎi le shénme?",
+                      "vi": "Hôm nay bạn mua gì?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "我买了一条鱼。",
+                      "pinyin": "Wǒ mǎi le yì tiáo yú.",
+                      "vi": "Tôi mua một con cá."
+                    }
+                  ],
+                  "answer": 4,
+                  "explanation": "鱼 là cá, lượng từ là 条."
+                },
+                {
+                  "id": "hsk2-c1-14",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "你看，她跳舞跳得真好！",
+                      "pinyin": "Nǐ kàn, tā tiàowǔ tiào de zhēn hǎo!",
+                      "vi": "Bạn xem, cô ấy nhảy đẹp thật!"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "对，她从小就开始学了。",
+                      "pinyin": "Duì, tā cóngxiǎo jiù kāishǐ xué le.",
+                      "vi": "Ừ, cô ấy bắt đầu học từ nhỏ."
+                    }
+                  ],
+                  "answer": 1,
+                  "explanation": "跳舞 là nhảy múa."
+                },
+                {
+                  "id": "hsk2-c1-15",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "快起来，已经八点了！",
+                      "pinyin": "Kuài qǐlái, yǐjīng bā diǎn le!",
+                      "vi": "Dậy mau, tám giờ rồi!"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "让我再睡一会儿吧。",
+                      "pinyin": "Ràng wǒ zài shuì yíhuìr ba.",
+                      "vi": "Để em ngủ thêm một lát."
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "起来 là dậy, 再睡一会儿 là ngủ thêm một lát."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk2-de-1-03",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "外面下雨了，我们别去跑步了。",
-            "pinyin": "Wàimiàn xià yǔ le, wǒmen bié qù pǎobù le.",
-            "vi": "Bên ngoài mưa rồi, chúng ta đừng đi chạy bộ nữa."
-          },
-          "question": "Vì sao họ không đi chạy bộ?",
-          "options": ["下雨了", "太累了", "太晚了"],
-          "answer": 0,
-          "explanation": "下雨了 là trời mưa rồi. 别…了 là “đừng… nữa”."
-        },
-        {
-          "id": "hsk2-de-1-04",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "你的手机在桌子上，在书包旁边。",
-            "pinyin": "Nǐ de shǒujī zài zhuōzi shàng, zài shūbāo pángbiān.",
-            "vi": "Điện thoại của bạn ở trên bàn, bên cạnh cặp sách."
-          },
-          "question": "Điện thoại ở đâu?",
-          "options": ["书包里", "桌子上", "床上"],
-          "answer": 1,
-          "explanation": "Điện thoại ở cạnh cặp (书包旁边), không ở trong cặp."
-        },
-        {
-          "id": "hsk2-de-1-05",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "我眼睛不舒服，下午想去医院。",
-            "pinyin": "Wǒ yǎnjing bù shūfu, xiàwǔ xiǎng qù yīyuàn.",
-            "vi": "Mắt tôi khó chịu, chiều nay muốn đi bệnh viện."
-          },
-          "question": "Người này khó chịu ở đâu?",
-          "options": ["眼睛", "头", "手"],
-          "answer": 0,
-          "explanation": "眼睛 là mắt."
-        },
-        {
-          "id": "hsk2-de-1-06",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "我已经吃过饭了，你们去吃吧。",
-            "pinyin": "Wǒ yǐjīng chīguo fàn le, nǐmen qù chī ba.",
-            "vi": "Tôi ăn cơm rồi, các bạn đi ăn đi."
-          },
-          "question": "Người nói thế nào?",
-          "options": ["还没吃饭", "想去吃饭", "吃过饭了"],
-          "answer": 2,
-          "explanation": "已经…了 cho biết việc ăn cơm đã xong."
-        },
-        {
-          "id": "hsk2-de-1-07",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "姐姐喜欢喝咖啡，我喜欢喝红茶。",
-            "pinyin": "Jiějie xǐhuan hē kāfēi, wǒ xǐhuan hē hóngchá.",
-            "vi": "Chị gái thích uống cà phê, tôi thích uống hồng trà."
-          },
-          "question": "Người nói thích uống gì?",
-          "options": ["咖啡", "红茶", "绿茶"],
-          "answer": 1,
-          "explanation": "Người thích cà phê là chị gái. Người nói thích 红茶."
-        },
-        {
-          "id": "hsk2-de-1-08",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "电影七点半开始，我们七点在电影院门口见。",
-            "pinyin": "Diànyǐng qī diǎn bàn kāishǐ, wǒmen qī diǎn zài diànyǐngyuàn ménkǒu jiàn.",
-            "vi": "Phim bắt đầu lúc bảy rưỡi, chúng ta gặp nhau ở cửa rạp lúc bảy giờ."
-          },
-          "question": "Họ gặp nhau lúc mấy giờ?",
-          "options": ["七点半", "七点", "八点"],
-          "answer": 1,
-          "explanation": "七点半 là giờ chiếu phim, còn giờ gặp (见) là 七点."
+          "kind": "pick",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-16",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "你怎么不吃了？",
+                      "pinyin": "Nǐ zěnme bù chī le?",
+                      "vi": "Sao bạn không ăn nữa?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "我觉得这个菜不太好吃。",
+                      "pinyin": "Wǒ juéde zhège cài bú tài hǎochī.",
+                      "vi": "Tôi thấy món này không ngon lắm."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "女的觉得这个菜怎么样？",
+                      "pinyin": "Nǚ de juéde zhège cài zěnmeyàng?",
+                      "vi": "Người nữ thấy món này thế nào?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "太贵了", "pinyin": "tài guì le", "vi": "đắt quá" },
+                    { "hanzi": "很好吃", "pinyin": "hěn hǎochī", "vi": "rất ngon" },
+                    { "hanzi": "不好吃", "pinyin": "bù hǎochī", "vi": "không ngon" }
+                  ],
+                  "answer": 2,
+                  "explanation": "不太好吃 là không ngon lắm."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-17",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "明天你准备做什么？",
+                      "pinyin": "Míngtiān nǐ zhǔnbèi zuò shénme?",
+                      "vi": "Ngày mai bạn định làm gì?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "上午去学校考试，下午去看爷爷。",
+                      "pinyin": "Shàngwǔ qù xuéxiào kǎoshì, xiàwǔ qù kàn yéye.",
+                      "vi": "Buổi sáng đến trường thi, buổi chiều đi thăm ông."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "男的明天下午做什么？",
+                      "pinyin": "Nán de míngtiān xiàwǔ zuò shénme?",
+                      "vi": "Chiều mai người nam làm gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "去考试", "pinyin": "qù kǎoshì", "vi": "đi thi" },
+                    { "hanzi": "看爷爷", "pinyin": "kàn yéye", "vi": "thăm ông" },
+                    { "hanzi": "踢足球", "pinyin": "tī zúqiú", "vi": "đá bóng" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Thi là buổi sáng (上午). Buổi chiều (下午) đi thăm ông."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-18",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "外面下雨了，别走路了，打车去吧。",
+                      "pinyin": "Wàimiàn xià yǔ le, bié zǒulù le, dǎchē qù ba.",
+                      "vi": "Bên ngoài mưa rồi, đừng đi bộ nữa, gọi xe đi."
+                    },
+                    { "who": "女", "hanzi": "好的。", "pinyin": "Hǎo de.", "vi": "Được." },
+                    { "who": "问", "hanzi": "他们怎么去？", "pinyin": "Tāmen zěnme qù?", "vi": "Họ đi bằng gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "走路", "pinyin": "zǒulù", "vi": "đi bộ" },
+                    { "hanzi": "打车", "pinyin": "dǎchē", "vi": "gọi xe" },
+                    { "hanzi": "坐地铁", "pinyin": "zuò dìtiě", "vi": "đi tàu điện ngầm" }
+                  ],
+                  "answer": 1,
+                  "explanation": "别走路了 là đừng đi bộ nữa, 打车去吧 là gọi xe đi."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-19",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "这件白色的衣服怎么样？",
+                      "pinyin": "Zhè jiàn báisè de yīfu zěnmeyàng?",
+                      "vi": "Bộ quần áo màu trắng này thế nào?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "颜色不错，但是有点儿小。",
+                      "pinyin": "Yánsè búcuò, dànshì yǒudiǎnr xiǎo.",
+                      "vi": "Màu đẹp, nhưng hơi nhỏ."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "男的觉得那件衣服怎么样？",
+                      "pinyin": "Nán de juéde nà jiàn yīfu zěnmeyàng?",
+                      "vi": "Người nam thấy bộ quần áo đó thế nào?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "有点儿小", "pinyin": "yǒudiǎnr xiǎo", "vi": "hơi nhỏ" },
+                    { "hanzi": "有点儿大", "pinyin": "yǒudiǎnr dà", "vi": "hơi to" },
+                    { "hanzi": "颜色不好", "pinyin": "yánsè bù hǎo", "vi": "màu không đẹp" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Ý chính nằm sau 但是: 有点儿小."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-20",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "你哥哥今年多大了？",
+                      "pinyin": "Nǐ gēge jīnnián duō dà le?",
+                      "vi": "Anh trai bạn năm nay bao nhiêu tuổi?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "二十五岁，比我大五岁。",
+                      "pinyin": "Èrshíwǔ suì, bǐ wǒ dà wǔ suì.",
+                      "vi": "Hai mươi lăm tuổi, hơn tôi năm tuổi."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "女的今年多大？",
+                      "pinyin": "Nǚ de jīnnián duō dà?",
+                      "vi": "Người nữ năm nay bao nhiêu tuổi?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "二十五岁", "pinyin": "èrshíwǔ suì", "vi": "hai mươi lăm tuổi" },
+                    { "hanzi": "三十岁", "pinyin": "sānshí suì", "vi": "ba mươi tuổi" },
+                    { "hanzi": "二十岁", "pinyin": "èrshí suì", "vi": "hai mươi tuổi" }
+                  ],
+                  "answer": 2,
+                  "explanation": "Anh 25, hơn cô ấy 5 tuổi, nên cô ấy 20."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-21",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "电影几点开始？",
+                      "pinyin": "Diànyǐng jǐ diǎn kāishǐ?",
+                      "vi": "Phim bắt đầu lúc mấy giờ?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "七点半，还有二十分钟。",
+                      "pinyin": "Qī diǎn bàn, hái yǒu èrshí fēnzhōng.",
+                      "vi": "Bảy rưỡi, còn hai mươi phút nữa."
+                    },
+                    { "who": "问", "hanzi": "现在几点？", "pinyin": "Xiànzài jǐ diǎn?", "vi": "Bây giờ mấy giờ?" }
+                  ],
+                  "options": [
+                    { "hanzi": "七点半", "pinyin": "qī diǎn bàn", "vi": "bảy rưỡi" },
+                    { "hanzi": "七点五十分", "pinyin": "qī diǎn wǔshí fēn", "vi": "bảy giờ năm mươi" },
+                    { "hanzi": "七点十分", "pinyin": "qī diǎn shí fēn", "vi": "bảy giờ mười" }
+                  ],
+                  "answer": 2,
+                  "explanation": "7 giờ 30 trừ 20 phút là 7 giờ 10."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-22",
+                  "lines": [
+                    { "who": "男", "hanzi": "你在找什么？", "pinyin": "Nǐ zài zhǎo shénme?", "vi": "Bạn đang tìm gì?" },
+                    {
+                      "who": "女",
+                      "hanzi": "找我的票，我记得在书包里。",
+                      "pinyin": "Zhǎo wǒ de piào, wǒ jìde zài shūbāo lǐ.",
+                      "vi": "Tìm vé của tôi, tôi nhớ là ở trong cặp."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "女的在找什么？",
+                      "pinyin": "Nǚ de zài zhǎo shénme?",
+                      "vi": "Người nữ đang tìm gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "书包", "pinyin": "shūbāo", "vi": "cặp sách" },
+                    { "hanzi": "票", "pinyin": "piào", "vi": "vé" },
+                    { "hanzi": "手机", "pinyin": "shǒujī", "vi": "điện thoại" }
+                  ],
+                  "answer": 1,
+                  "explanation": "书包 là chỗ để, thứ cần tìm là 票."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-23",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "你为什么学汉语？",
+                      "pinyin": "Nǐ wèi shénme xué Hànyǔ?",
+                      "vi": "Vì sao bạn học tiếng Trung?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "因为我想去中国工作。",
+                      "pinyin": "Yīnwèi wǒ xiǎng qù Zhōngguó gōngzuò.",
+                      "vi": "Vì tôi muốn sang Trung Quốc làm việc."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "男的为什么学汉语？",
+                      "pinyin": "Nán de wèi shénme xué Hànyǔ?",
+                      "vi": "Vì sao người nam học tiếng Trung?"
+                    }
+                  ],
+                  "options": [
+                    {
+                      "hanzi": "想去中国工作",
+                      "pinyin": "xiǎng qù Zhōngguó gōngzuò",
+                      "vi": "muốn sang Trung Quốc làm việc"
+                    },
+                    { "hanzi": "想去旅游", "pinyin": "xiǎng qù lǚyóu", "vi": "muốn đi du lịch" },
+                    { "hanzi": "喜欢看电影", "pinyin": "xǐhuan kàn diànyǐng", "vi": "thích xem phim" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Lý do nằm sau 因为."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-24",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "请问，李老师在吗？",
+                      "pinyin": "Qǐngwèn, Lǐ lǎoshī zài ma?",
+                      "vi": "Xin hỏi, thầy Lý có ở đây không?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "他去上课了，你一会儿再来吧。",
+                      "pinyin": "Tā qù shàngkè le, nǐ yíhuìr zài lái ba.",
+                      "vi": "Thầy đi dạy rồi, lát nữa bạn quay lại nhé."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "李老师在做什么？",
+                      "pinyin": "Lǐ lǎoshī zài zuò shénme?",
+                      "vi": "Thầy Lý đang làm gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "上课", "pinyin": "shàngkè", "vi": "dạy học" },
+                    { "hanzi": "休息", "pinyin": "xiūxi", "vi": "nghỉ ngơi" },
+                    { "hanzi": "吃饭", "pinyin": "chī fàn", "vi": "ăn cơm" }
+                  ],
+                  "answer": 0,
+                  "explanation": "去上课了 là đi dạy rồi."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-25",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "你昨天怎么没来打球？",
+                      "pinyin": "Nǐ zuótiān zěnme méi lái dǎ qiú?",
+                      "vi": "Sao hôm qua bạn không đến chơi bóng?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "我身体不舒服，在家睡了一天。",
+                      "pinyin": "Wǒ shēntǐ bù shūfu, zài jiā shuì le yì tiān.",
+                      "vi": "Tôi không khỏe, ở nhà ngủ cả ngày."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "男的昨天怎么了？",
+                      "pinyin": "Nán de zuótiān zěnme le?",
+                      "vi": "Hôm qua người nam làm sao?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "工作很忙", "pinyin": "gōngzuò hěn máng", "vi": "bận việc" },
+                    { "hanzi": "出去玩儿了", "pinyin": "chūqù wánr le", "vi": "đi chơi rồi" },
+                    { "hanzi": "身体不舒服", "pinyin": "shēntǐ bù shūfu", "vi": "không khỏe" }
+                  ],
+                  "answer": 2,
+                  "explanation": "身体不舒服 là người không khỏe."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
       "id": "reading",
-      "title": "Đọc hiểu và điền từ",
-      "minutes": 6,
-      "questions": [
+      "minutes": 25,
+      "parts": [
         {
-          "id": "hsk2-de-1-09",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "虽然今天很累，但是我很高兴，因为我考试考得很好。",
-            "pinyin": "Suīrán jīntiān hěn lèi, dànshì wǒ hěn gāoxìng, yīnwèi wǒ kǎoshì kǎo de hěn hǎo.",
-            "vi": "Tuy hôm nay rất mệt nhưng tôi rất vui, vì tôi thi rất tốt."
-          },
-          "question": "Vì sao người này vui?",
-          "options": ["考试考得好", "今天不累", "明天没有考试"],
-          "answer": 0,
-          "explanation": "Lý do nằm sau 因为 (bởi vì): 考试考得很好."
+          "kind": "bank",
+          "groups": [
+            {
+              "bank": [
+                { "icons": ["pill"], "alt": "Viên thuốc" },
+                { "icons": ["boy", "soccer-ball"], "alt": "Cậu bé đá bóng" },
+                { "icons": ["old-man", "old-woman"], "alt": "Ông và bà" },
+                { "icons": ["luggage", "airplane"], "alt": "Va li và máy bay" },
+                { "icons": ["memo"], "alt": "Tờ giấy và bút" },
+                { "icons": ["books"], "alt": "Chồng sách" }
+              ],
+              "example": {
+                "lines": [
+                  {
+                    "hanzi": "孩子们在外面踢球。",
+                    "pinyin": "Háizimen zài wàimiàn tī qiú.",
+                    "vi": "Bọn trẻ đang đá bóng bên ngoài."
+                  }
+                ],
+                "answer": 1
+              },
+              "questions": [
+                {
+                  "id": "hsk2-c1-26",
+                  "lines": [
+                    {
+                      "hanzi": "请在这里写您的姓名。",
+                      "pinyin": "Qǐng zài zhèlǐ xiě nín de xìngmíng.",
+                      "vi": "Xin viết họ tên của ông vào đây."
+                    }
+                  ],
+                  "answer": 4,
+                  "explanation": "写姓名 là viết họ tên."
+                },
+                {
+                  "id": "hsk2-c1-27",
+                  "lines": [
+                    {
+                      "hanzi": "爷爷奶奶的身体都很好。",
+                      "pinyin": "Yéye nǎinai de shēntǐ dōu hěn hǎo.",
+                      "vi": "Sức khỏe của ông bà đều rất tốt."
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "爷爷 là ông, 奶奶 là bà."
+                },
+                {
+                  "id": "hsk2-c1-28",
+                  "lines": [
+                    { "hanzi": "别忘了吃药。", "pinyin": "Bié wàng le chī yào.", "vi": "Đừng quên uống thuốc." }
+                  ],
+                  "answer": 0,
+                  "explanation": "吃药 là uống thuốc."
+                },
+                {
+                  "id": "hsk2-c1-29",
+                  "lines": [
+                    {
+                      "hanzi": "我要去旅游，机票已经买好了。",
+                      "pinyin": "Wǒ yào qù lǚyóu, jīpiào yǐjīng mǎi hǎo le.",
+                      "vi": "Tôi sắp đi du lịch, vé máy bay đã mua xong rồi."
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "旅游 là du lịch, 机票 là vé máy bay."
+                },
+                {
+                  "id": "hsk2-c1-30",
+                  "lines": [
+                    {
+                      "hanzi": "他的房间里有很多书。",
+                      "pinyin": "Tā de fángjiān lǐ yǒu hěn duō shū.",
+                      "vi": "Trong phòng anh ấy có rất nhiều sách."
+                    }
+                  ],
+                  "answer": 5,
+                  "explanation": "很多书 là nhiều sách."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk2-de-1-10",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "这家饭馆的鱼非常好吃，也不贵，所以人很多。",
-            "pinyin": "Zhè jiā fànguǎn de yú fēicháng hǎochī, yě bú guì, suǒyǐ rén hěn duō.",
-            "vi": "Món cá của quán này rất ngon, cũng không đắt, nên rất đông khách."
-          },
-          "question": "Quán này thế nào?",
-          "options": ["鱼不好吃", "人很少", "鱼好吃，不贵"],
-          "answer": 2,
-          "explanation": "Câu có 非常好吃 (rất ngon), 不贵 (không đắt) và 人很多 (đông người)."
+          "kind": "bank",
+          "groups": [
+            {
+              "bank": [
+                { "hanzi": "让", "pinyin": "ràng", "vi": "bảo, khiến" },
+                { "hanzi": "楼", "pinyin": "lóu", "vi": "tầng" },
+                { "hanzi": "离", "pinyin": "lí", "vi": "cách" },
+                { "hanzi": "还", "pinyin": "hái", "vi": "vẫn" },
+                { "hanzi": "帮", "pinyin": "bāng", "vi": "giúp" },
+                { "hanzi": "过", "pinyin": "guò", "vi": "đã từng" }
+              ],
+              "example": {
+                "lines": [
+                  {
+                    "hanzi": "这个题我不会，你能{}我吗？",
+                    "pinyin": "Zhège tí wǒ bú huì, nǐ néng {} wǒ ma?",
+                    "vi": "Bài này tôi không biết làm, bạn giúp tôi được không?"
+                  }
+                ],
+                "answer": 4
+              },
+              "questions": [
+                {
+                  "id": "hsk2-c1-31",
+                  "lines": [
+                    {
+                      "hanzi": "我家{}学校很近，走路十分钟就到。",
+                      "pinyin": "Wǒ jiā {} xuéxiào hěn jìn, zǒulù shí fēnzhōng jiù dào.",
+                      "vi": "Nhà tôi cách trường rất gần, đi bộ mười phút là tới."
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "Nói khoảng cách giữa hai nơi dùng 离."
+                },
+                {
+                  "id": "hsk2-c1-32",
+                  "lines": [
+                    {
+                      "hanzi": "我去{}中国，但是没去过北京。",
+                      "pinyin": "Wǒ qù {} Zhōngguó, dànshì méi qùguo Běijīng.",
+                      "vi": "Tôi từng đến Trung Quốc, nhưng chưa đến Bắc Kinh."
+                    }
+                  ],
+                  "answer": 5,
+                  "explanation": "过 sau động từ nghĩa là đã từng."
+                },
+                {
+                  "id": "hsk2-c1-33",
+                  "lines": [
+                    {
+                      "hanzi": "已经十一点了，他{}没睡觉。",
+                      "pinyin": "Yǐjīng shíyī diǎn le, tā {} méi shuìjiào.",
+                      "vi": "Mười một giờ rồi, anh ấy vẫn chưa ngủ."
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "还没 là vẫn chưa."
+                },
+                {
+                  "id": "hsk2-c1-34",
+                  "lines": [
+                    {
+                      "hanzi": "妈妈{}我早点儿回家。",
+                      "pinyin": "Māma {} wǒ zǎo diǎnr huí jiā.",
+                      "vi": "Mẹ bảo tôi về nhà sớm."
+                    }
+                  ],
+                  "answer": 0,
+                  "explanation": "让 + người + động từ là bảo ai làm gì."
+                },
+                {
+                  "id": "hsk2-c1-35",
+                  "lines": [
+                    {
+                      "hanzi": "我家在八{}，可以看见学校。",
+                      "pinyin": "Wǒ jiā zài bā {}, kěyǐ kànjiàn xuéxiào.",
+                      "vi": "Nhà tôi ở tầng tám, có thể nhìn thấy trường."
+                    }
+                  ],
+                  "answer": 1,
+                  "explanation": "八楼 là tầng tám."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk2-de-1-11",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "我弟弟不爱学习，每天都想去踢足球。",
-            "pinyin": "Wǒ dìdi bú ài xuéxí, měi tiān dōu xiǎng qù tī zúqiú.",
-            "vi": "Em trai tôi không thích học, ngày nào cũng muốn đi đá bóng."
-          },
-          "question": "Em trai thích làm gì?",
-          "options": ["学习", "打篮球", "踢足球"],
-          "answer": 2,
-          "explanation": "踢足球 là đá bóng. 打篮球 là chơi bóng rổ."
+          "kind": "bank",
+          "groups": [
+            {
+              "bank": [
+                {
+                  "hanzi": "他病了，去医院了。",
+                  "pinyin": "Tā bìng le, qù yīyuàn le.",
+                  "vi": "Anh ấy ốm, đi bệnh viện rồi."
+                },
+                {
+                  "hanzi": "哪里，我还在学习。",
+                  "pinyin": "Nǎlǐ, wǒ hái zài xuéxí.",
+                  "vi": "Đâu có, tôi vẫn đang học."
+                },
+                {
+                  "hanzi": "往前走，就在右边。",
+                  "pinyin": "Wǎng qián zǒu, jiù zài yòubian.",
+                  "vi": "Đi thẳng, ở ngay bên phải."
+                },
+                {
+                  "hanzi": "有，在三楼，请跟我来。",
+                  "pinyin": "Yǒu, zài sān lóu, qǐng gēn wǒ lái.",
+                  "vi": "Có, ở tầng ba, mời đi theo tôi."
+                },
+                {
+                  "hanzi": "找到了，下个月开始上班。",
+                  "pinyin": "Zhǎodào le, xià gè yuè kāishǐ shàngbān.",
+                  "vi": "Tìm được rồi, tháng sau bắt đầu đi làm."
+                },
+                {
+                  "hanzi": "星期六晚上怎么样？",
+                  "pinyin": "Xīngqīliù wǎnshang zěnmeyàng?",
+                  "vi": "Tối thứ bảy thế nào?"
+                }
+              ],
+              "example": {
+                "lines": [
+                  {
+                    "hanzi": "你的汉语说得真好！",
+                    "pinyin": "Nǐ de Hànyǔ shuō de zhēn hǎo!",
+                    "vi": "Bạn nói tiếng Trung giỏi thật!"
+                  }
+                ],
+                "answer": 1
+              },
+              "questions": [
+                {
+                  "id": "hsk2-c1-36",
+                  "lines": [
+                    {
+                      "hanzi": "这个房间太小了，有大一点儿的吗？",
+                      "pinyin": "Zhège fángjiān tài xiǎo le, yǒu dà yìdiǎnr de ma?",
+                      "vi": "Phòng này nhỏ quá, có phòng to hơn một chút không?"
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "Hỏi 有…吗, trả lời 有."
+                },
+                {
+                  "id": "hsk2-c1-37",
+                  "lines": [
+                    {
+                      "hanzi": "小王今天为什么没来上班？",
+                      "pinyin": "Xiǎo Wáng jīntiān wèi shénme méi lái shàngbān?",
+                      "vi": "Vì sao hôm nay Tiểu Vương không đi làm?"
+                    }
+                  ],
+                  "answer": 0,
+                  "explanation": "为什么 hỏi lý do."
+                },
+                {
+                  "id": "hsk2-c1-38",
+                  "lines": [
+                    {
+                      "hanzi": "我们什么时候去看电影？",
+                      "pinyin": "Wǒmen shénme shíhou qù kàn diànyǐng?",
+                      "vi": "Khi nào chúng ta đi xem phim?"
+                    }
+                  ],
+                  "answer": 5,
+                  "explanation": "什么时候 hỏi thời gian."
+                },
+                {
+                  "id": "hsk2-c1-39",
+                  "lines": [
+                    {
+                      "hanzi": "你知道洗手间在哪儿吗？",
+                      "pinyin": "Nǐ zhīdào xǐshǒujiān zài nǎr ma?",
+                      "vi": "Bạn biết nhà vệ sinh ở đâu không?"
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "在哪儿 hỏi nơi chốn, trả lời bằng chỉ đường."
+                },
+                {
+                  "id": "hsk2-c1-40",
+                  "lines": [
+                    {
+                      "hanzi": "你弟弟找到工作了吗？",
+                      "pinyin": "Nǐ dìdi zhǎodào gōngzuò le ma?",
+                      "vi": "Em trai bạn tìm được việc chưa?"
+                    }
+                  ],
+                  "answer": 4,
+                  "explanation": "找到工作 đi với 上班."
+                }
+              ]
+            },
+            {
+              "bank": [
+                { "hanzi": "红茶吧，谢谢。", "pinyin": "Hóngchá ba, xièxie.", "vi": "Hồng trà nhé, cảm ơn." },
+                {
+                  "hanzi": "我走了一个多小时的路。",
+                  "pinyin": "Wǒ zǒu le yí gè duō xiǎoshí de lù.",
+                  "vi": "Tôi đi bộ hơn một tiếng."
+                },
+                {
+                  "hanzi": "我同学，他篮球打得很好。",
+                  "pinyin": "Wǒ tóngxué, tā lánqiú dǎ de hěn hǎo.",
+                  "vi": "Bạn học của tôi, cậu ấy chơi bóng rổ rất giỏi."
+                },
+                {
+                  "hanzi": "我丈夫送的，好看吧？",
+                  "pinyin": "Wǒ zhàngfu sòng de, hǎokàn ba?",
+                  "vi": "Chồng tôi tặng, đẹp nhỉ?"
+                },
+                {
+                  "hanzi": "还有很多题不懂。",
+                  "pinyin": "Hái yǒu hěn duō tí bù dǒng.",
+                  "vi": "Vẫn còn nhiều bài không hiểu."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk2-c1-41",
+                  "lines": [{ "hanzi": "你怎么这么累？", "pinyin": "Nǐ zěnme zhème lèi?", "vi": "Sao bạn mệt thế?" }],
+                  "answer": 1,
+                  "explanation": "Đi bộ lâu là lý do mệt."
+                },
+                {
+                  "id": "hsk2-c1-42",
+                  "lines": [
+                    {
+                      "hanzi": "这是谁送你的花？",
+                      "pinyin": "Zhè shì shéi sòng nǐ de huā?",
+                      "vi": "Hoa này ai tặng bạn?"
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "谁 hỏi người tặng."
+                },
+                {
+                  "id": "hsk2-c1-43",
+                  "lines": [
+                    {
+                      "hanzi": "你喝红茶还是绿茶？",
+                      "pinyin": "Nǐ hē hóngchá háishi lǜchá?",
+                      "vi": "Bạn uống hồng trà hay trà xanh?"
+                    }
+                  ],
+                  "answer": 0,
+                  "explanation": "Câu hỏi 还是 yêu cầu chọn một trong hai."
+                },
+                {
+                  "id": "hsk2-c1-44",
+                  "lines": [
+                    {
+                      "hanzi": "快要考试了，你准备得怎么样？",
+                      "pinyin": "Kuàiyào kǎoshì le, nǐ zhǔnbèi de zěnmeyàng?",
+                      "vi": "Sắp thi rồi, bạn chuẩn bị thế nào?"
+                    }
+                  ],
+                  "answer": 4,
+                  "explanation": "题 là câu hỏi, bài tập, liên quan đến 考试."
+                },
+                {
+                  "id": "hsk2-c1-45",
+                  "lines": [
+                    {
+                      "hanzi": "那个高个子的男孩儿是谁？",
+                      "pinyin": "Nàge gāo gèzi de nánháir shì shéi?",
+                      "vi": "Cậu bé cao kia là ai?"
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "是谁 hỏi người đó là ai."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk2-de-1-12",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "他去年开始学汉语，现在已经会说很多了。",
-            "pinyin": "Tā qùnián kāishǐ xué Hànyǔ, xiànzài yǐjīng huì shuō hěn duō le.",
-            "vi": "Anh ấy bắt đầu học tiếng Trung từ năm ngoái, bây giờ đã nói được nhiều."
-          },
-          "question": "Anh ấy bắt đầu học khi nào?",
-          "options": ["去年", "今年", "昨天"],
-          "answer": 0,
-          "explanation": "去年 là năm ngoái."
+          "kind": "pick",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-46",
+                  "lines": [
+                    {
+                      "hanzi": "我和丈夫是在大学认识的，现在我们已经有两个孩子了。",
+                      "pinyin": "Wǒ hé zhàngfu shì zài dàxué rènshi de, xiànzài wǒmen yǐjīng yǒu liǎng gè háizi le.",
+                      "vi": "Tôi và chồng quen nhau ở đại học, bây giờ đã có hai con."
+                    },
+                    { "who": "问", "hanzi": "她和丈夫：", "pinyin": "Tā hé zhàngfu:", "vi": "Cô ấy và chồng:" }
+                  ],
+                  "options": [
+                    { "hanzi": "在一个公司工作", "pinyin": "zài yí gè gōngsī gōngzuò", "vi": "làm cùng công ty" },
+                    { "hanzi": "是在大学认识的", "pinyin": "shì zài dàxué rènshi de", "vi": "quen nhau ở đại học" },
+                    { "hanzi": "没有孩子", "pinyin": "méiyǒu háizi", "vi": "không có con" }
+                  ],
+                  "answer": 1,
+                  "explanation": "是在大学认识的 là quen nhau ở đại học."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-47",
+                  "lines": [
+                    {
+                      "hanzi": "这家酒店离机场很近，房间也不错，但是早饭不太好吃。",
+                      "pinyin": "Zhè jiā jiǔdiàn lí jīchǎng hěn jìn, fángjiān yě búcuò, dànshì zǎofàn bú tài hǎochī.",
+                      "vi": "Khách sạn này gần sân bay, phòng cũng tốt, nhưng bữa sáng không ngon lắm."
+                    },
+                    { "who": "问", "hanzi": "这家酒店：", "pinyin": "Zhè jiā jiǔdiàn:", "vi": "Khách sạn này:" }
+                  ],
+                  "options": [
+                    { "hanzi": "房间不好", "pinyin": "fángjiān bù hǎo", "vi": "phòng không tốt" },
+                    { "hanzi": "离机场近", "pinyin": "lí jīchǎng jìn", "vi": "gần sân bay" },
+                    { "hanzi": "早饭很好吃", "pinyin": "zǎofàn hěn hǎochī", "vi": "bữa sáng rất ngon" }
+                  ],
+                  "answer": 1,
+                  "explanation": "离机场很近 là gần sân bay. Hai ý kia trái với đoạn văn."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-48",
+                  "lines": [
+                    {
+                      "hanzi": "姐姐每天早上都去跑步，所以她很少生病。",
+                      "pinyin": "Jiějie měi tiān zǎoshang dōu qù pǎobù, suǒyǐ tā hěn shǎo shēngbìng.",
+                      "vi": "Chị gái sáng nào cũng chạy bộ, nên ít khi ốm."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "姐姐很少生病，因为她：",
+                      "pinyin": "Jiějie hěn shǎo shēngbìng, yīnwèi tā:",
+                      "vi": "Chị gái ít ốm, vì chị:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "经常运动", "pinyin": "jīngcháng yùndòng", "vi": "thường xuyên vận động" },
+                    { "hanzi": "吃得很少", "pinyin": "chī de hěn shǎo", "vi": "ăn rất ít" },
+                    { "hanzi": "睡得很早", "pinyin": "shuì de hěn zǎo", "vi": "ngủ rất sớm" }
+                  ],
+                  "answer": 0,
+                  "explanation": "跑步 (chạy bộ) là một kiểu 运动 (vận động)."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-49",
+                  "lines": [
+                    {
+                      "hanzi": "我们班有二十个学生，男的八个，女的十二个。",
+                      "pinyin": "Wǒmen bān yǒu èrshí gè xuésheng, nán de bā gè, nǚ de shí’èr gè.",
+                      "vi": "Lớp tôi có hai mươi học sinh, tám nam, mười hai nữ."
+                    },
+                    { "who": "问", "hanzi": "他们班：", "pinyin": "Tāmen bān:", "vi": "Lớp họ:" }
+                  ],
+                  "options": [
+                    { "hanzi": "男的比女的多", "pinyin": "nán de bǐ nǚ de duō", "vi": "nam nhiều hơn nữ" },
+                    { "hanzi": "有十二个学生", "pinyin": "yǒu shí’èr gè xuésheng", "vi": "có mười hai học sinh" },
+                    { "hanzi": "女的比男的多", "pinyin": "nǚ de bǐ nán de duō", "vi": "nữ nhiều hơn nam" }
+                  ],
+                  "answer": 2,
+                  "explanation": "12 nữ nhiều hơn 8 nam. Cả lớp là 20 người."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-50",
+                  "lines": [
+                    {
+                      "hanzi": "我正在开车，不能看手机，一会儿给你打电话。",
+                      "pinyin": "Wǒ zhèngzài kāichē, bù néng kàn shǒujī, yíhuìr gěi nǐ dǎ diànhuà.",
+                      "vi": "Tôi đang lái xe, không xem điện thoại được, lát nữa gọi cho bạn."
+                    },
+                    { "who": "问", "hanzi": "他现在：", "pinyin": "Tā xiànzài:", "vi": "Bây giờ anh ấy:" }
+                  ],
+                  "options": [
+                    { "hanzi": "在打电话", "pinyin": "zài dǎ diànhuà", "vi": "đang gọi điện" },
+                    { "hanzi": "在等车", "pinyin": "zài děng chē", "vi": "đang đợi xe" },
+                    { "hanzi": "在开车", "pinyin": "zài kāichē", "vi": "đang lái xe" }
+                  ],
+                  "answer": 2,
+                  "explanation": "正在开车 là đang lái xe. Gọi điện là việc lát nữa (一会儿)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "minutes": 10,
+      "parts": [
+        {
+          "kind": "component",
+          "groups": [
+            {
+              "bank": [
+                { "hanzi": "木", "vi": "" },
+                { "hanzi": "子", "vi": "" },
+                { "hanzi": "口", "vi": "" },
+                { "hanzi": "日", "vi": "" },
+                { "hanzi": "月", "vi": "" },
+                { "hanzi": "女", "vi": "" }
+              ],
+              "example": {
+                "lines": [{ "hanzi": "汉字", "pinyin": "Hànzì", "vi": "chữ Hán" }],
+                "answer": 1,
+                "glyph": { "char": "字", "missing": [3, 4, 5] }
+              },
+              "questions": [
+                {
+                  "id": "hsk2-c1-51",
+                  "lines": [{ "hanzi": "明天", "pinyin": "míngtiān", "vi": "ngày mai" }],
+                  "glyph": { "char": "明", "missing": [4, 5, 6, 7] },
+                  "answer": 4,
+                  "explanation": "日 + 月 = 明."
+                },
+                {
+                  "id": "hsk2-c1-52",
+                  "lines": [{ "hanzi": "吃饭", "pinyin": "chī fàn", "vi": "ăn cơm" }],
+                  "glyph": { "char": "吃", "missing": [0, 1, 2] },
+                  "answer": 2,
+                  "explanation": "口 + 乞 = 吃. Ăn thì dùng miệng (口)."
+                },
+                {
+                  "id": "hsk2-c1-53",
+                  "lines": [{ "hanzi": "休息", "pinyin": "xiūxi", "vi": "nghỉ ngơi" }],
+                  "glyph": { "char": "休", "missing": [2, 3, 4, 5] },
+                  "answer": 0,
+                  "explanation": "亻 + 木 = 休: người tựa gốc cây để nghỉ."
+                },
+                {
+                  "id": "hsk2-c1-54",
+                  "lines": [{ "hanzi": "时间", "pinyin": "shíjiān", "vi": "thời gian" }],
+                  "glyph": { "char": "时", "missing": [0, 1, 2, 3] },
+                  "answer": 3,
+                  "explanation": "日 + 寸 = 时. 日 là mặt trời, liên quan đến thời gian."
+                },
+                {
+                  "id": "hsk2-c1-55",
+                  "lines": [{ "hanzi": "好看", "pinyin": "hǎokàn", "vi": "đẹp" }],
+                  "glyph": { "char": "好", "missing": [0, 1, 2] },
+                  "answer": 5,
+                  "explanation": "女 + 子 = 好."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk2-de-1-13",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "药店就在车站右边，走路两分钟就到。",
-            "pinyin": "Yàodiàn jiù zài chēzhàn yòubian, zǒulù liǎng fēnzhōng jiù dào.",
-            "vi": "Hiệu thuốc ở ngay bên phải bến xe, đi bộ hai phút là tới."
-          },
-          "question": "Hiệu thuốc ở đâu?",
-          "options": ["车站左边", "车站右边", "车站里面"],
-          "answer": 1,
-          "explanation": "右边 là bên phải, 左边 là bên trái."
-        },
-        {
-          "id": "hsk2-de-1-14",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "奶奶让我告诉你，晚上回家吃饭。",
-            "pinyin": "Nǎinai ràng wǒ gàosu nǐ, wǎnshang huí jiā chī fàn.",
-            "vi": "Bà bảo tôi nói với bạn, tối về nhà ăn cơm."
-          },
-          "question": "Bà muốn người nghe làm gì?",
-          "options": ["回家吃饭", "去饭馆吃饭", "在家做饭"],
-          "answer": 0,
-          "explanation": "回家吃饭 là về nhà ăn cơm."
-        },
-        {
-          "id": "hsk2-de-1-15",
-          "type": "cloze",
-          "sentence": { "hanzi": "他跑得很快。", "pinyin": "Tā pǎo de hěn kuài.", "vi": "Anh ấy chạy rất nhanh." },
-          "options": ["的", "地", "得"],
-          "answer": 2,
-          "explanation": "Sau động từ, nối với phần chỉ mức độ, dùng 得."
-        },
-        {
-          "id": "hsk2-de-1-16",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "我去过中国，还想再去一次。",
-            "pinyin": "Wǒ qùguo Zhōngguó, hái xiǎng zài qù yí cì.",
-            "vi": "Tôi từng đến Trung Quốc, còn muốn đi lần nữa."
-          },
-          "options": ["着", "过", "得"],
-          "answer": 1,
-          "explanation": "过 sau động từ nghĩa là đã từng làm."
-        },
-        {
-          "id": "hsk2-de-1-17",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "因为下雨，所以我没去。",
-            "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ méi qù.",
-            "vi": "Vì trời mưa nên tôi không đi."
-          },
-          "options": ["但是", "所以", "虽然"],
-          "answer": 1,
-          "explanation": "因为… đi cặp với 所以…."
-        },
-        {
-          "id": "hsk2-de-1-18",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "我家离学校很近。",
-            "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
-            "vi": "Nhà tôi cách trường rất gần."
-          },
-          "options": ["离", "从", "比"],
-          "answer": 0,
-          "explanation": "Nói khoảng cách giữa hai nơi dùng 离."
-        },
-        {
-          "id": "hsk2-de-1-19",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "今天比昨天冷。",
-            "pinyin": "Jīntiān bǐ zuótiān lěng.",
-            "vi": "Hôm nay lạnh hơn hôm qua."
-          },
-          "options": ["离", "跟", "比"],
-          "answer": 2,
-          "explanation": "So sánh hơn dùng A 比 B + tính từ."
-        },
-        {
-          "id": "hsk2-de-1-20",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "我洗完衣服就去睡觉。",
-            "pinyin": "Wǒ xǐwán yīfu jiù qù shuìjiào.",
-            "vi": "Tôi giặt xong quần áo là đi ngủ."
-          },
-          "options": ["比", "很", "就"],
-          "answer": 2,
-          "explanation": "就 nối hai việc xảy ra liền nhau."
+          "kind": "character",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-56",
+                  "lines": [{ "hanzi": "我想喝{}。", "pinyin": "Wǒ xiǎng hē {}.", "vi": "Tôi muốn uống nước." }],
+                  "hint": "shuǐ",
+                  "answer": "水",
+                  "explanation": "水 là nước."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-57",
+                  "lines": [
+                    { "hanzi": "这个苹果真{}。", "pinyin": "Zhège píngguǒ zhēn {}.", "vi": "Quả táo này to thật." }
+                  ],
+                  "hint": "dà",
+                  "answer": "大",
+                  "explanation": "大 là to."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-58",
+                  "lines": [
+                    {
+                      "hanzi": "{}天是我的生日。",
+                      "pinyin": "{} tiān shì wǒ de shēngrì.",
+                      "vi": "Hôm nay là sinh nhật tôi."
+                    }
+                  ],
+                  "hint": "jīn",
+                  "answer": "今",
+                  "explanation": "今天 là hôm nay."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-59",
+                  "lines": [
+                    {
+                      "hanzi": "桌子{}有一本书。",
+                      "pinyin": "Zhuōzi {} yǒu yì běn shū.",
+                      "vi": "Trên bàn có một quyển sách."
+                    }
+                  ],
+                  "hint": "shàng",
+                  "answer": "上",
+                  "explanation": "桌子上 là trên bàn."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk2-c1-60",
+                  "lines": [
+                    {
+                      "hanzi": "她女儿今年五{}了。",
+                      "pinyin": "Tā nǚ’ér jīnnián wǔ {} le.",
+                      "vi": "Con gái cô ấy năm nay năm tuổi rồi."
+                    }
+                  ],
+                  "hint": "suì",
+                  "answer": "岁",
+                  "explanation": "五岁 là năm tuổi."
+                }
+              ]
+            }
+          ]
         }
       ]
     }

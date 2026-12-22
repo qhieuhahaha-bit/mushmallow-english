@@ -4,7 +4,7 @@ import { ExamList } from "@/components/exam/exam-list";
 import { PageHeader } from "@/components/layout/page-header";
 import { EXAMS } from "@/data/exams";
 import { STAGES } from "@/data/levels";
-import { totalMinutes } from "@/lib/exam";
+import { sectionQuestions, totalMinutes } from "@/lib/exam";
 
 export const metadata: Metadata = { title: "Thi thử" };
 
@@ -13,14 +13,14 @@ export default function Page() {
     id,
     level,
     mark: STAGES.find((stage) => stage.level === level)?.mark ?? "",
-    questions: sections.reduce((sum, section) => sum + section.questions.length, 0),
+    questions: sections.flatMap(sectionQuestions).length,
     minutes: totalMinutes(sections),
   }));
   return (
     <>
       <PageHeader
         title="Thi thử"
-        description="Đề rút gọn có tính giờ, gồm nghe hiểu, đọc hiểu và điền từ. Nộp bài xong có điểm và giải thích từng câu."
+        description="Đủ số câu, dạng câu và thời gian như đề HSK mới (áp dụng từ 2026). Nộp bài xong có điểm và giải thích từng câu."
       />
       <ExamList exams={exams} />
     </>

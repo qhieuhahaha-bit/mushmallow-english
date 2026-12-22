@@ -1,272 +1,1451 @@
 {
-  "id": "hsk4-de-1",
+  "id": "hsk4-chuan-1",
   "level": 4,
+  "audio": { "plays": 1, "gapSeconds": 15, "rate": 1 },
   "sections": [
     {
       "id": "listening",
-      "title": "Nghe hiểu",
-      "minutes": 8,
-      "questions": [
+      "minutes": 20,
+      "parts": [
         {
-          "id": "hsk4-de-1-01",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "听说你换工作了？对，新公司工资高，但是经常加班，压力也不小。",
-            "pinyin": "Tīngshuō nǐ huàn gōngzuò le? Duì, xīn gōngsī gōngzī gāo, dànshì jīngcháng jiābān, yālì yě bù xiǎo.",
-            "vi": "Nghe nói bạn đổi việc rồi? Ừ, công ty mới lương cao nhưng hay tăng ca, áp lực cũng không nhỏ."
-          },
-          "question": "新工作怎么样？",
-          "options": ["工资低，不加班", "工资高，压力大", "离家很近", "压力不大"],
-          "answer": 1,
-          "explanation": "压力不小 (áp lực không nhỏ) nghĩa là 压力大."
+          "kind": "pick",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-01",
+                  "lines": [
+                    { "who": "女", "hanzi": "你的签证办好了吗？", "vi": "Visa của anh làm xong chưa?" },
+                    {
+                      "who": "男",
+                      "hanzi": "材料还缺一份，明天得再去一趟使馆。",
+                      "vi": "Hồ sơ còn thiếu một bản, mai phải đến đại sứ quán lần nữa."
+                    },
+                    { "who": "问", "hanzi": "男的明天要做什么？", "vi": "Ngày mai người nam phải làm gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "买机票", "vi": "mua vé máy bay" },
+                    { "hanzi": "去使馆", "vi": "đến đại sứ quán" },
+                    { "hanzi": "取照片", "vi": "lấy ảnh" },
+                    { "hanzi": "参加面试", "vi": "dự phỏng vấn" }
+                  ],
+                  "answer": 1,
+                  "explanation": "再去一趟使馆 là đến đại sứ quán lần nữa."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-02",
+                  "lines": [
+                    { "who": "男", "hanzi": "这家餐厅怎么样？", "vi": "Nhà hàng này thế nào?" },
+                    {
+                      "who": "女",
+                      "hanzi": "味道很棒，就是每次都要排很长的队。",
+                      "vi": "Mùi vị tuyệt vời, chỉ là lần nào cũng phải xếp hàng dài."
+                    },
+                    { "who": "问", "hanzi": "关于那家餐厅，可以知道什么？", "vi": "Về nhà hàng đó, có thể biết gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "价格太高", "vi": "giá quá cao" },
+                    { "hanzi": "菜不好吃", "vi": "món không ngon" },
+                    { "hanzi": "服务态度不好", "vi": "thái độ phục vụ kém" },
+                    { "hanzi": "顾客很多", "vi": "đông khách" }
+                  ],
+                  "answer": 3,
+                  "explanation": "要排很长的队 (phải xếp hàng dài) nghĩa là đông khách."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-03",
+                  "lines": [
+                    { "who": "女", "hanzi": "你怎么把窗户关上了？", "vi": "Sao anh đóng cửa sổ lại?" },
+                    {
+                      "who": "男",
+                      "hanzi": "外面风太大，我怕把文件吹乱了。",
+                      "vi": "Ngoài kia gió to quá, tôi sợ thổi tung tài liệu."
+                    },
+                    { "who": "问", "hanzi": "男的为什么关窗户？", "vi": "Vì sao người nam đóng cửa sổ?" }
+                  ],
+                  "options": [
+                    { "hanzi": "担心文件被吹乱", "vi": "lo tài liệu bị thổi tung" },
+                    { "hanzi": "房间太冷", "vi": "phòng quá lạnh" },
+                    { "hanzi": "外面要下雨了", "vi": "ngoài kia sắp mưa" },
+                    { "hanzi": "想安静地休息", "vi": "muốn nghỉ yên tĩnh" }
+                  ],
+                  "answer": 0,
+                  "explanation": "怕 ở đây cùng nghĩa với 担心."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-04",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "听说你在比赛中得了第一名，祝贺你！",
+                      "vi": "Nghe nói bạn được giải nhất cuộc thi, chúc mừng!"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "谢谢，要是没有张教授的帮助，我不可能赢。",
+                      "vi": "Cảm ơn, nếu không có giáo sư Trương giúp thì tôi không thể thắng."
+                    },
+                    { "who": "问", "hanzi": "女的是什么意思？", "vi": "Ý người nữ là gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "对结果不满意", "vi": "không hài lòng với kết quả" },
+                    { "hanzi": "不想参加比赛", "vi": "không muốn dự thi" },
+                    { "hanzi": "感谢张教授", "vi": "biết ơn giáo sư Trương" },
+                    { "hanzi": "下次还要努力", "vi": "lần sau phải cố hơn" }
+                  ],
+                  "answer": 2,
+                  "explanation": "要是没有…不可能… là cách nói nhờ có người đó mới thành công."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-05",
+                  "lines": [
+                    { "who": "女", "hanzi": "明天的招聘会你去吗？", "vi": "Hội tuyển dụng ngày mai anh đi không?" },
+                    {
+                      "who": "男",
+                      "hanzi": "我倒是想去，可是工作总结还没写完，明天必须交。",
+                      "vi": "Anh cũng muốn đi, nhưng báo cáo tổng kết chưa viết xong, mai phải nộp."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "男的为什么不去招聘会？",
+                      "vi": "Vì sao người nam không đi hội tuyển dụng?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "已经找到工作了", "vi": "đã tìm được việc" },
+                    { "hanzi": "身体不舒服", "vi": "không khỏe" },
+                    { "hanzi": "要写总结", "vi": "phải viết tổng kết" },
+                    { "hanzi": "忘了报名", "vi": "quên đăng ký" }
+                  ],
+                  "answer": 2,
+                  "explanation": "倒是想去，可是…: muốn đi nhưng phải viết 总结."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-06",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "这台洗衣机才用了半年就坏了。",
+                      "vi": "Cái máy giặt này mới dùng nửa năm đã hỏng."
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "别担心，一年之内可以免费修理。",
+                      "vi": "Đừng lo, trong vòng một năm được sửa miễn phí."
+                    },
+                    { "who": "问", "hanzi": "关于那台洗衣机，可以知道什么？", "vi": "Về máy giặt đó, có thể biết gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "可以免费修", "vi": "được sửa miễn phí" },
+                    { "hanzi": "买了一年多了", "vi": "mua hơn một năm rồi" },
+                    { "hanzi": "质量很好", "vi": "chất lượng rất tốt" },
+                    { "hanzi": "已经修好了", "vi": "đã sửa xong" }
+                  ],
+                  "answer": 0,
+                  "explanation": "一年之内免费修理, mà máy mới dùng nửa năm."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-07",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "你不是说以后不吃甜的了吗？",
+                      "vi": "Chẳng phải anh bảo từ nay không ăn đồ ngọt nữa sao?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "今天实在太累了，就吃一块儿巧克力。",
+                      "vi": "Hôm nay thật sự mệt quá, chỉ ăn một miếng sô cô la thôi."
+                    },
+                    { "who": "问", "hanzi": "男的为什么吃巧克力？", "vi": "Vì sao người nam ăn sô cô la?" }
+                  ],
+                  "options": [
+                    { "hanzi": "肚子饿了", "vi": "đói bụng" },
+                    { "hanzi": "是朋友送的", "vi": "bạn tặng" },
+                    { "hanzi": "想尝尝味道", "vi": "muốn nếm thử" },
+                    { "hanzi": "觉得很累", "vi": "thấy rất mệt" }
+                  ],
+                  "answer": 3,
+                  "explanation": "实在太累了 là lý do."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-08",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "您好，昨天买的这件衬衫有点儿小，能换大一号的吗？",
+                      "vi": "Xin chào, chiếc sơ mi mua hôm qua hơi nhỏ, đổi cỡ lớn hơn được không?"
+                    },
+                    { "who": "女", "hanzi": "可以，衣服没洗过吧？", "vi": "Được ạ, áo chưa giặt chứ?" },
+                    { "who": "男", "hanzi": "没有，只试了一下。", "vi": "Chưa, chỉ thử một chút." },
+                    {
+                      "who": "女",
+                      "hanzi": "好的，请稍等，我去给您拿。",
+                      "vi": "Vâng, xin đợi một lát, tôi đi lấy cho anh."
+                    },
+                    { "who": "问", "hanzi": "男的想做什么？", "vi": "Người nam muốn làm gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "买毛衣", "vi": "mua áo len" },
+                    { "hanzi": "换衬衫", "vi": "đổi áo sơ mi" },
+                    { "hanzi": "洗衣服", "vi": "giặt quần áo" },
+                    { "hanzi": "借衣服", "vi": "mượn quần áo" }
+                  ],
+                  "answer": 1,
+                  "explanation": "能换大一号的吗 là đổi cỡ lớn hơn được không."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-09",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "喂，你到哪儿了？演出马上就开始了。",
+                      "vi": "A lô, anh đến đâu rồi? Buổi diễn sắp bắt đầu."
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "路上堵车堵得厉害，出租车半天没动了。",
+                      "vi": "Đường tắc kinh khủng, taxi mãi không nhúc nhích."
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "那你换地铁吧，还来得及。",
+                      "vi": "Vậy anh chuyển sang tàu điện ngầm đi, vẫn kịp."
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "好，前面正好有个地铁站，我现在就下车。",
+                      "vi": "Được, phía trước vừa hay có ga, anh xuống xe ngay đây."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "男的接下来最可能做什么？",
+                      "vi": "Tiếp theo người nam có khả năng làm gì nhất?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "开车回家", "vi": "lái xe về nhà" },
+                    { "hanzi": "坐地铁", "vi": "đi tàu điện ngầm" },
+                    { "hanzi": "走路过去", "vi": "đi bộ đến" },
+                    { "hanzi": "继续坐出租车", "vi": "tiếp tục đi taxi" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Người nam đồng ý (好) đổi sang tàu điện ngầm và xuống taxi."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-10",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "这个沙发放在客厅里是不是太大了？",
+                      "vi": "Cái sofa này đặt trong phòng khách có to quá không?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "是有点儿大，而且颜色也太深了。",
+                      "vi": "Đúng là hơi to, màu cũng đậm quá."
+                    },
+                    { "who": "男", "hanzi": "那我们再看看别的吧。", "vi": "Vậy mình xem cái khác đi." },
+                    {
+                      "who": "女",
+                      "hanzi": "行，那边那个好像不错，还打折呢。",
+                      "vi": "Được, cái đằng kia có vẻ đẹp, lại còn giảm giá."
+                    },
+                    { "who": "问", "hanzi": "他们在做什么？", "vi": "Họ đang làm gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "打扫客厅", "vi": "dọn phòng khách" },
+                    { "hanzi": "搬家", "vi": "chuyển nhà" },
+                    { "hanzi": "租房子", "vi": "thuê nhà" },
+                    { "hanzi": "买家具", "vi": "mua đồ nội thất" }
+                  ],
+                  "answer": 3,
+                  "explanation": "沙发 là một loại 家具; 打折 cho biết đang ở cửa hàng."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-11",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "听说你下个月要去国外读硕士？",
+                      "vi": "Nghe nói tháng sau anh ra nước ngoài học thạc sĩ?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "是的，学校还给了我奖学金。",
+                      "vi": "Đúng vậy, trường còn cấp học bổng cho anh."
+                    },
+                    { "who": "女", "hanzi": "太厉害了！要读几年？", "vi": "Giỏi quá! Học mấy năm?" },
+                    {
+                      "who": "男",
+                      "hanzi": "顺利的话，两年就能毕业。",
+                      "vi": "Nếu thuận lợi thì hai năm là tốt nghiệp."
+                    },
+                    { "who": "问", "hanzi": "关于男的，可以知道什么？", "vi": "Về người nam, có thể biết gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "获得了奖学金", "vi": "được học bổng" },
+                    { "hanzi": "已经毕业了", "vi": "đã tốt nghiệp" },
+                    { "hanzi": "要读博士", "vi": "sắp học tiến sĩ" },
+                    { "hanzi": "放弃了出国", "vi": "bỏ ý định ra nước ngoài" }
+                  ],
+                  "answer": 0,
+                  "explanation": "学校还给了我奖学金 là trường còn cấp học bổng."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-12",
+                  "lines": [
+                    { "who": "男", "hanzi": "你怎么咳嗽得这么厉害？", "vi": "Sao em ho nhiều thế?" },
+                    {
+                      "who": "女",
+                      "hanzi": "昨天运动完出了很多汗，又吹了空调。",
+                      "vi": "Hôm qua tập xong ra nhiều mồ hôi, lại ngồi điều hòa."
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "快去医院看看吧，别变严重了。",
+                      "vi": "Mau đi viện khám đi, đừng để nặng thêm."
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "我已经吃药了，明天要是还不好再去。",
+                      "vi": "Em uống thuốc rồi, mai nếu vẫn chưa đỡ thì đi."
+                    },
+                    { "who": "问", "hanzi": "女的打算怎么办？", "vi": "Người nữ định làm thế nào?" }
+                  ],
+                  "options": [
+                    { "hanzi": "马上去医院", "vi": "đi viện ngay" },
+                    { "hanzi": "不再吃药了", "vi": "không uống thuốc nữa" },
+                    { "hanzi": "明天看情况再决定", "vi": "mai xem tình hình rồi quyết định" },
+                    { "hanzi": "以后不运动了", "vi": "từ nay không tập nữa" }
+                  ],
+                  "answer": 2,
+                  "explanation": "明天要是还不好再去 là mai chưa đỡ mới đi."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-13",
+                  "lines": [
+                    {
+                      "who": "女",
+                      "hanzi": "昨天的活动来了多少人？",
+                      "vi": "Hoạt động hôm qua có bao nhiêu người đến?"
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "报名的有两百多，实际只来了一半。",
+                      "vi": "Đăng ký hơn hai trăm, thực tế chỉ đến một nửa."
+                    },
+                    { "who": "女", "hanzi": "怎么少了这么多？", "vi": "Sao ít đi nhiều thế?" },
+                    {
+                      "who": "男",
+                      "hanzi": "突然降温，还下了一天大雨。",
+                      "vi": "Trời đột nhiên trở lạnh, còn mưa to cả ngày."
+                    },
+                    { "who": "问", "hanzi": "为什么很多人没来？", "vi": "Vì sao nhiều người không đến?" }
+                  ],
+                  "options": [
+                    { "hanzi": "活动要收费", "vi": "hoạt động thu phí" },
+                    { "hanzi": "地点改变了", "vi": "đổi địa điểm" },
+                    { "hanzi": "天气不好", "vi": "thời tiết xấu" },
+                    { "hanzi": "没收到通知", "vi": "không nhận được thông báo" }
+                  ],
+                  "answer": 2,
+                  "explanation": "降温 và 下大雨 đều nói về thời tiết xấu."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-14",
+                  "lines": [
+                    {
+                      "who": "男",
+                      "hanzi": "你的普通话真标准，是在哪儿学的？",
+                      "vi": "Tiếng phổ thông của bạn chuẩn thật, học ở đâu thế?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "我父亲是北京人，我从小就跟他说普通话。",
+                      "vi": "Bố tôi là người Bắc Kinh, từ nhỏ tôi đã nói tiếng phổ thông với bố."
+                    },
+                    {
+                      "who": "男",
+                      "hanzi": "原来是这样。你还会说别的语言吗？",
+                      "vi": "Thì ra là vậy. Bạn còn biết ngôn ngữ nào khác không?"
+                    },
+                    {
+                      "who": "女",
+                      "hanzi": "还会一点儿法语，不过不太流利。",
+                      "vi": "Còn biết một chút tiếng Pháp, nhưng không trôi chảy lắm."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "女的普通话为什么说得好？",
+                      "vi": "Vì sao người nữ nói tiếng phổ thông tốt?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "从小跟父亲说", "vi": "nói với bố từ nhỏ" },
+                    { "hanzi": "在大学里学过", "vi": "học ở đại học" },
+                    { "hanzi": "经常看电视剧", "vi": "hay xem phim truyền hình" },
+                    { "hanzi": "请了教师", "vi": "thuê giáo viên" }
+                  ],
+                  "answer": 0,
+                  "explanation": "从小就跟他说: 他 là bố."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk4-de-1-02",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "对不起，我来晚了，路上堵车堵了半个小时。",
-            "pinyin": "Duìbuqǐ, wǒ lái wǎn le, lùshang dǔchē dǔle bàn gè xiǎoshí.",
-            "vi": "Xin lỗi, tôi đến muộn, trên đường tắc xe nửa tiếng."
-          },
-          "question": "他为什么来晚了？",
-          "options": ["起床晚了", "忘了时间", "路上堵车", "走错了路"],
-          "answer": 2,
-          "explanation": "堵车 là tắc đường."
-        },
-        {
-          "id": "hsk4-de-1-03",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "这件毛衣打完折只要两百块，质量也不错，就买这件吧。",
-            "pinyin": "Zhè jiàn máoyī dǎwán zhé zhǐ yào liǎng bǎi kuài, zhìliàng yě búcuò, jiù mǎi zhè jiàn ba.",
-            "vi": "Chiếc áo len này giảm giá xong chỉ còn hai trăm tệ, chất lượng cũng tốt, mua chiếc này đi."
-          },
-          "question": "他们在做什么？",
-          "options": ["买毛衣", "洗毛衣", "送礼物", "换钱"],
-          "answer": 0,
-          "explanation": "打折 là giảm giá, 就买这件吧 là “mua chiếc này đi”."
-        },
-        {
-          "id": "hsk4-de-1-04",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "医生说你得按时吃药，多喝水，至少休息三天。",
-            "pinyin": "Yīshēng shuō nǐ děi ànshí chī yào, duō hē shuǐ, zhìshǎo xiūxi sān tiān.",
-            "vi": "Bác sĩ nói bạn phải uống thuốc đúng giờ, uống nhiều nước, nghỉ ít nhất ba ngày."
-          },
-          "question": "医生没有让他做什么？",
-          "options": ["多喝水", "按时吃药", "休息几天", "多运动"],
-          "answer": 3,
-          "explanation": "Bác sĩ dặn uống thuốc, uống nước và nghỉ ngơi, không nhắc đến vận động. Chú ý câu hỏi có 没有."
-        },
-        {
-          "id": "hsk4-de-1-05",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "我本来打算周末去郊区玩儿，可是公司突然让我去上海出差。",
-            "pinyin": "Wǒ běnlái dǎsuàn zhōumò qù jiāoqū wánr, kěshì gōngsī tūrán ràng wǒ qù Shànghǎi chūchāi.",
-            "vi": "Tôi vốn định cuối tuần đi ngoại ô chơi, nhưng công ty đột nhiên bảo tôi đi công tác Thượng Hải."
-          },
-          "question": "他周末要做什么？",
-          "options": ["去郊区玩儿", "在家休息", "去出差", "参加聚会"],
-          "answer": 2,
-          "explanation": "本来打算 là dự định ban đầu, đã đổi. Việc sẽ làm nằm sau 可是."
-        },
-        {
-          "id": "hsk4-de-1-06",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "师傅，麻烦您在前面的路口停一下，我就在那儿下车。",
-            "pinyin": "Shīfu, máfan nín zài qiánmiàn de lùkǒu tíng yíxià, wǒ jiù zài nàr xià chē.",
-            "vi": "Bác tài ơi, phiền bác dừng ở ngã tư phía trước, tôi xuống ở đó."
-          },
-          "question": "说话人最可能在哪儿？",
-          "options": ["飞机上", "出租车上", "电影院里", "办公室里"],
-          "answer": 1,
-          "explanation": "师傅 là cách gọi tài xế, 路口停一下 là dừng ở ngã tư."
-        },
-        {
-          "id": "hsk4-de-1-07",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "小张性格活泼，说话幽默，大家都喜欢跟他聊天儿。",
-            "pinyin": "Xiǎo Zhāng xìnggé huópo, shuōhuà yōumò, dàjiā dōu xǐhuan gēn tā liáotiānr.",
-            "vi": "Tiểu Trương tính hoạt bát, nói chuyện hài hước, ai cũng thích trò chuyện với cậu ấy."
-          },
-          "question": "小张是什么样的人？",
-          "options": ["非常害羞", "有点儿粗心", "比较骄傲", "活泼幽默"],
-          "answer": 3,
-          "explanation": "性格活泼，说话幽默 tả tính cách hoạt bát và hài hước."
-        },
-        {
-          "id": "hsk4-de-1-08",
-          "type": "listening",
-          "sentence": {
-            "hanzi": "这份材料下午开会要用，你赶紧复印十份，别忘了。",
-            "pinyin": "Zhè fèn cáiliào xiàwǔ kāihuì yào yòng, nǐ gǎnjǐn fùyìn shí fèn, bié wàng le.",
-            "vi": "Tài liệu này chiều họp cần dùng, bạn nhanh photo mười bản, đừng quên nhé."
-          },
-          "question": "他让对方做什么？",
-          "options": ["复印材料", "参加会议", "写材料", "翻译材料"],
-          "answer": 0,
-          "explanation": "复印十份 là photo mười bản."
+          "kind": "pick",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-15",
+                  "lines": [
+                    {
+                      "hanzi": "各位乘客请注意，由于天气原因，飞往上海的航班将推迟一个小时起飞，请大家在大厅休息，等待通知。",
+                      "vi": "Hành khách chú ý, do thời tiết, chuyến bay đi Thượng Hải sẽ lùi một tiếng, xin nghỉ ở sảnh chờ thông báo."
+                    },
+                    { "who": "问", "hanzi": "航班为什么推迟了？", "vi": "Vì sao chuyến bay bị lùi giờ?" }
+                  ],
+                  "options": [
+                    { "hanzi": "飞机要修理", "vi": "máy bay phải sửa" },
+                    { "hanzi": "有乘客没到", "vi": "có hành khách chưa đến" },
+                    { "hanzi": "机场在检查", "vi": "sân bay đang kiểm tra" },
+                    { "hanzi": "天气不好", "vi": "thời tiết xấu" }
+                  ],
+                  "answer": 3,
+                  "explanation": "由于天气原因 là do thời tiết."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-16",
+                  "lines": [
+                    {
+                      "hanzi": "我们小区的王阿姨特别热情，邻居们有什么困难，她都会帮忙。所以小区里的人都很尊重她。",
+                      "vi": "Cô Vương ở khu tôi rất nhiệt tình, hàng xóm có khó khăn gì cô cũng giúp. Vì vậy mọi người trong khu đều kính trọng cô."
+                    },
+                    { "who": "问", "hanzi": "邻居们为什么尊重王阿姨？", "vi": "Vì sao hàng xóm kính trọng cô Vương?" }
+                  ],
+                  "options": [
+                    { "hanzi": "她很有名", "vi": "cô nổi tiếng" },
+                    { "hanzi": "她经常帮助别人", "vi": "cô hay giúp người khác" },
+                    { "hanzi": "她年龄最大", "vi": "cô lớn tuổi nhất" },
+                    { "hanzi": "她说话幽默", "vi": "cô nói chuyện hài hước" }
+                  ],
+                  "answer": 1,
+                  "explanation": "帮忙 (giúp đỡ) là lý do, kết quả nằm sau 所以."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-17",
+                  "lines": [
+                    {
+                      "hanzi": "我本来以为做导游很轻松，可以到处玩儿。真正做了以后才发现，每天要走很多路，还要解决各种问题，非常辛苦。",
+                      "vi": "Tôi vốn tưởng làm hướng dẫn viên rất nhàn, được đi chơi khắp nơi. Làm thật rồi mới biết ngày nào cũng đi bộ nhiều, còn phải giải quyết đủ thứ chuyện, rất vất vả."
+                    },
+                    {
+                      "who": "问",
+                      "hanzi": "说话人现在觉得导游工作怎么样？",
+                      "vi": "Người nói hiện thấy nghề hướng dẫn viên thế nào?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "很轻松", "vi": "rất nhàn" },
+                    { "hanzi": "很辛苦", "vi": "rất vất vả" },
+                    { "hanzi": "很无聊", "vi": "rất chán" },
+                    { "hanzi": "收入很高", "vi": "thu nhập cao" }
+                  ],
+                  "answer": 1,
+                  "explanation": "本来以为 là suy nghĩ cũ. Ý hiện tại nằm sau 才发现."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-18",
+                  "lines": [
+                    {
+                      "hanzi": "小张，会议室的电脑出现了问题，下午两点客人就到了，你赶紧联系一下技术部，让他们来看看。",
+                      "vi": "Tiểu Trương, máy tính phòng họp có vấn đề, hai giờ chiều khách đến rồi, cậu mau liên hệ bộ phận kỹ thuật bảo họ đến xem."
+                    },
+                    { "who": "问", "hanzi": "说话人让小张做什么？", "vi": "Người nói bảo Tiểu Trương làm gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "去接客人", "vi": "đi đón khách" },
+                    { "hanzi": "打印材料", "vi": "in tài liệu" },
+                    { "hanzi": "买新电脑", "vi": "mua máy tính mới" },
+                    { "hanzi": "联系技术部", "vi": "liên hệ bộ phận kỹ thuật" }
+                  ],
+                  "answer": 3,
+                  "explanation": "赶紧联系一下技术部 là mau liên hệ bộ phận kỹ thuật."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-19",
+                  "lines": [
+                    {
+                      "hanzi": "每天睡觉前，我都会写日记，把当天发生的事和自己的感受记下来。这个习惯我已经坚持十年了。",
+                      "vi": "Mỗi tối trước khi ngủ tôi đều viết nhật ký, ghi lại chuyện trong ngày và cảm nhận của mình. Thói quen này tôi đã giữ mười năm."
+                    },
+                    { "who": "问", "hanzi": "关于说话人，可以知道什么？", "vi": "Về người nói, có thể biết gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "一直在写日记", "vi": "vẫn luôn viết nhật ký" },
+                    { "hanzi": "想成为作家", "vi": "muốn thành nhà văn" },
+                    { "hanzi": "每天睡得很晚", "vi": "ngày nào cũng ngủ muộn" },
+                    { "hanzi": "常常忘记事情", "vi": "hay quên việc" }
+                  ],
+                  "answer": 0,
+                  "explanation": "坚持十年 là duy trì mười năm."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "大家好，欢迎参观科技馆。参观时间是三个小时，十一点半请回到入口。馆里可以拍照，但是不能吃东西。另外，二楼的表演十点开始，很受孩子们欢迎，大家千万别错过。",
+                  "vi": "Xin chào, mừng các bạn đến tham quan bảo tàng khoa học. Thời gian tham quan là ba tiếng, mười một rưỡi xin quay lại lối vào. Trong này được chụp ảnh nhưng không được ăn. Ngoài ra, buổi diễn ở tầng hai bắt đầu lúc mười giờ, trẻ em rất thích, đừng bỏ lỡ nhé."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-20",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "大家应该几点回到入口？",
+                      "vi": "Mọi người phải quay lại lối vào lúc mấy giờ?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "十点", "vi": "mười giờ" },
+                    { "hanzi": "三点", "vi": "ba giờ" },
+                    { "hanzi": "十一点半", "vi": "mười một rưỡi" },
+                    { "hanzi": "十二点", "vi": "mười hai giờ" }
+                  ],
+                  "answer": 2,
+                  "explanation": "十点 là giờ biểu diễn. Giờ quay lại là 十一点半."
+                },
+                {
+                  "id": "hsk4-c1-21",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "在科技馆里不能做什么？",
+                      "vi": "Trong bảo tàng khoa học không được làm gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "拍照", "vi": "chụp ảnh" },
+                    { "hanzi": "看表演", "vi": "xem biểu diễn" },
+                    { "hanzi": "吃东西", "vi": "ăn uống" },
+                    { "hanzi": "带孩子", "vi": "dẫn trẻ em" }
+                  ],
+                  "answer": 2,
+                  "explanation": "可以拍照，但是不能吃东西."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "很多人一感到有压力就想吃东西，其实这并不能真正解决问题。医生建议，压力大的时候，可以去运动运动，或者找朋友谈一谈。最重要的是要休息好，睡够了，心情自然会好起来。",
+                  "vi": "Nhiều người cứ thấy áp lực là muốn ăn, thật ra điều đó không thực sự giải quyết được vấn đề. Bác sĩ khuyên khi áp lực lớn có thể đi vận động hoặc tìm bạn nói chuyện. Quan trọng nhất là nghỉ ngơi tốt, ngủ đủ thì tâm trạng tự nhiên sẽ tốt lên."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-22",
+                  "lines": [
+                    { "who": "问", "hanzi": "很多人有压力时会怎么做？", "vi": "Nhiều người khi áp lực sẽ làm gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "吃东西", "vi": "ăn" },
+                    { "hanzi": "去购物", "vi": "đi mua sắm" },
+                    { "hanzi": "听音乐", "vi": "nghe nhạc" },
+                    { "hanzi": "写日记", "vi": "viết nhật ký" }
+                  ],
+                  "answer": 0,
+                  "explanation": "一感到有压力就想吃东西 là cứ áp lực là muốn ăn."
+                },
+                {
+                  "id": "hsk4-c1-23",
+                  "lines": [
+                    { "who": "问", "hanzi": "医生认为什么最重要？", "vi": "Bác sĩ cho rằng điều gì quan trọng nhất?" }
+                  ],
+                  "options": [
+                    { "hanzi": "多吃水果", "vi": "ăn nhiều hoa quả" },
+                    { "hanzi": "换个工作", "vi": "đổi việc" },
+                    { "hanzi": "少交朋友", "vi": "ít kết bạn" },
+                    { "hanzi": "休息好", "vi": "nghỉ ngơi tốt" }
+                  ],
+                  "answer": 3,
+                  "explanation": "最重要的是要休息好."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "我家附近有一家开了快三十年的书店。以前来买书的人很多，后来大家都在网上购买，生意越来越差。去年，书店把一楼改成了咖啡厅，还经常请作家来跟读者交流。现在，那里又热闹起来了。",
+                  "vi": "Gần nhà tôi có một hiệu sách mở gần ba mươi năm. Trước đây người đến mua sách rất đông, sau này ai cũng mua trên mạng, buôn bán ngày càng kém. Năm ngoái, hiệu sách sửa tầng một thành quán cà phê, còn hay mời nhà văn đến giao lưu với bạn đọc. Bây giờ nơi đó lại nhộn nhịp rồi."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-24",
+                  "lines": [
+                    { "who": "问", "hanzi": "书店的生意为什么变差了？", "vi": "Vì sao hiệu sách buôn bán kém đi?" }
+                  ],
+                  "options": [
+                    { "hanzi": "书的价格提高了", "vi": "giá sách tăng" },
+                    { "hanzi": "人们在网上买书", "vi": "mọi người mua sách trên mạng" },
+                    { "hanzi": "换了地址", "vi": "đổi địa chỉ" },
+                    { "hanzi": "附近开了新书店", "vi": "gần đó mở hiệu sách mới" }
+                  ],
+                  "answer": 1,
+                  "explanation": "后来大家都在网上购买 là lý do."
+                },
+                {
+                  "id": "hsk4-c1-25",
+                  "lines": [
+                    { "who": "问", "hanzi": "关于那家书店，可以知道什么？", "vi": "Về hiệu sách đó, có thể biết gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "已经关门了", "vi": "đã đóng cửa" },
+                    { "hanzi": "现在很热闹", "vi": "hiện rất nhộn nhịp" },
+                    { "hanzi": "开了三年", "vi": "mở được ba năm" },
+                    { "hanzi": "不再卖书了", "vi": "không bán sách nữa" }
+                  ],
+                  "answer": 1,
+                  "explanation": "又热闹起来了 là lại nhộn nhịp."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "我和妻子毕业的时候，她父母希望我们留在北京，我父母却希望我回老家工作。我们商量了很久，决定先在北京工作几年，积累一些经验再说。没想到，一住就是十五年。",
+                  "vi": "Khi tôi và vợ tốt nghiệp, bố mẹ cô ấy muốn chúng tôi ở lại Bắc Kinh, còn bố mẹ tôi lại muốn tôi về quê làm việc. Chúng tôi bàn bạc rất lâu, quyết định làm ở Bắc Kinh vài năm tích lũy kinh nghiệm đã. Không ngờ ở một mạch mười lăm năm."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-26",
+                  "lines": [{ "who": "问", "hanzi": "他父母希望他怎么做？", "vi": "Bố mẹ anh ấy muốn anh ấy làm gì?" }],
+                  "options": [
+                    { "hanzi": "留在北京", "vi": "ở lại Bắc Kinh" },
+                    { "hanzi": "出国读书", "vi": "đi du học" },
+                    { "hanzi": "继续读硕士", "vi": "học tiếp thạc sĩ" },
+                    { "hanzi": "回老家工作", "vi": "về quê làm việc" }
+                  ],
+                  "answer": 3,
+                  "explanation": "Muốn ở lại Bắc Kinh là bố mẹ vợ. 却 cho thấy bố mẹ anh ấy nghĩ ngược lại."
+                },
+                {
+                  "id": "hsk4-c1-27",
+                  "lines": [
+                    { "who": "问", "hanzi": "关于他和妻子，可以知道什么？", "vi": "Về anh ấy và vợ, có thể biết gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "在北京住了很多年", "vi": "sống ở Bắc Kinh nhiều năm" },
+                    { "hanzi": "已经回老家了", "vi": "đã về quê" },
+                    { "hanzi": "刚刚毕业", "vi": "vừa tốt nghiệp" },
+                    { "hanzi": "不在一个城市", "vi": "không ở cùng thành phố" }
+                  ],
+                  "answer": 0,
+                  "explanation": "一住就是十五年 là ở một mạch mười lăm năm."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "同学们，下周我们要去农村参加活动。那里早晚温度比较低，大家最好带一件外套。手机可以带，但是太贵的东西就别带了。还有，别忘了让父母填写好这张表格，明天交给我。",
+                  "vi": "Các em, tuần sau chúng ta về nông thôn tham gia hoạt động. Ở đó sáng tối nhiệt độ khá thấp, các em nên mang áo khoác. Điện thoại thì được mang, nhưng đồ quá đắt thì đừng. Ngoài ra đừng quên nhờ bố mẹ điền tờ biểu này, mai nộp cho thầy."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-28",
+                  "lines": [{ "who": "问", "hanzi": "为什么要带外套？", "vi": "Vì sao phải mang áo khoác?" }],
+                  "options": [
+                    { "hanzi": "那里经常下雨", "vi": "ở đó hay mưa" },
+                    { "hanzi": "阳光太强", "vi": "nắng quá gắt" },
+                    { "hanzi": "早晚比较冷", "vi": "sáng tối khá lạnh" },
+                    { "hanzi": "要参加演出", "vi": "phải tham gia biểu diễn" }
+                  ],
+                  "answer": 2,
+                  "explanation": "早晚温度比较低 nghĩa là sáng tối khá lạnh."
+                },
+                {
+                  "id": "hsk4-c1-29",
+                  "lines": [{ "who": "问", "hanzi": "学生明天要做什么？", "vi": "Ngày mai học sinh phải làm gì?" }],
+                  "options": [
+                    { "hanzi": "去农村", "vi": "về nông thôn" },
+                    { "hanzi": "买外套", "vi": "mua áo khoác" },
+                    { "hanzi": "交表格", "vi": "nộp biểu mẫu" },
+                    { "hanzi": "见父母", "vi": "gặp bố mẹ" }
+                  ],
+                  "answer": 2,
+                  "explanation": "填写好这张表格，明天交给我. Về nông thôn là tuần sau."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "有个年轻人总觉得自己什么都做不好，就去找一位老教授。教授拿出一张白纸，在上面画了一个小小的黑点，问他看到了什么。年轻人说：“一个黑点。”教授笑着说：“这么大的一张白纸你没看见，却只看到一个黑点。你对自己也是这样，只看到缺点，忘了自己的优点。”",
+                  "vi": "Có một chàng trai luôn thấy mình chẳng làm được gì nên hồn, bèn đi tìm một vị giáo sư già. Giáo sư lấy ra một tờ giấy trắng, chấm lên đó một chấm đen nhỏ, hỏi anh thấy gì. Chàng trai nói: “Một chấm đen.” Giáo sư cười: “Tờ giấy trắng to thế này anh không thấy, lại chỉ thấy một chấm đen. Anh cũng nhìn bản thân như vậy, chỉ thấy khuyết điểm mà quên ưu điểm của mình.”"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-30",
+                  "lines": [
+                    { "who": "问", "hanzi": "年轻人为什么去找教授？", "vi": "Vì sao chàng trai đi tìm giáo sư?" }
+                  ],
+                  "options": [
+                    { "hanzi": "对自己没有信心", "vi": "không tự tin vào bản thân" },
+                    { "hanzi": "想学画画儿", "vi": "muốn học vẽ" },
+                    { "hanzi": "考试没有通过", "vi": "thi không đỗ" },
+                    { "hanzi": "想找工作", "vi": "muốn tìm việc" }
+                  ],
+                  "answer": 0,
+                  "explanation": "总觉得自己什么都做不好 là không có 信心 (tự tin)."
+                },
+                {
+                  "id": "hsk4-c1-31",
+                  "lines": [{ "who": "问", "hanzi": "教授在纸上画了什么？", "vi": "Giáo sư vẽ gì trên giấy?" }],
+                  "options": [
+                    { "hanzi": "一个人", "vi": "một người" },
+                    { "hanzi": "一棵树", "vi": "một cái cây" },
+                    { "hanzi": "一个数字", "vi": "một con số" },
+                    { "hanzi": "一个黑点", "vi": "một chấm đen" }
+                  ],
+                  "answer": 3,
+                  "explanation": "画了一个小小的黑点."
+                },
+                {
+                  "id": "hsk4-c1-32",
+                  "lines": [
+                    { "who": "问", "hanzi": "教授想告诉年轻人什么？", "vi": "Giáo sư muốn nói với chàng trai điều gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "要节约用纸", "vi": "phải tiết kiệm giấy" },
+                    { "hanzi": "要看到自己的优点", "vi": "phải thấy ưu điểm của mình" },
+                    { "hanzi": "做事要仔细", "vi": "làm việc phải cẩn thận" },
+                    { "hanzi": "要尊重老人", "vi": "phải kính trọng người già" }
+                  ],
+                  "answer": 1,
+                  "explanation": "只看到缺点，忘了自己的优点 là điều giáo sư phê bình."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
       "id": "reading",
-      "title": "Đọc hiểu và điền từ",
-      "minutes": 12,
-      "questions": [
+      "minutes": 30,
+      "parts": [
         {
-          "id": "hsk4-de-1-09",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "很多人觉得浪费一点儿水没关系。其实，如果每个人每天节约一杯水，一个城市一年就能省下很多水。",
-            "pinyin": "Hěn duō rén juéde làngfèi yìdiǎnr shuǐ méi guānxi. Qíshí, rúguǒ měi gè rén měi tiān jiéyuē yì bēi shuǐ, yí gè chéngshì yì nián jiù néng shěng xià hěn duō shuǐ.",
-            "vi": "Nhiều người nghĩ lãng phí một chút nước không sao. Thật ra, nếu mỗi người mỗi ngày tiết kiệm một cốc nước, một thành phố một năm có thể tiết kiệm được rất nhiều nước."
-          },
-          "question": "这段话主要想告诉我们什么？",
-          "options": ["城市很大", "要节约用水", "应该多喝水", "水很便宜"],
-          "answer": 1,
-          "explanation": "其实 (thật ra) dẫn ra ý chính: tiết kiệm từng chút nước đều có ích."
+          "kind": "bank",
+          "groups": [
+            {
+              "bank": [
+                { "hanzi": "竟然", "vi": "vậy mà, không ngờ" },
+                { "hanzi": "严重", "vi": "nghiêm trọng" },
+                { "hanzi": "按时", "vi": "đúng giờ" },
+                { "hanzi": "养成", "vi": "hình thành (thói quen)" },
+                { "hanzi": "适合", "vi": "phù hợp" }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-33",
+                  "lines": [
+                    {
+                      "hanzi": "医生说这种药一天吃三次，一定要{}吃。",
+                      "vi": "Bác sĩ nói thuốc này ngày uống ba lần, nhất định phải uống đúng giờ."
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "按时吃药 là uống thuốc đúng giờ."
+                },
+                {
+                  "id": "hsk4-c1-34",
+                  "lines": [
+                    {
+                      "hanzi": "你性格这么活泼，很{}做导游。",
+                      "vi": "Tính bạn hoạt bát thế, rất hợp làm hướng dẫn viên."
+                    }
+                  ],
+                  "answer": 4,
+                  "explanation": "适合 là động từ, có tân ngữ theo sau."
+                },
+                {
+                  "id": "hsk4-c1-35",
+                  "lines": [
+                    {
+                      "hanzi": "我等了他两个小时，他{}把这件事忘了。",
+                      "vi": "Tôi đợi anh ta hai tiếng, vậy mà anh ta quên mất chuyện này."
+                    }
+                  ],
+                  "answer": 0,
+                  "explanation": "竟然 diễn tả sự bất ngờ."
+                },
+                {
+                  "id": "hsk4-c1-36",
+                  "lines": [
+                    {
+                      "hanzi": "从小{}好习惯，对孩子的将来很重要。",
+                      "vi": "Tạo thói quen tốt từ nhỏ rất quan trọng với tương lai của trẻ."
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "养成习惯 là cụm cố định."
+                },
+                {
+                  "id": "hsk4-c1-37",
+                  "lines": [
+                    {
+                      "hanzi": "这条河的污染非常{}，鱼越来越少了。",
+                      "vi": "Con sông này ô nhiễm rất nghiêm trọng, cá ngày càng ít."
+                    }
+                  ],
+                  "answer": 1,
+                  "explanation": "污染严重 là ô nhiễm nghiêm trọng."
+                }
+              ]
+            },
+            {
+              "bank": [
+                { "hanzi": "估计", "vi": "đoán chừng" },
+                { "hanzi": "详细", "vi": "chi tiết" },
+                { "hanzi": "来得及", "vi": "kịp" },
+                { "hanzi": "顺便", "vi": "tiện thể" },
+                { "hanzi": "打折", "vi": "giảm giá" }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-38",
+                  "lines": [
+                    { "who": "A", "hanzi": "我去楼下买点儿水果。", "vi": "Tôi xuống dưới mua ít hoa quả." },
+                    { "who": "B", "hanzi": "你{}帮我取一下快递吧。", "vi": "Tiện thể lấy giúp tôi gói hàng nhé." }
+                  ],
+                  "answer": 3,
+                  "explanation": "顺便 là nhân tiện làm thêm việc khác."
+                },
+                {
+                  "id": "hsk4-c1-39",
+                  "lines": [
+                    {
+                      "who": "A",
+                      "hanzi": "外面雨这么大，他还会来吗？",
+                      "vi": "Ngoài kia mưa to thế, anh ấy còn đến không?"
+                    },
+                    {
+                      "who": "B",
+                      "hanzi": "{}来不了了，我们先开始吧。",
+                      "vi": "Đoán là không đến được rồi, mình bắt đầu trước đi."
+                    }
+                  ],
+                  "answer": 0,
+                  "explanation": "估计 dùng để đoán."
+                },
+                {
+                  "id": "hsk4-c1-40",
+                  "lines": [
+                    {
+                      "who": "A",
+                      "hanzi": "这双皮鞋质量不错，就是太贵了。",
+                      "vi": "Đôi giày da này chất lượng tốt, chỉ là đắt quá."
+                    },
+                    {
+                      "who": "B",
+                      "hanzi": "周末商场有活动，全部{}。",
+                      "vi": "Cuối tuần trung tâm có chương trình, tất cả đều giảm giá."
+                    }
+                  ],
+                  "answer": 4,
+                  "explanation": "Chê đắt thì đáp bằng 打折 (giảm giá)."
+                },
+                {
+                  "id": "hsk4-c1-41",
+                  "lines": [
+                    {
+                      "who": "A",
+                      "hanzi": "您能介绍一下昨天的情况吗？",
+                      "vi": "Ông có thể nói về tình hình hôm qua không?"
+                    },
+                    {
+                      "who": "B",
+                      "hanzi": "我写了一份{}的说明，您看看。",
+                      "vi": "Tôi đã viết một bản giải thích chi tiết, ông xem đi."
+                    }
+                  ],
+                  "answer": 1,
+                  "explanation": "详细的说明 là bản giải thích chi tiết."
+                },
+                {
+                  "id": "hsk4-c1-42",
+                  "lines": [
+                    {
+                      "who": "A",
+                      "hanzi": "电影七点开始，现在出发会不会晚？",
+                      "vi": "Phim bảy giờ bắt đầu, giờ mới đi có muộn không?"
+                    },
+                    {
+                      "who": "B",
+                      "hanzi": "放心吧，走路十分钟就到，{}。",
+                      "vi": "Yên tâm, đi bộ mười phút là đến, kịp mà."
+                    }
+                  ],
+                  "answer": 2,
+                  "explanation": "来得及 là kịp, trái nghĩa với 来不及."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk4-de-1-10",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "网上购物既方便又便宜，但是看不到真正的商品，所以购买以前最好看看其他顾客怎么说。",
-            "pinyin": "Wǎngshàng gòuwù jì fāngbiàn yòu piányi, dànshì kàn bu dào zhēnzhèng de shāngpǐn, suǒyǐ gòumǎi yǐqián zuìhǎo kànkan qítā gùkè zěnme shuō.",
-            "vi": "Mua sắm trên mạng vừa tiện vừa rẻ, nhưng không thấy được hàng thật, nên trước khi mua tốt nhất hãy xem khách khác nói gì."
-          },
-          "question": "网上购物有什么缺点？",
-          "options": ["看不到真正的商品", "价格太高", "不太方便", "只能用现金"],
-          "answer": 0,
-          "explanation": "缺点 là nhược điểm, nằm sau 但是."
+          "kind": "pick",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-43",
+                  "lines": [
+                    {
+                      "hanzi": "阅读时遇到不认识的词，不用马上查词典。可以先根据前后的内容猜一猜，读完以后再查。这样既不会影响速度，也更容易记住。",
+                      "vi": "Khi đọc gặp từ không biết, không cần tra từ điển ngay. Có thể đoán theo nội dung trước sau, đọc xong rồi tra. Như vậy không ảnh hưởng tốc độ mà lại dễ nhớ hơn."
+                    },
+                    { "who": "问", "hanzi": "阅读时遇到不认识的词，应该：", "vi": "Khi đọc gặp từ không biết, nên:" }
+                  ],
+                  "options": [
+                    { "hanzi": "马上查词典", "vi": "tra từ điển ngay" },
+                    { "hanzi": "先猜意思", "vi": "đoán nghĩa trước" },
+                    { "hanzi": "重新读一遍", "vi": "đọc lại một lượt" },
+                    { "hanzi": "请别人翻译", "vi": "nhờ người khác dịch" }
+                  ],
+                  "answer": 1,
+                  "explanation": "先…猜一猜，读完以后再查 là đoán trước, đọc xong mới tra."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-44",
+                  "lines": [
+                    {
+                      "hanzi": "李护士经常要上夜班，不能按时吃饭，也很难陪家人过节。可是每次看到病人健康地离开医院，她就觉得一切都是值得的。",
+                      "vi": "Y tá Lý hay phải trực đêm, không ăn đúng giờ được, cũng khó ở bên gia đình ngày lễ. Nhưng mỗi lần thấy bệnh nhân khỏe mạnh ra viện, cô thấy tất cả đều xứng đáng."
+                    },
+                    { "who": "问", "hanzi": "李护士觉得自己的工作：", "vi": "Y tá Lý thấy công việc của mình:" }
+                  ],
+                  "options": [
+                    { "hanzi": "非常轻松", "vi": "rất nhàn" },
+                    { "hanzi": "没有意思", "vi": "không thú vị" },
+                    { "hanzi": "收入太低", "vi": "thu nhập quá thấp" },
+                    { "hanzi": "辛苦但值得", "vi": "vất vả nhưng xứng đáng" }
+                  ],
+                  "answer": 3,
+                  "explanation": "可是 chuyển sang ý chính: 一切都是值得的."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-45",
+                  "lines": [
+                    {
+                      "hanzi": "本店推出新服务：在网上购物满两百元的顾客，可以免费送货上门。如果对商品不满意，七天之内可以换。",
+                      "vi": "Cửa hàng ra mắt dịch vụ mới: khách mua trên mạng đủ hai trăm tệ được giao hàng tận nhà miễn phí. Nếu không hài lòng, trong bảy ngày có thể đổi."
+                    },
+                    { "who": "问", "hanzi": "在网上购物满两百元：", "vi": "Mua trên mạng đủ hai trăm tệ thì:" }
+                  ],
+                  "options": [
+                    { "hanzi": "送货不收费", "vi": "giao hàng không thu phí" },
+                    { "hanzi": "可以打折", "vi": "được giảm giá" },
+                    { "hanzi": "会收到礼物", "vi": "được nhận quà" },
+                    { "hanzi": "七天后才能送到", "vi": "bảy ngày sau mới giao" }
+                  ],
+                  "answer": 0,
+                  "explanation": "免费送货 cùng nghĩa với 送货不收费."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-46",
+                  "lines": [
+                    {
+                      "hanzi": "弹钢琴和学外语一样，最重要的是坚持。每天练习半个小时，比一个星期只练一次、一次练三个小时的效果更好。",
+                      "vi": "Chơi đàn piano cũng như học ngoại ngữ, quan trọng nhất là kiên trì. Mỗi ngày luyện nửa tiếng hiệu quả hơn một tuần chỉ luyện một lần ba tiếng."
+                    },
+                    { "who": "问", "hanzi": "根据这段话，学弹钢琴要：", "vi": "Theo đoạn này, học piano cần:" }
+                  ],
+                  "options": [
+                    { "hanzi": "一周练一次", "vi": "một tuần luyện một lần" },
+                    { "hanzi": "先学好外语", "vi": "học giỏi ngoại ngữ trước" },
+                    { "hanzi": "每天坚持练习", "vi": "kiên trì luyện mỗi ngày" },
+                    { "hanzi": "从小开始学", "vi": "học từ nhỏ" }
+                  ],
+                  "answer": 2,
+                  "explanation": "最重要的是坚持, và luyện mỗi ngày hiệu quả hơn."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-47",
+                  "lines": [
+                    {
+                      "hanzi": "王师傅做了三十年面条儿，他做的面条儿又细又长，味道特别香。有人问他有什么好方法，他说没什么特别的，只是每一步都做得很仔细。",
+                      "vi": "Bác Vương làm mì ba mươi năm, mì bác làm vừa nhỏ vừa dài, mùi rất thơm. Có người hỏi bác có bí quyết gì, bác nói chẳng có gì đặc biệt, chỉ là bước nào cũng làm cẩn thận."
+                    },
+                    { "who": "问", "hanzi": "王师傅的面条儿好吃，是因为他：", "vi": "Mì của bác Vương ngon, vì bác:" }
+                  ],
+                  "options": [
+                    { "hanzi": "放的盐多", "vi": "cho nhiều muối" },
+                    { "hanzi": "用了新技术", "vi": "dùng kỹ thuật mới" },
+                    { "hanzi": "做得认真", "vi": "làm nghiêm túc" },
+                    { "hanzi": "材料很贵", "vi": "nguyên liệu đắt" }
+                  ],
+                  "answer": 2,
+                  "explanation": "每一步都做得很仔细 gần nghĩa với 做得认真."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-48",
+                  "lines": [
+                    {
+                      "hanzi": "有人总是羡慕别人的机会多。其实，机会只会留给有准备的人。如果自己没有准备好，机会来了也会错过。",
+                      "vi": "Có người luôn ghen tị người khác nhiều cơ hội. Thật ra cơ hội chỉ dành cho người có chuẩn bị. Nếu bản thân chưa sẵn sàng thì cơ hội đến cũng bỏ lỡ."
+                    },
+                    { "who": "问", "hanzi": "这段话主要想告诉我们：", "vi": "Đoạn này chủ yếu muốn nói với chúng ta:" }
+                  ],
+                  "options": [
+                    { "hanzi": "要提前做好准备", "vi": "phải chuẩn bị trước" },
+                    { "hanzi": "要羡慕别人", "vi": "phải ghen tị người khác" },
+                    { "hanzi": "成功很容易", "vi": "thành công rất dễ" },
+                    { "hanzi": "机会到处都有", "vi": "cơ hội ở khắp nơi" }
+                  ],
+                  "answer": 0,
+                  "explanation": "其实 dẫn ra ý chính: 机会只会留给有准备的人."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-49",
+                  "lines": [
+                    {
+                      "hanzi": "各位邻居，明天上午九点到下午三点，小区的电梯要进行安全检查，这段时间不能使用，请大家走楼梯。给您带来不便，非常抱歉。",
+                      "vi": "Các bác hàng xóm, chín giờ sáng đến ba giờ chiều mai, thang máy của khu sẽ kiểm tra an toàn, thời gian này không dùng được, xin đi cầu thang bộ. Rất xin lỗi vì sự bất tiện."
+                    },
+                    { "who": "问", "hanzi": "明天上午十点：", "vi": "Mười giờ sáng mai:" }
+                  ],
+                  "options": [
+                    { "hanzi": "楼梯不能走", "vi": "không đi được cầu thang bộ" },
+                    { "hanzi": "小区没有水", "vi": "khu nhà mất nước" },
+                    { "hanzi": "邻居们要开会", "vi": "hàng xóm họp" },
+                    { "hanzi": "电梯不能用", "vi": "không dùng được thang máy" }
+                  ],
+                  "answer": 3,
+                  "explanation": "10 giờ nằm trong khoảng 9 giờ đến 15 giờ."
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-50",
+                  "lines": [
+                    {
+                      "hanzi": "小林刚到公司时，因为粗心写错了一个数字，差点儿给公司带来大麻烦。从那以后，每次交材料以前，他都要检查两三遍，再也没有出过错。",
+                      "vi": "Tiểu Lâm lúc mới vào công ty vì cẩu thả viết sai một con số, suýt gây rắc rối lớn cho công ty. Từ đó, mỗi lần nộp tài liệu cậu đều kiểm tra hai ba lượt, không còn sai nữa."
+                    },
+                    { "who": "问", "hanzi": "小林后来：", "vi": "Về sau Tiểu Lâm:" }
+                  ],
+                  "options": [
+                    { "hanzi": "离开了公司", "vi": "rời công ty" },
+                    { "hanzi": "变得很仔细", "vi": "trở nên cẩn thận" },
+                    { "hanzi": "还是很粗心", "vi": "vẫn cẩu thả" },
+                    { "hanzi": "成为了经理", "vi": "thành giám đốc" }
+                  ],
+                  "answer": 1,
+                  "explanation": "检查两三遍 là biểu hiện của 仔细, trái nghĩa với 粗心."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "随着网上购物的发展，用过的快递盒子越来越多，给环境带来了不小的压力。为了减少浪费，有些小区放了专门的箱子，人们取完快递后，可以把干净的盒子放进去，方便别人重新使用。一个盒子多用几次，就能保护不少树。",
+                  "vi": "Cùng với sự phát triển của mua sắm trên mạng, hộp chuyển phát đã dùng ngày càng nhiều, gây áp lực không nhỏ cho môi trường. Để giảm lãng phí, một số khu nhà đặt thùng riêng, mọi người lấy hàng xong có thể bỏ hộp sạch vào để người khác dùng lại. Một chiếc hộp dùng thêm vài lần là bảo vệ được không ít cây."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-51",
+                  "lines": [
+                    { "who": "问", "hanzi": "快递盒子越来越多，会：", "vi": "Hộp chuyển phát ngày càng nhiều sẽ:" }
+                  ],
+                  "options": [
+                    { "hanzi": "提高价格", "vi": "đẩy giá lên" },
+                    { "hanzi": "影响环境", "vi": "ảnh hưởng môi trường" },
+                    { "hanzi": "影响交通", "vi": "ảnh hưởng giao thông" },
+                    { "hanzi": "让人变懒", "vi": "khiến người ta lười" }
+                  ],
+                  "answer": 1,
+                  "explanation": "给环境带来了不小的压力 là gây áp lực cho môi trường."
+                },
+                {
+                  "id": "hsk4-c1-52",
+                  "lines": [
+                    { "who": "问", "hanzi": "小区里专门的箱子是用来：", "vi": "Thùng riêng trong khu nhà dùng để:" }
+                  ],
+                  "options": [
+                    { "hanzi": "寄快递", "vi": "gửi chuyển phát" },
+                    { "hanzi": "扔垃圾", "vi": "vứt rác" },
+                    { "hanzi": "卖旧东西", "vi": "bán đồ cũ" },
+                    { "hanzi": "放用过的盒子", "vi": "bỏ hộp đã dùng" }
+                  ],
+                  "answer": 3,
+                  "explanation": "把干净的盒子放进去，方便别人重新使用."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "我爷爷是一名中学教师，教了四十年历史。他对学生要求严格，但是从来不发脾气。学生不明白的地方，他总是耐心地解释。现在爷爷已经八十多岁了，每年还有许多学生来看他。爷爷说，这就是他最大的幸福。",
+                  "vi": "Ông tôi là giáo viên trung học, dạy lịch sử bốn mươi năm. Ông yêu cầu nghiêm khắc với học sinh nhưng không bao giờ nổi nóng. Chỗ nào học sinh không hiểu, ông luôn kiên nhẫn giải thích. Giờ ông đã ngoài tám mươi, năm nào cũng còn nhiều học trò đến thăm. Ông nói đó là hạnh phúc lớn nhất của ông."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-53",
+                  "lines": [{ "who": "问", "hanzi": "爷爷对学生：", "vi": "Ông đối với học sinh:" }],
+                  "options": [
+                    { "hanzi": "严格又有耐心", "vi": "nghiêm khắc mà kiên nhẫn" },
+                    { "hanzi": "经常发脾气", "vi": "hay nổi nóng" },
+                    { "hanzi": "不太关心", "vi": "không quan tâm lắm" },
+                    { "hanzi": "没有要求", "vi": "không yêu cầu gì" }
+                  ],
+                  "answer": 0,
+                  "explanation": "要求严格 và 耐心地解释."
+                },
+                {
+                  "id": "hsk4-c1-54",
+                  "lines": [
+                    { "who": "问", "hanzi": "什么让爷爷觉得最幸福？", "vi": "Điều gì khiến ông thấy hạnh phúc nhất?" }
+                  ],
+                  "options": [
+                    { "hanzi": "身体很健康", "vi": "sức khỏe tốt" },
+                    { "hanzi": "工资很高", "vi": "lương cao" },
+                    { "hanzi": "学生们来看他", "vi": "học trò đến thăm" },
+                    { "hanzi": "学会了新技术", "vi": "học được kỹ thuật mới" }
+                  ],
+                  "answer": 2,
+                  "explanation": "这 trong 这就是他最大的幸福 chỉ việc học trò đến thăm."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "很多人认为幽默是学不会的，其实不是这样。首先，要多注意生活，有趣的事情往往就在我们身边。其次，要敢拿自己开玩笑，这样既不会让别人难受，也能让大家更轻松。当然，开玩笑还要看时候，在别人伤心的时候开玩笑，是很不礼貌的。",
+                  "vi": "Nhiều người cho rằng không thể học được sự hài hước, thật ra không phải vậy. Trước hết phải chú ý cuộc sống, chuyện thú vị thường ở ngay quanh ta. Sau đó phải dám đùa về chính mình, như vậy vừa không làm người khác khó chịu, vừa khiến mọi người thoải mái hơn. Tất nhiên đùa còn phải xem lúc, đùa khi người khác đang buồn là rất bất lịch sự."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk4-c1-55",
+                  "lines": [{ "who": "问", "hanzi": "作者认为幽默：", "vi": "Tác giả cho rằng sự hài hước:" }],
+                  "options": [
+                    { "hanzi": "是学不会的", "vi": "không học được" },
+                    { "hanzi": "没有什么用", "vi": "chẳng có ích gì" },
+                    { "hanzi": "是可以学会的", "vi": "có thể học được" },
+                    { "hanzi": "只适合年轻人", "vi": "chỉ hợp với người trẻ" }
+                  ],
+                  "answer": 2,
+                  "explanation": "其实不是这样 phủ định ý 学不会."
+                },
+                {
+                  "id": "hsk4-c1-56",
+                  "lines": [{ "who": "问", "hanzi": "拿自己开玩笑，可以：", "vi": "Đùa về chính mình có thể:" }],
+                  "options": [
+                    { "hanzi": "让大家更轻松", "vi": "khiến mọi người thoải mái hơn" },
+                    { "hanzi": "让自己更有名", "vi": "khiến mình nổi tiếng hơn" },
+                    { "hanzi": "解决所有问题", "vi": "giải quyết mọi vấn đề" },
+                    { "hanzi": "提高工作能力", "vi": "nâng cao năng lực làm việc" }
+                  ],
+                  "answer": 0,
+                  "explanation": "也能让大家更轻松 có trong đoạn văn."
+                },
+                {
+                  "id": "hsk4-c1-57",
+                  "lines": [{ "who": "问", "hanzi": "什么时候不应该开玩笑？", "vi": "Khi nào không nên đùa?" }],
+                  "options": [
+                    { "hanzi": "朋友聚会时", "vi": "khi bạn bè tụ họp" },
+                    { "hanzi": "一起吃饭时", "vi": "khi ăn cùng nhau" },
+                    { "hanzi": "大家高兴时", "vi": "khi mọi người vui" },
+                    { "hanzi": "别人伤心时", "vi": "khi người khác buồn" }
+                  ],
+                  "answer": 3,
+                  "explanation": "在别人伤心的时候开玩笑，是很不礼貌的."
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk4-de-1-11",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "刚毕业的时候，他找工作总是失败。不过他没有放弃，积累了不少经验，现在已经是经理了。",
-            "pinyin": "Gāng bìyè de shíhou, tā zhǎo gōngzuò zǒngshì shībài. Búguò tā méiyǒu fàngqì, jīlěile bù shǎo jīngyàn, xiànzài yǐjīng shì jīnglǐ le.",
-            "vi": "Lúc mới tốt nghiệp, anh ấy xin việc toàn thất bại. Nhưng anh ấy không bỏ cuộc, tích lũy được nhiều kinh nghiệm, bây giờ đã là giám đốc."
-          },
-          "question": "他为什么能成功？",
-          "options": ["换了专业", "家里有钱", "没有放弃", "认识经理"],
-          "answer": 2,
-          "explanation": "不过他没有放弃: anh ấy không bỏ cuộc."
+          "kind": "insert",
+          "groups": [
+            {
+              "lines": [
+                {
+                  "hanzi": "我住的城市有一条老街，已经有两百多年的历史了。街道虽然不长，{0}。每到周末，不少游客都会来这里参观，{1}，非常热闹。不过，老街上很多房子太旧了，{2}。所以从去年开始，有专门的师傅来修理这些房子，希望能把它们一直保护下去。",
+                  "vi": "Thành phố tôi ở có một con phố cổ, đã hơn hai trăm năm lịch sử. Phố tuy không dài, {0}. Cứ cuối tuần, nhiều du khách đến đây tham quan, {1}, rất nhộn nhịp. Có điều nhiều ngôi nhà trên phố đã quá cũ, {2}. Vì vậy từ năm ngoái có thợ chuyên môn đến sửa những ngôi nhà này, hy vọng gìn giữ chúng mãi."
+                }
+              ],
+              "bank": [
+                { "hanzi": "有的拍照，有的买小吃", "vi": "người chụp ảnh, người mua đồ ăn vặt" },
+                { "hanzi": "有些甚至已经不安全了", "vi": "có cái thậm chí không còn an toàn" },
+                { "hanzi": "但是两边的小店都很有特点", "vi": "nhưng các cửa hàng nhỏ hai bên đều rất có nét riêng" }
+              ],
+              "questions": [
+                { "id": "hsk4-c1-58", "lines": [], "answer": 2, "explanation": "虽然 đi cặp với 但是." },
+                { "id": "hsk4-c1-59", "lines": [], "answer": 0, "explanation": "有的…有的… tả du khách đang làm gì." },
+                {
+                  "id": "hsk4-c1-60",
+                  "lines": [],
+                  "answer": 1,
+                  "explanation": "甚至 nói mức độ nặng hơn của 太旧了, và là lý do phải sửa."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "上大学以后，我第一次离开父母生活。刚开始，{0}，比如不会洗衣服，也不会安排时间。有一次，因为前一天睡得太晚，{1}，错过了一场重要的考试。从那以后，我决定改变自己。我给自己写了一张时间表，{2}，几点学习、几点运动都很清楚。一个学期过去了，我不仅成绩提高了，{3}。",
+                  "vi": "Sau khi vào đại học, lần đầu tôi sống xa bố mẹ. Lúc đầu, {0}, chẳng hạn không biết giặt quần áo, cũng không biết sắp xếp thời gian. Có lần vì hôm trước ngủ quá muộn, {1}, lỡ mất một kỳ thi quan trọng. Từ đó tôi quyết định thay đổi. Tôi viết cho mình một thời gian biểu, {2}, mấy giờ học, mấy giờ tập đều rõ ràng. Một học kỳ trôi qua, tôi không chỉ thành tích tốt lên {3}."
+                }
+              ],
+              "bank": [
+                { "hanzi": "把每天要做的事都安排好", "vi": "sắp xếp hết những việc phải làm mỗi ngày" },
+                { "hanzi": "我遇到了很多困难", "vi": "tôi gặp rất nhiều khó khăn" },
+                { "hanzi": "而且学会了照顾自己", "vi": "mà còn học được cách tự chăm sóc mình" },
+                { "hanzi": "第二天早上我没能按时起床", "vi": "sáng hôm sau tôi không dậy đúng giờ được" }
+              ],
+              "questions": [
+                { "id": "hsk4-c1-61", "lines": [], "answer": 1, "explanation": "比如 phía sau nêu ví dụ về khó khăn." },
+                {
+                  "id": "hsk4-c1-62",
+                  "lines": [],
+                  "answer": 3,
+                  "explanation": "Ngủ muộn nên không dậy được, rồi lỡ kỳ thi."
+                },
+                {
+                  "id": "hsk4-c1-63",
+                  "lines": [],
+                  "answer": 0,
+                  "explanation": "安排 khớp với 时间表 (thời gian biểu)."
+                },
+                { "id": "hsk4-c1-64", "lines": [], "answer": 2, "explanation": "不仅 đi cặp với 而且." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "minutes": 25,
+      "parts": [
+        {
+          "kind": "sentence",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-65",
+                  "lines": [],
+                  "scene": { "icons": ["man-mechanic", "automobile"], "alt": "Thợ sửa xe và ô tô" },
+                  "word": { "hanzi": "修理", "vi": "sửa chữa" },
+                  "answer": null,
+                  "explanation": "",
+                  "sample": { "hanzi": "师傅正在修理我的车。", "vi": "Bác thợ đang sửa xe của tôi." }
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-66",
+                  "lines": [],
+                  "scene": {
+                    "icons": ["vertical-traffic-light", "automobile", "taxi", "oncoming-bus"],
+                    "alt": "Đường đông xe"
+                  },
+                  "word": { "hanzi": "堵车", "vi": "tắc đường" },
+                  "answer": null,
+                  "explanation": "",
+                  "sample": {
+                    "hanzi": "路上堵车了，我可能会迟到半个小时。",
+                    "vi": "Đường tắc rồi, có lẽ tôi sẽ đến muộn nửa tiếng."
+                  }
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-67",
+                  "lines": [],
+                  "scene": { "icons": ["girl", "musical-keyboard"], "alt": "Cô bé và đàn piano" },
+                  "word": { "hanzi": "钢琴", "vi": "đàn piano" },
+                  "answer": null,
+                  "explanation": "",
+                  "sample": {
+                    "hanzi": "她从小就学习弹钢琴，弹得非常好。",
+                    "vi": "Cô bé học đàn piano từ nhỏ, chơi rất hay."
+                  }
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-68",
+                  "lines": [],
+                  "scene": { "icons": ["wastebasket"], "alt": "Thùng rác" },
+                  "word": { "hanzi": "垃圾", "vi": "rác" },
+                  "answer": null,
+                  "explanation": "",
+                  "sample": { "hanzi": "请不要把垃圾扔在地上。", "vi": "Xin đừng vứt rác xuống đất." }
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-69",
+                  "lines": [],
+                  "scene": {
+                    "icons": ["woman-office-worker", "laptop", "crescent-moon"],
+                    "alt": "Người phụ nữ làm việc ban đêm"
+                  },
+                  "word": { "hanzi": "加班", "vi": "tăng ca" },
+                  "answer": null,
+                  "explanation": "",
+                  "sample": {
+                    "hanzi": "今天的工作没做完，我晚上得加班。",
+                    "vi": "Việc hôm nay chưa xong, tối nay tôi phải tăng ca."
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-          "id": "hsk4-de-1-12",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "李医生工作非常忙，有时连吃饭的时间都没有。即使这样，他对病人也总是很有耐心。",
-            "pinyin": "Lǐ yīshēng gōngzuò fēicháng máng, yǒushí lián chī fàn de shíjiān dōu méiyǒu. Jíshǐ zhèyàng, tā duì bìngrén yě zǒngshì hěn yǒu nàixīn.",
-            "vi": "Bác sĩ Lý công việc rất bận, có khi không có cả thời gian ăn cơm. Dù vậy, ông ấy vẫn luôn kiên nhẫn với bệnh nhân."
-          },
-          "question": "李医生是个什么样的人？",
-          "options": ["对工作不负责", "脾气不好", "总是有时间", "对病人有耐心"],
-          "answer": 3,
-          "explanation": "即使这样…也…: dù bận vẫn 很有耐心 (rất kiên nhẫn)."
-        },
-        {
-          "id": "hsk4-de-1-13",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "通知：因为修理空调，图书馆本周六不开门，周日正常开门。",
-            "pinyin": "Tōngzhī: yīnwèi xiūlǐ kōngtiáo, túshūguǎn běn zhōuliù bù kāi mén, zhōurì zhèngcháng kāi mén.",
-            "vi": "Thông báo: do sửa điều hòa, thư viện đóng cửa thứ bảy tuần này, chủ nhật mở cửa bình thường."
-          },
-          "question": "图书馆周六为什么不开门？",
-          "options": ["举办活动", "修理空调", "放寒假", "打扫卫生"],
-          "answer": 1,
-          "explanation": "因为修理空调 là do sửa điều hòa."
-        },
-        {
-          "id": "hsk4-de-1-14",
-          "type": "reading",
-          "sentence": {
-            "hanzi": "有些父母总是拿自己的孩子跟别人比较，这样会让孩子失去信心。父母应该多鼓励孩子，而不是一直批评。",
-            "pinyin": "Yǒuxiē fùmǔ zǒngshì ná zìjǐ de háizi gēn biérén bǐjiào, zhèyàng huì ràng háizi shīqù xìnxīn. Fùmǔ yīnggāi duō gǔlì háizi, ér bú shì yìzhí pīpíng.",
-            "vi": "Một số bố mẹ luôn so sánh con mình với người khác, như vậy sẽ khiến con mất tự tin. Bố mẹ nên khích lệ con nhiều hơn chứ không phải chỉ trích mãi."
-          },
-          "question": "父母应该怎么做？",
-          "options": ["多批评孩子", "拿孩子跟别人比较", "多鼓励孩子", "给孩子压力"],
-          "answer": 2,
-          "explanation": "应该多鼓励孩子 là nên khích lệ con nhiều hơn."
-        },
-        {
-          "id": "hsk4-de-1-15",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "不管多晚，他都要把工作做完。",
-            "pinyin": "Bùguǎn duō wǎn, tā dōu yào bǎ gōngzuò zuòwán.",
-            "vi": "Dù muộn đến đâu, anh ấy cũng phải làm xong việc."
-          },
-          "options": ["不管", "因为", "虽然", "为了"],
-          "answer": 0,
-          "explanation": "不管 + từ hỏi (多晚) đi với 都."
-        },
-        {
-          "id": "hsk4-de-1-16",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "随着科技的发展，我们的生活越来越方便。",
-            "pinyin": "Suízhe kējì de fāzhǎn, wǒmen de shēnghuó yuè lái yuè fāngbiàn.",
-            "vi": "Cùng với sự phát triển của khoa học công nghệ, cuộc sống của chúng ta ngày càng tiện lợi."
-          },
-          "options": ["对于", "关于", "按照", "随着"],
-          "answer": 3,
-          "explanation": "随着 + sự thay đổi kéo theo kết quả ở vế sau."
-        },
-        {
-          "id": "hsk4-de-1-17",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "他连早饭都没吃就去上班了。",
-            "pinyin": "Tā lián zǎofàn dōu méi chī jiù qù shàngbān le.",
-            "vi": "Anh ấy chưa kịp ăn cả bữa sáng đã đi làm."
-          },
-          "options": ["把", "被", "连", "对"],
-          "answer": 2,
-          "explanation": "连…都… nghĩa là “ngay cả… cũng…”."
-        },
-        {
-          "id": "hsk4-de-1-18",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "这次活动由小王负责。",
-            "pinyin": "Zhè cì huódòng yóu Xiǎo Wáng fùzé.",
-            "vi": "Hoạt động lần này do Tiểu Vương phụ trách."
-          },
-          "options": ["被", "由", "把", "从"],
-          "answer": 1,
-          "explanation": "由 + người + 负责 cho biết ai chịu trách nhiệm."
-        },
-        {
-          "id": "hsk4-de-1-19",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "他不仅会说汉语，而且说得很流利。",
-            "pinyin": "Tā bùjǐn huì shuō Hànyǔ, érqiě shuō de hěn liúlì.",
-            "vi": "Anh ấy không chỉ biết nói tiếng Trung mà còn nói rất trôi chảy."
-          },
-          "options": ["但是", "所以", "否则", "而且"],
-          "answer": 3,
-          "explanation": "不仅… đi cặp với 而且…."
-        },
-        {
-          "id": "hsk4-de-1-20",
-          "type": "cloze",
-          "sentence": {
-            "hanzi": "快点儿走吧，否则就来不及了。",
-            "pinyin": "Kuài diǎnr zǒu ba, fǒuzé jiù láibují le.",
-            "vi": "Đi nhanh lên, nếu không sẽ không kịp đâu."
-          },
-          "options": ["否则", "因此", "而且", "虽然"],
-          "answer": 0,
-          "explanation": "否则 nghĩa là “nếu không thì”."
+          "kind": "essay",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk4-c1-70",
+                  "lines": [
+                    {
+                      "hanzi": "请写一篇不少于80字的短文，介绍一位对你影响最大的人。",
+                      "vi": "Hãy viết một đoạn văn không dưới 80 chữ, giới thiệu một người có ảnh hưởng lớn nhất đến bạn."
+                    }
+                  ],
+                  "minChars": 80,
+                  "answer": null,
+                  "explanation": "",
+                  "sample": {
+                    "hanzi": "对我影响最大的人是我的奶奶。她没上过几年学，但是非常喜欢读书。小时候，每天晚上她都给我讲故事，还常常告诉我，做人要诚实，做事要认真。遇到困难的时候，她从来不放弃。现在我离开家乡工作了，每次觉得辛苦，都会想起奶奶说过的话。我希望自己也能成为像她那样的人。",
+                    "vi": "Người ảnh hưởng lớn nhất đến tôi là bà tôi. Bà không được học nhiều nhưng rất thích đọc sách. Hồi nhỏ, tối nào bà cũng kể chuyện cho tôi, còn hay dặn tôi làm người phải thành thật, làm việc phải nghiêm túc. Gặp khó khăn bà không bao giờ bỏ cuộc. Giờ tôi xa quê đi làm, mỗi lần thấy vất vả lại nhớ lời bà. Tôi mong mình cũng trở thành người như bà."
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     }

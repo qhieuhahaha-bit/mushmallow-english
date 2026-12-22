@@ -1,7 +1,15 @@
 import { describe, expect, it } from "vitest";
 
 import { getExam } from "@/data/exams";
-import { formatClock, scoreQuestions, toPercent } from "@/lib/exam";
+import {
+  countChars,
+  fillBlanks,
+  formatClock,
+  isCorrect,
+  scoreQuestions,
+  sectionQuestions,
+  toPercent,
+} from "@/lib/exam";
 import { applyClock, createRun, nextSection, parseRuns, scoreRun } from "@/lib/exam-run";
 
 const exam = getExam(1)!;
@@ -9,11 +17,28 @@ const MINUTE = 60_000;
 
 describe("exam scoring", () => {
   it("counts right answers and treats skipped ones as wrong", () => {
-    const [a, b, c] = exam.sections[0]!.questions;
-    const answers = { [a!.id]: a!.answer, [b!.id]: (b!.answer + 1) % 3 };
-    expect(scoreQuestions([a!, b!, c!], answers)).toEqual({ correct: 1, total: 3 });
+    const [a, b, c] = sectionQuestions(exam.sections[0]!);
+    const answers = { [a!.id]: a!.answer as number, [b!.id]: ((b!.answer as number) + 1) % 3 };
+    expect(scoreQuestions([a!, b!, c!], answers, {})).toEqual({ correct: 1, total: 3 });
     expect(toPercent({ correct: 1, total: 3 })).toBe(33);
     expect(toPercent({ correct: 0, total: 0 })).toBe(0);
+  });
+
+  it("grades written characters and leaves free writing to the learner", () => {
+    const [character, , , , , sentence] = sectionQuestions(getExam(3)!.sections[2]!);
+    expect(isCorrect(character!, { [character!.id]: " 多 " }, {})).toBe(true);
+    expect(isCorrect(character!, { [character!.id]: "少" }, {})).toBe(false);
+    const answers = { [sentence!.id]: "我去游泳。" };
+    expect(isCorrect(sentence!, answers, {})).toBeNull();
+    expect(isCorrect(sentence!, { [sentence!.id]: "  " }, {})).toBe(false);
+    expect(scoreQuestions([sentence!], answers, {})).toEqual({ correct: 0, total: 0 });
+    expect(scoreQuestions([sentence!], answers, { [sentence!.id]: true })).toEqual({ correct: 1, total: 1 });
+  });
+
+  it("fills blanks and counts characters", () => {
+    expect(fillBlanks("我{}茶", ["喝"])).toBe("我喝茶");
+    expect(fillBlanks("{0}，{1}。", ["一", "二"])).toBe("一，二。");
+    expect(countChars("你好， 世界。\n")).toBe(6);
   });
 
   it("formats the clock without ever going negative", () =>
@@ -23,21 +48,21 @@ describe("exam scoring", () => {
 describe("exam run", () => {
   it("gives each section its own time", () => {
     const run = createRun(exam, true, 0);
-    expect(run).toMatchObject({ sectionIds: ["listening", "reading"], deadline: 5 * MINUTE });
-    expect(nextSection(exam, run, 2 * MINUTE)).toMatchObject({ current: 1, deadline: 7 * MINUTE, finishedAt: null });
+    expect(run).toMatchObject({ sectionIds: ["listening", "reading"], deadline: 12 * MINUTE });
+    expect(nextSection(exam, run, 2 * MINUTE)).toMatchObject({ current: 1, deadline: 22 * MINUTE, finishedAt: null });
   });
 
   it("moves on by itself when time runs out, also after the page was closed", () => {
     const run = createRun(exam, true, 0);
-    expect(applyClock(exam, run, 5 * MINUTE - 1)).toBe(run);
-    expect(applyClock(exam, run, 6 * MINUTE)).toMatchObject({ current: 1, deadline: 10 * MINUTE });
-    expect(applyClock(exam, run, 600 * MINUTE).finishedAt).toBe(new Date(10 * MINUTE).toISOString());
+    expect(applyClock(exam, run, 12 * MINUTE - 1)).toBe(run);
+    expect(applyClock(exam, run, 13 * MINUTE)).toMatchObject({ current: 1, deadline: 32 * MINUTE });
+    expect(applyClock(exam, run, 600 * MINUTE).finishedAt).toBe(new Date(32 * MINUTE).toISOString());
   });
 
   it("scores only the sections that were taken", () => {
     const run = createRun(exam, false, 0);
     expect(run.sectionIds).toEqual(["reading"]);
-    expect(scoreRun(exam, run).total).toBe(exam.sections[1]!.questions.length);
+    expect(scoreRun(exam, run).total).toBe(20);
   });
 
   it("drops damaged saved runs", () => {
