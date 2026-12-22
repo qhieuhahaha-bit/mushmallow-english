@@ -1,0 +1,110 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "grammar",
+  "position": 13,
+  "estMinutes": 20,
+  "tags": [
+    "participles",
+    "accuracy",
+    "advanced"
+  ],
+  "slug": "ad-dangling-participles",
+  "titleEn": "Dangling Modifiers and Absolute Phrases",
+  "titleVi": "Bổ ngữ treo và cụm tuyệt đối",
+  "summary": "Cụm phân từ đầu câu phải cùng chủ ngữ với mệnh đề chính; nếu không sẽ thành bổ ngữ treo. Cụm tuyệt đối có chủ ngữ riêng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bổ ngữ treo"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Sai",
+        "Đúng"
+      ],
+      "rows": [
+        [
+          "Walking home, the rain started.",
+          "Walking home, I was caught in the rain."
+        ],
+        [
+          "Having analysed the data, the results were clear.",
+          "Having analysed the data, the team found the results clear."
+        ],
+        [
+          "Born in 1990, her career began early.",
+          "Born in 1990, she began her career early."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Cụm tuyệt đối"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Có **chủ ngữ riêng** + phân từ: *The meeting having ended, we left.*",
+        "*Weather permitting, the event will be held outdoors.*",
+        "*All things considered, the plan is sound.*"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Weather permitting, the ceremony will take place in the garden.",
+      "vi": "Nếu thời tiết cho phép, buổi lễ sẽ diễn ra trong vườn.",
+      "highlight": [
+        "Weather permitting"
+      ],
+      "analysis": [],
+      "comment": "Cụm tuyệt đối, chủ ngữ riêng."
+    },
+    {
+      "type": "example",
+      "en": "Faced with rising costs, many firms reduced their staff.",
+      "vi": "Đối mặt với chi phí tăng, nhiều công ty cắt giảm nhân sự.",
+      "highlight": [
+        "Faced with rising costs, many firms"
+      ],
+      "analysis": [],
+      "comment": "Chủ ngữ của faced là many firms."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "After reading the report, the problem seemed obvious.",
+      "right": "After reading the report, I found the problem obvious.",
+      "explanation": "Người đọc báo cáo phải là chủ ngữ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Being expensive, we did not buy it.",
+      "right": "Because it was expensive, we did not buy it.",
+      "explanation": "Cái đắt là đồ vật, không phải we."
+    }
+  ]
+}

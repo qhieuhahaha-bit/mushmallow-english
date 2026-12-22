@@ -1,0 +1,114 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "grammar",
+  "position": 12,
+  "estMinutes": 20,
+  "tags": [
+    "gerund",
+    "infinitive"
+  ],
+  "slug": "iu-gerund-infinitive-meaning",
+  "titleEn": "Gerund or Infinitive: Changes in Meaning",
+  "titleVi": "V-ing hay to V: khi nghĩa thay đổi (remember, stop, try, regret)",
+  "summary": "Một số động từ đi được với cả V-ing và to V nhưng nghĩa khác nhau.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary – English Grammar Today",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+      },
+      {
+        "title": "British Council LearnEnglish – Grammar",
+        "url": "https://learnenglish.britishcouncil.org/grammar"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bảng nghĩa"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Động từ",
+        "+ V-ing",
+        "+ to V"
+      ],
+      "rows": [
+        [
+          "remember",
+          "nhớ là đã làm",
+          "nhớ phải làm"
+        ],
+        [
+          "forget",
+          "quên là đã làm",
+          "quên không làm"
+        ],
+        [
+          "stop",
+          "ngừng việc đang làm",
+          "dừng lại để làm việc khác"
+        ],
+        [
+          "try",
+          "thử làm xem sao",
+          "cố gắng làm"
+        ],
+        [
+          "regret",
+          "hối tiếc đã làm",
+          "lấy làm tiếc phải (thông báo)"
+        ],
+        [
+          "go on",
+          "tiếp tục việc đang làm",
+          "chuyển sang làm việc tiếp theo"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "I remember locking the door.",
+      "vi": "Tôi nhớ là đã khoá cửa.",
+      "highlight": [
+        "remember locking"
+      ],
+      "analysis": [],
+      "comment": "Việc đã xảy ra."
+    },
+    {
+      "type": "example",
+      "en": "Remember to lock the door.",
+      "vi": "Nhớ khoá cửa nhé.",
+      "highlight": [
+        "Remember to lock"
+      ],
+      "analysis": [],
+      "comment": "Việc cần làm."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "He stopped to smoke last year. (bỏ thuốc)",
+      "right": "He stopped smoking last year.",
+      "explanation": "Bỏ một thói quen dùng V-ing."
+    },
+    {
+      "type": "mistake",
+      "wrong": "We regret informing you that...",
+      "right": "We regret to inform you that...",
+      "explanation": "Thông báo tin xấu dùng to V."
+    }
+  ]
+}
