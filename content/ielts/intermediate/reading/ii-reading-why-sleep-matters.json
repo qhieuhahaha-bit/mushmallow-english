@@ -1,0 +1,347 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "topic": {
+    "slug": "ielts-sleep-i",
+    "titleEn": "Sleep and Wellbeing",
+    "titleVi": "Giấc ngủ và sức khoẻ tinh thần",
+    "position": 62
+  },
+  "slug": "ii-reading-why-sleep-matters",
+  "title": "Why Sleep Matters",
+  "focus": "reading",
+  "position": 11,
+  "part": 1,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Why Sleep Matters",
+    "introVi": "Bài đọc khoảng 196 từ. Độ khó trung bình.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Sleep is not simply a time when the body rests. While we sleep, the brain remains active, processing what happened during the day and helping to store new memories. Students who stay up late to revise may therefore be working against themselves."
+      },
+      {
+        "label": "B",
+        "text": "How much sleep people need depends on age. Teenagers are generally advised to get eight to ten hours a night, and adults at least seven. Many get less, partly because school or work begins early and partly because of evening activities."
+      },
+      {
+        "label": "C",
+        "text": "Screens are often blamed. The light from phones and laptops can make it harder to feel sleepy, and messages or games keep the mind alert when it should be winding down. Experts suggest putting devices away some time before bed."
+      },
+      {
+        "label": "D",
+        "text": "A consistent routine also helps. Going to bed and getting up at similar times, even at weekends, supports the body's internal clock. A cool, dark, quiet room and no large meals late at night can improve sleep quality."
+      },
+      {
+        "label": "E",
+        "text": "Poor sleep for a long period can affect mood, concentration and health. People who regularly struggle to sleep, or feel exhausted despite resting, should speak to a doctor rather than rely on advice found online."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "revise",
+        "pos": "v",
+        "ipa": "/rɪˈvaɪz/",
+        "meaningVi": "ôn bài",
+        "example": {
+          "ref": "A",
+          "quote": "stay up late to revise"
+        }
+      },
+      {
+        "term": "generally",
+        "pos": "adv",
+        "ipa": "/ˈdʒenrəli/",
+        "meaningVi": "nói chung",
+        "example": {
+          "ref": "B",
+          "quote": "generally advised"
+        }
+      },
+      {
+        "term": "consistent",
+        "pos": "adj",
+        "ipa": "/kənˈsɪstənt/",
+        "meaningVi": "nhất quán",
+        "example": {
+          "ref": "D",
+          "quote": "A consistent routine"
+        }
+      },
+      {
+        "term": "despite",
+        "pos": "prep",
+        "ipa": "/dɪˈspaɪt/",
+        "meaningVi": "mặc dù",
+        "example": {
+          "ref": "E",
+          "quote": "despite resting"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "partly because ... and partly because",
+        "explanationVi": "Nêu hai nguyên nhân.",
+        "example": {
+          "ref": "B",
+          "quote": "partly because school or work begins early and partly because of evening activities"
+        },
+        "moreEn": "He left partly because of pay and partly because of hours.",
+        "mistakeVi": "Sau because of là danh từ."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc; khuyến nghị giờ ngủ theo hướng dẫn phổ biến của các tổ chức y tế, cần người duyệt đối chiếu."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-r11-01",
+      "type": "mcq",
+      "prompt": "What happens to the brain during sleep?",
+      "answer": "It stores new memories",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "It stops completely",
+        "It stores new memories",
+        "It loses information",
+        "It grows quickly"
+      ],
+      "evidence": {
+        "ref": "A",
+        "quote": "helping to store new memories"
+      },
+      "group": "Questions 1–5: Choose the correct letter, A, B, C or D."
+    },
+    {
+      "key": "ii-r11-02",
+      "type": "mcq",
+      "prompt": "How many hours are adults advised to sleep?",
+      "answer": "at least seven",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "at least five",
+        "at least seven",
+        "exactly ten",
+        "under six"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "adults at least seven"
+      }
+    },
+    {
+      "key": "ii-r11-03",
+      "type": "mcq",
+      "prompt": "Why can screens cause problems?",
+      "answer": "Their light and content keep people alert",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "They are expensive",
+        "Their light and content keep people alert",
+        "They make rooms warm",
+        "They use memory"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "keep the mind alert"
+      }
+    },
+    {
+      "key": "ii-r11-04",
+      "type": "mcq",
+      "prompt": "Which helps the internal clock?",
+      "answer": "similar bed and wake times",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "sleeping longer at weekends",
+        "similar bed and wake times",
+        "late large meals",
+        "a bright room"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "at similar times"
+      }
+    },
+    {
+      "key": "ii-r11-05",
+      "type": "mcq",
+      "prompt": "Who should see a doctor?",
+      "answer": "people who regularly struggle to sleep",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.mcq"
+      ],
+      "difficulty": 3,
+      "options": [
+        "anyone who stays up once",
+        "people who regularly struggle to sleep",
+        "all teenagers",
+        "nobody"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "People who regularly struggle to sleep"
+      }
+    },
+    {
+      "key": "ii-r11-06",
+      "type": "tfng",
+      "prompt": "The brain is inactive while we sleep.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "the brain remains active"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "ii-r11-07",
+      "type": "tfng",
+      "prompt": "Teenagers are generally advised to sleep eight to ten hours.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "eight to ten hours a night"
+      }
+    },
+    {
+      "key": "ii-r11-08",
+      "type": "tfng",
+      "prompt": "A dark room can improve sleep quality.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "dark, quiet room"
+      }
+    },
+    {
+      "key": "ii-r11-09",
+      "type": "tfng",
+      "prompt": "Most adults sleep more than eight hours.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không đưa số liệu đó.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "ii-r11-10",
+      "type": "sentence_completion",
+      "prompt": "Students who stay up late to revise may be working against ___.",
+      "answer": [
+        "themselves"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "against themselves"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "ii-r11-11",
+      "type": "sentence_completion",
+      "prompt": "Experts suggest putting ___ away before bed.",
+      "answer": [
+        "devices"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "putting devices away"
+      }
+    },
+    {
+      "key": "ii-r11-12",
+      "type": "sentence_completion",
+      "prompt": "A consistent ___ also helps.",
+      "answer": [
+        "routine"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "A consistent routine"
+      }
+    },
+    {
+      "key": "ii-r11-13",
+      "type": "sentence_completion",
+      "prompt": "Poor sleep can affect mood, ___ and health.",
+      "answer": [
+        "concentration"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 3,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "mood, concentration and health"
+      }
+    }
+  ]
+}
