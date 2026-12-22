@@ -1,0 +1,316 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-energy-u",
+    "titleEn": "Energy Policy",
+    "titleVi": "Chính sách năng lượng",
+    "position": 63
+  },
+  "slug": "iu-listening-grid-lecture",
+  "title": "Why Power Systems Are Hard to Change",
+  "focus": "listening",
+  "position": 9,
+  "instructions": "Section 4: một bài giảng học thuật. Đọc câu hỏi trước, bấm “Phát bài nghe” rồi trả lời 10 câu. Bài thi thật chỉ nghe một lần; ở đây bạn được nghe lại để luyện.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 4,
+    "contextVi": "Section 4: bài giảng về lý do khó thay đổi hệ thống điện.",
+    "speakers": [
+      {
+        "id": "lecturer",
+        "name": "Lecturer",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lecturer",
+        "text": "This lecture examines why electricity systems are difficult to change, even when cheaper clean technologies exist."
+      },
+      {
+        "id": "s2",
+        "speaker": "lecturer",
+        "text": "The first reason is that power plants and transmission lines last for decades. A coal station built today may still be running in forty years."
+      },
+      {
+        "id": "s3",
+        "speaker": "lecturer",
+        "text": "The second reason is intermittency. Solar and wind produce power only when the sun shines or the wind blows, so the system needs backup."
+      },
+      {
+        "id": "s4",
+        "speaker": "lecturer",
+        "text": "There are several kinds of backup: batteries, pumped hydroelectric storage, and connections to neighbouring countries."
+      },
+      {
+        "id": "s5",
+        "speaker": "lecturer",
+        "text": "Pumped storage uses spare electricity to move water uphill, and releases it through turbines when demand rises."
+      },
+      {
+        "id": "s6",
+        "speaker": "lecturer",
+        "text": "A third issue is the grid itself. Lines were designed to carry power from a few large stations, not from millions of rooftops."
+      },
+      {
+        "id": "s7",
+        "speaker": "lecturer",
+        "text": "Finally, there is politics. Subsidies and tariffs affect different groups, so reforms often face opposition, even when the overall benefit is clear."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "None of this means that change is impossible, but planners must think in terms of systems rather than single technologies."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "transmission",
+        "pos": "n",
+        "ipa": "/trænzˈmɪʃn/",
+        "meaningVi": "truyền tải",
+        "example": {
+          "ref": "s2",
+          "quote": "transmission lines"
+        }
+      },
+      {
+        "term": "turbine",
+        "pos": "n",
+        "ipa": "/ˈtɜːbaɪn/",
+        "meaningVi": "tuabin",
+        "example": {
+          "ref": "s5",
+          "quote": "through turbines"
+        }
+      },
+      {
+        "term": "opposition",
+        "pos": "n",
+        "ipa": "/ˌɒpəˈzɪʃn/",
+        "meaningVi": "sự phản đối",
+        "example": {
+          "ref": "s7",
+          "quote": "face opposition"
+        }
+      }
+    ],
+    "structures": []
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-lgrid-lecture-01",
+      "type": "sentence_completion",
+      "prompt": "A coal station built today may still operate in ___ years.",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanationVi": "40 năm.",
+      "skillTags": [
+        "listening.completion",
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "in forty years"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "key": "iu-lgrid-lecture-02",
+      "type": "sentence_completion",
+      "prompt": "Solar and wind are intermittent, so the system needs ___.",
+      "answer": [
+        "backup"
+      ],
+      "explanationVi": "Nguồn dự phòng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "needs backup"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lgrid-lecture-03",
+      "type": "sentence_completion",
+      "prompt": "One option is connections to ___ countries.",
+      "answer": [
+        "neighbouring",
+        "neighboring"
+      ],
+      "explanationVi": "Nước láng giềng.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "to neighbouring countries"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lgrid-lecture-04",
+      "type": "sentence_completion",
+      "prompt": "Pumped storage moves water ___.",
+      "answer": [
+        "uphill"
+      ],
+      "explanationVi": "Lên cao.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "move water uphill"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lgrid-lecture-05",
+      "type": "sentence_completion",
+      "prompt": "Lines were designed for a few large ___.",
+      "answer": [
+        "stations"
+      ],
+      "explanationVi": "Nhà máy lớn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "a few large stations"
+      },
+      "wordLimit": "ONE WORD AND/OR A NUMBER"
+    },
+    {
+      "key": "iu-lgrid-lecture-06",
+      "type": "mcq",
+      "prompt": "What is the lecture mainly about?",
+      "answer": "why electricity systems are hard to change",
+      "explanationVi": "Vì sao khó đổi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "why electricity systems are difficult to change"
+      },
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "options": [
+        "why electricity systems are hard to change",
+        "how to build a dam",
+        "why coal is cheap"
+      ]
+    },
+    {
+      "key": "iu-lgrid-lecture-07",
+      "type": "mcq",
+      "prompt": "What releases the stored water's energy?",
+      "answer": "turbines",
+      "explanationVi": "Tuabin.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "releases it through turbines"
+      },
+      "options": [
+        "turbines",
+        "batteries",
+        "solar panels"
+      ]
+    },
+    {
+      "key": "iu-lgrid-lecture-08",
+      "type": "mcq",
+      "prompt": "Where does rooftop power cause difficulty?",
+      "answer": "in the grid",
+      "explanationVi": "Lưới điện.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "A third issue is the grid itself"
+      },
+      "options": [
+        "in the grid",
+        "in coal mines",
+        "in the sea"
+      ]
+    },
+    {
+      "key": "iu-lgrid-lecture-09",
+      "type": "mcq",
+      "prompt": "Why do reforms face opposition?",
+      "answer": "They affect different groups.",
+      "explanationVi": "Ảnh hưởng khác nhau.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "affect different groups"
+      },
+      "options": [
+        "They affect different groups.",
+        "They are too cheap.",
+        "They are secret."
+      ]
+    },
+    {
+      "key": "iu-lgrid-lecture-10",
+      "type": "mcq",
+      "prompt": "What should planners think about?",
+      "answer": "whole systems",
+      "explanationVi": "Cả hệ thống.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "in terms of systems"
+      },
+      "options": [
+        "whole systems",
+        "a single technology",
+        "only prices"
+      ]
+    }
+  ]
+}
