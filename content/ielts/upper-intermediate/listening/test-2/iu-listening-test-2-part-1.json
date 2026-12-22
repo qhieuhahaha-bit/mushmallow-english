@@ -12,11 +12,11 @@
   "title": "Part 1: Reporting a Problem with a Flat",
   "focus": "listening",
   "position": 21,
-  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "instructions": "Part của đề thi thử, độ khó và cấu trúc theo đề IELTS thật. Đọc trước câu hỏi và chỉ nghe một lần.",
   "timeLimitMin": 12,
   "listening": {
     "section": 1,
-    "contextVi": "Section 1: người thuê nhà gọi báo sự cố.",
+    "contextVi": "Một người thuê nhà gọi cho công ty quản lý để báo sự cố.",
     "speakers": [
       {
         "id": "staff",
@@ -25,8 +25,8 @@
         "accent": "en-GB"
       },
       {
-        "id": "caller",
-        "name": "Caller",
+        "id": "tenant",
+        "name": "Tenant",
         "gender": "male",
         "accent": "en-GB"
       }
@@ -35,100 +35,295 @@
       {
         "id": "s1",
         "speaker": "staff",
-        "text": "Harper Lettings, good morning."
+        "text": "Good morning, Harper Lettings. Maria speaking."
       },
       {
         "id": "s2",
-        "speaker": "caller",
-        "text": "Hello, I rent a flat from you and the heating has stopped working."
+        "speaker": "tenant",
+        "text": "Morning. I rent one of your flats, and I'm ringing because the heating's stopped working. The hot water too."
       },
       {
         "id": "s3",
         "speaker": "staff",
-        "text": "I'm sorry to hear that. What's the address?"
+        "text": "Oh dear, in this weather. Let's get the details down. Can I take your name?"
       },
       {
         "id": "s4",
-        "speaker": "caller",
-        "text": "It's flat seven, Kingsley Court."
+        "speaker": "tenant",
+        "text": "Yes, it couldn't have happened at a worse time."
       },
       {
         "id": "s5",
         "speaker": "staff",
-        "text": "When did the problem start?"
+        "text": "Have you reported it through the website at all?"
       },
       {
         "id": "s6",
-        "speaker": "caller",
-        "text": "On Monday evening, so three days ago."
+        "speaker": "tenant",
+        "text": "I tried last night, but the form wouldn't send, so I thought I'd better phone."
       },
       {
         "id": "s7",
-        "speaker": "staff",
-        "text": "Have you checked the boiler?"
+        "speaker": "tenant",
+        "text": "It's Callum Brierley."
       },
       {
         "id": "s8",
-        "speaker": "caller",
-        "text": "Yes, a red light is flashing and there's a code, E4."
+        "speaker": "staff",
+        "text": "Could you spell the surname for me?"
       },
       {
         "id": "s9",
-        "speaker": "staff",
-        "text": "That usually means low pressure. I'll send an engineer."
+        "speaker": "tenant",
+        "text": "B, R, I, E, R, L, E, Y."
       },
       {
         "id": "s10",
-        "speaker": "caller",
-        "text": "I work during the day, though."
+        "speaker": "staff",
+        "text": "Thank you. And the address?"
       },
       {
         "id": "s11",
-        "speaker": "staff",
-        "text": "He could come after five, on Friday."
+        "speaker": "tenant",
+        "text": "Flat seventeen, Kingsley Court, on Orchard Road."
       },
       {
         "id": "s12",
-        "speaker": "caller",
-        "text": "That suits me. Will I be charged?"
+        "speaker": "staff",
+        "text": "Sorry, did you say seventy?"
       },
       {
         "id": "s13",
-        "speaker": "staff",
-        "text": "No, repairs to the boiler are covered by the landlord."
+        "speaker": "tenant",
+        "text": "No, seventeen. One, seven. There aren't seventy flats in the whole building!"
       },
       {
         "id": "s14",
-        "speaker": "caller",
-        "text": "Could he also look at the window? The lock is broken."
+        "speaker": "staff",
+        "text": "Quite right. And is this the best number to reach you on?"
       },
       {
         "id": "s15",
+        "speaker": "tenant",
+        "text": "During the day it's better to use my work number, but in the evening this one's fine."
+      },
+      {
+        "id": "s16",
         "speaker": "staff",
-        "text": "I'll add it to the job. Please send us a photo by email."
+        "text": "Could you give me the work number too?"
+      },
+      {
+        "id": "s17",
+        "speaker": "tenant",
+        "text": "I'll text it to you, if you don't mind. I can never remember it."
+      },
+      {
+        "id": "s18",
+        "speaker": "staff",
+        "text": "Okay. When did you first notice the problem?"
+      },
+      {
+        "id": "s19",
+        "speaker": "tenant",
+        "text": "It was a bit temperamental over the weekend, but it packed up completely on Monday night. I came home from my evening class and the place was freezing."
+      },
+      {
+        "id": "s20",
+        "speaker": "staff",
+        "text": "And have you had a look at the boiler at all?"
+      },
+      {
+        "id": "s21",
+        "speaker": "tenant",
+        "text": "I have. It's in the kitchen cupboard. There's a little screen, and it's showing a code, F for Freddie, two, two. Next to it there's an orange light flashing."
+      },
+      {
+        "id": "s22",
+        "speaker": "staff",
+        "text": "F22 usually means the water pressure has dropped. Have you topped it up before?"
+      },
+      {
+        "id": "s23",
+        "speaker": "staff",
+        "text": "There's a small valve underneath that lets more water into the system, and some tenants prefer to do it themselves."
+      },
+      {
+        "id": "s24",
+        "speaker": "tenant",
+        "text": "No, and I'd rather not start experimenting. I did switch it off and on again, which made no difference."
+      },
+      {
+        "id": "s25",
+        "speaker": "staff",
+        "text": "Very wise. I'll send someone. Our usual firm is Northgate Heating, but they're fully booked until next week, so I'll try Dawson and Sons instead."
+      },
+      {
+        "id": "s26",
+        "speaker": "tenant",
+        "text": "That's fine by me. When could they come?"
+      },
+      {
+        "id": "s27",
+        "speaker": "staff",
+        "text": "There's a slot tomorrow morning between eight and twelve."
+      },
+      {
+        "id": "s28",
+        "speaker": "tenant",
+        "text": "I can't do the morning, I'm afraid. I've got an exam."
+      },
+      {
+        "id": "s29",
+        "speaker": "staff",
+        "text": "Then what about Thursday afternoon?"
+      },
+      {
+        "id": "s30",
+        "speaker": "tenant",
+        "text": "Thursday I work late. Friday after three would suit me."
+      },
+      {
+        "id": "s31",
+        "speaker": "staff",
+        "text": "Friday after three. I'll put that in. In the meantime, do you have any way of keeping warm?"
+      },
+      {
+        "id": "s32",
+        "speaker": "tenant",
+        "text": "I've borrowed an electric heater from my neighbour, but it's not very big."
+      },
+      {
+        "id": "s33",
+        "speaker": "staff",
+        "text": "Just be careful not to dry washing on it. We had a small fire in another building that way last winter."
+      },
+      {
+        "id": "s34",
+        "speaker": "tenant",
+        "text": "Don't worry, it's nowhere near anything."
+      },
+      {
+        "id": "s35",
+        "speaker": "staff",
+        "text": "If it isn't fixed on Friday, we can lend you a second one from the office. Now, is there anything the engineer should know about getting in?"
+      },
+      {
+        "id": "s36",
+        "speaker": "tenant",
+        "text": "The front door of the building has a keypad, and it's been sticking. He'd better ring me when he arrives and I'll come down."
+      },
+      {
+        "id": "s37",
+        "speaker": "staff",
+        "text": "Noted. And is there a pet in the flat?"
+      },
+      {
+        "id": "s38",
+        "speaker": "tenant",
+        "text": "I've got a cat. I'll shut her in the bedroom."
+      },
+      {
+        "id": "s39",
+        "speaker": "staff",
+        "text": "Good idea. While I've got you, is there anything else that needs attention?"
+      },
+      {
+        "id": "s40",
+        "speaker": "tenant",
+        "text": "Actually, yes. The lock on the bathroom window is broken, so the window won't stay shut."
+      },
+      {
+        "id": "s41",
+        "speaker": "staff",
+        "text": "That's a security matter on the ground floor."
+      },
+      {
+        "id": "s42",
+        "speaker": "tenant",
+        "text": "I'm on the second floor, but it's still letting the cold in."
+      },
+      {
+        "id": "s43",
+        "speaker": "staff",
+        "text": "All right, I'll raise it separately. Could you send me a photograph of the lock? Use the address repairs at harperlettings dot com."
+      },
+      {
+        "id": "s44",
+        "speaker": "tenant",
+        "text": "Will the same person do both jobs?"
+      },
+      {
+        "id": "s45",
+        "speaker": "staff",
+        "text": "Probably not. Heating engineers don't usually carry locks, so a member of our own maintenance team would call, most likely the week after."
+      },
+      {
+        "id": "s46",
+        "speaker": "tenant",
+        "text": "Will do. One last question. Am I going to be charged for any of this? A friend of mine had to pay a call-out fee."
+      },
+      {
+        "id": "s47",
+        "speaker": "staff",
+        "text": "Not for wear and tear. The boiler is covered by the landlord. You'd only pay if the damage was caused by you, or if you weren't at home when the engineer called, in which case the fee is forty-five pounds."
+      },
+      {
+        "id": "s48",
+        "speaker": "tenant",
+        "text": "I'll make sure I'm in, then."
+      },
+      {
+        "id": "s49",
+        "speaker": "staff",
+        "text": "Lovely. I'll text you the reference number this afternoon so you can quote it if you need to ring back."
+      },
+      {
+        "id": "s50",
+        "speaker": "tenant",
+        "text": "Thanks. And if something goes wrong over the weekend, who do I call?"
+      },
+      {
+        "id": "s51",
+        "speaker": "staff",
+        "text": "There's an emergency line. The number's on the inside of your welcome folder, but it's really for leaks, gas and electrical faults."
+      },
+      {
+        "id": "s52",
+        "speaker": "tenant",
+        "text": "Right. Thanks very much."
       }
     ]
   },
   "study": {
     "vocab": [
       {
+        "term": "temperamental",
+        "pos": "adj",
+        "ipa": "/ˌtemprəˈmentl/",
+        "meaningVi": "hay trục trặc, thất thường",
+        "example": {
+          "ref": "s19",
+          "quote": "a bit temperamental"
+        }
+      },
+      {
         "term": "landlord",
         "pos": "n",
         "ipa": "/ˈlændlɔːd/",
         "meaningVi": "chủ nhà",
         "example": {
-          "ref": "s13",
-          "quote": "the landlord"
+          "ref": "s47",
+          "quote": "covered by the landlord"
         }
       },
       {
-        "term": "engineer",
+        "term": "pressure",
         "pos": "n",
-        "ipa": "/ˌendʒɪˈnɪə(r)/",
-        "meaningVi": "thợ kỹ thuật",
+        "ipa": "/ˈpreʃə(r)/",
+        "meaningVi": "áp suất",
         "example": {
-          "ref": "s9",
-          "quote": "send an engineer"
+          "ref": "s22",
+          "quote": "the water pressure has dropped"
         }
       }
     ],
@@ -139,203 +334,198 @@
     "author": "Claude (bản nháp AI)",
     "sources": [
       {
-        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+        "title": "Bài nghe mới do AI soạn theo cấu trúc IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
       }
     ]
   },
   "questions": [
     {
-      "key": "t2-iu-l1-01",
-      "type": "sentence_completion",
-      "prompt": "The flat is number ___, Kingsley Court.",
+      "key": "t2r-iu-l1-01",
+      "type": "form_completion",
+      "prompt": "Tenant's surname: ___",
       "answer": [
-        "seven",
-        "7"
+        "Brierley"
       ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “flat seven”.",
+      "explanationVi": "Trong bài: “It's Callum Brierley”.",
       "skillTags": [
         "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s4",
-        "quote": "flat seven"
+        "ref": "s7",
+        "quote": "It's Callum Brierley"
       },
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      "group": "Questions 1–10: Complete the repair record. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-02",
-      "type": "sentence_completion",
-      "prompt": "The problem began on ___ evening.",
+      "key": "t2r-iu-l1-02",
+      "type": "form_completion",
+      "prompt": "Address: Flat ___, Kingsley Court",
+      "answer": [
+        "17",
+        "seventeen"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “Flat seventeen, Kingsley Court”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s11",
+        "quote": "Flat seventeen, Kingsley Court"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-iu-l1-03",
+      "type": "form_completion",
+      "prompt": "Heating stopped completely on ___ night",
       "answer": [
         "Monday"
       ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “On Monday evening”.",
+      "explanationVi": "Trong bài: “packed up completely on Monday night”.",
       "skillTags": [
         "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s6",
-        "quote": "On Monday evening"
-      }
+        "ref": "s19",
+        "quote": "packed up completely on Monday night"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-03",
-      "type": "sentence_completion",
-      "prompt": "The boiler shows a ___ light.",
+      "key": "t2r-iu-l1-04",
+      "type": "form_completion",
+      "prompt": "Light on the boiler: ___ and flashing",
       "answer": [
-        "red"
+        "orange"
       ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “a red light”.",
+      "explanationVi": "Trong bài: “an orange light flashing”.",
       "skillTags": [
         "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s8",
-        "quote": "a red light"
-      }
+        "ref": "s21",
+        "quote": "an orange light flashing"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-04",
-      "type": "sentence_completion",
-      "prompt": "The code suggests low ___.",
+      "key": "t2r-iu-l1-05",
+      "type": "form_completion",
+      "prompt": "Heating company to be contacted: ___ and Sons",
       "answer": [
-        "pressure"
+        "Dawson"
       ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “low pressure”.",
+      "explanationVi": "Trong bài: “I'll try Dawson and Sons instead”.",
       "skillTags": [
         "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s9",
-        "quote": "low pressure"
-      }
+        "ref": "s25",
+        "quote": "I'll try Dawson and Sons instead"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-05",
-      "type": "sentence_completion",
-      "prompt": "The engineer can come on ___.",
+      "key": "t2r-iu-l1-06",
+      "type": "form_completion",
+      "prompt": "Visit arranged: ___ after three o'clock",
       "answer": [
         "Friday"
       ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “on Friday”.",
+      "explanationVi": "Trong bài: “Friday after three would suit me”.",
       "skillTags": [
         "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s11",
-        "quote": "on Friday"
-      }
-    },
-    {
-      "key": "t2-iu-l1-06",
-      "type": "mcq",
-      "prompt": "What is the main problem?",
-      "options": [
-        "The roof leaks.",
-        "The heating has failed.",
-        "The door is stuck."
-      ],
-      "answer": "The heating has failed.",
-      "explanationVi": "Trong bài: “the heating has stopped working”.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 3,
-      "evidence": {
-        "ref": "s2",
-        "quote": "the heating has stopped working"
+        "ref": "s30",
+        "quote": "Friday after three would suit me"
       },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-07",
-      "type": "mcq",
-      "prompt": "When can the engineer visit?",
-      "options": [
-        "in the morning",
-        "at lunchtime",
-        "after five"
+      "key": "t2r-iu-l1-07",
+      "type": "form_completion",
+      "prompt": "Engineer should phone on arrival because the ___ sticks",
+      "answer": [
+        "keypad"
       ],
-      "answer": "after five",
-      "explanationVi": "Trong bài: “after five”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “has a keypad, and it's been sticking”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s11",
-        "quote": "after five"
-      }
+        "ref": "s36",
+        "quote": "has a keypad, and it's been sticking"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-08",
-      "type": "mcq",
-      "prompt": "Who pays for the boiler repair?",
-      "options": [
-        "the landlord",
-        "the tenant",
-        "the engineer"
+      "key": "t2r-iu-l1-08",
+      "type": "form_completion",
+      "prompt": "Second problem: broken lock on the ___ window",
+      "answer": [
+        "bathroom"
       ],
-      "answer": "the landlord",
-      "explanationVi": "Trong bài: “covered by the landlord”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “The lock on the bathroom window is broken”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s13",
-        "quote": "covered by the landlord"
-      }
+        "ref": "s40",
+        "quote": "The lock on the bathroom window is broken"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-09",
-      "type": "mcq",
-      "prompt": "What else needs attention?",
-      "options": [
-        "a light switch",
-        "a window lock",
-        "a tap"
+      "key": "t2r-iu-l1-09",
+      "type": "form_completion",
+      "prompt": "Tenant to email a ___ of the lock",
+      "answer": [
+        "photograph",
+        "photo"
       ],
-      "answer": "a window lock",
-      "explanationVi": "Trong bài: “The lock is broken”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “send me a photograph of the lock”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s14",
-        "quote": "The lock is broken"
-      }
+        "ref": "s43",
+        "quote": "send me a photograph of the lock"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-iu-l1-10",
-      "type": "mcq",
-      "prompt": "What should the caller send?",
-      "options": [
-        "a cheque",
-        "a form",
-        "a photo"
+      "key": "t2r-iu-l1-10",
+      "type": "form_completion",
+      "prompt": "Fee if tenant is not at home: £___",
+      "answer": [
+        "45",
+        "forty-five"
       ],
-      "answer": "a photo",
-      "explanationVi": "Trong bài: “send us a photo”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “the fee is forty-five pounds”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 3,
       "evidence": {
-        "ref": "s15",
-        "quote": "send us a photo"
-      }
+        "ref": "s47",
+        "quote": "the fee is forty-five pounds"
+      },
+      "difficulty": 3
     }
   ]
 }

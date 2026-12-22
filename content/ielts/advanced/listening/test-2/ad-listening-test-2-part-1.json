@@ -12,11 +12,11 @@
   "title": "Part 1: Arranging a Venue for a Conference",
   "focus": "listening",
   "position": 21,
-  "instructions": "Part của đề thi thử. Có thể làm riêng hoặc làm cả đề.",
+  "instructions": "Part của đề thi thử, độ khó và cấu trúc theo đề IELTS thật. Đọc trước câu hỏi và chỉ nghe một lần.",
   "timeLimitMin": 12,
   "listening": {
     "section": 1,
-    "contextVi": "Section 1: một người đặt địa điểm tổ chức hội thảo.",
+    "contextVi": "Một người gọi điện đặt địa điểm tổ chức hội thảo.",
     "speakers": [
       {
         "id": "staff",
@@ -28,84 +28,219 @@
         "id": "caller",
         "name": "Caller",
         "gender": "male",
-        "accent": "en-GB"
+        "accent": "en-AU"
       }
     ],
     "segments": [
       {
         "id": "s1",
         "speaker": "staff",
-        "text": "Conference bookings, how can I help?"
+        "text": "Good morning, Lakeside Conference Centre, Priya speaking. How can I help you?"
       },
       {
         "id": "s2",
         "speaker": "caller",
-        "text": "I'd like to reserve a room for a two-day seminar in April."
+        "text": "Hello. I'm ringing about hiring a space for a two-day event. I had a look at your website last night, but I couldn't find any prices."
       },
       {
         "id": "s3",
         "speaker": "staff",
-        "text": "Certainly. How many delegates are you expecting?"
+        "text": "That's right, we quote for each booking individually. Let me take a few details first. Could I have your name?"
       },
       {
         "id": "s4",
         "speaker": "caller",
-        "text": "Around one hundred and twenty."
+        "text": "It's Daniel Okafor. That's O, K, A, F for Freddie, O, R."
       },
       {
         "id": "s5",
         "speaker": "staff",
-        "text": "Then I'd suggest the Ashworth Suite, which holds up to one hundred and fifty."
+        "text": "Thank you. And which organisation are you with?"
       },
       {
         "id": "s6",
         "speaker": "caller",
-        "text": "Which dates are free?"
+        "text": "I work for a charity called Greenways. We're running a conference for people who manage community gardens."
       },
       {
         "id": "s7",
         "speaker": "staff",
-        "text": "The twelfth and thirteenth of April are still available."
+        "text": "Oh, I've heard of you. Didn't you help to set up the garden behind the health centre?"
       },
       {
         "id": "s8",
         "speaker": "caller",
-        "text": "Good. We'll need a projector and, ideally, a microphone for questions."
+        "text": "We did, yes, about three years ago. It's still going strong, which isn't always the case with these projects."
       },
       {
         "id": "s9",
         "speaker": "staff",
-        "text": "Both are included, though interpreting booths are charged separately."
+        "text": "That's good to hear. Is this an annual conference, then?"
       },
       {
         "id": "s10",
         "speaker": "caller",
-        "text": "And catering?"
+        "text": "It's our third. The first two were held in a school hall, but we've outgrown it, and the heating was unreliable."
       },
       {
         "id": "s11",
         "speaker": "staff",
-        "text": "A buffet lunch is eighteen pounds per head."
+        "text": "Lovely. And when were you thinking of holding it?"
       },
       {
         "id": "s12",
         "speaker": "caller",
-        "text": "Several people are vegetarian."
+        "text": "We'd originally pencilled in the second week of May, but one of our main speakers can't make that, so we're now looking at June. The eighteenth and nineteenth, if possible."
       },
       {
         "id": "s13",
         "speaker": "staff",
-        "text": "That's no problem, provided we hear by the end of March."
+        "text": "Let me check. The eighteenth and nineteenth of June are both free at the moment. How many people are you expecting?"
       },
       {
         "id": "s14",
         "speaker": "caller",
-        "text": "Is a deposit required?"
+        "text": "Last year we had ninety, and we've had a lot of interest since, so I'd like to plan for a hundred and thirty."
       },
       {
         "id": "s15",
         "speaker": "staff",
-        "text": "Yes, twenty per cent, refundable up to four weeks before the event."
+        "text": "In that case the Garden Room is too small, I'm afraid, as it only takes a hundred. I'd suggest the Willow Suite. It seats a hundred and sixty in rows, and it opens directly onto the terrace."
+      },
+      {
+        "id": "s16",
+        "speaker": "caller",
+        "text": "That sounds ideal. Would we also be able to use some smaller rooms in the afternoons? We want to split people into groups."
+      },
+      {
+        "id": "s17",
+        "speaker": "staff",
+        "text": "Yes. There are smaller meeting rooms on the floor above. How many groups will you have?"
+      },
+      {
+        "id": "s18",
+        "speaker": "caller",
+        "text": "Probably five. No, make it four. We've combined two of the topics."
+      },
+      {
+        "id": "s19",
+        "speaker": "staff",
+        "text": "Four breakout rooms. Fine. Now, what about equipment? A screen and projector are included in the room price."
+      },
+      {
+        "id": "s20",
+        "speaker": "caller",
+        "text": "We'll have our own laptops. What we really need are microphones, the kind you can pass round, because people at the back never get heard during questions."
+      },
+      {
+        "id": "s21",
+        "speaker": "staff",
+        "text": "We can supply two of those at no extra charge. Is there anything else? Some groups ask for a recording of the talks."
+      },
+      {
+        "id": "s22",
+        "speaker": "caller",
+        "text": "And is there internet access? A couple of speakers want to show material online."
+      },
+      {
+        "id": "s23",
+        "speaker": "staff",
+        "text": "There's wireless throughout the building. The password changes daily, so reception will give it to you each morning."
+      },
+      {
+        "id": "s24",
+        "speaker": "caller",
+        "text": "We thought about that, but it's beyond our budget. What we would like is somewhere to put up a display. Members are bringing posters about their projects."
+      },
+      {
+        "id": "s25",
+        "speaker": "staff",
+        "text": "You could use the foyer. It has large boards, and everyone passes through it on the way to lunch."
+      },
+      {
+        "id": "s26",
+        "speaker": "caller",
+        "text": "Perfect. Speaking of lunch, what do you offer?"
+      },
+      {
+        "id": "s27",
+        "speaker": "staff",
+        "text": "We have a hot menu at twenty-six pounds per person, or a cold buffet at seventeen pounds fifty."
+      },
+      {
+        "id": "s28",
+        "speaker": "caller",
+        "text": "The buffet, I think. Can you cater for special diets?"
+      },
+      {
+        "id": "s29",
+        "speaker": "staff",
+        "text": "Of course. Just let us have the list. Vegetarian and gluten-free options are standard, but if anyone has a nut allergy, we need that in writing."
+      },
+      {
+        "id": "s30",
+        "speaker": "caller",
+        "text": "I'll remember that. And where would people from out of town stay? Some are travelling a long way."
+      },
+      {
+        "id": "s31",
+        "speaker": "staff",
+        "text": "We have twenty bedrooms on site, though they tend to fill up quickly. Otherwise there's the Station Hotel, which is a ten-minute walk, or the Mill House, which is closer but rather more expensive."
+      },
+      {
+        "id": "s32",
+        "speaker": "caller",
+        "text": "I'll recommend the Station Hotel. How do people get to you from the station?"
+      },
+      {
+        "id": "s33",
+        "speaker": "staff",
+        "text": "There's a shuttle bus on weekdays. It's free for our delegates, but they need to show their booking confirmation to the driver."
+      },
+      {
+        "id": "s34",
+        "speaker": "caller",
+        "text": "And for those who drive?"
+      },
+      {
+        "id": "s35",
+        "speaker": "staff",
+        "text": "We have about sixty spaces. If you expect more cars than that, people can use the overflow area beside the lake, although it gets muddy after heavy rain."
+      },
+      {
+        "id": "s36",
+        "speaker": "caller",
+        "text": "Good to know. What happens next?"
+      },
+      {
+        "id": "s37",
+        "speaker": "staff",
+        "text": "I'll email you a quotation this afternoon. If you're happy, we ask for a deposit of fifteen per cent to hold the dates."
+      },
+      {
+        "id": "s38",
+        "speaker": "caller",
+        "text": "Fifteen. And is that returned if we cancel?"
+      },
+      {
+        "id": "s39",
+        "speaker": "staff",
+        "text": "It is, provided you give us at least six weeks' notice. After that we keep it."
+      },
+      {
+        "id": "s40",
+        "speaker": "caller",
+        "text": "Understood. I'll need to get our treasurer to approve it, so could you hold the dates until Friday?"
+      },
+      {
+        "id": "s41",
+        "speaker": "staff",
+        "text": "I can hold them until Thursday, I'm afraid, because another group has asked about that week."
+      },
+      {
+        "id": "s42",
+        "speaker": "caller",
+        "text": "Thursday it is. Thanks very much for your help."
       }
     ]
   },
@@ -117,18 +252,28 @@
         "ipa": "/ˈdelɪɡət/",
         "meaningVi": "đại biểu",
         "example": {
-          "ref": "s3",
-          "quote": "delegates"
+          "ref": "s33",
+          "quote": "free for our delegates"
         }
       },
       {
-        "term": "refundable",
-        "pos": "adj",
-        "ipa": "/rɪˈfʌndəbl/",
-        "meaningVi": "được hoàn lại",
+        "term": "quotation",
+        "pos": "n",
+        "ipa": "/kwəʊˈteɪʃn/",
+        "meaningVi": "bảng báo giá",
         "example": {
-          "ref": "s15",
-          "quote": "refundable"
+          "ref": "s37",
+          "quote": "email you a quotation"
+        }
+      },
+      {
+        "term": "treasurer",
+        "pos": "n",
+        "ipa": "/ˈtreʒərə(r)/",
+        "meaningVi": "thủ quỹ",
+        "example": {
+          "ref": "s40",
+          "quote": "our treasurer"
         }
       }
     ],
@@ -139,205 +284,198 @@
     "author": "Claude (bản nháp AI)",
     "sources": [
       {
-        "title": "Bài nghe mới do AI soạn theo định dạng IELTS Listening (không sao chép đề thật)"
+        "title": "Bài nghe mới do AI soạn theo cấu trúc IELTS Listening (không sao chép đề thật)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
       }
     ]
   },
   "questions": [
     {
-      "key": "t2-ad-l1-01",
-      "type": "sentence_completion",
-      "prompt": "The seminar lasts ___ days.",
+      "key": "t2r-ad-l1-01",
+      "type": "form_completion",
+      "prompt": "Customer's surname: ___",
       "answer": [
-        "two",
-        "2"
+        "Okafor"
       ],
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “two-day seminar”.",
+      "explanationVi": "Trong bài: “It's Daniel Okafor”.",
       "skillTags": [
         "listening.completion"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "s2",
-        "quote": "two-day seminar"
-      },
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "t2-ad-l1-02",
-      "type": "sentence_completion",
-      "prompt": "Recommended room: the ___ Suite",
-      "answer": [
-        "Ashworth"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “the Ashworth Suite”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "s5",
-        "quote": "the Ashworth Suite"
-      }
-    },
-    {
-      "key": "t2-ad-l1-03",
-      "type": "sentence_completion",
-      "prompt": "Available from the twelfth of ___",
-      "answer": [
-        "April"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “of April”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "s7",
-        "quote": "of April"
-      }
-    },
-    {
-      "key": "t2-ad-l1-04",
-      "type": "sentence_completion",
-      "prompt": "Buffet lunch: £___ per head",
-      "answer": [
-        "eighteen",
-        "18"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “eighteen pounds per head”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "s11",
-        "quote": "eighteen pounds per head"
-      }
-    },
-    {
-      "key": "t2-ad-l1-05",
-      "type": "sentence_completion",
-      "prompt": "Deposit: ___ per cent",
-      "answer": [
-        "twenty",
-        "20"
-      ],
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "explanationVi": "Trong bài: “twenty per cent”.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "s15",
-        "quote": "twenty per cent"
-      }
-    },
-    {
-      "key": "t2-ad-l1-06",
-      "type": "mcq",
-      "prompt": "How many delegates are expected?",
-      "options": [
-        "about 150",
-        "about 120",
-        "about 80"
-      ],
-      "answer": "about 120",
-      "explanationVi": "Trong bài: “one hundred and twenty”.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 4,
       "evidence": {
         "ref": "s4",
-        "quote": "one hundred and twenty"
+        "quote": "It's Daniel Okafor"
       },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C."
+      "group": "Questions 1–10: Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "difficulty": 3
     },
     {
-      "key": "t2-ad-l1-07",
-      "type": "mcq",
-      "prompt": "What costs extra?",
-      "options": [
-        "the projector",
-        "the microphone",
-        "interpreting booths"
+      "key": "t2r-ad-l1-02",
+      "type": "form_completion",
+      "prompt": "Dates required: 18th and 19th ___",
+      "answer": [
+        "June"
       ],
-      "answer": "interpreting booths",
-      "explanationVi": "Trong bài: “interpreting booths are charged separately”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “we're now looking at June”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 4,
       "evidence": {
-        "ref": "s9",
-        "quote": "interpreting booths are charged separately"
-      }
+        "ref": "s12",
+        "quote": "we're now looking at June"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-ad-l1-08",
-      "type": "mcq",
-      "prompt": "What is the condition for vegetarian meals?",
-      "options": [
-        "notice by the end of March",
-        "an extra payment",
-        "a minimum of twenty people"
+      "key": "t2r-ad-l1-03",
+      "type": "form_completion",
+      "prompt": "Expected number of people: ___",
+      "answer": [
+        "130",
+        "a hundred and thirty"
       ],
-      "answer": "notice by the end of March",
-      "explanationVi": "Trong bài: “by the end of March”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “plan for a hundred and thirty”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 4,
       "evidence": {
-        "ref": "s13",
-        "quote": "by the end of March"
-      }
+        "ref": "s14",
+        "quote": "plan for a hundred and thirty"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-ad-l1-09",
-      "type": "mcq",
-      "prompt": "Until when is the deposit refundable?",
-      "options": [
-        "the day of the event",
-        "four weeks before the event",
-        "two months before"
+      "key": "t2r-ad-l1-04",
+      "type": "form_completion",
+      "prompt": "Main room: the ___ Suite",
+      "answer": [
+        "Willow"
       ],
-      "answer": "four weeks before the event",
-      "explanationVi": "Trong bài: “up to four weeks before”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “I'd suggest the Willow Suite”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 4,
       "evidence": {
         "ref": "s15",
-        "quote": "up to four weeks before"
-      }
+        "quote": "I'd suggest the Willow Suite"
+      },
+      "difficulty": 3
     },
     {
-      "key": "t2-ad-l1-10",
-      "type": "mcq",
-      "prompt": "What is the caller organising?",
-      "options": [
-        "a wedding",
-        "a concert",
-        "a seminar"
+      "key": "t2r-ad-l1-05",
+      "type": "form_completion",
+      "prompt": "Number of breakout rooms: ___",
+      "answer": [
+        "4",
+        "four"
       ],
-      "answer": "a seminar",
-      "explanationVi": "Trong bài: “a two-day seminar”.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “Probably five. No, make it four”.",
       "skillTags": [
-        "listening.mcq"
+        "listening.completion"
       ],
-      "difficulty": 4,
       "evidence": {
-        "ref": "s2",
-        "quote": "a two-day seminar"
-      }
+        "ref": "s18",
+        "quote": "Probably five. No, make it four"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ad-l1-06",
+      "type": "form_completion",
+      "prompt": "Extra equipment needed: two ___",
+      "answer": [
+        "microphones"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “What we really need are microphones”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s20",
+        "quote": "What we really need are microphones"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ad-l1-07",
+      "type": "form_completion",
+      "prompt": "Posters can be displayed in the ___",
+      "answer": [
+        "foyer"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “You could use the foyer”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s25",
+        "quote": "You could use the foyer"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ad-l1-08",
+      "type": "form_completion",
+      "prompt": "A written note is required for anyone with a ___ allergy",
+      "answer": [
+        "nut"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “has a nut allergy, we need that in writing”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s29",
+        "quote": "has a nut allergy, we need that in writing"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ad-l1-09",
+      "type": "form_completion",
+      "prompt": "Deposit required: ___ per cent",
+      "answer": [
+        "15",
+        "fifteen"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “a deposit of fifteen per cent”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s37",
+        "quote": "a deposit of fifteen per cent"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t2r-ad-l1-10",
+      "type": "form_completion",
+      "prompt": "The dates will be held until ___",
+      "answer": [
+        "Thursday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trong bài: “I can hold them until Thursday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "evidence": {
+        "ref": "s41",
+        "quote": "I can hold them until Thursday"
+      },
+      "difficulty": 3
     }
   ]
 }
