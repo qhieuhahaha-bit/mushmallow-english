@@ -1,0 +1,352 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "topic": {
+    "slug": "ielts-waste-u",
+    "titleEn": "Waste and Recycling",
+    "titleVi": "Rác thải và tái chế",
+    "position": 60
+  },
+  "slug": "iu-reading-rethinking-waste",
+  "title": "Rethinking Waste",
+  "focus": "reading",
+  "position": 10,
+  "part": 1,
+  "instructions": "Đọc bài và trả lời 13 câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu văn chứa đáp án.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "Rethinking Waste",
+    "introVi": "Bài đọc khoảng 238 từ. Độ khó khá cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Modern societies produce waste on an unprecedented scale. Packaging, electronic goods and clothing are discarded far more quickly than a generation ago, and landfill sites in many cities are approaching capacity. Governments are therefore searching for ways to reduce what is thrown away."
+      },
+      {
+        "label": "B",
+        "text": "Recycling is the best-known response, but its benefits are sometimes overstated. Some materials, such as aluminium and glass, can be reprocessed repeatedly with substantial energy savings. Others, particularly mixed plastics, are difficult to separate and often end up being burned or buried despite being placed in recycling bins."
+      },
+      {
+        "label": "C",
+        "text": "This has led some experts to argue that the emphasis should shift upstream, to reducing waste at source. Measures include charging for plastic bags, requiring manufacturers to design products that can be repaired, and banning certain single-use items. Such policies change behaviour more reliably than appeals to conscience, evidence suggests."
+      },
+      {
+        "label": "D",
+        "text": "A third approach treats waste as a resource. In a circular economy, products are designed so that components can be reused or recycled at the end of their life, and companies retain responsibility for them. Supporters argue that this reduces demand for raw materials, although critics doubt that it can work for complex goods such as smartphones."
+      },
+      {
+        "label": "E",
+        "text": "Individual behaviour matters, but responsibility cannot rest on consumers alone. When products are cheap, hard to repair and heavily packaged, even well-intentioned shoppers produce waste. Lasting change, many analysts conclude, requires action by producers and governments as well as households."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "unprecedented",
+        "pos": "adj",
+        "ipa": "/ʌnˈpresɪdentɪd/",
+        "meaningVi": "chưa từng có",
+        "example": {
+          "ref": "A",
+          "quote": "unprecedented scale"
+        }
+      },
+      {
+        "term": "reprocess",
+        "pos": "v",
+        "ipa": "/ˌriːˈprəʊses/",
+        "meaningVi": "tái chế biến",
+        "example": {
+          "ref": "B",
+          "quote": "reprocessed repeatedly"
+        }
+      },
+      {
+        "term": "upstream",
+        "pos": "adv",
+        "ipa": "/ˌʌpˈstriːm/",
+        "meaningVi": "từ khâu đầu",
+        "example": {
+          "ref": "C",
+          "quote": "shift upstream"
+        }
+      },
+      {
+        "term": "conscience",
+        "pos": "n",
+        "ipa": "/ˈkɒnʃns/",
+        "meaningVi": "lương tâm",
+        "example": {
+          "ref": "C",
+          "quote": "appeals to conscience"
+        }
+      },
+      {
+        "term": "component",
+        "pos": "n",
+        "ipa": "/kəmˈpəʊnənt/",
+        "meaningVi": "bộ phận",
+        "example": {
+          "ref": "D",
+          "quote": "components can be reused"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "particularly + N",
+        "explanationVi": "Nhấn mạnh trường hợp tiêu biểu.",
+        "example": {
+          "ref": "B",
+          "quote": "Others, particularly mixed plastics, are difficult to separate"
+        },
+        "moreEn": "Many dishes, particularly spicy ones, are popular.",
+        "mistakeVi": "Đặt giữa hai dấu phẩy."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết mới do AI soạn theo định dạng IELTS Academic Reading (không sao chép đề thi thật). Bài viết gốc do Claude soạn; mô tả chung các chính sách rác thải."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-r10-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "answer": "A growing problem",
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A growing problem",
+        "Limits of recycling",
+        "Prevention at source",
+        "Treating waste as a resource",
+        "Shared responsibility",
+        "The history of landfill",
+        "The ideal recycling bin"
+      ],
+      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+    },
+    {
+      "key": "iu-r10-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "answer": "Limits of recycling",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A growing problem",
+        "Limits of recycling",
+        "Prevention at source",
+        "Treating waste as a resource",
+        "Shared responsibility",
+        "The history of landfill",
+        "The ideal recycling bin"
+      ]
+    },
+    {
+      "key": "iu-r10-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "answer": "Prevention at source",
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A growing problem",
+        "Limits of recycling",
+        "Prevention at source",
+        "Treating waste as a resource",
+        "Shared responsibility",
+        "The history of landfill",
+        "The ideal recycling bin"
+      ]
+    },
+    {
+      "key": "iu-r10-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "answer": "Treating waste as a resource",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A growing problem",
+        "Limits of recycling",
+        "Prevention at source",
+        "Treating waste as a resource",
+        "Shared responsibility",
+        "The history of landfill",
+        "The ideal recycling bin"
+      ]
+    },
+    {
+      "key": "iu-r10-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "answer": "Shared responsibility",
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "options": [
+        "A growing problem",
+        "Limits of recycling",
+        "Prevention at source",
+        "Treating waste as a resource",
+        "Shared responsibility",
+        "The history of landfill",
+        "The ideal recycling bin"
+      ]
+    },
+    {
+      "key": "iu-r10-06",
+      "type": "tfng",
+      "prompt": "Aluminium and glass can be reprocessed repeatedly.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn B.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "can be reprocessed repeatedly"
+      },
+      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "iu-r10-07",
+      "type": "tfng",
+      "prompt": "Mixed plastics are easy to separate.",
+      "answer": "FALSE",
+      "explanationVi": "Đoạn B: khó tách.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "B",
+        "quote": "are difficult to separate"
+      }
+    },
+    {
+      "key": "iu-r10-08",
+      "type": "tfng",
+      "prompt": "A circular economy makes companies responsible for products at the end of their life.",
+      "answer": "TRUE",
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4,
+      "evidence": {
+        "ref": "D",
+        "quote": "companies retain responsibility for them"
+      }
+    },
+    {
+      "key": "iu-r10-09",
+      "type": "tfng",
+      "prompt": "Banning plastic bags has reduced waste by half in most countries.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không có số liệu.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "iu-r10-10",
+      "type": "sentence_completion",
+      "prompt": "Landfill sites in many cities are approaching ___.",
+      "answer": [
+        "capacity"
+      ],
+      "explanationVi": "Đoạn A.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "A",
+        "quote": "approaching capacity"
+      },
+      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "iu-r10-11",
+      "type": "sentence_completion",
+      "prompt": "Policies change behaviour more reliably than appeals to ___.",
+      "answer": [
+        "conscience"
+      ],
+      "explanationVi": "Đoạn C.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "C",
+        "quote": "appeals to conscience"
+      }
+    },
+    {
+      "key": "iu-r10-12",
+      "type": "sentence_completion",
+      "prompt": "Components can be reused or ___ at the end of life.",
+      "answer": [
+        "recycled"
+      ],
+      "explanationVi": "Đoạn D.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "D",
+        "quote": "reused or recycled"
+      }
+    },
+    {
+      "key": "iu-r10-13",
+      "type": "sentence_completion",
+      "prompt": "Responsibility cannot rest on ___ alone.",
+      "answer": [
+        "consumers"
+      ],
+      "explanationVi": "Đoạn E.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 4,
+      "wordLimit": "ONE WORD ONLY",
+      "evidence": {
+        "ref": "E",
+        "quote": "rest on consumers alone"
+      }
+    }
+  ]
+}
