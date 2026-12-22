@@ -28,10 +28,21 @@ export const IELTS_SKILL_OF_LESSON_KIND: Record<string, string> = Object.fromEnt
 
 type LevelSlug = IeltsLevel["slug"];
 
+/** Which Writing task or Speaking part a guide is about; null when it covers the whole skill. */
+export function guidePart(lesson: { slug: string }): number | null {
+  const n = /(?:task|part)-(\d)/.exec(lesson.slug)?.[1];
+  return n ? Number(n) : null;
+}
+
 export function ieltsLessons(level: LevelSlug, kind: LessonFile["lessonKind"]) {
   return getBundle()
     .lessons.filter((l) => l.level === level && l.lessonKind === kind)
-    .sort((a, b) => (a.resolvedTopic?.position ?? 0) - (b.resolvedTopic?.position ?? 0) || a.position - b.position);
+    .sort(
+      (a, b) =>
+        (guidePart(a) ?? 0) - (guidePart(b) ?? 0) ||
+        (a.resolvedTopic?.position ?? 0) - (b.resolvedTopic?.position ?? 0) ||
+        a.position - b.position,
+    );
 }
 
 export interface IeltsTopic {

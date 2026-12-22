@@ -446,7 +446,8 @@ test("an unknown game is not found", async ({ page }) => {
 
 test("writing practice lists prompts and a guest is asked to sign in", async ({ page }) => {
   await page.goto("/ielts/beginner/writing");
-  await page.getByRole("link", { name: /Task 2|homework/i }).first().click();
+  await page.getByRole("tab", { name: /Task 2/ }).click();
+  await page.getByRole("link", { name: /homework/i }).first().click();
   await expect(page.getByRole("button", { name: "Gửi cho AI chấm" })).toBeDisabled();
   await page.getByLabel("Bài viết của bạn").fill(Array(40).fill("word").join(" "));
   await page.getByRole("button", { name: "Gửi cho AI chấm" }).click();
@@ -569,4 +570,18 @@ test("search finds words and lesson content and opens the word card", async ({ p
   await expect(page.getByRole("group", { name: "Đề Writing và Speaking" })).toBeVisible();
   await page.getByRole("group", { name: "Từ vựng" }).getByRole("option").first().click();
   await expect(page).toHaveURL(/\/vocabulary\/.+#word-.*crim/);
+});
+
+test("IELTS writing and speaking are split by task and part", async ({ page }) => {
+  await page.goto("/ielts/intermediate/writing");
+  await expect(page.getByRole("tab", { name: /Task 1/ })).toHaveAttribute("aria-selected", "true");
+  await expect(page.getByRole("heading", { name: "Đề luyện Task 1" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Đề luyện Task 2" })).toHaveCount(0);
+  await page.getByRole("tab", { name: /Task 2/ }).click();
+  await expect(page.getByRole("heading", { name: "Đề luyện Task 2" })).toBeVisible();
+
+  await page.goto("/ielts/beginner/speaking");
+  await page.getByRole("tab", { name: /Part 3/ }).click();
+  await expect(page.getByRole("heading", { name: "Hướng dẫn Part 3" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Hướng dẫn Part 1" })).toHaveCount(0);
 });

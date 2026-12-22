@@ -8,7 +8,9 @@ import { PageHeader } from "@/components/page-header";
 import { EmptyState } from "@/components/states/empty-state";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
+  guidePart,
   IELTS_SKILL_CONTENT,
   ieltsLessons,
   ieltsPractice,
@@ -86,8 +88,11 @@ export default async function IeltsSkillPage(props: Props) {
         title={skill.title}
         description={skill.description}
       />
-      {(skill.slug === "writing" || skill.slug === "speaking") && <Prompts level={level} skill={skill.slug} />}
-      {content.kind === "lessons" && <Lessons level={level} skill={skill.slug} kind={content.lessonKind} />}
+      {skill.slug === "writing" || skill.slug === "speaking" ? (
+        <ByPart level={level} skill={skill.slug} />
+      ) : (
+        content.kind === "lessons" && <Lessons level={level} skill={skill.slug} kind={content.lessonKind} />
+      )}
       {content.kind === "topics" && <Topics level={level} />}
       {content.kind === "practice" && <Practice level={level} skill={skill.slug} focus={content.focus} />}
     </div>
@@ -98,12 +103,13 @@ function Lessons({
   level,
   skill,
   kind,
+  lessons = ieltsLessons(level.slug, kind),
 }: {
   level: IeltsLevel;
   skill: string;
   kind: Parameters<typeof ieltsLessons>[1];
+  lessons?: ReturnType<typeof ieltsLessons>;
 }) {
-  const lessons = ieltsLessons(level.slug, kind);
   if (!lessons.length) return <NotYet level={level} />;
   return (
     <ol className="grid gap-3 md:grid-cols-2">
@@ -284,29 +290,104 @@ function Practice({ level, skill, focus }: { level: IeltsLevel; skill: string; f
   );
 }
 
-function Prompts({ level, skill }: { level: IeltsLevel; skill: "writing" | "speaking" }) {
+const PARTS = {
+  writing: [
+    { key: "task1", label: "Task 1", note: "Mô tả biểu đồ, bảng số liệu hoặc quy trình. Ít nhất 150 từ, khoảng 20 phút." },
+    { key: "task2", label: "Task 2", note: "Bài luận nêu quan điểm, phân tích. Ít nhất 250 từ, khoảng 40 phút." },
+  ],
+  speaking: [
+    { key: "part1", label: "Part 1", note: "Câu hỏi ngắn về bản thân và đời sống quen thuộc, khoảng 4–5 phút." },
+    { key: "part2", label: "Part 2", note: "Nói một mình theo thẻ gợi ý: 1 phút chuẩn bị, nói tối đa 2 phút." },
+    { key: "part3", label: "Part 3", note: "Thảo luận sâu hơn về chủ đề của Part 2, khoảng 4–5 phút." },
+  ],
+} as const;
+
+/** Writing and Speaking: one tab per task or part, each with its own guides and prompts. */
+function ByPart({ level, skill }: { level: IeltsLevel; skill: "writing" | "speaking" }) {
+  const kind = skill === "writing" ? "writing_guide" : "speaking_guide";
+  const guides = ieltsLessons(level.slug, kind);
   const prompts = promptsFor(level.slug, skill);
+  if (!guides.length && !prompts.length) return <NotYet level={level} />;
+  const general = guides.filter((g) => guidePart(g) === null);
+  const parts = PARTS[skill];
+
+  return (
+    <div className="space-y-8">
+      {general.length > 0 && (
+        <section aria-labelledby="general" className="space-y-3">
+          <h2 id="general" className="text-xl font-semibold">
+            Kỹ năng chung
+          </h2>
+          <Lessons level={level} skill={skill} kind={kind} lessons={general} />
+        </section>
+      )}
+      <Tabs defaultValue={parts[0].key} className="space-y-4">
+        <TabsList className="h-auto flex-wrap">
+          {parts.map((part) => (
+            <TabsTrigger key={part.key} value={part.key}>
+              {part.label} ({prompts.filter((p) => p.task === part.key).length} đề)
+            </TabsTrigger>
+          ))}
+        </TabsList>
+        {parts.map((part, i) => {
+          const own = guides.filter((g) => guidePart(g) === i + 1);
+          const tasks = prompts.filter((p) => p.task === part.key);
+          return (
+            <TabsContent key={part.key} value={part.key} className="space-y-8">
+              <p className="text-muted-foreground">{part.note}</p>
+              {own.length > 0 && (
+                <section aria-labelledby={`guide-${part.key}`} className="space-y-3">
+                  <h2 id={`guide-${part.key}`} className="text-xl font-semibold">
+                    Hướng dẫn {part.label}
+                  </h2>
+                  <Lessons level={level} skill={skill} kind={kind} lessons={own} />
+                </section>
+              )}
+              <Prompts level={level} skill={skill} label={part.label} prompts={tasks} />
+            </TabsContent>
+          );
+        })}
+      </Tabs>
+    </div>
+  );
+}
+
+function Prompts({
+  level,
+  skill,
+  label,
+  prompts,
+}: {
+  level: IeltsLevel;
+  skill: "writing" | "speaking";
+  label: string;
+  prompts: ReturnType<typeof promptsFor>;
+}) {
   if (!prompts.length) return null;
   return (
-    <section aria-labelledby="ai-practice" className="space-y-3">
+    <section aria-labelledby={`practice-${label}`} className="space-y-3">
       <div>
-        <h2 id="ai-practice" className="text-xl font-semibold">
-          Luyện đề và nhờ AI chữa bài
+        <h2 id={`practice-${label}`} className="text-xl font-semibold">
+          Đề luyện {label}
         </h2>
         <p className="text-sm text-muted-foreground">
           Chọn một đề, làm bài, AI trả band ước lượng và sửa lỗi bằng tiếng Việt. Cần đăng nhập.
         </p>
       </div>
       <ol className="grid gap-3 md:grid-cols-2">
-        {prompts.map((p) => (
+        {prompts.map((p, i) => (
           <li key={p.slug}>
             <Link href={`/ielts/${level.slug}/${skill}/${p.slug}`} className={linkCard}>
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-blush-soft font-semibold text-blush-ink">
+                {i + 1}
+              </span>
               <div className="min-w-0 flex-1 space-y-1">
                 <p lang="en" className="text-lg font-semibold">
-                  {p.title}
+                  {/* The tab already says which part this is. */}
+                  {p.title.replace(/^(Task|Part) \d:\s*/, "")}
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  {p.task.replace("task", "Task ").replace("part", "Part ")} · {p.target.min}–{p.target.max} từ
+                  {p.target.min}–{p.target.max} từ
                 </p>
                 <ReviewStatusBadge status={p.meta.reviewStatus} />
               </div>
