@@ -35,17 +35,17 @@
       {
         "id": "s1",
         "speaker": "staff",
-        "text": "Good morning, Harbour Conference Centre. How can I help?"
+        "text": "Good morning, Harbour Conference Centre. How can I help? You're speaking to Carol in the events team."
       },
       {
         "id": "s2",
         "speaker": "client",
-        "text": "Hello. I'd like to enquire about hiring a room for a two-day conference in September."
+        "text": "Hello. I'd like to enquire about hiring a room for a two-day conference in September. client It's for a research network that meets once a year, and this time it's our turn to organise it."
       },
       {
         "id": "s3",
         "speaker": "staff",
-        "text": "Certainly. May I take your name?"
+        "text": "Certainly. May I take your name? staff It depends on the date, so shall I start a provisional booking?"
       },
       {
         "id": "s4",
@@ -60,57 +60,102 @@
       {
         "id": "s6",
         "speaker": "client",
-        "text": "About one hundred and eighty, although we may have a few more."
+        "text": "About one hundred and eighty, although we may have a few more. client Some people register very late, you see. client We'd also like to split into three smaller groups in the afternoons."
       },
       {
         "id": "s7",
         "speaker": "staff",
-        "text": "In that case our Atlantic Suite would be ideal. It seats two hundred and has built-in projection equipment."
+        "text": "In that case our Atlantic Suite would be ideal. It seats two hundred and has built-in projection equipment. staff It's on the ground floor, so there are no steps, and there's a hearing loop for anyone who needs it. There are three breakout rooms on the same corridor, each holding about thirty."
       },
       {
         "id": "s8",
         "speaker": "client",
-        "text": "That sounds suitable. What would the cost be for two days?"
+        "text": "Are those included in the price?"
       },
       {
         "id": "s9",
         "speaker": "staff",
-        "text": "The hire charge is four thousand two hundred pounds, which includes technical support but not catering."
+        "text": "Two of them are. The third is charged by the half day."
       },
       {
         "id": "s10",
         "speaker": "client",
-        "text": "Understood. Is there parking for delegates?"
+        "text": "That sounds suitable. What would the cost be for two days?"
       },
       {
         "id": "s11",
         "speaker": "staff",
-        "text": "There is an underground car park with three hundred spaces, at six pounds a day. Alternatively, the station is a ten-minute walk."
+        "text": "The hire charge is four thousand two hundred pounds, which includes technical support but not catering. staff A deposit of a quarter of that is due when you confirm, and the balance a month before the event. Cancellation more than two months ahead costs you only the deposit."
       },
       {
         "id": "s12",
         "speaker": "client",
-        "text": "Good. We would also need a quiet room for a registration desk."
+        "text": "Understood. Is there parking for delegates?"
       },
       {
         "id": "s13",
         "speaker": "staff",
-        "text": "The Cedar Room next to the entrance could serve that purpose at no extra cost."
+        "text": "There is an underground car park with three hundred spaces, at six pounds a day. Alternatively, the station is a ten-minute walk. staff Delegates pay at the machine before they leave, by card or cash."
       },
       {
         "id": "s14",
         "speaker": "client",
-        "text": "Excellent. Could you send the details to me by email?"
+        "text": "Good. We would also need a quiet room for a registration desk."
       },
       {
         "id": "s15",
         "speaker": "staff",
-        "text": "Of course. Please give me your address."
+        "text": "The Cedar Room next to the entrance could serve that purpose at no extra cost. staff We can set up two tables there and a board for name badges. It has a lockable cupboard, so you can leave materials there overnight."
       },
       {
         "id": "s16",
         "speaker": "client",
-        "text": "It's s.almeida, all one word, at harbourresearch dot org."
+        "text": "Excellent. Could you send the details to me by email?"
+      },
+      {
+        "id": "s17",
+        "speaker": "staff",
+        "text": "Of course. Please give me your address. staff I'll include a floor plan and our catering menus, and I'll hold the date for you for ten days without any commitment."
+      },
+      {
+        "id": "s18",
+        "speaker": "client",
+        "text": "It's s.almeida, all one word, at harbourresearch dot org. I'm usually at my desk until five if you want to phone."
+      },
+      {
+        "id": "s19",
+        "speaker": "staff",
+        "text": "Thank you, Dr Almeida. Is there anything else at this stage?"
+      },
+      {
+        "id": "s20",
+        "speaker": "client",
+        "text": "Just catering. Can we bring in an outside company?"
+      },
+      {
+        "id": "s21",
+        "speaker": "staff",
+        "text": "I'm afraid not. We have our own kitchen, though it can provide for most dietary needs if you tell us a fortnight ahead."
+      },
+      {
+        "id": "s22",
+        "speaker": "client",
+        "text": "That's reasonable. I'll discuss it with my colleagues and be in touch next week."
+      },
+      {
+        "id": "s23",
+        "speaker": "client",
+        "text": "One thing I forgot. Some of our speakers may join from abroad by video. Is that possible?"
+      },
+      {
+        "id": "s24",
+        "speaker": "staff",
+        "text": "It is. The main suite has a camera and microphones, and a technician will test the connection with your speakers beforehand if you send us their contact details. We'd suggest doing that a few days ahead, especially where there's a large time difference."
+      },
+      {
+        "id": "s25",
+        "speaker": "client",
+        "text": "That would take a weight off my mind."
       }
     ]
   },
@@ -132,7 +177,7 @@
         "ipa": "/ˈkeɪtərɪŋ/",
         "meaningVi": "dịch vụ ăn uống",
         "example": {
-          "ref": "s9",
+          "ref": "s11",
           "quote": "but not catering"
         }
       },
@@ -255,7 +300,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s9",
+        "ref": "s11",
         "quote": "four thousand two hundred pounds"
       },
       "wordLimit": "ONE WORD AND/OR A NUMBER"
@@ -271,7 +316,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s9",
+        "ref": "s11",
         "quote": "includes technical support but not catering"
       },
       "group": "Questions 6–10: Choose the correct letter, A, B or C.",
@@ -292,7 +337,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s11",
+        "ref": "s13",
         "quote": "six pounds a day"
       },
       "options": [
@@ -312,7 +357,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s11",
+        "ref": "s13",
         "quote": "a ten-minute walk"
       },
       "options": [
@@ -332,7 +377,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s13",
+        "ref": "s15",
         "quote": "The Cedar Room next to the entrance"
       },
       "options": [
@@ -352,7 +397,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s14",
+        "ref": "s16",
         "quote": "send the details to me by email"
       },
       "options": [

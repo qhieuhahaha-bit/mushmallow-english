@@ -35,77 +35,132 @@
       {
         "id": "s1",
         "speaker": "staff",
-        "text": "Good afternoon, Greenfield Council recycling office."
+        "text": "Good afternoon, Greenfield Council recycling office. You're speaking to Martin. How can I help?"
       },
       {
         "id": "s2",
         "speaker": "caller",
-        "text": "Hello, I'd like to ask about collecting some old furniture."
+        "text": "Hello, I'd like to ask about collecting some old furniture. We're redecorating our front room, and there's no space for the old things."
       },
       {
         "id": "s3",
         "speaker": "staff",
-        "text": "Certainly. Could I take your name?"
+        "text": "That's something we can help with. There are a few details I need first."
       },
       {
         "id": "s4",
-        "speaker": "caller",
-        "text": "Elena Brooks. That's B-R-O-O-K-S."
+        "speaker": "staff",
+        "text": "Certainly. Could I take your name?"
       },
       {
         "id": "s5",
+        "speaker": "caller",
+        "text": "Elena Brooks. That's B-R-O-O-K-S. I moved in last autumn, so you might find the house under the previous owner's name."
+      },
+      {
+        "id": "s6",
         "speaker": "staff",
         "text": "And your address, Ms Brooks?"
       },
       {
-        "id": "s6",
+        "id": "s7",
         "speaker": "caller",
-        "text": "Fourteen Maple Road."
+        "text": "Fourteen Maple Road. It's the house with the red door, near the end of the street, just before the church. Please tell me exactly, so that the crew bring the right vehicle."
       },
       {
-        "id": "s7",
+        "id": "s8",
         "speaker": "staff",
         "text": "What items would you like us to take?"
       },
       {
-        "id": "s8",
-        "speaker": "caller",
-        "text": "An old sofa and a wooden table."
-      },
-      {
         "id": "s9",
-        "speaker": "staff",
-        "text": "Collection is free for up to two large items. If you have more, there is a charge of eight pounds each."
+        "speaker": "caller",
+        "text": "An old sofa and a wooden table. The sofa has a tear in one arm, I should say, but the table's in good condition."
       },
       {
         "id": "s10",
+        "speaker": "staff",
+        "text": "Collection is free for up to two large items. If you have more, there is a charge of eight pounds each. Upholstered things like sofas also need their fire safety label, or the charity shop can't take them. We're hoping to get rid of them before the new furniture arrives at the end of the month."
+      },
+      {
+        "id": "s11",
+        "speaker": "caller",
+        "text": "I think there's a label underneath one of the cushions. I'll check this evening."
+      },
+      {
+        "id": "s12",
+        "speaker": "staff",
+        "text": "If there isn't one, we'll still collect it, but it'll be taken apart and the materials recycled. They won't come inside to fetch anything."
+      },
+      {
+        "id": "s13",
         "speaker": "caller",
         "text": "When can you collect them?"
       },
       {
-        "id": "s11",
-        "speaker": "staff",
-        "text": "We have a slot on Wednesday the eighteenth, between eight and noon."
-      },
-      {
-        "id": "s12",
-        "speaker": "caller",
-        "text": "That's fine. Do I need to put them outside?"
-      },
-      {
-        "id": "s13",
-        "speaker": "staff",
-        "text": "Yes, please leave them at the front of the house by seven thirty in the morning."
-      },
-      {
         "id": "s14",
+        "speaker": "staff",
+        "text": "We have a slot on Wednesday the eighteenth, between eight and noon. I'm afraid we can't give an exact time within that, as it depends on the route the lorry takes."
+      },
+      {
+        "id": "s15",
+        "speaker": "caller",
+        "text": "That's fine. Do I need to put them outside? We also run a repair workshop on the first Saturday of the month, where volunteers will show you how to mend small things yourself."
+      },
+      {
+        "id": "s16",
+        "speaker": "staff",
+        "text": "You'll get a text the evening before to remind you. Is this the best number to use?"
+      },
+      {
+        "id": "s17",
+        "speaker": "caller",
+        "text": "Yes, it is. Thank you, you've been very helpful."
+      },
+      {
+        "id": "s18",
+        "speaker": "staff",
+        "text": "Yes, please leave them at the front of the house by seven thirty in the morning. Please don't block the pavement, and if it looks like rain, cover the sofa with a sheet of plastic."
+      },
+      {
+        "id": "s19",
+        "speaker": "caller",
+        "text": "I work from home on Wednesdays, so I can keep an eye on them."
+      },
+      {
+        "id": "s20",
         "speaker": "caller",
         "text": "Thank you. Can the table be recycled?"
       },
       {
-        "id": "s15",
+        "id": "s21",
         "speaker": "staff",
-        "text": "Yes. Good wooden furniture is repaired and sold in our charity shop."
+        "text": "Yes. Good wooden furniture is repaired and sold in our charity shop. The money raised helps to pay for training places for young people."
+      },
+      {
+        "id": "s22",
+        "speaker": "caller",
+        "text": "That's nice to hear. While I'm on the phone, what about an old television?"
+      },
+      {
+        "id": "s23",
+        "speaker": "staff",
+        "text": "Not on this collection, I'm afraid. Electrical goods go to the depot on Station Lane, which is open every day except Monday."
+      },
+      {
+        "id": "s24",
+        "speaker": "caller",
+        "text": "Actually, one more thing. My neighbour has an old bed she wants to get rid of. Could you take it at the same time?"
+      },
+      {
+        "id": "s25",
+        "speaker": "staff",
+        "text": "She'd need to ring us herself, I'm afraid, because each booking is for one address. If she calls today, there may still be space on the same morning, so it's worth her trying. Mattresses are collected separately and have to be wrapped."
+      },
+      {
+        "id": "s26",
+        "speaker": "caller",
+        "text": "I'll pop next door and tell her now."
       }
     ]
   },
@@ -117,7 +172,7 @@
         "ipa": "/kəˈlekʃn/",
         "meaningVi": "việc thu gom",
         "example": {
-          "ref": "s9",
+          "ref": "s10",
           "quote": "Collection is free"
         }
       },
@@ -127,7 +182,7 @@
         "ipa": "/ˈtʃærəti/",
         "meaningVi": "từ thiện",
         "example": {
-          "ref": "s15",
+          "ref": "s21",
           "quote": "our charity shop"
         }
       },
@@ -137,7 +192,7 @@
         "ipa": "/slɒt/",
         "meaningVi": "khung giờ",
         "example": {
-          "ref": "s11",
+          "ref": "s14",
           "quote": "a slot on Wednesday"
         }
       }
@@ -172,7 +227,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s4",
+        "ref": "s5",
         "quote": "That's B-R-O-O-K-S"
       },
       "wordLimit": "ONE WORD AND/OR A NUMBER",
@@ -191,7 +246,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s6",
+        "ref": "s7",
         "quote": "Fourteen Maple Road"
       },
       "wordLimit": "ONE WORD AND/OR A NUMBER"
@@ -209,7 +264,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s8",
+        "ref": "s9",
         "quote": "a wooden table"
       },
       "wordLimit": "ONE WORD AND/OR A NUMBER"
@@ -229,7 +284,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s9",
+        "ref": "s10",
         "quote": "eight pounds each"
       },
       "wordLimit": "ONE WORD AND/OR A NUMBER"
@@ -252,7 +307,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s11",
+        "ref": "s14",
         "quote": "the eighteenth"
       },
       "wordLimit": "ONE WORD AND/OR A NUMBER"
@@ -268,7 +323,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s9",
+        "ref": "s10",
         "quote": "free for up to two large items"
       },
       "group": "Questions 6–10: Choose the correct letter, A, B or C.",
@@ -289,7 +344,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s11",
+        "ref": "s14",
         "quote": "between eight and noon"
       },
       "options": [
@@ -309,7 +364,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s13",
+        "ref": "s18",
         "quote": "at the front of the house"
       },
       "options": [
@@ -329,7 +384,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s13",
+        "ref": "s18",
         "quote": "by seven thirty"
       },
       "options": [
@@ -349,7 +404,7 @@
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s15",
+        "ref": "s21",
         "quote": "repaired and sold in our charity shop"
       },
       "options": [
