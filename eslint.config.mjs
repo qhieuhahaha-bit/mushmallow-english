@@ -13,7 +13,7 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     // Separate app with its own tooling.
-    "hanyupath/**",
+    "mushmallow-chinese/**",
   ]),
 ]);
 

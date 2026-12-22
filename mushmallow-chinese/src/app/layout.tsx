@@ -12,7 +12,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin", "latin-ext", 
 const notoSansSC = Noto_Sans_SC({ variable: "--font-noto-sc", display: "swap", preload: false });
 
 export const metadata: Metadata = {
-  title: { default: "HanYuPath: học tiếng Trung từ số 0 đến HSK 4", template: "%s · HanYuPath" },
+  title: { default: "Mushmallow Chinese: học tiếng Trung từ số 0 đến HSK 4", template: "%s · Mushmallow Chinese" },
   description:
     "Lộ trình học tiếng Trung cho người Việt: Pinyin, tập viết chữ Hán, từ vựng, ngữ pháp và thi thử HSK 1–4.",
 };

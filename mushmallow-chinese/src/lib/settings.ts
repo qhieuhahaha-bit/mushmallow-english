@@ -11,7 +11,7 @@ export function parseSettings(saved: unknown): Settings {
   };
 }
 
-export const settingsStore = createPersistentStore("hanyupath:settings", parseSettings);
+export const settingsStore = createPersistentStore("mushmallow-chinese:settings", parseSettings);
 
 export function useSettings(): Settings {
   return useStore(settingsStore, DEFAULT_SETTINGS);

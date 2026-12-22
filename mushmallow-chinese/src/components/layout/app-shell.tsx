@@ -6,10 +6,12 @@ import { BottomNav, SidebarNav } from "@/components/layout/nav";
 
 function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2.5 text-lg font-bold tracking-tight">
-      <GridMark char="汉" className="size-9" />
+    <Link href="/" className="flex items-center gap-2.5 font-bold tracking-tight">
+      <GridMark char="汉" className="size-10" />
       {/* Too narrow for the name beside the controls on the smallest phones. */}
-      <span className="max-[379px]:sr-only">HanYuPath</span>
+      <span className="leading-tight max-[379px]:sr-only">
+        Mushmallow <span className="block">Chinese</span>
+      </span>
     </Link>
   );
 }

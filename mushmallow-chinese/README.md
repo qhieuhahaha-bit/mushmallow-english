@@ -1,4 +1,4 @@
-# HanYuPath
+# Mushmallow Chinese
 
 Web app học tiếng Trung cho người Việt, từ con số 0 đến HSK 4. App độc lập với Mushmallow English ở thư mục cha: có `package.json` riêng, không dùng chung code và không cần backend.
 
@@ -7,7 +7,7 @@ Web app học tiếng Trung cho người Việt, từ con số 0 đến HSK 4. A
 Cần Node.js 20.9 trở lên.
 
 ```bash
-cd hanyupath
+cd mushmallow-chinese
 npm install
 npm run dev      # http://localhost:3000
 ```

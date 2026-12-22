@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 
 /* Separate app: do not generate classes for it here. */
-@source not "../../hanyupath";
+@source not "../../mushmallow-chinese";
 
 /* Dark mode is driven by the `.dark` class on <html> (set before paint by the theme script). */
 @custom-variant dark (&:where(.dark, .dark *));
