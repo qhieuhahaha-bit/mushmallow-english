@@ -6,11 +6,13 @@ import { ArrowRight } from "lucide-react";
 import { GridMark } from "@/components/chinese/grid-mark";
 import { Badges } from "@/components/dashboard/badges";
 import { DailyGoals } from "@/components/dashboard/daily-goals";
+import { StoryCard } from "@/components/dashboard/story-card";
 import { Button } from "@/components/ui/button";
 import { STAGES } from "@/data/levels";
 import { useToday } from "@/lib/day";
 import { countDue, countKnown, countStreak, nextStep, stageProgress, useProgress } from "@/lib/progress";
 import type { UnitOutline } from "@/types/content";
+import type { StoryOutline } from "@/types/story";
 import type { ProgressState } from "@/types/progress";
 
 const format = (n: number) => n.toLocaleString("vi-VN");
@@ -103,12 +105,13 @@ function Path({ progress }: { progress: ProgressState | null }) {
   );
 }
 
-export function Dashboard({ units }: { units: UnitOutline[] }) {
+export function Dashboard({ units, chapters }: { units: UnitOutline[]; chapters: StoryOutline[] }) {
   const progress = useProgress();
   return (
     <div className="grid gap-6">
       <ContinueCard progress={progress} units={units} />
       <DailyGoals progress={progress} />
+      <StoryCard progress={progress} chapters={chapters} />
       <Stats progress={progress} />
       <div className="mt-4 grid gap-10">
         <Path progress={progress} />

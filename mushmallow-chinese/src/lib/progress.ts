@@ -51,6 +51,7 @@ export function parseProgress(saved: unknown): ProgressState {
     exams: list(value.exams).filter(isExam) as ExamAttempt[],
     daily: entries(value.daily, isDay) as Record<DayKey, DailyCounts>,
     bestGames: entries(value.bestGames, Number.isFinite),
+    stories: list(value.stories).filter((id): id is string => typeof id === "string"),
   };
 }
 
@@ -179,6 +180,12 @@ export function recordGame(game: GameId, score: number) {
     const bestGames = { ...s.bestGames, [game]: Math.max(score, s.bestGames[game] ?? 0) };
     return withCount({ ...s, bestGames }, "games", 1, todayKey());
   });
+}
+
+export function recordStory(chapterId: string) {
+  progressStore.set((s) =>
+    withActivity(s.stories.includes(chapterId) ? s : { ...s, stories: [...s.stories, chapterId] }, todayKey()),
+  );
 }
 
 /** Saving the same sitting again replaces it: two tabs can finish it, and marking the writing changes the score. */

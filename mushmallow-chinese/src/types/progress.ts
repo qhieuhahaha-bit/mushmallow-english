@@ -67,6 +67,8 @@ export interface ProgressState {
   exams: ExamAttempt[];
   daily: Record<DayKey, DailyCounts>;
   bestGames: Partial<Record<GameId, number>>;
+  /** Ids of the story chapters read to the end. */
+  stories: string[];
 }
 
 export interface ExamAttempt {

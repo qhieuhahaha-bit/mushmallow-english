@@ -18,6 +18,7 @@ export const DAILY_GOALS: Goal[] = [
 export const GAME_POINTS = 10;
 export const ALL_GOALS_POINTS = 30;
 const LESSON_PART_POINTS = 10;
+export const STORY_POINTS = 10;
 const WRITING_POINTS = 2;
 
 export const countsOn = (state: ProgressState, day: DayKey): DailyCounts => state.daily[day] ?? NO_COUNTS;
@@ -43,7 +44,8 @@ export function countPoints(state: ProgressState): number {
     total(state, "characters") * WRITING_POINTS +
     total(state, "games") * GAME_POINTS +
     fullDays(state) * ALL_GOALS_POINTS +
-    lessonParts(state) * LESSON_PART_POINTS
+    lessonParts(state) * LESSON_PART_POINTS +
+    state.stories.length * STORY_POINTS
   );
 }
 

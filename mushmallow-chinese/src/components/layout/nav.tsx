@@ -2,15 +2,17 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, Gamepad2, House, Layers, SpellCheck2, Timer, type LucideIcon } from "lucide-react";
+import { BookHeart, BookOpen, Gamepad2, House, Layers, SpellCheck2, Timer, type LucideIcon } from "lucide-react";
 
 import { HSK_LEVELS } from "@/data/hsk-levels";
 import { cn } from "@/lib/utils";
 
-const NAV: { href: string; label: string; icon: LucideIcon }[] = [
+const NAV: { href: string; label: string; icon: LucideIcon; wideOnly?: boolean }[] = [
   { href: "/", label: "Tổng quan", icon: House },
   { href: "/nhap-mon", label: "Nhập môn", icon: SpellCheck2 },
   { href: "/hsk", label: "HSK 1–4", icon: BookOpen },
+  // Six entries fill the bottom bar on phones; there the story is reached from the home page and the lessons.
+  { href: "/truyen", label: "Truyện", icon: BookHeart, wideOnly: true },
   { href: "/on-tap", label: "Ôn tập", icon: Layers },
   { href: "/tro-choi", label: "Trò chơi", icon: Gamepad2 },
   { href: "/thi-thu", label: "Thi thử", icon: Timer },
@@ -70,7 +72,7 @@ export function BottomNav() {
       aria-label="Điều hướng chính"
       className="fixed inset-x-0 bottom-0 z-40 flex border-t bg-card pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
-      {NAV.map(({ href, label, icon: Icon }) => {
+      {NAV.filter((item) => !item.wideOnly).map(({ href, label, icon: Icon }) => {
         const active = isActive(pathname, href);
         return (
           <Link

@@ -5,9 +5,11 @@ import { ArrowLeft } from "lucide-react";
 
 import { VoiceNotice } from "@/components/chinese/speak-button";
 import { Lesson } from "@/components/lesson/lesson";
+import { ChapterLink } from "@/components/story/chapter-link";
 import { getUnits } from "@/data";
 import { parseLevel } from "@/data/hsk-levels";
 import { UNIT_OUTLINE } from "@/data/outline";
+import { STORY_OUTLINE } from "@/data/stories";
 import { getUnitNotes } from "@/data/word-notes";
 
 export const dynamicParams = false;
@@ -30,6 +32,7 @@ export async function generateMetadata({ params }: PageProps<"/hsk/[level]/[unit
 export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit]">) {
   const unit = await findUnit(params);
   if (!unit) notFound();
+  const chapter = unit.level === 1 && STORY_OUTLINE.find(({ order }) => order === unit.order);
   const next = UNIT_OUTLINE[UNIT_OUTLINE.findIndex((u) => u.id === unit.id) + 1] ?? null;
 
   return (
@@ -51,6 +54,7 @@ export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit
         <VoiceNotice />
       </div>
       <Lesson key={unit.id} unit={unit} notes={getUnitNotes(unit)} next={next} />
+      {chapter && <ChapterLink chapter={chapter} />}
     </>
   );
 }
