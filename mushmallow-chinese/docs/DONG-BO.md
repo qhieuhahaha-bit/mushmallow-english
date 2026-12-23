@@ -4,11 +4,11 @@
 
 ## 1. Tạo bảng lưu tiến độ
 
-Mở Supabase › **SQL Editor** › **New query**, dán toàn bộ nội dung file `supabase/migrations/20261222000100_chinese_progress.sql` (ở thư mục gốc của repo), dán tiếp đoạn sau vào cuối rồi bấm **Run**:
+Mở Supabase › **SQL Editor** › **New query**, dán toàn bộ nội dung file `supabase/migrations/20261224000100_chinese_progress.sql` (ở thư mục gốc của repo), dán tiếp đoạn sau vào cuối rồi bấm **Run**:
 
 ```sql
 insert into supabase_migrations.schema_migrations (version, name)
-values ('20261222000100', 'chinese_progress') on conflict do nothing;
+values ('20261224000100', 'chinese_progress') on conflict do nothing;
 ```
 
 Đoạn này báo cho công cụ cập nhật tự động biết bảng đã có. File chỉ thêm một bảng mới, không sửa bảng nào của Mushmallow English.
