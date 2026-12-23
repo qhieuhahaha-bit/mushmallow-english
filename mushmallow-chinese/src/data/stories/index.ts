@@ -3,6 +3,7 @@ import cast from "@/data/stories/cast.json";
 import hsk1 from "@/data/stories/hsk1.json";
 import hsk2 from "@/data/stories/hsk2.json";
 import hsk3 from "@/data/stories/hsk3.json";
+import hsk4 from "@/data/stories/hsk4.json";
 import { WORDS } from "@/data/words";
 import type { HskLevel } from "@/types/content";
 import type { StoryChapter, StoryOutline, StoryPart, StoryToken } from "@/types/story";
@@ -50,6 +51,12 @@ const SOURCES: Source[] = [
     title: "Ba mươi lá thư",
     summary: "Hiệu sách sắp phải chuyển đi. Lúc dọn đồ, cả nhóm tìm thấy một chiếc hộp gỗ mà ông Trần không muốn mở.",
     ...hsk3,
+  },
+  {
+    level: 4,
+    title: "Một chiếc lá",
+    summary: "Quyển sổ bị Nấm tha mất bỗng thành truyện mạng đông người đọc. Ai đang viết tiếp câu chuyện của Linh?",
+    ...hsk4,
   },
 ];
 

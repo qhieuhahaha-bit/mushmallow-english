@@ -25,6 +25,7 @@ describe("story", () => {
       expect(chapter.lines.length).toBeGreaterThanOrEqual(8);
       for (const { hanzi, pinyin, meaning } of wordsOf(chapter)) {
         expect(meaning, hanzi).not.toBe("");
+        if (hanzi === "嗯") continue; // ǹg is a syllable without a vowel
         const length = hanzi.replace(/(?<=.)儿$/, "").length;
         expect(syllables(pinyin.replace(/(?<=[^ '])r$/, "")).length, `${hanzi} ${pinyin}`).toBe(
           /^(女儿|儿子)$/.test(hanzi) ? 2 : length,
