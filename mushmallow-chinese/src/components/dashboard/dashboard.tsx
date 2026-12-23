@@ -6,6 +6,7 @@ import { ArrowRight } from "lucide-react";
 import { GridMark } from "@/components/chinese/grid-mark";
 import { Badges } from "@/components/dashboard/badges";
 import { DailyGoals } from "@/components/dashboard/daily-goals";
+import { MushroomCard } from "@/components/dashboard/mushroom-card";
 import { StoryCard } from "@/components/dashboard/story-card";
 import { Button } from "@/components/ui/button";
 import { STAGES } from "@/data/levels";
@@ -110,6 +111,7 @@ export function Dashboard({ units, chapters }: { units: UnitOutline[]; chapters:
   return (
     <div className="grid gap-6">
       <ContinueCard progress={progress} units={units} />
+      <MushroomCard progress={progress} />
       <DailyGoals progress={progress} />
       <StoryCard progress={progress} chapters={chapters} />
       <Stats progress={progress} />

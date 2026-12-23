@@ -43,6 +43,7 @@ Tạo project trên Vercel từ repo này, đặt **Root Directory** là `mushma
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
 - [x] 1.869 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
+- [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
 - [x] Truyện dài kỳ 85 chương đi cùng HSK 1, 2 và 3
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 - [x] Giai đoạn 5: kiểm tra tổng thể

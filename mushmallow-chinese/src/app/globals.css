@@ -21,6 +21,10 @@
   --border: #d5dfdc;
   --ring: #0b6b5b;
   --seal: #c23b2c;
+  /* The mushroom keeps its own colours in both themes. */
+  --mushroom-stem: #fbf1df;
+  --mushroom-face: #3a2c22;
+  --mushroom-cheek: #f2b8a0;
 }
 
 .dark {
@@ -60,6 +64,9 @@
   --color-border: var(--border);
   --color-ring: var(--ring);
   --color-seal: var(--seal);
+  --color-mushroom-stem: var(--mushroom-stem);
+  --color-mushroom-face: var(--mushroom-face);
+  --color-mushroom-cheek: var(--mushroom-cheek);
 }
 
 @layer base {
