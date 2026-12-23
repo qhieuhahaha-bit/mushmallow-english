@@ -2,6 +2,7 @@ import { getUnits } from "@/data";
 import cast from "@/data/stories/cast.json";
 import hsk1 from "@/data/stories/hsk1.json";
 import hsk2 from "@/data/stories/hsk2.json";
+import hsk3 from "@/data/stories/hsk3.json";
 import { WORDS } from "@/data/words";
 import type { HskLevel } from "@/types/content";
 import type { StoryChapter, StoryOutline, StoryPart, StoryToken } from "@/types/story";
@@ -43,6 +44,12 @@ const SOURCES: Source[] = [
     title: "Quyển sổ màu đỏ",
     summary: "Quyển sổ thứ hai toàn tranh vẽ một cô gái không có mắt. Ai đã vẽ, và cô gái đó là ai?",
     ...hsk2,
+  },
+  {
+    level: 3,
+    title: "Ba mươi lá thư",
+    summary: "Hiệu sách sắp phải chuyển đi. Lúc dọn đồ, cả nhóm tìm thấy một chiếc hộp gỗ mà ông Trần không muốn mở.",
+    ...hsk3,
   },
 ];
 
