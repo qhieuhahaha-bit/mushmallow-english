@@ -37,6 +37,7 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner/listening/ib-listening-history-of-tea", heading: /^The History of Tea$/ },
   { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
   { path: "/ielts/advanced/reading/ad-reading-test-2", heading: /^Reading Test 2$/ },
+  { path: "/ielts/upper-intermediate/listening/iu-listening-test-3", heading: /^Listening Test 3/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },
   { path: "/settings", heading: /Cài đặt/ },
@@ -586,4 +587,21 @@ test("IELTS writing and speaking are split by task and part", async ({ page }) =
   await page.getByRole("tab", { name: /Part 3/ }).click();
   await expect(page.getByRole("heading", { name: "Hướng dẫn Part 3" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Hướng dẫn Part 1" })).toHaveCount(0);
+});
+
+test("a listening test has a map to label and questions with two answers", async ({ page }) => {
+  await page.goto("/ielts/beginner/listening/ib-listening-test-3");
+  await page.getByRole("tab", { name: /Part 2/ }).click();
+  await expect(page.getByRole("img", { name: /Plan of a campsite/ })).toBeVisible();
+
+  const pair = page.getByRole("group", { name: "Câu 11, 12" });
+  await pair.getByRole("checkbox", { name: /more trees/ }).click();
+  await pair.getByRole("checkbox", { name: /swimming pool/ }).click();
+  await expect(pair.getByRole("checkbox", { name: /larger tents/ })).toBeDisabled();
+  await expect(page.getByRole("tab", { name: /Part 2/ })).toContainText("2/10");
+  await pair.getByRole("checkbox", { name: /swimming pool/ }).click();
+  await expect(pair.getByRole("checkbox", { name: /larger tents/ })).toBeEnabled();
+
+  await page.getByRole("combobox", { name: "Câu 15" }).selectOption("B");
+  await expect(page.getByRole("tab", { name: /Part 2/ })).toContainText("2/10");
 });

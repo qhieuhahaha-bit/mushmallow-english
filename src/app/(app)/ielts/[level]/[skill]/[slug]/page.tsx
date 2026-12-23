@@ -30,7 +30,7 @@ import {
   type IeltsTest,
   type IeltsTopic,
 } from "@/lib/content/ielts";
-import { toPublicQuestion } from "@/lib/content/repository";
+import { publicQuestions } from "@/lib/content/repository";
 import { findPrompt, promptsFor } from "@/lib/content/prompts";
 import { PromptView } from "@/components/ai/prompt-view";
 import { findTest } from "@/lib/content/tests";
@@ -169,7 +169,7 @@ function LessonView({ r }: { r: Extract<Resolved, { kind: "lesson" }> }) {
             </h2>
             {q.instructions && <p className="text-muted-foreground">{q.instructions}</p>}
           </div>
-          <ExerciseRunner slug={q.slug} questions={q.questions.map(toPublicQuestion)} />
+          <ExerciseRunner slug={q.slug} questions={publicQuestions(q)} />
         </section>
       ))}
 
@@ -313,7 +313,7 @@ function TopicView({ r }: { r: Extract<Resolved, { kind: "topic" }> }) {
 
 function PracticeView({ r }: { r: Extract<Resolved, { kind: "practice" }> }) {
   const { exercise, level } = r;
-  const questions = exercise.questions.map(toPublicQuestion);
+  const questions = publicQuestions(exercise);
   return (
     <>
       <PageHeader

@@ -331,6 +331,29 @@ export const questionSchema = z.discriminatedUnion("type", [
       message: "đáp án phải là một trong các lựa chọn",
       path: ["answer"],
     }),
+  z
+    .object({
+      ...questionBase,
+      /**
+       * One answer of a "Choose TWO letters" set: write one question per number,
+       * one after another, with the same prompt and options (see multi-select.ts).
+       */
+      type: z.literal("multi_select"),
+      prompt: text,
+      options: z.array(text).min(4).max(8),
+      answer: text,
+    })
+    .refine((q) => q.options.includes(q.answer), {
+      message: "đáp án phải là một trong các lựa chọn",
+      path: ["answer"],
+    }),
+  z.object({
+    ...questionBase,
+    /** A place to find on the exercise's `map`; the answer is a letter printed there. */
+    type: z.literal("map_labelling"),
+    prompt: text,
+    answer: z.string().regex(/^[A-L]$/, { message: "đáp án là một chữ cái trên bản đồ" }),
+  }),
   z.object({
     ...questionBase,
     type: z.enum([
@@ -407,6 +430,51 @@ export const listeningSchema = z.object({
 });
 export type Listening = z.infer<typeof listeningSchema>;
 
+/** The map or plan of a labelling task. Units: the drawing is 100 wide and `height` high. */
+export const mapSchema = z.object({
+  title: text,
+  /** What is printed on the map, for screen readers. Must not say which letter is which place. */
+  description: text,
+  height: z.number().min(30).max(100),
+  north: z.boolean().default(true),
+  lines: z
+    .array(
+      z.object({
+        kind: z.enum(["road", "path", "river"]),
+        width: z.number().positive().default(4),
+        points: z.array(z.tuple([z.number(), z.number()])).min(2),
+      }),
+    )
+    .default([]),
+  areas: z
+    .array(
+      z.object({
+        kind: z.enum(["building", "green", "water", "paved"]),
+        x: z.number(),
+        y: z.number(),
+        w: z.number().positive(),
+        h: z.number().positive(),
+      }),
+    )
+    .default([]),
+  /** Printed names; "\n" starts a new line. */
+  labels: z.array(z.object({ text, x: z.number(), y: z.number() })).default([]),
+  /** The lettered places to choose from, in order A, B, C… `x`, `y` is the centre. */
+  markers: z
+    .array(
+      z.object({
+        letter: z.string().regex(/^[A-L]$/),
+        x: z.number(),
+        y: z.number(),
+        w: z.number().positive().default(9),
+        h: z.number().positive().default(7),
+      }),
+    )
+    .min(5)
+    .max(12),
+});
+export type MapFigure = z.infer<typeof mapSchema>;
+
 /** Where an example sits in the text: a paragraph letter or a listening segment id, and the exact words. */
 const quoteRef = z.object({ ref: z.string(), quote: text });
 
@@ -462,6 +530,8 @@ export const exerciseFileSchema = z.object({
   part: z.number().int().min(1).max(4).optional(),
   passage: passageSchema.optional(),
   listening: listeningSchema.optional(),
+  /** Map or plan for the map_labelling questions. */
+  map: mapSchema.optional(),
   /** Vocabulary and structures from the passage or script (IELTS skills). */
   study: studyNotesSchema.optional(),
   meta: contentMetaSchema,

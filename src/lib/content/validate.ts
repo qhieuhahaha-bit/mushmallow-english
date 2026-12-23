@@ -4,6 +4,7 @@
  * bundle that the seed script and the site both read. Pure: unit-tested and
  * shared by `npm run content:validate`, `npm run content:seed` and the pages.
  */
+import { KEY_SEPARATOR, multiSet } from "./multi-select";
 import {
   contentFileSchema,
   type Block,
@@ -227,6 +228,25 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
             });
           }
         }
+        const set = multiSet(file.questions, i);
+        if (set && q.type === "multi_select") {
+          const where = `questions[${i}]`;
+          const before = file.questions.slice(set.start, i);
+          if (set.size < 2) problems.push({ path, where, message: "câu chọn nhiều đáp án cần ít nhất 2 câu liền nhau" });
+          if (before.some((p) => p.answer === q.answer)) {
+            problems.push({ path, where: `${where}.answer`, message: `đáp án "${q.answer}" bị lặp trong cùng nhóm` });
+          }
+          if (q.options.some((o) => o.includes(KEY_SEPARATOR))) {
+            problems.push({ path, where: `${where}.options`, message: `lựa chọn không được chứa "${KEY_SEPARATOR}"` });
+          }
+        }
+        if (q.type === "map_labelling" && !file.map?.markers.some((m) => m.letter === q.answer)) {
+          problems.push({
+            path,
+            where: `questions[${i}].answer`,
+            message: file.map ? `bản đồ không có chữ ${q.answer}` : "câu này cần có map",
+          });
+        }
         if (q.type === "odd_pronunciation" && !q.options.every((o) => /\[\[.+\]\]/.test(o))) {
           problems.push({ path, where: `questions[${i}].options`, message: "đánh dấu phần cần so sánh bằng [[ ]]" });
         }
@@ -243,6 +263,12 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
           if (!target?.text.includes(ex.quote)) {
             problems.push({ path, where, message: `ví dụ "${ex.quote}" không có trong đoạn ${ex.ref}` });
           }
+        }
+      }
+      if (file.map) {
+        const letters = file.map.markers.map((m) => m.letter).join("");
+        if (letters !== "ABCDEFGHIJKL".slice(0, letters.length)) {
+          problems.push({ path, where: "map.markers", message: "các chữ trên bản đồ phải theo thứ tự A, B, C…" });
         }
       }
       if (file.focus === "reading" && !file.passage) {
