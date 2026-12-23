@@ -37,6 +37,7 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner/listening/ib-listening-history-of-tea", heading: /^The History of Tea$/ },
   { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
   { path: "/ielts/advanced/reading/ad-reading-test-2", heading: /^Reading Test 2$/ },
+  { path: "/ielts/intermediate/reading/ii-reading-test-3", heading: /^Reading Test 3$/ },
   { path: "/ielts/upper-intermediate/listening/iu-listening-test-3", heading: /^Listening Test 3/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },
