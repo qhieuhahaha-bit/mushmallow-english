@@ -1,0 +1,84 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "advanced",
+  "slug": "ad-wp-t1-birth-death-rates",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Births, deaths and arrivals",
+  "position": 41,
+  "text": "The line graph shows births, deaths and arrivals from abroad per 1,000 people in one country between 1960 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "line",
+    "caption": "Births, deaths and arrivals from abroad in one country",
+    "unit": "Per 1,000 people",
+    "headers": [
+      "Year",
+      "Births",
+      "Deaths",
+      "Arrivals"
+    ],
+    "rows": [
+      [
+        "1960",
+        "22",
+        "11.5",
+        "1"
+      ],
+      [
+        "1970",
+        "18",
+        "11",
+        "1.5"
+      ],
+      [
+        "1980",
+        "14",
+        "10.5",
+        "2.5"
+      ],
+      [
+        "1990",
+        "12.5",
+        "10",
+        "4"
+      ],
+      [
+        "2000",
+        "10.5",
+        "9.5",
+        "7.5"
+      ],
+      [
+        "2010",
+        "9.5",
+        "9.5",
+        "11"
+      ],
+      [
+        "2020",
+        "8",
+        "11",
+        "9"
+      ]
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

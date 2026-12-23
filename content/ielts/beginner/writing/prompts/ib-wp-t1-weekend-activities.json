@@ -7,8 +7,9 @@
   "task": "task1",
   "title": "Task 1: Weekend activities",
   "position": 20,
-  "text": "The table shows how many hours per weekend four students spend on different activities.\n\nWrite a short report describing the main points.\n\nWrite at least 100 words.",
+  "text": "The table shows how many hours per weekend four students spend on different activities.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
   "visual": {
+    "type": "table",
     "caption": "Hours per weekend",
     "headers": [
       "Student",
@@ -44,8 +45,8 @@
     ]
   },
   "target": {
-    "min": 100,
-    "max": 150
+    "min": 150,
+    "max": 200
   },
   "timeLimitMin": 20,
   "meta": {

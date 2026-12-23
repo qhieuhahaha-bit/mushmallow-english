@@ -1,0 +1,85 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "upper-intermediate",
+  "slug": "iu-wp-t1-unemployment-rates",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Unemployment in four regions",
+  "position": 41,
+  "text": "The line graph shows the unemployment rate in four regions of one country between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "line",
+    "caption": "Unemployment rate in four regions",
+    "unit": "% of workforce",
+    "headers": [
+      "Year",
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "rows": [
+      [
+        "2000",
+        "9.5",
+        "4",
+        "6",
+        "5.5"
+      ],
+      [
+        "2004",
+        "8",
+        "4.5",
+        "6.5",
+        "5"
+      ],
+      [
+        "2008",
+        "7",
+        "5",
+        "6",
+        "5.5"
+      ],
+      [
+        "2012",
+        "11",
+        "7.5",
+        "12.5",
+        "8"
+      ],
+      [
+        "2016",
+        "8.5",
+        "5",
+        "9",
+        "7"
+      ],
+      [
+        "2020",
+        "6",
+        "4.5",
+        "5",
+        "7.5"
+      ]
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

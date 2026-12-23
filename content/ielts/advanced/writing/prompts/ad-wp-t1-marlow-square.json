@@ -1,0 +1,307 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "advanced",
+  "slug": "ad-wp-t1-marlow-square",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: The redevelopment of a town centre",
+  "position": 43,
+  "text": "The maps show the centre of a town called Marlow Square in 2005 and today, after redevelopment.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "maps",
+    "caption": "A town centre before and after redevelopment",
+    "maps": [
+      {
+        "title": "Marlow Square in 2005",
+        "description": "A river runs from north to south on the right-hand side, crossed by one road bridge. A main road runs from west to east through the middle and over the bridge. North of the road are a bus station on the left and a large car park in the centre. South of the road are a row of small shops on the left and a factory in the centre. East of the river there are warehouses to the north and empty land to the south.",
+        "height": 64,
+        "north": true,
+        "lines": [
+          {
+            "kind": "river",
+            "width": 7,
+            "points": [
+              [
+                72,
+                0
+              ],
+              [
+                72,
+                64
+              ]
+            ]
+          },
+          {
+            "kind": "road",
+            "width": 4,
+            "points": [
+              [
+                0,
+                32
+              ],
+              [
+                100,
+                32
+              ]
+            ]
+          }
+        ],
+        "areas": [
+          {
+            "kind": "building",
+            "x": 5,
+            "y": 8,
+            "w": 20,
+            "h": 14
+          },
+          {
+            "kind": "paved",
+            "x": 33,
+            "y": 6,
+            "w": 30,
+            "h": 18
+          },
+          {
+            "kind": "building",
+            "x": 5,
+            "y": 40,
+            "w": 24,
+            "h": 8
+          },
+          {
+            "kind": "building",
+            "x": 36,
+            "y": 40,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "kind": "building",
+            "x": 78,
+            "y": 13,
+            "w": 20,
+            "h": 13
+          },
+          {
+            "kind": "green",
+            "x": 81,
+            "y": 40,
+            "w": 15,
+            "h": 18
+          }
+        ],
+        "labels": [
+          {
+            "text": "Bus station",
+            "x": 15,
+            "y": 16
+          },
+          {
+            "text": "Car park",
+            "x": 48,
+            "y": 16
+          },
+          {
+            "text": "Shops",
+            "x": 17,
+            "y": 45
+          },
+          {
+            "text": "Factory",
+            "x": 49,
+            "y": 50
+          },
+          {
+            "text": "Warehouses",
+            "x": 88,
+            "y": 20.7
+          },
+          {
+            "text": "Empty\nland",
+            "x": 88.5,
+            "y": 48
+          },
+          {
+            "text": "River",
+            "x": 72,
+            "y": 39
+          }
+        ]
+      },
+      {
+        "title": "Marlow Square today",
+        "description": "The river is unchanged, but a footbridge has been added south of the road bridge. The main road, including its bridge, is now a pedestrian street, and traffic uses a new road with its own bridge along the northern edge. The bus station remains. A public square has replaced the car park. South of the pedestrian street, the shops remain and a university building has replaced the factory. East of the river, the warehouses are now apartments and the empty land is now a park.",
+        "height": 64,
+        "north": true,
+        "lines": [
+          {
+            "kind": "river",
+            "width": 7,
+            "points": [
+              [
+                72,
+                0
+              ],
+              [
+                72,
+                64
+              ]
+            ]
+          },
+          {
+            "kind": "road",
+            "width": 4,
+            "points": [
+              [
+                0,
+                3
+              ],
+              [
+                100,
+                3
+              ]
+            ]
+          },
+          {
+            "kind": "path",
+            "width": 1.6,
+            "points": [
+              [
+                0,
+                32
+              ],
+              [
+                100,
+                32
+              ]
+            ]
+          },
+          {
+            "kind": "path",
+            "width": 1.2,
+            "points": [
+              [
+                62,
+                54
+              ],
+              [
+                81,
+                54
+              ]
+            ]
+          }
+        ],
+        "areas": [
+          {
+            "kind": "building",
+            "x": 5,
+            "y": 10,
+            "w": 20,
+            "h": 14
+          },
+          {
+            "kind": "paved",
+            "x": 33,
+            "y": 10,
+            "w": 30,
+            "h": 14
+          },
+          {
+            "kind": "building",
+            "x": 5,
+            "y": 40,
+            "w": 24,
+            "h": 8
+          },
+          {
+            "kind": "building",
+            "x": 36,
+            "y": 40,
+            "w": 26,
+            "h": 18
+          },
+          {
+            "kind": "building",
+            "x": 78,
+            "y": 13,
+            "w": 20,
+            "h": 13
+          },
+          {
+            "kind": "green",
+            "x": 81,
+            "y": 40,
+            "w": 15,
+            "h": 18
+          }
+        ],
+        "labels": [
+          {
+            "text": "Bus station",
+            "x": 15,
+            "y": 18
+          },
+          {
+            "text": "Public square",
+            "x": 48,
+            "y": 18
+          },
+          {
+            "text": "Shops",
+            "x": 17,
+            "y": 45
+          },
+          {
+            "text": "University",
+            "x": 49,
+            "y": 50
+          },
+          {
+            "text": "Apartments",
+            "x": 88,
+            "y": 20.7
+          },
+          {
+            "text": "Park",
+            "x": 88.5,
+            "y": 50
+          },
+          {
+            "text": "River",
+            "x": 72,
+            "y": 39
+          },
+          {
+            "text": "Pedestrian street",
+            "x": 30,
+            "y": 30
+          },
+          {
+            "text": "Footbridge",
+            "x": 71.6,
+            "y": 51
+          }
+        ]
+      }
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

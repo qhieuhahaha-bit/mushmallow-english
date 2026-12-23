@@ -1,0 +1,44 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "intermediate",
+  "slug": "ii-wp-t1-glass-recycling",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: How glass bottles are recycled",
+  "position": 43,
+  "text": "The diagram shows how used glass bottles are recycled.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "process",
+    "caption": "Recycling glass bottles",
+    "steps": [
+      "Used bottles left at collection point",
+      "Lorry takes bottles to recycling plant",
+      "Bottles washed with high-pressure water",
+      "Glass sorted by colour: clear, green, brown",
+      "Glass crushed into small pieces",
+      "Pieces melted in furnace (about 1,500°C)",
+      "Liquid glass shaped in moulds",
+      "New bottles filled at drinks factory",
+      "Bottles sold in shops"
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
