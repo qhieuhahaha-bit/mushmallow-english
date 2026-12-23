@@ -4,7 +4,7 @@ import { TestView } from "@/components/ielts/test-view";
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
 import { partNumber } from "@/lib/content/ielts";
-import { toPublicQuestion } from "@/lib/content/repository";
+import { publicQuestions } from "@/lib/content/repository";
 import { programOfLevel } from "@/lib/content/schema";
 import { TEST_TYPE_LABEL, type LoadedTest } from "@/lib/content/tests";
 
@@ -38,7 +38,7 @@ export function TestPage({ test, levelLabel }: { test: LoadedTest; levelLabel: s
             slug: e.slug,
             number: partNumber(e) ?? 0,
             title: e.title,
-            questions: e.questions.map(toPublicQuestion),
+            questions: publicQuestions(e),
             passage: e.passage,
             listening: e.listening,
             study: e.study,
@@ -53,7 +53,7 @@ export function TestPage({ test, levelLabel }: { test: LoadedTest; levelLabel: s
             title: e.title,
             instructions: e.instructions,
             passage: e.passage,
-            questions: e.questions.map(toPublicQuestion),
+            questions: publicQuestions(e),
           }))}
         />
       )}

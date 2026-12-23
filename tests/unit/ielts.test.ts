@@ -4,6 +4,7 @@ vi.mock("server-only", () => ({}));
 
 import { ieltsLessons, ieltsPractice, ieltsSkillCount, ieltsTests, ieltsTopics, partNumber } from "@/lib/content/ielts";
 import { getBundle, toPublicQuestion } from "@/lib/content/repository";
+import { isKeyText, multiSet, toggleChoice } from "@/lib/content/multi-select";
 import { questionSchema } from "@/lib/content/schema";
 import { validateContent } from "@/lib/content/validate";
 import { formatInterval, schedule } from "@/lib/learning/srs";
@@ -35,11 +36,11 @@ describe("IELTS content", () => {
   it("never sends answers, explanations or evidence to the browser", () => {
     for (const e of getBundle().exercises.filter((x) => x.passage || x.listening)) {
       for (const q of e.questions) {
-        const pub = JSON.stringify(toPublicQuestion(q));
+        const pub = JSON.stringify(toPublicQuestion(q, e.map));
         expect(pub).not.toContain("explanation");
         expect(pub).not.toContain("evidence");
         // Check field names, not text: an option may itself be the word "answer".
-        expect(Object.keys(toPublicQuestion(q))).not.toContain("answer");
+        expect(Object.keys(toPublicQuestion(q, e.map))).not.toContain("answer");
       }
     }
   });
@@ -188,6 +189,73 @@ describe("IELTS full tests", () => {
     expect(validateContent([...files, { path: "t.json", data: test(["p1", "p2"]) }]).problems).toEqual([]);
     const wrong = validateContent([...files, { path: "t.json", data: test(["p2", "p1", "nope"]) }]).problems;
     expect(wrong.map((p) => p.where)).toEqual(["parts[1]", "parts[2]"]);
+  });
+});
+
+describe("choose TWO letters and map labelling", () => {
+  const multi = (key: string, answer: string, prompt = "Which TWO?") => ({
+    key,
+    type: "multi_select",
+    prompt,
+    options: ["v", "w", "x", "y", "z"],
+    answer,
+    explanationVi: "x",
+  });
+  const markers = "ABCDE".split("").map((letter, i) => ({ letter, x: 10 * i, y: 10 }));
+  const file = (questions: unknown[], map?: unknown) => ({
+    kind: "exercise",
+    level: "beginner",
+    slug: "t-listen",
+    title: "T",
+    focus: "listening",
+    meta,
+    listening: {
+      section: 2,
+      contextVi: "x",
+      speakers: [{ id: "a", name: "A", gender: "female" }],
+      segments: [{ id: "s1", speaker: "a", text: "Hello." }],
+    },
+    map,
+    questions,
+  });
+  const problems = (questions: unknown[], map?: unknown) =>
+    validateContent([{ path: "t.json", data: file(questions, map) }]).problems.map((p) => p.where);
+
+  it("groups consecutive questions with the same prompt into one set", () => {
+    const list = [multi("k-1", "v"), multi("k-2", "x"), multi("k-3", "v", "Other?"), multi("k-4", "w", "Other?")];
+    expect(list.map((_, i) => multiSet(list, i)?.start)).toEqual([0, 0, 2, 2]);
+    expect(multiSet(list, 1)?.size).toBe(2);
+    expect(multiSet([{ type: "mcq", prompt: "x" }], 0)).toBeNull();
+  });
+
+  it("never lets more letters be chosen than the question asks for", () => {
+    expect(toggleChoice(["c"], "a", 2)).toEqual(["a", "c"]);
+    expect(toggleChoice(["a", "c"], "b", 2)).toEqual(["a", "c"]);
+    expect(toggleChoice(["a", "c"], "a", 2)).toEqual(["c"]);
+    expect(isKeyText("multi_select", "v / x", "x")).toBe(true);
+    expect(isKeyText("mcq", "v / x", "x")).toBe(false);
+  });
+
+  it("reports a lone or repeated answer and a letter missing from the map", () => {
+    expect(problems([multi("k-1", "v"), multi("k-2", "x")])).toEqual([]);
+    expect(problems([multi("k-1", "v")])).toEqual(["questions[0]"]);
+    expect(problems([multi("k-1", "v"), multi("k-2", "v")])).toEqual(["questions[1].answer"]);
+    const place = (answer: string) => ({ key: "k-1", type: "map_labelling", prompt: "café", answer, explanationVi: "x" });
+    const map = { title: "Plan", description: "A plan.", height: 60, markers };
+    expect(problems([place("E")], map)).toEqual([]);
+    expect(problems([place("F")], map)).toEqual(["questions[0].answer"]);
+    expect(problems([place("A")])).toEqual(["questions[0].answer"]);
+  });
+
+  it("every Listening Test 3 has a map and two-answer questions", () => {
+    for (const level of ["beginner", "intermediate", "upper-intermediate", "advanced"] as const) {
+      const test = ieltsTests(level, "listening").find((t) => t.slug.endsWith("listening-test-3"));
+      const types = test?.partFiles.flatMap((e) => e.questions.map((q) => q.type)) ?? [];
+      expect(types).toHaveLength(40);
+      expect(types.filter((t) => t === "map_labelling")).toHaveLength(6);
+      expect(types.filter((t) => t === "multi_select").length % 2).toBe(0);
+      expect(types).toContain("multi_select");
+    }
   });
 });
 

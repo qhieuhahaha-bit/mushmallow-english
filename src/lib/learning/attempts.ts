@@ -4,7 +4,7 @@ import { cache } from "react";
 
 import type { GradedQuestion } from "@/lib/learning/actions";
 import { getCurrentUser } from "@/lib/auth/dal";
-import { getBundle, toPublicQuestion } from "@/lib/content/repository";
+import { getBundle, publicQuestions } from "@/lib/content/repository";
 import type { ExerciseFile as Exercise, Question } from "@/lib/content/schema";
 import { findTest, type LoadedTest } from "@/lib/content/tests";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
@@ -96,7 +96,7 @@ export function displayAnswer(q: Question): string {
 export interface AttemptReview {
   attempt: AttemptSummary;
   test: LoadedTest | null;
-  sections: { slug: string; title: string; exercise: Exercise; questions: ReturnType<typeof toPublicQuestion>[] }[];
+  sections: { slug: string; title: string; exercise: Exercise; questions: ReturnType<typeof publicQuestions> }[];
   graded: Record<string, GradedQuestion>;
   flagged: string[];
 }
@@ -149,7 +149,7 @@ export async function getAttemptReview(id: string): Promise<AttemptReview | null
       slug: e.slug,
       title: e.title,
       exercise: e,
-      questions: e.questions.map(toPublicQuestion),
+      questions: publicQuestions(e),
     })),
     graded,
     flagged: [...byKey].filter(([, a]) => a.flagged).map(([k]) => k),

@@ -165,6 +165,24 @@ begin
   exception when sqlstate '28000' then null;
   end;
   raise notice 'ok - mistake review schedule';
+  -- "Choose TWO letters" (answers b and d): one mark per correct letter, in any
+  -- order, and the same letter never earns two marks.
+  if (select array_agg((public.grade_exercise('ib-listening-test-3-part-2', t.r::jsonb) ->> 'score')::numeric::int order by t.n) from (values
+        (1, '{"t3l-ib-l2-01":"b","t3l-ib-l2-02":"d"}'), (2, '{"t3l-ib-l2-01":"d","t3l-ib-l2-02":"b"}'),
+        (3, '{"t3l-ib-l2-01":"b","t3l-ib-l2-02":"b"}'), (4, '{"t3l-ib-l2-01":"a","t3l-ib-l2-02":"d"}'),
+        (5, '{"t3l-ib-l2-02":"d"}'), (6, '{"t3l-ib-l2-05":"b"}'), (7, '{}')) t(n, r)) <> '{2,2,1,1,1,1,0}'::int[]
+    then raise exception 'MULTI SELECT TEST FAILED: marks'; end if;
+  if (select r -> 'results' -> 0 ->> 'answer' from (select public.grade_test('ib-listening-test-3', '{}') r) x) <> 'Barton'
+    or (select e ->> 'answer' from jsonb_array_elements(public.grade_exercise('ib-listening-test-3-part-2', '{}') -> 'results') e
+        where e ->> 'key' = 't3l-ib-l2-02') <> 'lights along the paths / more trees'
+    then raise exception 'MULTI SELECT TEST FAILED: answer text'; end if;
+  perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000c1","role":"authenticated"}', true);
+  perform public.grade_test('ib-listening-test-3', '{"t3l-ib-l2-01":"d","t3l-ib-l2-02":"a"}');
+  if (public.review_mistake('t3l-ib-l2-02', 'c') ->> 'correct')::boolean
+    or not (public.review_mistake('t3l-ib-l2-02', 'b') ->> 'correct')::boolean
+    then raise exception 'MULTI SELECT TEST FAILED: mistake review'; end if;
+  perform set_config('request.jwt.claims', '{}', true);
+  raise notice 'ok - choose TWO letters';
 end;
 $$;
 SQL

@@ -3,7 +3,8 @@
  * upserts. Rows are matched by natural keys (slug, headword, question key),
  * so the script can be re-run and works the same on any database.
  */
-import { OPTION_IDS, programOfLevel, type ContentMeta, type Question } from "../../src/lib/content/schema";
+import { multiSet } from "../../src/lib/content/multi-select";
+import { OPTION_IDS, programOfLevel, type ContentMeta, type ExerciseFile, type Question } from "../../src/lib/content/schema";
 import type { ContentBundle, Topic } from "../../src/lib/content/validate";
 
 const lit = (v: string | number | null | undefined): string =>
@@ -46,7 +47,7 @@ values (${lit(entityType)}, ${idExpr}, (select id from public.sources where titl
 }
 
 /** What goes into questions.stem / options and answer_keys.accepted. */
-export function questionRow(q: Question) {
+export function questionRow(q: Question, i: number, ex: Pick<ExerciseFile, "questions" | "map">) {
   switch (q.type) {
     case "mcq":
     case "odd_pronunciation":
@@ -74,6 +75,28 @@ export function questionRow(q: Question) {
         options: q.options.map((text, i) => ({ id: OPTION_IDS[i], text })),
         accepted: { kind: "choice", value: OPTION_IDS[q.options.indexOf(q.answer)] },
       };
+    case "multi_select": {
+      // Any correct letter earns the mark once: `before` lists the numbers of the set that come first.
+      const { start, size } = multiSet(ex.questions, i)!;
+      const set = ex.questions.slice(start, start + size);
+      return {
+        stem: { text: q.prompt },
+        options: q.options.map((text, j) => ({ id: OPTION_IDS[j], text })),
+        accepted: {
+          kind: "set",
+          values: set.map((s) => OPTION_IDS[q.options.indexOf(String(s.answer))]),
+          before: ex.questions.slice(start, i).map((s) => s.key),
+        },
+      };
+    }
+    case "map_labelling": {
+      const letters = ex.map!.markers.map((m) => m.letter);
+      return {
+        stem: { text: q.prompt },
+        options: letters.map((text, j) => ({ id: OPTION_IDS[j], text })),
+        accepted: { kind: "choice", value: OPTION_IDS[letters.indexOf(q.answer)] },
+      };
+    }
     case "gap_fill":
     case "word_form":
     case "sentence_completion":
@@ -204,7 +227,7 @@ on conflict (slug) do update set lesson_id = excluded.lesson_id, level_id = excl
       `delete from public.questions where exercise_id = ${exId} and key not in (${ex.questions.map((q) => lit(q.key)).join(", ")});`,
     );
     ex.questions.forEach((q, position) => {
-      const row = questionRow(q);
+      const row = questionRow(q, position, ex);
       sql.push(`insert into public.questions (key, exercise_id, position, type, stem, options, points, difficulty, skill_tags)
 values (${lit(q.key)}, ${exId}, ${position}, ${lit(q.type)}, ${json(row.stem)}, ${row.options ? json(row.options) : "null"}, ${q.points}, ${q.difficulty}, ${textArray(q.skillTags)})
 on conflict (key) do update set exercise_id = excluded.exercise_id, section_id = null, position = excluded.position, type = excluded.type,

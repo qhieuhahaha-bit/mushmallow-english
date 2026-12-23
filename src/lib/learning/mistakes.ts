@@ -22,7 +22,7 @@ export interface MistakeItem {
 const questionIndex = cache(() => {
   const map = new Map<string, { exercise: { slug: string; title: string }; question: ReturnType<typeof toPublicQuestion> }>();
   for (const e of getBundle().exercises) {
-    for (const q of e.questions) map.set(q.key, { exercise: { slug: e.slug, title: e.title }, question: toPublicQuestion(q) });
+    for (const q of e.questions) map.set(q.key, { exercise: { slug: e.slug, title: e.title }, question: toPublicQuestion(q, e.map) });
   }
   return map;
 });
