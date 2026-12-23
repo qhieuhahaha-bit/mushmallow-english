@@ -17,7 +17,9 @@ export function ChapterList({ chapters }: { chapters: StoryOutline[] }) {
             href={chapterHref(chapter)}
             className="flex items-center gap-4 rounded-xl px-4 py-3 transition-colors outline-none hover:bg-accent focus-visible:ring-[3px] focus-visible:ring-ring/60"
           >
-            <span className="w-8 shrink-0 text-right text-xl font-bold text-primary tabular-nums">{chapter.order}</span>
+            <span className="w-8 shrink-0 text-right text-xl font-bold text-primary tabular-nums">
+              {chapter.number}
+            </span>
             <span className="min-w-0 flex-1">
               <span className="block font-semibold">{chapter.titleVi}</span>
               <span lang="zh-CN" className="block text-muted-foreground">

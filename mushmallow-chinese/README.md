@@ -43,7 +43,7 @@ Tạo project trên Vercel từ repo này, đặt **Root Directory** là `mushma
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
 - [x] 1.869 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
-- [x] Truyện dài kỳ 26 chương đi cùng HSK 1
+- [x] Truyện dài kỳ 44 chương đi cùng HSK 1 và HSK 2
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 - [x] Giai đoạn 5: kiểm tra tổng thể
 
@@ -67,7 +67,7 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 
 ## Truyện
 
-- Nội dung ở `src/data/stories/hsk1.json`: mỗi câu là danh sách `[chữ, pinyin]`, dấu câu để riêng. Nghĩa lấy từ kho từ vựng; tên riêng và nghĩa theo ngữ cảnh ghi ở `names` và `glossary` cùng file. Từ nào không có nghĩa thì build sẽ báo lỗi.
+- Mỗi cấp một phần, ở `src/data/stories/hskN.json`; nhân vật và tên riêng ở `cast.json`. Mỗi câu là danh sách `[chữ, pinyin]`, dấu câu để riêng. Nghĩa lấy từ kho từ vựng; nghĩa khác theo ngữ cảnh thì ghi thêm phần tử thứ ba, hoặc ở `glossary` cho cả phần. Từ nào không có nghĩa thì build sẽ báo lỗi.
 
 ## Quy ước
 

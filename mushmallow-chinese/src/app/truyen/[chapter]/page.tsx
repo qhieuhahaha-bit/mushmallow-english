@@ -10,18 +10,18 @@ import { getChapter, STORY_OUTLINE, STORY_TITLE } from "@/data/stories";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return STORY_OUTLINE.map(({ order }) => ({ chapter: String(order) }));
+  return STORY_OUTLINE.map(({ number }) => ({ chapter: String(number) }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/truyen/[chapter]">): Promise<Metadata> {
   const { chapter } = await params;
-  return { title: STORY_OUTLINE.find(({ order }) => String(order) === chapter)?.titleVi };
+  return { title: STORY_OUTLINE.find(({ number }) => String(number) === chapter)?.titleVi };
 }
 
 export default async function Page({ params }: PageProps<"/truyen/[chapter]">) {
   const { chapter: segment } = await params;
-  const at = STORY_OUTLINE.findIndex(({ order }) => String(order) === segment);
-  const chapter = getChapter(STORY_OUTLINE[at]?.order ?? 0);
+  const at = STORY_OUTLINE.findIndex(({ number }) => String(number) === segment);
+  const chapter = getChapter(STORY_OUTLINE[at]?.number ?? 0);
   if (!chapter) notFound();
   return (
     <div className="mx-auto max-w-3xl">
@@ -32,7 +32,7 @@ export default async function Page({ params }: PageProps<"/truyen/[chapter]">) {
         <ArrowLeft className="size-4" aria-hidden /> {STORY_TITLE}
       </Link>
       <h1 className="text-3xl font-bold tracking-tight text-balance">
-        Chương {chapter.order}. {chapter.titleVi}{" "}
+        Chương {chapter.number}. {chapter.titleVi}{" "}
         <span lang="zh-CN" className="font-normal text-muted-foreground">
           {chapter.title}
         </span>

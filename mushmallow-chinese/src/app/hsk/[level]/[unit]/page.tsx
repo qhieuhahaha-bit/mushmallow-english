@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: PageProps<"/hsk/[level]/[unit
 export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit]">) {
   const unit = await findUnit(params);
   if (!unit) notFound();
-  const chapter = unit.level === 1 && STORY_OUTLINE.find(({ order }) => order === unit.order);
+  const chapter = STORY_OUTLINE.find(({ lesson }) => lesson.level === unit.level && lesson.order === unit.order);
   const next = UNIT_OUTLINE[UNIT_OUTLINE.findIndex((u) => u.id === unit.id) + 1] ?? null;
 
   return (

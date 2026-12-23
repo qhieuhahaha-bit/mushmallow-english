@@ -16,7 +16,7 @@ export function ChapterLink({ chapter, label }: { chapter: StoryOutline; label?:
       <span className="min-w-0 flex-1">
         <span className="block text-sm text-muted-foreground">{label ?? "Đọc truyện dùng từ của bài này"}</span>
         <span className="block text-lg font-semibold">
-          Chương {chapter.order}. {chapter.titleVi}{" "}
+          Chương {chapter.number}. {chapter.titleVi}{" "}
           {/* Hidden while a character is being written from memory: it may be the answer. */}
           <span lang="zh-CN" className="font-normal text-muted-foreground [main:has([data-writing])_&]:invisible">
             {chapter.title}

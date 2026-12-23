@@ -9,7 +9,7 @@ import { SpeakButton } from "@/components/chinese/speak-button";
 import { StoryQuiz } from "@/components/story/story-quiz";
 import { Button } from "@/components/ui/button";
 import { recordActivity, recordStory, useProgress } from "@/lib/progress";
-import { chapterHref } from "@/lib/routes";
+import { chapterHref, unitHref } from "@/lib/routes";
 import { useSettings } from "@/lib/settings";
 import { speakLines, useVoiceStatus } from "@/lib/speech";
 import { cn } from "@/lib/utils";
@@ -174,11 +174,13 @@ export function StoryReader({ chapter, next }: { chapter: StoryChapter; next: St
         >
           <Link href={next ? chapterHref(next) : "/truyen"}>
             {!isRead && "Đọc xong. "}
-            {next ? `Chương ${next.order}: ${next.titleVi}` : "Về danh sách chương"} <ArrowRight />
+            {next ? `Chương ${next.number}: ${next.titleVi}` : "Về danh sách chương"} <ArrowRight />
           </Link>
         </Button>
         <Button asChild size="lg" variant="outline">
-          <Link href={`/hsk/1/${chapter.order}`}>Học bài {chapter.order}</Link>
+          <Link href={unitHref(chapter.lesson)}>
+            Học bài {chapter.lesson.order}, HSK {chapter.lesson.level}
+          </Link>
         </Button>
       </footer>
     </>

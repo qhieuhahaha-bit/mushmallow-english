@@ -1,3 +1,5 @@
+import type { HskLevel } from "./content";
+
 /** A chapter as the reader shows it: every word already carries its explanation. */
 
 export interface StoryWord {
@@ -26,7 +28,9 @@ export interface StoryQuestion {
 
 export interface StoryChapter {
   id: string;
-  order: number;
+  /** Counted through all the parts. */
+  number: number;
+  lesson: { level: HskLevel; order: number };
   title: string;
   titleVi: string;
   /** Sets the scene, in Vietnamese. */
@@ -35,4 +39,11 @@ export interface StoryChapter {
   questions: StoryQuestion[];
 }
 
-export type StoryOutline = Pick<StoryChapter, "id" | "order" | "title" | "titleVi">;
+export type StoryOutline = Pick<StoryChapter, "id" | "number" | "lesson" | "title" | "titleVi">;
+
+export interface StoryPart {
+  level: HskLevel;
+  title: string;
+  summary: string;
+  chapters: StoryOutline[];
+}

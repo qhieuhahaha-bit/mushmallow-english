@@ -1,62 +1,119 @@
 import { getUnits } from "@/data";
-import story from "@/data/stories/hsk1.json";
+import cast from "@/data/stories/cast.json";
+import hsk1 from "@/data/stories/hsk1.json";
+import hsk2 from "@/data/stories/hsk2.json";
 import { WORDS } from "@/data/words";
-import type { StoryChapter, StoryOutline, StoryToken } from "@/types/story";
+import type { HskLevel } from "@/types/content";
+import type { StoryChapter, StoryOutline, StoryPart, StoryToken } from "@/types/story";
 
-/** The story that goes with HSK 1: one chapter for each lesson. */
-export const STORY_TITLE = "Quyển sách của Nấm";
+export const STORY_TITLE = "Linh và Nấm";
 
-const names: Record<string, string | undefined> = story.names;
-/** Meanings that fit the story better than the first one in the word list. */
-const glossary: Record<string, string | undefined> = story.glossary;
-const cast: Record<string, { mark: string; name: string } | undefined> = story.cast;
+/** A word is `[hanzi, pinyin]`, with its meaning added where the usual one does not fit the sentence. */
+type SourceToken = string | string[];
 
-/** The lesson of HSK 1 that teaches each word, extra words included. */
-const TAUGHT_IN = new Map(
-  getUnits(1)
+interface SourceChapter {
+  /** The lesson it goes with. */
+  order: number;
+  title: SourceToken[];
+  titleVi: string;
+  scene: string;
+  lines: { by?: string; words: SourceToken[]; vi: string }[];
+  questions: { text: string; answer: string; others: string[] }[];
+}
+
+interface Source {
+  level: HskLevel;
+  title: string;
+  summary: string;
+  /** Meanings that fit this part better than the first one in the word list. */
+  glossary: Record<string, string | undefined>;
+  chapters: SourceChapter[];
+}
+
+/** One part for each level, one chapter for each lesson. */
+const SOURCES: Source[] = [
+  {
+    level: 1,
+    title: "Quyển sách của Nấm",
+    summary: "Linh sang Bắc Kinh du học và gặp Nấm, chú mèo nằm trên một quyển sách không rõ của ai.",
+    ...hsk1,
+  },
+  {
+    level: 2,
+    title: "Quyển sổ màu đỏ",
+    summary: "Quyển sổ thứ hai toàn tranh vẽ một cô gái không có mắt. Ai đã vẽ, và cô gái đó là ai?",
+    ...hsk2,
+  },
+];
+
+const names: Record<string, string | undefined> = cast.names;
+const speakers: Record<string, { mark: string; name: string } | undefined> = cast.speakers;
+
+/** Levels and lessons in learning order, as one number. */
+const position = (level: HskLevel, order: number) => level * 1000 + order;
+
+/** The lesson that teaches each word, extra words included; the earliest one wins. */
+const TAUGHT_AT = new Map(
+  SOURCES.flatMap(({ level }) => getUnits(level))
     .toReversed()
-    .flatMap((unit) => [...unit.words, ...unit.extra].map((word) => [word.hanzi, unit.order] as const)),
+    .flatMap((unit) =>
+      [...unit.words, ...unit.extra].map((word) => [word.hanzi, position(unit.level, unit.order)] as const),
+    ),
 );
 
 /** WORDS runs in learning order, so the first match is the meaning taught first. */
 const MEANINGS = new Map([...WORDS.values()].toReversed().map((word) => [word.hanzi, word.meaning]));
 
-function toToken(token: string | string[], order: number): StoryToken {
+function toToken(token: SourceToken, source: Source, order: number): StoryToken {
   if (typeof token === "string") return token;
-  const [hanzi = "", pinyin = ""] = token;
-  const meaning = names[hanzi] ?? glossary[hanzi] ?? MEANINGS.get(hanzi);
-  if (meaning === undefined) throw new Error(`No meaning for ${hanzi} in chapter ${order}`);
-  return { hanzi, pinyin, meaning, isAhead: !names[hanzi] && (TAUGHT_IN.get(hanzi) ?? Infinity) > order };
+  const [hanzi = "", pinyin = "", inContext] = token;
+  const meaning = inContext ?? names[hanzi] ?? source.glossary[hanzi] ?? MEANINGS.get(hanzi);
+  if (meaning === undefined) throw new Error(`No meaning for ${hanzi} in HSK ${source.level}, lesson ${order}`);
+  const isAhead = !names[hanzi] && (TAUGHT_AT.get(hanzi) ?? Infinity) > position(source.level, order);
+  return { hanzi, pinyin, meaning, isAhead };
 }
 
-const plain = (tokens: (string | string[])[]) =>
-  tokens.map((token) => (typeof token === "string" ? token : token[0])).join("");
+const plain = (tokens: SourceToken[]) => tokens.map((token) => (typeof token === "string" ? token : token[0])).join("");
 
-const outline = ({ order, title, titleVi }: (typeof story.chapters)[number]): StoryOutline => ({
-  id: `hsk1-${order}`,
-  order,
-  title: plain(title),
-  titleVi,
-});
+/** Chapters are numbered through all the parts. */
+const CHAPTERS = SOURCES.flatMap((source) => source.chapters.map((chapter) => ({ source, chapter }))).map(
+  ({ source, chapter }, i) => {
+    const outline: StoryOutline = {
+      id: `hsk${source.level}-${chapter.order}`,
+      number: i + 1,
+      lesson: { level: source.level, order: chapter.order },
+      title: plain(chapter.title),
+      titleVi: chapter.titleVi,
+    };
+    return { source, chapter, outline };
+  },
+);
 
-export const STORY_OUTLINE: StoryOutline[] = story.chapters.map(outline);
+export const STORY_OUTLINE: StoryOutline[] = CHAPTERS.map(({ outline }) => outline);
 
-export function getChapter(order: number): StoryChapter | undefined {
-  const chapter = story.chapters.find((c) => c.order === order);
-  return (
-    chapter && {
-      ...outline(chapter),
-      scene: chapter.scene,
-      lines: chapter.lines.map(({ by, words, vi }) => ({
-        ...(by !== undefined && { speaker: cast[by] }),
-        tokens: words.map((token) => toToken(token, order)),
-        vi,
-      })),
-      questions: chapter.questions.map(({ text, answer, others }, i) => {
-        // The right answer moves around, but stays put for a given chapter so the page can be prerendered.
-        const at = (order * 2 + i) % (others.length + 1);
-        return { text, answer, options: others.toSpliced(at, 0, answer) };
-      }),
-    }
-  );
+export const STORY_PARTS: StoryPart[] = SOURCES.map(({ level, title, summary }) => ({
+  level,
+  title,
+  summary,
+  chapters: STORY_OUTLINE.filter((chapter) => chapter.lesson.level === level),
+}));
+
+export function getChapter(number: number): StoryChapter | undefined {
+  const found = CHAPTERS[number - 1];
+  if (!found) return undefined;
+  const { source, chapter, outline } = found;
+  return {
+    ...outline,
+    scene: chapter.scene,
+    lines: chapter.lines.map(({ by, words, vi }) => ({
+      ...(by !== undefined && { speaker: speakers[by] }),
+      tokens: words.map((token) => toToken(token, source, chapter.order)),
+      vi,
+    })),
+    questions: chapter.questions.map(({ text, answer, others }, i) => {
+      // The right answer moves around, but stays put for a given chapter so the page can be prerendered.
+      const at = (number * 2 + i) % (others.length + 1);
+      return { text, answer, options: others.toSpliced(at, 0, answer) };
+    }),
+  };
 }
