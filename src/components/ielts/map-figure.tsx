@@ -1,5 +1,4 @@
 import type { MapFigure as MapData } from "@/lib/content/schema";
-import { cn } from "@/lib/utils";
 
 const AREA = {
   building: "fill-card stroke-foreground/60",
