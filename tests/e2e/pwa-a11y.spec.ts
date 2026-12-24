@@ -53,3 +53,23 @@ for (const path of PAGES) {
     expect(bad.map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);
   });
 }
+
+test("Mushmallow Chinese keeps opened pages offline", async ({ page, context, browserName }) => {
+  test.skip(browserName !== "chromium");
+  await page.goto("/chinese");
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  // Opened by moving inside the app, so its HTML was never loaded by the browser itself.
+  await page.getByRole("link", { name: /^Cẩm nang/ }).last().click();
+  await expect(page).toHaveURL(/\/chinese\/cam-nang$/);
+  await page.waitForFunction(async () => Boolean(await caches.match("/chinese/cam-nang")));
+  await page.waitForFunction(async () => Boolean(await caches.match("/chinese")));
+
+  await context.setOffline(true);
+  await page.goto("/chinese/cam-nang");
+  await expect(page.getByRole("heading", { level: 1, name: "Cẩm nang" })).toBeVisible();
+  await page.goto("/chinese");
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await page.goto("/chinese/hsk/3/9");
+  await expect(page.getByRole("heading", { name: "Đang ngoại tuyến" })).toBeVisible();
+  await context.setOffline(false);
+});

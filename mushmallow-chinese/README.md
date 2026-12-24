@@ -35,6 +35,11 @@ Cần chạy `npm run build` trước `npm start`. Cổng 3000 đang bận thì 
 
 Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT_PUBLIC_BASE_PATH` ở đầu.
 
+### Trên điện thoại và khi mất mạng
+
+- App này không cài riêng: người học cài Mushmallow English rồi mở tiếng Trung từ menu.
+- `public/sw.js` lưu các trang đã mở, dùng khi mất mạng. Nó chỉ chạy khi app nằm ở `/chinese`; `next.config.ts` ở thư mục gốc gửi kèm header `Service-Worker-Allowed`.
+
 ## Tiến độ
 
 - [x] Giai đoạn 1: khung dự án, layout, theme, kiểu dữ liệu
