@@ -4,7 +4,7 @@
   "level": "intermediate",
   "lessonKind": "grammar",
   "position": 3,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "passive",
     "bị động",
@@ -90,7 +90,39 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "2. Lỗi sai thường gặp"
+      "text": "2. Khi nào nên dùng bị động?"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Không biết hoặc không cần nói ai làm: *My bike was stolen.*",
+        "Mô tả quy trình ở Writing Task 1: *The beans are dried and roasted.*",
+        "Muốn giữ chủ đề ở đầu câu: *The bridge… It was built in 1902.*"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "More houses should be built outside the city centre.",
+      "vi": "Nên xây thêm nhà ở ngoài trung tâm thành phố.",
+      "highlight": [
+        "should be built"
+      ],
+      "comment": "Modal + be + V3: rất hay dùng để đề xuất giải pháp."
+    },
+    {
+      "type": "example",
+      "en": "The road is being repaired, so buses have been moved to another street.",
+      "vi": "Con đường đang được sửa nên xe buýt đã được chuyển sang phố khác.",
+      "highlight": [
+        "is being repaired",
+        "have been moved"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
     },
     {
       "type": "mistake",
@@ -109,6 +141,12 @@
       "wrong": "The accident was happened yesterday.",
       "right": "The accident happened yesterday.",
       "explanation": "happen là nội động từ, không có bị động."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The accident was happened at night.",
+      "right": "The accident happened at night.",
+      "explanation": "*Happen, occur, rise, fall, appear* không có bị động."
     }
   ]
 }

@@ -1,0 +1,177 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "reading_skill",
+  "position": 11,
+  "estMinutes": 18,
+  "tags": [
+    "ynng",
+    "mcq"
+  ],
+  "slug": "ad-reading-inference-stance",
+  "titleEn": "Inference and Stance in Passage 3",
+  "titleVi": "Suy luận và thái độ người viết",
+  "summary": "Đọc ra thái độ được ngụ ý qua từ chọn lọc, cấu trúc nhượng bộ và mức độ chắc chắn.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Suy luận hợp lệ và suy diễn"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Suy luận hợp lệ** là điều *phải đúng* nếu câu văn đúng. **Suy diễn** là điều *có thể đúng*."
+    },
+    {
+      "type": "example",
+      "en": "Only after the third trial did the committee acknowledge the flaw.",
+      "vi": "Chỉ sau lần thử thứ ba, hội đồng mới thừa nhận sai sót.",
+      "highlight": [
+        "Only after",
+        "acknowledge"
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Kết luận",
+        "Đánh giá"
+      ],
+      "rows": [
+        [
+          "The committee was slow to accept the problem.",
+          "Hợp lệ: \"only after\""
+        ],
+        [
+          "There were at least three trials.",
+          "Hợp lệ"
+        ],
+        [
+          "The first two trials were dishonest.",
+          "Suy diễn, không có cơ sở"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Từ mang thái độ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Trung tính",
+        "Hoài nghi",
+        "Tán thành"
+      ],
+      "rows": [
+        [
+          "says",
+          "claims, purports, would have us believe",
+          "demonstrates, shows"
+        ],
+        [
+          "idea",
+          "notion, so-called theory",
+          "insight"
+        ],
+        [
+          "simple",
+          "simplistic",
+          "elegant"
+        ],
+        [
+          "ambitious",
+          "overambitious, grandiose",
+          "far-sighted"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The so-called miracle crop has yet to feed a single village.",
+      "vi": "Thứ gọi là cây trồng thần kỳ ấy đến nay vẫn chưa nuôi nổi một ngôi làng.",
+      "highlight": [
+        "so-called",
+        "has yet to"
+      ],
+      "comment": "Hai tín hiệu hoài nghi: \"so-called\" và \"has yet to\" (đến giờ vẫn chưa)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Cấu trúc nhượng bộ: ý chính nằm sau"
+    },
+    {
+      "type": "example",
+      "en": "While the study is meticulous, its scope is so narrow that its conclusions can hardly be generalised.",
+      "vi": "Dù nghiên cứu tỉ mỉ, phạm vi của nó hẹp đến mức kết luận khó có thể khái quát hoá.",
+      "highlight": [
+        "While",
+        "can hardly be generalised"
+      ],
+      "comment": "Lời khen ở vế phụ, đánh giá thật ở vế chính."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Phủ định khó thấy"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cụm",
+        "Nghĩa thật"
+      ],
+      "rows": [
+        [
+          "It is not without merit",
+          "có phần đáng giá"
+        ],
+        [
+          "far from conclusive",
+          "chưa hề chắc chắn"
+        ],
+        [
+          "anything but straightforward",
+          "rất phức tạp"
+        ],
+        [
+          "the last thing they needed",
+          "điều họ không hề muốn"
+        ],
+        [
+          "fail to convince",
+          "không thuyết phục"
+        ]
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"not without merit\" → người viết cho là vô giá trị",
+      "right": "Người viết thừa nhận nó có giá trị nhất định",
+      "explanation": "Hai lần phủ định thành khẳng định dè dặt."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chọn đáp án theo giọng của câu đầu",
+      "right": "Đọc đến vế sau *while, although, for all its…*",
+      "explanation": "Người viết hay khen trước khi phê bình."
+    }
+  ]
+}

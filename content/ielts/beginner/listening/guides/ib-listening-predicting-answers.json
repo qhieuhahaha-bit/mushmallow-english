@@ -1,0 +1,144 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "listening_skill",
+  "position": 13,
+  "estMinutes": 15,
+  "tags": [
+    "section:1"
+  ],
+  "slug": "ib-listening-predicting-answers",
+  "titleEn": "Predicting the Answer",
+  "titleVi": "Đoán đáp án trước khi nghe",
+  "summary": "Dùng khoảng lặng trước khi nghe để đoán loại từ, chủ đề và hình thức của đáp án.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Nhìn chỗ trống, đoán loại đáp án"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Trong phiếu",
+        "Đáp án có thể là"
+      ],
+      "rows": [
+        [
+          "Date of birth: ___",
+          "ngày, tháng, năm"
+        ],
+        [
+          "Cost per person: £___",
+          "con số"
+        ],
+        [
+          "Transport: by ___",
+          "bus, train, car"
+        ],
+        [
+          "Bring your own ___",
+          "danh từ: lunch, towel, pen"
+        ],
+        [
+          "The room is very ___",
+          "tính từ: quiet, small, warm"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Ví dụ"
+    },
+    {
+      "type": "example",
+      "en": "Members must bring a ___ and a photo.",
+      "vi": "Hội viên phải mang theo một ___ và một tấm ảnh.",
+      "highlight": [
+        "bring a ___"
+      ],
+      "comment": "Sau \"a\" là danh từ số ít, một vật mang theo được: *passport, form, card…* Khi nghe, bạn chỉ chờ một từ như vậy."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Giới hạn số từ"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**ONE WORD ONLY**: *car park* là hai từ, không được viết.",
+        "**ONE WORD AND/OR A NUMBER**: *15*, *fifteen*, *15 students* đều được.",
+        "Đã có sẵn **£** hay **a.m.** trên phiếu thì không cần viết lại."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Từ đồng nghĩa trong bài nghe"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Trên phiếu",
+        "Bạn có thể nghe"
+      ],
+      "rows": [
+        [
+          "cost",
+          "price, fee, How much is it?"
+        ],
+        [
+          "job",
+          "What do you do? I work as…"
+        ],
+        [
+          "not allowed",
+          "You can't, you mustn't, it's forbidden"
+        ],
+        [
+          "start",
+          "begin, open, kick off"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The fee covers everything except lunch.",
+      "vi": "Phí bao gồm mọi thứ trừ bữa trưa.",
+      "highlight": [
+        "everything except lunch"
+      ],
+      "comment": "Phiếu ghi *Not included: ___* → **lunch**. Phiếu và bài nghe dùng từ khác nhau."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Ngồi yên chờ băng chạy",
+      "right": "Đọc trước 5 câu và ghi loại từ cạnh chỗ trống",
+      "explanation": "Biết mình chờ gì thì nghe dễ hơn nhiều."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đoán trước một từ rồi viết luôn",
+      "right": "Đoán loại từ, rồi viết từ nghe được",
+      "explanation": "Dự đoán chỉ để định hướng."
+    }
+  ]
+}

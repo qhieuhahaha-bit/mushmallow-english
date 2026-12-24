@@ -1,0 +1,112 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-listening-choose-two-quiz",
+  "title": "Chọn hai đáp án trong đoạn dày thông tin",
+  "focus": "mixed",
+  "lessonSlug": "ad-listening-choose-two",
+  "position": 12,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-listening-choose-two-q01",
+      "type": "mcq",
+      "prompt": "\"It wasn't the cost so much as the delay that annoyed people.\" What annoyed people most?",
+      "explanationVi": "\"Not X so much as Y\": Y là chính.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "the delay",
+      "options": [
+        "the cost",
+        "the delay",
+        "both equally",
+        "the noise"
+      ]
+    },
+    {
+      "key": "ad-listening-choose-two-q02",
+      "type": "mcq",
+      "prompt": "\"Funding aside, our main problems were access and noise.\" Which TWO are the main problems?",
+      "explanationVi": "\"Funding aside\" gạt chi phí ra ngoài.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "access and noise",
+      "options": [
+        "access and noise",
+        "funding and access",
+        "funding and noise",
+        "all three equally"
+      ]
+    },
+    {
+      "key": "ad-listening-choose-two-q03",
+      "type": "mcq",
+      "prompt": "In \"Choose TWO\" tasks the options are usually mentioned",
+      "explanationVi": "Thứ tự lựa chọn không theo bài nghe.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "in any order",
+      "options": [
+        "in order A to E",
+        "only once each and in order",
+        "in any order",
+        "at the end"
+      ]
+    },
+    {
+      "key": "ad-listening-choose-two-q04",
+      "type": "mcq",
+      "prompt": "\"Not only did it save time, it cut errors as well.\" How many benefits are mentioned?",
+      "explanationVi": "Tiết kiệm thời gian và giảm lỗi.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "two",
+      "options": [
+        "one",
+        "two",
+        "three",
+        "none"
+      ]
+    },
+    {
+      "key": "ad-listening-choose-two-q05",
+      "type": "mcq",
+      "prompt": "You hear option C early but are unsure. Best action?",
+      "explanationVi": "Giữ lại để so với các ý sau.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "Mark it with a question mark and keep listening",
+      "options": [
+        "Choose it at once",
+        "Mark it with a question mark and keep listening",
+        "Cross it out",
+        "Stop listening"
+      ]
+    }
+  ]
+}

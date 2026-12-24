@@ -4,7 +4,7 @@
   "level": "beginner",
   "lessonKind": "grammar",
   "position": 14,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "linking",
     "conjunctions"
@@ -91,6 +91,50 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Mẫu câu và dấu phẩy"
+    },
+    {
+      "type": "example",
+      "en": "I wanted to go out, but it was raining, so I stayed at home.",
+      "vi": "Tôi muốn ra ngoài, nhưng trời mưa nên tôi ở nhà.",
+      "highlight": [
+        "but",
+        "so"
+      ],
+      "comment": "Trước *but* và *so* nối hai mệnh đề thường có dấu phẩy."
+    },
+    {
+      "type": "example",
+      "en": "Because the test was easy, everyone finished early.",
+      "vi": "Vì bài kiểm tra dễ nên ai cũng xong sớm.",
+      "highlight": [
+        "Because the test was easy"
+      ],
+      "comment": "*Because* đứng đầu câu thì có dấu phẩy ở giữa."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Sau từ nối",
+        "Dùng",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "because",
+          "chủ ngữ + động từ",
+          "because it rained"
+        ],
+        [
+          "because of",
+          "danh từ",
+          "because of the rain"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -104,6 +148,18 @@
       "wrong": "I like cats but I like also dogs.",
       "right": "I like cats and I also like dogs.",
       "explanation": "Ý cùng chiều dùng and, không dùng but."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Because it was late, so I went home.",
+      "right": "Because it was late, I went home.",
+      "explanation": "Tiếng Việt có \"vì… nên…\", tiếng Anh chỉ dùng **một** từ nối."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Although it was cold, but we went out.",
+      "right": "Although it was cold, we went out.",
+      "explanation": "*Although* và *but* không đi cùng nhau."
     }
   ]
 }

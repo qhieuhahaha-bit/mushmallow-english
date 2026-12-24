@@ -1,0 +1,109 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-listening-how-the-test-works-quiz",
+  "title": "Bài thi Listening diễn ra thế nào",
+  "focus": "mixed",
+  "lessonSlug": "ib-listening-how-the-test-works",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-listening-how-the-test-works-q01",
+      "type": "mcq",
+      "prompt": "How many times do you hear the recording in the real test?",
+      "explanationVi": "Bài thi thật chỉ phát một lần.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Once",
+      "options": [
+        "Once",
+        "Twice",
+        "Three times",
+        "As often as you want"
+      ]
+    },
+    {
+      "key": "ib-listening-how-the-test-works-q02",
+      "type": "mcq",
+      "prompt": "Which part is a university lecture given by one speaker?",
+      "explanationVi": "Part 4 là bài giảng học thuật một người nói.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Part 4",
+      "options": [
+        "Part 4",
+        "Part 1",
+        "Part 2",
+        "Part 3"
+      ]
+    },
+    {
+      "key": "ib-listening-how-the-test-works-q03",
+      "type": "mcq",
+      "prompt": "You missed the answer to question 6. What should you do?",
+      "explanationVi": "Đáp án đi theo thứ tự, nên tập trung vào câu tiếp theo.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Move on and listen for question 7",
+      "options": [
+        "Move on and listen for question 7",
+        "Think about it until you remember",
+        "Stop listening",
+        "Change question 5"
+      ]
+    },
+    {
+      "key": "ib-listening-how-the-test-works-q04",
+      "type": "mcq",
+      "prompt": "You take the computer test. When should you type your answers?",
+      "explanationVi": "Thi máy không có 10 phút chép đáp án.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "While you are listening",
+      "options": [
+        "In the ten minutes at the end",
+        "While you are listening",
+        "After the Reading test",
+        "Only at the end of Part 4"
+      ]
+    },
+    {
+      "key": "ib-listening-how-the-test-works-q05",
+      "type": "gap_fill",
+      "prompt": "There are ___ questions in the whole Listening test. Write a number.",
+      "explanationVi": "4 phần x 10 câu.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": [
+        "40",
+        "forty"
+      ]
+    }
+  ]
+}

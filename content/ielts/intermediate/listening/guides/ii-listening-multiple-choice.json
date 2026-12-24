@@ -1,0 +1,132 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "listening_skill",
+  "position": 14,
+  "estMinutes": 15,
+  "tags": [
+    "section:2",
+    "section:3"
+  ],
+  "slug": "ii-listening-multiple-choice",
+  "titleEn": "Multiple Choice in Listening",
+  "titleVi": "Trắc nghiệm trong bài nghe",
+  "summary": "Cả ba lựa chọn thường đều được nhắc tới. Cách đọc nhanh và loại đáp án trong lúc nghe.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Vì sao khó?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bạn phải đọc và nghe cùng lúc, và người nói thường nhắc đến **cả ba** lựa chọn. Vì vậy hãy chuẩn bị trước khi băng chạy."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Trước khi nghe"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Đọc câu hỏi, gạch chân từ hỏi: *why, main, first, most*.",
+        "Rút mỗi lựa chọn còn 1–2 từ."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu hỏi và lựa chọn",
+        "Ghi tắt"
+      ],
+      "rows": [
+        [
+          "Why did Ana leave her job?",
+          "why leave?"
+        ],
+        [
+          "A. The salary was too low.",
+          "tiền"
+        ],
+        [
+          "B. The office was far from home.",
+          "xa"
+        ],
+        [
+          "C. She wanted to study again.",
+          "học"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Trong khi nghe"
+    },
+    {
+      "type": "example",
+      "en": "People assume it was the money, and the journey was tiring, but honestly, I just wanted to get back to studying.",
+      "vi": "Mọi người nghĩ là vì tiền, và quãng đường đi cũng mệt, nhưng thật lòng tôi chỉ muốn quay lại việc học.",
+      "highlight": [
+        "People assume",
+        "but honestly",
+        "get back to studying"
+      ],
+      "comment": "A bị loại (\"people assume\"), B có thật nhưng không phải lý do chính, **C** đúng sau \"but honestly\"."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Lời nói",
+        "Ý nghĩa với lựa chọn"
+      ],
+      "rows": [
+        [
+          "People think / You might expect",
+          "Sắp bị phủ nhận"
+        ],
+        [
+          "That wasn't the problem",
+          "Loại"
+        ],
+        [
+          "What really mattered was",
+          "Đây là đáp án"
+        ],
+        [
+          "In the end",
+          "Quyết định cuối cùng"
+        ]
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "Nghe thấy \"money\" là chọn A",
+      "right": "Chờ hết lượt nói rồi mới chọn",
+      "explanation": "Đáp án sai thường được nhắc bằng đúng từ trong đề."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chưa chắc nên giữ câu đó trong đầu",
+      "right": "Chọn tạm và chuyển câu",
+      "explanation": "Câu tiếp theo đến rất nhanh."
+    }
+  ]
+}

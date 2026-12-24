@@ -1,0 +1,112 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-reading-unknown-words-quiz",
+  "title": "Đoán nghĩa từ học thuật lạ",
+  "focus": "mixed",
+  "lessonSlug": "ad-reading-unknown-words",
+  "position": 14,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-reading-unknown-words-q01",
+      "type": "mcq",
+      "prompt": "\"Unlike the verdant coast, the interior is dry and bare.\" \"Verdant\" most nearly means",
+      "explanationVi": "Đối lập với \"dry and bare\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "green with plants",
+      "options": [
+        "rocky",
+        "green with plants",
+        "crowded",
+        "dangerous"
+      ]
+    },
+    {
+      "key": "ad-reading-unknown-words-q02",
+      "type": "mcq",
+      "prompt": "\"Invaluable advice\" is advice that is",
+      "explanationVi": "\"Invaluable\" = quý đến mức không định giá được.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "extremely useful",
+      "options": [
+        "useless",
+        "expensive",
+        "extremely useful",
+        "illegal"
+      ]
+    },
+    {
+      "key": "ad-reading-unknown-words-q03",
+      "type": "mcq",
+      "prompt": "\"The insects are sessile; that is, they stay fixed in one place.\" \"Sessile\" means",
+      "explanationVi": "\"That is\" dẫn vào lời giải thích.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "not moving",
+      "options": [
+        "tiny",
+        "harmful",
+        "colourful",
+        "not moving"
+      ]
+    },
+    {
+      "key": "ad-reading-unknown-words-q04",
+      "type": "mcq",
+      "prompt": "Which word contains a part meaning \"under\"?",
+      "explanationVi": "\"Sub-\" = dưới.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "submerge",
+      "options": [
+        "submerge",
+        "intervene",
+        "benefit",
+        "antidote"
+      ]
+    },
+    {
+      "key": "ad-reading-unknown-words-q05",
+      "type": "mcq",
+      "prompt": "An unknown word appears in a sentence that no question asks about. You should",
+      "explanationVi": "Không ảnh hưởng đến câu trả lời thì bỏ qua.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "skip it",
+      "options": [
+        "look for its root for a minute",
+        "skip it",
+        "read the paragraph again",
+        "write it down now"
+      ]
+    }
+  ]
+}

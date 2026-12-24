@@ -1,0 +1,205 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "writing_guide",
+  "position": 11,
+  "estMinutes": 25,
+  "tags": [
+    "writing",
+    "task 1",
+    "line graph"
+  ],
+  "slug": "ii-writing-task-1-line-graph",
+  "titleEn": "Task 1: Line Graphs with a Sample Answer",
+  "titleVi": "Task 1: biểu đồ đường và bài mẫu",
+  "summary": "Cách chọn điểm chính trên biểu đồ đường, mô tả xu hướng và chỗ giao nhau, kèm bài mẫu phân tích.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Writing: định dạng và tiêu chí chấm",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"
+      },
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "Bài mẫu, số liệu và ví dụ do AI soạn mới (không sao chép đề thật)"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Đề bài"
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Task 1",
+      "text": "**The graph below shows the number of visitors, in thousands, to three museums in one city between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.**"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Year",
+        "History Museum",
+        "Science Museum",
+        "Art Gallery"
+      ],
+      "rows": [
+        [
+          "2000",
+          "300",
+          "120",
+          "200"
+        ],
+        [
+          "2005",
+          "280",
+          "180",
+          "210"
+        ],
+        [
+          "2010",
+          "240",
+          "260",
+          "200"
+        ],
+        [
+          "2015",
+          "220",
+          "350",
+          "210"
+        ],
+        [
+          "2020",
+          "210",
+          "420",
+          "205"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Chọn điểm chính"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Điểm đầu và điểm cuối** của từng đường.",
+        "**Xu hướng**: một đường giảm, một đường tăng, một đường gần như không đổi.",
+        "**Chỗ giao nhau**: Science vượt History trong khoảng 2005–2010.",
+        "**Đừng** liệt kê đủ 15 con số."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Bài mẫu"
+    },
+    {
+      "type": "example",
+      "en": "The line graph illustrates how many people visited three museums in a particular city over a twenty-year period from 2000 to 2020.",
+      "vi": "Biểu đồ đường minh hoạ số người thăm ba bảo tàng ở một thành phố trong giai đoạn hai mươi năm, từ 2000 đến 2020.",
+      "highlight": [
+        "illustrates how many people",
+        "over a twenty-year period"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Overall, the Science Museum saw dramatic growth and became the most popular of the three, whereas the History Museum lost visitors steadily. Attendance at the Art Gallery, by contrast, hardly changed.",
+      "vi": "Nhìn chung, Bảo tàng Khoa học tăng trưởng mạnh và trở thành nơi đông khách nhất, trong khi Bảo tàng Lịch sử mất khách đều đặn. Ngược lại, lượng khách của Phòng tranh hầu như không đổi.",
+      "highlight": [
+        "saw dramatic growth",
+        "whereas",
+        "hardly changed"
+      ],
+      "comment": "Overview gói cả ba xu hướng, không cần số."
+    },
+    {
+      "type": "example",
+      "en": "In 2000, the History Museum attracted 300,000 visitors, far more than the Science Museum, which had only 120,000. Over the next two decades, however, the two museums moved in opposite directions. Visitor numbers at the Science Museum climbed in every period and overtook those at the History Museum between 2005 and 2010. By 2020, they had reached 420,000, which was three and a half times the original figure.",
+      "vi": "Năm 2000, Bảo tàng Lịch sử thu hút 300.000 lượt khách, nhiều hơn hẳn Bảo tàng Khoa học với chỉ 120.000. Tuy nhiên, trong hai thập kỷ sau, hai bảo tàng đi theo hai hướng ngược nhau. Lượng khách của Bảo tàng Khoa học tăng ở mọi giai đoạn và vượt Bảo tàng Lịch sử trong khoảng 2005–2010. Đến 2020, con số đạt 420.000, gấp ba lần rưỡi ban đầu.",
+      "highlight": [
+        "moved in opposite directions",
+        "overtook",
+        "three and a half times"
+      ],
+      "comment": "Hai đường được **so sánh với nhau** thay vì kể riêng."
+    },
+    {
+      "type": "example",
+      "en": "Meanwhile, the figure for the History Museum fell gradually to 210,000, a drop of almost a third. The Art Gallery remained the most stable, fluctuating between 200,000 and 210,000 throughout the period. As a result, it finished only just behind the History Museum, although the gap between them had been 100,000 in 2000.",
+      "vi": "Trong khi đó, con số của Bảo tàng Lịch sử giảm dần còn 210.000, tức giảm gần một phần ba. Phòng tranh ổn định nhất, dao động từ 200.000 đến 210.000 suốt giai đoạn. Kết quả là nơi này kết thúc chỉ sau Bảo tàng Lịch sử một chút, dù năm 2000 khoảng cách là 100.000.",
+      "highlight": [
+        "fell gradually",
+        "fluctuating between",
+        "the gap between them"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Bài tham khảo",
+      "text": "Do AI soạn theo tiêu chí công khai, chưa được giám khảo chấm."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Ngôn ngữ cho biểu đồ đường"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ý",
+        "Mẫu câu"
+      ],
+      "rows": [
+        [
+          "Vượt qua",
+          "A **overtook** B in 2010."
+        ],
+        [
+          "Dao động",
+          "It **fluctuated between** 200 and 210."
+        ],
+        [
+          "Đạt đỉnh",
+          "It **peaked at** 420 in 2020."
+        ],
+        [
+          "Chạm đáy",
+          "It **hit a low of** 90 in 2005."
+        ],
+        [
+          "Gấp mấy lần",
+          "It was **three times** the 2000 figure."
+        ],
+        [
+          "Chững lại",
+          "It **levelled off at** 210."
+        ]
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "The number of visitors was increased.",
+      "right": "The number of visitors increased.",
+      "explanation": "*Increase* ở nghĩa này không dùng bị động."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The Science Museum increased to 420,000.",
+      "right": "Visitor numbers at the Science Museum increased to 420,000.",
+      "explanation": "Con số tăng, không phải bảo tàng tăng."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-reading-dense-sentences-quiz",
+  "title": "Gỡ câu học thuật dài",
+  "focus": "mixed",
+  "lessonSlug": "ad-reading-dense-sentences",
+  "position": 12,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-reading-dense-sentences-q01",
+      "type": "mcq",
+      "prompt": "\"The decision to close mines that had employed generations of local families was widely resented.\" What was resented?",
+      "explanationVi": "Danh từ chính là \"decision\"; động từ chính là \"was resented\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "the decision",
+      "options": [
+        "the mines",
+        "the decision",
+        "the families",
+        "the employment"
+      ]
+    },
+    {
+      "key": "ad-reading-dense-sentences-q02",
+      "type": "mcq",
+      "prompt": "\"Researchers who had criticised the earlier trials were invited to design new ones.\" Main verb?",
+      "explanationVi": "\"Had criticised\" nằm trong mệnh đề \"who\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "were invited",
+      "options": [
+        "were invited",
+        "had criticised",
+        "design",
+        "trials"
+      ]
+    },
+    {
+      "key": "ad-reading-dense-sentences-q03",
+      "type": "mcq",
+      "prompt": "\"a low-cost water filtration device\" is a kind of",
+      "explanationVi": "Danh từ chính đứng cuối cụm.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "device",
+      "options": [
+        "water",
+        "filtration",
+        "cost",
+        "device"
+      ]
+    },
+    {
+      "key": "ad-reading-dense-sentences-q04",
+      "type": "mcq",
+      "prompt": "\"Few cities have banned cars; those that have done so report cleaner air.\" \"Done so\" means",
+      "explanationVi": "\"Do so\" thay cho hành động vừa nêu.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "banned cars",
+      "options": [
+        "reported cleaner air",
+        "built cities",
+        "banned cars",
+        "cleaned the air"
+      ]
+    },
+    {
+      "key": "ad-reading-dense-sentences-q05",
+      "type": "mcq",
+      "prompt": "\"Seldom do birds return to a damaged nest.\" This means birds",
+      "explanationVi": "Đảo ngữ với \"seldom\" = hiếm khi.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "rarely return",
+      "options": [
+        "always return",
+        "never build nests",
+        "damage nests",
+        "rarely return"
+      ]
+    },
+    {
+      "key": "ad-reading-dense-sentences-q06",
+      "type": "mcq",
+      "prompt": "\"Solar and wind power both fell in price, the latter more slowly.\" Which fell more slowly?",
+      "explanationVi": "\"The latter\" = wind power.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "wind",
+      "options": [
+        "solar",
+        "wind",
+        "both equally",
+        "neither"
+      ]
+    }
+  ]
+}

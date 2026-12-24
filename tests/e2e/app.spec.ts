@@ -20,6 +20,8 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner", heading: /IELTS Beginner/ },
   { path: "/ielts/advanced", heading: /IELTS Advanced/ },
   { path: "/ielts/beginner/reading", heading: /^Reading$/ },
+  { path: "/ielts/beginner/reading/ib-reading-true-false-not-given", heading: /^True, False, Not Given$/ },
+  { path: "/ielts/upper-intermediate/writing/iu-writing-task-1-process", heading: /Describing a Process$/ },
   { path: "/ielts/beginner/reading/ib-reading-green-roofs", heading: /^Gardens on the Roof$/ },
   { path: "/ielts/beginner/listening/ib-listening-sports-centre", heading: /^Joining a Sports Centre$/ },
   { path: "/ielts/beginner/vocabulary", heading: /^Từ vựng$/ },

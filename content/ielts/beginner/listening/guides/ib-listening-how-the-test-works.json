@@ -1,0 +1,144 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "listening_skill",
+  "position": 11,
+  "estMinutes": 12,
+  "tags": [
+    "format"
+  ],
+  "slug": "ib-listening-how-the-test-works",
+  "titleEn": "How the Listening Test Works",
+  "titleVi": "Bài thi Listening diễn ra thế nào",
+  "summary": "Bốn phần, 40 câu, chỉ nghe một lần: hiểu cấu trúc để biết lúc nào đọc đề, lúc nào nghe, lúc nào kiểm tra.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bốn phần của bài nghe"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Phần",
+        "Nội dung",
+        "Số người nói"
+      ],
+      "rows": [
+        [
+          "Part 1",
+          "Hội thoại đời thường: đặt chỗ, hỏi thông tin",
+          "2"
+        ],
+        [
+          "Part 2",
+          "Bài nói về chủ đề đời thường: giới thiệu một địa điểm",
+          "1"
+        ],
+        [
+          "Part 3",
+          "Thảo luận về học tập: sinh viên và giảng viên",
+          "tối đa 4"
+        ],
+        [
+          "Part 4",
+          "Bài giảng học thuật",
+          "1"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mỗi phần có **10 câu**, tổng cộng 40 câu, khoảng 30 phút.",
+        "Băng chỉ phát **một lần**.",
+        "Đáp án đi **theo thứ tự** bài nghe."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Thời gian cuối bài"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Hình thức",
+        "Thời gian thêm"
+      ],
+      "rows": [
+        [
+          "Thi giấy",
+          "10 phút để chép đáp án sang phiếu"
+        ],
+        [
+          "Thi máy",
+          "Khoảng 2 phút để kiểm tra lại, **không** có 10 phút chép"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Biết mình thi hình thức nào",
+      "text": "Nếu thi máy, hãy gõ đáp án ngay trong lúc nghe. Đừng ghi ra giấy rồi chờ chép."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Ba việc trong mỗi phần"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Trước khi nghe**: đọc câu hỏi, gạch chân từ khoá, đoán loại đáp án.",
+        "**Trong khi nghe**: mắt nhìn hai câu liền nhau, để nếu lỡ một câu thì vẫn bắt được câu sau.",
+        "**Sau khi nghe**: kiểm tra chính tả, số nhiều và số từ."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "You will hear a woman asking about a swimming course. First, you have some time to look at questions one to five.",
+      "vi": "Bạn sẽ nghe một phụ nữ hỏi về khoá học bơi. Trước tiên, bạn có thời gian xem câu 1 đến câu 5.",
+      "highlight": [
+        "swimming course",
+        "look at questions one to five"
+      ],
+      "comment": "Lời dẫn cho biết **chủ đề** và **nhóm câu** sắp nghe. Hãy dùng khoảng lặng này để đọc đề."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lỡ câu 4 rồi ngồi nhớ lại",
+      "right": "Bỏ câu 4, nghe tiếp câu 5",
+      "explanation": "Dừng lại một câu có thể làm mất thêm ba câu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Viết sai chính tả vì nghĩ \"gần đúng là được\"",
+      "right": "Kiểm tra chính tả cuối mỗi phần",
+      "explanation": "Sai chính tả bị tính là sai."
+    }
+  ]
+}

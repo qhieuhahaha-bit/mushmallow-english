@@ -4,7 +4,7 @@
   "level": "intermediate",
   "lessonKind": "grammar",
   "position": 13,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "comparison",
     "as as"
@@ -85,6 +85,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Mức độ so sánh"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mức",
+        "Cụm",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "chênh nhiều",
+          "much / far / considerably",
+          "far more expensive"
+        ],
+        [
+          "chênh ít",
+          "slightly / a little",
+          "slightly cheaper"
+        ],
+        [
+          "ngang nhau",
+          "just as … as",
+          "just as effective as"
+        ],
+        [
+          "gấp lần",
+          "twice / three times as … as",
+          "twice as high as"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Rents in the capital are three times as high as those in the north.",
+      "vi": "Tiền thuê ở thủ đô cao gấp ba lần ở miền Bắc.",
+      "highlight": [
+        "three times as high as those"
+      ],
+      "comment": "*those* thay cho *rents*, tránh lặp từ. Dùng được ngay cho Writing Task 1."
+    },
+    {
+      "type": "example",
+      "en": "The more people work from home, the less they spend on transport.",
+      "vi": "Càng nhiều người làm việc ở nhà, họ càng ít chi cho đi lại.",
+      "highlight": [
+        "The more",
+        "the less"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -98,6 +151,18 @@
       "wrong": "The more you study, the more better you are.",
       "right": "The more you study, the better you are.",
       "explanation": "Không dùng more với better."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The population of Hanoi is larger than Da Nang.",
+      "right": "The population of Hanoi is larger than that of Da Nang.",
+      "explanation": "So sánh dân số với dân số, không phải với thành phố."
+    },
+    {
+      "type": "mistake",
+      "wrong": "more cheaper",
+      "right": "much cheaper",
+      "explanation": "Không dùng *more* với tính từ đã thêm -er."
     }
   ]
 }

@@ -4,7 +4,7 @@
   "level": "intermediate",
   "lessonKind": "grammar",
   "position": 9,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "quantifiers",
     "much many",
@@ -107,7 +107,56 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "2. Lỗi sai thường gặp"
+      "text": "2. Cụm chỉ số lượng cho Writing"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đi với đếm được",
+        "Đi với không đếm được",
+        "Đi với cả hai"
+      ],
+      "rows": [
+        [
+          "a large number of students",
+          "a great deal of money",
+          "a lot of, plenty of"
+        ],
+        [
+          "several, a few, few",
+          "a little, little",
+          "most, some, all"
+        ],
+        [
+          "fewer cars",
+          "less traffic",
+          "more"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The majority of students live at home, while only a small number rent a room.",
+      "vi": "Đa số sinh viên ở nhà, chỉ một số ít thuê phòng.",
+      "highlight": [
+        "The majority of",
+        "a small number"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Little progress has been made, and few experts expect a quick solution.",
+      "vi": "Hầu như chưa có tiến triển, và ít chuyên gia mong có giải pháp nhanh.",
+      "highlight": [
+        "Little progress",
+        "few experts"
+      ],
+      "comment": "*Few / little* không có *a* mang nghĩa **gần như không**."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
     },
     {
       "type": "mistake",
@@ -126,6 +175,18 @@
       "wrong": "He has too much friends.",
       "right": "He has too many friends.",
       "explanation": "friends đếm được."
+    },
+    {
+      "type": "mistake",
+      "wrong": "a large amount of people",
+      "right": "a large number of people",
+      "explanation": "*Amount* chỉ đi với danh từ không đếm được."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Most of students agree.",
+      "right": "Most students agree. / Most of the students agree.",
+      "explanation": "*Most of* cần *the, my, these…* theo sau."
     }
   ]
 }

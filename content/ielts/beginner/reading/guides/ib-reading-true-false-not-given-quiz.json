@@ -1,0 +1,123 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-reading-true-false-not-given-quiz",
+  "title": "Dạng True / False / Not Given",
+  "focus": "mixed",
+  "lessonSlug": "ib-reading-true-false-not-given",
+  "position": 13,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-reading-true-false-not-given-q01",
+      "type": "mcq",
+      "prompt": "Text: \"Tom walks to work every day.\" Statement: \"Tom sometimes drives to work.\"",
+      "explanationVi": "Đi bộ mỗi ngày thì không có ngày nào lái xe: trái ngược.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "FALSE",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ib-reading-true-false-not-given-q02",
+      "type": "mcq",
+      "prompt": "Text: \"The café sells tea, coffee and cakes.\" Statement: \"The cakes are made in the café.\"",
+      "explanationVi": "Bài chỉ nói quán bán bánh, không nói bánh làm ở đâu.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "NOT GIVEN",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ib-reading-true-false-not-given-q03",
+      "type": "mcq",
+      "prompt": "Text: \"Nobody under 16 can join the club.\" Statement: \"A 14-year-old cannot join the club.\"",
+      "explanationVi": "14 tuổi là dưới 16 nên không được tham gia.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "TRUE",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ib-reading-true-false-not-given-q04",
+      "type": "mcq",
+      "prompt": "Text: \"Some of the students passed the test.\" Statement: \"All of the students passed the test.\"",
+      "explanationVi": "\"Some\" ở đây trái với \"all\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "FALSE",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ib-reading-true-false-not-given-q05",
+      "type": "mcq",
+      "prompt": "Text: \"Maria moved to Spain in 2010 and became a teacher there.\" Statement: \"Maria was a teacher before 2010.\"",
+      "explanationVi": "Bài chỉ nói cô làm giáo viên ở Tây Ban Nha, không nói trước đó cô làm gì.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "NOT GIVEN",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ib-reading-true-false-not-given-q06",
+      "type": "mcq",
+      "prompt": "You cannot find any words in the text that make the statement wrong or right. What is the answer?",
+      "explanationVi": "Không có thông tin để xác nhận hay phủ nhận là NOT GIVEN.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "NOT GIVEN",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    }
+  ]
+}

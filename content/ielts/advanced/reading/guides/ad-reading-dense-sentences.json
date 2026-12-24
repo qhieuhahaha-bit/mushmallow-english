@@ -1,0 +1,152 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "reading_skill",
+  "position": 12,
+  "estMinutes": 18,
+  "tags": [
+    "sentence_completion",
+    "summary_completion"
+  ],
+  "slug": "ad-reading-dense-sentences",
+  "titleEn": "Unpacking Dense Academic Sentences",
+  "titleVi": "Gỡ câu học thuật dài",
+  "summary": "Tìm khung chủ ngữ và động từ trong câu 40 từ, lần theo từ thay thế và cụm danh từ dài.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Quy trình bốn bước"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Tìm **động từ chính** có chia thì (bỏ qua động từ trong mệnh đề *which, that, who* và V-ing).",
+        "Tìm **danh từ chính** của chủ ngữ, thường đứng trước *of, in, which*.",
+        "Đọc khung câu trước, rồi thêm phần bổ sung.",
+        "Hỏi mỗi từ *this, it, such, those* đang chỉ cái gì."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The assumption that languages spoken by small communities, many of which have never been written down, are inherently simpler has been abandoned by most linguists.",
+      "vi": "Giả định rằng ngôn ngữ của các cộng đồng nhỏ, trong đó nhiều ngôn ngữ chưa từng có chữ viết, vốn đơn giản hơn đã bị hầu hết nhà ngôn ngữ học từ bỏ.",
+      "highlight": [
+        "The assumption",
+        "has been abandoned"
+      ],
+      "comment": "Khung câu: *The assumption … has been abandoned*. Hai mươi từ ở giữa chỉ nói **giả định gì**."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Cụm danh từ dài: đọc từ danh từ chính"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cụm",
+        "Danh từ chính",
+        "Nghĩa"
+      ],
+      "rows": [
+        [
+          "a government-funded coastal erosion monitoring programme",
+          "programme",
+          "chương trình theo dõi xói mòn bờ biển do nhà nước tài trợ"
+        ],
+        [
+          "the widely reported failure of early attempts",
+          "failure",
+          "sự thất bại (được đưa tin rộng rãi) của những nỗ lực ban đầu"
+        ],
+        [
+          "increasing consumer resistance to price rises",
+          "resistance",
+          "sự phản ứng ngày càng tăng của người tiêu dùng với việc tăng giá"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Từ thay thế"
+    },
+    {
+      "type": "example",
+      "en": "Early maps exaggerated the island's size. Such distortions were rarely accidental.",
+      "vi": "Các bản đồ cổ phóng đại kích thước hòn đảo. Những sai lệch như vậy hiếm khi là vô tình.",
+      "highlight": [
+        "Such distortions"
+      ],
+      "comment": "\"Such distortions\" tóm lại cả câu trước: việc phóng đại kích thước."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ",
+        "Thường chỉ"
+      ],
+      "rows": [
+        [
+          "this / such + danh từ",
+          "cả ý của câu trước"
+        ],
+        [
+          "those (who / of)",
+          "danh từ số nhiều vừa nêu, hoặc \"những người\""
+        ],
+        [
+          "the former / the latter",
+          "thứ nhất / thứ hai trong hai thứ"
+        ],
+        [
+          "do so",
+          "hành động vừa nêu"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Đảo ngữ và tỉnh lược"
+    },
+    {
+      "type": "example",
+      "en": "Rarely has a single discovery altered a field so completely.",
+      "vi": "Hiếm khi một khám phá duy nhất làm thay đổi một lĩnh vực triệt để đến thế.",
+      "highlight": [
+        "Rarely has"
+      ],
+      "comment": "Trật tự thường: *A single discovery has rarely altered…*"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Coi động từ gần chủ ngữ nhất là động từ chính",
+      "right": "Kiểm tra nó có nằm trong mệnh đề *that/which* không",
+      "explanation": "\"are\" trong ví dụ đầu thuộc mệnh đề \"that languages … are simpler\"."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Bỏ qua \"this\" và đoán",
+      "right": "Luôn thay \"this\" bằng cụm cụ thể rồi đọc lại",
+      "explanation": "Nhiều câu hỏi điền từ kiểm tra đúng chỗ này."
+    }
+  ]
+}

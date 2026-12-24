@@ -4,7 +4,7 @@
   "level": "upper-intermediate",
   "lessonKind": "grammar",
   "position": 11,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "relative clauses",
     "advanced"
@@ -91,6 +91,54 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Mở rộng: lượng từ + of which / whom"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mẫu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "most of whom",
+          "He has four students, most of whom work."
+        ],
+        [
+          "some of which",
+          "She wrote ten books, some of which became films."
+        ],
+        [
+          "the + danh từ + of which",
+          "a law, the aim of which is to cut waste"
+        ],
+        [
+          "giới từ + which",
+          "the way in which people travel"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The survey involved 500 adults, two thirds of whom lived in cities.",
+      "vi": "Khảo sát gồm 500 người lớn, hai phần ba trong số đó sống ở thành phố.",
+      "highlight": [
+        "two thirds of whom"
+      ],
+      "comment": "Gộp hai câu số liệu thành một: rất hợp với Writing Task 1."
+    },
+    {
+      "type": "example",
+      "en": "There are situations in which strict rules do more harm than good.",
+      "vi": "Có những tình huống mà quy định nghiêm ngặt gây hại nhiều hơn lợi.",
+      "highlight": [
+        "in which"
+      ],
+      "comment": "*in which* trang trọng hơn *where*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -104,6 +152,18 @@
       "wrong": "My brother, that lives in Paris, is a chef.",
       "right": "My brother, who lives in Paris, is a chef.",
       "explanation": "Không dùng that khi có dấu phẩy."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He has two sons, both of them are doctors.",
+      "right": "He has two sons, both of whom are doctors.",
+      "explanation": "Hai mệnh đề cần đại từ quan hệ để nối."
+    },
+    {
+      "type": "mistake",
+      "wrong": "the city in that I live",
+      "right": "the city in which I live",
+      "explanation": "Sau giới từ không dùng *that*."
     }
   ]
 }

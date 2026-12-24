@@ -3,6 +3,8 @@ import { Fragment } from "react";
 import { SpeakButton } from "@/components/vocab/speak-button";
 import { Badge } from "@/components/ui/badge";
 
+import { RichText } from "./rich-text";
+
 export interface ExampleProps {
   en: string;
   vi: string;
@@ -60,7 +62,7 @@ export function ExampleCard({ en, vi, highlight = [], analysis = [], comment }: 
           </ul>
         </div>
       )}
-      {comment && <p className="mt-3 rounded-lg bg-sage-soft px-3 py-2 text-sm text-sage-ink">{comment}</p>}
+      {comment && <p className="mt-3 rounded-lg bg-sage-soft px-3 py-2 text-sm text-sage-ink"><RichText text={comment} /></p>}
     </div>
   );
 }

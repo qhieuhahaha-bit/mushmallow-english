@@ -1,0 +1,172 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "writing_guide",
+  "position": 11,
+  "estMinutes": 25,
+  "tags": [
+    "writing",
+    "task 1",
+    "bar chart"
+  ],
+  "slug": "ib-writing-task-1-bar-chart",
+  "titleEn": "Task 1: A Simple Bar Chart, Step by Step",
+  "titleVi": "Task 1: biểu đồ cột, làm từng bước",
+  "summary": "Đi từ bảng số liệu đến một bài đủ 150 từ bằng những câu đơn giản, đúng ngữ pháp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Writing: định dạng và tiêu chí chấm",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"
+      },
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "Bài mẫu, số liệu và ví dụ do AI soạn mới (không sao chép đề thật)"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Đề bài"
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Task 1",
+      "text": "**The chart below shows the percentage of people in one town who did four free-time activities every week in 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.** Write at least 150 words."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Activity",
+        "2010 (%)",
+        "2020 (%)"
+      ],
+      "rows": [
+        [
+          "Reading",
+          "40",
+          "30"
+        ],
+        [
+          "Playing sport",
+          "25",
+          "45"
+        ],
+        [
+          "Watching TV",
+          "80",
+          "65"
+        ],
+        [
+          "Playing video games",
+          "20",
+          "50"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Nhìn số trước khi viết"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Cái nào **cao nhất**? Watching TV ở cả hai năm.",
+        "Cái nào **tăng**? Sport (+20) và video games (+30).",
+        "Cái nào **giảm**? Reading (−10) và TV (−15).",
+        "Vậy có hai nhóm: **tăng** và **giảm**. Đó chính là hai đoạn thân bài."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Bài mẫu"
+    },
+    {
+      "type": "example",
+      "en": "The bar chart shows how many people in one town did four different activities every week in 2010 and 2020. The numbers are given as percentages.",
+      "vi": "Biểu đồ cột cho biết bao nhiêu người trong một thị trấn làm bốn hoạt động khác nhau mỗi tuần vào năm 2010 và 2020. Số liệu tính theo phần trăm.",
+      "highlight": [
+        "shows how many people"
+      ],
+      "comment": "**Mở bài**: viết lại đề, đổi \"free-time activities\" thành \"different activities\"."
+    },
+    {
+      "type": "example",
+      "en": "Overall, watching TV was the most popular activity in both years, although it became less common. More people played sport and video games in 2020 than in 2010, while fewer people read.",
+      "vi": "Nhìn chung, xem TV là hoạt động phổ biến nhất ở cả hai năm, dù ít phổ biến hơn trước. Năm 2020 có nhiều người chơi thể thao và trò chơi điện tử hơn năm 2010, còn số người đọc sách ít đi.",
+      "highlight": [
+        "Overall",
+        "the most popular",
+        "while"
+      ],
+      "comment": "**Overview**: hai ý lớn, không có con số."
+    },
+    {
+      "type": "example",
+      "en": "Two activities became more popular. In 2010, only 20% of people played video games, but this figure rose to 50% in 2020. This was the biggest change in the chart. Playing sport also increased, from 25% to 45%.",
+      "vi": "Hai hoạt động trở nên phổ biến hơn. Năm 2010 chỉ 20% người chơi trò chơi điện tử, nhưng con số này tăng lên 50% năm 2020. Đây là thay đổi lớn nhất trong biểu đồ. Chơi thể thao cũng tăng, từ 25% lên 45%.",
+      "highlight": [
+        "rose to 50%",
+        "the biggest change",
+        "from 25% to 45%"
+      ],
+      "comment": "**Thân bài 1**: nhóm tăng."
+    },
+    {
+      "type": "example",
+      "en": "The other two activities became less popular. In 2010, 80% of people watched TV every week. Ten years later, the figure was 65%, but this was still higher than for any other activity. Reading fell from 40% to 30%. As a result, it was the least common activity in 2020, although it had been in second place in 2010.",
+      "vi": "Hai hoạt động còn lại ít phổ biến hơn. Năm 2010, 80% người xem TV mỗi tuần. Mười năm sau, con số là 65%, nhưng vẫn cao hơn mọi hoạt động khác. Đọc sách giảm từ 40% xuống 30%. Vì vậy, đây là hoạt động ít phổ biến nhất năm 2020, dù từng đứng thứ hai năm 2010.",
+      "highlight": [
+        "still higher than",
+        "fell from 40% to 30%",
+        "the least common"
+      ],
+      "comment": "**Thân bài 2**: nhóm giảm, có so sánh."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Bài tham khảo",
+      "text": "Bài này do AI soạn để minh hoạ bố cục và chưa được giám khảo chấm. Hãy học cách sắp xếp ý, đừng học thuộc cả bài."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Khung câu dùng lại được"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "The chart shows … in … and …",
+        "Overall, … was the most popular …, while …",
+        "The figure for … rose / fell from … to …",
+        "… was higher than …"
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "The percentage rose with 30%.",
+      "right": "The percentage rose by 30 points, from 20% to 50%.",
+      "explanation": "Mức thay đổi dùng **by**. Từ 20% lên 50% là tăng 30 điểm phần trăm."
+    },
+    {
+      "type": "mistake",
+      "wrong": "People who read is 30%.",
+      "right": "The percentage of people who read was 30%.",
+      "explanation": "Phải nói rõ \"tỉ lệ người…\" và dùng quá khứ cho năm 2020."
+    }
+  ]
+}

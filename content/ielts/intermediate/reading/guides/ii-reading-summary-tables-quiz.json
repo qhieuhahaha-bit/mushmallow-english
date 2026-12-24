@@ -1,0 +1,108 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-reading-summary-tables-quiz",
+  "title": "Điền tóm tắt, bảng và sơ đồ",
+  "focus": "mixed",
+  "lessonSlug": "ii-reading-summary-tables",
+  "position": 14,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-reading-summary-tables-q01",
+      "type": "mcq",
+      "prompt": "\"Farmers need a reliable ___ of seeds.\" Which word fits the grammar?",
+      "explanationVi": "\"A reliable ___ of\" cần danh từ số ít.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "supply",
+      "options": [
+        "supplies",
+        "supplied",
+        "supply",
+        "supplying"
+      ]
+    },
+    {
+      "key": "ii-reading-summary-tables-q02",
+      "type": "mcq",
+      "prompt": "Text: \"Clay is shaped, dried and then heated.\" What happens just before heating?",
+      "explanationVi": "Thứ tự: shaped → dried → heated.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "drying",
+      "options": [
+        "shaping",
+        "cooling",
+        "painting",
+        "drying"
+      ]
+    },
+    {
+      "key": "ii-reading-summary-tables-q03",
+      "type": "mcq",
+      "prompt": "Text: \"The birds eat mainly insects.\" Summary: \"Their ___ consists mostly of insects.\" Which word from the list fits?",
+      "explanationVi": "\"Diet\" = chế độ ăn, diễn đạt lại \"eat mainly\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "diet",
+      "options": [
+        "habitat",
+        "size",
+        "speed",
+        "diet"
+      ]
+    },
+    {
+      "key": "ii-reading-summary-tables-q04",
+      "type": "mcq",
+      "prompt": "In a summary with a word list, the words in the list are usually",
+      "explanationVi": "Danh sách thường dùng từ đồng nghĩa.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "synonyms of words in the text",
+      "options": [
+        "synonyms of words in the text",
+        "copied from the text",
+        "all correct",
+        "numbers"
+      ]
+    },
+    {
+      "key": "ii-reading-summary-tables-q05",
+      "type": "gap_fill",
+      "prompt": "Text: \"After the paper has been washed, it is pressed between two rollers.\" Flow chart: \"wash paper → press between two ___\". Write one word.",
+      "explanationVi": "Chép nguyên \"rollers\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": [
+        "rollers"
+      ]
+    }
+  ]
+}

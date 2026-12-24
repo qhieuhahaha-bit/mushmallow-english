@@ -1,0 +1,109 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-reading-how-the-test-works-quiz",
+  "title": "Bài thi Reading diễn ra thế nào",
+  "focus": "mixed",
+  "lessonSlug": "ib-reading-how-the-test-works",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-reading-how-the-test-works-q01",
+      "type": "mcq",
+      "prompt": "How many questions are there in the Reading test?",
+      "explanationVi": "Reading có 3 bài đọc và tổng cộng 40 câu.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "40",
+      "options": [
+        "30",
+        "40",
+        "45",
+        "60"
+      ]
+    },
+    {
+      "key": "ib-reading-how-the-test-works-q02",
+      "type": "mcq",
+      "prompt": "How much extra time do you get to transfer Reading answers?",
+      "explanationVi": "Reading không có thời gian chép đáp án riêng.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "None",
+      "options": [
+        "10 minutes",
+        "5 minutes",
+        "None",
+        "2 minutes"
+      ]
+    },
+    {
+      "key": "ib-reading-how-the-test-works-q03",
+      "type": "mcq",
+      "prompt": "You do not know an answer and one minute is left. What should you do?",
+      "explanationVi": "Câu sai không bị trừ điểm, nên luôn đoán.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Write your best guess",
+      "options": [
+        "Leave it empty",
+        "Cross out the question",
+        "Write two answers",
+        "Write your best guess"
+      ]
+    },
+    {
+      "key": "ib-reading-how-the-test-works-q04",
+      "type": "mcq",
+      "prompt": "Text: \"The library was built in 1960 and repaired in 2005.\" When was the library repaired?",
+      "explanationVi": "1960 là năm xây; năm sửa là 2005.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "2005",
+      "options": [
+        "1960",
+        "2005",
+        "1965",
+        "It does not say"
+      ]
+    },
+    {
+      "key": "ib-reading-how-the-test-works-q05",
+      "type": "gap_fill",
+      "prompt": "You have 60 minutes for three passages, so a good plan is about ___ minutes for each one. Write a number.",
+      "explanationVi": "60 : 3 = 20 phút.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": [
+        "20",
+        "twenty"
+      ]
+    }
+  ]
+}

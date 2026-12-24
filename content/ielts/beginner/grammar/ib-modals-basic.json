@@ -4,7 +4,7 @@
   "level": "beginner",
   "lessonKind": "grammar",
   "position": 10,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "can",
     "must",
@@ -88,7 +88,47 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "2. Lỗi sai thường gặp"
+      "text": "2. mustn't và don't have to"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu",
+        "Nghĩa"
+      ],
+      "rows": [
+        [
+          "You mustn't park here.",
+          "Cấm đỗ xe ở đây."
+        ],
+        [
+          "You don't have to park here.",
+          "Không bắt buộc đỗ ở đây, chỗ khác cũng được."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "You should take an umbrella, but you don't have to wear a coat.",
+      "vi": "Bạn nên mang ô, nhưng không cần mặc áo khoác.",
+      "highlight": [
+        "should take",
+        "don't have to wear"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "When I was at school, we had to wear a uniform.",
+      "vi": "Hồi đi học, chúng tôi phải mặc đồng phục.",
+      "highlight": [
+        "had to wear"
+      ],
+      "comment": "Quá khứ của *must* (bắt buộc) là *had to*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
     },
     {
       "type": "mistake",
@@ -107,6 +147,18 @@
       "wrong": "Do you can swim?",
       "right": "Can you swim?",
       "explanation": "Với can đảo lên trước chủ ngữ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She must to go.",
+      "right": "She must go.",
+      "explanation": "Sau *must, can, should* là động từ nguyên mẫu không *to*."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He don't have to work.",
+      "right": "He doesn't have to work.",
+      "explanation": "*Have to* chia như động từ thường."
     }
   ]
 }

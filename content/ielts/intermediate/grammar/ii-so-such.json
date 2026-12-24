@@ -4,7 +4,7 @@
   "level": "intermediate",
   "lessonKind": "grammar",
   "position": 15,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "so",
     "such",
@@ -82,6 +82,57 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. So sánh các mẫu"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mẫu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "so + adj / adv",
+          "so expensive, so quickly"
+        ],
+        [
+          "so many / few + đếm được số nhiều",
+          "so many tourists"
+        ],
+        [
+          "so much / little + không đếm được",
+          "so much traffic"
+        ],
+        [
+          "such a / an + adj + danh từ số ít",
+          "such a long queue"
+        ],
+        [
+          "such + adj + danh từ số nhiều / không đếm được",
+          "such good results, such bad weather"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "There was so much traffic that we missed the start of the film.",
+      "vi": "Kẹt xe nhiều đến mức chúng tôi lỡ phần đầu phim.",
+      "highlight": [
+        "so much traffic that"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "It was such bad weather that the match was cancelled.",
+      "vi": "Thời tiết xấu đến mức trận đấu bị huỷ.",
+      "highlight": [
+        "such bad weather that"
+      ],
+      "comment": "*Weather* không đếm được nên không có *a*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -95,6 +146,18 @@
       "wrong": "She is such beautiful.",
       "right": "She is so beautiful.",
       "explanation": "Trước tính từ đơn dùng so."
+    },
+    {
+      "type": "mistake",
+      "wrong": "It was so a good film.",
+      "right": "It was such a good film.",
+      "explanation": "*Such a* + tính từ + danh từ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "such a bad weather",
+      "right": "such bad weather",
+      "explanation": "*Weather* không đếm được."
     }
   ]
 }

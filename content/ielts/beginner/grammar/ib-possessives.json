@@ -4,7 +4,7 @@
   "level": "beginner",
   "lessonKind": "grammar",
   "position": 12,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "possessives",
     "my mine",
@@ -112,7 +112,57 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "3. Lỗi thường gặp"
+      "text": "3. Dấu 's và nơi dễ nhầm"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Danh từ",
+        "Sở hữu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "số ít",
+          "'s",
+          "my sister's room"
+        ],
+        [
+          "số nhiều có -s",
+          "s'",
+          "my parents' house"
+        ],
+        [
+          "số nhiều bất quy tắc",
+          "'s",
+          "the children's books"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "This isn't my coat. Mine is the black one.",
+      "vi": "Đây không phải áo của tôi. Áo tôi là cái màu đen.",
+      "highlight": [
+        "my coat",
+        "Mine"
+      ],
+      "comment": "*My* + danh từ; *mine* đứng một mình."
+    },
+    {
+      "type": "example",
+      "en": "The dog wagged its tail because it's happy.",
+      "vi": "Con chó vẫy đuôi vì nó vui.",
+      "highlight": [
+        "its tail",
+        "it's happy"
+      ],
+      "comment": "*its* = của nó; *it's* = it is."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi thường gặp"
     },
     {
       "type": "mistake",
@@ -125,6 +175,18 @@
       "wrong": "The dog is her's.",
       "right": "The dog is hers.",
       "explanation": "Không có dấu nháy trong hers."
+    },
+    {
+      "type": "mistake",
+      "wrong": "the book of my friend",
+      "right": "my friend's book",
+      "explanation": "Với người, tiếng Anh thường dùng 's."
+    },
+    {
+      "type": "mistake",
+      "wrong": "a friend of me",
+      "right": "a friend of mine",
+      "explanation": "Sau *a friend of* dùng đại từ sở hữu."
     }
   ]
 }

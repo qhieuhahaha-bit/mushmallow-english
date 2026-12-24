@@ -1,0 +1,108 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-listening-distractors-quiz",
+  "title": "Bẫy và lời tự sửa",
+  "focus": "mixed",
+  "lessonSlug": "ii-listening-distractors",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-listening-distractors-q01",
+      "type": "mcq",
+      "prompt": "\"The tour was originally two hours, but we've extended it to three.\" How long is the tour now?",
+      "explanationVi": "\"Originally\" là thông tin cũ.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "3 hours",
+      "options": [
+        "2 hours",
+        "3 hours",
+        "5 hours",
+        "1 hour"
+      ]
+    },
+    {
+      "key": "ii-listening-distractors-q02",
+      "type": "mcq",
+      "prompt": "\"Shall we say Friday? – I'd rather Saturday, if that's OK. – Fine.\" Which day do they choose?",
+      "explanationVi": "\"Fine\" chốt đề nghị thứ hai.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "Saturday",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Both days",
+        "Neither day"
+      ]
+    },
+    {
+      "key": "ii-listening-distractors-q03",
+      "type": "mcq",
+      "prompt": "Which phrase tells you the old information has changed?",
+      "explanationVi": "\"Used to be\" = trước đây, giờ không còn.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "it used to be",
+      "options": [
+        "it used to be",
+        "for example",
+        "as well as",
+        "on the left"
+      ]
+    },
+    {
+      "key": "ii-listening-distractors-q04",
+      "type": "mcq",
+      "prompt": "\"Parking is four pounds a day, or free if you're a member.\" A member pays",
+      "explanationVi": "Hội viên được miễn phí.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "nothing",
+      "options": [
+        "£4",
+        "nothing",
+        "£8",
+        "half price"
+      ]
+    },
+    {
+      "key": "ii-listening-distractors-q05",
+      "type": "gap_fill",
+      "prompt": "\"My number ends in 58. Oh no, that's my old phone. It's 85.\" The number ends in ___. Write a number.",
+      "explanationVi": "Số sau khi tự sửa.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": [
+        "85"
+      ]
+    }
+  ]
+}

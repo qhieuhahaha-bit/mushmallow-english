@@ -1,0 +1,206 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "writing_guide",
+  "position": 12,
+  "estMinutes": 25,
+  "tags": [
+    "writing",
+    "task 1",
+    "pie chart",
+    "table"
+  ],
+  "slug": "ii-writing-task-1-table-pie",
+  "titleEn": "Task 1: Pie Charts and Tables",
+  "titleVi": "Task 1: biểu đồ tròn và bảng",
+  "summary": "Mô tả tỉ lệ, phân số và thứ hạng, tránh đọc lại bảng số.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Writing: định dạng và tiêu chí chấm",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"
+      },
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "Bài mẫu, số liệu và ví dụ do AI soạn mới (không sao chép đề thật)"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Đề bài"
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Task 1",
+      "text": "**The pie charts below show how households in one country spent their money in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.**"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Category",
+        "1990 (%)",
+        "2020 (%)"
+      ],
+      "rows": [
+        [
+          "Food",
+          "34",
+          "18"
+        ],
+        [
+          "Housing",
+          "24",
+          "35"
+        ],
+        [
+          "Transport",
+          "14",
+          "16"
+        ],
+        [
+          "Leisure",
+          "8",
+          "17"
+        ],
+        [
+          "Other",
+          "20",
+          "14"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Ngôn ngữ tỉ lệ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Số",
+        "Cách nói"
+      ],
+      "rows": [
+        [
+          "24%",
+          "just under a quarter"
+        ],
+        [
+          "34%",
+          "just over a third"
+        ],
+        [
+          "50%",
+          "half"
+        ],
+        [
+          "18%",
+          "nearly a fifth"
+        ],
+        [
+          "75%",
+          "three quarters"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**account for / make up / represent** + phần trăm: *Food accounted for 34%.*",
+        "**a … share / proportion of** + danh từ: *a smaller share of spending*."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "amount hay number?",
+      "text": "**number of** + danh từ đếm được số nhiều; **amount of** + không đếm được; **proportion / percentage of** dùng cho cả hai."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Bài mẫu"
+    },
+    {
+      "type": "example",
+      "en": "The two pie charts compare household spending in one country across five categories in 1990 and 2020.",
+      "vi": "Hai biểu đồ tròn so sánh chi tiêu hộ gia đình của một nước theo năm hạng mục trong năm 1990 và 2020.",
+      "highlight": [
+        "compare household spending"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Overall, food and housing together took up more than half of the budget in both years, but their positions were reversed, with housing replacing food as the largest expense. Spending on leisure also grew considerably.",
+      "vi": "Nhìn chung, thực phẩm và nhà ở cộng lại chiếm hơn nửa ngân sách ở cả hai năm, nhưng vị trí đảo ngược: nhà ở thay thực phẩm thành khoản lớn nhất. Chi cho giải trí cũng tăng đáng kể.",
+      "highlight": [
+        "more than half of the budget",
+        "their positions were reversed"
+      ],
+      "comment": "34 + 24 = 58% và 18 + 35 = 53%: đều trên một nửa."
+    },
+    {
+      "type": "example",
+      "en": "In 1990, households spent just over a third of their money on food, compared with just under a quarter on housing. Thirty years later, the share spent on food had almost halved to 18%, while housing had risen by 11 percentage points to 35%.",
+      "vi": "Năm 1990, các hộ chi hơn một phần ba cho thực phẩm, so với gần một phần tư cho nhà ở. Ba mươi năm sau, phần chi cho thực phẩm giảm gần một nửa còn 18%, còn nhà ở tăng 11 điểm phần trăm lên 35%.",
+      "highlight": [
+        "just over a third",
+        "almost halved",
+        "percentage points"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Leisure showed the most striking growth in relative terms. It accounted for only 8% of spending in 1990, the smallest share of all, but this figure had more than doubled to 17% by 2020. Transport, on the other hand, was relatively stable, increasing slightly from 14% to 16%. The remaining category, \"other\", fell from a fifth of the total to 14%, and by the end of the period it had become the smallest item.",
+      "vi": "Giải trí tăng ấn tượng nhất xét theo tỉ lệ tương đối. Năm 1990 khoản này chỉ chiếm 8%, nhỏ nhất, nhưng đến 2020 đã tăng hơn gấp đôi lên 17%. Ngược lại, đi lại khá ổn định, tăng nhẹ từ 14% lên 16%. Hạng mục \"khác\" giảm từ một phần năm xuống 14% và cuối giai đoạn trở thành khoản nhỏ nhất.",
+      "highlight": [
+        "accounted for only 8%",
+        "more than doubled",
+        "relatively stable"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Bài tham khảo",
+      "text": "Do AI soạn theo tiêu chí công khai, chưa được giám khảo chấm."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Với bảng số"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Tìm số lớn nhất, nhỏ nhất ở **mỗi cột**.",
+        "Tìm **hàng khác thường** (đi ngược xu hướng).",
+        "Chọn 6–8 số để dẫn; bỏ phần còn lại."
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "Food fell by 16%.",
+      "right": "Food fell by 16 percentage points.",
+      "explanation": "Từ 34% xuống 18% là giảm 16 **điểm phần trăm**; tính tương đối thì giảm gần một nửa."
+    },
+    {
+      "type": "mistake",
+      "wrong": "the amount of people",
+      "right": "the number of people",
+      "explanation": "*People* đếm được."
+    }
+  ]
+}

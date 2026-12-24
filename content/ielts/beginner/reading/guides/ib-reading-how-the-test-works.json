@@ -1,0 +1,134 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "reading_skill",
+  "position": 11,
+  "estMinutes": 12,
+  "tags": [
+    "format"
+  ],
+  "slug": "ib-reading-how-the-test-works",
+  "titleEn": "How the Reading Test Works",
+  "titleVi": "Bài thi Reading diễn ra thế nào",
+  "summary": "Biết trước số câu, thời gian và các dạng câu hỏi để không mất điểm vì lý do ngoài tiếng Anh.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Những con số cần nhớ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mục",
+        "Bài thi Academic Reading"
+      ],
+      "rows": [
+        [
+          "Số bài đọc",
+          "3 bài (passage), tổng cộng khoảng 2.150–2.750 từ"
+        ],
+        [
+          "Số câu hỏi",
+          "40 câu, mỗi câu đúng được 1 điểm"
+        ],
+        [
+          "Thời gian",
+          "60 phút, **không có** thời gian chép đáp án thêm"
+        ],
+        [
+          "Nguồn bài",
+          "Sách, tạp chí, báo; viết cho người đọc phổ thông"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Không có 10 phút chép đáp án",
+      "text": "Chỉ phần **Listening thi giấy** mới có 10 phút chép đáp án. Ở Reading, bạn phải ghi đáp án vào phiếu ngay trong 60 phút."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Hai nhóm câu hỏi"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Nhóm",
+        "Ví dụ",
+        "Cách tìm đáp án"
+      ],
+      "rows": [
+        [
+          "Câu hỏi chi tiết",
+          "True/False/Not Given, điền từ, trả lời ngắn",
+          "Tìm đúng chỗ trong bài rồi đọc kỹ 1–2 câu"
+        ],
+        [
+          "Câu hỏi ý chính",
+          "Nối tiêu đề với đoạn văn",
+          "Đọc cả đoạn, hỏi \"đoạn này nói về cái gì?\""
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Quy trình 20 phút cho một bài đọc"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**2 phút**: đọc tiêu đề, dòng giới thiệu và câu đầu mỗi đoạn để biết bài nói về gì.",
+        "**1 phút**: xem có mấy nhóm câu hỏi, gạch chân giới hạn số từ.",
+        "**15 phút**: làm từng nhóm câu; câu nào quá 1 phút rưỡi thì đánh dấu rồi bỏ qua.",
+        "**2 phút**: quay lại câu bỏ trống, kiểm tra chính tả và số từ."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The museum opened in 1987, but the garden was added ten years later.",
+      "vi": "Bảo tàng mở cửa năm 1987, còn khu vườn được thêm vào mười năm sau.",
+      "highlight": [
+        "1987",
+        "ten years later"
+      ],
+      "comment": "Nếu câu hỏi là \"When was the garden added?\", đáp án là **1997**, không phải 1987. Phải đọc hết câu."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Để trống câu không biết",
+      "right": "Luôn đoán một đáp án",
+      "explanation": "IELTS không trừ điểm câu sai, nên bỏ trống chỉ có thiệt."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Đọc kỹ từng từ từ đầu đến cuối rồi mới xem câu hỏi",
+      "right": "Đọc lướt, xem câu hỏi, rồi đọc kỹ đúng chỗ cần",
+      "explanation": "Với hơn 2.000 từ và 60 phút, đọc kỹ toàn bộ sẽ không đủ giờ."
+    }
+  ]
+}

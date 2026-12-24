@@ -4,7 +4,7 @@
   "level": "beginner",
   "lessonKind": "grammar",
   "position": 11,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "adverbs",
     "frequency",
@@ -111,7 +111,66 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "3. Lỗi thường gặp"
+      "text": "3. Vị trí và mức độ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Trạng từ",
+        "Khoảng",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "always",
+          "100%",
+          "I always have breakfast."
+        ],
+        [
+          "usually",
+          "80–90%",
+          "She usually walks."
+        ],
+        [
+          "often",
+          "60–70%",
+          "We often eat out."
+        ],
+        [
+          "sometimes",
+          "30–50%",
+          "He sometimes cooks."
+        ],
+        [
+          "rarely / hardly ever",
+          "5–10%",
+          "They rarely argue."
+        ],
+        [
+          "never",
+          "0%",
+          "I never smoke."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Các con số chỉ để dễ hình dung, không phải quy tắc."
+    },
+    {
+      "type": "example",
+      "en": "How often do you exercise? – I go running three times a week.",
+      "vi": "Bạn tập thể dục bao lâu một lần? – Tôi chạy bộ ba lần một tuần.",
+      "highlight": [
+        "How often",
+        "three times a week"
+      ],
+      "comment": "Cụm *three times a week, every day* thường đứng **cuối câu**."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi thường gặp"
     },
     {
       "type": "mistake",
@@ -124,6 +183,18 @@
       "wrong": "She never is late.",
       "right": "She is never late.",
       "explanation": "Sau to be, không trước."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I go usually to school by bus.",
+      "right": "I usually go to school by bus.",
+      "explanation": "Trạng từ đứng trước động từ thường."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I don't never eat fish.",
+      "right": "I never eat fish.",
+      "explanation": "*Never* đã mang nghĩa phủ định."
     }
   ]
 }

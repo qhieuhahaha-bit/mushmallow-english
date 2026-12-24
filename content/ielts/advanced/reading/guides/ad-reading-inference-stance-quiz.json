@@ -1,0 +1,129 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-reading-inference-stance-quiz",
+  "title": "Suy luận và thái độ người viết",
+  "focus": "mixed",
+  "lessonSlug": "ad-reading-inference-stance",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-reading-inference-stance-q01",
+      "type": "mcq",
+      "prompt": "\"For all its popularity, the method has never been properly tested.\" The writer's attitude is",
+      "explanationVi": "\"For all its popularity\" là nhượng bộ; vế chính phê bình.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "sceptical",
+      "options": [
+        "enthusiastic",
+        "indifferent",
+        "grateful",
+        "sceptical"
+      ]
+    },
+    {
+      "key": "ad-reading-inference-stance-q02",
+      "type": "mcq",
+      "prompt": "\"The proposal is not without merit.\" The writer thinks the proposal",
+      "explanationVi": "Phủ định kép: có giá trị phần nào.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "has some value",
+      "options": [
+        "is worthless",
+        "is perfect",
+        "has been rejected",
+        "has some value"
+      ]
+    },
+    {
+      "key": "ad-reading-inference-stance-q03",
+      "type": "mcq",
+      "prompt": "\"Only in 1998 did the firm publish its data.\" Which inference is valid?",
+      "explanationVi": "\"Only in 1998\" nghĩa là trước đó chưa công bố.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "The data were not published before 1998",
+      "options": [
+        "The data were false",
+        "The firm was founded in 1998",
+        "The data were not published before 1998",
+        "Nobody read the data"
+      ]
+    },
+    {
+      "key": "ad-reading-inference-stance-q04",
+      "type": "mcq",
+      "prompt": "Which verb suggests that the writer doubts the statement?",
+      "explanationVi": "\"Purport\" = tự cho là, hàm ý nghi ngờ.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "purports",
+      "options": [
+        "purports",
+        "shows",
+        "demonstrates",
+        "confirms"
+      ]
+    },
+    {
+      "key": "ad-reading-inference-stance-q05",
+      "type": "mcq",
+      "prompt": "\"The solution is anything but simple\" means it is",
+      "explanationVi": "\"Anything but\" = hoàn toàn không.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "complicated",
+      "options": [
+        "quite simple",
+        "complicated",
+        "simple for some people",
+        "not a solution"
+      ]
+    },
+    {
+      "key": "ad-reading-inference-stance-q06",
+      "type": "mcq",
+      "prompt": "\"The device has yet to be sold commercially.\" So far, the device",
+      "explanationVi": "\"Has yet to\" = đến nay vẫn chưa; không nói về tương lai.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "has not been sold commercially",
+      "options": [
+        "has sold well",
+        "has not been sold commercially",
+        "was sold once",
+        "will never be sold"
+      ]
+    }
+  ]
+}

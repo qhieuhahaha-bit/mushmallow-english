@@ -1,0 +1,128 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "listening_skill",
+  "position": 12,
+  "estMinutes": 15,
+  "tags": [
+    "section:2",
+    "section:4"
+  ],
+  "slug": "ii-listening-signposting",
+  "titleEn": "Following a Talk with Signpost Words",
+  "titleVi": "Theo dõi bài nói nhờ từ dẫn đường",
+  "summary": "Từ dẫn đường cho biết người nói chuyển sang câu hỏi tiếp theo, nêu ví dụ hay nhấn mạnh ý chính.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bảng từ dẫn đường"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Chức năng",
+        "Từ bạn sẽ nghe"
+      ],
+      "rows": [
+        [
+          "Mở đầu",
+          "Today I'm going to talk about, I'd like to begin with"
+        ],
+        [
+          "Chuyển ý",
+          "Now, Moving on to, Turning to, As for"
+        ],
+        [
+          "Liệt kê",
+          "First of all, Another thing is, Finally"
+        ],
+        [
+          "Đối lập",
+          "However, On the other hand, whereas"
+        ],
+        [
+          "Nguyên nhân, kết quả",
+          "because of this, as a result, that's why"
+        ],
+        [
+          "Nhấn mạnh",
+          "The main thing is, What's important is, Remember that"
+        ],
+        [
+          "Ví dụ",
+          "such as, for instance, take … for example"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Vì sao quan trọng?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Đáp án theo thứ tự câu hỏi. Khi nghe **moving on to** hoặc **now, as for**, bạn biết câu cũ đã xong và phải chuyển mắt sang câu kế tiếp."
+    },
+    {
+      "type": "example",
+      "en": "So that's the history of the building. Now, turning to the opening hours, we're open every day except Monday.",
+      "vi": "Vậy là xong lịch sử toà nhà. Bây giờ, chuyển sang giờ mở cửa, chúng tôi mở mọi ngày trừ thứ Hai.",
+      "highlight": [
+        "So that's",
+        "turning to the opening hours"
+      ],
+      "comment": "\"So that's…\" = kết thúc ý cũ; \"turning to…\" = bắt đầu ý mới."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Dạng nối trong Part 2"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Đọc danh sách lựa chọn, gạch chân điểm khác nhau.",
+        "Nghĩ trước một cách nói khác cho mỗi lựa chọn: *has been moved* → *you'll find it in a new place*.",
+        "Khi nghe tên mục (đi theo thứ tự), chờ lời mô tả đi kèm."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The café has had a complete makeover, so you won't recognise it.",
+      "vi": "Quán café đã được làm mới hoàn toàn, nên bạn sẽ không nhận ra.",
+      "highlight": [
+        "a complete makeover"
+      ],
+      "comment": "Lựa chọn tương ứng: *It has been redecorated.*"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Mắt vẫn ở câu 12 khi người nói đã sang câu 14",
+      "right": "Nghe \"moving on\" là chuyển câu",
+      "explanation": "Lỡ một câu tốt hơn lỡ cả cụm."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Nghe \"however\" mà vẫn chọn ý trước đó",
+      "right": "Ý sau \"however\" thường là đáp án",
+      "explanation": "Từ đối lập báo thông tin quan trọng hơn."
+    }
+  ]
+}

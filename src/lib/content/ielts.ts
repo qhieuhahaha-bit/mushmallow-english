@@ -3,7 +3,7 @@ import "server-only";
 import type { IeltsLevel } from "@/lib/navigation";
 
 import { getBundle } from "./repository";
-import { testSkill, type LessonFile } from "./schema";
+import { programOfLevel, testSkill, type LessonFile } from "./schema";
 import type { Topic } from "./validate";
 
 /** How each IELTS skill page finds its content. */
@@ -22,8 +22,13 @@ export const IELTS_SKILL_CONTENT: Record<string, IeltsSkillKind> = {
   speaking: { kind: "lessons", lessonKind: "speaking_guide" },
 };
 
+/** Lessons on how to answer each question type, listed above the practice sets. */
+export const STRATEGY_KIND = { reading: "reading_skill", listening: "listening_skill" } as const;
+
 export const IELTS_SKILL_OF_LESSON_KIND: Record<string, string> = Object.fromEntries(
-  Object.entries(IELTS_SKILL_CONTENT).flatMap(([skill, c]) => (c.kind === "lessons" ? [[c.lessonKind, skill]] : [])),
+  Object.entries(IELTS_SKILL_CONTENT).flatMap(([skill, c]) =>
+    c.kind === "topics" ? [] : [[c.kind === "lessons" ? c.lessonKind : STRATEGY_KIND[c.focus], skill]],
+  ),
 );
 
 type LevelSlug = IeltsLevel["slug"];
@@ -98,6 +103,23 @@ export function ieltsTests(level: LevelSlug, skill: Focus) {
 }
 export type IeltsTest = ReturnType<typeof ieltsTests>[number];
 
+/**
+ * Practice for a strategy lesson. The lesson's tags name question types
+ * ("matching_headings") or Listening parts ("section:3"). Types that no single
+ * set covers are practised in the full tests instead.
+ */
+export function strategyPractice(lesson: LessonFile, limit = 4): { slug: string; title: string }[] {
+  const focus = (["reading", "listening"] as const).find((f) => STRATEGY_KIND[f] === lesson.lessonKind);
+  if (!focus || programOfLevel(lesson.level) !== "ielts") return [];
+  const level = lesson.level as LevelSlug;
+  const tags = new Set(lesson.tags);
+  const fits = (e: Exercise) => tags.has(`section:${partNumber(e)}`) || e.questions.some((q) => tags.has(q.type));
+  const sets = ieltsPractice(level, focus).filter(fits);
+  return (sets.length ? sets : ieltsTests(level, focus).filter((t) => t.partFiles.some(fits)))
+    .slice(0, limit)
+    .map(({ slug, title }) => ({ slug, title }));
+}
+
 /** Quizzes at the end of an IELTS lesson. */
 export function ieltsLessonQuizzes(slug: string) {
   return getBundle().exercises.filter((e) => e.lessonSlug === slug);
@@ -109,5 +131,5 @@ export function ieltsSkillCount(level: LevelSlug, skill: string): number {
   if (!c) return 0;
   if (c.kind === "lessons") return ieltsLessons(level, c.lessonKind).length;
   if (c.kind === "topics") return ieltsTopics(level).length;
-  return ieltsPractice(level, c.focus).length + ieltsTests(level, c.focus).length;
+  return ieltsLessons(level, STRATEGY_KIND[c.focus]).length + ieltsPractice(level, c.focus).length + ieltsTests(level, c.focus).length;
 }

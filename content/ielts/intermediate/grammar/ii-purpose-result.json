@@ -4,7 +4,7 @@
   "level": "intermediate",
   "lessonKind": "grammar",
   "position": 12,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "purpose",
     "result",
@@ -104,7 +104,54 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "3. Lỗi thường gặp"
+      "text": "3. Mục đích dạng phủ định và trang trọng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mẫu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "in order not to / so as not to + V",
+          "He left early so as not to miss the train."
+        ],
+        [
+          "so that + S + can / could / will / would",
+          "She wrote it down so that she wouldn't forget."
+        ],
+        [
+          "for + V-ing (công dụng)",
+          "a machine for cutting glass"
+        ],
+        [
+          "consequently / as a result / therefore",
+          "Sales fell; consequently, two shops closed."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Many cities have built cycle lanes so that people can travel more safely.",
+      "vi": "Nhiều thành phố xây làn xe đạp để người dân đi lại an toàn hơn.",
+      "highlight": [
+        "so that people can travel"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Prices rose, resulting in fewer sales.",
+      "vi": "Giá tăng, dẫn đến doanh số giảm.",
+      "highlight": [
+        "resulting in"
+      ],
+      "comment": "*Resulting in* + danh từ: gọn và học thuật."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi thường gặp"
     },
     {
       "type": "mistake",
@@ -117,6 +164,18 @@
       "wrong": "It was so a hot day that...",
       "right": "It was such a hot day that...",
       "explanation": "Such đi với a + adj + N."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I study hard for pass the exam.",
+      "right": "I study hard to pass the exam.",
+      "explanation": "Mục đích của người dùng *to V*, không dùng *for V*."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I left early to not miss the bus.",
+      "right": "I left early so as not to miss the bus.",
+      "explanation": "Dạng phủ định tự nhiên: *so as not to / in order not to*."
     }
   ]
 }
