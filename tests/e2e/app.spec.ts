@@ -37,6 +37,9 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner/listening/ib-listening-history-of-tea", heading: /^The History of Tea$/ },
   { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
   { path: "/ielts/advanced/reading/ad-reading-test-2", heading: /^Reading Test 2$/ },
+  { path: "/tests/mock/ib-full-mock-1", heading: /^Full Mock 1$/ },
+  { path: "/tests/mock/iu-full-mock-3/writing", heading: /^Writing$/ },
+  { path: "/tests/mock/ad-full-mock-2/speaking", heading: /^Speaking$/ },
   { path: "/ielts/intermediate/reading/ii-reading-test-3", heading: /^Reading Test 3$/ },
   { path: "/ielts/upper-intermediate/listening/iu-listening-test-3", heading: /^Listening Test 3/ },
   { path: "/tests", heading: /Test Center/ },
@@ -605,4 +608,28 @@ test("a listening test has a map to label and questions with two answers", async
 
   await page.getByRole("combobox", { name: "Câu 15" }).selectOption("B");
   await expect(page.getByRole("tab", { name: /Part 2/ })).toContainText("2/10");
+});
+
+test("a full mock lists four papers and adds up a guest's bands", async ({ page }) => {
+  await page.goto("/tests/ielts");
+  await page.getByRole("link", { name: /Full Mock 1/ }).first().click();
+  await expect(page).toHaveURL(/\/tests\/mock\/ib-full-mock-1$/);
+  await expect(page.getByText("Đã có điểm 0/4 kỹ năng", { exact: false })).toBeVisible();
+
+  await page.evaluate(() => localStorage.setItem("mm-band:ib-listening-test-1", "4.5"));
+  await page.reload();
+  await expect(page.getByText("Đã có điểm 1/4 kỹ năng", { exact: false })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Listening.*Band 4,5/ })).toBeVisible();
+
+  await page.getByRole("link", { name: /3\. Writing/ }).click();
+  await page.getByRole("button", { name: /Bắt đầu tính giờ 60 phút/ }).click();
+  await expect(page.getByRole("timer")).toHaveAccessibleName(/Còn (60:00|59:)/);
+  await expect(page.getByRole("img", { name: /line chart/ })).toBeVisible();
+
+  // An answer stays when the learner looks at the other task.
+  await page.getByRole("textbox", { name: "Bài viết của bạn" }).fill("The line graph shows");
+  await page.getByRole("tab", { name: "Task 2" }).click();
+  await expect(page.getByRole("img", { name: /line chart/ })).toBeHidden();
+  await page.getByRole("tab", { name: "Task 1" }).click();
+  await expect(page.getByRole("textbox", { name: "Bài viết của bạn" })).toHaveValue("The line graph shows");
 });

@@ -1,0 +1,66 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "upper-intermediate",
+  "slug": "iu-wp-t1-graduate-destinations",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: What graduates do next",
+  "position": 42,
+  "text": "The bar chart shows what graduates in four subject areas from one university were doing one year after finishing their degrees.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "bar",
+    "caption": "Graduates one year after finishing their degrees",
+    "unit": "%",
+    "headers": [
+      "Subject",
+      "Full-time work",
+      "Further study",
+      "Looking for work"
+    ],
+    "rows": [
+      [
+        "Engineering",
+        "78",
+        "14",
+        "8"
+      ],
+      [
+        "Law",
+        "42",
+        "49",
+        "9"
+      ],
+      [
+        "Arts",
+        "51",
+        "22",
+        "27"
+      ],
+      [
+        "Science",
+        "46",
+        "41",
+        "13"
+      ]
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "intermediate",
+  "slug": "ii-wp-t1-coffee-tea",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Hot drinks and bottled water",
+  "position": 41,
+  "text": "The line graph shows the average amount of three drinks bought per person each year in one country between 1980 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "line",
+    "caption": "Drinks bought per person per year in one country",
+    "unit": "Litres",
+    "headers": [
+      "Year",
+      "Tea",
+      "Coffee",
+      "Bottled water"
+    ],
+    "rows": [
+      [
+        "1980",
+        "140",
+        "60",
+        "5"
+      ],
+      [
+        "1990",
+        "125",
+        "75",
+        "15"
+      ],
+      [
+        "2000",
+        "100",
+        "95",
+        "45"
+      ],
+      [
+        "2010",
+        "80",
+        "110",
+        "85"
+      ],
+      [
+        "2020",
+        "70",
+        "115",
+        "120"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
