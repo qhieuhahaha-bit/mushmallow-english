@@ -8,6 +8,7 @@ import { Badges } from "@/components/dashboard/badges";
 import { DailyGoals } from "@/components/dashboard/daily-goals";
 import { MushroomCard } from "@/components/dashboard/mushroom-card";
 import { StoryCard } from "@/components/dashboard/story-card";
+import { GuideLink } from "@/components/handbook/guide-link";
 import { Button } from "@/components/ui/button";
 import { STAGES } from "@/data/levels";
 import { useToday } from "@/lib/day";
@@ -114,6 +115,14 @@ export function Dashboard({ units, chapters }: { units: UnitOutline[]; chapters:
       <MushroomCard progress={progress} />
       <DailyGoals progress={progress} />
       <StoryCard progress={progress} chapters={chapters} />
+      <GuideLink
+        href="/cam-nang"
+        guide={{
+          title: "Cẩm nang",
+          mark: "典",
+          summary: "Từ dễ nhầm, lỗi hay mắc, mẹo Hán Việt, mẫu câu giao tiếp, thành ngữ và văn hóa.",
+        }}
+      />
       <Stats progress={progress} />
       <div className="mt-4 grid gap-10">
         <Path progress={progress} />
