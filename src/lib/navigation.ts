@@ -302,7 +302,7 @@ export const IELTS_LEVELS: IeltsLevel[] = [
     bandRange: "6.0 – 7.5",
     goal: "Collocation học thuật, lập luận chặt chẽ, đa dạng cấu trúc, xử lý bẫy",
     tone: "butter",
-    hasIpa: false,
+    hasIpa: true,
   },
   {
     slug: "advanced",
@@ -310,7 +310,7 @@ export const IELTS_LEVELS: IeltsLevel[] = [
     bandRange: "7.5 – 8.5+",
     goal: "Độ chính xác cao, từ vựng ít gặp dùng tự nhiên, phân tích tinh tế",
     tone: "blush",
-    hasIpa: false,
+    hasIpa: true,
   },
 ];
 
@@ -364,7 +364,7 @@ export const IELTS_SKILLS: (SectionDef & { ipaOnly?: boolean })[] = [
     slug: "writing",
     title: "Writing",
     titleEn: "Writing",
-    description: "Task 1, Task 2: hướng dẫn, bài mẫu (AI chữa bài ở Phase 7)",
+    description: "Task 1, Task 2: hướng dẫn, bài mẫu, đề luyện có AI chữa bài",
     icon: PenLine,
     tone: "blush",
   },
@@ -372,7 +372,7 @@ export const IELTS_SKILLS: (SectionDef & { ipaOnly?: boolean })[] = [
     slug: "speaking",
     title: "Speaking",
     titleEn: "Speaking",
-    description: "Part 1–3: cấu trúc, câu trả lời mẫu (ghi âm, AI nhận xét ở Phase 7)",
+    description: "Part 1–3: cấu trúc, câu trả lời mẫu, đề luyện nói có AI nhận xét",
     icon: Mic,
     tone: "butter",
   },

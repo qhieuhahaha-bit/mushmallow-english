@@ -4,6 +4,7 @@ import { ArrowRight, GraduationCap, History, School } from "lucide-react";
 
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
+import { allMocks } from "@/lib/content/mocks";
 import { ieltsTestList, testsForLevel } from "@/lib/content/tests";
 import { GRADES } from "@/lib/navigation";
 
@@ -55,9 +56,9 @@ export default function Page() {
           <div className="min-w-0 flex-1 space-y-1">
             <p className="text-lg font-semibold">Đề IELTS</p>
             <p className="text-sm text-muted-foreground">
-              Listening, Reading và mini mock. Writing và Speaking có ở Phase 7 (AI chấm).
+              Full mock đủ 4 kỹ năng, đề Listening, Reading và mini mock.
             </p>
-            <Badge variant="sky">{ielts.length} đề</Badge>
+            <Badge variant="sky">{ielts.length + allMocks().length} đề</Badge>
           </div>
           <ArrowRight className="mt-1 size-4 text-muted-foreground" aria-hidden />
         </Link>

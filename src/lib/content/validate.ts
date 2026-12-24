@@ -4,6 +4,7 @@
  * bundle that the seed script and the site both read. Pure: unit-tested and
  * shared by `npm run content:validate`, `npm run content:seed` and the pages.
  */
+import { KEY_SEPARATOR, multiSet } from "./multi-select";
 import {
   contentFileSchema,
   type Block,
@@ -11,8 +12,10 @@ import {
   type ExerciseFile,
   type LessonFile,
   type LevelCode,
+  type MockFile,
   type TestFile,
   type PromptFile,
+  type PromptVisual,
   type UnitsFile,
   type VocabularyFile,
   programOfLevel,
@@ -49,6 +52,7 @@ export interface ContentBundle {
   exercises: Placed<ExerciseFile>[];
   tests: (TestFile & { path: string })[];
   prompts: (PromptFile & { path: string })[];
+  mocks: (MockFile & { path: string })[];
 }
 
 function checkBlocks(path: string, blocks: Block[], problems: ContentProblem[]) {
@@ -75,6 +79,31 @@ function checkBlocks(path: string, blocks: Block[], problems: ContentProblem[]) 
   });
 }
 
+/** A chart draws at most four series, so each keeps its own colour and marker. */
+const MAX_SERIES = 4;
+
+function checkVisual(path: string, visual: PromptVisual, problems: ContentProblem[]) {
+  if (visual.type === "process" || visual.type === "maps") return;
+  const { type, headers, rows } = visual;
+  rows.forEach((r, i) => {
+    const where = `visual.rows[${i}]`;
+    if (r.length !== headers.length) problems.push({ path, where, message: "số ô không khớp số cột" });
+    if (type !== "table" && r.slice(1).some((v) => !/^\d+(\.\d+)?$/.test(v))) {
+      problems.push({ path, where, message: "biểu đồ cần số, không kèm đơn vị" });
+    }
+  });
+  if (type === "table") return;
+  if (!visual.unit) problems.push({ path, where: "visual.unit", message: "biểu đồ cần ghi đơn vị" });
+  const series = type === "pie" ? rows.length : headers.length - 1;
+  if (series > MAX_SERIES) problems.push({ path, where: "visual", message: `biểu đồ có tối đa ${MAX_SERIES} nhóm` });
+  if (type === "pie") {
+    for (let c = 1; c < headers.length; c++) {
+      const sum = rows.reduce((n, r) => n + Number(r[c]), 0);
+      if (Math.abs(sum - 100) > 0.01) problems.push({ path, where: `visual.${headers[c]}`, message: `tổng là ${sum}, cần bằng 100` });
+    }
+  }
+}
+
 function needsSources(path: string, where: string, meta: ContentMeta, problems: ContentProblem[]) {
   if (meta.reviewStatus === "approved" && meta.sources.length === 0) {
     problems.push({ path, where, message: "nội dung đã duyệt cần ghi nguồn" });
@@ -83,8 +112,8 @@ function needsSources(path: string, where: string, meta: ContentMeta, problems: 
 
 export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle; problems: ContentProblem[] } {
   const problems: ContentProblem[] = [];
-  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [], prompts: [] };
-  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile | PromptFile> }[] =
+  const bundle: ContentBundle = { units: new Map(), lessons: [], vocabulary: [], exercises: [], tests: [], prompts: [], mocks: [] };
+  const parsed: { path: string; file: Exclude<ReturnType<typeof contentFileSchema.parse>, UnitsFile | TestFile | PromptFile | MockFile> }[] =
     [];
 
   // Pass 1: parse everything and collect the unit lists.
@@ -123,12 +152,11 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
       if (file.target.min > file.target.max) problems.push({ path, where: "target", message: "min lớn hơn max" });
       if (file.cueCard && file.task !== "part2") problems.push({ path, where: "cueCard", message: "cue card chỉ dùng cho part2" });
       if (file.visual && file.task !== "task1") problems.push({ path, where: "visual", message: "bảng số liệu chỉ dùng cho task1" });
-      file.visual?.rows.forEach((r, i) => {
-        if (r.length !== file.visual!.headers.length) {
-          problems.push({ path, where: `visual.rows[${i}]`, message: "số ô không khớp số cột" });
-        }
-      });
+      if (file.visual) checkVisual(path, file.visual, problems);
       bundle.prompts.push({ ...file, path });
+    } else if (file.kind === "mock") {
+      needsSources(path, "meta", file.meta, problems);
+      bundle.mocks.push({ ...file, path });
     } else {
       parsed.push({ path, file });
     }
@@ -227,6 +255,25 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
             });
           }
         }
+        const set = multiSet(file.questions, i);
+        if (set && q.type === "multi_select") {
+          const where = `questions[${i}]`;
+          const before = file.questions.slice(set.start, i);
+          if (set.size < 2) problems.push({ path, where, message: "câu chọn nhiều đáp án cần ít nhất 2 câu liền nhau" });
+          if (before.some((p) => p.answer === q.answer)) {
+            problems.push({ path, where: `${where}.answer`, message: `đáp án "${q.answer}" bị lặp trong cùng nhóm` });
+          }
+          if (q.options.some((o) => o.includes(KEY_SEPARATOR))) {
+            problems.push({ path, where: `${where}.options`, message: `lựa chọn không được chứa "${KEY_SEPARATOR}"` });
+          }
+        }
+        if (q.type === "map_labelling" && !file.map?.markers.some((m) => m.letter === q.answer)) {
+          problems.push({
+            path,
+            where: `questions[${i}].answer`,
+            message: file.map ? `bản đồ không có chữ ${q.answer}` : "câu này cần có map",
+          });
+        }
         if (q.type === "odd_pronunciation" && !q.options.every((o) => /\[\[.+\]\]/.test(o))) {
           problems.push({ path, where: `questions[${i}].options`, message: "đánh dấu phần cần so sánh bằng [[ ]]" });
         }
@@ -243,6 +290,12 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
           if (!target?.text.includes(ex.quote)) {
             problems.push({ path, where, message: `ví dụ "${ex.quote}" không có trong đoạn ${ex.ref}` });
           }
+        }
+      }
+      if (file.map) {
+        const letters = file.map.markers.map((m) => m.letter).join("");
+        if (letters !== "ABCDEFGHIJKL".slice(0, letters.length)) {
+          problems.push({ path, where: "map.markers", message: "các chữ trên bản đồ phải theo thứ tự A, B, C…" });
         }
       }
       if (file.focus === "reading" && !file.passage) {
@@ -296,6 +349,7 @@ export function validateContent(raw: RawContentFile[]): { bundle: ContentBundle;
     }
   }
   checkTests(bundle, problems);
+  checkMocks(bundle, problems);
   const promptSlugs = new Set<string>();
   for (const pr of bundle.prompts) {
     if (promptSlugs.has(pr.slug)) problems.push({ path: pr.path, where: "slug", message: `slug "${pr.slug}" đã được dùng` });
@@ -343,6 +397,28 @@ function checkTests(bundle: ContentBundle, problems: ContentProblem[]) {
       if (other) problems.push({ path: t.path, where, message: `"${slug}" đã nằm trong đề ${other}` });
       usedBy.set(slug, t.slug);
     });
+  }
+}
+
+/** Every part of a full mock exists, is of the right kind and belongs to the mock's level. */
+function checkMocks(bundle: ContentBundle, problems: ContentProblem[]) {
+  const seen = new Set<string>();
+  for (const m of bundle.mocks) {
+    const bad = (where: string, message: string) => problems.push({ path: m.path, where, message });
+    if (seen.has(m.slug) || bundle.tests.some((t) => t.slug === m.slug)) bad("slug", `slug "${m.slug}" đã dùng`);
+    seen.add(m.slug);
+    for (const skill of ["listening", "reading"] as const) {
+      const t = bundle.tests.find((x) => x.slug === m[skill]);
+      if (!t || t.level !== m.level || testSkill(t.testType) !== skill) bad(skill, `không có đề ${skill} "${m[skill]}" ở cấp này`);
+    }
+    const parts = [
+      ...m.writing.map((s, i) => [s, `task${i + 1}`] as const),
+      ...m.speaking.map((s, i) => [s, `part${i + 1}`] as const),
+    ];
+    for (const [s, task] of parts) {
+      const p = bundle.prompts.find((x) => x.slug === s);
+      if (!p || p.level !== m.level || p.task !== task) bad(task, `không có đề ${task} "${s}" ở cấp này`);
+    }
   }
 }
 

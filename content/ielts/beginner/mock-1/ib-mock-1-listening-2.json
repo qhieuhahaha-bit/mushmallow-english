@@ -22,52 +22,52 @@
       {
         "id": "s1",
         "speaker": "farmer",
-        "text": "Hello, everyone, and welcome to the Hilltop Farm open day. I'm Sarah, and my family has run this farm for over sixty years."
+        "text": "Hello, everyone, and welcome to the Hilltop Farm open day. I'm Sarah, and my family has run this farm for over sixty years. It's lovely to see so many families, and I'm glad the weather has stayed dry for us, because last year we all got rather wet. Before you all rush off, give me five minutes and I promise you'll enjoy the day more."
       },
       {
         "id": "s2",
         "speaker": "farmer",
-        "text": "We started with just cows, but today we also keep sheep and chickens, and we grow apples in the orchard."
+        "text": "We started with just cows, but today we also keep sheep and chickens, and we grow apples in the orchard. My grandfather bought the land when there was nothing here but a small house and one broken gate. Things have changed a lot since then, although some of the old walls are still standing."
       },
       {
         "id": "s3",
         "speaker": "farmer",
-        "text": "Let me explain how the day works. The tractor ride leaves from the main yard every thirty minutes. It's free for children, and adults pay two pounds."
+        "text": "Let me explain how the day works. The tractor ride leaves from the main yard every thirty minutes. It's free for children, and adults pay two pounds. It goes right round the fields and takes about twenty minutes. Sit down while it's moving, please, and hold on to the little ones on the bumpy part by the pond. You pay the driver, so have some coins ready. He can't take cards, I'm afraid."
       },
       {
         "id": "s4",
         "speaker": "farmer",
-        "text": "At eleven o'clock you can watch us milk the cows in the dairy. Please don't stand too close to the animals, and don't make loud noises."
+        "text": "At eleven o'clock you can watch us milk the cows in the dairy. Please don't stand too close to the animals, and don't make loud noises. We milk twice a day, but this is the only time visitors can see it, so don't wander off too far before then. You'll see that the machines do most of the work now, but I'll show you how my mother used to do it by hand."
       },
       {
         "id": "s5",
         "speaker": "farmer",
-        "text": "After that, the children can feed the baby goats. We give you the food, so please don't bring your own."
+        "text": "After that, the children can feed the baby goats. We give you the food, so please don't bring your own. Some of the goats are only a few weeks old, and the wrong food can make them very ill, even things that seem healthy to us."
       },
       {
         "id": "s6",
         "speaker": "farmer",
-        "text": "Lunch is served in the barn café from twelve. Everything on the menu comes from our farm, and the apple cake is very popular, so get there early."
+        "text": "Lunch is served in the barn café from twelve. Everything on the menu comes from our farm, and the apple cake is very popular, so get there early. There are tables indoors and a few outside, and we can do sandwiches without meat if you ask at the counter. If the weather stays like this, some people prefer to bring their food outside and sit on the grass near the old cart."
       },
       {
         "id": "s7",
         "speaker": "farmer",
-        "text": "In the afternoon, there's a talk about bees in the orchard. We started keeping bees three years ago because they help our apple trees grow fruit."
+        "text": "In the afternoon, there's a talk about bees in the orchard. We started keeping bees three years ago because they help our apple trees grow fruit. My daughter looks after the hives now. She'll show you one behind glass, so nobody needs to worry about being stung. It lasts about twenty minutes, and there's honey to taste at the end, which usually keeps the children interested."
       },
       {
         "id": "s8",
         "speaker": "farmer",
-        "text": "Now, a few safety rules. Please wash your hands after you touch any animals. There are sinks next to every animal pen. And please keep children away from the river at the bottom of the hill."
+        "text": "Now, a few safety rules. Please wash your hands after you touch any animals. There are sinks next to every animal pen. And please keep children away from the river at the bottom of the hill. The river looks shallow, but the bank is soft and it's easy to slip after rain like we had last week. I'd also ask you to close any gates behind you, because the sheep are very quick to notice an open one."
       },
       {
         "id": "s9",
         "speaker": "farmer",
-        "text": "If you get lost or need help, look for someone in a green jacket. All our staff wear them."
+        "text": "If you get lost or need help, look for someone in a green jacket. All our staff wear them. If it's a child who's lost, bring them to the yard by the big water tank, where we can make an announcement. We've also got a first aid box in the farmhouse kitchen, should anyone get a scratch or a sting."
       },
       {
         "id": "s10",
         "speaker": "farmer",
-        "text": "Before you go home, visit the farm shop near the car park. It closes at half past four today, a little earlier than usual."
+        "text": "Before you go home, visit the farm shop near the car park. It closes at half past four today, a little earlier than usual. We sell eggs, cheese, apple juice and honey, and there are a few toys made by a neighbour of ours. Thank you for coming, and I hope you'll visit us again in the spring, when the lambs are born."
       }
     ]
   },
@@ -223,202 +223,203 @@
   },
   "questions": [
     {
-      "key": "ib-mk1-11",
+      "key": "ib-mk1h-11",
       "type": "mcq",
-      "prompt": "Which animals did the farm keep first?",
-      "answer": "cows",
-      "explanationVi": "\"We started with just cows\".",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 1,
-      "options": [
-        "sheep",
-        "cows",
-        "chickens"
-      ],
       "group": "Questions 11–15: Choose the correct letter, A, B or C.",
+      "prompt": "What does Sarah say about the farm's beginnings?",
+      "answer": "There were hardly any buildings on the land.",
+      "options": [
+        "It already had several animals.",
+        "It was bought by her mother many years ago.",
+        "There were hardly any buildings on the land."
+      ],
+      "explanationVi": "Ông của Sarah mua đất.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "We started with just cows"
+        "quote": "there was nothing here but a small house and one broken gate"
       }
     },
     {
-      "key": "ib-mk1-12",
+      "key": "ib-mk1h-12",
+      "prompt": "What must adults do for the tractor ride?",
       "type": "mcq",
-      "prompt": "How much does the tractor ride cost for adults?",
-      "answer": "£2",
-      "explanationVi": "\"It's free for children, and adults pay two pounds.\"",
+      "answer": "pay the driver in cash",
+      "options": [
+        "book at the main yard in advance",
+        "buy a ticket by card",
+        "pay the driver in cash"
+      ],
+      "explanationVi": "Không nhận thẻ.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 1,
-      "options": [
-        "nothing",
-        "£2",
-        "£30"
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "adults pay two pounds"
+        "quote": "He can't take cards, I'm afraid."
       }
     },
     {
-      "key": "ib-mk1-13",
+      "key": "ib-mk1h-13",
+      "prompt": "Why should visitors not go far before eleven?",
       "type": "mcq",
-      "prompt": "What should visitors NOT bring?",
-      "answer": "food for the goats",
-      "explanationVi": "\"We give you the food, so please don't bring your own.\"",
+      "answer": "There is only one chance to see milking.",
+      "options": [
+        "The animals become noisy later.",
+        "There is only one chance to see milking.",
+        "The dairy closes early that day."
+      ],
+      "explanationVi": "Vắt sữa hai lần nhưng khách chỉ xem một lần.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "this is the only time visitors can see it"
+      }
+    },
+    {
+      "key": "ib-mk1h-14",
+      "prompt": "Why is visitors' own food not allowed for the goats?",
+      "type": "mcq",
+      "answer": "It could harm the young animals.",
       "options": [
-        "food for the goats",
-        "their own lunch",
-        "cameras"
+        "Staff want to sell more of their own.",
+        "It could harm the young animals.",
+        "The goats have just eaten."
       ],
+      "explanationVi": "Dê con dễ ốm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s5",
-        "quote": "please don't bring your own"
+        "quote": "the wrong food can make them very ill"
       }
     },
     {
-      "key": "ib-mk1-14",
+      "key": "ib-mk1h-15",
+      "prompt": "What does Sarah suggest about lunch?",
       "type": "mcq",
-      "prompt": "Why does the speaker suggest going to the café early?",
-      "answer": "A popular cake may sell out.",
-      "explanationVi": "\"the apple cake is very popular, so get there early\".",
+      "answer": "arriving early if you want the cake",
+      "options": [
+        "booking a table outside",
+        "bringing your own sandwiches",
+        "arriving early if you want the cake"
+      ],
+      "explanationVi": "Bánh dễ hết.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "options": [
-        "It closes at twelve.",
-        "A popular cake may sell out.",
-        "It is very small."
-      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
         "quote": "the apple cake is very popular, so get there early"
       }
     },
     {
-      "key": "ib-mk1-15",
-      "type": "mcq",
-      "prompt": "Why does the farm keep bees?",
-      "answer": "to help the apple trees",
-      "explanationVi": "\"they help our apple trees grow fruit\".",
+      "key": "ib-mk1h-16",
+      "type": "form_completion",
+      "group": "Questions 16–20: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Bees were introduced to help the ___ trees.",
+      "answer": [
+        "apple"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thụ phấn.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "options": [
-        "to sell honey",
-        "to help the apple trees",
-        "for school visits"
-      ],
       "evidence": {
         "ref": "s7",
         "quote": "they help our apple trees grow fruit"
       }
     },
     {
-      "key": "ib-mk1-16",
-      "type": "sentence_completion",
-      "prompt": "Milking the cows: starts at ___ o'clock",
+      "key": "ib-mk1h-17",
+      "prompt": "There are ___ beside each animal enclosure.",
+      "type": "form_completion",
       "answer": [
-        "11",
-        "eleven"
+        "sinks"
       ],
-      "explanationVi": "\"At eleven o'clock you can watch us milk the cows\".",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"enclosure\" = pen.",
       "skillTags": [
-        "listening.notes",
-        "listening.time"
-      ],
-      "difficulty": 1,
-      "group": "Questions 16–20: Complete the notes. Write NO MORE THAN TWO WORDS for each answer.",
-      "wordLimit": "NO MORE THAN TWO WORDS",
-      "evidence": {
-        "ref": "s4",
-        "quote": "At eleven o'clock you can watch us milk the cows"
-      }
-    },
-    {
-      "key": "ib-mk1-17",
-      "type": "sentence_completion",
-      "prompt": "Lunch: served in the ___ café",
-      "answer": [
-        "barn"
-      ],
-      "explanationVi": "\"Lunch is served in the barn café\".",
-      "skillTags": [
-        "listening.notes"
-      ],
-      "difficulty": 1,
-      "wordLimit": "NO MORE THAN TWO WORDS",
-      "evidence": {
-        "ref": "s6",
-        "quote": "Lunch is served in the barn café"
-      }
-    },
-    {
-      "key": "ib-mk1-18",
-      "type": "sentence_completion",
-      "prompt": "Wash your hands at the sinks next to every animal ___",
-      "answer": [
-        "pen"
-      ],
-      "explanationVi": "\"There are sinks next to every animal pen.\"",
-      "skillTags": [
-        "listening.notes"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "NO MORE THAN TWO WORDS",
       "evidence": {
         "ref": "s8",
         "quote": "There are sinks next to every animal pen."
       }
     },
     {
-      "key": "ib-mk1-19",
-      "type": "sentence_completion",
-      "prompt": "Staff can be recognised by their ___",
+      "key": "ib-mk1h-18",
+      "prompt": "The ground by the river is ___, so it is easy to slip.",
+      "type": "form_completion",
       "answer": [
-        "green jacket",
-        "green jackets"
+        "soft"
       ],
-      "explanationVi": "\"someone in a green jacket. All our staff wear them.\"",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bờ sông mềm.",
       "skillTags": [
-        "listening.notes",
-        "listening.paraphrase"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "NO MORE THAN TWO WORDS",
       "evidence": {
-        "ref": "s9",
-        "quote": "look for someone in a green jacket"
+        "ref": "s8",
+        "quote": "the bank is soft and it's easy to slip"
       }
     },
     {
-      "key": "ib-mk1-20",
-      "type": "sentence_completion",
-      "prompt": "The farm shop closes at ___ today",
+      "key": "ib-mk1h-19",
+      "prompt": "A lost child should be taken to the yard near the water ___.",
+      "type": "form_completion",
       "answer": [
-        "4.30",
-        "4:30",
-        "half past four"
+        "tank"
       ],
-      "explanationVi": "\"It closes at half past four today\" (4.30).",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ở đó có loa thông báo.",
       "skillTags": [
-        "listening.notes",
-        "listening.time"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
-      "wordLimit": "NO MORE THAN TWO WORDS",
+      "evidence": {
+        "ref": "s9",
+        "quote": "bring them to the yard by the big water tank"
+      }
+    },
+    {
+      "key": "ib-mk1h-20",
+      "prompt": "The shop's closing time today: ___",
+      "type": "form_completion",
+      "answer": [
+        "4.30",
+        "4:30"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"half past four\".",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
       "evidence": {
         "ref": "s10",
         "quote": "It closes at half past four today"

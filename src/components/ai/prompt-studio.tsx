@@ -8,13 +8,11 @@ import { FeedbackView } from "@/components/ai/feedback-view";
 import { Button } from "@/components/ui/button";
 import type { Feedback } from "@/lib/ai/feedback-schema";
 import { getSpeakingFeedback, getWritingFeedback } from "@/lib/learning/ai-actions";
+import { rememberBand } from "@/lib/learning/mock-score";
 
 export interface StudioPrompt {
   slug: string;
   skill: "writing" | "speaking";
-  text: string;
-  cueCard?: string[];
-  visual?: { caption: string; headers: string[]; rows: string[][] };
   target: { min: number; max: number };
   timeLimitMin?: number;
 }
@@ -94,6 +92,7 @@ export function PromptStudio({ prompt, loginHref }: { prompt: StudioPrompt; logi
       if (res.ok) {
         setFeedback({ fb: res.feedback, text, id: res.id, saved: res.saved, used: res.used, limit: res.limit });
         localStorage.removeItem(key);
+        rememberBand(prompt.slug, res.feedback.overall);
       } else setError({ message: res.message, needLogin: res.needLogin });
     });
   };
@@ -126,7 +125,7 @@ export function PromptStudio({ prompt, loginHref }: { prompt: StudioPrompt; logi
   return (
     <div className="space-y-4">
       <div className="space-y-2">
-        <label htmlFor="answer" className="text-lg font-semibold">
+        <label htmlFor={`answer-${prompt.slug}`} className="text-lg font-semibold">
           {writing ? "Bài viết của bạn" : "Câu trả lời (văn bản nhận dạng giọng nói)"}
         </label>
         {!writing && (
@@ -146,7 +145,7 @@ export function PromptStudio({ prompt, loginHref }: { prompt: StudioPrompt; logi
           </div>
         )}
         <textarea
-          id="answer"
+          id={`answer-${prompt.slug}`}
           lang="en"
           value={text}
           onChange={(e) => onChange(e.target.value)}

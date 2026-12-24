@@ -29,37 +29,42 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "Good morning. Today's talk is about safety in the kitchen, and why many accidents at home happen there."
+        "text": "Good morning. Today's talk is about safety in the kitchen, and why many accidents at home happen there. We tend to think of home as a safe place, and of danger as something that happens on roads or building sites. In fact, a great many people are hurt in their own homes every year, often while doing something they've done a thousand times before. That's partly the problem. When a task is very familiar, we stop paying attention to it."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "First, let's look at the numbers. About one third of home accidents happen in the kitchen, and most of them are burns or cuts."
+        "text": "First, let's look at the numbers. About one third of home accidents happen in the kitchen, and most of them are burns or cuts. Children and older people are particularly likely to be hurt. A small child can't see what's on top of the cooker, and may simply reach up to find out. An older person may find a heavy pan difficult to lift. So when we think about safety, we need to think about everyone who uses the room, not only the person cooking."
       },
       {
         "id": "s3",
         "speaker": "lecturer",
-        "text": "Burns often happen because people touch hot pans. To prevent this, always turn pan handles to the side, and use a cloth to hold hot dishes."
+        "text": "Burns often happen because people touch hot pans. To prevent this, always turn pan handles to the side, and use a cloth to hold hot dishes. If you do get a small burn, hold it under cool running water for about twenty minutes. Don't put butter or oil on it, although your grandmother may have told you to, and don't use ice, which can damage the skin further. For a large or deep burn, get medical help at once."
       },
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "Cuts happen when knives are not sharp enough. This sounds strange, but a blunt knife slips easily. Keep your knives sharp and cut on a wooden board."
+        "text": "Cuts happen when knives are not sharp enough. This sounds strange, but a blunt knife slips easily. Keep your knives sharp and cut on a wooden board. When you carry a knife across the room, point it downwards and tell anyone nearby. Don't leave knives in a sink full of soapy water, where the next person can't see them. And if a knife falls, let it fall. Trying to catch it is a very common way of getting hurt. A good rule is to put each knife away as soon as you've finished with it."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "Fire is another danger. Never leave cooking oil on the cooker when you go out of the room, and keep paper and cloths away from the flame."
+        "text": "Fire is another danger. Never leave cooking oil on the cooker when you go out of the room, and keep paper and cloths away from the flame. If oil in a pan does catch fire, never throw water on it, because the flames will jump and spread. Turn off the heat if you can do it safely, and cover the pan with a metal lid. If you can't, leave the room, close the door and call the fire service. It is also worth having a smoke alarm nearby and testing it from time to time."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "Finally, wash your hands for at least twenty seconds before touching food. This helps to stop germs from spreading."
+        "text": "Finally, wash your hands for at least twenty seconds before touching food. This helps to stop germs from spreading. Use soap and warm water, and don't forget between your fingers and under your nails. Dry your hands on a clean towel. You should wash them again after touching raw meat or eggs, and use a separate board for raw meat so that nothing passes from it to food you eat uncooked, such as salad. Twenty seconds is longer than most people think; try counting it out the next time you're at the sink."
       },
       {
         "id": "s7",
         "speaker": "lecturer",
-        "text": "To summarise, keep handles turned, knives sharp, flames watched and hands clean. Thank you for listening."
+        "text": "To summarise, keep handles turned, knives sharp, flames watched and hands clean. Thank you for listening. None of these things costs much or takes long. What they need is a habit, and the easiest way to build a habit is to practise it until you no longer have to think about it. Next week we'll look at how to store food safely in the fridge."
+      },
+      {
+        "id": "s8",
+        "speaker": "lecturer",
+        "text": "Before you leave, try this at home. Stand in your own kitchen and look for three things that could cause an accident, such as a loose mat, a cable near the sink or a chair used to reach a high shelf. Then change one of them the same day."
       }
     ]
   },
@@ -124,202 +129,211 @@
   },
   "questions": [
     {
-      "key": "ib-lkitchen-safety-01",
-      "type": "sentence_completion",
-      "prompt": "About ___ of home accidents happen in the kitchen.",
+      "key": "ib-lkitchen-safetyh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "About a ___ of home accidents happen in the kitchen.",
       "answer": [
-        "a third",
-        "one third",
-        "1/3",
         "third"
       ],
-      "explanationVi": "Khoảng một phần ba.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "About one third of home accidents"
-      },
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "ib-lkitchen-safety-02",
-      "type": "sentence_completion",
-      "prompt": "Most kitchen accidents are burns or ___.",
-      "answer": [
-        "cuts"
-      ],
-      "explanationVi": "Bỏng hoặc đứt tay.",
+      "explanationVi": "1/3.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "burns or cuts"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "one third of home accidents"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-03",
-      "type": "sentence_completion",
-      "prompt": "Use a ___ to hold hot dishes.",
+      "key": "ib-lkitchen-safetyh-02",
+      "prompt": "Turn pan handles to the ___.",
+      "type": "form_completion",
       "answer": [
-        "cloth"
+        "side"
       ],
-      "explanationVi": "Dùng khăn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tránh va.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "use a cloth to hold hot dishes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "turn pan handles to the side"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-04",
-      "type": "sentence_completion",
-      "prompt": "Cut food on a wooden ___.",
-      "answer": [
-        "board"
-      ],
-      "explanationVi": "Thớt gỗ.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "a wooden board"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lkitchen-safety-05",
-      "type": "sentence_completion",
-      "prompt": "Wash your hands for at least ___ seconds.",
+      "key": "ib-lkitchen-safetyh-03",
+      "prompt": "Cool a small burn under running water for about ___ minutes.",
+      "type": "form_completion",
       "answer": [
         "20",
         "twenty"
       ],
-      "explanationVi": "Hai mươi giây.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không dùng bơ.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "at least twenty seconds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ib-lkitchen-safety-06",
-      "type": "mcq",
-      "prompt": "Why do burns often happen?",
-      "answer": "People touch hot pans.",
-      "explanationVi": "Chạm vào chảo nóng.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "people touch hot pans"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "People touch hot pans.",
-        "Knives are blunt.",
-        "Cloths are wet."
-      ]
+        "quote": "cool running water for about twenty minutes"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-07",
+      "key": "ib-lkitchen-safetyh-04",
       "type": "mcq",
-      "prompt": "Why is a blunt knife dangerous?",
-      "answer": "It slips easily.",
-      "explanationVi": "Dễ trượt.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why can ice be a bad idea for burns?",
+      "answer": "It may harm the skin more.",
+      "options": [
+        "It may harm the skin more.",
+        "It melts too fast to be useful.",
+        "It hides the injury."
+      ],
+      "explanationVi": "Gây tổn thương thêm.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "don't use ice, which can damage the skin further"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-05",
+      "prompt": "Why are blunt knives risky?",
+      "type": "mcq",
+      "answer": "They can slide easily.",
+      "options": [
+        "They can slide easily.",
+        "They are heavier.",
+        "They are hard to wash."
+      ],
+      "explanationVi": "\"slide\" = slips.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "a blunt knife slips easily"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Cut food on a ___ board.",
+      "answer": [
+        "wooden"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thớt gỗ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "a blunt knife slips easily"
-      },
-      "options": [
-        "It breaks.",
-        "It slips easily.",
-        "It is heavy."
-      ]
+        "quote": "cut on a wooden board"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-08",
+      "key": "ib-lkitchen-safetyh-07",
       "type": "mcq",
-      "prompt": "What should you never leave on the cooker?",
-      "answer": "cooking oil",
-      "explanationVi": "Dầu ăn.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should you do with a falling knife?",
+      "answer": "not try to catch it",
+      "options": [
+        "kick it away",
+        "not try to catch it",
+        "catch it by the handle"
+      ],
+      "explanationVi": "Bắt dao dễ bị thương.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "if a knife falls, let it fall"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Cover burning oil with a metal ___.",
+      "answer": [
+        "lid"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không dùng nước.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "Never leave cooking oil on the cooker"
-      },
-      "options": [
-        "cooking oil",
-        "a cloth",
-        "a plate"
-      ]
+        "quote": "cover the pan with a metal lid"
+      }
     },
     {
-      "key": "ib-lkitchen-safety-09",
+      "key": "ib-lkitchen-safetyh-09",
       "type": "mcq",
-      "prompt": "What should be kept away from the flame?",
-      "answer": "paper and cloths",
-      "explanationVi": "Giấy và khăn.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "keep paper and cloths away from the flame"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why use a separate board for raw meat?",
+      "answer": "to stop germs passing to uncooked food",
       "options": [
-        "salt",
-        "paper and cloths",
-        "water"
-      ]
-    },
-    {
-      "key": "ib-lkitchen-safety-10",
-      "type": "mcq",
-      "prompt": "What does washing hands help to stop?",
-      "answer": "germs from spreading",
-      "explanationVi": "Mầm bệnh lây lan.",
-      "skillTags": [
-        "listening.mcq"
+        "to make the meat easier to cut quickly",
+        "to keep knives sharp",
+        "to stop germs passing to uncooked food"
       ],
-      "difficulty": 2,
+      "explanationVi": "Tránh lây khuẩn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "stop germs from spreading"
-      },
+        "quote": "so that nothing passes from it to food you eat uncooked"
+      }
+    },
+    {
+      "key": "ib-lkitchen-safetyh-10",
+      "prompt": "What does the speaker say a habit needs?",
+      "type": "mcq",
+      "answer": "repeated practice",
       "options": [
-        "fire",
-        "germs from spreading",
-        "cuts"
-      ]
+        "repeated practice",
+        "expensive tools",
+        "a long time each day"
+      ],
+      "explanationVi": "Luyện lặp lại.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "the easiest way to build a habit is to practise it"
+      }
     }
   ]
 }

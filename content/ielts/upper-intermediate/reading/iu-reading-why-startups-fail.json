@@ -17,27 +17,27 @@
   "timeLimitMin": 20,
   "passage": {
     "title": "Why Do New Businesses Fail?",
-    "introVi": "Bài đọc khoảng 269 từ. Độ khó khá cao.",
+    "introVi": "Bài đọc khoảng 694 từ. Độ khó khá cao.",
     "paragraphs": [
       {
         "label": "A",
-        "text": "The image of the young entrepreneur who builds a global company from a garage is a powerful one, but it is also misleading. Most new businesses are small, and many fail: studies in several countries suggest that around half do not survive beyond five years. Understanding why is of interest to investors and policymakers alike."
+        "text": "The image of the young entrepreneur who builds a global company from a garage is a powerful one, but it is also misleading. Most new businesses are small, and many fail: studies in several countries suggest that around half do not survive beyond five years. Understanding why is of interest to investors and policymakers alike. Figures of this kind need to be interpreted with care. A business may close because its owner has retired, accepted a good job or sold the firm to a larger one, and none of these is necessarily a failure. Survival rates also differ considerably between industries and between periods, since a company founded just before a recession faces conditions quite unlike those met by one founded during a boom. Headline percentages should therefore not discourage anyone from reading the details behind them."
       },
       {
         "label": "B",
-        "text": "Lack of money is the reason most often given, but it is rarely the whole story. Founders frequently underestimate how long it takes to attract customers, and they run out of capital before revenue arrives. Others discover that the market they hoped to serve was smaller than expected, or that a competitor had moved faster."
+        "text": "Lack of money is the reason most often given, but it is rarely the whole story. Founders frequently underestimate how long it takes to attract customers, and they run out of capital before revenue arrives. Others discover that the market they hoped to serve was smaller than expected, or that a competitor had moved faster. Costs that seemed minor in a plan, such as insurance, repairs or waiting sixty days for a customer to pay an invoice, can prove decisive. A profitable firm can still collapse if money arrives too late to pay wages. Personal matters play a part too. Partners may disagree about direction, and an owner working long hours for little reward may simply become exhausted and decide to stop. Careful records and regular checks on cash can give early warning of trouble."
       },
       {
         "label": "C",
-        "text": "Success, by contrast, seems to depend on a combination of factors. A clear understanding of customers' needs is repeatedly cited, as is the ability to adapt when the first plan proves wrong. Teams with complementary skills, for example a technical expert alongside someone with business experience, appear to perform better than lone founders."
+        "text": "Success, by contrast, seems to depend on a combination of factors. A clear understanding of customers' needs is repeatedly cited, as is the ability to adapt when the first plan proves wrong. Teams with complementary skills, for example a technical expert alongside someone with business experience, appear to perform better than lone founders. Experience in the industry appears to help, which runs against the popular picture of the very young founder. Someone who has spent years in a trade knows the suppliers, understands why customers complain and has contacts to call on. Testing an idea on a small scale before borrowing heavily is another sensible practice. Luck should not be ignored, however, and studies of successful firms alone may exaggerate the importance of their leaders' qualities. Founders who seek honest criticism, even when it is uncomfortable, may avoid expensive errors."
       },
       {
         "label": "D",
-        "text": "Governments have tried to encourage enterprise through tax breaks, small loans and training programmes. The results are mixed. Support appears to help firms that were already viable, but critics note that it can also keep weak businesses alive artificially, using public money that could have been spent elsewhere."
+        "text": "Governments have tried to encourage enterprise through tax breaks, small loans and training programmes. The results are mixed. Support appears to help firms that were already viable, but critics note that it can also keep weak businesses alive artificially, using public money that could have been spent elsewhere. It is also hard to judge a programme's effect, because firms that apply for help may differ from those that do not; they may be better organised to begin with. Some researchers suggest that advice and contacts are more useful than money, particularly when the adviser has run a business. Others argue that the most helpful thing a government can do is to simplify registration and tax rules for everyone. Programmes should be reviewed after several years to see whether the firms they supported are still trading."
       },
       {
         "label": "E",
-        "text": "A further question is what counts as success. A firm that provides a comfortable living for its owner and a few employees for decades may be valuable to its community, even if it never grows. Some economists therefore argue that policy should focus less on creating many start-ups and more on helping a few of them to expand."
+        "text": "A further question is what counts as success. A firm that provides a comfortable living for its owner and a few employees for decades may be valuable to its community, even if it never grows. Some economists therefore argue that policy should focus less on creating many start-ups and more on helping a few of them to expand. Expansion brings jobs, but it also brings risk, and many owners have no wish to manage a large workforce. A policy built only around rapid growth may therefore overlook what many people actually want from self-employment. At the same time, a community benefits when a few firms become large enough to train staff and buy from local suppliers. Clear aims are needed before any scheme can be said to have worked. Encouraging enterprise is a worthwhile goal, but it is not the same as guaranteeing that every venture survives."
       }
     ]
   },
@@ -118,234 +118,267 @@
   },
   "questions": [
     {
-      "key": "iu-r08-01",
+      "key": "iu-r08h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "A romantic image that hides reality",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Survival figures that need careful reading",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+      "explanationVi": "Ý chính đoạn A.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "Figures of this kind need to be interpreted with care."
+      }
     },
     {
-      "key": "iu-r08-02",
-      "type": "matching_headings",
+      "key": "iu-r08h-02",
       "prompt": "Paragraph B",
-      "answer": "Common reasons for failure",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "type": "matching_headings",
+      "answer": "More than a shortage of money",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "rarely the whole story"
+      }
     },
     {
-      "key": "iu-r08-03",
-      "type": "matching_headings",
+      "key": "iu-r08h-03",
       "prompt": "Paragraph C",
-      "answer": "Features of businesses that succeed",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "type": "matching_headings",
+      "answer": "Ingredients linked to success",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "depend on a combination of factors"
+      }
     },
     {
-      "key": "iu-r08-04",
-      "type": "matching_headings",
+      "key": "iu-r08h-04",
       "prompt": "Paragraph D",
-      "answer": "The uncertain effects of public help",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
-    },
-    {
-      "key": "iu-r08-05",
       "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Redefining what success means",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "The uncertain effect of public support",
       "options": [
-        "A romantic image that hides reality",
-        "Common reasons for failure",
-        "Features of businesses that succeed",
-        "The uncertain effects of public help",
-        "Redefining what success means",
-        "Why investors prefer large firms",
-        "The best locations for a shop"
-      ]
-    },
-    {
-      "key": "iu-r08-06",
-      "type": "tfng",
-      "prompt": "Most new businesses grow into global companies.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn A: phần lớn nhỏ và nhiều cái thất bại.",
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "A",
-        "quote": "Most new businesses are small, and many fail"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "iu-r08-07",
-      "type": "tfng",
-      "prompt": "Founders often underestimate how long it takes to attract customers.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "B",
-        "quote": "underestimate how long it takes to attract customers"
-      }
-    },
-    {
-      "key": "iu-r08-08",
-      "type": "tfng",
-      "prompt": "Lone founders always perform better than teams.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: ngược lại.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "Teams with complementary skills"
-      }
-    },
-    {
-      "key": "iu-r08-09",
-      "type": "tfng",
-      "prompt": "Tax breaks have been tried in more than twenty countries.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Không có con số.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r08-10",
-      "type": "sentence_completion",
-      "prompt": "Around half of new businesses do not survive beyond five ___.",
-      "answer": [
-        "years"
-      ],
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "A",
-        "quote": "beyond five years"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r08-11",
-      "type": "sentence_completion",
-      "prompt": "Founders run out of ___ before revenue arrives.",
-      "answer": [
-        "capital"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "run out of capital"
-      }
-    },
-    {
-      "key": "iu-r08-12",
-      "type": "sentence_completion",
-      "prompt": "Success depends on the ability to ___ when the first plan proves wrong.",
-      "answer": [
-        "adapt"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "the ability to adapt"
-      }
-    },
-    {
-      "key": "iu-r08-13",
-      "type": "sentence_completion",
-      "prompt": "Support can keep weak businesses alive ___.",
-      "answer": [
-        "artificially"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "alive artificially"
+        "quote": "The results are mixed."
+      }
+    },
+    {
+      "key": "iu-r08h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Deciding what success means",
+      "options": [
+        "Deciding what success means",
+        "Ingredients linked to success",
+        "More than a shortage of money",
+        "Survival figures that need careful reading",
+        "Tax evasion by new firms",
+        "The garage as a workplace",
+        "The uncertain effect of public support",
+        "Why investors avoid young founders"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "what counts as success"
+      }
+    },
+    {
+      "key": "iu-r08h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Every business that closes has failed.",
+      "answer": "FALSE",
+      "explanationVi": "Không hẳn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "none of these is necessarily a failure"
+      }
+    },
+    {
+      "key": "iu-r08h-07",
+      "prompt": "A profitable company can still go under through late payments.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "A profitable firm can still collapse"
+      }
+    },
+    {
+      "key": "iu-r08h-08",
+      "prompt": "Lone founders raise less money than teams.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói vốn huy động.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "appear to perform better than lone founders"
+      }
+    },
+    {
+      "key": "iu-r08h-09",
+      "prompt": "All owners want their firms to grow large.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Không phải.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "many owners have no wish to manage a large workforce"
+      }
+    },
+    {
+      "key": "iu-r08h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Waiting sixty days for an ___ to be paid can be decisive.",
+      "answer": [
+        "invoice"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hoá đơn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "to pay an invoice"
+      }
+    },
+    {
+      "key": "iu-r08h-11",
+      "prompt": "___ in the industry appears to help founders.",
+      "type": "summary_completion",
+      "answer": [
+        "Experience"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kinh nghiệm.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Experience in the industry"
+      }
+    },
+    {
+      "key": "iu-r08h-12",
+      "prompt": "Some researchers think advice and ___ are worth more than money.",
+      "type": "summary_completion",
+      "answer": [
+        "contacts"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Quan hệ.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "advice and contacts"
+      }
+    },
+    {
+      "key": "iu-r08h-13",
+      "prompt": "Governments could simplify ___ and tax rules.",
+      "type": "summary_completion",
+      "answer": [
+        "registration"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đăng ký.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "simplify registration and tax rules"
       }
     }
   ]

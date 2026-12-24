@@ -1,10 +1,13 @@
+import Link from "next/link";
+
 import { ContentProvenance } from "@/components/content/review-status-badge";
 import { FoundationTestView } from "@/components/exam/foundation-test-view";
 import { TestView } from "@/components/ielts/test-view";
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
 import { partNumber } from "@/lib/content/ielts";
-import { toPublicQuestion } from "@/lib/content/repository";
+import { mockOfTest } from "@/lib/content/mocks";
+import { publicQuestions } from "@/lib/content/repository";
 import { programOfLevel } from "@/lib/content/schema";
 import { TEST_TYPE_LABEL, type LoadedTest } from "@/lib/content/tests";
 
@@ -12,6 +15,7 @@ import { TEST_TYPE_LABEL, type LoadedTest } from "@/lib/content/tests";
 export function TestPage({ test, levelLabel }: { test: LoadedTest; levelLabel: string }) {
   const sources = [...new Set(test.partFiles.flatMap((e) => e.meta.sources))];
   const ielts = programOfLevel(test.level) === "ielts";
+  const mock = mockOfTest(test.slug);
   return (
     <>
       <PageHeader
@@ -30,6 +34,15 @@ export function TestPage({ test, levelLabel }: { test: LoadedTest; levelLabel: s
         description={test.instructions}
       />
       <ContentProvenance meta={{ ...test.meta, sources: test.meta.sources.length ? test.meta.sources : sources }} />
+      {mock && (
+        <p className="text-sm">
+          Đề này là một phần của{" "}
+          <Link href={`/tests/mock/${mock.slug}`} className="font-medium underline underline-offset-4">
+            {mock.title}
+          </Link>{" "}
+          (đủ 4 kỹ năng).
+        </p>
+      )}
       {ielts ? (
         <TestView
           slug={test.slug}
@@ -38,7 +51,7 @@ export function TestPage({ test, levelLabel }: { test: LoadedTest; levelLabel: s
             slug: e.slug,
             number: partNumber(e) ?? 0,
             title: e.title,
-            questions: e.questions.map(toPublicQuestion),
+            questions: publicQuestions(e),
             passage: e.passage,
             listening: e.listening,
             study: e.study,
@@ -53,7 +66,7 @@ export function TestPage({ test, levelLabel }: { test: LoadedTest; levelLabel: s
             title: e.title,
             instructions: e.instructions,
             passage: e.passage,
-            questions: e.questions.map(toPublicQuestion),
+            questions: publicQuestions(e),
           }))}
         />
       )}

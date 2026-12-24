@@ -29,47 +29,47 @@
       {
         "id": "s1",
         "speaker": "host",
-        "text": "Good evening, everyone, and thank you for coming to tonight's talk about the city bike-sharing scheme."
+        "text": "Good evening, everyone, and thank you for coming to tonight's talk about the city bike-sharing scheme. I manage the scheme for the council, and I'm going to talk for about ten minutes before opening it up to the floor. Some of you use the bikes every day and others, I know, have strong objections, and I'd like to hear from both."
       },
       {
         "id": "s2",
         "speaker": "host",
-        "text": "The scheme was launched two years ago with five hundred bikes at fifty stations. Today there are twelve hundred bikes at one hundred and twenty stations, and more than eighty thousand people have registered."
+        "text": "The scheme was launched two years ago with five hundred bikes at fifty stations. Today there are twelve hundred bikes at one hundred and twenty stations, and more than eighty thousand people have registered. Honestly, that growth has surprised us. Our most optimistic estimate was about half that number of members. We had to order the extra bikes twice, and the second delivery was several months late."
       },
       {
         "id": "s3",
         "speaker": "host",
-        "text": "The first thirty minutes of every journey are free. After that, the cost is one pound for each additional half hour, and an annual pass costs thirty-five pounds."
+        "text": "The first thirty minutes of every journey are free. After that, the cost is one pound for each additional half hour, and an annual pass costs thirty-five pounds. We reviewed the charges in the spring and decided to leave them alone, because raising them tended to put off exactly the people we most want to attract. There's also a reduced rate for people receiving certain benefits, which not enough residents seem to know about. Compared with the bus, that still makes it a cheap way to cross town."
       },
       {
         "id": "s4",
         "speaker": "host",
-        "text": "The most popular stations are near the university and the central railway station. Surveys show that the average journey lasts eighteen minutes, and that most users take the bikes to work."
+        "text": "The most popular stations are near the university and the central railway station. Surveys show that the average journey lasts eighteen minutes, and that most users take the bikes to work. Weather makes a big difference, as you'd expect, with far fewer journeys on wet days, though not as few as we had feared. That tells us the bikes are mainly a way of getting somewhere, rather than a leisure activity, which wasn't what some councillors expected."
       },
       {
         "id": "s5",
         "speaker": "host",
-        "text": "However, there have been some problems. About one in twenty bikes is damaged each month, mostly because of careless use, and repairs cost the council over ninety thousand pounds last year."
+        "text": "However, there have been some problems. About one in twenty bikes is damaged each month, mostly because of careless use, and repairs cost the council over ninety thousand pounds last year. We now have two mechanics who go round the stations each morning, and we've asked riders to report faults through the telephone line. Some of the damage is deliberate, of course, but much less than the newspaper reports suggested."
       },
       {
         "id": "s6",
         "speaker": "host",
-        "text": "In addition, in the evening, many stations in the city centre become empty, while those in the suburbs are full. To solve this, staff now move bikes by van, which is costly, so we are testing financial rewards for users who return bikes to emptier stations."
+        "text": "In addition, in the evening, many stations in the city centre become empty, while those in the suburbs are full. To solve this, staff now move bikes by van, which is costly, so we are testing financial rewards for users who return bikes to emptier stations. It isn't a problem unique to us; most cities with hills have something similar, since people are happy to ride down and reluctant to ride back up. A van can only carry about twenty at a time, and it gets stuck in the same traffic as everyone else. If it works, we'll make it permanent, and if it doesn't, we'll drop it and try something else."
       },
       {
         "id": "s7",
         "speaker": "host",
-        "text": "Safety is another concern. Although helmets are not compulsory, the council recommends them, and next month it will launch a campaign with free helmets for students."
+        "text": "Safety is another concern. Although helmets are not compulsory, the council recommends them, and next month it will launch a campaign with free helmets for students. We've also been painting separate lanes on several main roads, although progress there has been slower than I'd like. We've looked at making helmets a condition of hiring, but in places where that was tried, far fewer people used the schemes."
       },
       {
         "id": "s8",
         "speaker": "host",
-        "text": "Looking ahead, the scheme will introduce electric bikes in spring, which will make hilly areas more accessible. A new mobile app will also show which stations have bikes available."
+        "text": "Looking ahead, the scheme will introduce electric bikes in spring, which will make hilly areas more accessible. A new mobile app will also show which stations have bikes available. They'll cost a little more to hire, and we'll start with a fairly small number to see how they're used and how often they need charging. Further ahead still, we'd like to extend the scheme to the two villages on the edge of the city, if we can find the money. Charging points will be fitted at the busiest stations first."
       },
       {
         "id": "s9",
         "speaker": "host",
-        "text": "Now, I'd be glad to take your questions."
+        "text": "Now, I'd be glad to take your questions. There are microphones on each side of the hall, so please wait for one before you speak."
       }
     ]
   },
@@ -123,206 +123,206 @@
   },
   "questions": [
     {
-      "key": "iu-lmock-1-2-01",
-      "type": "sentence_completion",
-      "prompt": "The scheme began ___ years ago.",
-      "answer": [
-        "2",
-        "two"
+      "key": "iu-lmock-1-2h-01",
+      "type": "mcq",
+      "group": "Questions 11–15: Choose the correct letter, A, B or C.",
+      "prompt": "What does the speaker say about the growth in membership?",
+      "answer": "It was far higher than predicted.",
+      "options": [
+        "It matched the most hopeful forecast.",
+        "It was far higher than predicted.",
+        "It was slower than for bikes."
       ],
-      "explanationVi": "two years ago.",
+      "explanationVi": "Gấp đôi dự đoán lạc quan nhất.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "launched two years ago"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "Our most optimistic estimate was about half that number"
+      }
     },
     {
-      "key": "iu-lmock-1-2-02",
-      "type": "sentence_completion",
-      "prompt": "There are now ___ stations.",
-      "answer": [
-        "120",
-        "one hundred and twenty",
-        "a hundred and twenty"
+      "key": "iu-lmock-1-2h-02",
+      "prompt": "Why were the prices not increased?",
+      "type": "mcq",
+      "answer": "It might discourage the users the council wants.",
+      "options": [
+        "It might discourage the users the council wants.",
+        "The bus had become cheaper for most journeys.",
+        "Few people buy annual passes."
       ],
-      "explanationVi": "one hundred and twenty stations.",
+      "explanationVi": "\"put off\" = discourage.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "one hundred and twenty stations"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lmock-1-2-03",
-      "type": "sentence_completion",
-      "prompt": "An annual pass costs £___.",
-      "answer": [
-        "35",
-        "thirty-five",
-        "thirty five"
-      ],
-      "explanationVi": "thirty-five pounds.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "an annual pass costs thirty-five pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "raising them tended to put off exactly the people we most want to attract"
+      }
     },
     {
-      "key": "iu-lmock-1-2-04",
-      "type": "sentence_completion",
-      "prompt": "The average journey lasts ___ minutes.",
-      "answer": [
-        "18",
-        "eighteen"
-      ],
-      "explanationVi": "eighteen minutes.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "lasts eighteen minutes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lmock-1-2-05",
-      "type": "sentence_completion",
-      "prompt": "Most users take the bikes to ___.",
-      "answer": [
-        "work"
-      ],
-      "explanationVi": "to work.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "most users take the bikes to work"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lmock-1-2-06",
+      "key": "iu-lmock-1-2h-03",
+      "prompt": "What do the survey results indicate about the bikes?",
       "type": "mcq",
-      "prompt": "What is the main cause of damage to bikes?",
-      "answer": "careless use",
-      "explanationVi": "Sử dụng bất cẩn.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "They are chiefly used as transport.",
+      "options": [
+        "They are mainly used for fun.",
+        "They are rarely used in bad weather.",
+        "They are chiefly used as transport."
       ],
-      "difficulty": 2,
+      "explanationVi": "Không phải giải trí.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "the bikes are mainly a way of getting somewhere"
+      }
+    },
+    {
+      "key": "iu-lmock-1-2h-04",
+      "prompt": "What does the speaker say about damage to bikes?",
+      "type": "mcq",
+      "answer": "Deliberate damage is less common than reported.",
+      "options": [
+        "Most of it is done on purpose late in the evening.",
+        "Riders pay for repairs.",
+        "Deliberate damage is less common than reported."
+      ],
+      "explanationVi": "Chủ yếu do bất cẩn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s5",
-        "quote": "mostly because of careless use"
-      },
-      "group": "Questions 16–20: Choose the correct letter, A, B or C.",
-      "options": [
-        "bad weather",
-        "careless use",
-        "theft"
-      ]
+        "quote": "much less than the newspaper reports suggested"
+      }
     },
     {
-      "key": "iu-lmock-1-2-07",
+      "key": "iu-lmock-1-2h-05",
+      "prompt": "Why are some riders offered rewards?",
       "type": "mcq",
-      "prompt": "Why do city centre stations become empty in the evening?",
-      "answer": "Bikes are taken to the suburbs.",
-      "explanationVi": "Người dùng đi về ngoại ô nên trạm ở đó đầy.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "to even out where bikes are left",
+      "options": [
+        "to even out where bikes are left",
+        "to encourage them to ride uphill less",
+        "to replace the mechanics"
       ],
-      "difficulty": 2,
+      "explanationVi": "Xe dồn về ngoại ô buổi tối.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "many stations in the city centre become empty, while those in the suburbs are full"
-      },
-      "options": [
-        "Bikes are taken to the suburbs.",
-        "Bikes are repaired.",
-        "People take them home."
-      ]
+        "quote": "return bikes to emptier stations"
+      }
     },
     {
-      "key": "iu-lmock-1-2-08",
-      "type": "mcq",
-      "prompt": "What is the council testing to balance the stations?",
-      "answer": "financial rewards",
-      "explanationVi": "Thưởng cho người trả xe ở trạm vắng.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "iu-lmock-1-2h-06",
+      "type": "form_completion",
+      "group": "Questions 16–20: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Safety equipment advised but not compulsory: ___",
+      "answer": [
+        "helmets"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "financial rewards for users"
-      },
-      "options": [
-        "new stations",
-        "financial rewards",
-        "higher prices"
-      ]
-    },
-    {
-      "key": "iu-lmock-1-2-09",
-      "type": "mcq",
-      "prompt": "What will the council give students next month?",
-      "answer": "free helmets",
-      "explanationVi": "Mũ bảo hiểm miễn phí.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Được khuyến nghị.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "free helmets for students"
-      },
-      "options": [
-        "free helmets",
-        "free passes",
-        "free repairs"
-      ]
+        "quote": "Although helmets are not compulsory"
+      }
     },
     {
-      "key": "iu-lmock-1-2-10",
-      "type": "mcq",
-      "prompt": "What will be introduced in spring?",
-      "answer": "electric bikes",
-      "explanationVi": "Xe đạp điện.",
+      "key": "iu-lmock-1-2h-07",
+      "prompt": "Progress on separate ___ for cyclists has been slow.",
+      "type": "form_completion",
+      "answer": [
+        "lanes"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Làn riêng.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "painting separate lanes on several main roads"
+      }
+    },
+    {
+      "key": "iu-lmock-1-2h-08",
+      "prompt": "Electric bikes will arrive in ___.",
+      "type": "form_completion",
+      "answer": [
+        "spring"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mùa xuân.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "introduce electric bikes in spring"
-      },
-      "options": [
-        "electric bikes",
-        "a new app only",
-        "night buses"
-      ]
+        "quote": "the scheme will introduce electric bikes in spring"
+      }
+    },
+    {
+      "key": "iu-lmock-1-2h-09",
+      "prompt": "The speaker hopes to reach two ___ outside the city.",
+      "type": "form_completion",
+      "answer": [
+        "villages"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nếu có tiền.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "extend the scheme to the two villages"
+      }
+    },
+    {
+      "key": "iu-lmock-1-2h-10",
+      "prompt": "Charging points will go first to the ___ stations.",
+      "type": "form_completion",
+      "answer": [
+        "busiest"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trạm đông nhất.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "Charging points will be fitted at the busiest stations first."
+      }
     }
   ]
 }

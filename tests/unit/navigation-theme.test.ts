@@ -20,8 +20,8 @@ describe("navigation", () => {
     const hasIpa = (slug: string) => skillsForLevel(findIeltsLevel(slug)!).some((s) => s.slug === "ipa");
     expect(hasIpa("beginner")).toBe(true);
     expect(hasIpa("intermediate")).toBe(true);
-    expect(hasIpa("upper-intermediate")).toBe(false);
-    expect(hasIpa("advanced")).toBe(false);
+    expect(hasIpa("upper-intermediate")).toBe(true);
+    expect(hasIpa("advanced")).toBe(true);
   });
 
   it("returns undefined for an unknown level", () => {

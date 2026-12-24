@@ -1,0 +1,390 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "topic": {
+    "slug": "ielts-science-a",
+    "titleEn": "Science, Ethics and Technology",
+    "titleVi": "Khoa học, đạo đức và công nghệ",
+    "position": 3
+  },
+  "slug": "ad-reading-test-2-passage-1",
+  "title": "Passage 1: When Results Refuse to Repeat",
+  "focus": "reading",
+  "position": 21,
+  "part": 1,
+  "instructions": "Passage 1 của Reading Test 2, câu 1–13.",
+  "timeLimitMin": 20,
+  "passage": {
+    "title": "When Results Refuse to Repeat",
+    "introVi": "Bài đọc khoảng 836 từ, độ dài và độ khó theo IELTS Academic Reading.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Science is supposed to be self-correcting. An experiment that is described in sufficient detail can be performed again by somebody else, and if the result was a fluke, the second attempt will expose it. That, at any rate, is the principle. In practice, repetition has long been the poor relation of discovery. Journals seldom had room for it, funding bodies saw no merit in paying twice for the same answer, and young researchers were advised not to build a career on checking other people's work. For decades, few asked how often published findings would survive if the attempt were made."
+      },
+      {
+        "label": "B",
+        "text": "The question was put to the test in psychology by a collaboration of some 270 researchers, who repeated one hundred studies that had appeared in three respected journals. Their report, published in 2015, was sobering. Almost all of the original papers had claimed statistically significant results. Of the repetitions, little more than a third did so, and the effects that were found were on average about half the size of those first announced. Psychologists had the misfortune to be examined first, but there was no reason for others to feel superior. A pharmaceutical company, Amgen, had already disclosed that its scientists could confirm only six of fifty-three landmark studies in cancer research, and later investigations in experimental economics, though more encouraging, also recorded a substantial number of failures."
+      },
+      {
+        "label": "C",
+        "text": "It is tempting to suspect fraud, and cases of outright invention do come to light from time to time. Yet they are almost certainly too rare to account for the pattern. The more uncomfortable explanation is that honest people, following the customs of their profession, can generate false results in large numbers. Consider a researcher who measures a dozen outcomes and finds a striking difference in one of them. By chance alone, something of the sort is likely to occur sooner or later. If the paper mentions only the outcome that succeeded, readers have no means of knowing how many others were tried. The same effect can be produced by stopping an experiment as soon as the figures look favourable, or by discarding awkward participants for reasons that were thought of afterwards."
+      },
+      {
+        "label": "D",
+        "text": "Such habits would do limited harm if journals printed everything. They do not. A paper reporting that a treatment made a difference is far more likely to be accepted than one reporting that it made none, and researchers, knowing this, often leave their negative results in a drawer. The published record is thus a biased sample of the work that has been carried out. Small studies aggravate the problem. Because their estimates vary widely, only those that happen to exaggerate the effect will cross the threshold of significance, so that the first report of a phenomenon is frequently the most dramatic. Anyone who has watched the reputation of a new diet rise and fall will recognise the sequence."
+      },
+      {
+        "label": "E",
+        "text": "Reformers have concentrated on changing the order in which things are done. Under a system known as preregistration, scientists deposit a plan stating what they will measure and how they will analyse it before a single observation is made. Departures from the plan are permitted, but they have to be declared. A growing number of journals go further, and agree to publish a study on the strength of its question and its design, whatever the outcome. The effect has been striking. In one comparison, roughly 96 per cent of conventional psychology papers supported the hypothesis that they set out to test; among those accepted in advance, the figure was about 44 per cent. It is hard to believe that the second group of scientists were simply worse at guessing."
+      },
+      {
+        "label": "F",
+        "text": "Not all researchers are persuaded. Some object that failure to repeat a result need not mean that the original was wrong, since the people, the place and the year have changed, and human behaviour is not a chemical reaction. There is force in this, although it cuts both ways: a finding that holds only for forty students in one town on one afternoon is hardly a law of human nature. Others fear that rigid plans will discourage the unexpected observation from which many advances have sprung. Defenders of preregistration answer that nobody is forbidden to explore. What is asked is merely that exploration be labelled as such, and not presented as though it had been a prediction all along."
+      },
+      {
+        "label": "G",
+        "text": "Whether the affair amounts to a crisis is partly a matter of temperament. Newspapers have sometimes drawn the lesson that scientists cannot be trusted, and those with an interest in denying inconvenient research have been happy to agree. The opposite conclusion is at least as reasonable. The flaws were discovered, measured and published by scientists themselves, at some cost to their own comfort, and few other professions have audited their past work so openly. What the episode does undermine is a certain way of consuming research, in which every single study is greeted as a revelation. A lone result, however ingenious, is better regarded as an invitation to look again."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "disclose",
+        "pos": "v",
+        "ipa": "/dɪsˈkləʊz/",
+        "meaningVi": "tiết lộ, công bố",
+        "example": {
+          "ref": "B",
+          "quote": "had already disclosed"
+        }
+      },
+      {
+        "term": "aggravate",
+        "pos": "v",
+        "ipa": "/ˈæɡrəveɪt/",
+        "meaningVi": "làm trầm trọng thêm",
+        "example": {
+          "ref": "D",
+          "quote": "Small studies aggravate the problem"
+        }
+      },
+      {
+        "term": "hypothesis",
+        "pos": "n",
+        "ipa": "/haɪˈpɒθəsɪs/",
+        "meaningVi": "giả thuyết",
+        "example": {
+          "ref": "E",
+          "quote": "supported the hypothesis"
+        }
+      },
+      {
+        "term": "undermine",
+        "pos": "v",
+        "ipa": "/ˌʌndəˈmaɪn/",
+        "meaningVi": "làm suy yếu",
+        "example": {
+          "ref": "G",
+          "quote": "What the episode does undermine"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "What is asked is that + S + (should) V",
+        "explanationVi": "Thức giả định sau động từ yêu cầu.",
+        "example": {
+          "ref": "F",
+          "quote": "What is asked is merely that exploration be labelled"
+        },
+        "moreEn": "We ask that the form be returned.",
+        "mistakeVi": "Dùng be nguyên thể, không dùng is."
+      },
+      {
+        "pattern": "on the strength of + danh từ",
+        "explanationVi": "Dựa vào, căn cứ vào.",
+        "example": {
+          "ref": "E",
+          "quote": "on the strength of its question and its design"
+        },
+        "moreEn": "She was hired on the strength of one interview.",
+        "mistakeVi": "Không nhầm với by the strength of."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật. Số liệu dự án lặp lại 2015, Amgen và tỉ lệ 96%/44% cần người duyệt đối chiếu."
+      },
+      {
+        "title": "Estimating the reproducibility of psychological science – Science (2015)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26315443/"
+      },
+      {
+        "title": "Raise standards for preclinical cancer research – Nature (2012)",
+        "url": "https://www.doi.org/10.1038/483531A"
+      },
+      {
+        "title": "An excess of positive results – AMPPS (2021)",
+        "url": "https://www.psychologicalscience.org/journals/ampps/25152459211007467/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t2r-ad-r1-01",
+      "type": "matching_headings",
+      "prompt": "Paragraph A",
+      "options": [
+        "Disappointing figures from several fields",
+        "Reservations about the new approach",
+        "Committing to a method beforehand",
+        "Why the published picture is distorted",
+        "How well-meaning people mislead",
+        "Grounds for confidence rather than despair",
+        "A neglected duty",
+        "A discovery made by accident",
+        "The punishment of dishonest scientists"
+      ],
+      "answer": "A neglected duty",
+      "explanationVi": "Đoạn A: việc lặp lại thí nghiệm lâu nay bị xem nhẹ.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4,
+      "group": "Questions 1–7: The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph."
+    },
+    {
+      "key": "t2r-ad-r1-02",
+      "type": "matching_headings",
+      "prompt": "Paragraph B",
+      "options": [
+        "Disappointing figures from several fields",
+        "Reservations about the new approach",
+        "Committing to a method beforehand",
+        "Why the published picture is distorted",
+        "How well-meaning people mislead",
+        "Grounds for confidence rather than despair",
+        "A neglected duty",
+        "A discovery made by accident",
+        "The punishment of dishonest scientists"
+      ],
+      "answer": "Disappointing figures from several fields",
+      "explanationVi": "Đoạn B: tỉ lệ lặp lại được thấp ở nhiều ngành.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-03",
+      "type": "matching_headings",
+      "prompt": "Paragraph C",
+      "options": [
+        "Disappointing figures from several fields",
+        "Reservations about the new approach",
+        "Committing to a method beforehand",
+        "Why the published picture is distorted",
+        "How well-meaning people mislead",
+        "Grounds for confidence rather than despair",
+        "A neglected duty",
+        "A discovery made by accident",
+        "The punishment of dishonest scientists"
+      ],
+      "answer": "How well-meaning people mislead",
+      "explanationVi": "Đoạn C: người trung thực vẫn tạo ra kết quả sai.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-04",
+      "type": "matching_headings",
+      "prompt": "Paragraph D",
+      "options": [
+        "Disappointing figures from several fields",
+        "Reservations about the new approach",
+        "Committing to a method beforehand",
+        "Why the published picture is distorted",
+        "How well-meaning people mislead",
+        "Grounds for confidence rather than despair",
+        "A neglected duty",
+        "A discovery made by accident",
+        "The punishment of dishonest scientists"
+      ],
+      "answer": "Why the published picture is distorted",
+      "explanationVi": "Đoạn D: tạp chí ưu tiên kết quả dương tính.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-05",
+      "type": "matching_headings",
+      "prompt": "Paragraph E",
+      "options": [
+        "Disappointing figures from several fields",
+        "Reservations about the new approach",
+        "Committing to a method beforehand",
+        "Why the published picture is distorted",
+        "How well-meaning people mislead",
+        "Grounds for confidence rather than despair",
+        "A neglected duty",
+        "A discovery made by accident",
+        "The punishment of dishonest scientists"
+      ],
+      "answer": "Committing to a method beforehand",
+      "explanationVi": "Đoạn E: đăng ký kế hoạch trước.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-06",
+      "type": "matching_headings",
+      "prompt": "Paragraph F",
+      "options": [
+        "Disappointing figures from several fields",
+        "Reservations about the new approach",
+        "Committing to a method beforehand",
+        "Why the published picture is distorted",
+        "How well-meaning people mislead",
+        "Grounds for confidence rather than despair",
+        "A neglected duty",
+        "A discovery made by accident",
+        "The punishment of dishonest scientists"
+      ],
+      "answer": "Reservations about the new approach",
+      "explanationVi": "Đoạn F: những ý kiến còn e ngại.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-07",
+      "type": "matching_headings",
+      "prompt": "Paragraph G",
+      "options": [
+        "Disappointing figures from several fields",
+        "Reservations about the new approach",
+        "Committing to a method beforehand",
+        "Why the published picture is distorted",
+        "How well-meaning people mislead",
+        "Grounds for confidence rather than despair",
+        "A neglected duty",
+        "A discovery made by accident",
+        "The punishment of dishonest scientists"
+      ],
+      "answer": "Grounds for confidence rather than despair",
+      "explanationVi": "Đoạn G: chính giới khoa học tự phát hiện lỗi, đáng tin hơn là đáng lo.",
+      "skillTags": [
+        "reading.headings"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-08",
+      "type": "tfng",
+      "prompt": "When the hundred psychology studies were repeated, the effects found tended to be smaller.",
+      "answer": "TRUE",
+      "explanationVi": "Hiệu ứng trung bình chỉ bằng khoảng một nửa. Trong bài: “on average about half the size of those first announced”.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "evidence": {
+        "ref": "B",
+        "quote": "on average about half the size of those first announced"
+      },
+      "difficulty": 4,
+      "group": "Questions 8–11: Do the statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN."
+    },
+    {
+      "key": "t2r-ad-r1-09",
+      "type": "tfng",
+      "prompt": "Deliberate cheating is the main cause of findings that cannot be repeated.",
+      "answer": "FALSE",
+      "explanationVi": "Gian lận quá hiếm để giải thích hiện tượng. Trong bài: “almost certainly too rare to account for the pattern”.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "evidence": {
+        "ref": "C",
+        "quote": "almost certainly too rare to account for the pattern"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-10",
+      "type": "tfng",
+      "prompt": "Amgen stopped funding cancer research after its scientists' investigation.",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Bài không nói Amgen có dừng tài trợ hay không.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-11",
+      "type": "tfng",
+      "prompt": "Scientists who preregister a study may not alter their plan.",
+      "answer": "FALSE",
+      "explanationVi": "Được thay đổi miễn là khai báo. Trong bài: “Departures from the plan are permitted”.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "evidence": {
+        "ref": "E",
+        "quote": "Departures from the plan are permitted"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t2r-ad-r1-12",
+      "type": "sentence_completion",
+      "prompt": "Studies that find no effect often remain in a ___ instead of being published.",
+      "answer": [
+        "drawer"
+      ],
+      "wordLimit": "ONE WORD ONLY",
+      "explanationVi": "Trong bài: “leave their negative results in a drawer”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "evidence": {
+        "ref": "D",
+        "quote": "leave their negative results in a drawer"
+      },
+      "difficulty": 4,
+      "group": "Questions 12–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "key": "t2r-ad-r1-13",
+      "type": "sentence_completion",
+      "prompt": "The writer advises treating one result as an ___ to investigate further.",
+      "answer": [
+        "invitation"
+      ],
+      "wordLimit": "ONE WORD ONLY",
+      "explanationVi": "Trong bài: “better regarded as an invitation to look again”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "evidence": {
+        "ref": "G",
+        "quote": "better regarded as an invitation to look again"
+      },
+      "difficulty": 4
+    }
+  ]
+}

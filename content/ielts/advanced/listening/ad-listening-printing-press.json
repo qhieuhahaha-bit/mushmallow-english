@@ -29,47 +29,52 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "Today I want to consider how the printing press changed European society, and why historians now describe its effects as gradual rather than sudden."
+        "text": "Today I want to consider how the printing press changed European society, and why historians now describe its effects as gradual rather than sudden. It's one of those inventions that everyone has heard of, which is exactly why it's worth looking at more carefully."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "Before about 1450, books were copied by hand, mostly by monks, and a single volume could take months to produce. As a result, books were rare and expensive, and literacy was largely confined to the clergy and a small number of wealthy merchants."
+        "text": "Before about 1450, books were copied by hand, mostly by monks, and a single volume could take months to produce. As a result, books were rare and expensive, and literacy was largely confined to the clergy and a small number of wealthy merchants. Scribes also made mistakes, and each new copy might repeat the old ones and add others. That's why owning even a handful of books was a sign of considerable wealth."
       },
       {
         "id": "s3",
         "speaker": "lecturer",
-        "text": "Johannes Gutenberg, working in the German city of Mainz, combined several existing technologies, including a wine press and oil-based ink, with movable metal type. His real achievement was to make the process reliable and repeatable."
+        "text": "Johannes Gutenberg, working in the German city of Mainz, combined several existing technologies, including a wine press and oil-based ink, with movable metal type. His real achievement was to make the process reliable and repeatable. Printing with carved wooden blocks and with movable type had already been developed in East Asia centuries earlier, so we shouldn't describe the idea as entirely new."
       },
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "Within fifty years, presses had been established in more than two hundred towns, and it is estimated that some twenty million volumes were printed before 1500. The price of a book fell dramatically."
+        "text": "Within fifty years, presses had been established in more than two hundred towns, and it is estimated that some twenty million volumes were printed before 1500. The price of a book fell dramatically. That meant booksellers, paper makers and proofreaders, a whole set of new occupations. Venice became one of the great centres of the trade."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "The first effect was on religion. Pamphlets spread the arguments of reformers far faster than any manuscript could have done, and this helped to turn a local dispute in Germany into a continental movement."
+        "text": "The first effect was on religion. Pamphlets spread the arguments of reformers far faster than any manuscript could have done, and this helped to turn a local dispute in Germany into a continental movement. Much of this material was written in the language people actually spoke, not in Latin, and was often illustrated for those who couldn't read well."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "The second effect was on science. Printing allowed scholars to compare identical copies of a text, so that errors could be identified and corrected. Diagrams could also be reproduced exactly, which was vital for subjects such as anatomy."
+        "text": "The second effect was on science. Printing allowed scholars to compare identical copies of a text, so that errors could be identified and corrected. Diagrams could also be reproduced exactly, which was vital for subjects such as anatomy. Of course, a mistake in print was also copied hundreds of times."
       },
       {
         "id": "s7",
         "speaker": "lecturer",
-        "text": "It is tempting to see printing as an immediate revolution, but this is misleading. Literacy rose slowly, and in many regions handwritten texts remained common for another century. Governments also tried to control the new technology through licensing and censorship."
+        "text": "It is tempting to see printing as an immediate revolution, but this is misleading. Literacy rose slowly, and in many regions handwritten texts remained common for another century. Governments also tried to control the new technology through licensing and censorship. Change, in other words, depended on who could read and who could afford to buy."
       },
       {
         "id": "s8",
         "speaker": "lecturer",
-        "text": "Some historians go further and argue that the press mattered less than the growth of trade and cities, which created the demand for printed material in the first place. This question is still debated."
+        "text": "Some historians go further and argue that the press mattered less than the growth of trade and cities, which created the demand for printed material in the first place. This question is still debated. Gutenberg himself, it's worth adding, did not grow rich; he lost control of his workshop after a legal dispute with the man who had lent him money."
       },
       {
         "id": "s9",
         "speaker": "lecturer",
         "text": "For the next session, please read the chapter on censorship, and choose one country whose printing history you would like to investigate for your assignment. Thank you."
+      },
+      {
+        "id": "s10",
+        "speaker": "lecturer",
+        "text": "One suggestion for the assignment. Don't stop at the date when the first press arrived. Ask who owned it, what it printed in its first ten years, and who could actually read the results. In some places the early output was mainly religious; in others it was legal documents or school books. That choice tells you a great deal about who held power. And be careful with claims that one book changed a nation, unless you can show who read it."
       }
     ]
   },
@@ -143,200 +148,212 @@
   },
   "questions": [
     {
-      "key": "ad-lprinting-press-01",
-      "type": "sentence_completion",
-      "prompt": "Before 1450, books were copied by hand, mostly by ___.",
+      "key": "ad-lprinting-pressh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Before printing, books were copied mostly by ___.",
       "answer": [
         "monks"
       ],
-      "explanationVi": "copied by hand, mostly by monks.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tu sĩ.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "mostly by monks"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "ad-lprinting-press-02",
-      "type": "sentence_completion",
-      "prompt": "Gutenberg worked in the German city of ___.",
+      "key": "ad-lprinting-pressh-02",
+      "prompt": "Gutenberg worked in the city of ___.",
+      "type": "form_completion",
       "answer": [
         "Mainz"
       ],
-      "explanationVi": "city of Mainz.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mainz.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
         "quote": "the German city of Mainz"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lprinting-press-03",
-      "type": "sentence_completion",
-      "prompt": "Presses were established in more than ___ towns within fifty years.",
-      "answer": [
-        "200",
-        "two hundred"
+      "key": "ad-lprinting-pressh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What was Gutenberg's real achievement?",
+      "answer": "making printing dependable and repeatable",
+      "options": [
+        "making printing dependable and repeatable",
+        "inventing the idea of printing from movable type",
+        "producing the first paper in Europe"
       ],
-      "explanationVi": "more than two hundred towns.",
+      "explanationVi": "Không phải người đầu tiên.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "to make the process reliable and repeatable"
+      }
+    },
+    {
+      "key": "ad-lprinting-pressh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Presses were set up in more than ___ towns within fifty years.",
+      "answer": [
+        "200"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hai trăm.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "more than two hundred towns"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lprinting-press-04",
-      "type": "sentence_completion",
-      "prompt": "About ___ million volumes were printed before 1500.",
-      "answer": [
-        "20",
-        "twenty"
-      ],
-      "explanationVi": "some twenty million volumes.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "some twenty million volumes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lprinting-press-05",
-      "type": "sentence_completion",
-      "prompt": "Printing allowed scholars to compare identical ___ of a text.",
-      "answer": [
-        "copies"
-      ],
-      "explanationVi": "identical copies.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "identical copies of a text"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lprinting-press-06",
+      "key": "ad-lprinting-pressh-05",
       "type": "mcq",
-      "prompt": "What was Gutenberg's real achievement?",
-      "answer": "making printing reliable and repeatable",
-      "explanationVi": "Điểm mấu chốt: ổn định và lặp lại được.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "make the process reliable and repeatable"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about the reformers' pamphlets?",
+      "answer": "Many used everyday language and pictures.",
       "options": [
-        "inventing the first press",
-        "making printing reliable and repeatable",
-        "discovering oil-based ink"
-      ]
-    },
-    {
-      "key": "ad-lprinting-press-07",
-      "type": "mcq",
-      "prompt": "How did pamphlets affect the religious dispute?",
-      "answer": "They helped it spread across the continent.",
-      "explanationVi": "Lan thành phong trào khắp lục địa.",
-      "skillTags": [
-        "listening.mcq"
+        "Many used everyday language and pictures.",
+        "They were copied by hand to avoid censorship.",
+        "They were written mainly in Latin."
       ],
-      "difficulty": 2,
+      "explanationVi": "Tiếng bản ngữ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s5",
-        "quote": "a continental movement"
-      },
-      "options": [
-        "They ended it quickly.",
-        "They helped it spread across the continent.",
-        "They were banned immediately."
-      ]
+        "quote": "in the language people actually spoke"
+      }
     },
     {
-      "key": "ad-lprinting-press-08",
-      "type": "mcq",
-      "prompt": "Why were printed diagrams important?",
-      "answer": "They could be reproduced exactly.",
-      "explanationVi": "Sao chép chính xác, quan trọng cho giải phẫu.",
+      "key": "ad-lprinting-pressh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Exact copying of ___ helped subjects such as anatomy.",
+      "answer": [
+        "diagrams"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hình vẽ.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "reproduced exactly"
-      },
-      "options": [
-        "They were cheaper than text.",
-        "They could be reproduced exactly.",
-        "They replaced written descriptions."
-      ]
+        "quote": "Diagrams could also be reproduced exactly"
+      }
     },
     {
-      "key": "ad-lprinting-press-09",
+      "key": "ad-lprinting-pressh-07",
       "type": "mcq",
-      "prompt": "What does the lecturer say about the idea of an immediate revolution?",
-      "answer": "It is misleading.",
-      "explanationVi": "Giảng viên cho rằng quan điểm này gây hiểu nhầm.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What risk did print bring to accuracy?",
+      "answer": "One error could be multiplied widely.",
+      "options": [
+        "Mistakes became harder for scholars to find.",
+        "Diagrams became less exact.",
+        "One error could be multiplied widely."
+      ],
+      "explanationVi": "Lỗi nhân bản.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "a mistake in print was also copied hundreds of times"
+      }
+    },
+    {
+      "key": "ad-lprinting-pressh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Governments controlled printing through licensing and ___.",
+      "answer": [
+        "censorship"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kiểm duyệt.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "this is misleading"
-      },
-      "options": [
-        "It is accurate.",
-        "It is misleading.",
-        "It is irrelevant."
-      ]
+        "quote": "licensing and censorship"
+      }
     },
     {
-      "key": "ad-lprinting-press-10",
+      "key": "ad-lprinting-pressh-09",
       "type": "mcq",
-      "prompt": "What do some historians argue about the press?",
-      "answer": "It mattered less than trade and cities.",
-      "explanationVi": "Thương mại và đô thị tạo ra nhu cầu trước.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What do some historians argue?",
+      "answer": "Trade and urban growth mattered more.",
+      "options": [
+        "Religious change would have happened anyway.",
+        "Literacy had risen before printing.",
+        "Trade and urban growth mattered more."
       ],
-      "difficulty": 2,
+      "explanationVi": "Cầu quan trọng hơn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s8",
         "quote": "mattered less than the growth of trade and cities"
-      },
+      }
+    },
+    {
+      "key": "ad-lprinting-pressh-10",
+      "prompt": "What happened to Gutenberg financially?",
+      "type": "mcq",
+      "answer": "A legal quarrel cost him his workshop.",
       "options": [
-        "It mattered less than trade and cities.",
-        "It was invented in Asia.",
-        "It had no effect on science."
-      ]
+        "He became one of the richest men in Mainz.",
+        "A legal quarrel cost him his workshop.",
+        "He sold his business to a firm in Venice."
+      ],
+      "explanationVi": "Không giàu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s8",
+        "quote": "he lost control of his workshop after a legal dispute"
+      }
     }
   ]
 }

@@ -29,47 +29,52 @@
       {
         "id": "s1",
         "speaker": "guide",
-        "text": "Welcome to the Hillside Solar Farm. My name is Keith and I will be your guide this morning."
+        "text": "Welcome to the Hillside Solar Farm. My name is Keith and I will be your guide this morning. I've worked here since the first panels went in, so I've seen it grow from an empty field."
       },
       {
         "id": "s2",
         "speaker": "guide",
-        "text": "The farm opened in 2019 and covers an area of about forty hectares, which is roughly the size of sixty football pitches."
+        "text": "The farm opened in 2019 and covers an area of about forty hectares, which is roughly the size of sixty football pitches. Before that the land was used for growing wheat, but the soil was poor and the harvests were disappointing. There was quite a debate in the village at the time, and a number of meetings before permission was given."
       },
       {
         "id": "s3",
         "speaker": "guide",
-        "text": "It has more than seventy thousand panels, and on a sunny day it produces enough electricity for about eleven thousand homes."
+        "text": "It has more than seventy thousand panels, and on a sunny day it produces enough electricity for about eleven thousand homes. In winter, naturally, the figure is much lower, because the days are short and the sun stays low in the sky. Cloud reduces output too, although it doesn't stop it completely."
       },
       {
         "id": "s4",
         "speaker": "guide",
-        "text": "First, we will go to the control room, where engineers watch the output of the panels on large screens. Please stay behind the yellow line at all times."
+        "text": "First, we will go to the control room, where engineers watch the output of the panels on large screens. Please stay behind the yellow line at all times. You'll notice that the panels all face the same direction and are tilted at an angle, which helps them to catch more light and lets the rain wash off some of the dust. Feel free to ask them what they're looking at; they enjoy explaining."
       },
       {
         "id": "s5",
         "speaker": "guide",
-        "text": "After that, we will walk along the main path to the battery building. The batteries store power so that it can be used in the evening when the sun has set."
+        "text": "After that, we will walk along the main path to the battery building. The batteries store power so that it can be used in the evening when the sun has set. Evening is when people get home, cook and switch things on, so that's exactly when the stored power is most useful."
       },
       {
         "id": "s6",
         "speaker": "guide",
-        "text": "Some visitors ask about the sheep that you can see between the panels. They are not decoration. They eat the grass and so save the farm the cost of cutting it."
+        "text": "Some visitors ask about the sheep that you can see between the panels. They are not decoration. They eat the grass and so save the farm the cost of cutting it. A machine would be likely to throw up stones and crack the glass, and the sheep get shade and shelter in return, so it suits everyone. The farmer who owns them lives just down the road. We have around two hundred of them in the warmer months."
       },
       {
         "id": "s7",
         "speaker": "guide",
-        "text": "Photography is allowed outside, but please do not take pictures inside the control room for safety reasons."
+        "text": "Photography is allowed outside, but please do not take pictures inside the control room for safety reasons. We've also planted hedges and a strip of wild flowers round the edge, where you may see bees and butterflies."
       },
       {
         "id": "s8",
         "speaker": "guide",
-        "text": "The tour lasts about ninety minutes. At the end, there is a small cafe beside the car park, and you can buy books and souvenirs in the shop."
+        "text": "The tour lasts about ninety minutes. At the end, there is a small cafe beside the car park, and you can buy books and souvenirs in the shop. Some of the path is gravel, so anyone using a wheelchair should tell me now, and we'll take the paved route instead. A local school visits each spring to count the plants and insects, and their results are displayed in the control room corridor."
       },
       {
         "id": "s9",
         "speaker": "guide",
-        "text": "If you would like to receive our newsletter, please write your email address on the list at the exit. Now, if everyone is ready, let's begin."
+        "text": "If you would like to receive our newsletter, please write your email address on the list at the exit. Now, if everyone is ready, let's begin. We send it four times a year, and we never pass addresses on to anyone else. We also hold an open day every summer, when families can come without booking."
+      },
+      {
+        "id": "s10",
+        "speaker": "guide",
+        "text": "While we walk, let me answer a question that someone usually asks, which is what happens when the panels get old. They lose a little of their output each year, but they can go on working for decades. When they are finally replaced, much of the glass and metal can be recovered. The land can then be returned to farming, because nothing has been built on it apart from the small buildings and the posts that hold the panels, which can be pulled out."
       }
     ]
   },
@@ -123,203 +128,211 @@
   },
   "questions": [
     {
-      "key": "ii-lsolar-farm-01",
-      "type": "sentence_completion",
+      "key": "ii-lsolar-farmh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The farm opened in ___.",
       "answer": [
         "2019"
       ],
-      "explanationVi": "mở cửa năm 2019.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "opened in 2019"
-      },
       "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "ii-lsolar-farm-02",
-      "type": "sentence_completion",
-      "prompt": "The farm covers about ___ hectares.",
-      "answer": [
-        "40",
-        "forty"
-      ],
-      "explanationVi": "khoảng bốn mươi héc-ta.",
+      "explanationVi": "2019.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "about forty hectares"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The farm opened in 2019"
+      }
     },
     {
-      "key": "ii-lsolar-farm-03",
-      "type": "sentence_completion",
-      "prompt": "There are more than ___ thousand panels.",
+      "key": "ii-lsolar-farmh-02",
+      "prompt": "The land was previously used to grow ___.",
+      "type": "form_completion",
       "answer": [
-        "70",
-        "seventy"
+        "wheat"
       ],
-      "explanationVi": "hơn bảy mươi nghìn tấm.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lúa mì.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "used for growing wheat"
+      }
+    },
+    {
+      "key": "ii-lsolar-farmh-03",
+      "prompt": "On sunny days it can supply about ___ homes.",
+      "type": "form_completion",
+      "answer": [
+        "11000",
+        "11,000"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Eleven thousand.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "more than seventy thousand panels"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "about eleven thousand homes"
+      }
     },
     {
-      "key": "ii-lsolar-farm-04",
-      "type": "sentence_completion",
-      "prompt": "Visitors must stay behind the ___ line.",
-      "answer": [
-        "yellow"
+      "key": "ii-lsolar-farmh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about winter?",
+      "answer": "Much less power is produced.",
+      "options": [
+        "Much less power is produced.",
+        "Cloud stops the panels from working.",
+        "The panels are turned off."
       ],
-      "explanationVi": "vạch vàng.",
+      "explanationVi": "Ngày ngắn.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "In winter, naturally, the figure is much lower"
+      }
+    },
+    {
+      "key": "ii-lsolar-farmh-05",
+      "prompt": "What does tilting the panels help with?",
+      "type": "mcq",
+      "answer": "cleaning by rain",
+      "options": [
+        "protecting the sheep",
+        "reducing noise",
+        "cleaning by rain"
+      ],
+      "explanationVi": "Nước mưa rửa bụi.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "behind the yellow line"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "lets the rain wash off some of the dust"
+      }
     },
     {
-      "key": "ii-lsolar-farm-05",
-      "type": "sentence_completion",
+      "key": "ii-lsolar-farmh-06",
+      "prompt": "Why are sheep preferred to a mower?",
+      "type": "mcq",
+      "answer": "A machine might damage the glass.",
+      "options": [
+        "A machine might damage the glass.",
+        "Mowers are not allowed near the panels.",
+        "Sheep are free to buy."
+      ],
+      "explanationVi": "Đá văng làm nứt kính.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "A machine would be likely to throw up stones and crack the glass"
+      }
+    },
+    {
+      "key": "ii-lsolar-farmh-07",
+      "prompt": "Where are pictures not allowed?",
+      "type": "mcq",
+      "answer": "in the control room",
+      "options": [
+        "in the control room",
+        "beside the battery building",
+        "on the main path"
+      ],
+      "explanationVi": "An toàn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "please do not take pictures inside the control room"
+      }
+    },
+    {
+      "key": "ii-lsolar-farmh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The tour lasts about ___ minutes.",
       "answer": [
         "90",
         "ninety"
       ],
-      "explanationVi": "khoảng chín mươi phút.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chín mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
         "quote": "about ninety minutes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lsolar-farm-06",
-      "type": "mcq",
-      "prompt": "Why does the farm have batteries?",
-      "answer": "to store power for the evening",
-      "explanationVi": "Lưu điện cho buổi tối.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ii-lsolar-farmh-09",
+      "prompt": "The newsletter is sent ___ times a year.",
+      "type": "form_completion",
+      "answer": [
+        "4",
+        "four"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "used in the evening when the sun has set"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "to light the paths",
-        "to store power for the evening",
-        "to cool the panels"
-      ]
-    },
-    {
-      "key": "ii-lsolar-farm-07",
-      "type": "mcq",
-      "prompt": "Why are there sheep between the panels?",
-      "answer": "they eat the grass",
-      "explanationVi": "Cừu ăn cỏ, tiết kiệm chi phí cắt cỏ.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bốn lần.",
       "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "They eat the grass"
-      },
-      "options": [
-        "for decoration",
-        "they eat the grass",
-        "they protect the panels"
-      ]
-    },
-    {
-      "key": "ii-lsolar-farm-08",
-      "type": "mcq",
-      "prompt": "Where must visitors not take photographs?",
-      "answer": "in the control room",
-      "explanationVi": "Không chụp trong phòng điều khiển.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "do not take pictures inside the control room"
-      },
-      "options": [
-        "outside",
-        "in the control room",
-        "in the cafe"
-      ]
-    },
-    {
-      "key": "ii-lsolar-farm-09",
-      "type": "mcq",
-      "prompt": "Where is the cafe?",
-      "answer": "beside the car park",
-      "explanationVi": "Cạnh bãi đỗ xe.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "beside the car park"
-      },
-      "options": [
-        "beside the car park",
-        "next to the batteries",
-        "at the exit gate"
-      ]
-    },
-    {
-      "key": "ii-lsolar-farm-10",
-      "type": "mcq",
-      "prompt": "What can visitors do at the exit?",
-      "answer": "join the newsletter list",
-      "explanationVi": "Ghi email vào danh sách.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "write your email address on the list at the exit"
-      },
+        "quote": "We send it four times a year"
+      }
+    },
+    {
+      "key": "ii-lsolar-farmh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What could happen to the land after the panels are removed?",
+      "answer": "It could be farmed again.",
       "options": [
-        "buy tickets",
-        "join the newsletter list",
-        "return helmets"
-      ]
+        "It could be farmed again.",
+        "It would have to be built on.",
+        "It could not be used."
+      ],
+      "explanationVi": "Canh tác lại.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "The land can then be returned to farming"
+      }
     }
   ]
 }

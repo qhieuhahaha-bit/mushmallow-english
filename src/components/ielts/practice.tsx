@@ -7,10 +7,13 @@ import { usePathname } from "next/navigation";
 import { Callout } from "@/components/content/callout";
 import { ScoreSummary, type Evidence } from "@/components/exercise/exercise-runner";
 import { Button } from "@/components/ui/button";
+import { isKeyText, KEY_SEPARATOR, multiSet, toggleChoice } from "@/lib/content/multi-select";
 import type { PublicQuestion } from "@/lib/content/repository";
 import { gradeExercise, type GradeResult, type GradedQuestion } from "@/lib/learning/actions";
 import { cn } from "@/lib/utils";
 import { FlagButton } from "@/components/exam/exam-parts";
+
+import { MapFigure } from "./map-figure";
 
 type Graded = Extract<GradeResult, { ok: true }>;
 
@@ -58,12 +61,18 @@ export function usePractice(questions: PublicQuestion[], grade: Grader, onGraded
 export type Practice = ReturnType<typeof usePractice>;
 
 const isChoice = (q: PublicQuestion): q is Extract<PublicQuestion, { options: unknown }> => "options" in q;
-const isMatching = (q: PublicQuestion) => q.type.startsWith("matching_");
+const isMatching = (q: PublicQuestion) => q.type.startsWith("matching_") || q.type === "map_labelling";
 const letter = (id: string) => id.toUpperCase();
 const ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"];
 /** IELTS labels headings i, ii, iii… and other options A, B, C… */
 const label = (q: PublicQuestion, id: string) =>
   q.type === "matching_headings" ? ROMAN["abcdefghijkl".indexOf(id)] : letter(id);
+
+/** "B (the river)", or just "B" where the option is the letter itself. */
+function optionLabel(q: PublicQuestion, o: { id: string; text: string }) {
+  if (!isMatching(q) && q.type !== "mcq" && q.type !== "multi_select") return o.text;
+  return label(q, o.id) === o.text ? o.text : `${label(q, o.id)} (${o.text})`;
+}
 
 /** Questions that share the same option list (a matching group) show the list once. */
 function sameOptions(a: PublicQuestion | undefined, b: PublicQuestion) {
@@ -161,11 +170,17 @@ export function PaperBody({
         const lettersOnly = isChoice(q) && q.options.every((o) => o.text === letter(o.id));
         const showList = isChoice(q) && isMatching(q) && !lettersOnly && !sameOptions(questions[i - 1], q);
         const g = graded?.get(q.key) ?? null;
+        const multi = multiSet(questions, i);
+        // The first number of a "Choose TWO" set shows the whole set.
+        if (multi && multi.start !== i) return null;
+        const shown = questions.slice(i, i + (multi?.size ?? 1));
+        const showMap = q.type === "map_labelling" && questions[i - 1]?.type !== "map_labelling";
         return (
           <Fragment key={q.key}>
             {q.group && (
               <p className="rounded-lg bg-lavender-soft px-4 py-2 font-semibold text-lavender-ink">{q.group}</p>
             )}
+            {showMap && <MapFigure map={q.map} />}
             {showList && (
               <div className="rounded-lg border bg-muted/30 px-4 py-3">
                 <p className="mb-1 text-sm font-semibold">
@@ -184,18 +199,52 @@ export function PaperBody({
             <div id={`paper-${q.key}`} className="scroll-mt-24">
               <div className="flex items-start gap-2">
                 <div className="min-w-0 flex-1">
-                  <PaperQuestion
-                    question={q}
-                    ctx={{ n, value: responses[q.key] ?? "", set: (v) => set(q.key, v), locked, graded: g }}
-                  />
+                  {multi && isChoice(q) ? (
+                    <MultiQuestion
+                      question={q}
+                      numbers={shown.map((_, j) => n + j)}
+                      chosen={shown.map((s) => responses[s.key] ?? "").filter(Boolean)}
+                      onChange={(ids) => shown.forEach((s, j) => set(s.key, ids[j] ?? ""))}
+                      locked={locked}
+                      answer={g?.answer ?? null}
+                    />
+                  ) : (
+                    <PaperQuestion
+                      question={q}
+                      ctx={{ n, value: responses[q.key] ?? "", set: (v) => set(q.key, v), locked, graded: g }}
+                    />
+                  )}
                 </div>
                 {onFlag && !locked && (
-                  <FlagButton n={n} flagged={!!flags?.includes(q.key)} onToggle={() => onFlag(q.key)} />
+                  <div className="flex shrink-0 flex-col gap-1">
+                    {shown.map((s, j) => (
+                      <FlagButton
+                        key={s.key}
+                        n={n + j}
+                        flagged={!!flags?.includes(s.key)}
+                        onToggle={() => onFlag(s.key)}
+                      />
+                    ))}
+                  </div>
                 )}
               </div>
-              {g && (
-                <PaperFeedback graded={g} question={q} onShowEvidence={onShowEvidence} evidenceLabel={evidenceLabel} />
-              )}
+              {shown.map((s, j) => {
+                const result = graded?.get(s.key);
+                return (
+                  <Fragment key={s.key}>
+                    {j > 0 && <span id={`paper-${s.key}`} className="block scroll-mt-24" />}
+                    {result && (
+                      <PaperFeedback
+                        n={multi ? n + j : undefined}
+                        graded={result}
+                        question={s}
+                        onShowEvidence={onShowEvidence}
+                        evidenceLabel={evidenceLabel}
+                      />
+                    )}
+                  </Fragment>
+                );
+              })}
             </div>
           </Fragment>
         );
@@ -296,6 +345,75 @@ function WithGap({ text, ctx }: { text: string; ctx: Ctx }) {
         </Fragment>
       ))}
     </>
+  );
+}
+
+/** "Choose TWO letters, A–E": one list of checkboxes that fills two (or three) numbers. */
+function MultiQuestion({
+  question: q,
+  numbers,
+  chosen,
+  onChange,
+  locked,
+  answer,
+}: {
+  question: Extract<PublicQuestion, { options: unknown }>;
+  numbers: number[];
+  chosen: string[];
+  onChange: (ids: string[]) => void;
+  locked: boolean;
+  answer: string | null;
+}) {
+  const name = `Câu ${numbers.join(", ")}`;
+  const full = chosen.length >= numbers.length;
+  return (
+    <div className="space-y-2">
+      <p className="flex items-start leading-relaxed">
+        {numbers.map((n) => (
+          <Num key={n} n={n} />
+        ))}
+        <span>{q.prompt}</span>
+      </p>
+      <div role="group" aria-label={name} className="space-y-1 pl-9">
+        {q.options.map((o) => {
+          const on = chosen.includes(o.id);
+          const isKey = locked && isKeyText(q.type, answer, o.text);
+          return (
+            <button
+              key={o.id}
+              type="button"
+              role="checkbox"
+              aria-checked={on}
+              disabled={locked || (full && !on)}
+              onClick={() => onChange(toggleChoice(chosen, o.id, numbers.length))}
+              className={cn(
+                "flex w-full items-start gap-2 rounded-md border px-3 py-1.5 text-left transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50",
+                !on && !isKey && "border-transparent",
+                !locked && !(full && !on) && "hover:bg-accent",
+                on && !locked && "border-sky bg-sky-soft",
+                isKey && "border-sage bg-sage-soft",
+                locked && on && !isKey && "border-blush bg-blush-soft",
+              )}
+            >
+              <span
+                aria-hidden
+                className="mt-1 flex size-4 shrink-0 items-center justify-center rounded border border-foreground/50 bg-card text-xs leading-none font-bold"
+              >
+                {on && "✓"}
+              </span>
+              <span className="inline-block min-w-5 font-semibold">{label(q, o.id)}</span>
+              <span>{o.text}</span>
+            </button>
+          );
+        })}
+      </div>
+      {!locked && (
+        <p lang="vi" className="pl-9 text-sm text-muted-foreground" aria-live="polite">
+          Đã chọn {chosen.length}/{numbers.length}
+          {full && " · muốn đổi thì bỏ chọn một ô trước"}
+        </p>
+      )}
+    </div>
   );
 }
 
@@ -417,23 +535,26 @@ function answerLabel(q: PublicQuestion, given: string | null) {
   if (!given) return null;
   if (isChoice(q)) {
     const o = q.options.find((x) => x.id === given);
-    return o ? (isMatching(q) || q.type === "mcq" ? `${label(q, o.id)} (${o.text})` : o.text) : given;
+    return o ? optionLabel(q, o) : given;
   }
   return given;
 }
 
 function PaperFeedback({
+  n,
   graded,
   question: q,
   onShowEvidence,
   evidenceLabel,
 }: {
+  /** Shown when several numbers share one question. */
+  n?: number;
   graded: GradedQuestion;
   question: PublicQuestion;
   onShowEvidence?: (e: Evidence) => void;
   evidenceLabel: string;
 }) {
-  const answerId = isChoice(q) ? q.options.find((o) => o.text === graded.answer)?.id : null;
+  const keys = isChoice(q) ? q.options.filter((o) => isKeyText(q.type, graded.answer, o.text)) : [];
   return (
     <div
       lang="vi"
@@ -448,9 +569,10 @@ function PaperFeedback({
         ) : (
           <CircleX className="size-4 text-blush-ink" aria-label="Sai" />
         )}
+        {n !== undefined && <span className="font-semibold">Câu {n}.</span>}
         <span className="font-semibold">Đáp án:</span>
         <span lang="en" className="font-medium">
-          {answerId && (isMatching(q) || q.type === "mcq") ? `${label(q, answerId)} (${graded.answer})` : graded.answer}
+          {keys.length ? keys.map((o) => optionLabel(q, o)).join(KEY_SEPARATOR) : graded.answer}
         </span>
         {!graded.correct && (
           <span className="text-blush-ink">

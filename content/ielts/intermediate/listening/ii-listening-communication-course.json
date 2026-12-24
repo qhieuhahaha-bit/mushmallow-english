@@ -35,77 +35,227 @@
       {
         "id": "s1",
         "speaker": "staff",
-        "text": "Hello, Brightside Language Centre."
+        "text": "Hello, Brightside Language Centre. This is the enquiry desk, and Sophie speaking."
       },
       {
         "id": "s2",
+        "speaker": "staff",
+        "text": "We run language and workplace skills courses, so which one are you interested in?"
+      },
+      {
+        "id": "s3",
         "speaker": "caller",
         "text": "Hello. I'd like to ask about your evening communication skills course."
       },
       {
-        "id": "s3",
-        "speaker": "staff",
-        "text": "Of course. May I have your name?"
-      },
-      {
         "id": "s4",
         "speaker": "caller",
-        "text": "Daniel Reeves. That's R-E-E-V-E-S."
+        "text": "My manager suggested it. I've been asked to give a few talks at work, and I get very nervous."
       },
       {
         "id": "s5",
-        "speaker": "staff",
-        "text": "Thank you, Daniel. The course runs on Tuesdays and Thursdays from six thirty to eight thirty, for eight weeks."
+        "speaker": "caller",
+        "text": "Before that, can I ask whether I need any particular level? I left school quite early."
       },
       {
         "id": "s6",
-        "speaker": "caller",
-        "text": "When does the next course start?"
+        "speaker": "staff",
+        "text": "We've been running it for about ten years now."
       },
       {
         "id": "s7",
         "speaker": "staff",
-        "text": "It starts on the third of June."
+        "text": "There's no test and no qualification needed. You just need to be willing to speak in a group."
       },
       {
         "id": "s8",
-        "speaker": "caller",
-        "text": "How much does it cost?"
+        "speaker": "staff",
+        "text": "That's one of the most common reasons people come to us, so you'll be in good company."
       },
       {
         "id": "s9",
         "speaker": "staff",
-        "text": "The fee is two hundred and forty pounds, but there is a ten per cent discount if you register before the end of May."
+        "text": "Of course. May I have your name?"
       },
       {
         "id": "s10",
         "speaker": "caller",
-        "text": "That's good. What will we study?"
+        "text": "Daniel Reeves. That's R-E-E-V-E-S."
       },
       {
         "id": "s11",
         "speaker": "staff",
-        "text": "The first half is presentations and meetings; the second half is writing emails and reports."
+        "text": "We can send an invoice to your employer if they're paying."
       },
       {
         "id": "s12",
+        "speaker": "staff",
+        "text": "Thank you, Daniel. The course runs on Tuesdays and Thursdays from six thirty to eight thirty, for eight weeks."
+      },
+      {
+        "id": "s13",
+        "speaker": "caller",
+        "text": "I'm away for a week in July. Would that matter?"
+      },
+      {
+        "id": "s14",
+        "speaker": "staff",
+        "text": "Missing one or two sessions is fine, and we put the handouts online."
+      },
+      {
+        "id": "s15",
+        "speaker": "caller",
+        "text": "I finish work at half past five, so that should give me time to get there."
+      },
+      {
+        "id": "s16",
+        "speaker": "staff",
+        "text": "Most of our students come straight from work. There's a drinks machine, and we have a short break halfway through."
+      },
+      {
+        "id": "s17",
+        "speaker": "caller",
+        "text": "When does the next course start?"
+      },
+      {
+        "id": "s18",
+        "speaker": "staff",
+        "text": "It starts on the third of June."
+      },
+      {
+        "id": "s19",
+        "speaker": "staff",
+        "text": "There's also one in September, but that group is nearly full already."
+      },
+      {
+        "id": "s20",
+        "speaker": "caller",
+        "text": "How much does it cost?"
+      },
+      {
+        "id": "s21",
+        "speaker": "caller",
+        "text": "Do I get anything at the end to show my employer?"
+      },
+      {
+        "id": "s22",
+        "speaker": "staff",
+        "text": "Yes, a certificate, as long as you attend at least three quarters of the sessions."
+      },
+      {
+        "id": "s23",
+        "speaker": "staff",
+        "text": "The fee is two hundred and forty pounds, but there is a ten per cent discount if you register before the end of May."
+      },
+      {
+        "id": "s24",
+        "speaker": "caller",
+        "text": "Is it possible to pay in two parts?"
+      },
+      {
+        "id": "s25",
+        "speaker": "staff",
+        "text": "Yes, half when you register and half in the fourth week. There's no extra charge for doing it that way."
+      },
+      {
+        "id": "s26",
+        "speaker": "caller",
+        "text": "That's good. What will we study?"
+      },
+      {
+        "id": "s27",
+        "speaker": "staff",
+        "text": "The first half is presentations and meetings; the second half is writing emails and reports."
+      },
+      {
+        "id": "s28",
+        "speaker": "caller",
+        "text": "Writing is actually what I find easiest, so it's the first half I'm most interested in."
+      },
+      {
+        "id": "s29",
+        "speaker": "staff",
+        "text": "You'll each give at least three short talks, and the teacher records one so that you can watch yourself."
+      },
+      {
+        "id": "s30",
+        "speaker": "caller",
+        "text": "That sounds terrifying, but probably useful."
+      },
+      {
+        "id": "s31",
+        "speaker": "staff",
+        "text": "People usually say it's the most useful thing on the course. The recording is only for you."
+      },
+      {
+        "id": "s32",
         "speaker": "caller",
         "text": "Do I need to bring a laptop?"
       },
       {
-        "id": "s13",
+        "id": "s33",
         "speaker": "staff",
         "text": "Yes, please bring one. There is free wifi in all classrooms."
       },
       {
-        "id": "s14",
+        "id": "s34",
+        "speaker": "caller",
+        "text": "Is there a course book as well?"
+      },
+      {
+        "id": "s35",
+        "speaker": "staff",
+        "text": "No, the materials are all online, and the cost is included in the fee."
+      },
+      {
+        "id": "s36",
+        "speaker": "staff",
+        "text": "How large are the classes? We limit them to twelve, so everyone gets a chance to practise."
+      },
+      {
+        "id": "s37",
         "speaker": "caller",
         "text": "And where is the centre exactly?"
       },
       {
-        "id": "s15",
+        "id": "s38",
         "speaker": "staff",
         "text": "On Park Road, opposite the library, a short walk from the bus station."
+      },
+      {
+        "id": "s39",
+        "speaker": "caller",
+        "text": "Is there anywhere to park?"
+      },
+      {
+        "id": "s40",
+        "speaker": "staff",
+        "text": "There's a public car park behind the library, which is free after six."
+      },
+      {
+        "id": "s41",
+        "speaker": "caller",
+        "text": "Lovely. Could you send me the registration form?"
+      },
+      {
+        "id": "s42",
+        "speaker": "staff",
+        "text": "Certainly. I'll email it this afternoon, and if you have any questions, just ring and ask for me."
+      },
+      {
+        "id": "s43",
+        "speaker": "caller",
+        "text": "Just one more question. Do you run anything for whole teams? A few colleagues might be interested."
+      },
+      {
+        "id": "s44",
+        "speaker": "staff",
+        "text": "We can arrange a shorter course at your workplace for eight people or more. Your manager would need to contact us, and the price depends on the number of sessions."
+      },
+      {
+        "id": "s45",
+        "speaker": "caller",
+        "text": "I'll mention it, though I think I'll join the evening class myself first and see how it goes."
       }
     ]
   },
@@ -117,7 +267,7 @@
         "ipa": "/fiː/",
         "meaningVi": "học phí",
         "example": {
-          "ref": "s9",
+          "ref": "s23",
           "quote": "The fee is"
         }
       },
@@ -127,7 +277,7 @@
         "ipa": "/ˈdɪskaʊnt/",
         "meaningVi": "giảm giá",
         "example": {
-          "ref": "s9",
+          "ref": "s23",
           "quote": "a ten per cent discount"
         }
       },
@@ -137,7 +287,7 @@
         "ipa": "/ˈredʒɪstə(r)/",
         "meaningVi": "đăng ký",
         "example": {
-          "ref": "s9",
+          "ref": "s23",
           "quote": "if you register before"
         }
       }
@@ -159,206 +309,215 @@
   },
   "questions": [
     {
-      "key": "ii-lcommunication-course-01",
-      "type": "sentence_completion",
-      "prompt": "Surname: ___",
+      "key": "ii-lcommunication-courseh-01",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is Daniel interested in the course?",
+      "answer": "Speaking in front of colleagues worries him.",
+      "options": [
+        "Speaking in front of colleagues worries him.",
+        "He is hoping to find a new job soon.",
+        "He needs a new qualification for his work."
+      ],
+      "explanationVi": "Được sếp gợi ý.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I've been asked to give a few talks at work"
+      }
+    },
+    {
+      "key": "ii-lcommunication-courseh-02",
+      "prompt": "What is required to join?",
+      "type": "mcq",
+      "answer": "a willingness to speak with others",
+      "options": [
+        "a willingness to speak with others",
+        "a certificate from an earlier course",
+        "a pass in a short test"
+      ],
+      "explanationVi": "Không cần thi.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "You just need to be willing to speak in a group."
+      }
+    },
+    {
+      "key": "ii-lcommunication-courseh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Caller's surname: ___",
       "answer": [
         "Reeves"
       ],
-      "explanationVi": "R-E-E-V-E-S.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s4",
-        "quote": "That's R-E-E-V-E-S"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "ref": "s10",
+        "quote": "R-E-E-V-E-S."
+      }
     },
     {
-      "key": "ii-lcommunication-course-02",
-      "type": "sentence_completion",
-      "prompt": "Days: Tuesdays and ___",
-      "answer": [
-        "Thursdays"
-      ],
-      "explanationVi": "Thứ Năm.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "Tuesdays and Thursdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ii-lcommunication-course-03",
-      "type": "sentence_completion",
+      "key": "ii-lcommunication-courseh-04",
       "prompt": "Course length: ___ weeks",
+      "type": "form_completion",
       "answer": [
         "8",
         "eight"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Tám tuần.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s5",
+        "ref": "s12",
         "quote": "for eight weeks"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lcommunication-course-04",
-      "type": "sentence_completion",
+      "key": "ii-lcommunication-courseh-05",
       "prompt": "Start date: ___ June",
+      "type": "form_completion",
       "answer": [
-        "3",
-        "3rd",
         "third",
-        "the third",
-        "the 3rd"
+        "3rd",
+        "3"
       ],
-      "explanationVi": "Mùng ba.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tháng Chín gần đầy.",
       "skillTags": [
         "listening.form",
-        "listening.dates"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s7",
-        "quote": "the third of June"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s18",
+        "quote": "It starts on the third of June."
+      }
     },
     {
-      "key": "ii-lcommunication-course-05",
-      "type": "sentence_completion",
-      "prompt": "Fee: £___",
+      "key": "ii-lcommunication-courseh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "When is a certificate given?",
+      "answer": "after attending most of the classes",
+      "options": [
+        "only if the employer pays",
+        "after attending most of the classes",
+        "after passing a final talk and a test"
+      ],
+      "explanationVi": "3/4 số buổi.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s22",
+        "quote": "as long as you attend at least three quarters of the sessions"
+      }
+    },
+    {
+      "key": "ii-lcommunication-courseh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Full fee: £___",
       "answer": [
-        "240",
-        "two hundred and forty"
+        "240"
       ],
-      "explanationVi": "240 bảng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Giảm 10% nếu sớm.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s9",
-        "quote": "two hundred and forty pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s23",
+        "quote": "The fee is two hundred and forty pounds"
+      }
     },
     {
-      "key": "ii-lcommunication-course-06",
+      "key": "ii-lcommunication-courseh-08",
       "type": "mcq",
-      "prompt": "When is the discount available?",
-      "answer": "before the end of May",
-      "explanationVi": "Trước cuối tháng Năm.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "before the end of May"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Which part of the course interests Daniel more?",
+      "answer": "the spoken work",
       "options": [
-        "before the end of May",
-        "after the course starts",
-        "on Tuesdays only"
-      ]
+        "the spoken work",
+        "writing emails",
+        "writing reports"
+      ],
+      "explanationVi": "Viết thì dễ với anh.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s28",
+        "quote": "so it's the first half I'm most interested in"
+      }
     },
     {
-      "key": "ii-lcommunication-course-07",
-      "type": "mcq",
-      "prompt": "What is the discount?",
-      "answer": "10%",
-      "explanationVi": "Mười phần trăm.",
+      "key": "ii-lcommunication-courseh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Maximum class size: ___",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mười hai.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s9",
-        "quote": "ten per cent discount"
-      },
-      "options": [
-        "5%",
-        "10%",
-        "20%"
-      ]
+        "ref": "s36",
+        "quote": "We limit them to twelve"
+      }
     },
     {
-      "key": "ii-lcommunication-course-08",
+      "key": "ii-lcommunication-courseh-10",
       "type": "mcq",
-      "prompt": "What is the second half of the course about?",
-      "answer": "writing emails and reports",
-      "explanationVi": "Viết email và báo cáo.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s11",
-        "quote": "writing emails and reports"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about parking?",
+      "answer": "It costs nothing in the evening.",
       "options": [
-        "presentations",
-        "writing emails and reports",
-        "meetings"
-      ]
-    },
-    {
-      "key": "ii-lcommunication-course-09",
-      "type": "mcq",
-      "prompt": "What must students bring?",
-      "answer": "a laptop",
-      "explanationVi": "Laptop.",
-      "skillTags": [
-        "listening.mcq"
+        "It costs nothing in the evening.",
+        "The centre has its own car park.",
+        "There is no parking nearby."
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s13",
-        "quote": "please bring one"
-      },
-      "options": [
-        "a dictionary",
-        "a laptop",
-        "a notebook only"
-      ]
-    },
-    {
-      "key": "ii-lcommunication-course-10",
-      "type": "mcq",
-      "prompt": "Where is the centre?",
-      "answer": "opposite the library",
-      "explanationVi": "Đối diện thư viện.",
+      "explanationVi": "Bãi công cộng sau thư viện.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s15",
-        "quote": "opposite the library"
-      },
-      "options": [
-        "opposite the library",
-        "next to the station",
-        "behind the park"
-      ]
+        "ref": "s40",
+        "quote": "which is free after six"
+      }
     }
   ]
 }

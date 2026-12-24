@@ -35,82 +35,82 @@
       {
         "id": "s1",
         "speaker": "staff",
-        "text": "Good afternoon, Hillside Sports Centre. How can I help you?"
+        "text": "Good afternoon, Hillside Sports Centre. How can I help you? You've reached the membership desk. Is this about joining, or something else?"
       },
       {
         "id": "s2",
         "speaker": "ana",
-        "text": "Hi, I'm interested in joining the gym, and I'd like to find out about the membership options."
+        "text": "Hi, I'm interested in joining the gym, and I'd like to find out about the membership options. I've been running outside all year, but now the evenings are getting dark I'd like somewhere indoors. A friend of mine comes here and recommended it, though she couldn't remember how much she pays."
       },
       {
         "id": "s3",
         "speaker": "staff",
-        "text": "Of course. Could I take your name?"
+        "text": "Of course. Could I take your name? I'll just open a new record, so that I can email you the details afterwards. We don't pass your details to anyone else, and you can ask us to delete them whenever you like."
       },
       {
         "id": "s4",
         "speaker": "ana",
-        "text": "Ana Duarte. That's D-U-A-R-T-E."
+        "text": "Ana Duarte. That's D-U-A-R-T-E. It's Portuguese, and people often put an E on the end by mistake."
       },
       {
         "id": "s5",
         "speaker": "staff",
-        "text": "Thanks, Ms Duarte. We have two types of membership. The standard one costs thirty-eight pounds a month and includes the gym and the swimming pool."
+        "text": "Thanks, Ms Duarte. We have two types of membership. The standard one costs thirty-eight pounds a month and includes the gym and the swimming pool. Most people find that covers what they need, especially if they prefer to train on their own. Both plans can be used from the day you join, and you can move from one to the other at the start of any month."
       },
       {
         "id": "s6",
         "speaker": "ana",
-        "text": "And the other one?"
+        "text": "And the other one? I'm trying to decide which would suit me better, you see."
       },
       {
         "id": "s7",
         "speaker": "staff",
-        "text": "The premium membership is fifty-five pounds a month and also gives you access to all the classes, such as yoga and spinning."
+        "text": "The premium membership is fifty-five pounds a month and also gives you access to all the classes, such as yoga and spinning. Classes are booked through our app, and the popular evening ones fill up several days ahead. You can also pay for a single class if you're on the cheaper plan. We also run a gentle class on weekday mornings for people who are returning after an injury."
       },
       {
         "id": "s8",
         "speaker": "ana",
-        "text": "I'll probably start with the standard one. Is there a joining fee?"
+        "text": "I'll probably start with the standard one. Is there a joining fee? I don't want to pay for things I'll never use, and I know from experience that I'm not very good at turning up to classes."
       },
       {
         "id": "s9",
         "speaker": "staff",
-        "text": "There is a one-off fee of twenty pounds, but it is waived if you sign up before the end of the month."
+        "text": "There is a one-off fee of twenty pounds, but it is waived if you sign up before the end of the month. There's no long contract either; you can cancel with one month's notice, although the fee isn't refunded if you leave early. It also includes a locker key, which some other centres charge for separately. Students and people over sixty get a further reduction, if either of those applies."
       },
       {
         "id": "s10",
         "speaker": "ana",
-        "text": "Great. What are the opening hours?"
+        "text": "Great. What are the opening hours? My shifts start early, so the times matter quite a lot."
       },
       {
         "id": "s11",
         "speaker": "staff",
-        "text": "We open at six in the morning on weekdays and close at ten at night. At weekends, we open at eight and close at six."
+        "text": "We open at six in the morning on weekdays and close at ten at night. At weekends, we open at eight and close at six. The pool is closed for cleaning on the first Monday morning of each month, which catches people out. We're open on most public holidays too, but with the weekend hours."
       },
       {
         "id": "s12",
         "speaker": "ana",
-        "text": "Is there a free induction session?"
+        "text": "Is there a free induction session? Do I have to do it before I use the gym? We do insist on it, I'm afraid, for your own safety."
       },
       {
         "id": "s13",
         "speaker": "staff",
-        "text": "Yes, every new member gets a free forty-five minute session with a trainer. You need to book it at the front desk."
+        "text": "Yes, every new member gets a free forty-five minute session with a trainer. You need to book it at the front desk. The trainer will show you how the machines work and ask about any injuries, so wear clothes you can move in. If you've had any problems with your knees or back, do mention them, and the trainer can suggest alternatives."
       },
       {
         "id": "s14",
         "speaker": "ana",
-        "text": "Can I sign up online?"
+        "text": "Can I sign up online? I'm often too tired to go out again once I get home. Is it busy on Saturdays? Mid-morning can be, but it's usually calmer after twelve."
       },
       {
         "id": "s15",
         "speaker": "staff",
-        "text": "You can, through our website, or you can come in. Please bring a form of identification and proof of your address."
+        "text": "You can, through our website, or you can come in. Please bring a form of identification and proof of your address. A passport or driving licence will do for the first, and a recent bill for the second. If you sign up in person we can take your photograph at the same time. You'll get a card at the desk, which you scan each time you come in."
       },
       {
         "id": "s16",
         "speaker": "ana",
-        "text": "Thank you, I'll come in on Saturday morning."
+        "text": "Thank you, I'll come in on Saturday morning. Is there somewhere to leave a bicycle? There is, right beside the entrance, under a light. Lovely. We'll see you then, and there's no need to book a time just to sign up."
       }
     ]
   },
@@ -164,207 +164,206 @@
   },
   "questions": [
     {
-      "key": "ad-lmock-1-1-01",
-      "type": "sentence_completion",
+      "key": "ad-lmock-1-1h-01",
+      "type": "form_completion",
+      "group": "Questions 1–5: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "Surname: ___",
       "answer": [
         "Duarte"
       ],
-      "explanationVi": "D-U-A-R-T-E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần, không có E cuối.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "That's D-U-A-R-T-E"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–6: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "D-U-A-R-T-E."
+      }
     },
     {
-      "key": "ad-lmock-1-1-02",
-      "type": "sentence_completion",
-      "prompt": "Standard membership: £___ a month",
+      "key": "ad-lmock-1-1h-02",
+      "prompt": "Monthly cost of the plan without classes: £___",
+      "type": "form_completion",
       "answer": [
-        "38",
-        "thirty-eight",
-        "thirty eight"
+        "38"
       ],
-      "explanationVi": "ba mươi tám bảng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "55 là gói premium.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "thirty-eight pounds a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The standard one costs thirty-eight pounds a month"
+      }
     },
     {
-      "key": "ad-lmock-1-1-03",
-      "type": "sentence_completion",
-      "prompt": "Premium membership: £___ a month",
+      "key": "ad-lmock-1-1h-03",
+      "prompt": "One-off joining fee: £___",
+      "type": "form_completion",
       "answer": [
-        "55",
-        "fifty-five",
-        "fifty five"
+        "20"
       ],
-      "explanationVi": "năm mươi lăm bảng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Được miễn nếu đăng ký trước cuối tháng.",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "fifty-five pounds a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lmock-1-1-04",
-      "type": "sentence_completion",
-      "prompt": "Joining fee: £___",
-      "answer": [
-        "20",
-        "twenty"
-      ],
-      "explanationVi": "hai mươi bảng.",
-      "skillTags": [
-        "listening.form",
-        "listening.numbers"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "a one-off fee of twenty pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "There is a one-off fee of twenty pounds"
+      }
     },
     {
-      "key": "ad-lmock-1-1-05",
-      "type": "sentence_completion",
-      "prompt": "Weekday opening time: ___ a.m.",
+      "key": "ad-lmock-1-1h-04",
+      "prompt": "Notice needed to cancel: one ___",
+      "type": "form_completion",
       "answer": [
-        "6",
-        "six"
+        "month"
       ],
-      "explanationVi": "sáu giờ sáng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Báo trước một tháng.",
       "skillTags": [
         "listening.form",
-        "listening.times"
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "you can cancel with one month's notice"
+      }
+    },
+    {
+      "key": "ad-lmock-1-1h-05",
+      "prompt": "Pool closed for cleaning on the first ___ morning of the month",
+      "type": "form_completion",
+      "answer": [
+        "Monday"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thứ Hai đầu tháng.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s11",
-        "quote": "open at six in the morning on weekdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "on the first Monday morning of each month"
+      }
     },
     {
-      "key": "ad-lmock-1-1-06",
-      "type": "sentence_completion",
-      "prompt": "Weekend closing time: ___ p.m.",
-      "answer": [
-        "6",
-        "six"
-      ],
-      "explanationVi": "Bẫy: 10 giờ là ngày thường; cuối tuần đóng cửa lúc 6.",
-      "skillTags": [
-        "listening.form",
-        "listening.times"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s11",
-        "quote": "close at six"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lmock-1-1-07",
+      "key": "ad-lmock-1-1h-06",
       "type": "mcq",
-      "prompt": "How long is the free induction session?",
-      "answer": "45 minutes",
-      "explanationVi": "Bốn mươi lăm phút.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "prompt": "What must new members do before using the gym?",
+      "answer": "attend a session with a trainer",
+      "options": [
+        "have a short medical examination",
+        "book classes on the app",
+        "attend a session with a trainer"
       ],
-      "difficulty": 2,
+      "explanationVi": "Vì lý do an toàn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s13",
-        "quote": "forty-five minute session"
-      },
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "30 minutes",
-        "45 minutes",
-        "60 minutes"
-      ]
+        "quote": "every new member gets a free forty-five minute session with a trainer"
+      }
     },
     {
-      "key": "ad-lmock-1-1-08",
+      "key": "ad-lmock-1-1h-07",
+      "prompt": "What is said about Saturdays?",
       "type": "mcq",
-      "prompt": "Where must the induction be booked?",
-      "answer": "at the front desk",
-      "explanationVi": "Đặt ở quầy lễ tân.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "The gym is usually quieter after midday.",
+      "options": [
+        "The gym is usually quieter after midday.",
+        "Mid-morning is the best time to come.",
+        "The pool is closed."
       ],
-      "difficulty": 2,
+      "explanationVi": "\"calmer\" = quieter.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s13",
-        "quote": "book it at the front desk"
-      },
-      "options": [
-        "online",
-        "at the front desk",
-        "by phone"
-      ]
+        "ref": "s14",
+        "quote": "it's usually calmer after twelve"
+      }
     },
     {
-      "key": "ad-lmock-1-1-09",
+      "key": "ad-lmock-1-1h-08",
+      "prompt": "What can a recent bill be used for?",
       "type": "mcq",
-      "prompt": "Which membership includes classes?",
-      "answer": "premium",
-      "explanationVi": "Gói premium mới có lớp học.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "to show where Ana lives",
+      "options": [
+        "to get a student discount",
+        "to show where Ana lives",
+        "to prove who Ana is"
       ],
-      "difficulty": 2,
+      "explanationVi": "\"the second\" = proof of address.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s7",
-        "quote": "also gives you access to all the classes"
-      },
-      "options": [
-        "standard",
-        "premium",
-        "both"
-      ]
+        "ref": "s15",
+        "quote": "a recent bill for the second"
+      }
     },
     {
-      "key": "ad-lmock-1-1-10",
+      "key": "ad-lmock-1-1h-09",
+      "prompt": "What is an advantage of signing up in person?",
       "type": "mcq",
-      "prompt": "When will Ana visit the centre?",
-      "answer": "Saturday morning",
-      "explanationVi": "Thứ Bảy buổi sáng.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "A photo can be taken then.",
+      "options": [
+        "No identification is needed.",
+        "The joining fee is lower.",
+        "A photo can be taken then."
       ],
-      "difficulty": 2,
+      "explanationVi": "Chụp ảnh luôn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s15",
+        "quote": "we can take your photograph at the same time"
+      }
+    },
+    {
+      "key": "ad-lmock-1-1h-10",
+      "prompt": "What does the man confirm about bicycles?",
+      "type": "mcq",
+      "answer": "There is a lit space near the door.",
+      "options": [
+        "A lock is provided.",
+        "There is a lit space near the door.",
+        "They must be left outside the station."
+      ],
+      "explanationVi": "Cạnh lối vào, có đèn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s16",
-        "quote": "I'll come in on Saturday morning"
-      },
-      "options": [
-        "Friday evening",
-        "Saturday morning",
-        "Sunday afternoon"
-      ]
+        "quote": "right beside the entrance, under a light"
+      }
     }
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "intermediate",
+  "slug": "ii-wp-t1-leisure-ages",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Leisure activities by age",
+  "position": 42,
+  "text": "The bar chart shows the percentage of people in three age groups in one country who took part in four leisure activities at least once a week.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "bar",
+    "caption": "People doing four activities at least once a week",
+    "unit": "%",
+    "headers": [
+      "Activity",
+      "Aged 16–24",
+      "Aged 25–54",
+      "Aged 55 and over"
+    ],
+    "rows": [
+      [
+        "Sport or fitness",
+        "58",
+        "41",
+        "27"
+      ],
+      [
+        "Reading books",
+        "24",
+        "33",
+        "52"
+      ],
+      [
+        "Video games",
+        "66",
+        "35",
+        "9"
+      ],
+      [
+        "Gardening",
+        "4",
+        "22",
+        "49"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

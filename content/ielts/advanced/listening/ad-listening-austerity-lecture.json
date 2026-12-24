@@ -29,12 +29,12 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "This afternoon I want to look at austerity, that is, the deliberate reduction of government spending to bring down a budget deficit, and at why economists remain so divided about it."
+        "text": "This afternoon I want to look at austerity, that is, the deliberate reduction of government spending to bring down a budget deficit, and at why economists remain so divided about it. The word is used so loosely in newspapers that it's worth being precise from the start. A deficit is the gap, in a single year, between what a government spends and what it receives, whereas the debt is the total built up over many years. I'll spend the first half on the history and the second on the evidence, so save your questions for the middle if you can."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "The modern debate began after the financial crisis of 2008. Many governments had borrowed heavily to rescue their banks, and by 2010 several faced debts of more than ninety per cent of national income."
+        "text": "The modern debate began after the financial crisis of 2008. Many governments had borrowed heavily to rescue their banks, and by 2010 several faced debts of more than ninety per cent of national income. Tax receipts had also collapsed as businesses failed and people lost their jobs, so the gap widened from both sides at once."
       },
       {
         "id": "s3",
@@ -44,17 +44,17 @@
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "Critics replied that cutting spending during a downturn reduces demand, which slows growth and can make the deficit worse rather than better. They pointed to the countries in southern Europe, where unemployment among young people exceeded forty per cent."
+        "text": "Critics replied that cutting spending during a downturn reduces demand, which slows growth and can make the deficit worse rather than better. They pointed to the countries in southern Europe, where unemployment among young people exceeded forty per cent. A household that spends less can save more, they argued, but if everyone in an economy cuts back at the same time, one person's saving is another person's lost income. And once people have been out of work for a long time, they may find it very hard to return, even when the economy recovers."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "One influential study in 2010 appeared to show that growth fell sharply once debt passed ninety per cent. However, other researchers later found a calculation error in the spreadsheet, and the apparent threshold proved to be much weaker than first claimed."
+        "text": "One influential study in 2010 appeared to show that growth fell sharply once debt passed ninety per cent. However, other researchers later found a calculation error in the spreadsheet, and the apparent threshold proved to be much weaker than first claimed. The episode is a useful warning about how quickly a single tidy number can travel from a journal into political speeches."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "Evidence from different countries is therefore mixed. Where austerity was introduced gradually and when interest rates were low, the damage to growth was smaller. Where cuts were sudden and deep, recovery took far longer."
+        "text": "Evidence from different countries is therefore mixed. Where austerity was introduced gradually and when interest rates were low, the damage to growth was smaller. Where cuts were sudden and deep, recovery took far longer. It also matters whether a country has its own currency, since that gives its central bank more room to act. Members of a currency union don't have that option. There's also the question of where trading partners are heading, since exports can cushion the blow if neighbours are still growing."
       },
       {
         "id": "s7",
@@ -64,12 +64,17 @@
       {
         "id": "s8",
         "speaker": "lecturer",
-        "text": "Most economists today accept that the timing and the composition of spending cuts matter as much as their size. Many now recommend protecting investment in infrastructure and training, while reducing less productive spending."
+        "text": "Most economists today accept that the timing and the composition of spending cuts matter as much as their size. Many now recommend protecting investment in infrastructure and training, while reducing less productive spending. Which brings us back to the point that the word austerity covers very different policies, and arguments about it often confuse them. That's an easier sentence to say than to apply, because investment is often the first thing to be cut."
       },
       {
         "id": "s9",
         "speaker": "lecturer",
         "text": "For next week, please read the two articles on the course website and prepare a short summary of the argument of each. We will compare them in the seminar. Thank you."
+      },
+      {
+        "id": "s10",
+        "speaker": "lecturer",
+        "text": "And as you read, ask what each author would count as evidence against their own position."
       }
     ]
   },
@@ -143,202 +148,213 @@
   },
   "questions": [
     {
-      "key": "ad-lausterity-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Austerity means reducing government ___ to bring down a deficit.",
+      "key": "ad-lausterity-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A deficit is the gap for a single ___.",
       "answer": [
-        "spending"
+        "year"
       ],
-      "explanationVi": "reduction of government spending.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một năm; nợ là tổng cộng dồn.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s1",
-        "quote": "reduction of government spending"
-      },
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "in a single year"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "The modern debate began after the financial crisis of ___.",
-      "answer": [
-        "2008"
-      ],
-      "explanationVi": "financial crisis of 2008.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "financial crisis of 2008"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lausterity-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "By 2010 several countries had debts of more than ___ per cent of national income.",
+      "key": "ad-lausterity-lectureh-02",
+      "prompt": "By 2010 several states owed more than ___ per cent of national income.",
+      "type": "form_completion",
       "answer": [
         "90",
         "ninety"
       ],
-      "explanationVi": "more than ninety per cent.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Chín mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "more than ninety per cent of national income"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Supporters feared that markets would lose ___ in countries that borrowed too much.",
-      "answer": [
-        "confidence"
+      "key": "ad-lausterity-lectureh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why did the gap widen \"from both sides\"?",
+      "answer": "Spending rose while tax income fell.",
+      "options": [
+        "Spending rose while tax income fell.",
+        "Both rich and poor states borrowed more.",
+        "Banks and households saved more."
       ],
-      "explanationVi": "markets would lose confidence.",
+      "explanationVi": "Thu giảm, chi tăng.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s3",
-        "quote": "markets would lose confidence"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s2",
+        "quote": "Tax receipts had also collapsed"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "In southern Europe, unemployment among young people exceeded ___ per cent.",
+      "key": "ad-lausterity-lectureh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "In southern Europe, youth joblessness was over ___ per cent.",
       "answer": [
         "40",
         "forty"
       ],
-      "explanationVi": "exceeded forty per cent.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bốn mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "exceeded forty per cent"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-06",
+      "key": "ad-lausterity-lectureh-05",
       "type": "mcq",
-      "prompt": "What did critics say about cutting spending during a downturn?",
-      "answer": "It reduces demand and can slow growth.",
-      "explanationVi": "Giảm cầu, làm chậm tăng trưởng.",
-      "skillTags": [
-        "listening.mcq"
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What do critics say happens if everyone saves at once?",
+      "answer": "Others lose income.",
+      "options": [
+        "Interest rates fall to zero.",
+        "Debt disappears.",
+        "Others lose income."
       ],
-      "difficulty": 2,
+      "explanationVi": "Nghịch lý tiết kiệm.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "cutting spending during a downturn reduces demand"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "It always reduces the deficit.",
-        "It reduces demand and can slow growth.",
-        "It increases confidence immediately."
-      ]
+        "quote": "one person's saving is another person's lost income"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-07",
-      "type": "mcq",
-      "prompt": "What was later found about the 2010 study?",
-      "answer": "It contained a calculation error.",
-      "explanationVi": "Lỗi tính toán trong bảng tính.",
+      "key": "ad-lausterity-lectureh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The 2010 study was found to contain a calculation error in a ___.",
+      "answer": [
+        "spreadsheet"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bảng tính.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
         "quote": "a calculation error in the spreadsheet"
-      },
-      "options": [
-        "It had used too few countries.",
-        "It contained a calculation error.",
-        "It had been published twice."
-      ]
+      }
     },
     {
-      "key": "ad-lausterity-lecture-08",
+      "key": "ad-lausterity-lectureh-07",
       "type": "mcq",
-      "prompt": "When was the damage to growth smaller?",
-      "answer": "when austerity was gradual and interest rates were low",
-      "explanationVi": "Cắt giảm dần, lãi suất thấp.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the speaker draw from the 2010 study episode?",
+      "answer": "A neat figure can spread too quickly.",
+      "options": [
+        "Economic journals should be read less.",
+        "Debt has no real influence on economic growth.",
+        "A neat figure can spread too quickly."
+      ],
+      "explanationVi": "Cảnh giác với con số gọn.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "how quickly a single tidy number can travel"
+      }
+    },
+    {
+      "key": "ad-lausterity-lectureh-08",
+      "prompt": "Why is having its own currency helpful to a country?",
+      "type": "mcq",
+      "answer": "Its central bank has more freedom to act.",
+      "options": [
+        "It finds it easier to trade with its neighbours.",
+        "It is able to ignore debts owed abroad.",
+        "Its central bank has more freedom to act."
+      ],
+      "explanationVi": "Liên minh tiền tệ không có.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "introduced gradually and when interest rates were low"
-      },
-      "options": [
-        "when cuts were sudden",
-        "when austerity was gradual and interest rates were low",
-        "when taxes were cut"
-      ]
+        "quote": "gives its central bank more room to act"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-09",
+      "key": "ad-lausterity-lectureh-09",
+      "prompt": "Who is more exposed to tax changes?",
       "type": "mcq",
-      "prompt": "Who is affected more by cuts in public services?",
-      "answer": "poorer households",
-      "explanationVi": "Hộ nghèo chịu ảnh hưởng nhiều hơn.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "the wealthy",
+      "options": [
+        "young people",
+        "poorer households",
+        "the wealthy"
       ],
-      "difficulty": 2,
+      "explanationVi": "Người giàu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "affect poorer households more than wealthier ones"
-      },
-      "options": [
-        "wealthier households",
-        "poorer households",
-        "large companies"
-      ]
+        "quote": "the wealthy are more exposed to changes in the tax system"
+      }
     },
     {
-      "key": "ad-lausterity-lecture-10",
-      "type": "mcq",
-      "prompt": "What do many economists now recommend?",
-      "answer": "protecting investment in infrastructure and training",
-      "explanationVi": "Bảo vệ đầu tư hạ tầng và đào tạo.",
+      "key": "ad-lausterity-lectureh-10",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Protecting spending on infrastructure and ___ is now often advised.",
+      "answer": [
+        "training"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đào tạo.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "protecting investment in infrastructure and training"
-      },
-      "options": [
-        "stopping all spending",
-        "protecting investment in infrastructure and training",
-        "raising all taxes"
-      ]
+        "quote": "infrastructure and training"
+      }
     }
   ]
 }

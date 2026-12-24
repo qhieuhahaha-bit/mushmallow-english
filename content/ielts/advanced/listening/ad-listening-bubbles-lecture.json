@@ -29,42 +29,52 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "Today we consider why asset prices sometimes detach from anything that could reasonably justify them."
+        "text": "Today we consider why asset prices sometimes detach from anything that could reasonably justify them. History offers many examples, from tulip bulbs to railway shares and property, and although the objects differ, the pattern is strikingly familiar. I'll set out the stages one at a time, and then ask whether anything can be done."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "A bubble usually begins with a genuine innovation, such as a new technology, which gives optimism a plausible foundation."
+        "text": "A bubble usually begins with a genuine innovation, such as a new technology, which gives optimism a plausible foundation. The railway really did transform transport, and the internet really did change commerce. What went wrong was the price people were prepared to pay for a share of that change. Early investors may have sound reasons for buying."
       },
       {
         "id": "s3",
         "speaker": "lecturer",
-        "text": "As prices rise, early buyers make gains, and their success attracts others who are motivated less by the asset's income than by the prospect of selling it on."
+        "text": "As prices rise, early buyers make gains, and their success attracts others who are motivated less by the asset's income than by the prospect of selling it on. At this stage people say that the old rules of valuation no longer apply, and anyone who doubts it is told that they don't understand the new world. News coverage adds to the effect, because stories of sudden fortunes are far more interesting than warnings."
       },
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "Credit plays a crucial role. When lenders accept the inflated asset as collateral, borrowing expands, which pushes prices higher still."
+        "text": "Credit plays a crucial role. When lenders accept the inflated asset as collateral, borrowing expands, which pushes prices higher still. Households may borrow against the rising value of their homes and spend the money, so the effects spread well beyond the market in question. Both lender and borrower feel safe, since the security appears to be worth more every month."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "The turning point is often unremarkable. A few large holders sell, or interest rates rise, and confidence begins to erode."
+        "text": "The turning point is often unremarkable. A few large holders sell, or interest rates rise, and confidence begins to erode. Sometimes there's no identifiable trigger at all; buyers simply become scarce. Confidence, once shaken, is very slow to return."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "Falling prices then reduce the value of collateral, forcing borrowers to sell, so the process runs in reverse."
+        "text": "Falling prices then reduce the value of collateral, forcing borrowers to sell, so the process runs in reverse. Those who borrowed most heavily suffer first, but banks that lent to them may suffer too, and then lending dries up for firms that had nothing to do with the boom. Prices may fall a long way below any reasonable estimate before they recover, just as they rose far above it."
       },
       {
         "id": "s7",
         "speaker": "lecturer",
-        "text": "Why don't rational investors prevent this? Partly because betting against a bubble is expensive, and it may keep growing for years."
+        "text": "Why don't rational investors prevent this? Partly because betting against a bubble is expensive, and it may keep growing for years. An investor who is right too early can lose everything before being proved correct, and a fund manager who stays out while competitors profit may lose clients."
       },
       {
         "id": "s8",
         "speaker": "lecturer",
-        "text": "Policy makers face a dilemma: intervening early risks harming growth, while waiting risks a deeper collapse."
+        "text": "Policy makers face a dilemma: intervening early risks harming growth, while waiting risks a deeper collapse. It's also far from easy to know, at the time, whether a rise is a bubble at all. Hindsight makes it look obvious. They could, for example, require banks to hold more capital or limit how much can be lent against a property, rather than raising interest rates for everyone."
+      },
+      {
+        "id": "s9",
+        "speaker": "lecturer",
+        "text": "For the seminar, choose one historical episode and identify which of these stages you can find in it, and which you can't."
+      },
+      {
+        "id": "s10",
+        "speaker": "lecturer",
+        "text": "Let me finish with a caution about how we talk about these episodes afterwards. It is common to describe the participants as foolish or greedy, and some no doubt were. But many were acting quite reasonably on the information they had, in a situation where everyone around them appeared to be growing richer. If we explain bubbles simply by saying that people lost their heads, we learn very little. It is more useful to ask which rules, incentives and habits made it sensible for each individual to do something that was disastrous for all of them taken together."
       }
     ]
   },
@@ -118,196 +128,210 @@
   },
   "questions": [
     {
-      "key": "ad-lbubbles-lecture-01",
-      "type": "sentence_completion",
+      "key": "ad-lbubbles-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "A bubble usually starts with a genuine ___.",
       "answer": [
         "innovation"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Đổi mới thật.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "a genuine innovation"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "begins with a genuine innovation"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "Lenders accept the asset as ___.",
+      "key": "ad-lbubbles-lectureh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What mainly motivates the people drawn in by others' gains?",
+      "answer": "the chance of reselling at a profit",
+      "options": [
+        "the chance of reselling at a profit",
+        "the income the asset produces",
+        "an interest in the technology"
+      ],
+      "explanationVi": "Bán lại.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "by the prospect of selling it on"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-03",
+      "prompt": "What is said about news coverage?",
+      "type": "mcq",
+      "answer": "Success stories attract more attention than caution.",
+      "options": [
+        "It plays little part in how prices move.",
+        "It usually warns investors at an early stage.",
+        "Success stories attract more attention than caution."
+      ],
+      "explanationVi": "Tin làm giàu hấp dẫn hơn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "stories of sudden fortunes are far more interesting than warnings"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Borrowing grows when lenders accept the asset as ___.",
       "answer": [
         "collateral"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Tài sản thế chấp.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "as collateral"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "Confidence begins to ___.",
+      "key": "ad-lbubbles-lectureh-05",
+      "prompt": "Sometimes there is no identifiable ___ for the turn.",
+      "type": "form_completion",
       "answer": [
-        "erode"
+        "trigger"
       ],
-      "explanationVi": "Xói mòn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngòi nổ.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "begins to erode"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "no identifiable trigger"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Falling prices force borrowers to ___.",
-      "answer": [
-        "sell"
+      "key": "ad-lbubbles-lectureh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why may betting against a bubble fail?",
+      "answer": "One can be right but too early.",
+      "options": [
+        "One can be right but too early.",
+        "Such bets are not allowed.",
+        "Most bubbles end within weeks."
       ],
-      "explanationVi": "Bán.",
+      "explanationVi": "Đúng quá sớm.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "forcing borrowers to sell"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lbubbles-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "Betting against a bubble is ___.",
-      "answer": [
-        "expensive"
-      ],
-      "explanationVi": "Tốn kém.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "is expensive"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "An investor who is right too early can lose everything"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-06",
+      "key": "ad-lbubbles-lectureh-07",
+      "prompt": "What problem do policy makers have at the time?",
       "type": "mcq",
-      "prompt": "What motivates later buyers?",
-      "answer": "the chance to sell at a higher price",
-      "explanationVi": "Bán lại.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "the prospect of selling it on"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "answer": "It is hard to tell whether it is a bubble.",
       "options": [
-        "the chance to sell at a higher price",
-        "the asset's income",
-        "government advice"
-      ]
-    },
-    {
-      "key": "ad-lbubbles-lecture-07",
-      "type": "mcq",
-      "prompt": "What does credit do in a bubble?",
-      "answer": "It pushes prices higher.",
-      "explanationVi": "Đẩy giá.",
-      "skillTags": [
-        "listening.mcq"
+        "It is hard to tell whether it is a bubble.",
+        "There is no way for them to limit lending.",
+        "They are not told about it."
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "pushes prices higher still"
-      },
-      "options": [
-        "It pushes prices higher.",
-        "It stabilises prices.",
-        "It has no effect."
-      ]
-    },
-    {
-      "key": "ad-lbubbles-lecture-08",
-      "type": "mcq",
-      "prompt": "How is the turning point often described?",
-      "answer": "unremarkable",
-      "explanationVi": "Không có gì đặc biệt.",
+      "explanationVi": "Khó nhận ra.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s5",
-        "quote": "often unremarkable"
-      },
-      "options": [
-        "unremarkable",
-        "dramatic",
-        "predictable"
-      ]
+        "ref": "s8",
+        "quote": "far from easy to know, at the time"
+      }
     },
     {
-      "key": "ad-lbubbles-lecture-09",
-      "type": "mcq",
-      "prompt": "Why don't rational investors stop bubbles?",
-      "answer": "Opposing them can be costly.",
-      "explanationVi": "Tốn kém.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ad-lbubbles-lectureh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Banks could be required to hold more ___.",
+      "answer": [
+        "capital"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "betting against a bubble is expensive"
-      },
-      "options": [
-        "Opposing them can be costly.",
-        "They do not exist.",
-        "It is illegal."
-      ]
-    },
-    {
-      "key": "ad-lbubbles-lecture-10",
-      "type": "mcq",
-      "prompt": "What risk comes from intervening early?",
-      "answer": "harming growth",
-      "explanationVi": "Hại tăng trưởng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vốn.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "intervening early risks harming growth"
-      },
+        "quote": "hold more capital"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-09",
+      "prompt": "For the seminar, students choose one historical ___.",
+      "type": "form_completion",
+      "answer": [
+        "episode"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Một giai đoạn.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "one historical episode"
+      }
+    },
+    {
+      "key": "ad-lbubbles-lectureh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the speaker suggest asking afterwards?",
+      "answer": "which rules and incentives made actions seem sensible",
       "options": [
-        "harming growth",
-        "a deeper collapse",
-        "higher collateral"
-      ]
+        "which of the participants had been the most greedy",
+        "which investors behaved foolishly",
+        "which rules and incentives made actions seem sensible"
+      ],
+      "explanationVi": "Cơ chế, không đổ lỗi.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "which rules, incentives and habits made it sensible"
+      }
     }
   ]
 }

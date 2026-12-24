@@ -40,9 +40,9 @@ begin
   if public.f_band_estimate('reading', 40, 40) <> 9 or public.f_band_estimate('listening', 20, 40) <> 5.5
      or public.f_band_estimate('reading', 0, 12) <> 0 then raise exception 'BAND TEST FAILED'; end if;
   if not exists (
-    select 1 from (select public.grade_exercise('ib-reading-green-roofs', '{"ib-r01-05":"a","ib-r01-10":" Soil "}') as r) x
-    where r ->> 'skill' = 'reading' and (r ->> 'score')::numeric = 2 and (r ->> 'band')::numeric = 3 -- 2/12 ≈ 7/40
-      and exists (select 1 from jsonb_array_elements(r -> 'results') e where e ->> 'key' = 'ib-r01-05' and e -> 'evidence' ->> 'ref' = 'A')
+    select 1 from (select public.grade_exercise('ib-reading-green-roofs', '{"ib-r01h-05":"a","ib-r01h-09":" Roots "}') as r) x
+    where r ->> 'skill' = 'reading' and (r ->> 'score')::numeric = 2 and (r ->> 'band')::numeric = 3 -- 2/13 ≈ 6/40
+      and exists (select 1 from jsonb_array_elements(r -> 'results') e where e ->> 'key' = 'ib-r01h-05' and e -> 'evidence' ->> 'ref' = 'A')
   ) then raise exception 'IELTS GRADING TEST FAILED'; end if;
   if (select (public.grade_exercise('ib-present-simple-continuous-quiz', '{}') ->> 'band')) is not null
     then raise exception 'IELTS GRADING TEST FAILED: band on a grammar quiz'; end if;
@@ -138,33 +138,51 @@ begin
   -- Mistake notebook: a wrong answer is saved, two correct reviews close it, a wrong one reopens it.
   insert into auth.users (id, email) values ('00000000-0000-0000-0000-0000000000a1', 'a1@example.test');
   perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}', true);
-  perform public.grade_exercise('ib-reading-green-roofs', '{"ib-r01-10":"wrong"}');
+  perform public.grade_exercise('ib-reading-green-roofs', '{"ib-r01h-09":"wrong"}');
   if (select count(*) from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1' and resolved_at is null) <> 1
     then raise exception 'MISTAKE TEST FAILED: not saved'; end if;
-  if (public.review_mistake('ib-r01-10', 'nope') ->> 'correct')::boolean
+  if (public.review_mistake('ib-r01h-09', 'nope') ->> 'correct')::boolean
     then raise exception 'MISTAKE TEST FAILED: wrong accepted'; end if;
   if (select times_wrong from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') <> 2
     then raise exception 'MISTAKE TEST FAILED: wrong review'; end if;
-  if not (public.review_mistake('ib-r01-10', ' Soil ') ->> 'correct')::boolean
+  if not (public.review_mistake('ib-r01h-09', ' Roots ') ->> 'correct')::boolean
     then raise exception 'MISTAKE TEST FAILED: correct rejected'; end if;
   if (select streak from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') <> 1
     or (select resolved_at from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') is not null
     or (select next_review_at from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') < now() + interval '2 days'
     then raise exception 'MISTAKE TEST FAILED: first correct'; end if;
-  if (public.review_mistake('ib-r01-10', 'soil') ->> 'resolved')::boolean is not true
+  if (public.review_mistake('ib-r01h-09', 'roots') ->> 'resolved')::boolean is not true
     then raise exception 'MISTAKE TEST FAILED: resolved flag'; end if;
   if (select resolved_at from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1') is null
     then raise exception 'MISTAKE TEST FAILED: not resolved'; end if;
-  perform public.grade_exercise('ib-reading-green-roofs', '{"ib-r01-10":"wrong"}');
+  perform public.grade_exercise('ib-reading-green-roofs', '{"ib-r01h-09":"wrong"}');
   if (select resolved_at is not null or streak <> 0 from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000a1')
     then raise exception 'MISTAKE TEST FAILED: not reopened'; end if;
   perform set_config('request.jwt.claims', '{}', true);
   begin
-    perform public.review_mistake('ib-r01-10', 'soil');
+    perform public.review_mistake('ib-r01h-09', 'roots');
     raise exception 'MISTAKE TEST FAILED: guest allowed';
   exception when sqlstate '28000' then null;
   end;
   raise notice 'ok - mistake review schedule';
+  -- "Choose TWO letters" (answers b and d): one mark per correct letter, in any
+  -- order, and the same letter never earns two marks.
+  if (select array_agg((public.grade_exercise('ib-listening-test-3-part-2', t.r::jsonb) ->> 'score')::numeric::int order by t.n) from (values
+        (1, '{"t3l-ib-l2-01":"b","t3l-ib-l2-02":"d"}'), (2, '{"t3l-ib-l2-01":"d","t3l-ib-l2-02":"b"}'),
+        (3, '{"t3l-ib-l2-01":"b","t3l-ib-l2-02":"b"}'), (4, '{"t3l-ib-l2-01":"a","t3l-ib-l2-02":"d"}'),
+        (5, '{"t3l-ib-l2-02":"d"}'), (6, '{"t3l-ib-l2-05":"b"}'), (7, '{}')) t(n, r)) <> '{2,2,1,1,1,1,0}'::int[]
+    then raise exception 'MULTI SELECT TEST FAILED: marks'; end if;
+  if (select r -> 'results' -> 0 ->> 'answer' from (select public.grade_test('ib-listening-test-3', '{}') r) x) <> 'Barton'
+    or (select e ->> 'answer' from jsonb_array_elements(public.grade_exercise('ib-listening-test-3-part-2', '{}') -> 'results') e
+        where e ->> 'key' = 't3l-ib-l2-02') <> 'lights along the paths / more trees'
+    then raise exception 'MULTI SELECT TEST FAILED: answer text'; end if;
+  perform set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-0000000000c1","role":"authenticated"}', true);
+  perform public.grade_test('ib-listening-test-3', '{"t3l-ib-l2-01":"d","t3l-ib-l2-02":"a"}');
+  if (public.review_mistake('t3l-ib-l2-02', 'c') ->> 'correct')::boolean
+    or not (public.review_mistake('t3l-ib-l2-02', 'b') ->> 'correct')::boolean
+    then raise exception 'MULTI SELECT TEST FAILED: mistake review'; end if;
+  perform set_config('request.jwt.claims', '{}', true);
+  raise notice 'ok - choose TWO letters';
 end;
 $$;
 SQL

@@ -17,27 +17,27 @@
   "timeLimitMin": 20,
   "passage": {
     "title": "From Barter to Phones",
-    "introVi": "Bài đọc khoảng 157 từ. Độ khó dành cho người mới bắt đầu.",
+    "introVi": "Bài đọc khoảng 619 từ. Độ khó dành cho người mới bắt đầu.",
     "paragraphs": [
       {
         "label": "A",
-        "text": "Before there were coins and notes, people often exchanged things. A farmer might give rice and receive a pot. This is called barter. It works only when both people want what the other has."
+        "text": "Before there were coins and notes, people often exchanged things. A farmer might give rice and receive a pot. This is called barter. It works only when both people want what the other has. Barter still happens today, for example when two friends swap books. As a way of running a whole town, however, it has clear problems. A shoemaker who wants bread must find a baker who needs shoes on that very day. It is also hard to decide how many eggs a chair is worth, and some goods, such as fish, go bad before they can be exchanged. Money solves these problems because everyone agrees to accept it. People also had to carry their goods to one another, which was hard work when the things were large or heavy."
       },
       {
         "label": "B",
-        "text": "Later, people began to use coins made of metal. Coins are small, strong and easy to count. Paper notes came after coins, and they are lighter to carry when the amount is large."
+        "text": "Later, people began to use coins made of metal. Coins are small, strong and easy to count. Paper notes came after coins, and they are lighter to carry when the amount is large. In different times and places, people have also used shells, salt and beads as money. Metal coins became popular because they last a long time and their value was easy to check. Rulers often put their faces on them to show that they could be trusted. A paper note, by contrast, is worth very little as paper. It is useful only because people believe that they will be able to buy things with it. Today, banks and governments check carefully that notes are difficult to copy, using special paper and designs."
       },
       {
         "label": "C",
-        "text": "Today many people pay with a bank card or a phone. It is quick, and you do not need to carry cash. However, some small shops and markets still prefer cash."
+        "text": "Today many people pay with a bank card or a phone. It is quick, and you do not need to carry cash. However, some small shops and markets still prefer cash. Paying in this way has advantages for both sides. The shop does not need to count coins at the end of the day, and the customer has a record of what was spent. But it can be easy to forget how much you have used when you never see the money leave your hand. People also have problems if the system stops working or their phone battery is empty, so carrying a little cash is sensible. In some places there are also people who have no bank account, so cash remains very important for them."
       },
       {
         "label": "D",
-        "text": "Children can learn about money early. They can keep pocket money in a jar, write down what they buy and save for something special. This helps them make good choices."
+        "text": "Children can learn about money early. They can keep pocket money in a jar, write down what they buy and save for something special. This helps them make good choices. A clear goal makes saving more interesting. A child who wants a bicycle can draw a picture of it and colour a small part each time some money goes into the jar. Parents can talk about their own choices too, such as why they buy one thing now and wait for another. Making a small mistake, for example spending everything on sweets, can be a useful lesson while the amounts are still small. Some families open a bank account for a child later, so that they can see how savings slowly grow."
       },
       {
         "label": "E",
-        "text": "It is wise to think before you buy. Compare prices, ask yourself if you really need the thing, and keep the receipt in case you want to return it."
+        "text": "It is wise to think before you buy. Compare prices, ask yourself if you really need the thing, and keep the receipt in case you want to return it. Advertisements often try to make us hurry by saying that a price is available for one day only. Waiting until tomorrow is a good test: if you have forgotten about the thing, you probably did not need it. It is also worth asking whether something can be borrowed or repaired instead. Good quality items may cost more at first, but if they last for years, they can be cheaper in the end. Talking about these choices at home helps young people to understand that money is limited."
       }
     ]
   },
@@ -108,226 +108,264 @@
   },
   "questions": [
     {
-      "key": "ib-r11-01",
+      "key": "ib-r11h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "Swapping goods",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "answer": "Trading goods directly",
       "options": [
-        "Swapping goods",
-        "Coins and notes",
+        "Trading goods directly",
+        "From metal to paper",
         "Paying without cash",
-        "Learning to save",
-        "Shopping wisely",
-        "The first banks"
+        "Early lessons in saving",
+        "Thinking before buying",
+        "How banks began",
+        "The problem of false notes",
+        "Earning a higher salary"
       ],
-      "group": "Questions 1–5: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
+      "explanationVi": "Hàng đổi hàng.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "This is called barter."
+      }
     },
     {
-      "key": "ib-r11-02",
-      "type": "matching_headings",
+      "key": "ib-r11h-02",
       "prompt": "Paragraph B",
-      "answer": "Coins and notes",
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "type": "matching_headings",
+      "answer": "From metal to paper",
       "options": [
-        "Swapping goods",
-        "Coins and notes",
+        "Trading goods directly",
+        "From metal to paper",
         "Paying without cash",
-        "Learning to save",
-        "Shopping wisely",
-        "The first banks"
-      ]
+        "Early lessons in saving",
+        "Thinking before buying",
+        "How banks began",
+        "The problem of false notes",
+        "Earning a higher salary"
+      ],
+      "explanationVi": "Tiền xu, tiền giấy.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "people began to use coins made of metal"
+      }
     },
     {
-      "key": "ib-r11-03",
-      "type": "matching_headings",
+      "key": "ib-r11h-03",
       "prompt": "Paragraph C",
+      "type": "matching_headings",
       "answer": "Paying without cash",
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
       "options": [
-        "Swapping goods",
-        "Coins and notes",
+        "Trading goods directly",
+        "From metal to paper",
         "Paying without cash",
-        "Learning to save",
-        "Shopping wisely",
-        "The first banks"
-      ]
+        "Early lessons in saving",
+        "Thinking before buying",
+        "How banks began",
+        "The problem of false notes",
+        "Earning a higher salary"
+      ],
+      "explanationVi": "Thẻ và điện thoại.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "pay with a bank card or a phone"
+      }
     },
     {
-      "key": "ib-r11-04",
-      "type": "matching_headings",
+      "key": "ib-r11h-04",
       "prompt": "Paragraph D",
-      "answer": "Learning to save",
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
-      "options": [
-        "Swapping goods",
-        "Coins and notes",
-        "Paying without cash",
-        "Learning to save",
-        "Shopping wisely",
-        "The first banks"
-      ]
-    },
-    {
-      "key": "ib-r11-05",
       "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Shopping wisely",
-      "explanationVi": "Đoạn E.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 2,
+      "answer": "Early lessons in saving",
       "options": [
-        "Swapping goods",
-        "Coins and notes",
+        "Trading goods directly",
+        "From metal to paper",
         "Paying without cash",
-        "Learning to save",
-        "Shopping wisely",
-        "The first banks"
-      ]
+        "Early lessons in saving",
+        "Thinking before buying",
+        "How banks began",
+        "The problem of false notes",
+        "Earning a higher salary"
+      ],
+      "explanationVi": "Trẻ học về tiền.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Children can learn about money early."
+      }
     },
     {
-      "key": "ib-r11-06",
+      "key": "ib-r11h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Thinking before buying",
+      "options": [
+        "Trading goods directly",
+        "From metal to paper",
+        "Paying without cash",
+        "Early lessons in saving",
+        "Thinking before buying",
+        "How banks began",
+        "The problem of false notes",
+        "Earning a higher salary"
+      ],
+      "explanationVi": "Cân nhắc khi mua.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "It is wise to think before you buy."
+      }
+    },
+    {
+      "key": "ib-r11h-06",
       "type": "tfng",
-      "prompt": "Barter means exchanging things.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Exchanging goods without money no longer happens.",
+      "answer": "FALSE",
+      "explanationVi": "Vẫn còn.",
       "skillTags": [
         "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "Barter still happens today"
+      }
+    },
+    {
+      "key": "ib-r11h-07",
+      "prompt": "The value of a paper note depends on people's trust.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "It is useful only because people believe"
+      }
+    },
+    {
+      "key": "ib-r11h-08",
+      "prompt": "Phone payments are free for small shops.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói về phí.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "some small shops and markets still prefer cash"
+      }
+    },
+    {
+      "key": "ib-r11h-09",
+      "prompt": "Repairing something may be an alternative to buying a new one.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "E",
+        "quote": "can be borrowed or repaired instead"
+      }
+    },
+    {
+      "key": "ib-r11h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Under barter, goods such as ___ could spoil before an exchange.",
+      "answer": [
+        "fish"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cá.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "A",
-        "quote": "This is called barter"
-      },
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
+        "quote": "such as fish, go bad"
+      }
     },
     {
-      "key": "ib-r11-07",
-      "type": "tfng",
-      "prompt": "Paper notes came before coins.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn B.",
+      "key": "ib-r11h-11",
+      "prompt": "Rulers put their ___ on coins to show they were reliable.",
+      "type": "summary_completion",
+      "answer": [
+        "faces"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Khuôn mặt.",
       "skillTags": [
-        "reading.tfng"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "B",
-        "quote": "Paper notes came after coins"
+        "quote": "Rulers often put their faces on them"
       }
     },
     {
-      "key": "ib-r11-08",
-      "type": "tfng",
-      "prompt": "Some small shops still prefer cash.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C.",
+      "key": "ib-r11h-12",
+      "prompt": "Carrying some cash is wise if a phone ___ runs out.",
+      "type": "summary_completion",
+      "answer": [
+        "battery"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Pin.",
       "skillTags": [
-        "reading.tfng"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "C",
-        "quote": "still prefer cash"
+        "quote": "their phone battery is empty"
       }
     },
     {
-      "key": "ib-r11-09",
-      "type": "tfng",
-      "prompt": "Most children have a bank account.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nói.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 2
-    },
-    {
-      "key": "ib-r11-10",
-      "type": "sentence_completion",
-      "prompt": "Coins are small, strong and easy to ___.",
-      "answer": [
-        "count"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "easy to count"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "ib-r11-11",
-      "type": "sentence_completion",
-      "prompt": "Many people pay with a bank card or a ___.",
-      "answer": [
-        "phone"
-      ],
-      "explanationVi": "Đoạn C.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "C",
-        "quote": "a bank card or a phone"
-      }
-    },
-    {
-      "key": "ib-r11-12",
-      "type": "sentence_completion",
-      "prompt": "Children can keep pocket money in a ___.",
-      "answer": [
-        "jar"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "in a jar"
-      }
-    },
-    {
-      "key": "ib-r11-13",
-      "type": "sentence_completion",
-      "prompt": "Keep the ___ in case you want to return something.",
+      "key": "ib-r11h-13",
+      "prompt": "Keep the ___ in case you want to take something back.",
+      "type": "summary_completion",
       "answer": [
         "receipt"
       ],
-      "explanationVi": "Đoạn E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Biên lai.",
       "skillTags": [
-        "reading.completion"
+        "reading.completion",
+        "reading.paraphrase"
       ],
       "difficulty": 2,
-      "wordLimit": "ONE WORD ONLY",
       "evidence": {
         "ref": "E",
         "quote": "keep the receipt"

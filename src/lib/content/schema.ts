@@ -331,6 +331,29 @@ export const questionSchema = z.discriminatedUnion("type", [
       message: "đáp án phải là một trong các lựa chọn",
       path: ["answer"],
     }),
+  z
+    .object({
+      ...questionBase,
+      /**
+       * One answer of a "Choose TWO letters" set: write one question per number,
+       * one after another, with the same prompt and options (see multi-select.ts).
+       */
+      type: z.literal("multi_select"),
+      prompt: text,
+      options: z.array(text).min(4).max(8),
+      answer: text,
+    })
+    .refine((q) => q.options.includes(q.answer), {
+      message: "đáp án phải là một trong các lựa chọn",
+      path: ["answer"],
+    }),
+  z.object({
+    ...questionBase,
+    /** A place to find on the exercise's `map`; the answer is a letter printed there. */
+    type: z.literal("map_labelling"),
+    prompt: text,
+    answer: z.string().regex(/^[A-L]$/, { message: "đáp án là một chữ cái trên bản đồ" }),
+  }),
   z.object({
     ...questionBase,
     type: z.enum([
@@ -407,6 +430,51 @@ export const listeningSchema = z.object({
 });
 export type Listening = z.infer<typeof listeningSchema>;
 
+/** The map or plan of a labelling task. Units: the drawing is 100 wide and `height` high. */
+export const mapSchema = z.object({
+  title: text,
+  /** What is printed on the map, for screen readers. Must not say which letter is which place. */
+  description: text,
+  height: z.number().min(30).max(100),
+  north: z.boolean().default(true),
+  lines: z
+    .array(
+      z.object({
+        kind: z.enum(["road", "path", "river"]),
+        width: z.number().positive().default(4),
+        points: z.array(z.tuple([z.number(), z.number()])).min(2),
+      }),
+    )
+    .default([]),
+  areas: z
+    .array(
+      z.object({
+        kind: z.enum(["building", "green", "water", "paved"]),
+        x: z.number(),
+        y: z.number(),
+        w: z.number().positive(),
+        h: z.number().positive(),
+      }),
+    )
+    .default([]),
+  /** Printed names; "\n" starts a new line. */
+  labels: z.array(z.object({ text, x: z.number(), y: z.number() })).default([]),
+  /** The lettered places to choose from, in order A, B, C… `x`, `y` is the centre. */
+  markers: z
+    .array(
+      z.object({
+        letter: z.string().regex(/^[A-L]$/),
+        x: z.number(),
+        y: z.number(),
+        w: z.number().positive().default(9),
+        h: z.number().positive().default(7),
+      }),
+    )
+    .min(5)
+    .max(12),
+});
+export type MapFigure = z.infer<typeof mapSchema>;
+
 /** Where an example sits in the text: a paragraph letter or a listening segment id, and the exact words. */
 const quoteRef = z.object({ ref: z.string(), quote: text });
 
@@ -462,6 +530,8 @@ export const exerciseFileSchema = z.object({
   part: z.number().int().min(1).max(4).optional(),
   passage: passageSchema.optional(),
   listening: listeningSchema.optional(),
+  /** Map or plan for the map_labelling questions. */
+  map: mapSchema.optional(),
   /** Vocabulary and structures from the passage or script (IELTS skills). */
   study: studyNotesSchema.optional(),
   meta: contentMetaSchema,
@@ -509,6 +579,29 @@ export const testFileSchema = z.object({
 export type TestFile = z.infer<typeof testFileSchema>;
 
 /**
+ * What a Writing task 1 shows: data (a table, or drawn as a line, bar or pie
+ * chart: the first column names the points, each other column is a series, or
+ * for a pie chart one pie), the stages of a process, or two maps of a place.
+ */
+export const promptVisualSchema = z.discriminatedUnion("type", [
+  z.object({
+    type: z.enum(["table", "line", "bar", "pie"]),
+    caption: text,
+    /** What the numbers of a chart measure, written on its axis. */
+    unit: text.optional(),
+    headers: z.array(text).min(2),
+    rows: z.array(z.array(text).min(2)).min(1),
+  }),
+  z.object({ type: z.literal("process"), caption: text, steps: z.array(text).min(5).max(12) }),
+  z.object({
+    type: z.literal("maps"),
+    caption: text,
+    maps: z.array(mapSchema.omit({ markers: true })).length(2),
+  }),
+]);
+export type PromptVisual = z.infer<typeof promptVisualSchema>;
+
+/**
  * An IELTS Writing or Speaking prompt the learner answers and the AI marks.
  * Writing task 1 may carry a table of data; speaking part 2 a cue card.
  */
@@ -523,14 +616,8 @@ export const promptFileSchema = z.object({
   position: z.number().int().min(0).default(0),
   /** The question as the learner reads it. */
   text,
-  /** Writing task 1: the data to describe, as a table. */
-  visual: z
-    .object({
-      caption: text,
-      headers: z.array(text).min(2),
-      rows: z.array(z.array(text).min(2)).min(1),
-    })
-    .optional(),
+  /** Writing task 1: what the learner describes. */
+  visual: promptVisualSchema.optional(),
   /** Speaking part 2: "You should say" points. */
   cueCard: z.array(text).optional(),
   /** Suggested length: words for writing, seconds for speaking. */
@@ -540,6 +627,24 @@ export const promptFileSchema = z.object({
 });
 export type PromptFile = z.infer<typeof promptFileSchema>;
 
+/**
+ * A full IELTS mock: one Listening and one Reading test, both Writing tasks and
+ * the three Speaking parts, each named by its slug.
+ */
+export const mockFileSchema = z.object({
+  kind: z.literal("mock"),
+  level: levelCodeSchema,
+  slug,
+  title: text,
+  position: z.number().int().min(0).default(0),
+  listening: slug,
+  reading: slug,
+  writing: z.tuple([slug, slug]),
+  speaking: z.tuple([slug, slug, slug]),
+  meta: contentMetaSchema,
+});
+export type MockFile = z.infer<typeof mockFileSchema>;
+
 export const contentFileSchema = z.discriminatedUnion("kind", [
   unitsFileSchema,
   lessonFileSchema,
@@ -547,5 +652,6 @@ export const contentFileSchema = z.discriminatedUnion("kind", [
   exerciseFileSchema,
   testFileSchema,
   promptFileSchema,
+  mockFileSchema,
 ]);
 export type ContentFile = z.infer<typeof contentFileSchema>;

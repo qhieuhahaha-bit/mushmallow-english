@@ -17,31 +17,31 @@
   "timeLimitMin": 20,
   "passage": {
     "title": "Explaining Inequality",
-    "introVi": "Bài đọc khoảng 393 từ. Độ khó cao (C1).",
+    "introVi": "Bài đọc khoảng 843 từ. Độ khó cao (C1).",
     "paragraphs": [
       {
         "label": "A",
-        "text": "Few topics in economics generate as much heat as inequality. Between the 1980s and the 2010s, in many wealthy countries, the share of national income going to the top one per cent rose markedly, while the earnings of workers in the middle of the distribution grew only slowly. What is contested is not whether this happened, but why it happened, whether it matters, and what, if anything, should be done."
+        "text": "Few topics in economics generate as much heat as inequality. Between the 1980s and the 2010s, in many wealthy countries, the share of national income going to the top one per cent rose markedly, while the earnings of workers in the middle of the distribution grew only slowly. What is contested is not whether this happened, but why it happened, whether it matters, and what, if anything, should be done. Figures of this kind depend heavily on what is counted. Income measured before taxes and benefits can show a very different trend from income measured after them, and wealth is generally distributed far more unequally than earnings. Data on the richest households are especially uncertain, since surveys rarely reach them and some assets are difficult to value. Across the world as a whole, meanwhile, the gap between average incomes in poor and rich countries has narrowed in recent decades."
       },
       {
         "label": "B",
-        "text": "One influential explanation emphasises technology. As computers took over routine tasks, the demand for highly skilled workers rose, and their wages with it, while many mid-level jobs in clerical work and manufacturing disappeared. On this account, inequality is largely a side effect of progress, and the best remedy is education: if enough people acquire advanced skills, the premium attached to them will shrink."
+        "text": "One influential explanation emphasises technology. As computers took over routine tasks, the demand for highly skilled workers rose, and their wages with it, while many mid-level jobs in clerical work and manufacturing disappeared. On this account, inequality is largely a side effect of progress, and the best remedy is education: if enough people acquire advanced skills, the premium attached to them will shrink. The theory has been refined as new evidence has appeared. It is not simply low-paid work that machines replace: many manual jobs, such as caring for the elderly or cleaning irregular spaces, remain difficult to automate. The result in some labour markets has been growth at both the top and the bottom, with the middle hollowed out. Whether artificial intelligence will now extend the process to professional occupations is a matter of considerable speculation."
       },
       {
         "label": "C",
-        "text": "A rival explanation points to institutions and policy. Over the same period, many governments weakened trade unions, cut top rates of income tax and deregulated finance, all of which, it is argued, tilted bargaining power towards owners and senior managers. Proponents note that countries exposed to the same technologies have experienced very different trends in inequality, which suggests that technology alone cannot be the whole story."
+        "text": "A rival explanation points to institutions and policy. Over the same period, many governments weakened trade unions, cut top rates of income tax and deregulated finance, all of which, it is argued, tilted bargaining power towards owners and senior managers. Proponents note that countries exposed to the same technologies have experienced very different trends in inequality, which suggests that technology alone cannot be the whole story. Attention has been drawn, for instance, to the way in which senior executives are paid. Where boards set salaries by comparing them with those at similar firms, and few wish to pay below the average, levels may rise steadily without any corresponding change in performance. The difficulty for this account is that policies and inequality may influence each other, since those who have gained most are often well placed to shape the rules that follow."
       },
       {
         "label": "D",
-        "text": "Whether inequality is harmful in itself is disputed. Defenders argue that unequal rewards provide incentives for effort and innovation, and that what matters is opportunity rather than outcome. Critics respond that extreme inequality can undermine the very opportunities that defenders value: children from poorer families are less likely to attend good schools, to afford university or to benefit from useful social connections, so that advantage is passed from one generation to the next."
+        "text": "Whether inequality is harmful in itself is disputed. Defenders argue that unequal rewards provide incentives for effort and innovation, and that what matters is opportunity rather than outcome. Critics respond that extreme inequality can undermine the very opportunities that defenders value: children from poorer families are less likely to attend good schools, to afford university or to benefit from useful social connections, so that advantage is passed from one generation to the next. A distinction is sometimes drawn between differences that arise from effort or risk and those that arise from inheritance, monopoly or luck. Many people who accept large rewards for a successful inventor feel differently about fortunes acquired through protection from competition. In reality the sources are hard to disentangle, because talent itself is developed in circumstances that individuals do not choose, and success often combines hard work with a great deal of good fortune."
       },
       {
         "label": "E",
-        "text": "There is also evidence, though it is contested, that very unequal societies are more prone to social problems, from poor health to lower trust. Sceptics counter that such correlations may reflect other differences between countries, and that international comparisons are notoriously difficult to interpret. As in many areas of social science, the data allow more than one reading."
+        "text": "There is also evidence, though it is contested, that very unequal societies are more prone to social problems, from poor health to lower trust. Sceptics counter that such correlations may reflect other differences between countries, and that international comparisons are notoriously difficult to interpret. As in many areas of social science, the data allow more than one reading. The direction of causation is again unclear. A society in which people trust one another may find it easier to agree on redistribution, so that trust produces equality rather than the reverse. Results can also change according to which countries are included in a comparison and over which years. This does not show that there is no effect, merely that confident statements in either direction should be examined with care."
       },
       {
         "label": "F",
-        "text": "Policy proposals reflect these disagreements. Some economists advocate higher taxes on wealth and inheritance and a stronger welfare system; others prefer to focus on raising productivity and improving access to education, arguing that redistribution risks discouraging investment. A growing number suggest that these approaches are not mutually exclusive, and that the most promising strategy combines investment in skills with a fairer tax system."
+        "text": "Policy proposals reflect these disagreements. Some economists advocate higher taxes on wealth and inheritance and a stronger welfare system; others prefer to focus on raising productivity and improving access to education, arguing that redistribution risks discouraging investment. A growing number suggest that these approaches are not mutually exclusive, and that the most promising strategy combines investment in skills with a fairer tax system. The details are often decisive. A tax on wealth may raise little if assets can be concealed or moved abroad, and spending on education takes many years to influence the distribution of earnings. Public support depends on whether citizens believe that the system is applied evenly. Choices also involve values that evidence cannot settle, such as how much weight to give to the liberty to keep what one earns compared with the security of those who have least."
       }
     ]
   },
@@ -122,248 +122,298 @@
   },
   "questions": [
     {
-      "key": "ad-r03-01",
+      "key": "ad-r03h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "The changing pattern of income",
-      "explanationVi": "Đoạn A: mô tả sự thay đổi phân phối thu nhập.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "A trend that depends on how it is measured",
       "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "group": "Questions 1–6: Choose the correct heading for each paragraph from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "ad-r03-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "Changes in the labour market linked to technology",
-      "explanationVi": "Đoạn B: công nghệ và thị trường lao động.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Why technology cannot be the whole story",
-      "explanationVi": "Đoạn C: giải thích bằng thể chế.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "Disagreement over whether inequality matters",
-      "explanationVi": "Đoạn D: tranh luận về tác hại.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Arguments about whether the data can be trusted",
-      "explanationVi": "Đoạn E: bằng chứng gây tranh cãi.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-06",
-      "type": "matching_headings",
-      "prompt": "Paragraph F",
-      "answer": "Mixed policy approaches",
-      "explanationVi": "Đoạn F: các hướng chính sách.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "Why technology cannot be the whole story",
-        "Changes in the labour market linked to technology",
-        "Disagreement over whether inequality matters",
-        "Arguments about whether the data can be trusted",
-        "The changing pattern of income",
-        "Mixed policy approaches"
-      ]
-    },
-    {
-      "key": "ad-r03-07",
-      "type": "tfng",
-      "prompt": "The top one per cent's share of income rose in many wealthy countries.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn A.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
+      "difficulty": 3,
       "evidence": {
         "ref": "A",
-        "quote": "the share of national income going to the top one per cent rose markedly"
-      },
-      "group": "Questions 7–10: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN."
-    },
-    {
-      "key": "ad-r03-08",
-      "type": "tfng",
-      "prompt": "All economists agree that technology is the sole cause of inequality.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn C: có cách giải thích khác.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "C",
-        "quote": "technology alone cannot be the whole story"
+        "quote": "depend heavily on what is counted"
       }
     },
     {
-      "key": "ad-r03-09",
-      "type": "tfng",
-      "prompt": "Defenders of inequality say opportunity matters more than outcome.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn D.",
+      "key": "ad-r03h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Machines and the hollowing of the middle",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
+      ],
+      "explanationVi": "Ý chính đoạn B.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "evidence": {
-        "ref": "D",
-        "quote": "what matters is opportunity rather than outcome"
-      }
-    },
-    {
-      "key": "ad-r03-10",
-      "type": "tfng",
-      "prompt": "Inequality has risen faster in Europe than in North America.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không so sánh các khu vực.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4
-    },
-    {
-      "key": "ad-r03-11",
-      "type": "sentence_completion",
-      "prompt": "Computers took over ___ tasks, reducing demand for mid-level jobs.",
-      "answer": [
-        "routine"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "B",
-        "quote": "took over routine tasks"
-      },
-      "group": "Questions 11–14: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
+        "quote": "emphasises technology"
+      }
     },
     {
-      "key": "ad-r03-12",
-      "type": "sentence_completion",
-      "prompt": "Governments weakened trade ___ during the period.",
-      "answer": [
-        "unions"
+      "key": "ad-r03h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "The role of rules and bargaining power",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "explanationVi": "Đoạn C.",
+      "explanationVi": "Ý chính đoạn C.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "weakened trade unions"
+        "quote": "points to institutions and policy"
       }
     },
     {
-      "key": "ad-r03-13",
-      "type": "sentence_completion",
-      "prompt": "Advantage may be passed from one ___ to the next.",
-      "answer": [
-        "generation"
+      "key": "ad-r03h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "Fair and unfair sources of reward",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "explanationVi": "Đoạn D.",
+      "explanationVi": "Ý chính đoạn D.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "from one generation to the next"
+        "quote": "Whether inequality is harmful in itself is disputed."
       }
     },
     {
-      "key": "ad-r03-14",
-      "type": "sentence_completion",
-      "prompt": "International comparisons are notoriously ___ to interpret.",
-      "answer": [
-        "difficult"
+      "key": "ad-r03h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Correlations that are hard to read",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
       ],
-      "explanationVi": "Đoạn E.",
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.completion"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "notoriously difficult to interpret"
+        "quote": "more prone to social problems"
+      }
+    },
+    {
+      "key": "ad-r03h-06",
+      "prompt": "Paragraph F",
+      "type": "matching_headings",
+      "answer": "Choices that depend on values",
+      "options": [
+        "A trend that depends on how it is measured",
+        "Choices that depend on values",
+        "Correlations that are hard to read",
+        "Fair and unfair sources of reward",
+        "Machines and the hollowing of the middle",
+        "The fall of manufacturing exports",
+        "The role of rules and bargaining power",
+        "Universities and fees",
+        "Why wages never rise"
+      ],
+      "explanationVi": "Ý chính đoạn F.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "F",
+        "quote": "Policy proposals reflect these disagreements."
+      }
+    },
+    {
+      "key": "ad-r03h-07",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Inequality between poor and rich countries has grown in recent decades.",
+      "answer": "FALSE",
+      "explanationVi": "Đã thu hẹp.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "has narrowed in recent decades"
+      }
+    },
+    {
+      "key": "ad-r03h-08",
+      "prompt": "Care work has proved hard to automate.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "remain difficult to automate"
+      }
+    },
+    {
+      "key": "ad-r03h-09",
+      "prompt": "Executives' pay always reflects their results.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Không luôn.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "without any corresponding change in performance"
+      }
+    },
+    {
+      "key": "ad-r03h-10",
+      "prompt": "Most voters favour a wealth tax.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không đề cập.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "F",
+        "quote": "Public support depends"
+      }
+    },
+    {
+      "key": "ad-r03h-11",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Wealth is usually shared much more ___ than earnings.",
+      "answer": [
+        "unequally"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bất bình đẳng hơn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "distributed far more unequally"
+      }
+    },
+    {
+      "key": "ad-r03h-12",
+      "prompt": "Jobs grew at the top and bottom while the middle was ___ out.",
+      "type": "summary_completion",
+      "answer": [
+        "hollowed"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Rỗng.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "with the middle hollowed out"
+      }
+    },
+    {
+      "key": "ad-r03h-13",
+      "prompt": "Unequal societies may show lower levels of ___.",
+      "type": "summary_completion",
+      "answer": [
+        "trust"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Niềm tin.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "lower trust"
+      }
+    },
+    {
+      "key": "ad-r03h-14",
+      "prompt": "A wealth tax raises little if assets are ___.",
+      "type": "summary_completion",
+      "answer": [
+        "concealed"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bị giấu.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "F",
+        "quote": "if assets can be concealed"
       }
     }
   ]

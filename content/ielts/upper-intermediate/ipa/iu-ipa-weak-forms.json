@@ -1,0 +1,122 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "ipa",
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "ipa",
+    "trọng âm câu",
+    "dạng yếu",
+    "phát âm"
+  ],
+  "slug": "iu-ipa-weak-forms",
+  "titleEn": "Sentence Stress and Weak Forms",
+  "titleVi": "Trọng âm câu và dạng yếu: to, of, for, can",
+  "summary": "Trong câu nói tự nhiên, từ mang nội dung được nhấn, còn từ chức năng thường đọc nhẹ với âm /ə/.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Cambridge Dictionary và Oxford Learner's Dictionaries – phiên âm IPA Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Nhấn từ nào?"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Thường nhấn:** danh từ, động từ chính, tính từ, trạng từ, từ để hỏi, phủ định (*not, can't*).",
+        "**Thường đọc nhẹ:** mạo từ, giới từ, liên từ, trợ động từ, đại từ."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ",
+        "Dạng mạnh",
+        "Dạng yếu"
+      ],
+      "rows": [
+        [
+          "to",
+          "/tuː/",
+          "/tə/"
+        ],
+        [
+          "of",
+          "/ɒv/",
+          "/əv/"
+        ],
+        [
+          "for",
+          "/fɔː(r)/",
+          "/fə(r)/"
+        ],
+        [
+          "and",
+          "/ænd/",
+          "/ənd/, /ən/"
+        ],
+        [
+          "can",
+          "/kæn/",
+          "/kən/"
+        ],
+        [
+          "was",
+          "/wɒz/",
+          "/wəz/"
+        ],
+        [
+          "them",
+          "/ðem/",
+          "/ðəm/"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "I want to talk about the history of my town.",
+      "vi": "Tôi muốn nói về lịch sử thị trấn của mình.",
+      "highlight": [
+        "to",
+        "of"
+      ],
+      "analysis": [],
+      "comment": "Nhấn want, talk, history, town; to và of đọc yếu."
+    },
+    {
+      "type": "example",
+      "en": "I can swim, but I can't dive.",
+      "vi": "Tôi biết bơi nhưng không biết lặn.",
+      "highlight": [
+        "can",
+        "can't"
+      ],
+      "analysis": [],
+      "comment": "Can đọc yếu /kən/; can't được nhấn và đọc /kɑːnt/ (Anh – Anh)."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Khi nào dùng dạng mạnh",
+      "text": "Cuối câu hoặc khi muốn đối lập, từ chức năng đọc dạng mạnh: *Where are you from?* /frɒm/."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Nhấn đều mọi từ trong câu.",
+      "right": "Nhấn từ mang nội dung, đọc nhẹ từ chức năng.",
+      "explanation": "Nhấn đều làm câu nghe rời rạc và khó theo dõi ý chính."
+    }
+  ]
+}

@@ -29,47 +29,62 @@
       {
         "id": "s1",
         "speaker": "guide",
-        "text": "Welcome to the Riverside Community Centre. Before you start volunteering, I'll explain how our neighbourhood project works."
+        "text": "Welcome to the Riverside Community Centre. Before you start volunteering, I'll explain how our neighbourhood project works. It's good to see so many new faces. My name is Joan, and I've coordinated volunteers here for seven years."
       },
       {
         "id": "s2",
         "speaker": "guide",
-        "text": "The centre opened in 1998 in a former textile warehouse, after residents campaigned against plans to demolish it."
+        "text": "The centre opened in 1998 in a former textile warehouse, after residents campaigned against plans to demolish it. The original floors and windows were kept, and you can still see the marks where the machines once stood. At first only two rooms were usable. A small charity runs it now, with help from the council."
       },
       {
         "id": "s3",
         "speaker": "guide",
-        "text": "We aim to reduce isolation, especially among older people and newcomers to the area."
+        "text": "We aim to reduce isolation, especially among older people and newcomers to the area. Loneliness isn't always obvious. Someone may come every week and hardly speak, and it may take months before they feel able to join in."
       },
       {
         "id": "s4",
         "speaker": "guide",
-        "text": "On Mondays we run language conversation groups. You don't need to be a teacher; patience matters far more than grammar knowledge."
+        "text": "On Mondays we run language conversation groups. You don't need to be a teacher; patience matters far more than grammar knowledge. Please resist correcting every mistake. People come to practise talking, and they'll stop if they feel they're being examined. There are usually two or three of you at each table, so you won't be left alone with a group on your first day."
       },
       {
         "id": "s5",
         "speaker": "guide",
-        "text": "On Wednesdays there is a shared lunch. Around sixty people attend, and volunteers usually help in the kitchen or simply sit and talk."
+        "text": "On Wednesdays there is a shared lunch. Around sixty people attend, and volunteers usually help in the kitchen or simply sit and talk. Don't assume that those sitting alone want company; ask first. Some are perfectly happy with a newspaper. We try to cook with food donated by local shops, so the menu is often decided that morning."
       },
       {
         "id": "s6",
         "speaker": "guide",
-        "text": "The most important rule concerns confidentiality. If a visitor tells you something private, do not repeat it, unless you believe someone is in danger."
+        "text": "The most important rule concerns confidentiality. If a visitor tells you something private, do not repeat it, unless you believe someone is in danger. That includes not telling stories about visitors to your friends, even without using names, because this is a small neighbourhood. The same goes for photographs: please don't take any without clear permission."
       },
       {
         "id": "s7",
         "speaker": "guide",
-        "text": "In that case, speak to the coordinator, whose office is on the first floor, next to the library."
+        "text": "In that case, speak to the coordinator, whose office is on the first floor, next to the library. Don't try to deal with a serious matter on your own, and never promise someone that you'll keep it secret. She keeps a short written record, which only she and the manager can see."
       },
       {
         "id": "s8",
         "speaker": "guide",
-        "text": "We also ask volunteers to commit to at least three months, because trust takes time to build."
+        "text": "We also ask volunteers to commit to at least three months, because trust takes time to build. If you can't come, please let us know by the previous evening so that we can rearrange. We know that's quite a commitment, but people notice when faces keep changing."
       },
       {
         "id": "s9",
         "speaker": "guide",
-        "text": "Finally, please complete the safeguarding course before your first session. It takes about two hours and can be done online."
+        "text": "Finally, please complete the safeguarding course before your first session. It takes about two hours and can be done online. There are also a few things we ask you not to do: don't lend money, and don't give visitors your home address. We'll send you the link this afternoon, together with a form for two references."
+      },
+      {
+        "id": "s10",
+        "speaker": "guide",
+        "text": "After your first month, we'll have a short chat to see how you're getting on and whether you'd like to try something different."
+      },
+      {
+        "id": "s11",
+        "speaker": "guide",
+        "text": "Are there any questions before we look round? Yes, expenses. We'll repay bus fares if you keep your tickets."
+      },
+      {
+        "id": "s12",
+        "speaker": "guide",
+        "text": "One last word from my own experience. In your first few weeks you may feel that you aren't doing very much. You'll pour tea, move chairs and listen to the same story twice. Please don't underestimate that. Many of our visitors don't need anyone to solve their problems; they need somewhere to be expected. A woman who came to the lunch for almost a year without saying more than good morning now runs one of the language tables. Nobody pushed her. Right, let's have a look round, starting with the kitchen."
       }
     ]
   },
@@ -123,202 +138,213 @@
   },
   "questions": [
     {
-      "key": "ad-lcommunity-centre-01",
-      "type": "sentence_completion",
+      "key": "ad-lcommunity-centreh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The building was formerly a textile ___.",
       "answer": [
         "warehouse"
       ],
-      "explanationVi": "Kho hàng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Kho dệt.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "former textile warehouse"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "in a former textile warehouse"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-02",
-      "type": "sentence_completion",
-      "prompt": "The centre aims to reduce ___.",
-      "answer": [
-        "isolation"
+      "key": "ad-lcommunity-centreh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What led to the centre being set up in that building?",
+      "answer": "a campaign against knocking it down",
+      "options": [
+        "a gift from the former factory owner",
+        "a council plan to sell it",
+        "a campaign against knocking it down"
       ],
-      "explanationVi": "Sự cô lập.",
+      "explanationVi": "Chiến dịch.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s3",
-        "quote": "reduce isolation"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s2",
+        "quote": "residents campaigned against plans to demolish it"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-03",
-      "type": "sentence_completion",
-      "prompt": "Around ___ people attend the Wednesday lunch.",
+      "key": "ad-lcommunity-centreh-03",
+      "prompt": "Why should volunteers avoid correcting every error?",
+      "type": "mcq",
+      "answer": "Visitors may feel tested and give up.",
+      "options": [
+        "Only trained teachers are allowed to do so.",
+        "Grammar is taught in a different group.",
+        "Visitors may feel tested and give up."
+      ],
+      "explanationVi": "Cảm giác bị kiểm tra.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "they'll stop if they feel they're being examined"
+      }
+    },
+    {
+      "key": "ad-lcommunity-centreh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "About ___ people attend the Wednesday lunch.",
       "answer": [
         "60",
         "sixty"
       ],
-      "explanationVi": "Khoảng 60.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "Around sixty people"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Around sixty people attend"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-04",
-      "type": "sentence_completion",
-      "prompt": "Volunteers commit to at least ___ months.",
-      "answer": [
-        "3",
-        "three"
-      ],
-      "explanationVi": "Ba tháng.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "at least three months"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lcommunity-centre-05",
-      "type": "sentence_completion",
-      "prompt": "The course takes about ___ hours.",
-      "answer": [
-        "2",
-        "two"
-      ],
-      "explanationVi": "Hai giờ.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "about two hours"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lcommunity-centre-06",
+      "key": "ad-lcommunity-centreh-05",
       "type": "mcq",
-      "prompt": "Why did residents campaign?",
-      "answer": "to stop the building being demolished",
-      "explanationVi": "Phản đối phá dỡ.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "campaigned against plans to demolish it"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is the lunch menu often decided late?",
+      "answer": "It depends on donated food.",
       "options": [
-        "to stop the building being demolished",
-        "to open a school",
-        "to raise wages"
-      ]
-    },
-    {
-      "key": "ad-lcommunity-centre-07",
-      "type": "mcq",
-      "prompt": "What matters most for the conversation groups?",
-      "answer": "patience",
-      "explanationVi": "Kiên nhẫn.",
-      "skillTags": [
-        "listening.mcq"
+        "The number of guests varies.",
+        "It depends on donated food.",
+        "The kitchen is shared with others."
       ],
-      "difficulty": 2,
+      "explanationVi": "Đồ được tặng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
-        "ref": "s4",
-        "quote": "patience matters far more"
-      },
-      "options": [
-        "patience",
-        "grammar knowledge",
-        "teaching certificates"
-      ]
+        "ref": "s5",
+        "quote": "food donated by local shops"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-08",
+      "key": "ad-lcommunity-centreh-06",
+      "prompt": "Why is even anonymous gossip forbidden?",
       "type": "mcq",
-      "prompt": "When may private information be shared?",
-      "answer": "when someone may be in danger",
-      "explanationVi": "Khi có nguy hiểm.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "People could still be recognised locally.",
+      "options": [
+        "People could still be recognised locally.",
+        "Stories are often changed when they are repeated.",
+        "The manager has to record it."
       ],
-      "difficulty": 2,
+      "explanationVi": "Khu nhỏ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "unless you believe someone is in danger"
-      },
-      "options": [
-        "when someone may be in danger",
-        "when a friend asks",
-        "never, in any circumstance"
-      ]
+        "quote": "because this is a small neighbourhood"
+      }
     },
     {
-      "key": "ad-lcommunity-centre-09",
-      "type": "mcq",
-      "prompt": "Where is the coordinator's office?",
-      "answer": "next to the library",
-      "explanationVi": "Cạnh thư viện.",
+      "key": "ad-lcommunity-centreh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The coordinator's office is next to the ___.",
+      "answer": [
+        "library"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thư viện.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
         "quote": "next to the library"
-      },
-      "options": [
-        "next to the library",
-        "in the kitchen",
-        "on the ground floor"
-      ]
+      }
     },
     {
-      "key": "ad-lcommunity-centre-10",
-      "type": "mcq",
-      "prompt": "What must volunteers do before starting?",
-      "answer": "complete a course online or otherwise",
-      "explanationVi": "Hoàn thành khoá học.",
+      "key": "ad-lcommunity-centreh-08",
+      "prompt": "Volunteers commit to at least ___ months.",
+      "type": "form_completion",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ba tháng.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "at least three months"
+      }
+    },
+    {
+      "key": "ad-lcommunity-centreh-09",
+      "prompt": "The safeguarding course lasts about ___ hours.",
+      "type": "form_completion",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hai giờ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "complete the safeguarding course"
-      },
+        "quote": "It takes about two hours"
+      }
+    },
+    {
+      "key": "ad-lcommunity-centreh-10",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the speaker say about early weeks?",
+      "answer": "Simply being there has value.",
       "options": [
-        "complete a course online or otherwise",
-        "bring lunch",
-        "sign a lease"
-      ]
+        "Visitors should be encouraged to speak.",
+        "Simply being there has value.",
+        "Volunteers should solve problems fast."
+      ],
+      "explanationVi": "Sự hiện diện.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s12",
+        "quote": "they need somewhere to be expected"
+      }
     }
   ]
 }

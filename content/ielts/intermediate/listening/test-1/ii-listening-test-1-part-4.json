@@ -29,47 +29,47 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "Good morning, everyone. Today I'd like to talk about honeybees and why scientists are so concerned about them."
+        "text": "Good morning, everyone. Today I'd like to talk about honeybees and why scientists are so concerned about them. You may have read newspaper stories about them disappearing, and I want to separate what we know from what is only guessed. Although I'll mostly be speaking about one species, keep in mind that there are thousands of kinds of bee, most of which make no honey at all."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "Honeybees live in colonies, and a single colony may contain as many as fifty thousand bees in summer. Only one of them is the queen, whose job is to lay eggs."
+        "text": "Honeybees live in colonies, and a single colony may contain as many as fifty thousand bees in summer. Only one of them is the queen, whose job is to lay eggs. In winter the number drops considerably, and the bees cluster together to keep warm, eating the honey they made earlier in the year. She can live for several years, whereas a worker born in summer survives only a matter of weeks. She is fed and cleaned by the workers around her, so that she can concentrate on laying."
       },
       {
         "id": "s3",
         "speaker": "lecturer",
-        "text": "Worker bees do almost everything else. In their first weeks, they clean the hive and feed the young. Later, they become foragers, and fly up to five kilometres to find flowers."
+        "text": "Worker bees do almost everything else. In their first weeks, they clean the hive and feed the young. Later, they become foragers, and fly up to five kilometres to find flowers. A forager's life is hard and short. She may visit hundreds of flowers on a single trip before returning to the hive, where other workers take the nectar from her. The change of job is flexible: if the colony needs more foragers, some younger bees can start early. Those long journeys use a great deal of energy, which is why flowers close to the hive are so valuable."
       },
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "When a forager finds good flowers, she returns and performs a dance. The direction of the dance shows the other bees where the flowers are, and the speed shows how far away they are."
+        "text": "When a forager finds good flowers, she returns and performs a dance. The direction of the dance shows the other bees where the flowers are, and the length of each run shows how far away they are. It was this discovery, made in the middle of the last century, that showed how sophisticated insect communication can be. Other bees follow her closely in the dark hive, sensing her movements and the smell of the flowers she carries."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "Bees matter to us because they pollinate crops. About one third of the food we eat depends on pollination, including apples, almonds and many kinds of berries."
+        "text": "Bees matter to us because they pollinate crops. About one third of the food we eat depends on pollination, including apples, almonds and many kinds of berries. Farmers in some regions hire hives during the flowering season, because without enough visiting insects the harvest is noticeably smaller. It isn't only honeybees that do this work; flies, beetles, butterflies and wild bees all play a part."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "In recent years, however, the number of colonies has fallen in many countries. Researchers have identified three main causes: a tiny insect called the varroa mite, the use of certain chemicals on farms, and the loss of wild flowers."
+        "text": "In recent years, however, the number of colonies has fallen in many countries. Researchers have identified three main causes: a tiny insect called the varroa mite, the use of certain chemicals on farms, and the loss of wild flowers. None of these acts alone, and a colony that is already weakened by one is more likely to be damaged by another. You will sometimes see a single cause given in the news, but most scientists think the three act together. Losses also vary a great deal between regions and from one winter to the next, so single figures can be misleading."
       },
       {
         "id": "s7",
         "speaker": "lecturer",
-        "text": "The varroa mite is considered the most serious threat, because it weakens the bees and spreads disease. Beekeepers now check their hives every two weeks and treat them with special strips."
+        "text": "The varroa mite is considered the most serious threat, because it weakens the bees and spreads disease. Beekeepers now check their hives every two weeks and treat them with special strips. It was not originally found on the western honeybee, which is one reason why our bees have so little defence against it. Treatment has to be carefully timed, so that nothing gets into the honey that people are going to eat. Some researchers are now trying to breed bees that can recognise the mite and remove it themselves."
       },
       {
         "id": "s8",
         "speaker": "lecturer",
-        "text": "What can ordinary people do? First, plant flowers that bloom at different times of the year. Second, avoid using chemicals in the garden. And third, buy honey from local beekeepers."
+        "text": "What can ordinary people do? First, plant flowers that bloom at different times of the year. Second, avoid using chemicals in the garden. And third, buy honey from local beekeepers. These are small steps, but if many households take them, a town can offer far more food than a single field of one crop. A window box is enough to make a difference if your neighbours do the same, especially in a town centre."
       },
       {
         "id": "s9",
         "speaker": "lecturer",
-        "text": "For next week, please read the first chapter of your textbook and prepare three questions for discussion. Thank you."
+        "text": "For next week, please read the first chapter of your textbook and prepare three questions for discussion. Thank you. We'll also look at how beekeeping differs between cold and warm climates, so think about that as you read. And if anything I've said today surprised you, write it down, because it may make a good starting point."
       }
     ]
   },
@@ -143,206 +143,196 @@
   },
   "questions": [
     {
-      "key": "t1-ii-lhoneybees-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "A colony may contain as many as ___ bees in summer.",
+      "key": "t1-ii-lhoneybees-lectureh-01",
+      "type": "form_completion",
+      "group": "Questions 31–40: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "In cold weather, the insects stay in a group and feed on stored ___.",
       "answer": [
-        "50000",
-        "50,000",
-        "fifty thousand"
+        "honey"
       ],
-      "explanationVi": "fifty thousand bees.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"stored\" = made earlier.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "as many as fifty thousand bees"
-      },
-      "group": "Questions 31–35: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "eating the honey they made earlier in the year"
+      }
     },
     {
-      "key": "t1-ii-lhoneybees-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "The queen's job is to lay ___.",
+      "key": "t1-ii-lhoneybees-lectureh-02",
+      "prompt": "The youngest workers look after the hive and the ___.",
+      "type": "form_completion",
       "answer": [
-        "eggs"
+        "young"
       ],
-      "explanationVi": "lay eggs.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"look after\" = feed.",
       "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "whose job is to lay eggs"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-lhoneybees-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "Foragers can fly up to ___ kilometres to find flowers.",
-      "answer": [
-        "5",
-        "five"
-      ],
-      "explanationVi": "up to five kilometres.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "fly up to five kilometres"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "they clean the hive and feed the young"
+      }
     },
     {
-      "key": "t1-ii-lhoneybees-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "The ___ of the dance shows how far away the flowers are.",
+      "key": "t1-ii-lhoneybees-lectureh-03",
+      "prompt": "The furthest a forager may travel is ___ km.",
+      "type": "form_completion",
       "answer": [
-        "speed"
+        "5",
+        "five"
       ],
-      "explanationVi": "Direction chỉ hướng; speed chỉ khoảng cách.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"up to five\".",
       "skillTags": [
-        "listening.completion",
-        "listening.paraphrase"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "fly up to five kilometres to find flowers"
+      }
+    },
+    {
+      "key": "t1-ii-lhoneybees-lectureh-04",
+      "prompt": "The dance was understood in the middle of the last ___.",
+      "type": "form_completion",
+      "answer": [
+        "century"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thế kỷ trước.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "the speed shows how far away they are"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "made in the middle of the last century"
+      }
     },
     {
-      "key": "t1-ii-lhoneybees-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "About one ___ of our food depends on pollination.",
+      "key": "t1-ii-lhoneybees-lectureh-05",
+      "prompt": "Followers detect the dancer's movements and the ___ of flowers.",
+      "type": "form_completion",
       "answer": [
-        "third",
-        "1/3"
+        "smell"
       ],
-      "explanationVi": "about one third.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"detect\" = sensing.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "the smell of the flowers she carries"
+      }
+    },
+    {
+      "key": "t1-ii-lhoneybees-lectureh-06",
+      "prompt": "Where insects are scarce, the ___ is clearly reduced.",
+      "type": "form_completion",
+      "answer": [
+        "harvest"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"reduced\" = smaller.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "About one third of the food we eat"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "without enough visiting insects the harvest is noticeably smaller"
+      }
     },
     {
-      "key": "t1-ii-lhoneybees-lecture-06",
-      "type": "mcq",
-      "prompt": "How many main causes of falling bee numbers have researchers identified?",
-      "answer": "three",
-      "explanationVi": "three main causes.",
+      "key": "t1-ii-lhoneybees-lectureh-07",
+      "prompt": "Besides disease, chemicals and mites, a cause of decline is the disappearance of wild ___.",
+      "type": "form_completion",
+      "answer": [
+        "flowers"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"disappearance\" = loss.",
       "skillTags": [
-        "listening.mcq",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "identified three main causes"
-      },
-      "group": "Questions 36–40: Choose the correct letter, A, B or C.",
-      "options": [
-        "two",
-        "three",
-        "four"
-      ]
+        "quote": "the loss of wild flowers"
+      }
     },
     {
-      "key": "t1-ii-lhoneybees-lecture-07",
-      "type": "mcq",
-      "prompt": "Which cause does the lecturer consider the most serious?",
-      "answer": "the varroa mite",
-      "explanationVi": "Đây là mối đe doạ nghiêm trọng nhất.",
+      "key": "t1-ii-lhoneybees-lectureh-08",
+      "prompt": "Loss figures differ between regions and between one ___ and another.",
+      "type": "form_completion",
+      "answer": [
+        "winter"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Con số đơn lẻ dễ gây hiểu lầm.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "from one winter to the next"
+      }
+    },
+    {
+      "key": "t1-ii-lhoneybees-lectureh-09",
+      "prompt": "Treatment is timed to stop anything entering the ___.",
+      "type": "form_completion",
+      "answer": [
+        "honey"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vì người sẽ ăn mật.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "considered the most serious threat"
-      },
-      "options": [
-        "farm chemicals",
-        "loss of wild flowers",
-        "the varroa mite"
-      ]
+        "quote": "so that nothing gets into the honey"
+      }
     },
     {
-      "key": "t1-ii-lhoneybees-lecture-08",
-      "type": "mcq",
-      "prompt": "How often do beekeepers check their hives now?",
-      "answer": "every two weeks",
-      "explanationVi": "check their hives every two weeks.",
-      "skillTags": [
-        "listening.mcq",
-        "listening.numbers"
+      "key": "t1-ii-lhoneybees-lectureh-10",
+      "prompt": "Gardeners should choose plants that ___ at various points in the year.",
+      "type": "form_completion",
+      "answer": [
+        "bloom"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "check their hives every two weeks"
-      },
-      "options": [
-        "every week",
-        "every two weeks",
-        "every month"
-      ]
-    },
-    {
-      "key": "t1-ii-lhoneybees-lecture-09",
-      "type": "mcq",
-      "prompt": "What does the lecturer suggest ordinary people should avoid?",
-      "answer": "using chemicals in the garden",
-      "explanationVi": "Avoid using chemicals.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"various points\" = different times.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "avoid using chemicals in the garden"
-      },
-      "options": [
-        "buying honey",
-        "planting flowers",
-        "using chemicals in the garden"
-      ]
-    },
-    {
-      "key": "t1-ii-lhoneybees-lecture-10",
-      "type": "mcq",
-      "prompt": "What is the students' homework?",
-      "answer": "read a chapter and prepare questions",
-      "explanationVi": "Đọc chương 1 và chuẩn bị ba câu hỏi.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "read the first chapter of your textbook and prepare three questions"
-      },
-      "options": [
-        "read a chapter and prepare questions",
-        "write an essay",
-        "visit a hive"
-      ]
+        "quote": "plant flowers that bloom at different times of the year"
+      }
     }
   ]
 }

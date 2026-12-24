@@ -36,6 +36,12 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/ielts/beginner/listening/ib-listening-food-waste-project", heading: /^A Project on Food Waste$/ },
   { path: "/ielts/beginner/listening/ib-listening-history-of-tea", heading: /^The History of Tea$/ },
   { path: "/ielts/beginner/reading/ib-reading-test-1", heading: /^Reading Test 1$/ },
+  { path: "/ielts/advanced/reading/ad-reading-test-2", heading: /^Reading Test 2$/ },
+  { path: "/tests/mock/ib-full-mock-1", heading: /^Full Mock 1$/ },
+  { path: "/tests/mock/iu-full-mock-3/writing", heading: /^Writing$/ },
+  { path: "/tests/mock/ad-full-mock-2/speaking", heading: /^Speaking$/ },
+  { path: "/ielts/intermediate/reading/ii-reading-test-3", heading: /^Reading Test 3$/ },
+  { path: "/ielts/upper-intermediate/listening/iu-listening-test-3", heading: /^Listening Test 3/ },
   { path: "/tests", heading: /Test Center/ },
   { path: "/games", heading: /Trò chơi ôn tập/ },
   { path: "/settings", heading: /Cài đặt/ },
@@ -78,7 +84,6 @@ test("unknown grade and level return the not-found page", async ({ page }) => {
     "/ielts/beginner/reading/nope",
     // a listening set under the reading section
     "/ielts/beginner/reading/ib-listening-sports-centre",
-    "/ielts/advanced/ipa",
   ]) {
     await page.goto(path);
     await expect(page.getByText("Không tìm thấy trang")).toBeVisible();
@@ -149,12 +154,14 @@ test("landing page shows the slogan and leads into the app", async ({ page }) =>
   await expect(page).toHaveURL(/\/signup$/);
 });
 
-test("IPA appears only for levels below band 6.0", async ({ page }) => {
-  await page.goto("/ielts/beginner");
-  await expect(page.getByText("Phát âm IPA", { exact: true })).toBeVisible();
-  await page.goto("/ielts/upper-intermediate");
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("IELTS Upper-Intermediate");
-  await expect(page.getByText("Phát âm IPA", { exact: true })).toHaveCount(0);
+test("every IELTS level has an IPA section", async ({ page }) => {
+  for (const level of ["beginner", "intermediate", "upper-intermediate", "advanced"]) {
+    await page.goto(`/ielts/${level}`);
+    await expect(page.getByText("Phát âm IPA", { exact: true })).toBeVisible();
+  }
+  await page.goto("/ielts/upper-intermediate/ipa");
+  await page.getByRole("link", { name: /Weak Forms/ }).click();
+  await expect(page).toHaveURL(/\/ielts\/upper-intermediate\/ipa\/iu-ipa-weak-forms$/);
 });
 
 test("search finds pages typed without Vietnamese accents", async ({ page }) => {
@@ -601,4 +608,45 @@ test("Mushmallow Chinese is part of the site", async ({ page, request }) => {
   ] as const) {
     expect((await request.get(path)).status(), path).toBe(status);
   }
+});
+
+test("a listening test has a map to label and questions with two answers", async ({ page }) => {
+  await page.goto("/ielts/beginner/listening/ib-listening-test-3");
+  await page.getByRole("tab", { name: /Part 2/ }).click();
+  await expect(page.getByRole("img", { name: /Plan of a campsite/ })).toBeVisible();
+
+  const pair = page.getByRole("group", { name: "Câu 11, 12" });
+  await pair.getByRole("checkbox", { name: /more trees/ }).click();
+  await pair.getByRole("checkbox", { name: /swimming pool/ }).click();
+  await expect(pair.getByRole("checkbox", { name: /larger tents/ })).toBeDisabled();
+  await expect(page.getByRole("tab", { name: /Part 2/ })).toContainText("2/10");
+  await pair.getByRole("checkbox", { name: /swimming pool/ }).click();
+  await expect(pair.getByRole("checkbox", { name: /larger tents/ })).toBeEnabled();
+
+  await page.getByRole("combobox", { name: "Câu 15" }).selectOption("B");
+  await expect(page.getByRole("tab", { name: /Part 2/ })).toContainText("2/10");
+});
+
+test("a full mock lists four papers and adds up a guest's bands", async ({ page }) => {
+  await page.goto("/tests/ielts");
+  await page.getByRole("link", { name: /Full Mock 1/ }).first().click();
+  await expect(page).toHaveURL(/\/tests\/mock\/ib-full-mock-1$/);
+  await expect(page.getByText("Đã có điểm 0/4 kỹ năng", { exact: false })).toBeVisible();
+
+  await page.evaluate(() => localStorage.setItem("mm-band:ib-listening-test-1", "4.5"));
+  await page.reload();
+  await expect(page.getByText("Đã có điểm 1/4 kỹ năng", { exact: false })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Listening.*Band 4,5/ })).toBeVisible();
+
+  await page.getByRole("link", { name: /3\. Writing/ }).click();
+  await page.getByRole("button", { name: /Bắt đầu tính giờ 60 phút/ }).click();
+  await expect(page.getByRole("timer")).toHaveAccessibleName(/Còn (60:00|59:)/);
+  await expect(page.getByRole("img", { name: /line chart/ })).toBeVisible();
+
+  // An answer stays when the learner looks at the other task.
+  await page.getByRole("textbox", { name: "Bài viết của bạn" }).fill("The line graph shows");
+  await page.getByRole("tab", { name: "Task 2" }).click();
+  await expect(page.getByRole("img", { name: /line chart/ })).toBeHidden();
+  await page.getByRole("tab", { name: "Task 1" }).click();
+  await expect(page.getByRole("textbox", { name: "Bài viết của bạn" })).toHaveValue("The line graph shows");
 });

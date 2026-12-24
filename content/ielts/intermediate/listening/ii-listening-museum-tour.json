@@ -29,47 +29,52 @@
       {
         "id": "s1",
         "speaker": "guide",
-        "text": "Welcome to the Harbour Museum. Before you go in, a few things."
+        "text": "Welcome to the Harbour Museum. Before you go in, a few things. My name's Grace, and I volunteer here twice a week. I'll only keep you for a few minutes, and then you can explore at your own speed."
       },
       {
         "id": "s2",
         "speaker": "guide",
-        "text": "The building used to be a customs house and became a museum in 1976."
+        "text": "The building used to be a customs house and became a museum in 1976. Ships' captains had to come here to pay a tax on their goods, and you can still see the long wooden counter where the officials sat. When the port moved further along the coast, the building stood empty for some years, until local people campaigned to save it. You'll also see the old scales that were used to weigh sacks of goods."
       },
       {
         "id": "s3",
         "speaker": "guide",
-        "text": "The permanent collection is on the ground floor, and entry to it is free."
+        "text": "The permanent collection is on the ground floor, and entry to it is free. It tells the story of the town through the objects people used: fishing nets, a shop's weighing scales and the diary of a girl who worked in a rope factory. Children can pick up a quiz sheet at the desk, with a small prize for finishing it. One display is changed every few months so that more of the collection can be seen, since we have far more in storage than we can show."
       },
       {
         "id": "s4",
         "speaker": "guide",
-        "text": "This month's exhibition of photographs is upstairs. Tickets cost six pounds."
+        "text": "This month's exhibition of photographs is upstairs. Tickets cost six pounds. They were taken by a woman who lived near the harbour and recorded daily life for more than thirty years. Many of the people in them have never been identified, so if you recognise a face, please tell us."
       },
       {
         "id": "s5",
         "speaker": "guide",
-        "text": "You may take pictures downstairs, but please do not use a flash."
+        "text": "You may take pictures downstairs, but please do not use a flash. Some of the old paper items are very sensitive to bright light, which is why the rooms may seem a little dim. Let your eyes get used to it. Phones are fine for photographs here as long as the light stays off."
       },
       {
         "id": "s6",
         "speaker": "guide",
-        "text": "Cameras are not allowed at all in the upstairs exhibition."
+        "text": "Cameras are not allowed at all in the upstairs exhibition. That's because the family who lent the pictures asked us not to allow copies. You can buy postcards of several of them in the shop."
       },
       {
         "id": "s7",
         "speaker": "guide",
-        "text": "Large bags should be left in the lockers next to the entrance."
+        "text": "Large bags should be left in the lockers next to the entrance. The lockers take a coin, which you get back. Small bags are fine, but please carry them in your hand or in front of you in the narrow rooms, so that nothing gets knocked over. We also ask you not to eat or drink in the galleries."
       },
       {
         "id": "s8",
         "speaker": "guide",
-        "text": "There is a guided tour at half past two, lasting about forty-five minutes."
+        "text": "There is a guided tour at half past two, lasting about forty-five minutes. It's included for everyone, whether or not you've bought a ticket, and you can simply meet the guide by the large anchor in the entrance hall. There's no need to book unless you're a group of more than ten. It's a good way to see things you might otherwise walk straight past, such as the carved initials on the old doorway."
       },
       {
         "id": "s9",
         "speaker": "guide",
-        "text": "Finally, the café closes at four, half an hour before the museum."
+        "text": "Finally, the café closes at four, half an hour before the museum. They make their own cakes, and there are a few tables outside if it's sunny. If you have any questions, I'll be at the desk. Enjoy your visit. The last admission is some time before closing, so if you're bringing friends later, check at the door."
+      },
+      {
+        "id": "s10",
+        "speaker": "guide",
+        "text": "One more thing before you go in. If you have an object at home that belonged to someone who worked at the harbour, such as a tool, a letter or a photograph, we'd love to see it. You don't have to give it to us. We can take a picture and record what you know about it. So much of this history is stored only in people's memories, and once they're gone it's very difficult to recover. Just leave your name at the desk."
       }
     ]
   },
@@ -123,198 +128,212 @@
   },
   "questions": [
     {
-      "key": "ii-lmuseum-tour-01",
-      "type": "sentence_completion",
+      "key": "ii-lmuseum-tourh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The building was once a ___ house.",
       "answer": [
         "customs"
       ],
-      "explanationVi": "Nhà hải quan.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trạm thuế quan.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "a customs house"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "used to be a customs house"
+      }
     },
     {
-      "key": "ii-lmuseum-tour-02",
-      "type": "sentence_completion",
-      "prompt": "The museum opened in ___.",
+      "key": "ii-lmuseum-tourh-02",
+      "prompt": "It opened as a museum in ___.",
+      "type": "form_completion",
       "answer": [
         "1976"
       ],
-      "explanationVi": "Năm 1976.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "1976.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "in 1976"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "became a museum in 1976"
+      }
     },
     {
-      "key": "ii-lmuseum-tour-03",
-      "type": "sentence_completion",
+      "key": "ii-lmuseum-tourh-03",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What can children get at the desk?",
+      "answer": "a quiz with a reward",
+      "options": [
+        "a free cake in the café",
+        "a fishing net",
+        "a quiz with a reward"
+      ],
+      "explanationVi": "\"reward\" = prize.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "pick up a quiz sheet at the desk, with a small prize"
+      }
+    },
+    {
+      "key": "ii-lmuseum-tourh-04",
+      "prompt": "Why are some objects in the store rotated?",
+      "type": "mcq",
+      "answer": "There is not space to show everything.",
+      "options": [
+        "They are often lent to other museums.",
+        "There is not space to show everything.",
+        "They are damaged by visitors."
+      ],
+      "explanationVi": "Kho nhiều hơn.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "we have far more in storage than we can show"
+      }
+    },
+    {
+      "key": "ii-lmuseum-tourh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "Exhibition tickets cost £___.",
       "answer": [
         "6",
         "six"
       ],
-      "explanationVi": "6 bảng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bộ sưu tập chính miễn phí.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "six pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Tickets cost six pounds."
+      }
     },
     {
-      "key": "ii-lmuseum-tour-04",
-      "type": "sentence_completion",
-      "prompt": "Large bags go in the ___.",
-      "answer": [
-        "lockers"
+      "key": "ii-lmuseum-tourh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why are cameras banned upstairs?",
+      "answer": "The lenders requested no copying.",
+      "options": [
+        "The rooms are too small.",
+        "The lenders requested no copying.",
+        "Bright light would damage the photos."
       ],
-      "explanationVi": "Tủ khoá.",
+      "explanationVi": "Theo yêu cầu gia đình.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "the family who lent the pictures asked us not to allow copies"
+      }
+    },
+    {
+      "key": "ii-lmuseum-tourh-07",
+      "prompt": "What should visitors do with large bags?",
+      "type": "mcq",
+      "answer": "leave them in lockers",
+      "options": [
+        "leave them in lockers",
+        "carry them in front",
+        "give them to the guide"
+      ],
+      "explanationVi": "Tủ cần xu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "in the lockers"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Large bags should be left in the lockers"
+      }
     },
     {
-      "key": "ii-lmuseum-tour-05",
-      "type": "sentence_completion",
-      "prompt": "The tour lasts about ___ minutes.",
+      "key": "ii-lmuseum-tourh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The guide meets visitors by the large ___.",
       "answer": [
-        "45",
-        "forty-five"
+        "anchor"
       ],
-      "explanationVi": "45 phút.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mỏ neo.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "about forty-five minutes"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "by the large anchor"
+      }
     },
     {
-      "key": "ii-lmuseum-tour-06",
-      "type": "mcq",
-      "prompt": "Where is the permanent collection?",
-      "answer": "on the ground floor",
-      "explanationVi": "Tầng trệt.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "ii-lmuseum-tourh-09",
+      "prompt": "Booking is needed for groups of more than ___.",
+      "type": "form_completion",
+      "answer": [
+        "10",
+        "ten"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "on the ground floor"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "on the ground floor",
-        "upstairs",
-        "in the café"
-      ]
-    },
-    {
-      "key": "ii-lmuseum-tour-07",
-      "type": "mcq",
-      "prompt": "What is shown upstairs?",
-      "answer": "photographs",
-      "explanationVi": "Ảnh.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Mười người.",
       "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "exhibition of photographs"
-      },
-      "options": [
-        "photographs",
-        "sculptures",
-        "maps"
-      ]
-    },
-    {
-      "key": "ii-lmuseum-tour-08",
-      "type": "mcq",
-      "prompt": "What is forbidden downstairs?",
-      "answer": "using a flash",
-      "explanationVi": "Đèn flash.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "do not use a flash"
-      },
-      "options": [
-        "using a flash",
-        "taking pictures",
-        "talking"
-      ]
-    },
-    {
-      "key": "ii-lmuseum-tour-09",
-      "type": "mcq",
-      "prompt": "When is the guided tour?",
-      "answer": "2.30",
-      "explanationVi": "Hai rưỡi.",
-      "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "at half past two"
-      },
-      "options": [
-        "2.30",
-        "3.30",
-        "4.00"
-      ]
+        "quote": "a group of more than ten"
+      }
     },
     {
-      "key": "ii-lmuseum-tour-10",
+      "key": "ii-lmuseum-tourh-10",
       "type": "mcq",
-      "prompt": "What time does the museum close?",
-      "answer": "4.30",
-      "explanationVi": "Bốn rưỡi.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "the café closes at four, half an hour before the museum"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the museum hope visitors with old objects will do?",
+      "answer": "let staff record information about them",
       "options": [
-        "4.00",
-        "4.30",
-        "5.00"
-      ]
+        "let staff record information about them",
+        "donate them permanently to the collection",
+        "sell them to the shop"
+      ],
+      "explanationVi": "Không cần tặng.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "We can take a picture and record what you know about it."
+      }
     }
   ]
 }

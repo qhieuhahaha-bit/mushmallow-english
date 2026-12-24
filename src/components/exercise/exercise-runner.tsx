@@ -10,6 +10,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { MapFigure } from "@/components/ielts/map-figure";
+import { isKeyText } from "@/lib/content/multi-select";
 import type { PublicQuestion } from "@/lib/content/repository";
 import { gradeExercise, type GradeResult, type GradedQuestion } from "@/lib/learning/actions";
 import { cn } from "@/lib/utils";
@@ -32,6 +34,8 @@ const TYPE_LABEL: Record<PublicQuestion["type"], string> = {
   matching_headings: "Nối tiêu đề",
   matching_info: "Nối thông tin",
   matching_features: "Nối đặc điểm",
+  multi_select: "Chọn nhiều đáp án",
+  map_labelling: "Điền bản đồ",
   sentence_completion: "Hoàn thành câu",
   summary_completion: "Hoàn thành tóm tắt",
   short_answer: "Trả lời ngắn",
@@ -315,6 +319,24 @@ function QuestionPrompt({ question: q, id }: { question: PublicQuestion; id: str
           <MarkedText text={q.prompt} /> {q.word && <span className="font-semibold text-lavender-ink">({q.word})</span>}
         </p>
       );
+    case "multi_select":
+      return (
+        <div id={id} className="space-y-1">
+          <p lang="en" className="text-lg leading-relaxed font-medium">
+            {q.prompt}
+          </p>
+          <p className="text-sm text-muted-foreground">Câu này có nhiều đáp án đúng. Ở đây bạn chọn một.</p>
+        </div>
+      );
+    case "map_labelling":
+      return (
+        <div className="space-y-3">
+          <MapFigure map={q.map} />
+          <p id={id} lang="en" className="text-lg leading-relaxed font-medium">
+            {q.prompt}
+          </p>
+        </div>
+      );
     default:
       return (
         <p id={id} lang="en" className="text-lg leading-relaxed font-medium">
@@ -343,6 +365,7 @@ function QuestionInput({
     case "matching_headings":
     case "matching_info":
     case "matching_features":
+    case "map_labelling":
       return (
         <select
           aria-labelledby={labelId}
@@ -357,12 +380,13 @@ function QuestionInput({
           <option value="">Chọn đáp án…</option>
           {q.options.map((o) => (
             <option key={o.id} value={o.id} lang="en">
-              {o.id.toUpperCase()}. {o.text}
+              {q.type === "map_labelling" ? o.text : `${o.id.toUpperCase()}. ${o.text}`}
             </option>
           ))}
         </select>
       );
     case "mcq":
+    case "multi_select":
     case "odd_pronunciation":
     case "odd_stress":
     case "error_identification":
@@ -376,7 +400,7 @@ function QuestionInput({
         >
           {q.options.map((o) => {
             const chosen = value === o.id;
-            const isAnswer = graded && graded.answer === o.text;
+            const isAnswer = graded && isKeyText(q.type, graded.answer, o.text);
             return (
               <button
                 key={o.id}

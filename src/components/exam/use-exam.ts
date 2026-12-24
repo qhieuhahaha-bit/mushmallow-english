@@ -5,6 +5,7 @@ import { useEffect, useState, useSyncExternalStore, useTransition } from "react"
 import { initialResponses, isAnswered } from "@/components/exercise/exercise-runner";
 import type { PublicQuestion } from "@/lib/content/repository";
 import { gradeTest, type TestGradeResult } from "@/lib/learning/actions";
+import { rememberBand } from "@/lib/learning/mock-score";
 
 interface Saved {
   responses: Record<string, string>;
@@ -87,7 +88,10 @@ export function useExam(slug: string, questions: PublicQuestion[]) {
       }
       setWaiting(!res.ok && !!res.offline);
       setResult(res.ok || !res.offline ? res : null);
-      if (res.ok) window.localStorage.removeItem(storageKey(slug));
+      if (res.ok) {
+        window.localStorage.removeItem(storageKey(slug));
+        rememberBand(slug, res.band);
+      }
     });
   };
 

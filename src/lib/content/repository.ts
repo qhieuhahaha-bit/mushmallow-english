@@ -10,6 +10,7 @@ import {
   type ExerciseFile,
   type LessonFile,
   type LexicalItem,
+  type MapFigure,
   type Question,
   type VocabularyFile,
 } from "./schema";
@@ -126,12 +127,14 @@ type ChoiceType =
   | "ynng"
   | "matching_headings"
   | "matching_info"
-  | "matching_features";
+  | "matching_features"
+  | "multi_select";
 type GapType =
   "gap_fill" | "word_form" | "sentence_completion" | "summary_completion" | "short_answer" | "form_completion";
 
 export type PublicQuestion = { key: string; prompt: string; group?: string } & (
   | { type: ChoiceType; options: { id: string; text: string }[] }
+  | { type: "map_labelling"; options: { id: string; text: string }[]; map: MapFigure }
   | { type: GapType; word?: string; wordLimit?: string }
   | { type: "sentence_transformation"; lead: string }
   | { type: "sentence_order"; fragments: string[] }
@@ -140,7 +143,7 @@ export type PublicQuestion = { key: string; prompt: string; group?: string } & (
 const choices = (texts: string[]) => texts.map((text, i) => ({ id: OPTION_IDS[i], text }));
 
 /** Strips answers, explanations and evidence: these stay on the server / in the database. */
-export function toPublicQuestion(q: Question): PublicQuestion {
+export function toPublicQuestion(q: Question, map?: MapFigure): PublicQuestion {
   const base = { key: q.key, prompt: q.prompt, ...(q.group ? { group: q.group } : {}) };
   switch (q.type) {
     case "mcq":
@@ -150,7 +153,11 @@ export function toPublicQuestion(q: Question): PublicQuestion {
     case "matching_headings":
     case "matching_info":
     case "matching_features":
+    case "multi_select":
       return { ...base, type: q.type, options: choices(q.options) };
+    case "map_labelling":
+      if (!map) throw new Error(`Câu ${q.key} cần có bản đồ`);
+      return { ...base, type: q.type, options: choices(map.markers.map((m) => m.letter)), map };
     case "tfng":
       return { ...base, type: q.type, options: choices(["TRUE", "FALSE", "NOT GIVEN"]) };
     case "ynng":
@@ -175,6 +182,10 @@ export function toPublicQuestion(q: Question): PublicQuestion {
       };
   }
 }
+
+/** The questions of an exercise as the browser may see them. */
+export const publicQuestions = (e: Pick<ExerciseFile, "questions" | "map">): PublicQuestion[] =>
+  e.questions.map((q) => toPublicQuestion(q, e.map));
 
 /** Same order on every build (no hydration mismatch), but not the answer order. */
 function shuffleStable<T>(items: T[], seed: string): T[] {

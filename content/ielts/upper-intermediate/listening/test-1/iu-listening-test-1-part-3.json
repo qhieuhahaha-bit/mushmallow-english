@@ -41,72 +41,72 @@
       {
         "id": "s1",
         "speaker": "tutor",
-        "text": "Right, let's talk about your research proposal. Daniel, you're looking at the effect of urban green spaces on student well-being, is that right?"
+        "text": "Right, let's talk about your research proposal. Daniel, you're looking at the effect of urban green spaces on student well-being, is that right? I've read your outline, and there's a lot in it that I like."
       },
       {
         "id": "s2",
         "speaker": "daniel",
-        "text": "Yes. My original plan was to compare students at two universities, one with a large campus park and one with almost no green space."
+        "text": "Yes. My original plan was to compare students at two universities, one with a large campus park and one with almost no green space. I thought the contrast would make any difference easy to see, and I have friends at both who could help me to find volunteers. I could also ask them how often they actually go into the park, rather than assuming that they do just because it's there."
       },
       {
         "id": "s3",
         "speaker": "tutor",
-        "text": "That sounds reasonable, but think about the variables. Two universities will differ in many ways, not just in green space."
+        "text": "That sounds reasonable, but think about the variables. Two universities will differ in many ways, not just in green space. Cost of living, class sizes, how far students are from home: any of these could affect how people feel. That's a much better question, in fact, and you could ask it at a single university."
       },
       {
         "id": "s4",
         "speaker": "amara",
-        "text": "Daniel, you might also have a problem with the questionnaire. People often report feeling better in spring simply because the weather is nicer."
+        "text": "Daniel, you might also have a problem with the questionnaire. People often report feeling better in spring simply because the weather is nicer. I did a survey in March last year and the scores went up by the second week for no reason I could find."
       },
       {
         "id": "s5",
         "speaker": "daniel",
-        "text": "That's a good point, Amara. Perhaps I should collect data in the same month at both universities."
+        "text": "That's a good point, Amara. Perhaps I should collect data in the same month at both universities. May would be a bad choice, though, because of exams. And I'd ask people how much they've slept and whether they have deadlines that week."
       },
       {
         "id": "s6",
         "speaker": "tutor",
-        "text": "Exactly. And I would advise using an established well-being scale rather than inventing your own, because it makes your results easier to compare with earlier studies."
+        "text": "Exactly. And I would advise using an established well-being scale rather than inventing your own, because it makes your results easier to compare with earlier studies. People are sometimes tempted to write their own questions because it feels more relevant, but then nobody can tell whether the results are unusual."
       },
       {
         "id": "s7",
         "speaker": "daniel",
-        "text": "I had considered a short scale with only five items, but I'm worried that it might not capture enough detail."
+        "text": "I had considered a short scale with only five items, but I'm worried that it might not capture enough detail. On the other hand, if it's too long, people will give up or tick the same box all the way down. Amara, you used that kind of scale in your own project, didn't you?"
       },
       {
         "id": "s8",
         "speaker": "tutor",
-        "text": "A twelve-item scale is a good compromise. It takes about four minutes to complete and has been widely validated."
+        "text": "A twelve-item scale is a good compromise. It takes about four minutes to complete and has been widely validated. There's a version that's free for students to use, which I can send you."
       },
       {
         "id": "s9",
         "speaker": "amara",
-        "text": "What about the sample size? A hundred participants might be too small to detect any real difference."
+        "text": "What about the sample size? A hundred participants might be too small to detect any real difference. We only had sixty in mine, and I couldn't say anything with confidence at the end."
       },
       {
         "id": "s10",
         "speaker": "tutor",
-        "text": "It depends on how large you expect the effect to be. For a modest effect, you would need at least two hundred in total, so I suggest recruiting a hundred and fifty from each university."
+        "text": "It depends on how large you expect the effect to be. For a modest effect, you would need at least two hundred in total, so I suggest recruiting a hundred and fifty from each university. Many published studies are smaller than that, and it's one reason their findings don't always hold up. If that proves impossible, make the study smaller in ambition and say so honestly."
       },
       {
         "id": "s11",
         "speaker": "daniel",
-        "text": "That will take longer than I planned. Could I advertise through the student union?"
+        "text": "That will take longer than I planned. Could I advertise through the student union? I'd also need somewhere to store the answers securely."
       },
       {
         "id": "s12",
         "speaker": "tutor",
-        "text": "Yes, though you should be aware that volunteers may not represent the whole student population. You need to mention this limitation in your discussion section."
+        "text": "Yes, though you should be aware that volunteers may not represent the whole student population. You need to mention this limitation in your discussion section. Those who care about green space may be more likely to reply, for instance, which could distort the picture."
       },
       {
         "id": "s13",
         "speaker": "daniel",
-        "text": "I understand. When is the proposal due?"
+        "text": "I understand. When is the proposal due? I'll rewrite the method section this week."
       },
       {
         "id": "s14",
         "speaker": "tutor",
-        "text": "The final version must be submitted by the twenty-third of October, and it should not exceed two thousand words. Please include an ethics statement as well."
+        "text": "The final version must be submitted by the twenty-third of October, and it should not exceed two thousand words. Please include an ethics statement as well. That's the date for the written proposal, not the data, so you needn't panic."
       },
       {
         "id": "s15",
@@ -116,7 +116,7 @@
       {
         "id": "s16",
         "speaker": "tutor",
-        "text": "Absolutely. You must obtain approval from the ethics committee first, which usually takes about three weeks."
+        "text": "Absolutely. You must obtain approval from the ethics committee first, which usually takes about three weeks. Send the form in early, because they sometimes return it with questions."
       }
     ]
   },
@@ -200,212 +200,209 @@
   },
   "questions": [
     {
-      "key": "t1-iu-lresearch-seminar-01",
+      "key": "t1-iu-lresearch-seminarh-01",
       "type": "mcq",
-      "prompt": "What is Daniel's research topic?",
-      "answer": "the effect of green space on well-being",
-      "explanationVi": "Daniel nghiên cứu ảnh hưởng của không gian xanh đến sức khoẻ tinh thần sinh viên.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s1",
-        "quote": "the effect of urban green spaces on student well-being"
-      },
       "group": "Questions 21–26: Choose the correct letter, A, B or C.",
+      "prompt": "Why did Daniel first choose two universities?",
+      "answer": "so that any effect would be obvious",
       "options": [
-        "student stress during exams",
-        "the effect of green space on well-being",
-        "the cost of university accommodation"
-      ]
-    },
-    {
-      "key": "t1-iu-lresearch-seminar-02",
-      "type": "mcq",
-      "prompt": "What problem does the tutor see with comparing two universities?",
-      "answer": "The universities differ in many ways.",
-      "explanationVi": "Biến số gây nhiễu.",
-      "skillTags": [
-        "listening.mcq"
+        "because his tutor had recommended it",
+        "to obtain a larger sample",
+        "so that any effect would be obvious"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "Two universities will differ in many ways"
-      },
-      "options": [
-        "The universities are too far apart.",
-        "The universities differ in many ways.",
-        "Students will not cooperate."
-      ]
-    },
-    {
-      "key": "t1-iu-lresearch-seminar-03",
-      "type": "mcq",
-      "prompt": "Why does Amara mention spring?",
-      "answer": "People may feel better because of the weather.",
-      "explanationVi": "Thời tiết ảnh hưởng đến cảm nhận.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "People often report feeling better in spring simply because the weather is nicer"
-      },
-      "options": [
-        "People may feel better because of the weather.",
-        "The campus park is only open in spring.",
-        "Exams take place in spring."
-      ]
-    },
-    {
-      "key": "t1-iu-lresearch-seminar-04",
-      "type": "mcq",
-      "prompt": "Why does the tutor recommend an established scale?",
-      "answer": "It makes comparison with earlier studies easier.",
-      "explanationVi": "Dễ so sánh với nghiên cứu trước.",
+      "explanationVi": "Tương phản rõ.",
       "skillTags": [
         "listening.mcq",
-        "listening.paraphrase"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I thought the contrast would make any difference easy to see"
+      }
+    },
+    {
+      "key": "t1-iu-lresearch-seminarh-02",
+      "prompt": "What is the tutor's concern about that plan?",
+      "type": "mcq",
+      "answer": "Other differences could explain the results.",
+      "options": [
+        "Other differences could explain the results.",
+        "The students would be difficult to reach.",
+        "The universities might not give their permission."
+      ],
+      "explanationVi": "Biến gây nhiễu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "any of these could affect how people feel"
+      }
+    },
+    {
+      "key": "t1-iu-lresearch-seminarh-03",
+      "prompt": "What did Amara find in her own survey?",
+      "type": "mcq",
+      "answer": "Scores rose without an obvious cause.",
+      "options": [
+        "Scores rose without an obvious cause.",
+        "Fewer people replied to it in the spring.",
+        "Scores fell during exams."
+      ],
+      "explanationVi": "Điểm tăng tự nhiên vào tháng Ba.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "the scores went up by the second week for no reason I could find"
+      }
+    },
+    {
+      "key": "t1-iu-lresearch-seminarh-04",
+      "prompt": "Why does the tutor prefer an existing scale?",
+      "type": "mcq",
+      "answer": "Results can be compared with other research.",
+      "options": [
+        "Results can be compared with other research.",
+        "It is quicker to write up.",
+        "Students find its questions more relevant to them."
+      ],
+      "explanationVi": "So sánh được.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
         "quote": "it makes your results easier to compare with earlier studies"
-      },
-      "options": [
-        "It is shorter.",
-        "It makes comparison with earlier studies easier.",
-        "It is free."
-      ]
+      }
     },
     {
-      "key": "t1-iu-lresearch-seminar-05",
+      "key": "t1-iu-lresearch-seminarh-05",
+      "prompt": "What is said about many published studies?",
       "type": "mcq",
-      "prompt": "Which scale does the tutor suggest?",
-      "answer": "a twelve-item scale",
-      "explanationVi": "Bẫy: Daniel nghĩ đến thang năm mục.",
+      "answer": "Their results are not always repeated.",
+      "options": [
+        "They recruited more people than they needed.",
+        "Their results are not always repeated.",
+        "They used five-item scales."
+      ],
+      "explanationVi": "\"hold up\" = đứng vững.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
-        "ref": "s8",
-        "quote": "A twelve-item scale is a good compromise"
-      },
-      "options": [
-        "a five-item scale",
-        "a twelve-item scale",
-        "a twenty-item scale"
-      ]
+        "ref": "s10",
+        "quote": "it's one reason their findings don't always hold up"
+      }
     },
     {
-      "key": "t1-iu-lresearch-seminar-06",
+      "key": "t1-iu-lresearch-seminarh-06",
+      "prompt": "What problem might advertising through the student union cause?",
       "type": "mcq",
-      "prompt": "What limitation should Daniel mention in his discussion?",
-      "answer": "Volunteers may not represent all students.",
-      "explanationVi": "Hạn chế của mẫu tình nguyện.",
+      "answer": "Those who respond may be unrepresentative.",
+      "options": [
+        "Data may not be stored safely.",
+        "Those who respond may be unrepresentative.",
+        "It may delay the approval of the ethics form."
+      ],
+      "explanationVi": "Thiên lệch tự chọn.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s12",
+        "quote": "volunteers may not represent the whole student population"
+      }
+    },
+    {
+      "key": "t1-iu-lresearch-seminarh-07",
+      "type": "form_completion",
+      "group": "Questions 27–30: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Acknowledge this limitation in the ___ section.",
+      "answer": [
+        "discussion"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phần thảo luận.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s12",
-        "quote": "volunteers may not represent the whole student population"
-      },
-      "options": [
-        "The questionnaire is too long.",
-        "Volunteers may not represent all students.",
-        "The sample is too large."
-      ]
+        "quote": "in your discussion section"
+      }
     },
     {
-      "key": "t1-iu-lresearch-seminar-07",
-      "type": "sentence_completion",
-      "prompt": "The scale takes about ___ minutes to complete.",
-      "answer": [
-        "4",
-        "four"
-      ],
-      "explanationVi": "about four minutes.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "It takes about four minutes to complete"
-      },
-      "group": "Questions 27–30: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-iu-lresearch-seminar-08",
-      "type": "sentence_completion",
-      "prompt": "Recommended sample: ___ participants from each university.",
-      "answer": [
-        "150",
-        "one hundred and fifty",
-        "a hundred and fifty"
-      ],
-      "explanationVi": "a hundred and fifty from each.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s10",
-        "quote": "I suggest recruiting a hundred and fifty from each university"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-iu-lresearch-seminar-09",
-      "type": "sentence_completion",
+      "key": "t1-iu-lresearch-seminarh-08",
       "prompt": "Proposal deadline: ___ October",
+      "type": "form_completion",
       "answer": [
         "23rd",
-        "23",
-        "twenty-third",
-        "the 23rd",
-        "the twenty-third"
+        "23"
       ],
-      "explanationVi": "the twenty-third of October.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hạn nộp đề cương.",
       "skillTags": [
-        "listening.completion",
-        "listening.dates"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s14",
-        "quote": "the twenty-third of October"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "by the twenty-third of October"
+      }
     },
     {
-      "key": "t1-iu-lresearch-seminar-10",
-      "type": "sentence_completion",
-      "prompt": "Ethics approval usually takes about ___ weeks.",
+      "key": "t1-iu-lresearch-seminarh-09",
+      "prompt": "Include a statement on ___ with the proposal.",
+      "type": "form_completion",
       "answer": [
-        "3",
-        "three"
+        "ethics"
       ],
-      "explanationVi": "about three weeks.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tuyên bố đạo đức.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s14",
+        "quote": "Please include an ethics statement as well."
+      }
+    },
+    {
+      "key": "t1-iu-lresearch-seminarh-10",
+      "prompt": "The committee sometimes returns the form with ___.",
+      "type": "form_completion",
+      "answer": [
+        "questions"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nên gửi sớm.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s16",
-        "quote": "usually takes about three weeks"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "they sometimes return it with questions"
+      }
     }
   ]
 }

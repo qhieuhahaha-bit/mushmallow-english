@@ -29,42 +29,47 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "This lecture examines why electricity systems are difficult to change, even when cheaper clean technologies exist."
+        "text": "This lecture examines why electricity systems are difficult to change, even when cheaper clean technologies exist. It's tempting to think that once something is cheaper, people will simply switch to it, as they might with a new phone. Energy systems don't behave like that."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "The first reason is that power plants and transmission lines last for decades. A coal station built today may still be running in forty years."
+        "text": "The first reason is that power plants and transmission lines last for decades. A coal station built today may still be running in forty years. The owners borrowed money to build it and expect to earn it back over many years, so closing it early means a loss that someone has to bear. Economists sometimes call assets of this kind stranded. The same is true of the pipes and boilers in people's homes."
       },
       {
         "id": "s3",
         "speaker": "lecturer",
-        "text": "The second reason is intermittency. Solar and wind produce power only when the sun shines or the wind blows, so the system needs backup."
+        "text": "The second reason is intermittency. Solar and wind produce power only when the sun shines or the wind blows, so the system needs backup. A calm, dark week in winter is the difficult case, because demand is high just when output is low. Planners therefore study several years of weather records, not just an average year."
       },
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "There are several kinds of backup: batteries, pumped hydroelectric storage, and connections to neighbouring countries."
+        "text": "There are several kinds of backup: batteries, pumped hydroelectric storage, and connections to neighbouring countries. Each has its limits. Most large batteries can supply power for only a few hours, and links to other countries are useful only if those countries have power to spare. A further option is to ask large users, such as factories, to reduce demand for a few hours in return for payment."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "Pumped storage uses spare electricity to move water uphill, and releases it through turbines when demand rises."
+        "text": "Pumped storage uses spare electricity to move water uphill, and releases it through turbines when demand rises. It's an old and reliable technology, but it needs hills and water in the right places, and new schemes can damage valleys that people value. Losses occur in the process, so more electricity goes in than comes out."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "A third issue is the grid itself. Lines were designed to carry power from a few large stations, not from millions of rooftops."
+        "text": "A third issue is the grid itself. Lines were designed to carry power from a few large stations, not from millions of rooftops. When many homes produce solar power at midday, electricity may flow in the opposite direction from the one the equipment was built for. One response is to reward people for using power when it is plentiful, for instance by charging a car in the early afternoon."
       },
       {
         "id": "s7",
         "speaker": "lecturer",
-        "text": "Finally, there is politics. Subsidies and tariffs affect different groups, so reforms often face opposition, even when the overall benefit is clear."
+        "text": "Finally, there is politics. Subsidies and tariffs affect different groups, so reforms often face opposition, even when the overall benefit is clear. New power lines are a good example: many people support them in principle and object to them near their own homes. Trust matters too: people who feel they were consulted late are much more likely to resist."
       },
       {
         "id": "s8",
         "speaker": "lecturer",
-        "text": "None of this means that change is impossible, but planners must think in terms of systems rather than single technologies."
+        "text": "None of this means that change is impossible, but planners must think in terms of systems rather than single technologies. A policy that encourages solar panels but ignores storage and lines may simply move the problem somewhere else. The rest of this module is about how such decisions are made, and who gets to make them."
+      },
+      {
+        "id": "s9",
+        "speaker": "lecturer",
+        "text": "To prepare for the seminar, I'd like you to choose one country and find out how its electricity is produced now and how that has changed over the past twenty years. Then pick the single obstacle from today that you think matters most there, and be ready to defend your choice. Don't try to cover all of them. It's far more useful to show how one obstacle works in a particular place, with real figures and real groups of people, than to produce a long list that could apply anywhere at all. Bring one graph with you, and be prepared to say what it does not show."
       }
     ]
   },
@@ -118,199 +123,213 @@
   },
   "questions": [
     {
-      "key": "iu-lgrid-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "A coal station built today may still operate in ___ years.",
+      "key": "iu-lgrid-lectureh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A coal station built now may still operate in ___ years.",
       "answer": [
         "40",
         "forty"
       ],
-      "explanationVi": "40 năm.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bốn mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "in forty years"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "iu-lgrid-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "Solar and wind are intermittent, so the system needs ___.",
-      "answer": [
-        "backup"
+      "key": "iu-lgrid-lectureh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why is closing a plant early costly?",
+      "answer": "Borrowed money has not yet been earned back.",
+      "options": [
+        "The process of taking it down is dangerous.",
+        "Its workers must be paid for another forty years.",
+        "Borrowed money has not yet been earned back."
       ],
-      "explanationVi": "Nguồn dự phòng.",
+      "explanationVi": "Chưa thu hồi vốn.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "closing it early means a loss that someone has to bear"
+      }
+    },
+    {
+      "key": "iu-lgrid-lectureh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The problem that sun and wind are not constant is called ___.",
+      "answer": [
+        "intermittency"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tính gián đoạn.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "needs backup"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The second reason is intermittency."
+      }
     },
     {
-      "key": "iu-lgrid-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "One option is connections to ___ countries.",
-      "answer": [
-        "neighbouring",
-        "neighboring"
+      "key": "iu-lgrid-lectureh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Which situation is hardest for the system?",
+      "answer": "a still, dull winter week",
+      "options": [
+        "a sunny day in midsummer",
+        "a still, dull winter week",
+        "a stormy night in autumn"
       ],
-      "explanationVi": "Nước láng giềng.",
+      "explanationVi": "Cầu cao, cung thấp.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "A calm, dark week in winter is the difficult case"
+      }
+    },
+    {
+      "key": "iu-lgrid-lectureh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Most large batteries supply power for only a few ___.",
+      "answer": [
+        "hours"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Vài giờ.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "to neighbouring countries"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "for only a few hours"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Pumped storage moves water ___.",
+      "key": "iu-lgrid-lectureh-06",
+      "prompt": "Pumped storage moves water ___ when power is spare.",
+      "type": "form_completion",
       "answer": [
         "uphill"
       ],
-      "explanationVi": "Lên cao.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lên đồi.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "move water uphill"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "to move water uphill"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "Lines were designed for a few large ___.",
+      "key": "iu-lgrid-lectureh-07",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is a drawback of pumped storage?",
+      "answer": "Some energy is lost.",
+      "options": [
+        "It has not been fully tested.",
+        "Some energy is lost.",
+        "It works for only a few hours."
+      ],
+      "explanationVi": "Hao hụt.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "more electricity goes in than comes out"
+      }
+    },
+    {
+      "key": "iu-lgrid-lectureh-08",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Lines were built to carry power from a few large ___.",
       "answer": [
         "stations"
       ],
-      "explanationVi": "Nhà máy lớn.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trạm lớn.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "a few large stations"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "from a few large stations"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-06",
+      "key": "iu-lgrid-lectureh-09",
       "type": "mcq",
-      "prompt": "What is the lecture mainly about?",
-      "answer": "why electricity systems are hard to change",
-      "explanationVi": "Vì sao khó đổi.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s1",
-        "quote": "why electricity systems are difficult to change"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about new power lines?",
+      "answer": "People may oppose them nearby despite supporting the idea.",
       "options": [
-        "why electricity systems are hard to change",
-        "how to build a dam",
-        "why coal is cheap"
-      ]
-    },
-    {
-      "key": "iu-lgrid-lecture-07",
-      "type": "mcq",
-      "prompt": "What releases the stored water's energy?",
-      "answer": "turbines",
-      "explanationVi": "Tuabin.",
-      "skillTags": [
-        "listening.mcq"
+        "They are built quickly because nobody has reason to object.",
+        "People may oppose them nearby despite supporting the idea.",
+        "Most people reject the whole idea of building them."
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "releases it through turbines"
-      },
-      "options": [
-        "turbines",
-        "batteries",
-        "solar panels"
-      ]
-    },
-    {
-      "key": "iu-lgrid-lecture-08",
-      "type": "mcq",
-      "prompt": "Where does rooftop power cause difficulty?",
-      "answer": "in the grid",
-      "explanationVi": "Lưới điện.",
+      "explanationVi": "Gần nhà thì phản đối.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "A third issue is the grid itself"
-      },
-      "options": [
-        "in the grid",
-        "in coal mines",
-        "in the sea"
-      ]
-    },
-    {
-      "key": "iu-lgrid-lecture-09",
-      "type": "mcq",
-      "prompt": "Why do reforms face opposition?",
-      "answer": "They affect different groups.",
-      "explanationVi": "Ảnh hưởng khác nhau.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "affect different groups"
-      },
-      "options": [
-        "They affect different groups.",
-        "They are too cheap.",
-        "They are secret."
-      ]
+        "quote": "object to them near their own homes"
+      }
     },
     {
-      "key": "iu-lgrid-lecture-10",
+      "key": "iu-lgrid-lectureh-10",
+      "prompt": "What should students prepare for the seminar?",
       "type": "mcq",
-      "prompt": "What should planners think about?",
-      "answer": "whole systems",
-      "explanationVi": "Cả hệ thống.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "in terms of systems"
-      },
+      "answer": "one main obstacle in one country",
       "options": [
-        "whole systems",
-        "a single technology",
-        "only prices"
-      ]
+        "one main obstacle in one country",
+        "one graph for each of several countries",
+        "a full list of the obstacles"
+      ],
+      "explanationVi": "Chỉ một trở ngại.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "pick the single obstacle from today"
+      }
     }
   ]
 }

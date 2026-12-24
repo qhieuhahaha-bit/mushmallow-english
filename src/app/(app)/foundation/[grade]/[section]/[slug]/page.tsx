@@ -23,7 +23,7 @@ import {
   SECTION_GROUP,
   SECTION_LESSON_KIND,
   SECTION_OF_LESSON_KIND,
-  toPublicQuestion,
+  publicQuestions,
   unitsOf,
   wordListForUnit,
   wordListsFor,
@@ -285,7 +285,7 @@ function ExerciseView({ r }: { r: Extract<Resolved, { kind: "exercise" }> }) {
           </Button>
         )}
       </div>
-      <ExerciseRunner slug={exercise.slug} questions={exercise.questions.map(toPublicQuestion)} />
+      <ExerciseRunner slug={exercise.slug} questions={publicQuestions(exercise)} />
     </>
   );
 }

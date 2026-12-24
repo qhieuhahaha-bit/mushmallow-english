@@ -20,10 +20,10 @@ describe("content repository", () => {
   it("never sends answers or explanations to the browser", () => {
     for (const e of getBundle().exercises) {
       for (const q of e.questions) {
-        const pub = JSON.stringify(toPublicQuestion(q));
+        const pub = JSON.stringify(toPublicQuestion(q, e.map));
         expect(pub).not.toContain("explanation");
         // Check field names, not text: an option may itself be the word "answer".
-        expect(Object.keys(toPublicQuestion(q))).not.toContain("answer");
+        expect(Object.keys(toPublicQuestion(q, e.map))).not.toContain("answer");
       }
     }
   });
@@ -77,8 +77,8 @@ describe("content search", () => {
   });
 
   it("only links to pages that are generated", () => {
-    expect(searchDocs().some((d) => d.href.startsWith("/ielts/advanced/ipa"))).toBe(false);
-    expect(searchDocs().some((d) => d.href.startsWith("/ielts/upper-intermediate/ipa"))).toBe(false);
+    expect(searchDocs().some((d) => d.href.startsWith("/ielts/advanced/ipa/"))).toBe(true);
+    expect(searchDocs().some((d) => d.href.startsWith("/ielts/upper-intermediate/ipa/"))).toBe(true);
   });
 
   it("makes clean anchors", () => {

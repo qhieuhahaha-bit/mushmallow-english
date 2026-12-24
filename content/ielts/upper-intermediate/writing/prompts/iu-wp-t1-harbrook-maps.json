@@ -1,0 +1,388 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "upper-intermediate",
+  "slug": "iu-wp-t1-harbrook-maps",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: A coastal village then and now",
+  "position": 43,
+  "text": "The maps show the coastal village of Harbrook in 1985 and today.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "maps",
+    "caption": "The village of Harbrook in 1985 and today",
+    "maps": [
+      {
+        "title": "Harbrook in 1985",
+        "description": "The sea is along the south. A main road runs from west to east across the middle, with a smaller road going south from its centre to a fishing harbour on the coast. North of the main road are farmland on the left and a wood on the right. South of the main road there is a row of cottages and a school on the left, and a fish market and a shop on the right.",
+        "height": 64,
+        "north": true,
+        "lines": [
+          {
+            "kind": "road",
+            "width": 4,
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                100,
+                30
+              ]
+            ]
+          },
+          {
+            "kind": "road",
+            "width": 3,
+            "points": [
+              [
+                50,
+                30
+              ],
+              [
+                50,
+                50
+              ]
+            ]
+          }
+        ],
+        "areas": [
+          {
+            "kind": "green",
+            "x": 3,
+            "y": 4,
+            "w": 42,
+            "h": 20
+          },
+          {
+            "kind": "green",
+            "x": 53,
+            "y": 4,
+            "w": 36,
+            "h": 20
+          },
+          {
+            "kind": "water",
+            "x": 0,
+            "y": 54,
+            "w": 100,
+            "h": 10
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 37,
+            "w": 18,
+            "h": 7
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 37,
+            "w": 15,
+            "h": 9
+          },
+          {
+            "kind": "building",
+            "x": 55,
+            "y": 42,
+            "w": 21,
+            "h": 8
+          },
+          {
+            "kind": "building",
+            "x": 80,
+            "y": 36,
+            "w": 13,
+            "h": 7
+          },
+          {
+            "kind": "paved",
+            "x": 43,
+            "y": 50,
+            "w": 14,
+            "h": 5
+          }
+        ],
+        "labels": [
+          {
+            "text": "Farmland",
+            "x": 24,
+            "y": 15
+          },
+          {
+            "text": "Wood",
+            "x": 71,
+            "y": 15
+          },
+          {
+            "text": "Cottages",
+            "x": 15,
+            "y": 41.7
+          },
+          {
+            "text": "School",
+            "x": 35.5,
+            "y": 42.7
+          },
+          {
+            "text": "Fish market",
+            "x": 65.5,
+            "y": 47.2
+          },
+          {
+            "text": "Shop",
+            "x": 86.5,
+            "y": 40.6
+          },
+          {
+            "text": "Harbour",
+            "x": 50,
+            "y": 53.6
+          },
+          {
+            "text": "Sea",
+            "x": 14,
+            "y": 60
+          }
+        ]
+      },
+      {
+        "title": "Harbrook today",
+        "description": "The sea is still along the south. The main road and the smaller road to the coast are unchanged. North of the main road, housing has replaced the farmland on the left; half of the wood on the right remains and a car park has replaced the other half. South of the main road, the cottages are still there, the school is now a museum, the fish market is now a row of restaurants, and the shop is now a hotel, which is larger. The harbour is now a marina, and a footpath runs along the coast.",
+        "height": 64,
+        "north": true,
+        "lines": [
+          {
+            "kind": "road",
+            "width": 4,
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                100,
+                30
+              ]
+            ]
+          },
+          {
+            "kind": "road",
+            "width": 3,
+            "points": [
+              [
+                50,
+                30
+              ],
+              [
+                50,
+                50
+              ]
+            ]
+          },
+          {
+            "kind": "path",
+            "width": 1,
+            "points": [
+              [
+                2,
+                52
+              ],
+              [
+                42,
+                52
+              ]
+            ]
+          },
+          {
+            "kind": "path",
+            "width": 1,
+            "points": [
+              [
+                58,
+                52.6
+              ],
+              [
+                98,
+                52.6
+              ]
+            ]
+          }
+        ],
+        "areas": [
+          {
+            "kind": "building",
+            "x": 4,
+            "y": 5,
+            "w": 18,
+            "h": 8
+          },
+          {
+            "kind": "building",
+            "x": 25,
+            "y": 5,
+            "w": 18,
+            "h": 8
+          },
+          {
+            "kind": "building",
+            "x": 4,
+            "y": 16,
+            "w": 18,
+            "h": 8
+          },
+          {
+            "kind": "building",
+            "x": 25,
+            "y": 16,
+            "w": 18,
+            "h": 8
+          },
+          {
+            "kind": "green",
+            "x": 53,
+            "y": 4,
+            "w": 18,
+            "h": 20
+          },
+          {
+            "kind": "paved",
+            "x": 73,
+            "y": 4,
+            "w": 17,
+            "h": 20
+          },
+          {
+            "kind": "water",
+            "x": 0,
+            "y": 54,
+            "w": 100,
+            "h": 10
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 37,
+            "w": 18,
+            "h": 7
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 37,
+            "w": 15,
+            "h": 9
+          },
+          {
+            "kind": "building",
+            "x": 55,
+            "y": 42,
+            "w": 22,
+            "h": 8
+          },
+          {
+            "kind": "building",
+            "x": 79,
+            "y": 35,
+            "w": 18,
+            "h": 13
+          },
+          {
+            "kind": "paved",
+            "x": 43,
+            "y": 50,
+            "w": 14,
+            "h": 5
+          }
+        ],
+        "labels": [
+          {
+            "text": "Houses",
+            "x": 13,
+            "y": 10.2
+          },
+          {
+            "text": "Houses",
+            "x": 34,
+            "y": 10.2
+          },
+          {
+            "text": "Houses",
+            "x": 13,
+            "y": 21.2
+          },
+          {
+            "text": "Houses",
+            "x": 34,
+            "y": 21.2
+          },
+          {
+            "text": "Wood",
+            "x": 62,
+            "y": 15
+          },
+          {
+            "text": "Car park",
+            "x": 81.5,
+            "y": 15
+          },
+          {
+            "text": "Cottages",
+            "x": 15,
+            "y": 41.7
+          },
+          {
+            "text": "Museum",
+            "x": 35.5,
+            "y": 42.7
+          },
+          {
+            "text": "Restaurants",
+            "x": 66,
+            "y": 47.2
+          },
+          {
+            "text": "Hotel",
+            "x": 88,
+            "y": 42.7
+          },
+          {
+            "text": "Marina",
+            "x": 50,
+            "y": 53.6
+          },
+          {
+            "text": "Sea",
+            "x": 14,
+            "y": 60
+          },
+          {
+            "text": "Footpath",
+            "x": 26,
+            "y": 50.6
+          }
+        ]
+      }
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

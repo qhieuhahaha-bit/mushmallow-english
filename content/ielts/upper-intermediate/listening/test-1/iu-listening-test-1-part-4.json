@@ -29,47 +29,47 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "Today's lecture is about the history of paper money and why some economists believe we are moving towards a cashless society."
+        "text": "Today's lecture is about the history of paper money and why some economists believe we are moving towards a cashless society. It's a subject on which people tend to have strong feelings, often depending on how they paid for their lunch today. I'll start a long way back and then bring us up to the present, leaving a few minutes for questions."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "Early forms of money were objects with real value, such as shells, salt and metal coins. The first paper notes appeared in China over a thousand years ago, when merchants found heavy coins difficult to carry over long distances."
+        "text": "Early forms of money were objects with real value, such as shells, salt and metal coins. The first paper notes appeared in China over a thousand years ago, when merchants found heavy coins difficult to carry over long distances. Each of these had its drawbacks. Salt could be spoiled by damp, and coins could be clipped, with people shaving small amounts of metal from the edges. What they had in common was that people agreed to accept them, which is really the essential feature of any money."
       },
       {
         "id": "s3",
         "speaker": "lecturer",
-        "text": "In Europe, paper money developed more slowly. In the seventeenth century, goldsmiths began to issue receipts for gold that people had left with them, and these receipts gradually began to circulate as money."
+        "text": "In Europe, paper money developed more slowly. In the seventeenth century, goldsmiths began to issue receipts for gold that people had left with them, and these receipts gradually began to circulate as money. The risk, of course, was that a goldsmith might issue more receipts than he had gold to cover, and when too many people asked for their gold at once, some could not pay. Over time, governments took control of issuing notes, and eventually the link with gold was abandoned altogether."
       },
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "Today, in some countries, fewer than one in five purchases is made with cash. Sweden is often cited as the leading example, where many shops no longer accept notes and coins at all."
+        "text": "Today, in some countries, fewer than one in five purchases is made with cash. Sweden is often cited as the leading example, where many shops no longer accept notes and coins at all. The change has been remarkably quick, since only a generation ago most small purchases there, as elsewhere, were made with notes and coins. Even buses and public toilets in some towns accept only cards or phones."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "Supporters of cashless payment point to three advantages. First, it is convenient, since customers can pay with a single tap. Second, it makes it harder to hide illegal income. Third, it reduces the cost of printing and transporting cash."
+        "text": "Supporters of cashless payment point to three advantages. First, it is convenient, since customers can pay with a single tap. Second, it makes it harder to hide illegal income. Third, it reduces the cost of printing and transporting cash. Retailers add that they spend less time counting money at the end of the day, and that there is less risk of theft. These arguments are often made by banks and card companies, which naturally have an interest of their own."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "However, there are serious objections. Elderly people and those on low incomes may find digital payment difficult or may not have a bank account at all. In addition, a power failure or a technical fault can make it impossible to buy anything."
+        "text": "However, there are serious objections. Elderly people and those on low incomes may find digital payment difficult or may not have a bank account at all. In addition, a power failure or a technical fault can make it impossible to buy anything. Charities and street musicians have also noticed the change, although some now display codes that passers-by can scan. People in rural areas with a poor connection face a similar difficulty, and so may anyone whose card has just been stolen."
       },
       {
         "id": "s7",
         "speaker": "lecturer",
-        "text": "There are also concerns about privacy. Every card transaction creates a record, which companies can use to analyse customers' habits, and which may be shared with third parties."
+        "text": "There are also concerns about privacy. Every card transaction creates a record, which companies can use to analyse customers' habits, and which may be shared with third parties. Some people simply prefer that nobody should know what they bought or where they were at a particular time. There is, too, some evidence that people spend more freely when they pay by card, perhaps because they do not see the money leaving their hands."
       },
       {
         "id": "s8",
         "speaker": "lecturer",
-        "text": "For these reasons, some governments have introduced laws requiring shops to accept cash. Most experts predict that cash will not disappear entirely, but that its role will continue to shrink over the next few decades."
+        "text": "For these reasons, some governments have introduced laws requiring shops to accept cash. Most experts predict that cash will not disappear entirely, but that its role will continue to shrink over the next few decades. Central banks in several places are also studying digital versions of their own currencies, which would raise new questions of their own. Banks, for their part, have been closing branches and removing cash machines, which speeds up the trend whatever the law says. Whether that protects anyone in practice depends on whether there is still somewhere nearby to get the cash from."
       },
       {
         "id": "s9",
         "speaker": "lecturer",
-        "text": "For your assignment, choose one country and write a report of fifteen hundred words on its payment habits. Thank you."
+        "text": "For your assignment, choose one country and write a report of fifteen hundred words on its payment habits. Thank you. Include at least one source published in the last two years, because the figures change quickly."
       }
     ]
   },
@@ -143,199 +143,196 @@
   },
   "questions": [
     {
-      "key": "t1-iu-lcashless-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Early money included shells, salt and metal ___.",
+      "key": "t1-iu-lcashless-lectureh-01",
+      "type": "form_completion",
+      "group": "Questions 31–40: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Metal money could be damaged when people removed small pieces from its ___.",
       "answer": [
-        "coins"
+        "edges"
       ],
-      "explanationVi": "shells, salt and metal coins.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"clipping\".",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "shells, salt and metal coins"
-      },
-      "group": "Questions 31–35: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "with people shaving small amounts of metal from the edges"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "The first paper notes appeared in ___.",
+      "key": "t1-iu-lcashless-lectureh-02",
+      "prompt": "The first notes solved the problem of carrying coins over long ___.",
+      "type": "form_completion",
       "answer": [
-        "China"
+        "distances"
       ],
-      "explanationVi": "in China over a thousand years ago.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Trung Quốc.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "The first paper notes appeared in China"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "heavy coins difficult to carry over long distances"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "In the seventeenth century, ___ issued receipts for gold.",
+      "key": "t1-iu-lcashless-lectureh-03",
+      "prompt": "European receipts were first issued by people who worked with ___.",
+      "type": "form_completion",
       "answer": [
-        "goldsmiths"
+        "gold"
       ],
-      "explanationVi": "goldsmiths began to issue receipts.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thợ kim hoàn giữ vàng.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
         "quote": "goldsmiths began to issue receipts for gold"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "In some countries, fewer than one in ___ purchases is made with cash.",
+      "key": "t1-iu-lcashless-lectureh-04",
+      "prompt": "Governments eventually cut the ___ between notes and gold.",
+      "type": "form_completion",
       "answer": [
-        "5",
-        "five"
+        "link"
       ],
-      "explanationVi": "fewer than one in five.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"abandoned\" = cut.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s4",
-        "quote": "fewer than one in five purchases"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s3",
+        "quote": "the link with gold was abandoned altogether"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "___ is often cited as the leading example of a cashless society.",
+      "key": "t1-iu-lcashless-lectureh-05",
+      "prompt": "A benefit for shops: a reduced chance of ___.",
+      "type": "form_completion",
       "answer": [
-        "Sweden"
+        "theft"
       ],
-      "explanationVi": "Sweden.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ít bị trộm.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s4",
-        "quote": "Sweden is often cited as the leading example"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s5",
+        "quote": "there is less risk of theft"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-06",
-      "type": "mcq",
-      "prompt": "Which is NOT mentioned as an advantage of cashless payment?",
-      "answer": "It protects personal privacy.",
-      "explanationVi": "Quyền riêng tư là mối lo ngại, không phải lợi thế.",
+      "key": "t1-iu-lcashless-lectureh-06",
+      "prompt": "A power cut or technical ___ can stop all purchases.",
+      "type": "form_completion",
+      "answer": [
+        "fault"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Lỗi kỹ thuật.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "a power failure or a technical fault"
+      }
+    },
+    {
+      "key": "t1-iu-lcashless-lectureh-07",
+      "prompt": "Card records can show companies customers' ___.",
+      "type": "form_completion",
+      "answer": [
+        "habits"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Phân tích thói quen.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "concerns about privacy"
-      },
-      "group": "Questions 36–40: Choose the correct letter, A, B or C.",
-      "options": [
-        "It is convenient.",
-        "It makes it harder to hide illegal income.",
-        "It protects personal privacy."
-      ]
+        "quote": "analyse customers' habits"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-07",
-      "type": "mcq",
-      "prompt": "Who may find digital payment difficult?",
-      "answer": "elderly people and people on low incomes",
-      "explanationVi": "Người cao tuổi và thu nhập thấp.",
+      "key": "t1-iu-lcashless-lectureh-08",
+      "prompt": "People may spend more by card because the money does not leave their ___.",
+      "type": "form_completion",
+      "answer": [
+        "hands"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Không thấy tiền rời tay.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s6",
-        "quote": "Elderly people and those on low incomes"
-      },
-      "options": [
-        "young people",
-        "elderly people and people on low incomes",
-        "business owners"
-      ]
+        "ref": "s7",
+        "quote": "they do not see the money leaving their hands"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-08",
-      "type": "mcq",
-      "prompt": "What problem can a power failure cause?",
-      "answer": "It becomes impossible to buy anything.",
-      "explanationVi": "Không thể mua gì.",
-      "skillTags": [
-        "listening.mcq",
-        "listening.paraphrase"
+      "key": "t1-iu-lcashless-lectureh-09",
+      "prompt": "The use of cash is falling faster as banks shut ___.",
+      "type": "form_completion",
+      "answer": [
+        "branches"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "it impossible to buy anything"
-      },
-      "options": [
-        "Prices rise.",
-        "It becomes impossible to buy anything.",
-        "Cards stop working permanently."
-      ]
-    },
-    {
-      "key": "t1-iu-lcashless-lecture-09",
-      "type": "mcq",
-      "prompt": "What have some governments done to protect cash?",
-      "answer": "required shops to accept cash",
-      "explanationVi": "Yêu cầu cửa hàng nhận tiền mặt.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đóng chi nhánh.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "laws requiring shops to accept cash"
-      },
-      "options": [
-        "banned cards",
-        "required shops to accept cash",
-        "printed more notes"
-      ]
+        "quote": "Banks, for their part, have been closing branches"
+      }
     },
     {
-      "key": "t1-iu-lcashless-lecture-10",
-      "type": "mcq",
-      "prompt": "What do most experts predict about cash?",
-      "answer": "Its role will shrink but it will not disappear.",
-      "explanationVi": "Dự đoán: vai trò thu hẹp.",
+      "key": "t1-iu-lcashless-lectureh-10",
+      "prompt": "The written report should be about ___ words long.",
+      "type": "form_completion",
+      "answer": [
+        "1500",
+        "1,500"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Fifteen hundred = 1500.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s8",
-        "quote": "cash will not disappear entirely"
-      },
-      "options": [
-        "It will disappear soon.",
-        "Its role will shrink but it will not disappear.",
-        "Its role will grow."
-      ]
+        "ref": "s9",
+        "quote": "a report of fifteen hundred words"
+      }
     }
   ]
 }

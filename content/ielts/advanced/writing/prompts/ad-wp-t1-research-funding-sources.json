@@ -1,0 +1,66 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "advanced",
+  "slug": "ad-wp-t1-research-funding-sources",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Who pays for research",
+  "position": 42,
+  "text": "The bar chart shows how spending on research was divided between three sources of funding in four fields in one country in a single year.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "bar",
+    "caption": "Sources of research funding in four fields",
+    "unit": "% of spending in each field",
+    "headers": [
+      "Field",
+      "Government",
+      "Industry",
+      "Charities"
+    ],
+    "rows": [
+      [
+        "Medicine",
+        "38",
+        "41",
+        "21"
+      ],
+      [
+        "Engineering",
+        "29",
+        "67",
+        "4"
+      ],
+      [
+        "Environment",
+        "64",
+        "22",
+        "14"
+      ],
+      [
+        "Humanities",
+        "79",
+        "3",
+        "18"
+      ]
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

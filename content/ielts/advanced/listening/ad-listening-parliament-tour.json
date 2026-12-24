@@ -29,47 +29,52 @@
       {
         "id": "s1",
         "speaker": "guide",
-        "text": "Welcome to the Old Parliament Building, and thank you for joining this morning's tour. My name is Helen and I'll be your guide."
+        "text": "Welcome to the Old Parliament Building, and thank you for joining this morning's tour. My name is Helen and I'll be your guide. The tour takes about an hour, and there are places to sit along the way if anyone needs them. My aunt used to work here as a clerk, so I grew up hearing stories about the place."
       },
       {
         "id": "s2",
         "speaker": "guide",
-        "text": "The building was completed in 1888, after eleven years of construction. It was designed by a local architect, who modelled the great hall on a medieval cathedral."
+        "text": "The building was completed in 1888, after eleven years of construction. It was designed by a local architect, who modelled the great hall on a medieval cathedral. Money ran out twice during the work, which is one reason it took so long. The clock on the tower was added later and still has to be wound by hand every week."
       },
       {
         "id": "s3",
         "speaker": "guide",
-        "text": "We'll begin in the entrance hall, where you can see portraits of the first speakers. Please do not use flash photography, because it can damage the paintings."
+        "text": "We'll begin in the entrance hall, where you can see portraits of the first speakers. Please do not use flash photography, because it can damage the paintings. The one on the far left was painted from memory after the sitter's death, and his family are said to have disliked it."
       },
       {
         "id": "s4",
         "speaker": "guide",
-        "text": "From here we move to the debating chamber, which seats two hundred and forty members. Notice that the benches are green, a tradition that began because green was considered restful for the eyes."
+        "text": "From here we move to the debating chamber, which seats two hundred and forty members. Notice that the benches are green, a tradition that began because green was considered restful for the eyes. The members still vote by standing up, so a count can take some time on a close question. Above them is the public gallery, where anyone may sit and listen when the house is meeting. Each seat is numbered, and members traditionally keep the same one for the whole term."
       },
       {
         "id": "s5",
         "speaker": "guide",
-        "text": "Unlike many parliaments, this chamber has no central aisle. The government and the opposition sit facing each other, and the gap between them is exactly two sword lengths, a reminder of earlier, less peaceful times."
+        "text": "Unlike many parliaments, this chamber has no central aisle. The government and the opposition sit facing each other, and the gap between them is exactly two sword lengths, a reminder of earlier, less peaceful times. Members are not allowed to cross the line during a debate, and the rule is still enforced."
       },
       {
         "id": "s6",
         "speaker": "guide",
-        "text": "After the chamber, we'll visit the library on the second floor. It holds over three hundred thousand volumes and is open to members of the public by appointment."
+        "text": "After the chamber, we'll visit the library on the second floor. It holds over three hundred thousand volumes and is open to members of the public by appointment. Researchers come from all over the country to read the old records, and the staff can usually find a document within a day. The reading room is particularly beautiful in the afternoon light."
       },
       {
         "id": "s7",
         "speaker": "guide",
-        "text": "The tour will finish in the garden, where there is a small café. Tours run every day except Sundays, and tickets cost eight pounds for adults. Children under twelve and students are admitted free."
+        "text": "The tour will finish in the garden, where there is a small café. Tours run every day except Sundays, and tickets cost eight pounds for adults. Children under twelve and students are admitted free. The café's lemon cake has its own following, I should warn you. Group bookings of fifteen or more need to be made a week ahead."
       },
       {
         "id": "s8",
         "speaker": "guide",
-        "text": "Finally, a quick note about safety. In the event of a fire alarm, please follow the green signs to the garden and wait there. The toilets are located behind the entrance hall."
+        "text": "Finally, a quick note about safety. In the event of a fire alarm, please follow the green signs to the garden and wait there. The toilets are located behind the entrance hall. Please don't go back for your belongings."
       },
       {
         "id": "s9",
         "speaker": "guide",
-        "text": "Please keep together and ask me any questions along the way. Shall we begin?"
+        "text": "Please keep together and ask me any questions along the way. Shall we begin? I'll begin by saying a word about the floor you're standing on, which contains stone from every district in the country."
+      },
+      {
+        "id": "s10",
+        "speaker": "guide",
+        "text": "While we walk to the first room, a little about who works here today. Although the main sittings moved to a modern building some years ago, committees still meet here, so you may see officials hurrying past with folders. Please let them through. Schools also use the old chamber for practice debates, and there's one this afternoon, which is why some of the desks have name cards on them. Do leave those where they are. And watch the third step on the main stair, which is worn and slightly lower than the others."
       }
     ]
   },
@@ -123,201 +128,213 @@
   },
   "questions": [
     {
-      "key": "ad-lparliament-tour-01",
-      "type": "sentence_completion",
-      "prompt": "The building was completed in ___.",
+      "key": "ad-lparliament-tourh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The building was finished in ___.",
       "answer": [
         "1888"
       ],
-      "explanationVi": "năm 1888.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sau 11 năm.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "completed in 1888"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "ad-lparliament-tour-02",
-      "type": "sentence_completion",
-      "prompt": "Construction took ___ years.",
-      "answer": [
-        "11",
-        "eleven"
+      "key": "ad-lparliament-tourh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What partly explains the long construction?",
+      "answer": "Funds were exhausted twice.",
+      "options": [
+        "Funds were exhausted twice.",
+        "The architect was replaced twice.",
+        "A fire damaged the great hall."
       ],
-      "explanationVi": "mười một năm.",
+      "explanationVi": "Hết tiền hai lần.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "after eleven years of construction"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "Money ran out twice"
+      }
     },
     {
-      "key": "ad-lparliament-tour-03",
-      "type": "sentence_completion",
-      "prompt": "The great hall was modelled on a medieval ___.",
-      "answer": [
-        "cathedral"
+      "key": "ad-lparliament-tourh-03",
+      "prompt": "What is said about one of the portraits?",
+      "type": "mcq",
+      "answer": "It was painted after the person had died.",
+      "options": [
+        "It was damaged by visitors using flash.",
+        "It was painted after the person had died.",
+        "It was a favourite of the sitter's family."
       ],
-      "explanationVi": "nhà thờ lớn thời Trung cổ.",
+      "explanationVi": "Vẽ từ trí nhớ.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "modelled the great hall on a medieval cathedral"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ad-lparliament-tour-04",
-      "type": "sentence_completion",
-      "prompt": "Flash photography can damage the ___.",
-      "answer": [
-        "paintings"
-      ],
-      "explanationVi": "làm hỏng tranh.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "it can damage the paintings"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "after the sitter's death"
+      }
     },
     {
-      "key": "ad-lparliament-tour-05",
-      "type": "sentence_completion",
+      "key": "ad-lparliament-tourh-04",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
       "prompt": "The debating chamber seats ___ members.",
       "answer": [
-        "240",
-        "two hundred and forty"
+        "240"
       ],
-      "explanationVi": "hai trăm bốn mươi.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "240.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "seats two hundred and forty members"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "two hundred and forty members"
+      }
     },
     {
-      "key": "ad-lparliament-tour-06",
+      "key": "ad-lparliament-tourh-05",
       "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
       "prompt": "Why are the benches green?",
-      "answer": "It was considered restful for the eyes.",
-      "explanationVi": "Màu xanh dịu mắt.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "The colour was thought easy on the eyes.",
+      "options": [
+        "The colour was thought easy on the eyes.",
+        "It was the cheapest cloth available then.",
+        "It was the colour of the first government's party."
       ],
-      "difficulty": 2,
+      "explanationVi": "Dễ chịu cho mắt.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "green was considered restful for the eyes"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "It is cheap.",
-        "It was considered restful for the eyes.",
-        "It matches the painting."
-      ]
+        "quote": "restful for the eyes"
+      }
     },
     {
-      "key": "ad-lparliament-tour-07",
-      "type": "mcq",
-      "prompt": "What is unusual about the chamber?",
-      "answer": "It has no central aisle.",
-      "explanationVi": "Không có lối đi giữa.",
+      "key": "ad-lparliament-tourh-06",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The space between the two sides equals two ___ lengths.",
+      "answer": [
+        "sword"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hai chiều dài kiếm.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s5",
-        "quote": "this chamber has no central aisle"
-      },
-      "options": [
-        "It has no central aisle.",
-        "It has no windows.",
-        "It has no seats."
-      ]
+        "quote": "exactly two sword lengths"
+      }
     },
     {
-      "key": "ad-lparliament-tour-08",
-      "type": "mcq",
-      "prompt": "The library is open to the public",
-      "answer": "by appointment",
-      "explanationVi": "Cần hẹn trước.",
+      "key": "ad-lparliament-tourh-07",
+      "prompt": "The library is on the ___ floor.",
+      "type": "form_completion",
+      "answer": [
+        "second"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tầng hai.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
-        "quote": "by appointment"
-      },
-      "options": [
-        "every day",
-        "by appointment",
-        "on Sundays only"
-      ]
+        "quote": "on the second floor"
+      }
     },
     {
-      "key": "ad-lparliament-tour-09",
+      "key": "ad-lparliament-tourh-08",
       "type": "mcq",
-      "prompt": "Which people are admitted free?",
-      "answer": "children under twelve and students",
-      "explanationVi": "Trẻ em dưới 12 và sinh viên.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What must visitors do to use the library?",
+      "answer": "arrange it in advance",
+      "options": [
+        "show proof of research",
+        "arrange it in advance",
+        "pay a small entrance fee"
+      ],
+      "explanationVi": "Phải hẹn.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "by appointment"
+      }
+    },
+    {
+      "key": "ad-lparliament-tourh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Adult tickets cost £___.",
+      "answer": [
+        "8",
+        "eight"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Tám bảng.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "Children under twelve and students are admitted free"
-      },
-      "options": [
-        "adults",
-        "children under twelve and students",
-        "retired people"
-      ]
+        "quote": "tickets cost eight pounds for adults"
+      }
     },
     {
-      "key": "ad-lparliament-tour-10",
+      "key": "ad-lparliament-tourh-10",
       "type": "mcq",
-      "prompt": "If the fire alarm sounds, visitors should",
-      "answer": "go to the garden",
-      "explanationVi": "Theo biển xanh ra vườn.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "follow the green signs to the garden"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why are there name cards on some desks?",
+      "answer": "for a school debate that day",
       "options": [
-        "leave by the front door",
-        "go to the garden",
-        "return to the chamber"
-      ]
+        "for a committee meeting that morning",
+        "for a tour group",
+        "for a school debate that day"
+      ],
+      "explanationVi": "Học sinh tập tranh luận.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s10",
+        "quote": "there's one this afternoon"
+      }
     }
   ]
 }

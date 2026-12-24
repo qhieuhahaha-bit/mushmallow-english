@@ -1,0 +1,61 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "beginner",
+  "slug": "ib-wp-t1-household-water",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Water use at home",
+  "position": 43,
+  "text": "The pie charts show how water was used in the average home in one country in 1990 and in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "pie",
+    "caption": "How water was used in the average home",
+    "unit": "%",
+    "headers": [
+      "Use",
+      "1990",
+      "2020"
+    ],
+    "rows": [
+      [
+        "Bathroom",
+        "45",
+        "50"
+      ],
+      [
+        "Washing clothes",
+        "25",
+        "15"
+      ],
+      [
+        "Kitchen",
+        "20",
+        "20"
+      ],
+      [
+        "Garden",
+        "10",
+        "15"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

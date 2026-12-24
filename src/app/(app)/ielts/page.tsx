@@ -16,7 +16,7 @@ export default function IeltsPage() {
       <PageHeader
         eyebrow="IELTS Academy"
         title="Luyện thi IELTS theo 4 cấp độ"
-        description="Mỗi cấp gồm Vocabulary, Grammar, Listening, Reading, Writing, Speaking. Phần phát âm IPA có ở hai cấp dưới band 6.0."
+        description="Mỗi cấp gồm Phát âm IPA, Vocabulary, Grammar, Listening, Reading, Writing, Speaking."
       />
       <ol className="grid gap-4 md:grid-cols-2">
         {IELTS_LEVELS.map((level, i) => {

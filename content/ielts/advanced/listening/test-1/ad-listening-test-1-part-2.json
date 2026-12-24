@@ -29,47 +29,47 @@
       {
         "id": "s1",
         "speaker": "guide",
-        "text": "Welcome to the Old Parliament Building, and thank you for joining this morning's tour. My name is Helen and I'll be your guide."
+        "text": "Welcome to the Old Parliament Building, and thank you for joining this morning's tour. My name is Helen and I'll be your guide. The tour lasts about an hour, and there are several flights of stairs, so if anyone would prefer to use the lift, do tell me now. Some of you have told me you've visited before; I hope there will still be something new for you."
       },
       {
         "id": "s2",
         "speaker": "guide",
-        "text": "The building was completed in 1888, after eleven years of construction. It was designed by a local architect, who modelled the great hall on a medieval cathedral."
+        "text": "The building was completed in 1888, after eleven years of construction. It was designed by a local architect, who modelled the great hall on a medieval cathedral. The project ran badly over budget, which caused a public quarrel at the time, although few people today would say the money was wasted. Stone for the front was brought from a quarry some distance away, while the timber inside came from local forests. The architect never saw it finished, unfortunately, and his former assistant oversaw the final two years."
       },
       {
         "id": "s3",
         "speaker": "guide",
-        "text": "We'll begin in the entrance hall, where you can see portraits of the first speakers. Please do not use flash photography, because it can damage the paintings."
+        "text": "We'll begin in the entrance hall, where you can see portraits of the first speakers. Please do not use flash photography, because it can damage the paintings. You'll notice that one frame is empty. That portrait is away being restored, and it's expected back next year. The speakers, by the way, are not in order of date; they were hung wherever they fitted when the hall was last redecorated."
       },
       {
         "id": "s4",
         "speaker": "guide",
-        "text": "From here we move to the debating chamber, which seats two hundred and forty members. Notice that the benches are green, a tradition that began because green was considered restful for the eyes."
+        "text": "From here we move to the debating chamber, which seats two hundred and forty members. Notice that the benches are green, a tradition that began because green was considered restful for the eyes. Members don't have individual desks, and on important days there isn't room for all of them, so some have to stand at the back. Please don't sit on them, tempting as it is after the stairs, because the leather is original and rather fragile. Each seat once had a small drawer underneath for papers, and a few of these can still be opened."
       },
       {
         "id": "s5",
         "speaker": "guide",
-        "text": "Unlike many parliaments, this chamber has no central aisle. The government and the opposition sit facing each other, and the gap between them is exactly two sword lengths, a reminder of earlier, less peaceful times."
+        "text": "Unlike many parliaments, this chamber has no central aisle. The government and the opposition sit facing each other, and the gap between them is exactly two sword lengths, a reminder of earlier, less peaceful times. In practice the rule today is simply that nobody crosses that space while someone is speaking. I'm told visitors often try to step across it, so consider yourselves warned."
       },
       {
         "id": "s6",
         "speaker": "guide",
-        "text": "After the chamber, we'll visit the library on the second floor. It holds over three hundred thousand volumes and is open to members of the public by appointment."
+        "text": "After the chamber, we'll visit the library on the second floor. It holds over three hundred thousand volumes and is open to members of the public by appointment. Researchers use it regularly, and many of the older records have been copied so that they can be read without handling the originals. The room itself is worth a few minutes of your time for the painted ceiling, which shows the rivers of the region. Its oldest item is a handwritten record of the very first sitting, which is displayed in a case with the light kept deliberately low."
       },
       {
         "id": "s7",
         "speaker": "guide",
-        "text": "The tour will finish in the garden, where there is a small café. Tours run every day except Sundays, and tickets cost eight pounds for adults. Children under twelve and students are admitted free."
+        "text": "The tour will finish in the garden, where there is a small café. Tours run every day except Sundays, and tickets cost eight pounds for adults. Children under twelve and students are admitted free. The café closes half an hour before the last tour ends, so if you want a drink, don't linger too long in the library. Guided tours in other languages can be arranged for groups, provided we're given reasonable notice. The garden itself is free to enter, even if you aren't taking the tour, and it's popular with office workers at lunchtime."
       },
       {
         "id": "s8",
         "speaker": "guide",
-        "text": "Finally, a quick note about safety. In the event of a fire alarm, please follow the green signs to the garden and wait there. The toilets are located behind the entrance hall."
+        "text": "Finally, a quick note about safety. In the event of a fire alarm, please follow the green signs to the garden and wait there. The toilets are located behind the entrance hall. There's a drill about once a month, usually early in the morning, so it's unlikely that we'll be interrupted. Don't stop to collect bags or coats, and don't use the lift."
       },
       {
         "id": "s9",
         "speaker": "guide",
-        "text": "Please keep together and ask me any questions along the way. Shall we begin?"
+        "text": "Please keep together and ask me any questions along the way. Shall we begin? And if you become separated from the group, any member of staff in a blue jacket will bring you back to us."
       }
     ]
   },
@@ -123,201 +123,209 @@
   },
   "questions": [
     {
-      "key": "t1-ad-lparliament-tour-01",
-      "type": "sentence_completion",
-      "prompt": "The building was completed in ___.",
-      "answer": [
-        "1888"
+      "key": "t1-ad-lparliament-tourh-01",
+      "type": "mcq",
+      "group": "Questions 11–16: Choose the correct letter, A, B or C.",
+      "prompt": "What does the guide say about the cost of the building?",
+      "answer": "It caused controversy while the work was going on.",
+      "options": [
+        "It caused controversy while the work was going on.",
+        "It was less than had been planned.",
+        "It is still criticised by local people today."
       ],
-      "explanationVi": "năm 1888.",
+      "explanationVi": "Vượt ngân sách gây cãi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "completed in 1888"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+        "quote": "which caused a public quarrel at the time"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-02",
-      "type": "sentence_completion",
-      "prompt": "Construction took ___ years.",
-      "answer": [
-        "11",
-        "eleven"
+      "key": "t1-ad-lparliament-tourh-02",
+      "prompt": "Why is there an empty frame?",
+      "type": "mcq",
+      "answer": "A picture is being repaired.",
+      "options": [
+        "A portrait was never painted.",
+        "The picture has been moved to the library.",
+        "A picture is being repaired."
       ],
-      "explanationVi": "mười một năm.",
+      "explanationVi": "\"restored\" = repaired.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "after eleven years of construction"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ad-lparliament-tour-03",
-      "type": "sentence_completion",
-      "prompt": "The great hall was modelled on a medieval ___.",
-      "answer": [
-        "cathedral"
-      ],
-      "explanationVi": "nhà thờ lớn thời Trung cổ.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "modelled the great hall on a medieval cathedral"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ad-lparliament-tour-04",
-      "type": "sentence_completion",
-      "prompt": "Flash photography can damage the ___.",
-      "answer": [
-        "paintings"
-      ],
-      "explanationVi": "làm hỏng tranh.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "it can damage the paintings"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "That portrait is away being restored"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-05",
-      "type": "sentence_completion",
-      "prompt": "The debating chamber seats ___ members.",
-      "answer": [
-        "240",
-        "two hundred and forty"
-      ],
-      "explanationVi": "hai trăm bốn mươi.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "seats two hundred and forty members"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ad-lparliament-tour-06",
+      "key": "t1-ad-lparliament-tourh-03",
+      "prompt": "What happens to some members on busy days?",
       "type": "mcq",
-      "prompt": "Why are the benches green?",
-      "answer": "It was considered restful for the eyes.",
-      "explanationVi": "Màu xanh dịu mắt.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "green was considered restful for the eyes"
-      },
-      "group": "Questions 16–20: Choose the correct letter, A, B or C.",
+      "answer": "They cannot find a seat.",
       "options": [
-        "It is cheap.",
-        "It was considered restful for the eyes.",
-        "It matches the painting."
-      ]
+        "They cannot find a seat.",
+        "They vote from the gallery.",
+        "They share desks."
+      ],
+      "explanationVi": "Không đủ chỗ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "some have to stand at the back"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-07",
+      "key": "t1-ad-lparliament-tourh-04",
+      "prompt": "What does the gap between the two sides represent today?",
       "type": "mcq",
-      "prompt": "What is unusual about the chamber?",
-      "answer": "It has no central aisle.",
-      "explanationVi": "Không có lối đi giữa.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "an area not to be crossed during speeches",
+      "options": [
+        "an area not to be crossed during speeches",
+        "a passage left free for visitors on tours",
+        "a space for voting"
       ],
-      "difficulty": 2,
+      "explanationVi": "Quy tắc hiện nay.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s5",
-        "quote": "this chamber has no central aisle"
-      },
-      "options": [
-        "It has no central aisle.",
-        "It has no windows.",
-        "It has no seats."
-      ]
+        "quote": "nobody crosses that space while someone is speaking"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-08",
+      "key": "t1-ad-lparliament-tourh-05",
+      "prompt": "Why have older records been copied?",
       "type": "mcq",
-      "prompt": "The library is open to the public",
-      "answer": "by appointment",
-      "explanationVi": "Cần hẹn trước.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "to avoid damage to the originals",
+      "options": [
+        "to sell them to researchers",
+        "to avoid damage to the originals",
+        "because the originals are unreadable"
       ],
-      "difficulty": 2,
+      "explanationVi": "Bảo vệ bản gốc.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "by appointment"
-      },
-      "options": [
-        "every day",
-        "by appointment",
-        "on Sundays only"
-      ]
+        "quote": "so that they can be read without handling the originals"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-09",
+      "key": "t1-ad-lparliament-tourh-06",
+      "prompt": "What advice is given about the café?",
       "type": "mcq",
-      "prompt": "Which people are admitted free?",
-      "answer": "children under twelve and students",
-      "explanationVi": "Trẻ em dưới 12 và sinh viên.",
+      "answer": "Do not stay too long elsewhere if you want something.",
+      "options": [
+        "Book a table before the tour if you are in a large group.",
+        "Do not stay too long elsewhere if you want something.",
+        "Take drinks into the garden only after six."
+      ],
+      "explanationVi": "Đóng trước khi tour cuối kết thúc.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "don't linger too long in the library"
+      }
+    },
+    {
+      "key": "t1-ad-lparliament-tourh-07",
+      "type": "form_completion",
+      "group": "Questions 17–20: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Tours do not run on ___.",
+      "answer": [
+        "Sundays"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"except\".",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "Children under twelve and students are admitted free"
-      },
-      "options": [
-        "adults",
-        "children under twelve and students",
-        "retired people"
-      ]
+        "quote": "Tours run every day except Sundays"
+      }
     },
     {
-      "key": "t1-ad-lparliament-tour-10",
-      "type": "mcq",
-      "prompt": "If the fire alarm sounds, visitors should",
-      "answer": "go to the garden",
-      "explanationVi": "Theo biển xanh ra vườn.",
+      "key": "t1-ad-lparliament-tourh-08",
+      "prompt": "No charge for students or children under ___.",
+      "type": "form_completion",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Dưới 12 tuổi.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Children under twelve and students are admitted free."
+      }
+    },
+    {
+      "key": "t1-ad-lparliament-tourh-09",
+      "prompt": "If an alarm sounds, do not use the ___.",
+      "type": "form_completion",
+      "answer": [
+        "lift"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đi theo biển xanh.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
-        "quote": "follow the green signs to the garden"
-      },
-      "options": [
-        "leave by the front door",
-        "go to the garden",
-        "return to the chamber"
-      ]
+        "quote": "and don't use the lift"
+      }
+    },
+    {
+      "key": "t1-ad-lparliament-tourh-10",
+      "prompt": "Lost visitors will be helped by staff wearing ___ jackets.",
+      "type": "form_completion",
+      "answer": [
+        "blue"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Áo khoác xanh.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "any member of staff in a blue jacket"
+      }
     }
   ]
 }

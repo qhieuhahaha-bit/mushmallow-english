@@ -4,7 +4,7 @@ import { ArrowRight, ClipboardCheck, Timer } from "lucide-react";
 import { ReviewStatusBadge } from "@/components/content/review-status-badge";
 import type { LoadedTest } from "@/lib/content/tests";
 import { TEST_TYPE_LABEL, testHref } from "@/lib/content/tests";
-import type { TestType } from "@/lib/content/schema";
+import type { MockFile, TestType } from "@/lib/content/schema";
 
 export function TestCard({ test }: { test: LoadedTest }) {
   return (
@@ -37,6 +37,25 @@ export function TestCard({ test }: { test: LoadedTest }) {
         className="mt-1 size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5"
         aria-hidden
       />
+    </Link>
+  );
+}
+
+/** A full mock: all four skills, done one after another. */
+export function MockCard({ mock }: { mock: MockFile }) {
+  return (
+    <Link
+      href={`/tests/mock/${mock.slug}`}
+      className="group flex h-full items-start gap-3 rounded-xl border border-sky bg-sky-soft p-4 text-sky-ink transition-opacity outline-none hover:opacity-85 focus-visible:ring-[3px] focus-visible:ring-ring/50"
+    >
+      <span className="min-w-0 flex-1 space-y-1">
+        <span className="block text-sm font-medium">Đủ 4 kỹ năng</span>
+        <span className="block text-lg font-semibold">{mock.title}</span>
+        <span className="flex items-center gap-1 text-sm">
+          <Timer className="size-3.5" aria-hidden /> khoảng 2 giờ 55 phút
+        </span>
+      </span>
+      <ArrowRight className="mt-1 size-4 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden />
     </Link>
   );
 }

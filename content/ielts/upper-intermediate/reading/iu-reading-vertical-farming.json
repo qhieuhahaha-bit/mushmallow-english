@@ -17,31 +17,31 @@
   "timeLimitMin": 20,
   "passage": {
     "title": "Farming in the Sky",
-    "introVi": "Bài đọc khoảng 389 từ về nông nghiệp thẳng đứng, độ khó khá cao.",
+    "introVi": "Bài đọc khoảng 811 từ về nông nghiệp thẳng đứng, độ khó khá cao.",
     "paragraphs": [
       {
         "label": "A",
-        "text": "By 2050, nearly seven in ten people are expected to live in cities, and feeding them will require a radical rethinking of how food is produced. One proposal that has attracted considerable attention is vertical farming: growing crops in stacked layers inside buildings, using artificial light and carefully controlled conditions. Proponents claim that it could provide fresh vegetables year-round without the need for large areas of farmland."
+        "text": "By 2050, nearly seven in ten people are expected to live in cities, and feeding them will require a radical rethinking of how food is produced. One proposal that has attracted considerable attention is vertical farming: growing crops in stacked layers inside buildings, using artificial light and carefully controlled conditions. Proponents claim that it could provide fresh vegetables year-round without the need for large areas of farmland. The idea is not entirely new, since greenhouses have long allowed growers to control temperature, and plants have been raised in water containing nutrients for many decades. What distinguishes a vertical farm is that it does without sunlight and piles one growing surface above another. Sensors measure moisture, temperature and the composition of the air, and computers adjust conditions continuously to suit each crop."
       },
       {
         "label": "B",
-        "text": "The principal appeal lies in resource efficiency. Vertical farms typically recycle water in closed systems, which can reduce consumption by as much as ninety per cent compared with conventional agriculture. Because the plants grow indoors, they are protected from pests and unpredictable weather, so pesticides are largely unnecessary and harvests are more reliable. Moreover, locating farms inside cities shortens the distance between producer and consumer, cutting transport costs and spoilage."
+        "text": "The principal appeal lies in resource efficiency. Vertical farms typically recycle water in closed systems, which can reduce consumption by as much as ninety per cent compared with conventional agriculture. Because the plants grow indoors, they are protected from pests and unpredictable weather, so pesticides are largely unnecessary and harvests are more reliable. Moreover, locating farms inside cities shortens the distance between producer and consumer, cutting transport costs and spoilage. Because every batch grows under the same conditions, a producer can promise a supermarket a fixed quantity on a fixed date, which is difficult in open fields. The crops can be harvested many times a year and often need no washing before they are eaten. Land that is not required for salad could in principle be returned to nature, although whether this would actually happen depends on decisions made by landowners and governments."
       },
       {
         "label": "C",
-        "text": "Critics, however, point to the energy demands of such operations. Artificial lighting and climate control require large amounts of electricity, and unless this comes from renewable sources, the environmental benefits may be offset by higher carbon emissions. Several well-funded companies have already closed, in part because their running costs exceeded the prices they could charge for lettuce and herbs."
+        "text": "Critics, however, point to the energy demands of such operations. Artificial lighting and climate control require large amounts of electricity, and unless this comes from renewable sources, the environmental benefits may be offset by higher carbon emissions. Several well-funded companies have already closed, in part because their running costs exceeded the prices they could charge for lettuce and herbs. Sunlight, after all, is free to a farmer in a field. Every unit of light used indoors has to be generated, paid for and then removed again as heat by cooling equipment. Electricity prices can change suddenly, and a business with narrow profits may be unable to survive a sharp rise. Building costs are also high, particularly in city centres, where the same space could be rented out as offices or homes."
       },
       {
         "label": "D",
-        "text": "This helps to explain why most vertical farms concentrate on leafy greens and herbs, which grow quickly, need little space and command reasonable prices. Staple crops such as wheat, rice and maize, on which most of the world depends, are far less suitable. They need more light, take longer to mature and are cheap to produce in open fields. Consequently, vertical farming is unlikely to replace traditional agriculture; at best, it may supplement it."
+        "text": "This helps to explain why most vertical farms concentrate on leafy greens and herbs, which grow quickly, need little space and command reasonable prices. Staple crops such as wheat, rice and maize, on which most of the world depends, are far less suitable. They need more light, take longer to mature and are cheap to produce in open fields. Consequently, vertical farming is unlikely to replace traditional agriculture; at best, it may supplement it. Researchers are testing whether strawberries, tomatoes and some medicinal plants can be grown profitably. Fruit is more demanding than lettuce because it requires pollination and a longer period before anything can be sold. Plant breeders may eventually produce shorter varieties that are better suited to shelves, but this would take years, and it would not change the basic fact that bulky, inexpensive crops make poor use of costly indoor space."
       },
       {
         "label": "E",
-        "text": "Nevertheless, supporters argue that costs will fall as technology improves. Advances in energy-efficient LED lighting and automation have already lowered expenses, and some projects are experimenting with waste heat from nearby factories or with rooftop solar panels. If these trends continue, urban farming could become a valuable part of a varied food system, particularly in regions where land is scarce, such as densely populated island nations."
+        "text": "Nevertheless, supporters argue that costs will fall as technology improves. Advances in energy-efficient LED lighting and automation have already lowered expenses, and some projects are experimenting with waste heat from nearby factories or with rooftop solar panels. If these trends continue, urban farming could become a valuable part of a varied food system, particularly in regions where land is scarce, such as densely populated island nations. Location may prove decisive. A farm in a desert or in a very cold region, where fresh produce must otherwise be flown in, can charge prices that would be impossible elsewhere. Some governments that depend heavily on imported food regard such facilities as a form of insurance and are prepared to support them. That is a reasonable policy aim, but it should be distinguished from the claim that the technology is already competitive."
       },
       {
         "label": "F",
-        "text": "Whatever its commercial future, vertical farming has already encouraged a wider discussion about the food we eat and the places where we grow it. Planners, engineers and farmers are now working together in ways that were rare a decade ago, and the ideas developed in laboratories may eventually benefit conventional farms as well."
+        "text": "Whatever its commercial future, vertical farming has already encouraged a wider discussion about the food we eat and the places where we grow it. Planners, engineers and farmers are now working together in ways that were rare a decade ago, and the ideas developed in laboratories may eventually benefit conventional farms as well. Techniques for measuring exactly what a plant needs, for instance, could help outdoor growers to apply less fertiliser and water. At the same time, observers warn against allowing an attractive image of shining indoor gardens to draw attention and money away from less fashionable improvements in soil care, storage and rural transport. A sensible food strategy is likely to judge each method by what it delivers and at what cost."
       }
     ]
   },
@@ -152,234 +152,268 @@
   },
   "questions": [
     {
-      "key": "iu-r01-01",
+      "key": "iu-r01h-01",
       "type": "matching_headings",
+      "group": "Choose the correct heading for each paragraph.",
       "prompt": "Paragraph A",
-      "answer": "An idea for feeding growing cities",
-      "explanationVi": "Đoạn A giới thiệu nông nghiệp thẳng đứng như đề xuất nuôi dân đô thị.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
+      "answer": "Growing food in stacked rooms",
       "options": [
-        "The limits of what can be grown",
-        "Why running costs are a problem",
-        "A solution based on saving resources",
-        "Hopes for a cheaper future",
-        "An idea for feeding growing cities",
-        "Wider benefits beyond the farms themselves",
-        "The history of farming in cities"
+        "A narrow range of suitable crops",
+        "Exporting lettuce abroad",
+        "Growing food in stacked rooms",
+        "Robots replace farm workers",
+        "Savings in water and distance",
+        "The cost of replacing the sun",
+        "The dangers of pesticides",
+        "Where falling costs could make it worthwhile"
       ],
-      "group": "Questions 1–5: Choose the correct heading for paragraphs A–E from the list of headings. (There are more headings than paragraphs.)"
-    },
-    {
-      "key": "iu-r01-02",
-      "type": "matching_headings",
-      "prompt": "Paragraph B",
-      "answer": "A solution based on saving resources",
-      "explanationVi": "Đoạn B: tiết kiệm nước, giảm thuốc trừ sâu và chi phí vận chuyển.",
+      "explanationVi": "Ý chính đoạn A.",
       "skillTags": [
-        "reading.headings"
+        "reading.matching_headings"
       ],
-      "difficulty": 4,
-      "options": [
-        "The limits of what can be grown",
-        "Why running costs are a problem",
-        "A solution based on saving resources",
-        "Hopes for a cheaper future",
-        "An idea for feeding growing cities",
-        "Wider benefits beyond the farms themselves",
-        "The history of farming in cities"
-      ]
-    },
-    {
-      "key": "iu-r01-03",
-      "type": "matching_headings",
-      "prompt": "Paragraph C",
-      "answer": "Why running costs are a problem",
-      "explanationVi": "Đoạn C: nhu cầu điện lớn, chi phí vận hành cao.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The limits of what can be grown",
-        "Why running costs are a problem",
-        "A solution based on saving resources",
-        "Hopes for a cheaper future",
-        "An idea for feeding growing cities",
-        "Wider benefits beyond the farms themselves",
-        "The history of farming in cities"
-      ]
-    },
-    {
-      "key": "iu-r01-04",
-      "type": "matching_headings",
-      "prompt": "Paragraph D",
-      "answer": "The limits of what can be grown",
-      "explanationVi": "Đoạn D: chủ yếu rau lá, khó trồng lúa mì, gạo, ngô.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The limits of what can be grown",
-        "Why running costs are a problem",
-        "A solution based on saving resources",
-        "Hopes for a cheaper future",
-        "An idea for feeding growing cities",
-        "Wider benefits beyond the farms themselves",
-        "The history of farming in cities"
-      ]
-    },
-    {
-      "key": "iu-r01-05",
-      "type": "matching_headings",
-      "prompt": "Paragraph E",
-      "answer": "Hopes for a cheaper future",
-      "explanationVi": "Đoạn E: chi phí sẽ giảm nhờ công nghệ.",
-      "skillTags": [
-        "reading.headings"
-      ],
-      "difficulty": 4,
-      "options": [
-        "The limits of what can be grown",
-        "Why running costs are a problem",
-        "A solution based on saving resources",
-        "Hopes for a cheaper future",
-        "An idea for feeding growing cities",
-        "Wider benefits beyond the farms themselves",
-        "The history of farming in cities"
-      ]
-    },
-    {
-      "key": "iu-r01-06",
-      "type": "tfng",
-      "prompt": "Pesticides are largely unnecessary in vertical farms.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn B: pesticides are largely unnecessary.",
-      "skillTags": [
-        "reading.tfng"
-      ],
-      "difficulty": 4,
-      "group": "Questions 6–9: Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "difficulty": 3,
       "evidence": {
-        "ref": "B",
-        "quote": "pesticides are largely unnecessary"
+        "ref": "A",
+        "quote": "growing crops in stacked layers"
       }
     },
     {
-      "key": "iu-r01-07",
-      "type": "tfng",
-      "prompt": "Several vertical farming companies have stopped operating.",
-      "answer": "TRUE",
-      "explanationVi": "Đoạn C: Several well-funded companies have already closed.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "iu-r01h-02",
+      "prompt": "Paragraph B",
+      "type": "matching_headings",
+      "answer": "Savings in water and distance",
+      "options": [
+        "A narrow range of suitable crops",
+        "Exporting lettuce abroad",
+        "Growing food in stacked rooms",
+        "Robots replace farm workers",
+        "Savings in water and distance",
+        "The cost of replacing the sun",
+        "The dangers of pesticides",
+        "Where falling costs could make it worthwhile"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn B.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The principal appeal lies in resource efficiency."
+      }
+    },
+    {
+      "key": "iu-r01h-03",
+      "prompt": "Paragraph C",
+      "type": "matching_headings",
+      "answer": "The cost of replacing the sun",
+      "options": [
+        "A narrow range of suitable crops",
+        "Exporting lettuce abroad",
+        "Growing food in stacked rooms",
+        "Robots replace farm workers",
+        "Savings in water and distance",
+        "The cost of replacing the sun",
+        "The dangers of pesticides",
+        "Where falling costs could make it worthwhile"
+      ],
+      "explanationVi": "Ý chính đoạn C.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "C",
-        "quote": "Several well-funded companies have already closed"
+        "quote": "point to the energy demands"
       }
     },
     {
-      "key": "iu-r01-08",
-      "type": "tfng",
-      "prompt": "Wheat and rice are well suited to vertical farming.",
-      "answer": "FALSE",
-      "explanationVi": "Đoạn D: far less suitable.",
-      "skillTags": [
-        "reading.tfng"
+      "key": "iu-r01h-04",
+      "prompt": "Paragraph D",
+      "type": "matching_headings",
+      "answer": "A narrow range of suitable crops",
+      "options": [
+        "A narrow range of suitable crops",
+        "Exporting lettuce abroad",
+        "Growing food in stacked rooms",
+        "Robots replace farm workers",
+        "Savings in water and distance",
+        "The cost of replacing the sun",
+        "The dangers of pesticides",
+        "Where falling costs could make it worthwhile"
       ],
-      "difficulty": 4,
+      "explanationVi": "Ý chính đoạn D.",
+      "skillTags": [
+        "reading.matching_headings"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "D",
-        "quote": "far less suitable"
+        "quote": "concentrate on leafy greens and herbs"
       }
     },
     {
-      "key": "iu-r01-09",
-      "type": "tfng",
-      "prompt": "Vertical farming has been tried in Japan.",
-      "answer": "NOT GIVEN",
-      "explanationVi": "Bài không nhắc Nhật Bản.",
+      "key": "iu-r01h-05",
+      "prompt": "Paragraph E",
+      "type": "matching_headings",
+      "answer": "Where falling costs could make it worthwhile",
+      "options": [
+        "A narrow range of suitable crops",
+        "Exporting lettuce abroad",
+        "Growing food in stacked rooms",
+        "Robots replace farm workers",
+        "Savings in water and distance",
+        "The cost of replacing the sun",
+        "The dangers of pesticides",
+        "Where falling costs could make it worthwhile"
+      ],
+      "explanationVi": "Ý chính đoạn E.",
       "skillTags": [
-        "reading.tfng"
+        "reading.matching_headings"
       ],
-      "difficulty": 4
-    },
-    {
-      "key": "iu-r01-10",
-      "type": "sentence_completion",
-      "prompt": "Vertical farms usually recycle water in ___ systems.",
-      "answer": [
-        "closed"
-      ],
-      "explanationVi": "Đoạn B: closed systems.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "closed systems"
-      },
-      "group": "Questions 10–13: Complete the sentences. Write ONE WORD ONLY from the passage for each answer."
-    },
-    {
-      "key": "iu-r01-11",
-      "type": "sentence_completion",
-      "prompt": "Growing crops indoors protects them from pests and unpredictable ___.",
-      "answer": [
-        "weather"
-      ],
-      "explanationVi": "Đoạn B.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "B",
-        "quote": "unpredictable weather"
-      }
-    },
-    {
-      "key": "iu-r01-12",
-      "type": "sentence_completion",
-      "prompt": "Most vertical farms concentrate on leafy greens and ___.",
-      "answer": [
-        "herbs"
-      ],
-      "explanationVi": "Đoạn D.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
-      "evidence": {
-        "ref": "D",
-        "quote": "leafy greens and herbs"
-      }
-    },
-    {
-      "key": "iu-r01-13",
-      "type": "sentence_completion",
-      "prompt": "Some projects are experimenting with ___ heat from nearby factories.",
-      "answer": [
-        "waste"
-      ],
-      "explanationVi": "Đoạn E: waste heat.",
-      "skillTags": [
-        "reading.completion"
-      ],
-      "difficulty": 4,
-      "wordLimit": "ONE WORD ONLY",
+      "difficulty": 3,
       "evidence": {
         "ref": "E",
-        "quote": "waste heat from nearby factories"
+        "quote": "costs will fall as technology improves"
+      }
+    },
+    {
+      "key": "iu-r01h-06",
+      "type": "tfng",
+      "group": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "prompt": "Growing plants in nutrient water is a recent invention.",
+      "answer": "FALSE",
+      "explanationVi": "Đã có nhiều thập kỷ.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "for many decades"
+      }
+    },
+    {
+      "key": "iu-r01h-07",
+      "prompt": "Indoor harvests are more predictable than those outdoors.",
+      "type": "tfng",
+      "answer": "TRUE",
+      "explanationVi": "Đúng.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "harvests are more reliable"
+      }
+    },
+    {
+      "key": "iu-r01h-08",
+      "prompt": "Most vertical farm firms are now profitable.",
+      "type": "tfng",
+      "answer": "NOT GIVEN",
+      "explanationVi": "Không nói đa số.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "have already closed"
+      }
+    },
+    {
+      "key": "iu-r01h-09",
+      "prompt": "Vertical farming is likely to take over from ordinary agriculture.",
+      "type": "tfng",
+      "answer": "FALSE",
+      "explanationVi": "Chỉ bổ sung.",
+      "skillTags": [
+        "reading.tfng"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "unlikely to replace traditional agriculture"
+      }
+    },
+    {
+      "key": "iu-r01h-10",
+      "type": "summary_completion",
+      "group": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage.",
+      "prompt": "Water use can be cut by up to ___ per cent.",
+      "answer": [
+        "ninety",
+        "90"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "90.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "as much as ninety per cent"
+      }
+    },
+    {
+      "key": "iu-r01h-11",
+      "prompt": "Light used indoors must later be removed as ___.",
+      "type": "summary_completion",
+      "answer": [
+        "heat"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Nhiệt.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "removed again as heat"
+      }
+    },
+    {
+      "key": "iu-r01h-12",
+      "prompt": "Fruit needs ___ and a longer wait before sale.",
+      "type": "summary_completion",
+      "answer": [
+        "pollination"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thụ phấn.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "requires pollination"
+      }
+    },
+    {
+      "key": "iu-r01h-13",
+      "prompt": "Some states see these farms as a form of ___.",
+      "type": "summary_completion",
+      "answer": [
+        "insurance"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Bảo hiểm an ninh lương thực.",
+      "skillTags": [
+        "reading.completion",
+        "reading.paraphrase"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "E",
+        "quote": "a form of insurance"
       }
     }
   ]

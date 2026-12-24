@@ -35,87 +35,87 @@
       {
         "id": "s1",
         "speaker": "clerk",
-        "text": "Good afternoon, Lakeside Language School. Can I help you?"
+        "text": "Good afternoon, Lakeside Language School. Can I help you? You've reached the enrolment desk. We're quite busy this week, with the new term coming up, but I've got time now."
       },
       {
         "id": "s2",
         "speaker": "kate",
-        "text": "Yes, hello. I'd like to enrol on an evening course, please. I want to improve my Spanish."
+        "text": "Yes, hello. I'd like to enrol on an evening course, please. I want to improve my Spanish. My company has just started working with a firm in Madrid, and I'd like to be able to do more than order a coffee when I go over there in the spring. I studied it at school too, but that was a very long time ago and I've forgotten most of the grammar."
       },
       {
         "id": "s3",
         "speaker": "clerk",
-        "text": "Certainly. Let me take some details. Can I have your surname, please?"
+        "text": "Certainly. Let me take some details. Can I have your surname, please? If I miss anything, you can always change it later when you come in."
       },
       {
         "id": "s4",
         "speaker": "kate",
-        "text": "It's Dalrymple. That's D-A-L-R-Y-M-P-L-E."
+        "text": "It's Dalrymple. That's D-A-L-R-Y-M-P-L-E. People always get it wrong on the phone, so I'm quite used to spelling it out. It's a Scottish name, originally, although my family has lived down here for years."
       },
       {
         "id": "s5",
         "speaker": "clerk",
-        "text": "Thank you. And what level of Spanish are you?"
+        "text": "Thank you. And what level of Spanish are you? We put people into groups according to what they can already do, rather than how long they've studied."
       },
       {
         "id": "s6",
         "speaker": "kate",
-        "text": "I did a beginners' course two years ago, so I think I'm intermediate now."
+        "text": "I did a beginners' course two years ago, so I think I'm intermediate now. I've been keeping it up with an app on the train, although I'm not sure how much that counts. Before that I'd had a few lessons on holiday, but nothing serious."
       },
       {
         "id": "s7",
         "speaker": "clerk",
-        "text": "Then I'd suggest our Tuesday evening class. It runs from half past six until eight o'clock."
+        "text": "Then I'd suggest our Tuesday evening class. It runs from half past six until eight o'clock. We also have a Saturday morning group, but that one is for advanced speakers, and the Thursday class is already full. The teacher is from Valencia and students tend to stay with her from one year to the next."
       },
       {
         "id": "s8",
         "speaker": "kate",
-        "text": "That's ideal. When does it begin?"
+        "text": "That's ideal. When does it begin? I finish work at half past five, so I'll even have time to get something to eat."
       },
       {
         "id": "s9",
         "speaker": "clerk",
-        "text": "The next course starts on the ninth of September and lasts for ten weeks."
+        "text": "The next course starts on the ninth of September and lasts for ten weeks. There's a short break in the middle of the course, when the building is closed for a public holiday. If you miss a week, she puts the materials online so that you can catch up."
       },
       {
         "id": "s10",
         "speaker": "kate",
-        "text": "How much does it cost?"
+        "text": "How much does it cost? My firm might pay some of it, so could you also send me a receipt? I'd heard that some schools charge extra for the exam at the end."
       },
       {
         "id": "s11",
         "speaker": "clerk",
-        "text": "It's two hundred and forty pounds, and that includes the books. If you pay before the end of August, there's a ten per cent discount."
+        "text": "It's two hundred and forty pounds, and that includes the books. If you pay before the end of August, there's a ten per cent discount. Of course, I'll attach one to the email. The discount applies to anyone, so you don't need to be a previous student. There is an exam if you want to take it, but it's optional, and you decide about that in the final month."
       },
       {
         "id": "s12",
         "speaker": "kate",
-        "text": "Oh good, I'll pay by credit card then. Do I need to bring anything on the first night?"
+        "text": "Oh good, I'll pay by credit card then. Do I need to bring anything on the first night? I'd rather do that than send cash in the post."
       },
       {
         "id": "s13",
         "speaker": "clerk",
-        "text": "Just some identification. A passport or a driving licence is fine."
+        "text": "Just some identification. A passport or a driving licence is fine. We have to check who people are before we give them a card for the building, which you'll need after six o'clock. You only have to show it once, on the first evening, and then we keep a note on the system."
       },
       {
         "id": "s14",
         "speaker": "kate",
-        "text": "Great. And is there anywhere to park near the school?"
+        "text": "Great. And is there anywhere to park near the school? I usually cycle, but it's a bit far from my flat, so I might drive some weeks."
       },
       {
         "id": "s15",
         "speaker": "clerk",
-        "text": "There's a small car park behind the building, but it is often full, so I'd recommend using the bus. The number twelve stops right outside."
+        "text": "There's a small car park behind the building, but it is often full, so I'd recommend using the bus. The number twelve stops right outside. The buses run every ten minutes until quite late, so you shouldn't have to wait long going home either. There are also bike racks by the side door, under cover, if you prefer that."
       },
       {
         "id": "s16",
         "speaker": "kate",
-        "text": "Thanks. My phone number is oh seven seven double nine, four six one three."
+        "text": "Thanks. My phone number is oh seven seven double nine, four six one three. It's best to use that one, because I don't often answer my home phone."
       },
       {
         "id": "s17",
         "speaker": "clerk",
-        "text": "Lovely. We'll send you an email to confirm. Thank you for calling."
+        "text": "Lovely. We'll send you an email to confirm. Thank you for calling. And if you have any questions before the course starts, just give us a ring or drop in at reception. You should receive it within a day or two, so do check your junk folder."
       }
     ]
   },
@@ -179,211 +179,210 @@
   },
   "questions": [
     {
-      "key": "t1-ii-llanguage-course-01",
-      "type": "sentence_completion",
+      "key": "t1-ii-llanguage-courseh-01",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why does Kate want to improve her Spanish now?",
+      "answer": "for work connected with a company abroad",
+      "options": [
+        "because she is moving to Spain with her family",
+        "to prepare for an exam",
+        "for work connected with a company abroad"
+      ],
+      "explanationVi": "Công việc, không phải chuyển nhà.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "My company has just started working with a firm in Madrid"
+      }
+    },
+    {
+      "key": "t1-ii-llanguage-courseh-02",
+      "type": "form_completion",
+      "group": "Complete the form. Write ONE WORD AND/OR A NUMBER.",
       "prompt": "Surname: ___",
       "answer": [
         "Dalrymple"
       ],
-      "explanationVi": "D-A-L-R-Y-M-P-L-E.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Đánh vần D-A-L-R-Y-M-P-L-E.",
       "skillTags": [
         "listening.form",
-        "listening.spelling"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
-        "quote": "It's Dalrymple"
-      },
-      "group": "Questions 1–6: Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "It's Dalrymple."
+      }
     },
     {
-      "key": "t1-ii-llanguage-course-02",
-      "type": "sentence_completion",
-      "prompt": "Level of Spanish: ___",
+      "key": "t1-ii-llanguage-courseh-03",
+      "prompt": "Evening recommended: ___",
+      "type": "form_completion",
       "answer": [
-        "intermediate"
+        "Tuesday"
       ],
-      "explanationVi": "Cô nói I think I'm intermediate now. Bẫy: beginners' course là khoá cũ.",
-      "skillTags": [
-        "listening.form"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "I think I'm intermediate now"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-llanguage-course-03",
-      "type": "sentence_completion",
-      "prompt": "Class day: ___",
-      "answer": [
-        "Tuesday",
-        "Tuesdays"
-      ],
-      "explanationVi": "Tuesday evening class.",
-      "skillTags": [
-        "listening.form"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "our Tuesday evening class"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-llanguage-course-04",
-      "type": "sentence_completion",
-      "prompt": "Class finishes at: ___ p.m.",
-      "answer": [
-        "8",
-        "eight",
-        "8.00",
-        "8:00",
-        "8pm"
-      ],
-      "explanationVi": "until eight o'clock.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Thứ Bảy là lớp nâng cao, thứ Năm đã đầy.",
       "skillTags": [
         "listening.form",
-        "listening.time"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "until eight o'clock"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "I'd suggest our Tuesday evening class"
+      }
     },
     {
-      "key": "t1-ii-llanguage-course-05",
-      "type": "sentence_completion",
-      "prompt": "Start date: ___ September",
+      "key": "t1-ii-llanguage-courseh-04",
+      "prompt": "Course begins: ___ September",
+      "type": "form_completion",
       "answer": [
         "9th",
         "9",
-        "ninth",
-        "the 9th",
-        "the ninth"
+        "ninth"
       ],
-      "explanationVi": "starts on the ninth of September.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ngày khai giảng.",
       "skillTags": [
         "listening.form",
-        "listening.dates"
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s9",
-        "quote": "starts on the ninth of September"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "The next course starts on the ninth of September"
+      }
     },
     {
-      "key": "t1-ii-llanguage-course-06",
-      "type": "sentence_completion",
-      "prompt": "Cost of course: £___",
+      "key": "t1-ii-llanguage-courseh-05",
+      "prompt": "Length of course: ___ weeks",
+      "type": "form_completion",
       "answer": [
-        "240",
-        "two hundred and forty",
-        "two hundred forty"
+        "10",
+        "ten"
       ],
-      "explanationVi": "two hundred and forty pounds.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "\"ten weeks\".",
       "skillTags": [
         "listening.form",
-        "listening.numbers"
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "lasts for ten weeks"
+      }
+    },
+    {
+      "key": "t1-ii-llanguage-courseh-06",
+      "prompt": "Fee before discount: £___",
+      "type": "form_completion",
+      "answer": [
+        "240"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Gồm sách; giảm 10% nếu trả sớm.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s11",
-        "quote": "two hundred and forty pounds"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "It's two hundred and forty pounds"
+      }
     },
     {
-      "key": "t1-ii-llanguage-course-07",
+      "key": "t1-ii-llanguage-courseh-07",
       "type": "mcq",
-      "prompt": "What discount can Kate get?",
-      "answer": "10%",
-      "explanationVi": "Trả trước cuối tháng Tám được giảm ten per cent.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Which statement about the exam is correct?",
+      "answer": "Students can choose whether to take it.",
+      "options": [
+        "It must be booked and paid for on the first night.",
+        "Students can choose whether to take it.",
+        "It costs extra and is required."
+      ],
+      "explanationVi": "Thi không bắt buộc.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s11",
-        "quote": "there's a ten per cent discount"
-      },
-      "group": "Questions 7–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "5%",
-        "10%",
-        "20%"
-      ]
+        "quote": "but it's optional"
+      }
     },
     {
-      "key": "t1-ii-llanguage-course-08",
+      "key": "t1-ii-llanguage-courseh-08",
+      "prompt": "Why is identification needed?",
       "type": "mcq",
-      "prompt": "What does Kate need to bring on the first night?",
-      "answer": "identification",
-      "explanationVi": "Chỉ cần giấy tờ tuỳ thân.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "so that a building pass can be issued",
+      "options": [
+        "so that a building pass can be issued",
+        "because the school posts a receipt",
+        "to prove the student qualifies for the discount"
       ],
-      "difficulty": 2,
+      "explanationVi": "Giảm giá áp dụng cho mọi người.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s13",
-        "quote": "Just some identification"
-      },
-      "options": [
-        "a photo",
-        "identification",
-        "her books"
-      ]
+        "quote": "before we give them a card for the building"
+      }
     },
     {
-      "key": "t1-ii-llanguage-course-09",
+      "key": "t1-ii-llanguage-courseh-09",
+      "prompt": "What does the clerk advise about travelling to the school?",
       "type": "mcq",
-      "prompt": "Why does the clerk suggest taking the bus?",
-      "answer": "The car park is often full.",
-      "explanationVi": "Car park behind the building is often full.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "taking a bus because parking is limited",
+      "options": [
+        "taking a bus because parking is limited",
+        "using the car park behind the building",
+        "cycling because there is no bus late at night"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s15",
-        "quote": "it is often full"
-      },
-      "options": [
-        "The car park is often full.",
-        "The school has no car park.",
-        "Parking is expensive."
-      ]
-    },
-    {
-      "key": "t1-ii-llanguage-course-10",
-      "type": "mcq",
-      "prompt": "Which bus stops outside the school?",
-      "answer": "12",
-      "explanationVi": "Number twelve.",
+      "explanationVi": "\"limited parking\" = often full.",
       "skillTags": [
         "listening.mcq",
-        "listening.numbers"
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s15",
-        "quote": "The number twelve stops right outside"
-      },
+        "quote": "but it is often full, so I'd recommend using the bus"
+      }
+    },
+    {
+      "key": "t1-ii-llanguage-courseh-10",
+      "prompt": "What should Kate do with the confirmation email?",
+      "type": "mcq",
+      "answer": "check that it has not been filtered as unwanted mail",
       "options": [
-        "10",
-        "12",
-        "21"
-      ]
+        "print it out and bring it with her on the first evening",
+        "reply to it within a day",
+        "check that it has not been filtered as unwanted mail"
+      ],
+      "explanationVi": "\"junk folder\" = thư rác.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s17",
+        "quote": "so do check your junk folder"
+      }
     }
   ]
 }

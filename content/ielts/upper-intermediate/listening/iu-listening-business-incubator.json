@@ -29,42 +29,47 @@
       {
         "id": "s1",
         "speaker": "guide",
-        "text": "Welcome to the Eastgate Business Incubator. My name is Priya, and I will explain how the programme works."
+        "text": "Welcome to the Eastgate Business Incubator. My name is Priya, and I will explain how the programme works. I manage the programme day to day, and I started a small business of my own before this, which failed, so I hope I can help you avoid a few of my mistakes. This morning is for people who are thinking of applying, so please interrupt whenever something isn't clear."
       },
       {
         "id": "s2",
         "speaker": "guide",
-        "text": "The incubator was founded in 2015 and has supported more than one hundred and twenty new companies. About sixty per cent of them are still trading."
+        "text": "The incubator was founded in 2015 and has supported more than one hundred and twenty new companies. About sixty per cent of them are still trading. It began with four desks in the basement of the old post office, and moved here when the university offered us this floor. Of those that closed, several founders have since started again, and we don't regard that as a failure of the scheme."
       },
       {
         "id": "s3",
         "speaker": "guide",
-        "text": "Each company receives a desk in the shared office for up to eighteen months. Rent is low in the first year and rises gradually in the second."
+        "text": "Each company receives a desk in the shared office for up to eighteen months. Rent is low in the first year and rises gradually in the second. After that, we expect you to move on, because someone else is waiting for your place. The office is open around the clock, and you'll be given a key card. There are lockers for equipment, but we're not responsible for anything left on desks overnight."
       },
       {
         "id": "s4",
         "speaker": "guide",
-        "text": "Every month, there is a workshop on a practical topic such as taxes, hiring, or marketing. Attendance is expected, but you can miss two workshops a year."
+        "text": "Every month, there is a workshop on a practical topic such as taxes, hiring, or marketing. Attendance is expected, but you can miss two workshops a year. These are led by people from outside, such as accountants and lawyers, and they're usually on a Wednesday afternoon. If you do have to miss one, the slides are available, though you won't get the chance to ask your own questions."
       },
       {
         "id": "s5",
         "speaker": "guide",
-        "text": "Each company is also paired with a mentor, an experienced business owner who meets you once a fortnight. Mentors are volunteers, so there is no charge."
+        "text": "Each company is also paired with a mentor, an experienced business owner who meets you once a fortnight. Mentors are volunteers, so there is no charge. We try to match you with someone who knows your kind of market. If the pairing doesn't work, say so; it happens, and nobody will be offended."
       },
       {
         "id": "s6",
         "speaker": "guide",
-        "text": "To apply, you must submit a business plan of no more than ten pages and a short video presentation of three minutes. The deadline is the last Friday of each month."
+        "text": "To apply, you must submit a business plan of no more than ten pages and a short video presentation of three minutes. The deadline is the last Friday of each month. We're not looking for perfect financial forecasts. What we want to see is that you know who your customers are and why they would pay for what you offer. In the video, please speak naturally rather than reading from a script."
       },
       {
         "id": "s7",
         "speaker": "guide",
-        "text": "Applicants are interviewed by a panel of four people. Successful applicants usually hear within a week."
+        "text": "Applicants are interviewed by a panel of four people. Successful applicants usually hear within a week. The interview lasts about half an hour. Expect to be asked what you would do if your first idea didn't work. If you're turned down, we'll tell you why, and you're welcome to apply again three months later."
       },
       {
         "id": "s8",
         "speaker": "guide",
-        "text": "Finally, a reminder that the kitchen and meeting rooms are shared, so please book rooms through the website. Now let's walk round the offices."
+        "text": "Finally, a reminder that the kitchen and meeting rooms are shared, so please book rooms through the website. Now let's walk round the offices. And please wash up your own mugs, which causes more arguments here than anything else. There's a printer by the window, and each company gets a monthly allowance of pages. Right, follow me, and do ask the people at the desks about their experience, as long as they aren't on a call."
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "Before we walk round, let me answer the question I'm usually asked at this point, which is what we take in return. We don't own any part of your company and we don't share in its profits. The programme is funded by the university and the city, which want to see new jobs created locally. What we do ask is that you tell us honestly how you're getting on, including the bad months, and that you give an hour or two to newer members when they need advice. Most people find they learn something themselves by doing it."
       }
     ]
   },
@@ -118,205 +123,219 @@
   },
   "questions": [
     {
-      "key": "iu-lbusiness-incubator-01",
-      "type": "sentence_completion",
-      "prompt": "The incubator was founded in ___.",
-      "answer": [
-        "2015"
-      ],
-      "explanationVi": "Năm 2015.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "founded in 2015"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
-    },
-    {
-      "key": "iu-lbusiness-incubator-02",
-      "type": "sentence_completion",
-      "prompt": "It has supported more than ___ companies.",
-      "answer": [
-        "120",
-        "one hundred and twenty"
-      ],
-      "explanationVi": "Hơn 120.",
-      "skillTags": [
-        "listening.completion",
-        "listening.numbers"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s2",
-        "quote": "more than one hundred and twenty new companies"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "iu-lbusiness-incubator-03",
-      "type": "sentence_completion",
-      "prompt": "About ___ per cent are still trading.",
+      "key": "iu-lbusiness-incubatorh-01",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Proportion of companies still trading: about ___ per cent",
       "answer": [
         "60",
         "sixty"
       ],
-      "explanationVi": "Khoảng 60%.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Sáu mươi.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
-        "quote": "About sixty per cent"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "About sixty per cent of them are still trading."
+      }
     },
     {
-      "key": "iu-lbusiness-incubator-04",
-      "type": "sentence_completion",
-      "prompt": "A company can stay for up to ___ months.",
+      "key": "iu-lbusiness-incubatorh-02",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is said about where the scheme started?",
+      "answer": "It was once in a smaller space elsewhere.",
+      "options": [
+        "It was once in a smaller space elsewhere.",
+        "It has always been in the university building.",
+        "It began in a company office."
+      ],
+      "explanationVi": "Bưu điện cũ.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s2",
+        "quote": "It began with four desks in the basement of the old post office"
+      }
+    },
+    {
+      "key": "iu-lbusiness-incubatorh-03",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Maximum stay at a desk: ___ months",
       "answer": [
         "18",
         "eighteen"
       ],
-      "explanationVi": "Mười tám tháng.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "18 tháng.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
-        "quote": "up to eighteen months"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "for up to eighteen months"
+      }
     },
     {
-      "key": "iu-lbusiness-incubator-05",
-      "type": "sentence_completion",
-      "prompt": "The business plan must be no more than ___ pages.",
+      "key": "iu-lbusiness-incubatorh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What happens to rent?",
+      "answer": "It increases in the second year.",
+      "options": [
+        "It stays the same for eighteen months.",
+        "It is free at first.",
+        "It increases in the second year."
+      ],
+      "explanationVi": "Tăng dần.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "rises gradually in the second"
+      }
+    },
+    {
+      "key": "iu-lbusiness-incubatorh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Workshops that may be missed each year: ___",
+      "answer": [
+        "2",
+        "two"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hai buổi.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "you can miss two workshops a year"
+      }
+    },
+    {
+      "key": "iu-lbusiness-incubatorh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What should a member do if the mentor pairing fails?",
+      "answer": "mention it openly",
+      "options": [
+        "mention it openly",
+        "find a paid adviser",
+        "wait until the year ends"
+      ],
+      "explanationVi": "Cứ nói.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "If the pairing doesn't work, say so"
+      }
+    },
+    {
+      "key": "iu-lbusiness-incubatorh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Longest business plan allowed: ___ pages",
       "answer": [
         "10",
         "ten"
       ],
-      "explanationVi": "Mười trang.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Video 3 phút.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s6",
         "quote": "no more than ten pages"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "iu-lbusiness-incubator-06",
+      "key": "iu-lbusiness-incubatorh-08",
       "type": "mcq",
-      "prompt": "How often do mentors meet each company?",
-      "answer": "once a fortnight",
-      "explanationVi": "Hai tuần một lần.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "once a fortnight"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is most important in an application?",
+      "answer": "understanding the customers",
       "options": [
-        "weekly",
-        "once a fortnight",
-        "monthly"
-      ]
-    },
-    {
-      "key": "iu-lbusiness-incubator-07",
-      "type": "mcq",
-      "prompt": "Why is there no charge for mentors?",
-      "answer": "They are volunteers.",
-      "explanationVi": "Họ là tình nguyện viên.",
-      "skillTags": [
-        "listening.mcq"
+        "accurate financial predictions",
+        "a scripted video",
+        "understanding the customers"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "Mentors are volunteers"
-      },
-      "options": [
-        "They are volunteers.",
-        "The government pays.",
-        "Companies pay later."
-      ]
-    },
-    {
-      "key": "iu-lbusiness-incubator-08",
-      "type": "mcq",
-      "prompt": "How long is the video presentation?",
-      "answer": "three minutes",
-      "explanationVi": "Ba phút.",
+      "explanationVi": "Không cần dự báo hoàn hảo.",
       "skillTags": [
-        "listening.mcq"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "three minutes"
-      },
-      "options": [
-        "three minutes",
-        "five minutes",
-        "ten minutes"
-      ]
+        "quote": "you know who your customers are"
+      }
     },
     {
-      "key": "iu-lbusiness-incubator-09",
-      "type": "mcq",
-      "prompt": "Who interviews applicants?",
-      "answer": "a panel of four people",
-      "explanationVi": "Hội đồng bốn người.",
+      "key": "iu-lbusiness-incubatorh-09",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Rejected applicants may reapply after ___ months.",
+      "answer": [
+        "3",
+        "three"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Ba tháng.",
       "skillTags": [
-        "listening.mcq"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s7",
-        "quote": "a panel of four people"
-      },
-      "options": [
-        "one manager",
-        "a panel of four people",
-        "a mentor"
-      ]
+        "quote": "apply again three months later"
+      }
     },
     {
-      "key": "iu-lbusiness-incubator-10",
+      "key": "iu-lbusiness-incubatorh-10",
       "type": "mcq",
-      "prompt": "How should rooms be booked?",
-      "answer": "through the website",
-      "explanationVi": "Qua website.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "through the website"
-      },
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What does the scheme ask for in return?",
+      "answer": "honest reports and some help to newcomers",
       "options": [
-        "by phone",
-        "through the website",
-        "at reception"
-      ]
+        "part ownership of each successful company",
+        "a small share of future profits",
+        "honest reports and some help to newcomers"
+      ],
+      "explanationVi": "Không lấy cổ phần.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s9",
+        "quote": "tell us honestly how you're getting on"
+      }
     }
   ]
 }

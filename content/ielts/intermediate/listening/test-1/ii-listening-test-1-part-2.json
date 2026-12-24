@@ -29,47 +29,47 @@
       {
         "id": "s1",
         "speaker": "guide",
-        "text": "Good morning, everyone, and welcome to the Riverside Community Garden. My name is Helen, and I'm going to spend the next few minutes explaining how the garden works before we walk round it."
+        "text": "Good morning, everyone, and welcome to the Riverside Community Garden. My name is Helen, and I'm going to spend the next few minutes explaining how the garden works before we walk round it. Please do interrupt if you can't hear me at the back, because the road gets noisy at this time of day. The tour takes about half an hour, and there's tea in the shed afterwards for anyone who'd like to stay."
       },
       {
         "id": "s2",
         "speaker": "guide",
-        "text": "The garden was started eight years ago on a piece of land that used to be a car park. A group of local residents wanted somewhere to grow vegetables, and the council agreed to rent them the land for a very small fee."
+        "text": "The garden was started eight years ago on a piece of land that used to be a car park. A group of local residents wanted somewhere to grow vegetables, and the council agreed to rent them the land for a very small fee. It was covered in cracked concrete and weeds, and people used it mainly to dump old furniture, so clearing it took most of a summer. Several of the people who did that work are still members, and they'll tell you how hard the ground was."
       },
       {
         "id": "s3",
         "speaker": "guide",
-        "text": "Today we have about sixty members. Membership costs twenty-five pounds a year, and that pays for tools, seeds and water. Members can use their own small plot, but they must visit at least twice a month, otherwise the plot is given to someone on the waiting list."
+        "text": "Today we have about sixty members. Membership costs twenty-five pounds a year, and that pays for tools, seeds and water. Members can use their own small plot, but they must visit at least twice a month, otherwise the plot is given to someone on the waiting list. We used to be more relaxed about visiting, but we had plots standing empty while other people waited, which didn't seem fair. We're a mixture of families, retired people and students, and some of us had never grown anything before."
       },
       {
         "id": "s4",
         "speaker": "guide",
-        "text": "The garden is open every day from seven in the morning until sunset. However, the shop, where we sell vegetables and honey, is only open on Saturdays from ten o'clock until two."
+        "text": "The garden is open every day from seven in the morning until sunset. However, the shop, where we sell vegetables and honey, is only open on Saturdays from ten o'clock until two. In winter that means quite short days, so some of our members come in with torches, although I wouldn't recommend it."
       },
       {
         "id": "s5",
         "speaker": "guide",
-        "text": "Now, a few rules. Please don't pick anything unless you are a member, and if you bring children, please make sure they stay on the paths. Dogs are welcome, but they must be kept on a lead because we have a small pond with ducks."
+        "text": "Now, a few rules. Please don't pick anything unless you are a member, and if you bring children, please make sure they stay on the paths. Dogs are welcome, but they must be kept on a lead because we have a small pond with ducks. I know it's tempting when the strawberries are ripe, but somebody has spent months looking after them. If you're a visitor and you're interested in something, just ask a member, and they'll often give you a sample to taste."
       },
       {
         "id": "s6",
         "speaker": "guide",
-        "text": "If you look at the map in your hands, you will see the main entrance at the bottom. Straight ahead is the tool shed, and just beside it is the compost area. We make our own compost from garden waste and from fruit peel that members bring from home."
+        "text": "If you look at the map in your hands, you will see the main entrance at the bottom. Straight ahead is the tool shed, and just beside it is the compost area. We make our own compost from garden waste and from fruit peel that members bring from home. We ask people not to put cooked food or meat in there, as it attracts rats."
       },
       {
         "id": "s7",
         "speaker": "guide",
-        "text": "On the left you can see the greenhouse. It is where we start most seeds in early spring, and it was paid for by a grant from a local bank. Beyond the greenhouse is the orchard, which has apple and pear trees. The children's area is on the right, next to the pond."
+        "text": "On the left you can see the greenhouse. It is where we start most seeds in early spring, and it was paid for by a grant from a local bank. Beyond the greenhouse is the orchard, which has apple and pear trees. The children's area is on the right, next to the pond. The trees were planted as very small ones, and we had our first real crop of fruit only last year. It's warm in there even on a grey day, so we sometimes hold meetings among the tomato plants."
       },
       {
         "id": "s8",
         "speaker": "guide",
-        "text": "We hold a workshop on the first Sunday of every month. Next week's workshop is about growing herbs, and in October we will learn how to make jam. These workshops are free for members, but visitors pay five pounds."
+        "text": "We hold a workshop on the first Sunday of every month. Next week's workshop is about growing herbs, and in October we will learn how to make jam. These workshops are free for members, but visitors pay five pounds. You don't need to know anything beforehand, and we provide all the equipment, though it's worth bringing an apron. We try to choose subjects that members have asked for, and there's a box by the gate for suggestions."
       },
       {
         "id": "s9",
         "speaker": "guide",
-        "text": "Finally, if you would like to join, please speak to Peter at the information desk. He will give you a form, and you will need to bring one photograph. Right, if there are no questions, let's start with the greenhouse."
+        "text": "Finally, if you would like to join, please speak to Peter at the information desk. He will give you a form, and you will need to bring one photograph. Right, if there are no questions, let's start with the greenhouse. Peter is usually there until lunchtime, and he's very happy to answer questions, even if you haven't decided yet."
       }
     ]
   },
@@ -153,202 +153,226 @@
   },
   "questions": [
     {
-      "key": "t1-ii-lcommunity-garden-01",
-      "type": "sentence_completion",
-      "prompt": "The garden was built on land that used to be a ___.",
-      "answer": [
-        "car park"
+      "key": "t1-ii-lcommunity-gardenh-01",
+      "type": "mcq",
+      "group": "Questions 11–15: Choose the correct letter, A, B or C.",
+      "prompt": "What made preparing the site slow?",
+      "answer": "It had a damaged hard surface and unwanted items.",
+      "options": [
+        "The council had delayed its permission for several months.",
+        "There were no volunteers in summer.",
+        "It had a damaged hard surface and unwanted items."
       ],
-      "explanationVi": "Đoạn đầu: used to be a car park.",
+      "explanationVi": "Bê tông nứt, cỏ dại, đồ cũ.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s2",
-        "quote": "used to be a car park"
-      },
-      "group": "Questions 11–15: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "It was covered in cracked concrete and weeds"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-02",
-      "type": "sentence_completion",
-      "prompt": "Annual membership costs £___.",
-      "answer": [
-        "25",
-        "twenty-five",
-        "twenty five"
+      "key": "t1-ii-lcommunity-gardenh-02",
+      "prompt": "Why did the rule about visiting become stricter?",
+      "type": "mcq",
+      "answer": "Unused plots were keeping others waiting.",
+      "options": [
+        "The council asked for better records.",
+        "Tools had gone missing.",
+        "Unused plots were keeping others waiting."
       ],
-      "explanationVi": "twenty-five pounds a year.",
+      "explanationVi": "Không công bằng cho người chờ.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s3",
-        "quote": "twenty-five pounds a year"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "we had plots standing empty while other people waited"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-03",
-      "type": "sentence_completion",
-      "prompt": "Members must visit at least ___ times a month.",
-      "answer": [
-        "2",
-        "two",
-        "twice"
+      "key": "t1-ii-lcommunity-gardenh-03",
+      "prompt": "When can the public buy produce?",
+      "type": "mcq",
+      "answer": "for a few hours on one day a week",
+      "options": [
+        "for a few hours on one day a week",
+        "on the first Sunday of the month",
+        "every day until sunset"
       ],
-      "explanationVi": "at least twice a month.",
+      "explanationVi": "Vườn mở hằng ngày nhưng cửa hàng thì không.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
       ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "at least twice a month"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-lcommunity-garden-04",
-      "type": "sentence_completion",
-      "prompt": "The shop is open on ___ only.",
-      "answer": [
-        "Saturdays",
-        "Saturday"
-      ],
-      "explanationVi": "only open on Saturdays.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
+      "difficulty": 3,
       "evidence": {
         "ref": "s4",
-        "quote": "only open on Saturdays"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "is only open on Saturdays from ten o'clock until two"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-05",
-      "type": "sentence_completion",
-      "prompt": "Dogs must be kept on a ___.",
-      "answer": [
-        "lead",
-        "leash"
-      ],
-      "explanationVi": "must be kept on a lead.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "they must be kept on a lead"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-lcommunity-garden-06",
+      "key": "t1-ii-lcommunity-gardenh-04",
+      "prompt": "What is Helen's advice to a visitor who is interested in some fruit?",
       "type": "mcq",
-      "prompt": "Why must dogs be kept on a lead?",
-      "answer": "because of the ducks",
-      "explanationVi": "Vì có ao nhỏ với vịt (small pond with ducks).",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s5",
-        "quote": "we have a small pond with ducks"
-      },
-      "group": "Questions 16–18: Choose the correct letter, A, B or C.",
+      "answer": "ask a member about it",
       "options": [
-        "because of the ducks",
-        "because of the children",
-        "because of the vegetables"
-      ]
+        "pick a small amount",
+        "buy it at the information desk",
+        "ask a member about it"
+      ],
+      "explanationVi": "Chỉ thành viên được hái.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s5",
+        "quote": "just ask a member, and they'll often give you a sample"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-07",
+      "key": "t1-ii-lcommunity-gardenh-05",
+      "prompt": "What should NOT be added to the compost?",
       "type": "mcq",
-      "prompt": "The compost is made from garden waste and",
-      "answer": "fruit peel",
-      "explanationVi": "Bẫy: chỉ nhắc fruit peel từ nhà các thành viên.",
-      "skillTags": [
-        "listening.mcq"
+      "answer": "meat",
+      "options": [
+        "meat",
+        "garden waste",
+        "fruit peel"
       ],
-      "difficulty": 2,
+      "explanationVi": "Vì thu hút chuột.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s6",
-        "quote": "fruit peel that members bring from home"
-      },
-      "options": [
-        "fruit peel",
-        "paper",
-        "grass cut by the council"
-      ]
+        "quote": "We ask people not to put cooked food or meat in there"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-08",
-      "type": "mcq",
-      "prompt": "Who paid for the greenhouse?",
-      "answer": "a bank",
-      "explanationVi": "Greenhouse paid for by a grant from a local bank. Bẫy: council chỉ cho thuê đất.",
-      "skillTags": [
-        "listening.mcq"
+      "key": "t1-ii-lcommunity-gardenh-06",
+      "type": "matching_features",
+      "group": "Questions 16–20: Where is each feature? Choose the correct position.",
+      "prompt": "the tool store",
+      "answer": "straight ahead of the entrance",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
       ],
-      "difficulty": 2,
+      "explanationVi": "Tính từ cổng chính.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Straight ahead is the tool shed"
+      }
+    },
+    {
+      "key": "t1-ii-lcommunity-gardenh-07",
+      "prompt": "the compost area",
+      "type": "matching_features",
+      "answer": "next to the tool shed",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
+      ],
+      "explanationVi": "\"it\" = tool shed.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "just beside it is the compost area"
+      }
+    },
+    {
+      "key": "t1-ii-lcommunity-gardenh-08",
+      "prompt": "the orchard",
+      "type": "matching_features",
+      "answer": "beyond the greenhouse",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
+      ],
+      "explanationVi": "Vườn cây ăn quả ở sau nhà kính.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s7",
-        "quote": "paid for by a grant from a local bank"
-      },
-      "options": [
-        "the council",
-        "a bank",
-        "the members"
-      ]
+        "quote": "Beyond the greenhouse is the orchard"
+      }
     },
     {
-      "key": "t1-ii-lcommunity-garden-09",
-      "type": "sentence_completion",
-      "prompt": "Next week's workshop is about growing ___.",
-      "answer": [
-        "herbs"
+      "key": "t1-ii-lcommunity-gardenh-09",
+      "prompt": "the area for young visitors",
+      "type": "matching_features",
+      "answer": "next to the pond",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
       ],
-      "explanationVi": "workshop about growing herbs.",
+      "explanationVi": "Bên phải, cạnh ao.",
       "skillTags": [
-        "listening.completion"
+        "listening.matching"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "The children's area is on the right, next to the pond."
+      }
+    },
+    {
+      "key": "t1-ii-lcommunity-gardenh-10",
+      "prompt": "the box for members' ideas",
+      "type": "matching_features",
+      "answer": "beside the gate",
+      "options": [
+        "straight ahead of the entrance",
+        "next to the tool shed",
+        "on the left",
+        "beyond the greenhouse",
+        "next to the pond",
+        "beside the gate"
+      ],
+      "explanationVi": "\"by\" = beside.",
+      "skillTags": [
+        "listening.matching"
+      ],
+      "difficulty": 3,
       "evidence": {
         "ref": "s8",
-        "quote": "Next week's workshop is about growing herbs"
-      },
-      "group": "Questions 19–20: Complete the sentences. Write ONE WORD AND/OR A NUMBER.",
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "t1-ii-lcommunity-garden-10",
-      "type": "sentence_completion",
-      "prompt": "To join, you need to bring one ___.",
-      "answer": [
-        "photograph",
-        "photo"
-      ],
-      "explanationVi": "bring one photograph.",
-      "skillTags": [
-        "listening.completion"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s9",
-        "quote": "you will need to bring one photograph"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "quote": "there's a box by the gate for suggestions"
+      }
     }
   ]
 }

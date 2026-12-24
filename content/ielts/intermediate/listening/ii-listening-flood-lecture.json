@@ -29,42 +29,42 @@
       {
         "id": "s1",
         "speaker": "lecturer",
-        "text": "In today's lecture I will talk about how communities prepare for natural disasters, using flooding as an example."
+        "text": "In today's lecture I will talk about how communities prepare for natural disasters, using flooding as an example. This is the fourth lecture in our series, and it follows on from last week's discussion of earthquakes. You'll remember that very little warning is possible there. Floods are different, and that difference gives communities a real chance to act."
       },
       {
         "id": "s2",
         "speaker": "lecturer",
-        "text": "Floods are the most common natural disaster worldwide, affecting around two hundred million people every year."
+        "text": "Floods are the most common natural disaster worldwide, affecting around two hundred million people every year. That figure includes people whose homes are damaged, who lose crops or who have to leave for a few days. They have many causes: heavy rain, rivers breaking their banks, and storms pushing the sea inland. In cities, a sudden downpour can flood streets simply because there's nowhere for the water to go. No continent is free of them, and the same town may be hit several times in a generation."
       },
       {
         "id": "s3",
         "speaker": "lecturer",
-        "text": "Preparation has three stages. The first is prevention: building walls and keeping wetlands, which absorb water, rather than building houses on them."
+        "text": "Preparation has three stages. The first is prevention: building walls and keeping wetlands, which absorb water, rather than building houses on them. Walls are useful, but they're expensive, and they can give people a false sense of safety. A wall may protect one town and send more water to the next one downstream. Planning rules that stop new building on low ground are cheaper, though they're often unpopular with landowners and developers."
       },
       {
         "id": "s4",
         "speaker": "lecturer",
-        "text": "The second stage is warning. Modern systems use satellites and river sensors to predict floods several days ahead, and text messages can reach people within minutes."
+        "text": "The second stage is warning. Modern systems use satellites and river sensors to predict floods several days ahead, and text messages can reach people within minutes. A warning is only useful, though, if people believe it and know what to do. If there have been several false alarms, some will ignore the next message. It helps when the message says clearly where to go and by what time, and when it's given in every language spoken in the area. Older people without mobile phones may need someone to knock on the door. Simple tools matter too; a painted post by the river can show at a glance how high the water has risen."
       },
       {
         "id": "s5",
         "speaker": "lecturer",
-        "text": "The third is response. Local volunteers are often the first to arrive, and communities that have practised evacuation plans lose fewer lives."
+        "text": "The third is response. Local volunteers are often the first to arrive, and communities that have practised evacuation plans lose fewer lives. This is why I'd argue that practice matters as much as equipment. A plan that exists only in an office is of little use at three o'clock in the morning. Where residents have walked the route to higher ground, and know which neighbours will need help, they move quickly and calmly."
       },
       {
         "id": "s6",
         "speaker": "lecturer",
-        "text": "After a flood, recovery can take years. Poorer communities generally recover more slowly because they have fewer savings and little insurance."
+        "text": "After a flood, recovery can take years. Poorer communities generally recover more slowly because they have fewer savings and little insurance. Damage isn't only to buildings. Wells may be polluted, schools closed for months and small businesses may never reopen. Researchers also report that anxiety can last long after the water has gone, especially in children, so support needs to continue after the cameras have left. Recovery plans written before the disaster tend to work far better than those improvised afterwards."
       },
       {
         "id": "s7",
         "speaker": "lecturer",
-        "text": "One successful example is a coastal town that built raised shelters and trained residents in first aid. When a storm struck, no one died."
+        "text": "One successful example is a coastal town that built raised shelters and trained residents in first aid. When a storm struck, no one died. The shelters were used as a community hall for the rest of the year, which meant that everyone knew where they were and they were kept in good repair. Of course, we shouldn't assume that the same design would work everywhere. What can be copied is the approach of planning with residents rather than for them."
       },
       {
         "id": "s8",
         "speaker": "lecturer",
-        "text": "For next week, please read the article on early warning systems and write a summary of no more than two hundred words."
+        "text": "For next week, please read the article on early warning systems and write a summary of no more than two hundred words. Include one question that you think the article doesn't answer, and we'll begin next week's class with those."
       }
     ]
   },
@@ -118,200 +118,212 @@
   },
   "questions": [
     {
-      "key": "ii-lflood-lecture-01",
-      "type": "sentence_completion",
-      "prompt": "Floods affect around ___ million people every year.",
-      "answer": [
-        "200",
-        "two hundred"
+      "key": "ii-lflood-lectureh-01",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "How do floods differ from earthquakes?",
+      "answer": "They allow time to prepare.",
+      "options": [
+        "They allow time to prepare.",
+        "They are less common.",
+        "They cause less damage."
       ],
-      "explanationVi": "Khoảng 200 triệu.",
+      "explanationVi": "Động đất gần như không báo trước.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s1",
+        "quote": "Floods are different, and that difference gives communities a real chance to act."
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-02",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Floods affect around two hundred ___ people a year.",
+      "answer": [
+        "million"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "200 triệu.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s2",
         "quote": "around two hundred million people"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER",
-      "group": "Questions 1–5: Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+      }
     },
     {
-      "key": "ii-lflood-lecture-02",
-      "type": "sentence_completion",
-      "prompt": "Wetlands ___ water.",
+      "key": "ii-lflood-lectureh-03",
+      "prompt": "Wetlands help because they ___ water.",
+      "type": "form_completion",
       "answer": [
         "absorb"
       ],
-      "explanationVi": "Hấp thụ nước.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Hút nước.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s3",
         "quote": "which absorb water"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lflood-lecture-03",
-      "type": "sentence_completion",
-      "prompt": "Modern systems use satellites and river ___.",
+      "key": "ii-lflood-lectureh-04",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What is one drawback of walls?",
+      "answer": "They may increase flooding elsewhere.",
+      "options": [
+        "They damage wetlands completely.",
+        "They may increase flooding elsewhere.",
+        "They are unpopular with residents nearby."
+      ],
+      "explanationVi": "Đẩy nước xuống hạ lưu.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s3",
+        "quote": "send more water to the next one downstream"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-05",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "Flood forecasts use satellites and river ___.",
       "answer": [
         "sensors"
       ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
       "explanationVi": "Cảm biến.",
       "skillTags": [
-        "listening.completion"
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s4",
         "quote": "satellites and river sensors"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+      }
     },
     {
-      "key": "ii-lflood-lecture-04",
-      "type": "sentence_completion",
-      "prompt": "Local ___ are often the first to arrive.",
-      "answer": [
-        "volunteers"
+      "key": "ii-lflood-lectureh-06",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "What can make people ignore a warning?",
+      "answer": "earlier alerts that proved wrong",
+      "options": [
+        "earlier alerts that proved wrong",
+        "messages sent in several languages",
+        "warnings sent by text"
       ],
-      "explanationVi": "Tình nguyện viên.",
+      "explanationVi": "Báo động giả.",
       "skillTags": [
-        "listening.completion"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s4",
+        "quote": "If there have been several false alarms"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-07",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "A painted ___ by a river can show the water level.",
+      "answer": [
+        "post"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Cột sơn.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
-        "ref": "s5",
-        "quote": "Local volunteers"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
+        "ref": "s4",
+        "quote": "a painted post by the river"
+      }
     },
     {
-      "key": "ii-lflood-lecture-05",
-      "type": "sentence_completion",
-      "prompt": "The summary should be no more than ___ words.",
-      "answer": [
-        "200",
-        "two hundred"
+      "key": "ii-lflood-lectureh-08",
+      "type": "mcq",
+      "group": "Choose the correct letter, A, B or C.",
+      "prompt": "Why do poorer communities recover slowly?",
+      "answer": "They have little money saved or insured.",
+      "options": [
+        "Their buildings are older than others.",
+        "They receive no help from volunteers.",
+        "They have little money saved or insured."
       ],
-      "explanationVi": "Không quá 200 từ.",
+      "explanationVi": "Thiếu dự phòng.",
       "skillTags": [
-        "listening.completion",
-        "listening.numbers"
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s6",
+        "quote": "they have fewer savings and little insurance"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-09",
+      "prompt": "What should other places copy from the coastal town?",
+      "type": "mcq",
+      "answer": "its method of involving residents",
+      "options": [
+        "its method of involving residents",
+        "its programme of first aid courses",
+        "its exact shelter design"
+      ],
+      "explanationVi": "Cách làm, không phải thiết kế.",
+      "skillTags": [
+        "listening.mcq",
+        "listening.distractor"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "s7",
+        "quote": "the approach of planning with residents rather than for them"
+      }
+    },
+    {
+      "key": "ii-lflood-lectureh-10",
+      "type": "form_completion",
+      "group": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "prompt": "The summary should be no longer than ___ words.",
+      "answer": [
+        "200"
+      ],
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "explanationVi": "Two hundred.",
+      "skillTags": [
+        "listening.form",
+        "listening.distractor"
       ],
       "difficulty": 2,
       "evidence": {
         "ref": "s8",
         "quote": "no more than two hundred words"
-      },
-      "wordLimit": "ONE WORD AND/OR A NUMBER"
-    },
-    {
-      "key": "ii-lflood-lecture-06",
-      "type": "mcq",
-      "prompt": "What is the first stage of preparation?",
-      "answer": "prevention",
-      "explanationVi": "Phòng ngừa.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s3",
-        "quote": "The first is prevention"
-      },
-      "group": "Questions 6–10: Choose the correct letter, A, B or C.",
-      "options": [
-        "warning",
-        "prevention",
-        "response"
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-07",
-      "type": "mcq",
-      "prompt": "How can text messages help?",
-      "answer": "They reach people within minutes.",
-      "explanationVi": "Đến tay người dân trong vài phút.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s4",
-        "quote": "reach people within minutes"
-      },
-      "options": [
-        "They reach people within minutes.",
-        "They stop floods.",
-        "They build walls."
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-08",
-      "type": "mcq",
-      "prompt": "Which communities recover more slowly?",
-      "answer": "poorer communities",
-      "explanationVi": "Cộng đồng nghèo.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s6",
-        "quote": "Poorer communities generally recover more slowly"
-      },
-      "options": [
-        "richer communities",
-        "poorer communities",
-        "coastal towns"
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-09",
-      "type": "mcq",
-      "prompt": "What did the coastal town build?",
-      "answer": "raised shelters",
-      "explanationVi": "Nhà trú nâng cao.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s7",
-        "quote": "built raised shelters"
-      },
-      "options": [
-        "raised shelters",
-        "a dam",
-        "a bridge"
-      ]
-    },
-    {
-      "key": "ii-lflood-lecture-10",
-      "type": "mcq",
-      "prompt": "What must students read for next week?",
-      "answer": "an article on early warning systems",
-      "explanationVi": "Bài về cảnh báo sớm.",
-      "skillTags": [
-        "listening.mcq"
-      ],
-      "difficulty": 2,
-      "evidence": {
-        "ref": "s8",
-        "quote": "the article on early warning systems"
-      },
-      "options": [
-        "a book",
-        "an article on early warning systems",
-        "a report on insurance"
-      ]
+      }
     }
   ]
 }
