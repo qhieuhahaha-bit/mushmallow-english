@@ -371,7 +371,7 @@ function Prompts({
           Đề luyện {label}
         </h2>
         <p className="text-sm text-muted-foreground">
-          Chọn một đề, làm bài, AI trả band ước lượng và sửa lỗi bằng tiếng Việt. Cần đăng nhập.
+          Chọn một đề, làm bài, rồi nhờ AI cho band ước lượng và sửa lỗi bằng tiếng Việt.
         </p>
       </div>
       <ol className="grid gap-3 md:grid-cols-2">

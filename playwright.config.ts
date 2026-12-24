@@ -26,6 +26,8 @@ export default defineConfig({
     env: {
       NEXT_PUBLIC_SUPABASE_URL: "http://127.0.0.1:54399",
       NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: "sb_publishable_e2e",
+      // Shows the site's own marking button. Guests are stopped before any call is made.
+      ANTHROPIC_API_KEY: "e2e-not-a-key",
     },
   },
 });

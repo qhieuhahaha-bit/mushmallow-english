@@ -42,15 +42,19 @@ export interface StructuredResult<T> {
 const API = "https://api.anthropic.com/v1/messages";
 export const DEFAULT_MODEL = "claude-haiku-5-5";
 
+/** Whether the site can mark answers itself; pages hide its button when it cannot. */
+export function aiConfigured(): boolean {
+  return (process.env.AI_PROVIDER || "anthropic").toLowerCase() === "anthropic" && !!process.env.ANTHROPIC_API_KEY;
+}
+
 /**
  * Asks Claude for a JSON object that matches `schema`, by forcing one tool call
  * (structured output). Provider and model come from AI_PROVIDER and AI_MODEL, so
  * a better model is a settings change; the key is read on the server only.
  */
 export async function callStructured<T extends z.ZodType>(call: StructuredCall<T>): Promise<StructuredResult<z.infer<T>>> {
-  const provider = (process.env.AI_PROVIDER || "anthropic").toLowerCase();
   const key = process.env.ANTHROPIC_API_KEY;
-  if (provider !== "anthropic" || !key) throw new AiError("not_configured", "no provider");
+  if (!aiConfigured() || !key) throw new AiError("not_configured", "no provider");
   const model = process.env.AI_MODEL || DEFAULT_MODEL;
 
   const { $schema: _ignored, ...inputSchema } = z.toJSONSchema(call.schema) as Record<string, unknown>;

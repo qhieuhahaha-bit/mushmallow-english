@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Mic, Square } from "lucide-react";
 import { useEffect, useRef, useState, useTransition } from "react";
 
+import { CopyForAi } from "@/components/ai/copy-for-ai";
 import { FeedbackView } from "@/components/ai/feedback-view";
 import { Button } from "@/components/ui/button";
 import type { Feedback } from "@/lib/ai/feedback-schema";
@@ -15,6 +16,8 @@ export interface StudioPrompt {
   skill: "writing" | "speaking";
   target: { min: number; max: number };
   timeLimitMin?: number;
+  /** What to paste into an outside AI before the answer (see markingBrief). */
+  brief: string;
 }
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -30,8 +33,8 @@ interface RecognitionLike {
   stop(): void;
 }
 
-/** Writing box or speaking recorder for one prompt, then the AI's marking. */
-export function PromptStudio({ prompt, loginHref }: { prompt: StudioPrompt; loginHref: string }) {
+/** Writing box or speaking recorder for one prompt, then the marking: by the site's AI when it is on, or by an AI chat of the learner's own. */
+export function PromptStudio({ prompt, loginHref, aiEnabled }: { prompt: StudioPrompt; loginHref: string; aiEnabled: boolean }) {
   const key = `mm-draft-${prompt.slug}`;
   const [text, setText] = useState("");
   const [feedback, setFeedback] = useState<{ fb: Feedback; text: string; id: string | null; saved: boolean; used: number; limit: number } | null>(null);
@@ -169,9 +172,12 @@ export function PromptStudio({ prompt, loginHref }: { prompt: StudioPrompt; logi
           )}
         </div>
       )}
-      <Button onClick={submit} disabled={pending || n === 0}>
-        {pending ? "AI đang chấm, đợi chút nhé…" : "Gửi cho AI chấm"}
-      </Button>
+      {aiEnabled && (
+        <Button onClick={submit} disabled={pending || n === 0}>
+          {pending ? "AI đang chấm, đợi chút nhé…" : "Gửi cho AI chấm"}
+        </Button>
+      )}
+      <CopyForAi slug={prompt.slug} brief={prompt.brief} answer={text} />
     </div>
   );
 }

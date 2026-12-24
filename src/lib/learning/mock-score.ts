@@ -30,21 +30,24 @@ export function overallOf(skills: ReturnType<typeof skillBands>): number | null 
   return roundBand((v as number[]).reduce((a, b) => a + b, 0) / v.length);
 }
 
-const key = (slug: string) => `mm-band:${slug}`;
+/** "site": given by this website. "self": typed in by the learner from an AI chat of their own. */
+type BandSource = "site" | "self";
+const key = (slug: string, source: BandSource) => `mm-${source === "self" ? "self-" : ""}band:${slug}`;
 
-/** Keeps a guest's latest band in this browser, so a full mock can add it up. */
-export function rememberBand(slug: string, band: number | null) {
-  if (band === null) return;
+/** Keeps a band in this browser, so a full mock can add it up; null clears one the learner typed in. */
+export function rememberBand(slug: string, band: number | null, source: BandSource = "site") {
+  if (band === null && source === "site") return;
   try {
-    window.localStorage.setItem(key(slug), String(band));
+    if (band === null) window.localStorage.removeItem(key(slug, source));
+    else window.localStorage.setItem(key(slug, source), String(band));
   } catch {
     // Storage blocked: the result still shows, it just is not remembered.
   }
 }
 
-export function rememberedBand(slug: string): number | undefined {
+export function rememberedBand(slug: string, source: BandSource = "site"): number | undefined {
   try {
-    const raw = window.localStorage.getItem(key(slug));
+    const raw = window.localStorage.getItem(key(slug, source));
     const n = raw === null ? NaN : Number(raw);
     return n >= 0 && n <= 9 ? n : undefined;
   } catch {

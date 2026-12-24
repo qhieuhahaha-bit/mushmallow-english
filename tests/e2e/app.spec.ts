@@ -650,3 +650,24 @@ test("a full mock lists four papers and adds up a guest's bands", async ({ page 
   await page.getByRole("tab", { name: "Task 1" }).click();
   await expect(page.getByRole("textbox", { name: "Bài viết của bạn" })).toHaveValue("The line graph shows");
 });
+
+test("a guest copies an answer for an AI of their own and types in its band", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto("/tests/mock/ib-full-mock-1/writing");
+  const copy = page.getByRole("button", { name: "Chép bài để nhờ AI chấm" });
+  await expect(copy).toBeDisabled();
+  await page.getByRole("textbox", { name: "Bài viết của bạn" }).fill("More people used cars in 2010.");
+  await copy.click();
+  await expect(page.getByRole("button", { name: "Đã chép" })).toBeVisible();
+  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  expect(copied).toContain("BAND TỔNG");
+  expect(copied).toContain("2010 | 5000 | 3000 | 1800");
+  expect(copied.endsWith("More people used cars in 2010.")).toBe(true);
+
+  await page.getByRole("combobox", { name: "Band AI cho bạn" }).selectOption("4.5");
+  await page.getByRole("tab", { name: "Task 2" }).click();
+  await page.getByRole("combobox", { name: "Band AI cho bạn" }).selectOption("5");
+  await page.goto("/tests/mock/ib-full-mock-1");
+  await expect(page.getByRole("link", { name: /Writing.*Band 5,0/ })).toBeVisible();
+  await expect(page.getByText("Có band do bạn tự nhập")).toBeVisible();
+});
