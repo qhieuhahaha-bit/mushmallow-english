@@ -47,6 +47,7 @@ Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
 - [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
 - [x] Truyện dài kỳ 159 chương đi cùng HSK 1–4
+- [x] Cẩm nang 9 chủ đề: mẹo Hán Việt, lỗi hay mắc, từ dễ nhầm, lượng từ, ngữ pháp, mẫu câu, thành ngữ, văn hóa, khẩu ngữ
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 - [x] Giai đoạn 5: kiểm tra tổng thể
 
@@ -67,6 +68,10 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 - Danh sách trò chơi ở `src/data/games.ts`, luật và cách ra câu hỏi ở `src/lib/games.ts`. Chữ dùng cho trò Ghép chữ và mẹo nhớ ở `src/data/compounds.json`.
 - Nhiệm vụ, điểm và huy hiệu ở `src/lib/goals.ts`. Tất cả tính ra từ số đếm mỗi ngày (`daily`) trong tiến độ, không lưu riêng.
 - Khi đồng bộ, mỗi ngày lấy số lớn hơn giữa hai máy, không cộng dồn, để không bị tính hai lần.
+
+## Cẩm nang
+
+- Mỗi chủ đề là một file trong `src/data/handbook/`, thứ tự hiện ở `index.ts`, kiểu dữ liệu ở `src/types/handbook.ts`. Phần này để tra cứu nên không tính vào tiến độ.
 
 ## Truyện
 
