@@ -5,7 +5,7 @@
  * - Personal pages, API calls, sign-in and anything that is not a GET are never cached,
  *   so one learner's data cannot show up for another on a shared device.
  */
-const VERSION = "v2";
+const VERSION = "v3";
 const STATIC = `mm-static-${VERSION}`;
 const PAGES = `mm-pages-${VERSION}`;
 const OFFLINE_URL = "/offline";
@@ -13,7 +13,7 @@ const OFFLINE_URL = "/offline";
 const PRIVATE = [
   "/dashboard", "/review", "/notebook", "/mistakes", "/onboarding", "/settings",
   "/attempts", "/tests/history", "/login", "/signup", "/forgot-password", "/auth", "/api",
-  "/chinese", // a separate app; its scripts are not cached here
+  "/chinese", // a separate app with its own service worker
 ];
 const isPrivate = (path) => PRIVATE.some((p) => path === p || path.startsWith(p + "/"));
 
@@ -25,7 +25,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => ![STATIC, PAGES].includes(k)).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("mm-") && ![STATIC, PAGES].includes(k)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });

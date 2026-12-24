@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Noto_Sans_SC } from "next/font/google";
 
 import { AppShell } from "@/components/layout/app-shell";
+import { OfflineSupport } from "@/components/pwa/offline-support";
 import { PREPAINT_SCRIPT } from "@/lib/theme";
 
 import "./globals.css";
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-dvh">
         <AppShell>{children}</AppShell>
+        <OfflineSupport />
       </body>
     </html>
   );

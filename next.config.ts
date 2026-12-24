@@ -8,6 +8,18 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  // Its service worker must also cover "/chinese" itself, which is outside the folder it is served from.
+  async headers() {
+    return [
+      {
+        source: "/chinese/sw.js",
+        headers: [
+          { key: "Service-Worker-Allowed", value: "/chinese" },
+          { key: "Cache-Control", value: "no-cache" },
+        ],
+      },
+    ];
+  },
   // Mushmallow Chinese is a static export in public/chinese, where every page is an .html file.
   async rewrites() {
     return [
