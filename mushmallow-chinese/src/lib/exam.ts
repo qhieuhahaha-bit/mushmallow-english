@@ -19,6 +19,14 @@ export interface Score {
   total: number;
 }
 
+export const paperNumber = (exam: Pick<MockExam, "id">) => Number(exam.id.split("-").at(-1));
+
+/** Last part of the page address: "1" for the first paper of HSK 1, "1-2" for the second. */
+export const examSlug = (exam: Pick<MockExam, "id" | "level">) =>
+  paperNumber(exam) === 1 ? String(exam.level) : `${exam.level}-${paperNumber(exam)}`;
+
+export const examTitle = (exam: Pick<MockExam, "id" | "level">) => `HSK ${exam.level}, đề ${paperNumber(exam)}`;
+
 export const partQuestions = (part: ExamPart) => part.groups.flatMap((group) => group.questions);
 export const sectionQuestions = (section: ExamSection) => section.parts.flatMap(partQuestions);
 
