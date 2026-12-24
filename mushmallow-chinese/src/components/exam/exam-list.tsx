@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 
 import { GridMark } from "@/components/chinese/grid-mark";
-import { PASS_PERCENT } from "@/lib/exam";
+import { examSlug, examTitle, PASS_PERCENT } from "@/lib/exam";
 import { useExamRuns } from "@/lib/exam-run";
 import { bestExamPercent, useProgress } from "@/lib/progress";
 import { cn } from "@/lib/utils";
@@ -29,12 +29,12 @@ export function ExamList({ exams }: { exams: ExamSummary[] }) {
         return (
           <li key={exam.id}>
             <Link
-              href={`/thi-thu/${exam.level}`}
+              href={`/thi-thu/${examSlug(exam)}`}
               className="flex items-center gap-4 rounded-xl border bg-card p-4 transition-colors outline-none hover:border-primary focus-visible:ring-[3px] focus-visible:ring-ring/60"
             >
               <GridMark char={exam.mark} />
               <span className="min-w-0 flex-1">
-                <span className="block text-lg font-semibold">Đề thi thử HSK {exam.level}</span>
+                <span className="block text-lg font-semibold">{examTitle(exam)}</span>
                 <span className="block text-muted-foreground">
                   {exam.questions} câu, {exam.minutes} phút
                 </span>

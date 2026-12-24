@@ -63,7 +63,7 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 ## Ôn tập và thi thử
 
 - Lịch ôn nằm ở `src/lib/srs.ts` (SM-2 rút gọn, tính theo ngày). Thẻ bấm "Quên" quay lại ngay trong lượt đó.
-- Đề thi nằm ở `src/data/exams/hskN.json`, kiểu dữ liệu ở `src/types/exam.ts`. Số câu, dạng câu và số phút từng phần theo tài liệu [cấu trúc HSK mới cấp 1–6](https://confucio.unimc.it/it/certificazioni/HSK16.pdf) của đơn vị tổ chức thi, áp dụng từ 2026, và khớp với đề mẫu HSK 3.0 cấp 1–4 do đơn vị này công bố.
+- Mỗi cấp có hai đề: `src/data/exams/hskN.json` và `hskN-2.json`, kiểu dữ liệu ở `src/types/exam.ts`. Số câu, dạng câu và số phút từng phần theo tài liệu [cấu trúc HSK mới cấp 1–6](https://confucio.unimc.it/it/certificazioni/HSK16.pdf) của đơn vị tổ chức thi, áp dụng từ 2026, và khớp với đề mẫu HSK 3.0 cấp 1–4 do đơn vị này công bố.
 - Câu hỏi được soạn riêng cho ứng dụng, không phải đề HSK chính thức. Số lần phát phần nghe và mốc 60% là lựa chọn của ứng dụng, tài liệu trên không nêu.
 - `{}` là chỗ trống. Pinyin chỉ in ở HSK 1–2. Câu viết tự do (`answer: null`) do người học tự chấm theo bài mẫu.
 - Hình minh họa nằm trong `src/data/exams/icons.json`, lấy từ Fluent Emoji (giấy phép MIT, xem `public/fluent-emoji-license.txt`).

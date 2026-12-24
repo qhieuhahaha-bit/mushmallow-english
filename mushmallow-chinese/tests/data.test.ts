@@ -92,11 +92,12 @@ describe("curriculum data", () => {
     }
   });
 
-  it("has a mock exam per level with the parts of the official 2026 paper", () => {
-    const counts = HSK_LEVELS.map((level) =>
-      getExam(level)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length)),
-    );
-    expect(counts).toEqual([
+  it("has two mock exams per level with the parts of the official 2026 paper", () => {
+    const counts = (paper: number) =>
+      HSK_LEVELS.map((level) =>
+        getExam(level, paper)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length)),
+      );
+    const official = [
       [
         [5, 5, 5, 5],
         [5, 5, 5, 5],
@@ -116,13 +117,17 @@ describe("curriculum data", () => {
         [10, 15, 7],
         [5, 1],
       ],
-    ]);
-    expect(EXAMS.map((exam) => exam.sections.map((section) => section.minutes))).toEqual([
+    ];
+    expect(counts(1)).toEqual(official);
+    expect(counts(2)).toEqual(official);
+    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(HSK_LEVELS.length * 2);
+    const minutes = [
       [12, 20],
       [17, 25, 10],
       [23, 30, 20],
       [20, 30, 25],
-    ]);
+    ];
+    for (const exam of EXAMS) expect(exam.sections.map((section) => section.minutes)).toEqual(minutes[exam.level - 1]);
   });
 
   it("numbers exam questions in order and gives each a possible answer", () => {
