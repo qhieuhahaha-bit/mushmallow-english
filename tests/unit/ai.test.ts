@@ -3,8 +3,8 @@ import { z } from "zod";
 
 vi.mock("server-only", () => ({}));
 
-import { locateIssues, overallBand } from "@/lib/ai/feedback-schema";
-import { AiError, callStructured } from "@/lib/ai/provider";
+import { locateIssues, overallBand, writingModelSchema } from "@/lib/ai/feedback-schema";
+import { aiConfigured, AiError, callStructured, fitToSchema, shapeOnly } from "@/lib/ai/provider";
 
 const issue = (quote: string) => ({
   quote,
@@ -47,8 +47,14 @@ describe("callStructured", () => {
     process.env.ANTHROPIC_API_KEY = "test-key";
     delete process.env.AI_PROVIDER;
     delete process.env.AI_MODEL;
+    delete process.env.GROQ_API_KEY;
+    vi.spyOn(console, "error").mockImplementation(() => {});
   });
-  afterEach(() => vi.unstubAllGlobals());
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+    delete process.env.GROQ_API_KEY;
+  });
 
   it("returns the forced tool input and token usage", async () => {
     const f = reply(200, { model: "m", content: [{ type: "tool_use", name: "t", input: { n: 3 } }], usage: { input_tokens: 10, output_tokens: 5 } });
@@ -83,5 +89,71 @@ describe("callStructured", () => {
     await expect(call()).rejects.toMatchObject({ code: "timeout" });
     vi.stubGlobal("fetch", reply(200, { content: [{ type: "tool_use", name: "t", input: { n: "no" } }] }));
     await expect(call()).rejects.toMatchObject({ code: "bad_output" });
+  });
+
+  describe("with a Groq key only", () => {
+    beforeEach(() => {
+      delete process.env.ANTHROPIC_API_KEY;
+      process.env.GROQ_API_KEY = "groq-key";
+    });
+
+    it("asks Groq for JSON held to the schema", async () => {
+      const f = reply(200, { model: "openai/gpt-oss-120b", choices: [{ message: { content: '{"n":3}' } }], usage: { prompt_tokens: 7, completion_tokens: 2 } });
+      vi.stubGlobal("fetch", f);
+      expect(aiConfigured()).toBe(true);
+      const r = await call();
+      expect(r).toEqual({ data: { n: 3 }, model: "openai/gpt-oss-120b", usage: { input: 7, output: 2 } });
+      expect(f.mock.calls[0][0]).toBe("https://api.groq.com/openai/v1/chat/completions");
+      expect(f.mock.calls[0][1].headers.authorization).toBe("Bearer groq-key");
+      const body = JSON.parse(f.mock.calls[0][1].body);
+      expect(body.response_format.json_schema).toMatchObject({ name: "t", strict: true });
+      expect(body.response_format.json_schema.schema.additionalProperties).toBe(false);
+    });
+
+    it.each([
+      [429, "Rate limit reached on tokens per minute (TPM)", "rate_limited"],
+      [429, "Rate limit reached on tokens per day (TPD)", "daily_limit"],
+      [413, "Request too large", "rate_limited"],
+      [400, '{"error":{"code":"json_validate_failed"}}', "bad_output"],
+    ])("maps HTTP %i %s", async (status, body, code) => {
+      vi.stubGlobal("fetch", reply(status, body));
+      await expect(call()).rejects.toMatchObject({ code });
+    });
+
+    it("rejects an answer that is not JSON", async () => {
+      vi.stubGlobal("fetch", reply(200, { choices: [{ message: { content: "sorry" } }] }));
+      await expect(call()).rejects.toMatchObject({ code: "bad_output" });
+    });
+  });
+
+  it("uses Claude when both keys are set, unless AI_PROVIDER says otherwise", async () => {
+    process.env.GROQ_API_KEY = "groq-key";
+    const f = vi.fn().mockImplementation(async () => new Response("x", { status: 500 }));
+    vi.stubGlobal("fetch", f);
+    await expect(call()).rejects.toBeInstanceOf(AiError);
+    process.env.AI_PROVIDER = "groq";
+    await expect(call()).rejects.toBeInstanceOf(AiError);
+    expect(f.mock.calls.map((c) => new URL(c[0]).host)).toEqual(["api.anthropic.com", "api.groq.com"]);
+  });
+});
+
+describe("fitting an answer to its schema", () => {
+  const { $schema: _s, ...schema } = z.toJSONSchema(writingModelSchema) as Record<string, unknown>;
+  void _s;
+
+  it("sends the shape without limits, and says them in words", () => {
+    const text = JSON.stringify(shapeOnly(schema));
+    expect(text).not.toMatch(/"(min|max)(Length|Items|imum)"/);
+    expect(text).toMatch(/maxLength 900/);
+  });
+
+  it("cuts what runs over instead of losing the answer", () => {
+    const bands = { taskResponse: 10, coherence: 5, lexical: 5, grammar: 5 };
+    const long = { bands, summaryVi: "a".repeat(2000), strengthsVi: Array(9).fill("b"), issues: [], upgrades: [], structureVi: "", rewrite: "c" };
+    expect(writingModelSchema.safeParse(long).success).toBe(false);
+    const fitted = writingModelSchema.parse(fitToSchema(schema, long));
+    expect(fitted.bands.taskResponse).toBe(9);
+    expect(fitted.summaryVi).toHaveLength(900);
+    expect(fitted.strengthsVi).toHaveLength(4);
   });
 });

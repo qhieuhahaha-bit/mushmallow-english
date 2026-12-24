@@ -173,9 +173,14 @@ export function PromptStudio({ prompt, loginHref, aiEnabled }: { prompt: StudioP
         </div>
       )}
       {aiEnabled && (
-        <Button onClick={submit} disabled={pending || n === 0}>
-          {pending ? "AI đang chấm, đợi chút nhé…" : "Gửi cho AI chấm"}
-        </Button>
+        <div className="space-y-2">
+          <Button onClick={submit} disabled={pending || n === 0}>
+            {pending ? "AI đang chấm, đợi chút nhé…" : "Gửi cho AI chấm"}
+          </Button>
+          <p className="text-xs text-muted-foreground">
+            Bài sẽ được gửi tới một dịch vụ AI bên ngoài để chấm. Đừng ghi họ tên, số điện thoại hay thông tin riêng tư.
+          </p>
+        </div>
       )}
       <CopyForAi slug={prompt.slug} brief={prompt.brief} answer={text} />
     </div>
