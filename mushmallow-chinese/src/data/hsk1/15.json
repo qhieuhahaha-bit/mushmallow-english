@@ -1,0 +1,344 @@
+{
+  "id": "hsk1-15",
+  "level": 1,
+  "order": 15,
+  "title": "Trong phòng có gì",
+  "titleZh": "房间里",
+  "mark": "有",
+  "description": "Kể đồ vật và thú nuôi trong nhà.",
+  "words": [
+    {
+      "id": "hsk1-you",
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "meaning": "có",
+      "hanViet": "hữu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "桌子上有一个杯子。",
+        "pinyin": "Zhuōzi shang yǒu yí gè bēizi.",
+        "vi": "Trên bàn có một cái cốc."
+      }
+    },
+    {
+      "id": "hsk1-meiyou",
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "meaning": "không có, chưa",
+      "hanViet": "một hữu",
+      "pos": ["verb", "adverb"],
+      "example": { "hanzi": "房间里没有人。", "pinyin": "Fángjiān li méiyǒu rén.", "vi": "Trong phòng không có ai." }
+    },
+    {
+      "id": "hsk1-bu",
+      "hanzi": "不",
+      "pinyin": "bù",
+      "meaning": "không",
+      "hanViet": "bất",
+      "pos": ["adverb"],
+      "example": { "hanzi": "我不喝茶。", "pinyin": "Wǒ bù hē chá.", "vi": "Tôi không uống trà." }
+    },
+    {
+      "id": "hsk1-fangjian",
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "meaning": "phòng",
+      "hanViet": "phòng gian",
+      "pos": ["noun"],
+      "example": { "hanzi": "我的房间不大。", "pinyin": "Wǒ de fángjiān bú dà.", "vi": "Phòng của tôi không lớn." }
+    },
+    {
+      "id": "hsk1-zhuozi",
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "meaning": "bàn",
+      "pos": ["noun"],
+      "example": { "hanzi": "书在桌子上。", "pinyin": "Shū zài zhuōzi shang.", "vi": "Sách ở trên bàn." }
+    },
+    {
+      "id": "hsk1-yizi",
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "meaning": "ghế",
+      "hanViet": "ỷ tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "我的椅子在哪儿？", "pinyin": "Wǒ de yǐzi zài nǎr?", "vi": "Ghế của tôi ở đâu?" }
+    },
+    {
+      "id": "hsk1-beizi",
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "meaning": "cốc",
+      "hanViet": "bôi tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "我买了两个杯子。", "pinyin": "Wǒ mǎi le liǎng gè bēizi.", "vi": "Tôi đã mua hai cái cốc." }
+    },
+    {
+      "id": "hsk1-ben",
+      "hanzi": "本",
+      "pinyin": "běn",
+      "meaning": "quyển (lượng từ cho sách)",
+      "hanViet": "bản",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "我有三本汉语书。",
+        "pinyin": "Wǒ yǒu sān běn Hànyǔ shū.",
+        "vi": "Tôi có ba quyển sách tiếng Trung."
+      }
+    },
+    {
+      "id": "hsk1-dongxi",
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "meaning": "đồ, đồ vật",
+      "hanViet": "đông tây",
+      "pos": ["noun"],
+      "example": { "hanzi": "我去买点儿东西。", "pinyin": "Wǒ qù mǎi diǎnr dōngxi.", "vi": "Tôi đi mua ít đồ." }
+    },
+    {
+      "id": "hsk1-diannao",
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "meaning": "máy tính",
+      "hanViet": "điện não",
+      "pos": ["noun"],
+      "example": { "hanzi": "这个电脑是新的。", "pinyin": "Zhège diànnǎo shì xīn de.", "vi": "Cái máy tính này mới." }
+    },
+    {
+      "id": "hsk1-shouji",
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "điện thoại di động",
+      "hanViet": "thủ cơ",
+      "pos": ["noun"],
+      "example": { "hanzi": "我的手机呢？", "pinyin": "Wǒ de shǒujī ne?", "vi": "Điện thoại của tôi đâu?" }
+    },
+    {
+      "id": "hsk1-zhi",
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "meaning": "con (lượng từ cho con vật)",
+      "hanViet": "chích",
+      "pos": ["measure"],
+      "example": { "hanzi": "她有一只小猫。", "pinyin": "Tā yǒu yì zhī xiǎo māo.", "vi": "Cô ấy có một con mèo nhỏ." }
+    },
+    {
+      "id": "hsk1-mao",
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "meaning": "mèo",
+      "hanViet": "miêu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "猫在椅子上睡觉。",
+        "pinyin": "Māo zài yǐzi shang shuìjiào.",
+        "vi": "Con mèo đang ngủ trên ghế."
+      }
+    },
+    {
+      "id": "hsk1-gou",
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "meaning": "chó",
+      "hanViet": "cẩu",
+      "pos": ["noun"],
+      "example": { "hanzi": "我家的狗很大。", "pinyin": "Wǒ jiā de gǒu hěn dà.", "vi": "Con chó nhà tôi rất to." }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus1-guizi",
+      "hanzi": "柜子",
+      "pinyin": "guìzi",
+      "meaning": "cái tủ",
+      "hanViet": "quỹ tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "衣服在柜子里。", "pinyin": "Yīfu zài guìzi li.", "vi": "Quần áo ở trong tủ." }
+    },
+    {
+      "id": "plus1-shujia",
+      "hanzi": "书架",
+      "pinyin": "shūjià",
+      "meaning": "giá sách",
+      "hanViet": "thư giá",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "书架上有很多书。",
+        "pinyin": "Shūjià shang yǒu hěn duō shū.",
+        "vi": "Trên giá sách có rất nhiều sách."
+      }
+    },
+    {
+      "id": "plus1-shuzhuo",
+      "hanzi": "书桌",
+      "pinyin": "shūzhuō",
+      "meaning": "bàn học",
+      "hanViet": "thư trác",
+      "pos": ["noun"],
+      "example": { "hanzi": "我的书桌很小。", "pinyin": "Wǒ de shūzhuō hěn xiǎo.", "vi": "Bàn học của tôi rất nhỏ." }
+    },
+    {
+      "id": "plus1-zhentou",
+      "hanzi": "枕头",
+      "pinyin": "zhěntou",
+      "meaning": "cái gối",
+      "hanViet": "chẩm đầu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "床上有两个枕头。",
+        "pinyin": "Chuáng shang yǒu liǎng gè zhěntou.",
+        "vi": "Trên giường có hai cái gối."
+      }
+    },
+    {
+      "id": "plus1-beizi",
+      "hanzi": "被子",
+      "pinyin": "bèizi",
+      "meaning": "cái chăn",
+      "hanViet": "bị tử",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "天冷了，买一条被子吧。",
+        "pinyin": "Tiān lěng le, mǎi yì tiáo bèizi ba.",
+        "vi": "Trời lạnh rồi, mua cái chăn đi."
+      }
+    },
+    {
+      "id": "plus1-chuanglian",
+      "hanzi": "窗帘",
+      "pinyin": "chuānglián",
+      "meaning": "rèm cửa",
+      "hanViet": "song liêm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我喜欢白色的窗帘。",
+        "pinyin": "Wǒ xǐhuan báisè de chuānglián.",
+        "vi": "Tôi thích rèm cửa màu trắng."
+      }
+    },
+    {
+      "id": "plus1-fengshan",
+      "hanzi": "风扇",
+      "pinyin": "fēngshàn",
+      "meaning": "quạt máy",
+      "hanViet": "phong phiến",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "房间里有一个风扇。",
+        "pinyin": "Fángjiān li yǒu yí gè fēngshàn.",
+        "vi": "Trong phòng có một cái quạt."
+      }
+    },
+    {
+      "id": "plus1-chongdianqi",
+      "hanzi": "充电器",
+      "pinyin": "chōngdiànqì",
+      "meaning": "cục sạc",
+      "hanViet": "sung điện khí",
+      "pos": ["noun"],
+      "example": { "hanzi": "你有充电器吗？", "pinyin": "Nǐ yǒu chōngdiànqì ma?", "vi": "Bạn có sạc không?" }
+    },
+    {
+      "id": "plus1-chazuo",
+      "hanzi": "插座",
+      "pinyin": "chāzuò",
+      "meaning": "ổ cắm điện",
+      "hanViet": "sáp tọa",
+      "pos": ["noun"],
+      "example": { "hanzi": "这儿没有插座。", "pinyin": "Zhèr méiyǒu chāzuò.", "vi": "Ở đây không có ổ cắm." }
+    },
+    {
+      "id": "plus1-shubiao",
+      "hanzi": "鼠标",
+      "pinyin": "shǔbiāo",
+      "meaning": "chuột máy tính",
+      "hanViet": "thử tiêu",
+      "pos": ["noun"],
+      "example": { "hanzi": "这个鼠标是新的。", "pinyin": "Zhège shǔbiāo shì xīn de.", "vi": "Con chuột này mới." }
+    },
+    {
+      "id": "plus1-qiang",
+      "hanzi": "墙",
+      "pinyin": "qiáng",
+      "meaning": "bức tường",
+      "hanViet": "tường",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "墙上有一张画。",
+        "pinyin": "Qiáng shang yǒu yì zhāng huà.",
+        "vi": "Trên tường có một bức tranh."
+      }
+    },
+    {
+      "id": "plus1-yugang",
+      "hanzi": "鱼缸",
+      "pinyin": "yúgāng",
+      "meaning": "bể cá",
+      "hanViet": "ngư cang",
+      "pos": ["noun"],
+      "example": { "hanzi": "鱼缸里有五条鱼。", "pinyin": "Yúgāng li yǒu wǔ tiáo yú.", "vi": "Trong bể có năm con cá." }
+    },
+    {
+      "id": "plus1-xiaomao",
+      "hanzi": "小猫",
+      "pinyin": "xiǎomāo",
+      "meaning": "mèo con",
+      "hanViet": "tiểu miêu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我家有三只小猫。",
+        "pinyin": "Wǒ jiā yǒu sān zhī xiǎomāo.",
+        "vi": "Nhà tôi có ba con mèo con."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-15-g1",
+      "title": "Ở đâu có gì",
+      "structure": "Nơi chốn + 有 + vật",
+      "explanation": "Kể có gì ở một nơi. Nơi chốn đứng đầu câu.",
+      "pitfall": "Không thêm 在 ở đầu câu: nói 桌子上有书, không nói 在桌子上有书.",
+      "examples": [
+        { "hanzi": "桌子上有一本书。", "pinyin": "Zhuōzi shang yǒu yì běn shū.", "vi": "Trên bàn có một quyển sách." },
+        {
+          "hanzi": "学校里有一个商店。",
+          "pinyin": "Xuéxiào li yǒu yí gè shāngdiàn.",
+          "vi": "Trong trường có một cửa hàng."
+        }
+      ]
+    },
+    {
+      "id": "hsk1-15-g2",
+      "title": "Vị trí trên, dưới, trong",
+      "structure": "Danh từ + 上 / 下 / 里",
+      "explanation": "Từ chỉ vị trí đứng sau danh từ.",
+      "pitfall": "Ngược tiếng Việt: “trên bàn” là 桌子上.",
+      "examples": [
+        { "hanzi": "猫在桌子下。", "pinyin": "Māo zài zhuōzi xià.", "vi": "Con mèo ở dưới bàn." },
+        { "hanzi": "猫在房间里。", "pinyin": "Māo zài fángjiān li.", "vi": "Con mèo ở trong phòng." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-15-o1",
+      "tokens": ["桌子", "上", "有", "一", "本", "书"],
+      "sentence": {
+        "hanzi": "桌子上有一本书。",
+        "pinyin": "Zhuōzi shang yǒu yì běn shū.",
+        "vi": "Trên bàn có một quyển sách."
+      }
+    },
+    {
+      "id": "hsk1-15-o2",
+      "tokens": ["房间", "里", "没有", "人"],
+      "sentence": { "hanzi": "房间里没有人。", "pinyin": "Fángjiān li méiyǒu rén.", "vi": "Trong phòng không có ai." }
+    },
+    {
+      "id": "hsk1-15-o3",
+      "tokens": ["她", "有", "一", "只", "小", "猫"],
+      "sentence": { "hanzi": "她有一只小猫。", "pinyin": "Tā yǒu yì zhī xiǎo māo.", "vi": "Cô ấy có một con mèo nhỏ." }
+    }
+  ]
+}

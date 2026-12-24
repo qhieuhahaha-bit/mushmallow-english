@@ -1,0 +1,349 @@
+{
+  "id": "hsk3-23",
+  "level": 3,
+  "order": 23,
+  "title": "Mọi người quanh ta",
+  "titleZh": "身边的人",
+  "mark": "员",
+  "description": "Nói về người khác, khách khứa và chính chúng ta.",
+  "words": [
+    {
+      "id": "hsk3-nanren",
+      "hanzi": "男人",
+      "pinyin": "nánrén",
+      "meaning": "đàn ông",
+      "hanViet": "nam nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "那个男人是谁？", "pinyin": "Nàge nánrén shì shéi?", "vi": "Người đàn ông kia là ai?" }
+    },
+    {
+      "id": "hsk3-nvren",
+      "hanzi": "女人",
+      "pinyin": "nǚrén",
+      "meaning": "phụ nữ",
+      "hanViet": "nữ nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个女人是我的经理。",
+        "pinyin": "Zhège nǚrén shì wǒ de jīnglǐ.",
+        "vi": "Người phụ nữ này là giám đốc của tôi."
+      }
+    },
+    {
+      "id": "hsk3-nansheng",
+      "hanzi": "男生",
+      "pinyin": "nánshēng",
+      "meaning": "nam sinh, con trai",
+      "hanViet": "nam sinh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们班男生比女生多。",
+        "pinyin": "Wǒmen bān nánshēng bǐ nǚshēng duō.",
+        "vi": "Lớp tôi nam nhiều hơn nữ."
+      }
+    },
+    {
+      "id": "hsk3-nvsheng",
+      "hanzi": "女生",
+      "pinyin": "nǚshēng",
+      "meaning": "nữ sinh, con gái",
+      "hanViet": "nữ sinh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "那个女生跑得真快。",
+        "pinyin": "Nàge nǚshēng pǎo de zhēn kuài.",
+        "vi": "Bạn nữ kia chạy nhanh thật."
+      }
+    },
+    {
+      "id": "hsk3-zanmen",
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "meaning": "chúng ta (gồm cả người nghe)",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "咱们一起去吧。", "pinyin": "Zánmen yìqǐ qù ba.", "vi": "Chúng ta cùng đi đi." }
+    },
+    {
+      "id": "hsk3-congming",
+      "hanzi": "聪明",
+      "pinyin": "cōngmíng",
+      "meaning": "thông minh",
+      "hanViet": "thông minh",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个孩子很聪明。",
+        "pinyin": "Zhège háizi hěn cōngmíng.",
+        "vi": "Đứa bé này rất thông minh."
+      }
+    },
+    {
+      "id": "hsk3-bieren",
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "meaning": "người khác",
+      "hanViet": "biệt nhân",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "别告诉别人。", "pinyin": "Bié gàosu biérén.", "vi": "Đừng nói cho người khác." }
+    },
+    {
+      "id": "hsk3-biede",
+      "hanzi": "别的",
+      "pinyin": "biéde",
+      "meaning": "cái khác",
+      "hanViet": "biệt đích",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你还要别的吗？", "pinyin": "Nǐ hái yào biéde ma?", "vi": "Bạn còn cần gì khác không?" }
+    },
+    {
+      "id": "hsk3-qita",
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "meaning": "khác, còn lại",
+      "hanViet": "kỳ tha",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "其他同学都走了。", "pinyin": "Qítā tóngxué dōu zǒu le.", "vi": "Các bạn khác đều đi rồi." }
+    },
+    {
+      "id": "hsk3-keren",
+      "hanzi": "客人",
+      "pinyin": "kèrén",
+      "meaning": "khách",
+      "hanViet": "khách nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "家里来客人了。", "pinyin": "Jiā li lái kèrén le.", "vi": "Nhà có khách đến." }
+    },
+    {
+      "id": "hsk3-shenbian",
+      "hanzi": "身边",
+      "pinyin": "shēnbiān",
+      "meaning": "bên cạnh mình",
+      "hanViet": "thân biên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我身边没有带钱。",
+        "pinyin": "Wǒ shēnbiān méiyǒu dài qián.",
+        "vi": "Tôi không mang tiền theo người."
+      }
+    },
+    {
+      "id": "hsk3-yuan",
+      "hanzi": "员",
+      "pinyin": "yuán",
+      "meaning": "nhân viên, thành viên (hậu tố)",
+      "hanViet": "viên",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "她是一名服务员。",
+        "pinyin": "Tā shì yì míng fúwùyuán.",
+        "vi": "Cô ấy là một nhân viên phục vụ."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus3-laoxiang",
+      "hanzi": "老乡",
+      "pinyin": "lǎoxiāng",
+      "meaning": "đồng hương",
+      "hanViet": "lão hương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们是老乡，都是河内人。",
+        "pinyin": "Wǒmen shì lǎoxiāng, dōu shì Hénèi rén.",
+        "vi": "Chúng tôi là đồng hương, đều người Hà Nội."
+      }
+    },
+    {
+      "id": "plus3-huoban",
+      "hanzi": "伙伴",
+      "pinyin": "huǒbàn",
+      "meaning": "bạn, đối tác",
+      "hanViet": "hỏa bạn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他是我的学习伙伴。",
+        "pinyin": "Tā shì wǒ de xuéxí huǒbàn.",
+        "vi": "Cậu ấy là bạn học chung của tôi."
+      }
+    },
+    {
+      "id": "plus3-zhuren",
+      "hanzi": "主人",
+      "pinyin": "zhǔrén",
+      "meaning": "chủ nhà, chủ",
+      "hanViet": "chủ nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "主人请我们喝茶。",
+        "pinyin": "Zhǔrén qǐng wǒmen hē chá.",
+        "vi": "Chủ nhà mời chúng tôi uống trà."
+      }
+    },
+    {
+      "id": "plus3-luren",
+      "hanzi": "路人",
+      "pinyin": "lùrén",
+      "meaning": "người qua đường",
+      "hanViet": "lộ nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "一个路人帮了我。",
+        "pinyin": "Yí gè lùrén bāng le wǒ.",
+        "vi": "Một người qua đường đã giúp tôi."
+      }
+    },
+    {
+      "id": "plus3-meinv",
+      "hanzi": "美女",
+      "pinyin": "měinǚ",
+      "meaning": "người đẹp",
+      "hanViet": "mỹ nữ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她是我们班的美女。",
+        "pinyin": "Tā shì wǒmen bān de měinǚ.",
+        "vi": "Cô ấy là người đẹp của lớp tôi."
+      }
+    },
+    {
+      "id": "plus3-shuaige",
+      "hanzi": "帅哥",
+      "pinyin": "shuàigē",
+      "meaning": "anh đẹp trai",
+      "hanViet": "soái ca",
+      "pos": ["noun"],
+      "example": { "hanzi": "那个帅哥是谁？", "pinyin": "Nàge shuàigē shì shéi?", "vi": "Anh đẹp trai kia là ai?" }
+    },
+    {
+      "id": "plus3-chengnianren",
+      "hanzi": "成年人",
+      "pinyin": "chéngniánrén",
+      "meaning": "người trưởng thành",
+      "hanViet": "thành niên nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "成年人要自己决定。",
+        "pinyin": "Chéngniánrén yào zìjǐ juédìng.",
+        "vi": "Người lớn phải tự quyết định."
+      }
+    },
+    {
+      "id": "plus3-geren",
+      "hanzi": "个人",
+      "pinyin": "gèrén",
+      "meaning": "cá nhân",
+      "hanViet": "cá nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这是我个人的看法。",
+        "pinyin": "Zhè shì wǒ gèrén de kànfǎ.",
+        "vi": "Đây là ý kiến cá nhân của tôi."
+      }
+    },
+    {
+      "id": "plus3-qunzhong",
+      "hanzi": "群众",
+      "pinyin": "qúnzhòng",
+      "meaning": "quần chúng",
+      "hanViet": "quần chúng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "群众都支持他。",
+        "pinyin": "Qúnzhòng dōu zhīchí tā.",
+        "vi": "Quần chúng đều ủng hộ ông ấy."
+      }
+    },
+    {
+      "id": "plus3-ziwo",
+      "hanzi": "自我",
+      "pinyin": "zìwǒ",
+      "meaning": "bản thân",
+      "hanViet": "tự ngã",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "他太自我了。", "pinyin": "Tā tài zìwǒ le.", "vi": "Anh ấy quá coi trọng bản thân." }
+    },
+    {
+      "id": "plus3-congmingren",
+      "hanzi": "聪明人",
+      "pinyin": "cōngmingrén",
+      "meaning": "người thông minh",
+      "hanViet": "thông minh nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "聪明人也会做错事。",
+        "pinyin": "Cōngmingrén yě huì zuò cuò shì.",
+        "vi": "Người thông minh cũng có lúc làm sai."
+      }
+    },
+    {
+      "id": "plus3-bendan",
+      "hanzi": "笨蛋",
+      "pinyin": "bèndàn",
+      "meaning": "đồ ngốc",
+      "hanViet": "bổn đản",
+      "pos": ["noun"],
+      "example": { "hanzi": "别叫我笨蛋！", "pinyin": "Bié jiào wǒ bèndàn!", "vi": "Đừng gọi tôi là đồ ngốc!" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-23-g1",
+      "title": "咱们 và 我们",
+      "structure": "咱们 = tôi + bạn / 我们 = chúng tôi hoặc chúng ta",
+      "explanation": "咱们 luôn tính cả người nghe, hay dùng khi nói chuyện.",
+      "pitfall": "Muốn nói “chúng tôi” không gồm người nghe thì dùng 我们, không dùng 咱们.",
+      "examples": [
+        { "hanzi": "咱们走吧！", "pinyin": "Zánmen zǒu ba!", "vi": "Chúng ta đi thôi!" },
+        {
+          "hanzi": "我们先走了，你慢慢吃。",
+          "pinyin": "Wǒmen xiān zǒu le, nǐ mànmàn chī.",
+          "vi": "Chúng tôi đi trước, bạn cứ ăn từ từ."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-23-g2",
+      "title": "Có người mới xuất hiện",
+      "structure": "Nơi chốn + động từ + 了 + người, vật",
+      "explanation": "Người vừa đến, vừa xuất hiện đứng sau động từ.",
+      "pitfall": "“Nhà có khách đến” là 家里来客人了, khách chưa xác định nên đứng sau 来.",
+      "examples": [
+        {
+          "hanzi": "前面来了一个人。",
+          "pinyin": "Qiánmiàn lái le yí gè rén.",
+          "vi": "Phía trước có một người đi tới."
+        },
+        {
+          "hanzi": "我们班来了一个新同学。",
+          "pinyin": "Wǒmen bān lái le yí gè xīn tóngxué.",
+          "vi": "Lớp tôi có một bạn mới đến."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-23-o1",
+      "tokens": ["你", "还", "要", "别的", "吗"],
+      "sentence": { "hanzi": "你还要别的吗？", "pinyin": "Nǐ hái yào biéde ma?", "vi": "Bạn còn cần gì khác không?" }
+    },
+    {
+      "id": "hsk3-23-o2",
+      "tokens": ["其他", "同学", "都", "走", "了"],
+      "sentence": {
+        "hanzi": "其他同学都走了。",
+        "pinyin": "Qítā tóngxué dōu zǒu le.",
+        "vi": "Các bạn khác đều đi rồi."
+      }
+    },
+    {
+      "id": "hsk3-23-o3",
+      "tokens": ["我们", "班", "来", "了", "一", "个", "新", "同学"],
+      "sentence": {
+        "hanzi": "我们班来了一个新同学。",
+        "pinyin": "Wǒmen bān lái le yí gè xīn tóngxué.",
+        "vi": "Lớp tôi có một bạn mới đến."
+      }
+    }
+  ]
+}

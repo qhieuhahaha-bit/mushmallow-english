@@ -1,0 +1,327 @@
+{
+  "id": "hsk1-05",
+  "level": 1,
+  "order": 5,
+  "title": "Làm quen",
+  "titleZh": "你叫什么名字",
+  "mark": "名",
+  "description": "Hỏi tên, quốc tịch và nói rất vui được gặp.",
+  "words": [
+    {
+      "id": "hsk1-shi",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "meaning": "là",
+      "hanViet": "thị",
+      "pos": ["verb"],
+      "example": { "hanzi": "她是中国人。", "pinyin": "Tā shì Zhōngguó rén.", "vi": "Cô ấy là người Trung Quốc." }
+    },
+    {
+      "id": "hsk1-jiao",
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "meaning": "tên là, gọi",
+      "hanViet": "khiếu",
+      "pos": ["verb"],
+      "example": { "hanzi": "我叫李明。", "pinyin": "Wǒ jiào Lǐ Míng.", "vi": "Tôi tên là Lý Minh." }
+    },
+    {
+      "id": "hsk1-shenme",
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "meaning": "gì, cái gì",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "这是什么？", "pinyin": "Zhè shì shénme?", "vi": "Đây là cái gì?" }
+    },
+    {
+      "id": "hsk1-mingzi",
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "meaning": "tên",
+      "hanViet": "danh tự",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你的名字真好听。",
+        "pinyin": "Nǐ de míngzi zhēn hǎotīng.",
+        "vi": "Tên của bạn nghe hay thật."
+      }
+    },
+    {
+      "id": "hsk1-ren",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "người",
+      "hanViet": "nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "你是哪国人？", "pinyin": "Nǐ shì nǎ guó rén?", "vi": "Bạn là người nước nào?" }
+    },
+    {
+      "id": "hsk1-guo",
+      "hanzi": "国",
+      "pinyin": "guó",
+      "meaning": "nước, quốc gia",
+      "hanViet": "quốc",
+      "pos": ["noun"],
+      "example": { "hanzi": "你们是哪国人？", "pinyin": "Nǐmen shì nǎ guó rén?", "vi": "Các bạn là người nước nào?" }
+    },
+    {
+      "id": "hsk1-zhongguo",
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "meaning": "Trung Quốc",
+      "hanViet": "Trung Quốc",
+      "pos": ["noun"],
+      "example": { "hanzi": "我想去中国。", "pinyin": "Wǒ xiǎng qù Zhōngguó.", "vi": "Tôi muốn đi Trung Quốc." }
+    },
+    {
+      "id": "hsk1-renshi",
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "meaning": "quen, quen biết",
+      "hanViet": "nhận thức",
+      "pos": ["verb"],
+      "example": { "hanzi": "我认识他。", "pinyin": "Wǒ rènshi tā.", "vi": "Tôi quen anh ấy." }
+    },
+    {
+      "id": "hsk1-gaoxing",
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "meaning": "vui",
+      "hanViet": "cao hứng",
+      "pos": ["adjective"],
+      "example": { "hanzi": "认识你很高兴。", "pinyin": "Rènshi nǐ hěn gāoxìng.", "vi": "Rất vui được quen bạn." }
+    },
+    {
+      "id": "hsk1-ma",
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "meaning": "trợ từ để hỏi “phải không”",
+      "pos": ["particle"],
+      "example": { "hanzi": "你是老师吗？", "pinyin": "Nǐ shì lǎoshī ma?", "vi": "Bạn là giáo viên phải không?" }
+    },
+    {
+      "id": "hsk1-ne",
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "meaning": "còn... thì sao",
+      "pos": ["particle"],
+      "example": { "hanzi": "我很好，你呢？", "pinyin": "Wǒ hěn hǎo, nǐ ne?", "vi": "Tôi khỏe, còn bạn?" }
+    },
+    {
+      "id": "hsk1-ye",
+      "hanzi": "也",
+      "pinyin": "yě",
+      "meaning": "cũng",
+      "hanViet": "dã",
+      "pos": ["adverb"],
+      "example": { "hanzi": "我也是学生。", "pinyin": "Wǒ yě shì xuéshēng.", "vi": "Tôi cũng là học sinh." }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus1-yuenan",
+      "hanzi": "越南",
+      "pinyin": "Yuènán",
+      "meaning": "Việt Nam",
+      "hanViet": "Việt Nam",
+      "pos": ["noun"],
+      "example": { "hanzi": "我是越南人。", "pinyin": "Wǒ shì Yuènán rén.", "vi": "Tôi là người Việt Nam." }
+    },
+    {
+      "id": "plus1-henei",
+      "hanzi": "河内",
+      "pinyin": "Hénèi",
+      "meaning": "Hà Nội",
+      "hanViet": "Hà Nội",
+      "pos": ["noun"],
+      "example": { "hanzi": "我家在河内。", "pinyin": "Wǒ jiā zài Hénèi.", "vi": "Nhà tôi ở Hà Nội." }
+    },
+    {
+      "id": "plus1-huzhiming-shi",
+      "hanzi": "胡志明市",
+      "pinyin": "Húzhìmíng Shì",
+      "meaning": "Thành phố Hồ Chí Minh",
+      "hanViet": "Hồ Chí Minh thị",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他住在胡志明市。",
+        "pinyin": "Tā zhù zài Húzhìmíng Shì.",
+        "vi": "Anh ấy sống ở Thành phố Hồ Chí Minh."
+      }
+    },
+    {
+      "id": "plus1-beijing",
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "meaning": "Bắc Kinh",
+      "hanViet": "Bắc Kinh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "北京是中国的首都。",
+        "pinyin": "Běijīng shì Zhōngguó de shǒudū.",
+        "vi": "Bắc Kinh là thủ đô của Trung Quốc."
+      }
+    },
+    {
+      "id": "plus1-shanghai",
+      "hanzi": "上海",
+      "pinyin": "Shànghǎi",
+      "meaning": "Thượng Hải",
+      "hanViet": "Thượng Hải",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我有一个上海朋友。",
+        "pinyin": "Wǒ yǒu yí gè Shànghǎi péngyou.",
+        "vi": "Tôi có một người bạn Thượng Hải."
+      }
+    },
+    {
+      "id": "plus1-meiguo",
+      "hanzi": "美国",
+      "pinyin": "Měiguó",
+      "meaning": "nước Mỹ",
+      "hanViet": "Mỹ quốc",
+      "pos": ["noun"],
+      "example": { "hanzi": "他是美国人。", "pinyin": "Tā shì Měiguó rén.", "vi": "Anh ấy là người Mỹ." }
+    },
+    {
+      "id": "plus1-yingguo",
+      "hanzi": "英国",
+      "pinyin": "Yīngguó",
+      "meaning": "nước Anh",
+      "hanViet": "Anh quốc",
+      "pos": ["noun"],
+      "example": { "hanzi": "她在英国学习。", "pinyin": "Tā zài Yīngguó xuéxí.", "vi": "Cô ấy học ở Anh." }
+    },
+    {
+      "id": "plus1-faguo",
+      "hanzi": "法国",
+      "pinyin": "Fǎguó",
+      "meaning": "nước Pháp",
+      "hanViet": "Pháp quốc",
+      "pos": ["noun"],
+      "example": { "hanzi": "我想去法国。", "pinyin": "Wǒ xiǎng qù Fǎguó.", "vi": "Tôi muốn đi Pháp." }
+    },
+    {
+      "id": "plus1-riben",
+      "hanzi": "日本",
+      "pinyin": "Rìběn",
+      "meaning": "Nhật Bản",
+      "hanViet": "Nhật Bản",
+      "pos": ["noun"],
+      "example": { "hanzi": "我老师是日本人。", "pinyin": "Wǒ lǎoshī shì Rìběn rén.", "vi": "Thầy tôi là người Nhật." }
+    },
+    {
+      "id": "plus1-hanguo",
+      "hanzi": "韩国",
+      "pinyin": "Hánguó",
+      "meaning": "Hàn Quốc",
+      "hanViet": "Hàn Quốc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她喜欢看韩国电影。",
+        "pinyin": "Tā xǐhuan kàn Hánguó diànyǐng.",
+        "vi": "Cô ấy thích xem phim Hàn Quốc."
+      }
+    },
+    {
+      "id": "plus1-taiguo",
+      "hanzi": "泰国",
+      "pinyin": "Tàiguó",
+      "meaning": "Thái Lan",
+      "hanViet": "Thái quốc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "泰国的水果很便宜。",
+        "pinyin": "Tàiguó de shuǐguǒ hěn piányi.",
+        "vi": "Trái cây Thái Lan rất rẻ."
+      }
+    },
+    {
+      "id": "plus1-waiguoren",
+      "hanzi": "外国人",
+      "pinyin": "wàiguórén",
+      "meaning": "người nước ngoài",
+      "hanViet": "ngoại quốc nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们学校有很多外国人。",
+        "pinyin": "Wǒmen xuéxiào yǒu hěn duō wàiguórén.",
+        "vi": "Trường tôi có nhiều người nước ngoài."
+      }
+    },
+    {
+      "id": "plus1-ziwo-jieshao",
+      "hanzi": "自我介绍",
+      "pinyin": "zìwǒ jièshào",
+      "meaning": "tự giới thiệu",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "请做一下自我介绍。",
+        "pinyin": "Qǐng zuò yíxià zìwǒ jièshào.",
+        "vi": "Mời bạn tự giới thiệu một chút."
+      }
+    },
+    {
+      "id": "plus1-hen-gaoxing-renshi-ni",
+      "hanzi": "很高兴认识你",
+      "pinyin": "hěn gāoxìng rènshi nǐ",
+      "meaning": "rất vui được quen bạn",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "你好，很高兴认识你！",
+        "pinyin": "Nǐ hǎo, hěn gāoxìng rènshi nǐ!",
+        "vi": "Chào bạn, rất vui được quen bạn!"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-05-g1",
+      "title": "Câu hỏi với 吗",
+      "structure": "Câu kể + 吗？",
+      "explanation": "Thêm 吗 vào cuối câu kể là thành câu hỏi có hoặc không. Trật tự từ giữ nguyên.",
+      "pitfall": "Câu đã có 什么, 哪, 谁 thì không thêm 吗 nữa.",
+      "examples": [
+        { "hanzi": "你是中国人吗？", "pinyin": "Nǐ shì Zhōngguó rén ma?", "vi": "Bạn là người Trung Quốc phải không?" },
+        { "hanzi": "你认识他吗？", "pinyin": "Nǐ rènshi tā ma?", "vi": "Bạn có quen anh ấy không?" },
+        { "hanzi": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "vi": "Bạn tên là gì?" }
+      ]
+    },
+    {
+      "id": "hsk1-05-g2",
+      "title": "Hỏi lại với 呢",
+      "structure": "Danh từ hoặc đại từ + 呢？",
+      "explanation": "Hỏi lại cùng một nội dung mà không cần nhắc lại cả câu.",
+      "examples": [
+        { "hanzi": "我是学生，你呢？", "pinyin": "Wǒ shì xuéshēng, nǐ ne?", "vi": "Tôi là học sinh, còn bạn?" },
+        {
+          "hanzi": "我妈妈很忙，你妈妈呢？",
+          "pinyin": "Wǒ māma hěn máng, nǐ māma ne?",
+          "vi": "Mẹ tôi rất bận, còn mẹ bạn?"
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-05-o1",
+      "tokens": ["你", "叫", "什么", "名字"],
+      "sentence": { "hanzi": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "vi": "Bạn tên là gì?" }
+    },
+    {
+      "id": "hsk1-05-o2",
+      "tokens": ["认识", "你", "很", "高兴"],
+      "sentence": { "hanzi": "认识你很高兴。", "pinyin": "Rènshi nǐ hěn gāoxìng.", "vi": "Rất vui được quen bạn." }
+    },
+    {
+      "id": "hsk1-05-o3",
+      "tokens": ["我", "也", "是", "中国人"],
+      "sentence": {
+        "hanzi": "我也是中国人。",
+        "pinyin": "Wǒ yě shì Zhōngguó rén.",
+        "vi": "Tôi cũng là người Trung Quốc."
+      }
+    }
+  ]
+}

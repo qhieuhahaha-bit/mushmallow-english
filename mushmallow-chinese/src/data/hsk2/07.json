@@ -1,0 +1,306 @@
+{
+  "id": "hsk2-07",
+  "level": 2,
+  "order": 7,
+  "title": "Vào, ra, về",
+  "titleZh": "进来吧",
+  "mark": "进",
+  "description": "Nói hướng di chuyển đến gần hay ra xa.",
+  "words": [
+    {
+      "id": "hsk2-jin-2",
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "meaning": "vào",
+      "hanViet": "tiến",
+      "pos": ["verb"],
+      "example": { "hanzi": "请进！", "pinyin": "Qǐng jìn!", "vi": "Mời vào!" }
+    },
+    {
+      "id": "hsk2-jinlai",
+      "hanzi": "进来",
+      "pinyin": "jìnlái",
+      "meaning": "vào đây",
+      "hanViet": "tiến lai",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "外面冷，快进来吧。",
+        "pinyin": "Wàimiàn lěng, kuài jìnlái ba.",
+        "vi": "Bên ngoài lạnh, mau vào đây đi."
+      }
+    },
+    {
+      "id": "hsk2-jinqu",
+      "hanzi": "进去",
+      "pinyin": "jìnqù",
+      "meaning": "vào trong đó",
+      "hanViet": "tiến khứ",
+      "pos": ["verb"],
+      "example": { "hanzi": "他已经进去了。", "pinyin": "Tā yǐjīng jìnqù le.", "vi": "Anh ấy đã vào trong rồi." }
+    },
+    {
+      "id": "hsk2-chu",
+      "hanzi": "出",
+      "pinyin": "chū",
+      "meaning": "ra",
+      "hanViet": "xuất",
+      "pos": ["verb"],
+      "example": { "hanzi": "我出门了。", "pinyin": "Wǒ chūmén le.", "vi": "Tôi ra khỏi nhà đây." }
+    },
+    {
+      "id": "hsk2-chulai",
+      "hanzi": "出来",
+      "pinyin": "chūlái",
+      "meaning": "ra đây",
+      "hanViet": "xuất lai",
+      "pos": ["verb"],
+      "example": { "hanzi": "你出来一下。", "pinyin": "Nǐ chūlái yíxià.", "vi": "Bạn ra đây một chút." }
+    },
+    {
+      "id": "hsk2-chuqu",
+      "hanzi": "出去",
+      "pinyin": "chūqù",
+      "meaning": "đi ra ngoài",
+      "hanViet": "xuất khứ",
+      "pos": ["verb"],
+      "example": { "hanzi": "我们出去玩儿吧。", "pinyin": "Wǒmen chūqù wánr ba.", "vi": "Chúng ta ra ngoài chơi đi." }
+    },
+    {
+      "id": "hsk2-guo",
+      "hanzi": "过",
+      "pinyin": "guò",
+      "meaning": "qua, đi qua, trải qua",
+      "hanViet": "quá",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "过了这条路就是学校。",
+        "pinyin": "Guò le zhè tiáo lù jiù shì xuéxiào.",
+        "vi": "Qua con đường này là trường học."
+      }
+    },
+    {
+      "id": "hsk2-guolai",
+      "hanzi": "过来",
+      "pinyin": "guòlái",
+      "meaning": "lại đây",
+      "hanViet": "quá lai",
+      "pos": ["verb"],
+      "example": { "hanzi": "你过来看看。", "pinyin": "Nǐ guòlái kànkan.", "vi": "Bạn lại đây xem này." }
+    },
+    {
+      "id": "hsk2-guoqu",
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "meaning": "qua đó",
+      "hanViet": "quá khứ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们过去问一下吧。",
+        "pinyin": "Wǒmen guòqù wèn yíxià ba.",
+        "vi": "Chúng ta qua đó hỏi một chút đi."
+      }
+    },
+    {
+      "id": "hsk2-huilai",
+      "hanzi": "回来",
+      "pinyin": "huílái",
+      "meaning": "trở về đây",
+      "hanViet": "hồi lai",
+      "pos": ["verb"],
+      "example": { "hanzi": "爸爸什么时候回来？", "pinyin": "Bàba shénme shíhou huílái?", "vi": "Khi nào bố về?" }
+    },
+    {
+      "id": "hsk2-huiqu",
+      "hanzi": "回去",
+      "pinyin": "huíqù",
+      "meaning": "trở về đó",
+      "hanViet": "hồi khứ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "太晚了，我要回去了。",
+        "pinyin": "Tài wǎn le, wǒ yào huíqù le.",
+        "vi": "Muộn quá rồi, tôi phải về đây."
+      }
+    },
+    {
+      "id": "hsk2-qilai",
+      "hanzi": "起来",
+      "pinyin": "qǐlái",
+      "meaning": "dậy, đứng lên",
+      "hanViet": "khởi lai",
+      "pos": ["verb"],
+      "example": { "hanzi": "快起来，八点了！", "pinyin": "Kuài qǐlái, bā diǎn le!", "vi": "Dậy mau, tám giờ rồi!" }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus2-jinmen",
+      "hanzi": "进门",
+      "pinyin": "jìnmén",
+      "meaning": "vào cửa",
+      "hanViet": "tiến môn",
+      "pos": ["verb"],
+      "example": { "hanzi": "进门要换鞋。", "pinyin": "Jìnmén yào huàn xié.", "vi": "Vào cửa phải thay giày." }
+    },
+    {
+      "id": "plus2-zhan-qilai",
+      "hanzi": "站起来",
+      "pinyin": "zhàn qǐlái",
+      "meaning": "đứng dậy",
+      "hanViet": "trạm khởi lai",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "老师来了，大家都站起来。",
+        "pinyin": "Lǎoshī lái le, dàjiā dōu zhàn qǐlái.",
+        "vi": "Thầy đến, mọi người đều đứng dậy."
+      }
+    },
+    {
+      "id": "plus2-tuichu",
+      "hanzi": "退出",
+      "pinyin": "tuìchū",
+      "meaning": "rút ra, thoát ra",
+      "hanViet": "thoái xuất",
+      "pos": ["verb"],
+      "example": { "hanzi": "他退出了比赛。", "pinyin": "Tā tuìchū le bǐsài.", "vi": "Anh ấy rút khỏi trận đấu." }
+    },
+    {
+      "id": "plus2-tuimen",
+      "hanzi": "推门",
+      "pinyin": "tuīmén",
+      "meaning": "đẩy cửa",
+      "hanViet": "thôi môn",
+      "pos": ["verb"],
+      "example": { "hanzi": "他推门进来了。", "pinyin": "Tā tuīmén jìnlái le.", "vi": "Anh ấy đẩy cửa bước vào." }
+    },
+    {
+      "id": "plus2-qiaomen",
+      "hanzi": "敲门",
+      "pinyin": "qiāomén",
+      "meaning": "gõ cửa",
+      "hanViet": "xao môn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "进来以前请敲门。",
+        "pinyin": "Jìnlái yǐqián qǐng qiāomén.",
+        "vi": "Xin gõ cửa trước khi vào."
+      }
+    },
+    {
+      "id": "plus2-banjin",
+      "hanzi": "搬进",
+      "pinyin": "bānjìn",
+      "meaning": "dọn vào",
+      "hanViet": "ban tiến",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他们昨天搬进新家。",
+        "pinyin": "Tāmen zuótiān bānjìn xīn jiā.",
+        "vi": "Hôm qua họ dọn vào nhà mới."
+      }
+    },
+    {
+      "id": "plus2-pao-guolai",
+      "hanzi": "跑过来",
+      "pinyin": "pǎo guòlái",
+      "meaning": "chạy lại đây",
+      "hanViet": "bào quá lai",
+      "pos": ["verb"],
+      "example": { "hanzi": "小狗跑过来了。", "pinyin": "Xiǎo gǒu pǎo guòlái le.", "vi": "Chó con chạy lại đây rồi." }
+    },
+    {
+      "id": "plus2-zoujin",
+      "hanzi": "走进",
+      "pinyin": "zǒujìn",
+      "meaning": "bước vào",
+      "hanViet": "tẩu tiến",
+      "pos": ["verb"],
+      "example": { "hanzi": "老师走进教室。", "pinyin": "Lǎoshī zǒujìn jiàoshì.", "vi": "Thầy bước vào lớp." }
+    },
+    {
+      "id": "plus2-dai-huilai",
+      "hanzi": "带回来",
+      "pinyin": "dài huílái",
+      "meaning": "mang về",
+      "hanViet": "đới hồi lai",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "爸爸带回来很多水果。",
+        "pinyin": "Bàba dài huílái hěn duō shuǐguǒ.",
+        "vi": "Bố mang về nhiều trái cây."
+      }
+    },
+    {
+      "id": "plus2-taopao",
+      "hanzi": "逃跑",
+      "pinyin": "táopǎo",
+      "meaning": "bỏ chạy",
+      "hanViet": "đào bào",
+      "pos": ["verb"],
+      "example": { "hanzi": "小偷逃跑了。", "pinyin": "Xiǎotōu táopǎo le.", "vi": "Tên trộm chạy mất rồi." }
+    },
+    {
+      "id": "plus2-raoguo",
+      "hanzi": "绕过",
+      "pinyin": "ràoguò",
+      "meaning": "đi vòng qua",
+      "hanViet": "nhiễu quá",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "车从右边绕过去了。",
+        "pinyin": "Chē cóng yòubian ràoguò qù le.",
+        "vi": "Xe đi vòng qua bên phải rồi."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-07-g1",
+      "title": "Hướng 来 và 去",
+      "structure": "Động từ + 来 / 去",
+      "explanation": "来 là hướng về phía người nói, 去 là ra xa người nói.",
+      "pitfall": "Người ở trong phòng gọi thì nói 进来, người ở ngoài nói thì là 进去.",
+      "examples": [
+        {
+          "hanzi": "他从房间里出来了。",
+          "pinyin": "Tā cóng fángjiān li chūlái le.",
+          "vi": "Anh ấy từ trong phòng đi ra."
+        },
+        {
+          "hanzi": "外面很热，别出去。",
+          "pinyin": "Wàimiàn hěn rè, bié chūqù.",
+          "vi": "Bên ngoài rất nóng, đừng ra ngoài."
+        }
+      ]
+    },
+    {
+      "id": "hsk2-07-g2",
+      "title": "Nơi chốn chen vào giữa",
+      "structure": "Động từ + nơi chốn + 来 / 去",
+      "explanation": "Khi có nơi đến, đặt nơi đến trước 来 hoặc 去.",
+      "pitfall": "Không nói 回去家, phải nói 回家去.",
+      "examples": [
+        { "hanzi": "他回家去了。", "pinyin": "Tā huí jiā qù le.", "vi": "Anh ấy về nhà rồi." },
+        { "hanzi": "老师进教室来了。", "pinyin": "Lǎoshī jìn jiàoshì lái le.", "vi": "Thầy vào lớp rồi." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-07-o1",
+      "tokens": ["我们", "出去", "玩儿", "吧"],
+      "sentence": { "hanzi": "我们出去玩儿吧。", "pinyin": "Wǒmen chūqù wánr ba.", "vi": "Chúng ta ra ngoài chơi đi." }
+    },
+    {
+      "id": "hsk2-07-o2",
+      "tokens": ["爸爸", "什么", "时候", "回来"],
+      "alternatives": [["什么", "时候", "爸爸", "回来"]],
+      "sentence": { "hanzi": "爸爸什么时候回来？", "pinyin": "Bàba shénme shíhou huílái?", "vi": "Khi nào bố về?" }
+    },
+    {
+      "id": "hsk2-07-o3",
+      "tokens": ["他", "回", "家", "去", "了"],
+      "sentence": { "hanzi": "他回家去了。", "pinyin": "Tā huí jiā qù le.", "vi": "Anh ấy về nhà rồi." }
+    }
+  ]
+}

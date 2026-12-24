@@ -1,0 +1,373 @@
+{
+  "id": "hsk4-66",
+  "level": 4,
+  "order": 66,
+  "title": "Tả tính chất",
+  "titleZh": "粗和细",
+  "mark": "细",
+  "description": "Dùng các tính từ ngắn để tả đồ vật.",
+  "words": [
+    {
+      "id": "hsk4-cu",
+      "hanzi": "粗",
+      "pinyin": "cū",
+      "meaning": "to (đường kính), thô",
+      "hanViet": "thô",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这棵树很粗。", "pinyin": "Zhè kē shù hěn cū.", "vi": "Cái cây này thân rất to." }
+    },
+    {
+      "id": "hsk4-xi-2",
+      "hanzi": "细",
+      "pinyin": "xì",
+      "meaning": "mảnh, nhỏ",
+      "hanViet": "tế",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "面条儿要做得细一点儿。",
+        "pinyin": "Miàntiáor yào zuò de xì yìdiǎnr.",
+        "vi": "Sợi mì phải làm mảnh hơn một chút."
+      }
+    },
+    {
+      "id": "hsk4-shen-2",
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "meaning": "sâu; đậm",
+      "hanViet": "thâm",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这条河很深，别下去。",
+        "pinyin": "Zhè tiáo hé hěn shēn, bié xiàqù.",
+        "vi": "Con sông này rất sâu, đừng xuống."
+      }
+    },
+    {
+      "id": "hsk4-di",
+      "hanzi": "低",
+      "pinyin": "dī",
+      "meaning": "thấp",
+      "hanViet": "đê",
+      "pos": ["adjective", "verb"],
+      "example": {
+        "hanzi": "他低着头不说话。",
+        "pinyin": "Tā dīzhe tóu bù shuōhuà.",
+        "vi": "Anh ấy cúi đầu không nói."
+      }
+    },
+    {
+      "id": "hsk4-liang-3",
+      "hanzi": "亮",
+      "pinyin": "liàng",
+      "meaning": "sáng",
+      "hanViet": "lượng",
+      "pos": ["adjective", "verb"],
+      "example": {
+        "hanzi": "房间里的灯很亮。",
+        "pinyin": "Fángjiān li de dēng hěn liàng.",
+        "vi": "Đèn trong phòng rất sáng."
+      }
+    },
+    {
+      "id": "hsk4-guang-2",
+      "hanzi": "光",
+      "pinyin": "guāng",
+      "meaning": "ánh sáng; chỉ; hết sạch",
+      "hanViet": "quang",
+      "pos": ["noun", "adjective", "verb", "adverb"],
+      "example": {
+        "hanzi": "这里的光太强了。",
+        "pinyin": "Zhèlǐ de guāng tài qiáng le.",
+        "vi": "Ánh sáng ở đây quá mạnh."
+      }
+    },
+    {
+      "id": "hsk4-man",
+      "hanzi": "满",
+      "pinyin": "mǎn",
+      "meaning": "đầy",
+      "hanViet": "mãn",
+      "pos": ["adjective", "verb"],
+      "example": { "hanzi": "车上坐满了人。", "pinyin": "Chē shang zuò mǎn le rén.", "vi": "Trên xe chật kín người." }
+    },
+    {
+      "id": "hsk4-kong",
+      "hanzi": "空",
+      "pinyin": "kōng",
+      "meaning": "trống, rỗng",
+      "hanViet": "không",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这个瓶子是空的。", "pinyin": "Zhège píngzi shì kōng de.", "vi": "Cái chai này rỗng." }
+    },
+    {
+      "id": "hsk4-kong-2",
+      "hanzi": "空",
+      "pinyin": "kòng",
+      "meaning": "thời gian rảnh",
+      "hanViet": "không",
+      "pos": ["verb", "adjective", "noun"],
+      "example": {
+        "hanzi": "你明天有空吗？",
+        "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+        "vi": "Ngày mai bạn có rảnh không?"
+      }
+    },
+    {
+      "id": "hsk4-jia",
+      "hanzi": "假",
+      "pinyin": "jiǎ",
+      "meaning": "giả",
+      "hanViet": "giả",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这张照片是假的。",
+        "pinyin": "Zhè zhāng zhàopiàn shì jiǎ de.",
+        "vi": "Bức ảnh này là giả."
+      }
+    },
+    {
+      "id": "hsk4-gan-3",
+      "hanzi": "干",
+      "pinyin": "gān",
+      "meaning": "khô",
+      "hanViet": "can",
+      "pos": ["adjective"],
+      "example": { "hanzi": "衣服已经干了。", "pinyin": "Yīfu yǐjīng gān le.", "vi": "Quần áo đã khô rồi." }
+    },
+    {
+      "id": "hsk4-sheng-3",
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "meaning": "sinh, đẻ",
+      "hanViet": "sinh",
+      "pos": ["verb"],
+      "example": { "hanzi": "她生了一个女儿。", "pinyin": "Tā shēng le yí gè nǚ'ér.", "vi": "Cô ấy sinh một bé gái." }
+    },
+    {
+      "id": "hsk4-sheng-4",
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "meaning": "sống (chưa chín), lạ",
+      "hanViet": "sinh",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个肉还是生的，不能吃。",
+        "pinyin": "Zhège ròu háishi shēng de, bù néng chī.",
+        "vi": "Thịt này còn sống, chưa ăn được."
+      }
+    },
+    {
+      "id": "hsk4-huo-3",
+      "hanzi": "活",
+      "pinyin": "huó",
+      "meaning": "sống (còn sống)",
+      "hanViet": "hoạt",
+      "pos": ["verb", "adjective", "noun"],
+      "example": {
+        "hanzi": "这条鱼还是活的。",
+        "pinyin": "Zhè tiáo yú háishi huó de.",
+        "vi": "Con cá này vẫn còn sống."
+      }
+    },
+    {
+      "id": "hsk4-po",
+      "hanzi": "破",
+      "pinyin": "pò",
+      "meaning": "rách, vỡ, hỏng",
+      "hanViet": "phá",
+      "pos": ["verb", "adjective"],
+      "example": { "hanzi": "我的鞋破了。", "pinyin": "Wǒ de xié pò le.", "vi": "Giày của tôi rách rồi." }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus4-jian-2",
+      "hanzi": "尖",
+      "pinyin": "jiān",
+      "meaning": "nhọn",
+      "hanViet": "tiêm",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这把刀很尖。", "pinyin": "Zhè bǎ dāo hěn jiān.", "vi": "Con dao này rất nhọn." }
+    },
+    {
+      "id": "plus4-ping",
+      "hanzi": "平",
+      "pinyin": "píng",
+      "meaning": "bằng phẳng",
+      "hanViet": "bình",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这条路很平。", "pinyin": "Zhè tiáo lù hěn píng.", "vi": "Con đường này rất bằng phẳng." }
+    },
+    {
+      "id": "plus4-hua",
+      "hanzi": "滑",
+      "pinyin": "huá",
+      "meaning": "trơn",
+      "hanViet": "hoạt",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "地上很滑，小心点儿。",
+        "pinyin": "Dì shang hěn huá, xiǎoxīn diǎnr.",
+        "vi": "Sàn rất trơn, cẩn thận."
+      }
+    },
+    {
+      "id": "plus4-qian",
+      "hanzi": "浅",
+      "pinyin": "qiǎn",
+      "meaning": "nông, nhạt",
+      "hanViet": "thiển",
+      "pos": ["adjective"],
+      "example": { "hanzi": "河水很浅。", "pinyin": "Hé shuǐ hěn qiǎn.", "vi": "Nước sông rất nông." }
+    },
+    {
+      "id": "plus4-an",
+      "hanzi": "暗",
+      "pinyin": "àn",
+      "meaning": "tối",
+      "hanViet": "ám",
+      "pos": ["adjective"],
+      "example": { "hanzi": "房间里太暗了。", "pinyin": "Fángjiān li tài àn le.", "vi": "Trong phòng tối quá." }
+    },
+    {
+      "id": "plus4-touming",
+      "hanzi": "透明",
+      "pinyin": "tòumíng",
+      "meaning": "trong suốt",
+      "hanViet": "thấu minh",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个杯子是透明的。",
+        "pinyin": "Zhège bēizi shì tòumíng de.",
+        "vi": "Cái cốc này trong suốt."
+      }
+    },
+    {
+      "id": "plus4-jieshi",
+      "hanzi": "结实",
+      "pinyin": "jiēshi",
+      "meaning": "chắc chắn, bền",
+      "hanViet": "kết thực",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这张桌子很结实。",
+        "pinyin": "Zhè zhāng zhuōzi hěn jiēshi.",
+        "vi": "Cái bàn này rất chắc."
+      }
+    },
+    {
+      "id": "plus4-xie",
+      "hanzi": "斜",
+      "pinyin": "xié",
+      "meaning": "nghiêng, xiên",
+      "hanViet": "tà",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "墙上的画有点儿斜。",
+        "pinyin": "Qiáng shàng de huà yǒudiǎnr xié.",
+        "vi": "Bức tranh trên tường hơi nghiêng."
+      }
+    },
+    {
+      "id": "plus4-zhi",
+      "hanzi": "直",
+      "pinyin": "zhí",
+      "meaning": "thẳng",
+      "hanViet": "trực",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这条街很直。", "pinyin": "Zhè tiáo jiē hěn zhí.", "vi": "Con phố này rất thẳng." }
+    },
+    {
+      "id": "plus4-mi",
+      "hanzi": "密",
+      "pinyin": "mì",
+      "meaning": "dày, sít",
+      "hanViet": "mật",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这片树林很密。", "pinyin": "Zhè piàn shùlín hěn mì.", "vi": "Rừng cây này rất rậm." }
+    },
+    {
+      "id": "plus4-jianrui",
+      "hanzi": "尖锐",
+      "pinyin": "jiānruì",
+      "meaning": "gay gắt, sắc bén",
+      "hanViet": "tiêm nhuệ",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "他提出了一个尖锐的问题。",
+        "pinyin": "Tā tíchū le yí gè jiānruì de wèntí.",
+        "vi": "Anh ấy đưa ra một câu hỏi sắc bén."
+      }
+    },
+    {
+      "id": "plus4-cucao",
+      "hanzi": "粗糙",
+      "pinyin": "cūcāo",
+      "meaning": "thô ráp",
+      "hanViet": "thô tháo",
+      "pos": ["adjective"],
+      "example": { "hanzi": "他的手很粗糙。", "pinyin": "Tā de shǒu hěn cūcāo.", "vi": "Tay anh ấy rất thô ráp." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-66-g1",
+      "title": "X thì X đấy, nhưng: X是X，就是……",
+      "structure": "X + 是 + X，就是 / 但是 + điểm chưa ổn",
+      "explanation": "Thừa nhận trước, rồi nêu điều còn chưa vừa ý.",
+      "examples": [
+        {
+          "hanzi": "这件衣服好看是好看，就是太贵了。",
+          "pinyin": "Zhè jiàn yīfu hǎokàn shì hǎokàn, jiù shì tài guì le.",
+          "vi": "Bộ này đẹp thì đẹp, chỉ là đắt quá."
+        },
+        {
+          "hanzi": "这个办法好是好，但是太慢。",
+          "pinyin": "Zhège bànfǎ hǎo shì hǎo, dànshì tài màn.",
+          "vi": "Cách này hay thì hay nhưng chậm quá."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-66-g2",
+      "title": "Dùng hết sạch: động từ + 光",
+      "structure": "Động từ + 光 + 了",
+      "explanation": "光 đứng sau động từ nghĩa là hết sạch, không còn gì.",
+      "pitfall": "光 còn có nghĩa “chỉ”: 他光说不做 (anh ấy chỉ nói mà không làm).",
+      "examples": [
+        { "hanzi": "他把钱花光了。", "pinyin": "Tā bǎ qián huā guāng le.", "vi": "Anh ấy tiêu sạch tiền rồi." },
+        { "hanzi": "菜都吃光了。", "pinyin": "Cài dōu chī guāng le.", "vi": "Thức ăn đã ăn sạch." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-66-o1",
+      "tokens": ["你", "明天", "有", "空", "吗"],
+      "alternatives": [["明天", "你", "有", "空", "吗"]],
+      "sentence": {
+        "hanzi": "你明天有空吗？",
+        "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+        "vi": "Ngày mai bạn có rảnh không?"
+      }
+    },
+    {
+      "id": "hsk4-66-o2",
+      "tokens": ["他", "把", "钱", "花", "光", "了"],
+      "sentence": {
+        "hanzi": "他把钱花光了。",
+        "pinyin": "Tā bǎ qián huā guāng le.",
+        "vi": "Anh ấy tiêu sạch tiền rồi."
+      }
+    },
+    {
+      "id": "hsk4-66-o3",
+      "tokens": ["房间", "里", "的", "灯", "很", "亮"],
+      "sentence": {
+        "hanzi": "房间里的灯很亮。",
+        "pinyin": "Fángjiān li de dēng hěn liàng.",
+        "vi": "Đèn trong phòng rất sáng."
+      }
+    }
+  ]
+}

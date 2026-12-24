@@ -1,0 +1,360 @@
+{
+  "id": "hsk2-11",
+  "level": 2,
+  "order": 11,
+  "title": "Bài thi sắp tới",
+  "titleZh": "要考试了",
+  "mark": "考",
+  "description": "Nói về lớp học, bài thi và mức độ hiểu bài.",
+  "words": [
+    {
+      "id": "hsk2-ban",
+      "hanzi": "班",
+      "pinyin": "bān",
+      "meaning": "lớp",
+      "hanViet": "ban",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们班有二十个学生。",
+        "pinyin": "Wǒmen bān yǒu èrshí gè xuéshēng.",
+        "vi": "Lớp tôi có hai mươi học sinh."
+      }
+    },
+    {
+      "id": "hsk2-kaixue",
+      "hanzi": "开学",
+      "pinyin": "kāixué",
+      "meaning": "khai giảng",
+      "hanViet": "khai học",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们九月一号开学。",
+        "pinyin": "Wǒmen jiǔ yuè yī hào kāixué.",
+        "vi": "Chúng tôi khai giảng ngày 1 tháng 9."
+      }
+    },
+    {
+      "id": "hsk2-gaozhong",
+      "hanzi": "高中",
+      "pinyin": "gāozhōng",
+      "meaning": "trường cấp ba",
+      "hanViet": "cao trung",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我妹妹在上高中。",
+        "pinyin": "Wǒ mèimei zài shàng gāozhōng.",
+        "vi": "Em gái tôi đang học cấp ba."
+      }
+    },
+    {
+      "id": "hsk2-kao",
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "meaning": "thi",
+      "hanViet": "khảo",
+      "pos": ["verb"],
+      "example": { "hanzi": "明天考汉语。", "pinyin": "Míngtiān kǎo Hànyǔ.", "vi": "Ngày mai thi tiếng Trung." }
+    },
+    {
+      "id": "hsk2-kaoshi",
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "meaning": "kỳ thi, bài thi",
+      "hanViet": "khảo thí",
+      "pos": ["verb", "noun"],
+      "example": { "hanzi": "我们下周考试。", "pinyin": "Wǒmen xià zhōu kǎoshì.", "vi": "Tuần sau chúng tôi thi." }
+    },
+    {
+      "id": "hsk2-ti",
+      "hanzi": "题",
+      "pinyin": "tí",
+      "meaning": "câu hỏi, đề bài",
+      "hanViet": "đề",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个题我不会做。",
+        "pinyin": "Zhège tí wǒ bú huì zuò.",
+        "vi": "Câu này tôi không biết làm."
+      }
+    },
+    {
+      "id": "hsk2-dong",
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "meaning": "hiểu",
+      "hanViet": "đổng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "老师说的话你听懂了吗？",
+        "pinyin": "Lǎoshī shuō de huà nǐ tīng dǒng le ma?",
+        "vi": "Lời thầy nói bạn nghe hiểu không?"
+      }
+    },
+    {
+      "id": "hsk2-cuo",
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "meaning": "sai",
+      "hanViet": "thác",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这个字你写错了。", "pinyin": "Zhège zì nǐ xiě cuò le.", "vi": "Chữ này bạn viết sai rồi." }
+    },
+    {
+      "id": "hsk2-jiao",
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "meaning": "dạy",
+      "hanViet": "giáo",
+      "pos": ["verb"],
+      "example": { "hanzi": "谁教你们汉语？", "pinyin": "Shéi jiāo nǐmen Hànyǔ?", "vi": "Ai dạy các bạn tiếng Trung?" }
+    },
+    {
+      "id": "hsk2-ci",
+      "hanzi": "词",
+      "pinyin": "cí",
+      "meaning": "từ (từ vựng)",
+      "hanViet": "từ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个词是什么意思？",
+        "pinyin": "Zhège cí shì shénme yìsi?",
+        "vi": "Từ này có nghĩa là gì?"
+      }
+    },
+    {
+      "id": "hsk2-benzi",
+      "hanzi": "本子",
+      "pinyin": "běnzi",
+      "meaning": "quyển vở",
+      "hanViet": "bản tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "请写在本子上。", "pinyin": "Qǐng xiě zài běnzi shang.", "vi": "Hãy viết vào vở." }
+    },
+    {
+      "id": "hsk2-bi-2",
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "meaning": "bút",
+      "hanViet": "bút",
+      "pos": ["noun"],
+      "example": { "hanzi": "你有笔吗？", "pinyin": "Nǐ yǒu bǐ ma?", "vi": "Bạn có bút không?" }
+    },
+    {
+      "id": "hsk2-shubao",
+      "hanzi": "书包",
+      "pinyin": "shūbāo",
+      "meaning": "cặp sách",
+      "hanViet": "thư bao",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "书包里有三本书。",
+        "pinyin": "Shūbāo li yǒu sān běn shū.",
+        "vi": "Trong cặp có ba quyển sách."
+      }
+    },
+    {
+      "id": "hsk2-de",
+      "hanzi": "得",
+      "pinyin": "de",
+      "meaning": "trợ từ nối động từ với mức độ",
+      "pos": ["particle"],
+      "example": {
+        "hanzi": "他汉语说得很好。",
+        "pinyin": "Tā Hànyǔ shuō de hěn hǎo.",
+        "vi": "Anh ấy nói tiếng Trung rất tốt."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus2-xiangpi",
+      "hanzi": "橡皮",
+      "pinyin": "xiàngpí",
+      "meaning": "cục tẩy",
+      "hanViet": "tượng bì",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "可以借一下你的橡皮吗？",
+        "pinyin": "Kěyǐ jiè yíxià nǐ de xiàngpí ma?",
+        "vi": "Cho mình mượn cục tẩy được không?"
+      }
+    },
+    {
+      "id": "plus2-chizi",
+      "hanzi": "尺子",
+      "pinyin": "chǐzi",
+      "meaning": "cái thước",
+      "hanViet": "xích tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "我没带尺子。", "pinyin": "Wǒ méi dài chǐzi.", "vi": "Tôi không mang thước." }
+    },
+    {
+      "id": "plus2-yuanzhubi",
+      "hanzi": "圆珠笔",
+      "pinyin": "yuánzhūbǐ",
+      "meaning": "bút bi",
+      "hanViet": "viên châu bút",
+      "pos": ["noun"],
+      "example": { "hanzi": "请用圆珠笔写。", "pinyin": "Qǐng yòng yuánzhūbǐ xiě.", "vi": "Hãy viết bằng bút bi." }
+    },
+    {
+      "id": "plus2-dati",
+      "hanzi": "答题",
+      "pinyin": "dátí",
+      "meaning": "trả lời câu hỏi, làm bài",
+      "hanViet": "đáp đề",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "大家开始答题吧。",
+        "pinyin": "Dàjiā kāishǐ dátí ba.",
+        "vi": "Mọi người bắt đầu làm bài đi."
+      }
+    },
+    {
+      "id": "plus2-xuanzeti",
+      "hanzi": "选择题",
+      "pinyin": "xuǎnzétí",
+      "meaning": "câu trắc nghiệm",
+      "hanViet": "tuyển trạch đề",
+      "pos": ["noun"],
+      "example": { "hanzi": "选择题比较容易。", "pinyin": "Xuǎnzétí bǐjiào róngyì.", "vi": "Câu trắc nghiệm khá dễ." }
+    },
+    {
+      "id": "plus2-zuobi",
+      "hanzi": "作弊",
+      "pinyin": "zuòbì",
+      "meaning": "gian lận",
+      "hanViet": "tác tệ",
+      "pos": ["verb"],
+      "example": { "hanzi": "考试不能作弊。", "pinyin": "Kǎoshì bù néng zuòbì.", "vi": "Thi không được gian lận." }
+    },
+    {
+      "id": "plus2-jige",
+      "hanzi": "及格",
+      "pinyin": "jígé",
+      "meaning": "đạt, đủ điểm",
+      "hanViet": "cập cách",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这次考试我及格了。",
+        "pinyin": "Zhè cì kǎoshì wǒ jígé le.",
+        "vi": "Lần thi này tôi đạt rồi."
+      }
+    },
+    {
+      "id": "plus2-manfen",
+      "hanzi": "满分",
+      "pinyin": "mǎnfēn",
+      "meaning": "điểm tối đa",
+      "hanViet": "mãn phân",
+      "pos": ["noun"],
+      "example": { "hanzi": "她得了满分。", "pinyin": "Tā dé le mǎnfēn.", "vi": "Cô ấy được điểm tối đa." }
+    },
+    {
+      "id": "plus2-jushou",
+      "hanzi": "举手",
+      "pinyin": "jǔshǒu",
+      "meaning": "giơ tay",
+      "hanViet": "cử thủ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "会的同学请举手。",
+        "pinyin": "Huì de tóngxué qǐng jǔshǒu.",
+        "vi": "Bạn nào biết mời giơ tay."
+      }
+    },
+    {
+      "id": "plus2-kuangke",
+      "hanzi": "旷课",
+      "pinyin": "kuàngkè",
+      "meaning": "trốn học, nghỉ học không phép",
+      "hanViet": "khoáng khóa",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他从来不旷课。",
+        "pinyin": "Tā cónglái bú kuàngkè.",
+        "vi": "Cậu ấy chưa bao giờ trốn học."
+      }
+    },
+    {
+      "id": "plus2-shijuan",
+      "hanzi": "试卷",
+      "pinyin": "shìjuàn",
+      "meaning": "đề thi, bài thi",
+      "hanViet": "thí quyển",
+      "pos": ["noun"],
+      "example": { "hanzi": "老师在发试卷。", "pinyin": "Lǎoshī zài fā shìjuàn.", "vi": "Thầy đang phát đề thi." }
+    },
+    {
+      "id": "plus2-beisong",
+      "hanzi": "背诵",
+      "pinyin": "bèisòng",
+      "meaning": "học thuộc lòng",
+      "hanViet": "bối tụng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "今天要背诵课文。",
+        "pinyin": "Jīntiān yào bèisòng kèwén.",
+        "vi": "Hôm nay phải học thuộc bài khóa."
+      }
+    },
+    {
+      "id": "plus2-fenbi",
+      "hanzi": "粉笔",
+      "pinyin": "fěnbǐ",
+      "meaning": "phấn viết bảng",
+      "hanViet": "phấn bút",
+      "pos": ["noun"],
+      "example": { "hanzi": "老师用粉笔写字。", "pinyin": "Lǎoshī yòng fěnbǐ xiě zì.", "vi": "Cô viết chữ bằng phấn." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-11-g1",
+      "title": "Làm thế nào: động từ + 得",
+      "structure": "Động từ + 得 + (很) + tính từ",
+      "explanation": "Nhận xét một việc được làm ra sao.",
+      "pitfall": "Khi có tân ngữ thì lặp lại động từ hoặc đưa tân ngữ lên trước: 他说汉语说得很好 hoặc 他汉语说得很好.",
+      "examples": [
+        { "hanzi": "他跑得很快。", "pinyin": "Tā pǎo de hěn kuài.", "vi": "Anh ấy chạy rất nhanh." },
+        { "hanzi": "你写得很好。", "pinyin": "Nǐ xiě de hěn hǎo.", "vi": "Bạn viết rất đẹp." }
+      ]
+    },
+    {
+      "id": "hsk2-11-g2",
+      "title": "Kết quả: 懂, 错, 完",
+      "structure": "Động từ + 懂 / 错 / 完",
+      "explanation": "Chữ đứng sau động từ cho biết kết quả. Phủ định dùng 没.",
+      "examples": [
+        { "hanzi": "我听懂了。", "pinyin": "Wǒ tīng dǒng le.", "vi": "Tôi nghe hiểu rồi." },
+        { "hanzi": "我没做完。", "pinyin": "Wǒ méi zuò wán.", "vi": "Tôi chưa làm xong." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-11-o1",
+      "tokens": ["他", "汉语", "说", "得", "很", "好"],
+      "sentence": {
+        "hanzi": "他汉语说得很好。",
+        "pinyin": "Tā Hànyǔ shuō de hěn hǎo.",
+        "vi": "Anh ấy nói tiếng Trung rất tốt."
+      }
+    },
+    {
+      "id": "hsk2-11-o2",
+      "tokens": ["这", "个", "字", "你", "写", "错", "了"],
+      "alternatives": [["你", "这", "个", "字", "写", "错", "了"]],
+      "sentence": {
+        "hanzi": "这个字你写错了。",
+        "pinyin": "Zhège zì nǐ xiě cuò le.",
+        "vi": "Chữ này bạn viết sai rồi."
+      }
+    },
+    {
+      "id": "hsk2-11-o3",
+      "tokens": ["谁", "教", "你们", "汉语"],
+      "sentence": { "hanzi": "谁教你们汉语？", "pinyin": "Shéi jiāo nǐmen Hànyǔ?", "vi": "Ai dạy các bạn tiếng Trung?" }
+    }
+  ]
+}

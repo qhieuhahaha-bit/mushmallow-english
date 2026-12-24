@@ -1,0 +1,28 @@
+import type { Metadata } from "next";
+
+import { ExamList } from "@/components/exam/exam-list";
+import { PageHeader } from "@/components/layout/page-header";
+import { EXAMS } from "@/data/exams";
+import { STAGES } from "@/data/levels";
+import { sectionQuestions, totalMinutes } from "@/lib/exam";
+
+export const metadata: Metadata = { title: "Thi thử" };
+
+export default function Page() {
+  const exams = EXAMS.map(({ id, level, sections }) => ({
+    id,
+    level,
+    mark: STAGES.find((stage) => stage.level === level)?.mark ?? "",
+    questions: sections.flatMap(sectionQuestions).length,
+    minutes: totalMinutes(sections),
+  }));
+  return (
+    <>
+      <PageHeader
+        title="Thi thử"
+        description="Đủ số câu, dạng câu và thời gian như đề HSK mới (áp dụng từ 2026). Nộp bài xong có điểm và giải thích từng câu."
+      />
+      <ExamList exams={exams} />
+    </>
+  );
+}

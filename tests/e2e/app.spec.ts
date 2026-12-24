@@ -593,6 +593,23 @@ test("IELTS writing and speaking are split by task and part", async ({ page }) =
   await expect(page.getByRole("heading", { name: "Hướng dẫn Part 1" })).toHaveCount(0);
 });
 
+test("Mushmallow Chinese is part of the site", async ({ page, request }) => {
+  await page.goto("/foundation");
+  const menu = page.getByRole("button", { name: "Mở menu điều hướng" });
+  if (await menu.isVisible()) await menu.click();
+  await page.getByRole("link", { name: "Tiếng Trung HSK 1–4" }).click();
+  await expect(page).toHaveURL(/\/chinese$/);
+  await expect(page).toHaveTitle(/Mushmallow Chinese/);
+  for (const [path, status] of [
+    ["/chinese/hsk/4/74", 200],
+    ["/chinese/tai-khoan", 200],
+    ["/chinese/strokes/4f60.json", 200],
+    ["/chinese/khong-co", 404],
+  ] as const) {
+    expect((await request.get(path)).status(), path).toBe(status);
+  }
+});
+
 test("a listening test has a map to label and questions with two answers", async ({ page }) => {
   await page.goto("/ielts/beginner/listening/ib-listening-test-3");
   await page.getByRole("tab", { name: /Part 2/ }).click();

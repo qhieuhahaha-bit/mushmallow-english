@@ -1,0 +1,360 @@
+{
+  "id": "hsk2-13",
+  "level": 2,
+  "order": 13,
+  "title": "Vì sao",
+  "titleZh": "为什么",
+  "mark": "因",
+  "description": "Nêu lý do, đối lập và mong muốn.",
+  "words": [
+    {
+      "id": "hsk2-yinwei",
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "meaning": "vì, bởi vì",
+      "hanViet": "nhân vị",
+      "pos": ["preposition", "conjunction"],
+      "example": {
+        "hanzi": "因为下雨，我没去。",
+        "pinyin": "Yīnwèi xià yǔ, wǒ méi qù.",
+        "vi": "Vì trời mưa nên tôi không đi."
+      }
+    },
+    {
+      "id": "hsk2-suoyi",
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "meaning": "cho nên",
+      "hanViet": "sở dĩ",
+      "pos": ["conjunction"],
+      "example": {
+        "hanzi": "我病了，所以没上班。",
+        "pinyin": "Wǒ bìng le, suǒyǐ méi shàngbān.",
+        "vi": "Tôi ốm nên không đi làm."
+      }
+    },
+    {
+      "id": "hsk2-suiran",
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "meaning": "tuy, mặc dù",
+      "hanViet": "tuy nhiên",
+      "pos": ["conjunction"],
+      "example": {
+        "hanzi": "虽然很累，但是我很高兴。",
+        "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+        "vi": "Tuy rất mệt nhưng tôi rất vui."
+      }
+    },
+    {
+      "id": "hsk2-danshi",
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "meaning": "nhưng",
+      "hanViet": "đãn thị",
+      "pos": ["conjunction"],
+      "example": {
+        "hanzi": "他想来，但是没有时间。",
+        "pinyin": "Tā xiǎng lái, dànshì méiyǒu shíjiān.",
+        "vi": "Anh ấy muốn đến nhưng không có thời gian."
+      }
+    },
+    {
+      "id": "hsk2-dan",
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "meaning": "nhưng",
+      "hanViet": "đãn",
+      "pos": ["conjunction"],
+      "example": {
+        "hanzi": "这个房间小，但很漂亮。",
+        "pinyin": "Zhège fángjiān xiǎo, dàn hěn piàoliang.",
+        "vi": "Căn phòng này nhỏ nhưng rất đẹp."
+      }
+    },
+    {
+      "id": "hsk2-wei-shenme",
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "meaning": "tại sao",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "你为什么学汉语？",
+        "pinyin": "Nǐ wèi shénme xué Hànyǔ?",
+        "vi": "Tại sao bạn học tiếng Trung?"
+      }
+    },
+    {
+      "id": "hsk2-keneng",
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "meaning": "có lẽ, có thể",
+      "hanViet": "khả năng",
+      "pos": ["adjective", "noun", "verb"],
+      "example": { "hanzi": "他可能不来了。", "pinyin": "Tā kěnéng bù lái le.", "vi": "Có lẽ anh ấy không đến nữa." }
+    },
+    {
+      "id": "hsk2-xiwang",
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "meaning": "hy vọng, mong",
+      "hanViet": "hy vọng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我希望你快点儿好。",
+        "pinyin": "Wǒ xīwàng nǐ kuài diǎnr hǎo.",
+        "vi": "Tôi mong bạn mau khỏe."
+      }
+    },
+    {
+      "id": "hsk2-yisi",
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "meaning": "ý nghĩa",
+      "hanViet": "ý tứ",
+      "pos": ["noun"],
+      "example": { "hanzi": "你是什么意思？", "pinyin": "Nǐ shì shénme yìsi?", "vi": "Ý bạn là gì?" }
+    },
+    {
+      "id": "hsk2-you-yisi",
+      "hanzi": "有意思",
+      "pinyin": "yǒu yìsi",
+      "meaning": "thú vị",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "这本书很有意思。",
+        "pinyin": "Zhè běn shū hěn yǒu yìsi.",
+        "vi": "Quyển sách này rất thú vị."
+      }
+    },
+    {
+      "id": "hsk2-mei-yisi",
+      "hanzi": "没意思",
+      "pinyin": "méi yìsi",
+      "meaning": "chán",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "一个人玩儿没意思。",
+        "pinyin": "Yí gè rén wánr méi yìsi.",
+        "vi": "Chơi một mình thì chán."
+      }
+    },
+    {
+      "id": "hsk2-haishi",
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "meaning": "hay là; vẫn",
+      "pos": ["adverb", "conjunction"],
+      "example": {
+        "hanzi": "我说了三次，他还是不懂。",
+        "pinyin": "Wǒ shuō le sān cì, tā háishi bù dǒng.",
+        "vi": "Tôi nói ba lần mà anh ấy vẫn không hiểu."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus2-weihe",
+      "hanzi": "为何",
+      "pinyin": "wèihé",
+      "meaning": "vì sao (trang trọng)",
+      "hanViet": "vị hà",
+      "pos": ["adverb"],
+      "example": { "hanzi": "你为何不说话？", "pinyin": "Nǐ wèihé bù shuōhuà?", "vi": "Vì sao bạn không nói gì?" }
+    },
+    {
+      "id": "plus2-yuanwang",
+      "hanzi": "愿望",
+      "pinyin": "yuànwàng",
+      "meaning": "mong ước",
+      "hanViet": "nguyện vọng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的愿望是去中国。",
+        "pinyin": "Wǒ de yuànwàng shì qù Zhōngguó.",
+        "vi": "Mong ước của tôi là đi Trung Quốc."
+      }
+    },
+    {
+      "id": "plus2-panwang",
+      "hanzi": "盼望",
+      "pinyin": "pànwàng",
+      "meaning": "trông mong",
+      "hanViet": "phán vọng",
+      "pos": ["verb"],
+      "example": { "hanzi": "孩子盼望过年。", "pinyin": "Háizi pànwàng guònián.", "vi": "Trẻ con trông đến Tết." }
+    },
+    {
+      "id": "plus2-hanyi",
+      "hanzi": "含义",
+      "pinyin": "hányì",
+      "meaning": "hàm ý",
+      "hanViet": "hàm nghĩa",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个词的含义是什么？",
+        "pinyin": "Zhège cí de hányì shì shénme?",
+        "vi": "Từ này có hàm ý gì?"
+      }
+    },
+    {
+      "id": "plus2-nanguai",
+      "hanzi": "难怪",
+      "pinyin": "nánguài",
+      "meaning": "thảo nào",
+      "hanViet": "nan quái",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "难怪他没来，他病了。",
+        "pinyin": "Nánguài tā méi lái, tā bìng le.",
+        "vi": "Thảo nào anh ấy không đến, anh ấy ốm."
+      }
+    },
+    {
+      "id": "plus2-guaibude",
+      "hanzi": "怪不得",
+      "pinyin": "guàibude",
+      "meaning": "chẳng trách",
+      "hanViet": "quái bất đắc",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "外边下雪了，怪不得这么冷。",
+        "pinyin": "Wàibian xiàxuě le, guàibude zhème lěng.",
+        "vi": "Ngoài trời có tuyết, chẳng trách lạnh thế."
+      }
+    },
+    {
+      "id": "plus2-liyou",
+      "hanzi": "理由",
+      "pinyin": "lǐyóu",
+      "meaning": "lý do",
+      "hanViet": "lý do",
+      "pos": ["noun"],
+      "example": { "hanzi": "他没说理由。", "pinyin": "Tā méi shuō lǐyóu.", "vi": "Anh ấy không nói lý do." }
+    },
+    {
+      "id": "plus2-kenengxing",
+      "hanzi": "可能性",
+      "pinyin": "kěnéngxìng",
+      "meaning": "khả năng xảy ra",
+      "hanViet": "khả năng tính",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "下雨的可能性很大。",
+        "pinyin": "Xià yǔ de kěnéngxìng hěn dà.",
+        "vi": "Khả năng mưa rất lớn."
+      }
+    },
+    {
+      "id": "plus2-qidai",
+      "hanzi": "期待",
+      "pinyin": "qīdài",
+      "meaning": "mong đợi",
+      "hanViet": "kỳ đãi",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我很期待这次旅游。",
+        "pinyin": "Wǒ hěn qīdài zhè cì lǚyóu.",
+        "vi": "Tôi rất mong đợi chuyến đi này."
+      }
+    },
+    {
+      "id": "plus2-meizhunr",
+      "hanzi": "没准儿",
+      "pinyin": "méizhǔnr",
+      "meaning": "biết đâu, có khi",
+      "hanViet": "một chuẩn nhi",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "他没准儿已经到家了。",
+        "pinyin": "Tā méizhǔnr yǐjīng dào jiā le.",
+        "vi": "Có khi anh ấy về đến nhà rồi."
+      }
+    },
+    {
+      "id": "plus2-wusuowei",
+      "hanzi": "无所谓",
+      "pinyin": "wúsuǒwèi",
+      "meaning": "sao cũng được",
+      "hanViet": "vô sở vị",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "去不去，我无所谓。",
+        "pinyin": "Qù bu qù, wǒ wúsuǒwèi.",
+        "vi": "Đi hay không tôi sao cũng được."
+      }
+    },
+    {
+      "id": "plus2-hebi",
+      "hanzi": "何必",
+      "pinyin": "hébì",
+      "meaning": "hà tất, cần gì phải",
+      "hanViet": "hà tất",
+      "pos": ["adverb"],
+      "example": { "hanzi": "你何必生气呢？", "pinyin": "Nǐ hébì shēngqì ne?", "vi": "Bạn cần gì phải giận?" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-13-g1",
+      "title": "Vì ... nên: 因为……所以",
+      "structure": "因为 + lý do，所以 + kết quả",
+      "explanation": "Có thể dùng cả cặp hoặc bỏ một trong hai.",
+      "examples": [
+        {
+          "hanzi": "因为他病了，所以没来。",
+          "pinyin": "Yīnwèi tā bìng le, suǒyǐ méi lái.",
+          "vi": "Vì anh ấy ốm nên không đến."
+        },
+        {
+          "hanzi": "我很累，所以想休息。",
+          "pinyin": "Wǒ hěn lèi, suǒyǐ xiǎng xiūxi.",
+          "vi": "Tôi rất mệt nên muốn nghỉ."
+        }
+      ]
+    },
+    {
+      "id": "hsk2-13-g2",
+      "title": "Tuy ... nhưng: 虽然……但是",
+      "structure": "虽然 + sự thật，但是 + điều trái ngược",
+      "explanation": "Khác tiếng Anh, tiếng Trung dùng cả hai từ giống như “tuy … nhưng” của tiếng Việt.",
+      "examples": [
+        {
+          "hanzi": "虽然很贵，但是很好看。",
+          "pinyin": "Suīrán hěn guì, dànshì hěn hǎokàn.",
+          "vi": "Tuy đắt nhưng rất đẹp."
+        },
+        {
+          "hanzi": "虽然下雨，但是他还是来了。",
+          "pinyin": "Suīrán xià yǔ, dànshì tā háishi lái le.",
+          "vi": "Tuy trời mưa nhưng anh ấy vẫn đến."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-13-o1",
+      "tokens": ["你", "为什么", "学", "汉语"],
+      "sentence": {
+        "hanzi": "你为什么学汉语？",
+        "pinyin": "Nǐ wèi shénme xué Hànyǔ?",
+        "vi": "Tại sao bạn học tiếng Trung?"
+      }
+    },
+    {
+      "id": "hsk2-13-o2",
+      "tokens": ["他", "可能", "不", "来", "了"],
+      "sentence": { "hanzi": "他可能不来了。", "pinyin": "Tā kěnéng bù lái le.", "vi": "Có lẽ anh ấy không đến nữa." }
+    },
+    {
+      "id": "hsk2-13-o3",
+      "tokens": ["这", "本", "书", "很", "有意思"],
+      "sentence": {
+        "hanzi": "这本书很有意思。",
+        "pinyin": "Zhè běn shū hěn yǒu yìsi.",
+        "vi": "Quyển sách này rất thú vị."
+      }
+    }
+  ]
+}

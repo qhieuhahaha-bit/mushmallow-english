@@ -1,0 +1,369 @@
+{
+  "id": "hsk4-20",
+  "level": 4,
+  "order": 20,
+  "title": "Đi khám bác sĩ",
+  "titleZh": "看大夫",
+  "mark": "针",
+  "description": "Tả triệu chứng, tiêm và dặn dò sức khỏe.",
+  "words": [
+    {
+      "id": "hsk4-daifu",
+      "hanzi": "大夫",
+      "pinyin": "dàifu",
+      "meaning": "bác sĩ",
+      "hanViet": "đại phu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "大夫让我多休息。",
+        "pinyin": "Dàifu ràng wǒ duō xiūxi.",
+        "vi": "Bác sĩ bảo tôi nghỉ ngơi nhiều."
+      }
+    },
+    {
+      "id": "hsk4-hushi",
+      "hanzi": "护士",
+      "pinyin": "hùshi",
+      "meaning": "y tá",
+      "hanViet": "hộ sĩ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这里的护士很有耐心。",
+        "pinyin": "Zhèlǐ de hùshi hěn yǒu nàixīn.",
+        "vi": "Y tá ở đây rất kiên nhẫn."
+      }
+    },
+    {
+      "id": "hsk4-dazhen",
+      "hanzi": "打针",
+      "pinyin": "dǎzhēn",
+      "meaning": "tiêm",
+      "hanViet": "đả châm",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "小孩儿都怕打针。",
+        "pinyin": "Xiǎoháir dōu pà dǎzhēn.",
+        "vi": "Trẻ con đứa nào cũng sợ tiêm."
+      }
+    },
+    {
+      "id": "hsk4-kesou",
+      "hanzi": "咳嗽",
+      "pinyin": "késou",
+      "meaning": "ho",
+      "pos": ["verb"],
+      "example": { "hanzi": "他咳嗽得很厉害。", "pinyin": "Tā késou de hěn lìhai.", "vi": "Anh ấy ho rất nặng." }
+    },
+    {
+      "id": "hsk4-ke-2",
+      "hanzi": "咳",
+      "pinyin": "ké",
+      "meaning": "ho",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我晚上咳得睡不着。",
+        "pinyin": "Wǒ wǎnshang ké de shuì bù zháo.",
+        "vi": "Ban đêm tôi ho không ngủ được."
+      }
+    },
+    {
+      "id": "hsk4-tong-2",
+      "hanzi": "痛",
+      "pinyin": "tòng",
+      "meaning": "đau",
+      "hanViet": "thống",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "我的腿还有点儿痛。",
+        "pinyin": "Wǒ de tuǐ hái yǒudiǎnr tòng.",
+        "vi": "Chân tôi vẫn hơi đau."
+      }
+    },
+    {
+      "id": "hsk4-toutong",
+      "hanzi": "头痛",
+      "pinyin": "tóutòng",
+      "meaning": "đau đầu",
+      "hanViet": "đầu thống",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "我今天头痛，不想出门。",
+        "pinyin": "Wǒ jīntiān tóutòng, bù xiǎng chūmén.",
+        "vi": "Hôm nay tôi đau đầu, không muốn ra ngoài."
+      }
+    },
+    {
+      "id": "hsk4-nanshou",
+      "hanzi": "难受",
+      "pinyin": "nánshòu",
+      "meaning": "khó chịu",
+      "hanViet": "nan thụ",
+      "pos": ["adjective"],
+      "example": { "hanzi": "我全身都难受。", "pinyin": "Wǒ quánshēn dōu nánshòu.", "vi": "Tôi khó chịu khắp người." }
+    },
+    {
+      "id": "hsk4-yanzhong",
+      "hanzi": "严重",
+      "pinyin": "yánzhòng",
+      "meaning": "nghiêm trọng, nặng",
+      "hanViet": "nghiêm trọng",
+      "pos": ["adjective"],
+      "example": { "hanzi": "他的病不严重。", "pinyin": "Tā de bìng bù yánzhòng.", "vi": "Bệnh của anh ấy không nặng." }
+    },
+    {
+      "id": "hsk4-tijian",
+      "hanzi": "体检",
+      "pinyin": "tǐjiǎn",
+      "meaning": "khám sức khỏe tổng quát",
+      "hanViet": "thể kiểm",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "公司每年安排体检。",
+        "pinyin": "Gōngsī měi nián ānpái tǐjiǎn.",
+        "vi": "Mỗi năm công ty tổ chức khám sức khỏe."
+      }
+    },
+    {
+      "id": "hsk4-shoushang",
+      "hanzi": "受伤",
+      "pinyin": "shòushāng",
+      "meaning": "bị thương",
+      "hanViet": "thụ thương",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他踢球的时候受伤了。",
+        "pinyin": "Tā tī qiú de shíhou shòushāng le.",
+        "vi": "Anh ấy bị thương khi đá bóng."
+      }
+    },
+    {
+      "id": "hsk4-jianqing",
+      "hanzi": "减轻",
+      "pinyin": "jiǎnqīng",
+      "meaning": "giảm nhẹ",
+      "hanViet": "giảm khinh",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "吃药以后，头痛减轻了。",
+        "pinyin": "Chī yào yǐhòu, tóutòng jiǎnqīng le.",
+        "vi": "Uống thuốc xong, cơn đau đầu giảm rồi."
+      }
+    },
+    {
+      "id": "hsk4-si",
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "meaning": "chết",
+      "hanViet": "tử",
+      "pos": ["verb", "adjective"],
+      "example": { "hanzi": "那棵树已经死了。", "pinyin": "Nà kē shù yǐjīng sǐ le.", "vi": "Cái cây đó đã chết rồi." }
+    },
+    {
+      "id": "hsk4-shengming",
+      "hanzi": "生命",
+      "pinyin": "shēngmìng",
+      "meaning": "sinh mạng, sự sống",
+      "hanViet": "sinh mệnh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "没有水就没有生命。",
+        "pinyin": "Méiyǒu shuǐ jiù méiyǒu shēngmìng.",
+        "vi": "Không có nước thì không có sự sống."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus4-neike",
+      "hanzi": "内科",
+      "pinyin": "nèikē",
+      "meaning": "khoa nội",
+      "hanViet": "nội khoa",
+      "pos": ["noun"],
+      "example": { "hanzi": "内科在三楼。", "pinyin": "Nèikē zài sān lóu.", "vi": "Khoa nội ở tầng ba." }
+    },
+    {
+      "id": "plus4-waike",
+      "hanzi": "外科",
+      "pinyin": "wàikē",
+      "meaning": "khoa ngoại",
+      "hanViet": "ngoại khoa",
+      "pos": ["noun"],
+      "example": { "hanzi": "他是外科医生。", "pinyin": "Tā shì wàikē yīshēng.", "vi": "Anh ấy là bác sĩ ngoại khoa." }
+    },
+    {
+      "id": "plus4-yaofang",
+      "hanzi": "药方",
+      "pinyin": "yàofāng",
+      "meaning": "đơn thuốc",
+      "hanViet": "dược phương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "医生给我开了药方。",
+        "pinyin": "Yīshēng gěi wǒ kāi le yàofāng.",
+        "vi": "Bác sĩ kê đơn cho tôi."
+      }
+    },
+    {
+      "id": "plus4-fuzuoyong",
+      "hanzi": "副作用",
+      "pinyin": "fùzuòyòng",
+      "meaning": "tác dụng phụ",
+      "hanViet": "phó tác dụng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这种药没有副作用。",
+        "pinyin": "Zhè zhǒng yào méiyǒu fùzuòyòng.",
+        "vi": "Thuốc này không có tác dụng phụ."
+      }
+    },
+    {
+      "id": "plus4-yimiao",
+      "hanzi": "疫苗",
+      "pinyin": "yìmiáo",
+      "meaning": "vắc-xin",
+      "hanViet": "dịch miêu",
+      "pos": ["noun"],
+      "example": { "hanzi": "孩子要打疫苗。", "pinyin": "Háizi yào dǎ yìmiáo.", "vi": "Trẻ phải tiêm vắc-xin." }
+    },
+    {
+      "id": "plus4-chuanran",
+      "hanzi": "传染",
+      "pinyin": "chuánrǎn",
+      "meaning": "lây",
+      "hanViet": "truyền nhiễm",
+      "pos": ["verb"],
+      "example": { "hanzi": "这种病会传染。", "pinyin": "Zhè zhǒng bìng huì chuánrǎn.", "vi": "Bệnh này sẽ lây." }
+    },
+    {
+      "id": "plus4-fayan",
+      "hanzi": "发炎",
+      "pinyin": "fāyán",
+      "meaning": "viêm",
+      "hanViet": "phát viêm",
+      "pos": ["verb"],
+      "example": { "hanzi": "我嗓子发炎了。", "pinyin": "Wǒ sǎngzi fāyán le.", "vi": "Tôi bị viêm họng." }
+    },
+    {
+      "id": "plus4-guzhe",
+      "hanzi": "骨折",
+      "pinyin": "gǔzhé",
+      "meaning": "gãy xương",
+      "hanViet": "cốt chiết",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他踢球的时候骨折了。",
+        "pinyin": "Tā tī qiú de shíhou gǔzhé le.",
+        "vi": "Cậu ấy đá bóng bị gãy xương."
+      }
+    },
+    {
+      "id": "plus4-shimian",
+      "hanzi": "失眠",
+      "pinyin": "shīmián",
+      "meaning": "mất ngủ",
+      "hanViet": "thất miên",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "最近我常常失眠。",
+        "pinyin": "Zuìjìn wǒ chángcháng shīmián.",
+        "vi": "Gần đây tôi hay mất ngủ."
+      }
+    },
+    {
+      "id": "plus4-outu",
+      "hanzi": "呕吐",
+      "pinyin": "ǒutù",
+      "meaning": "nôn",
+      "hanViet": "ẩu thổ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "孩子昨晚呕吐了两次。",
+        "pinyin": "Háizi zuówǎn ǒutù le liǎng cì.",
+        "vi": "Tối qua con nôn hai lần."
+      }
+    },
+    {
+      "id": "plus4-tangniaobing",
+      "hanzi": "糖尿病",
+      "pinyin": "tángniàobìng",
+      "meaning": "bệnh tiểu đường",
+      "hanViet": "đường niệu bệnh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他有糖尿病，不能吃甜的。",
+        "pinyin": "Tā yǒu tángniàobìng, bù néng chī tián de.",
+        "vi": "Ông ấy bị tiểu đường, không ăn ngọt được."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-20-g1",
+      "title": "Đến mức: động từ + 得 + câu",
+      "structure": "Động từ / tính từ + 得 + kết quả",
+      "explanation": "Phần sau 得 có thể là cả một câu tả mức độ.",
+      "examples": [
+        {
+          "hanzi": "我累得不想说话。",
+          "pinyin": "Wǒ lèi de bù xiǎng shuōhuà.",
+          "vi": "Tôi mệt đến mức không muốn nói."
+        },
+        {
+          "hanzi": "他高兴得跳了起来。",
+          "pinyin": "Tā gāoxìng de tiào le qǐlái.",
+          "vi": "Anh ấy vui đến nỗi nhảy cẫng lên."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-20-g2",
+      "title": "Ngủ không được: 睡不着",
+      "structure": "睡 + 得 / 不 + 着",
+      "explanation": "着 ở đây đọc là zháo, nghĩa là đạt được.",
+      "pitfall": "着 đọc zhe khi chỉ trạng thái, đọc zháo khi làm bổ ngữ kết quả.",
+      "examples": [
+        {
+          "hanzi": "我喝了咖啡，睡不着。",
+          "pinyin": "Wǒ hē le kāfēi, shuì bù zháo.",
+          "vi": "Tôi uống cà phê nên không ngủ được."
+        },
+        {
+          "hanzi": "孩子睡着了，小声点儿。",
+          "pinyin": "Háizi shuì zháo le, xiǎo shēng diǎnr.",
+          "vi": "Đứa bé ngủ rồi, nhỏ tiếng thôi."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-20-o1",
+      "tokens": ["大夫", "让", "我", "多", "休息"],
+      "sentence": {
+        "hanzi": "大夫让我多休息。",
+        "pinyin": "Dàifu ràng wǒ duō xiūxi.",
+        "vi": "Bác sĩ bảo tôi nghỉ ngơi nhiều."
+      }
+    },
+    {
+      "id": "hsk4-20-o2",
+      "tokens": ["我", "累", "得", "不", "想", "说话"],
+      "sentence": {
+        "hanzi": "我累得不想说话。",
+        "pinyin": "Wǒ lèi de bù xiǎng shuōhuà.",
+        "vi": "Tôi mệt đến mức không muốn nói."
+      }
+    },
+    {
+      "id": "hsk4-20-o3",
+      "tokens": ["他", "踢", "球", "的", "时候", "受伤", "了"],
+      "alternatives": [["踢", "球", "的", "时候", "他", "受伤", "了"]],
+      "sentence": {
+        "hanzi": "他踢球的时候受伤了。",
+        "pinyin": "Tā tī qiú de shíhou shòushāng le.",
+        "vi": "Anh ấy bị thương khi đá bóng."
+      }
+    }
+  ]
+}

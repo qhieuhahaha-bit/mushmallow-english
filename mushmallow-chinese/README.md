@@ -1,0 +1,85 @@
+# Mushmallow Chinese
+
+Web app học tiếng Trung cho người Việt, từ con số 0 đến HSK 4. App độc lập với Mushmallow English ở thư mục cha: có `package.json` riêng, không dùng chung code.
+
+## Chạy
+
+Cần Node.js 20.9 trở lên.
+
+```bash
+cd mushmallow-chinese
+npm install
+npm run dev      # http://localhost:3000
+```
+
+| Lệnh            | Việc                          |
+| --------------- | ----------------------------- |
+| `npm run check` | ESLint, TypeScript, unit test |
+| `npm run build` | build bản production          |
+| `npm start`     | chạy bản đã build             |
+
+Cần chạy `npm run build` trước `npm start`. Cổng 3000 đang bận thì thêm `-- -p 3001`. Muốn thử trên điện thoại cùng Wi-Fi, mở địa chỉ "Network" mà lệnh in ra.
+
+### Khi có trục trặc
+
+| Hiện tượng              | Cách xử lý                                                                                                           |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Không nghe được tiếng   | Thêm giọng đọc tiếng Trung (Trung Quốc) trong cài đặt ngôn ngữ của máy rồi tải lại trang. Nên dùng Chrome hoặc Edge. |
+| Không hiện nét chữ      | Chạy `npm run strokes`.                                                                                              |
+| Muốn học lại từ đầu     | Xóa dữ liệu trang web trong trình duyệt. Đã đăng nhập thì tiến độ sẽ được tải về lại từ tài khoản.                   |
+| Đổi máy thì mất tiến độ | Tiến độ chỉ nằm trên từng máy cho tới khi bật đồng bộ và đăng nhập.                                                  |
+
+### Đưa lên mạng
+
+Ứng dụng nằm chung trang với Mushmallow English, ở <https://mushmallow-english.vercel.app/chinese>. Mỗi lần trang chính build, `scripts/build-chinese.sh` ở thư mục gốc xuất ứng dụng này thành trang tĩnh vào `public/chinese`. Gộp code vào `main` là cả hai cùng lên, không cần project Vercel riêng.
+
+Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT_PUBLIC_BASE_PATH` ở đầu.
+
+## Tiến độ
+
+- [x] Giai đoạn 1: khung dự án, layout, theme, kiểu dữ liệu
+- [x] Giai đoạn 2: Nhập môn và Dashboard
+- [x] Giai đoạn 3: bài học HSK 1–4, tập viết, bài tập, dữ liệu mẫu
+- [x] Giai đoạn 4: Flashcard SRS và thi thử
+- [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
+- [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
+- [x] 1.869 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
+- [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
+- [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
+- [x] Truyện dài kỳ 159 chương đi cùng HSK 1–4
+- [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
+- [x] Giai đoạn 5: kiểm tra tổng thể
+
+## Thêm từ vựng
+
+Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
+
+## Ôn tập và thi thử
+
+- Lịch ôn nằm ở `src/lib/srs.ts` (SM-2 rút gọn, tính theo ngày). Thẻ bấm "Quên" quay lại ngay trong lượt đó.
+- Đề thi nằm ở `src/data/exams/hskN.json`, kiểu dữ liệu ở `src/types/exam.ts`. Số câu, dạng câu và số phút từng phần theo tài liệu [cấu trúc HSK mới cấp 1–6](https://confucio.unimc.it/it/certificazioni/HSK16.pdf) của đơn vị tổ chức thi, áp dụng từ 2026, và khớp với đề mẫu HSK 3.0 cấp 1–4 do đơn vị này công bố.
+- Câu hỏi được soạn riêng cho ứng dụng, không phải đề HSK chính thức. Số lần phát phần nghe và mốc 60% là lựa chọn của ứng dụng, tài liệu trên không nêu.
+- `{}` là chỗ trống. Pinyin chỉ in ở HSK 1–2. Câu viết tự do (`answer: null`) do người học tự chấm theo bài mẫu.
+- Hình minh họa nằm trong `src/data/exams/icons.json`, lấy từ Fluent Emoji (giấy phép MIT, xem `public/fluent-emoji-license.txt`).
+
+## Trò chơi và nhiệm vụ
+
+- Danh sách trò chơi ở `src/data/games.ts`, luật và cách ra câu hỏi ở `src/lib/games.ts`. Chữ dùng cho trò Ghép chữ và mẹo nhớ ở `src/data/compounds.json`.
+- Nhiệm vụ, điểm và huy hiệu ở `src/lib/goals.ts`. Tất cả tính ra từ số đếm mỗi ngày (`daily`) trong tiến độ, không lưu riêng.
+- Khi đồng bộ, mỗi ngày lấy số lớn hơn giữa hai máy, không cộng dồn, để không bị tính hai lần.
+
+## Truyện
+
+- Mỗi cấp một phần, ở `src/data/stories/hskN.json`; nhân vật và tên riêng ở `cast.json`. Mỗi câu là danh sách `[chữ, pinyin]`, dấu câu để riêng. Nghĩa lấy từ kho từ vựng; nghĩa khác theo ngữ cảnh thì ghi thêm phần tử thứ ba, hoặc ở `glossary` cho cả phần. Từ nào không có nghĩa thì build sẽ báo lỗi.
+
+## Quy ước
+
+- Nội dung học nằm trong `src/data/`, theo kiểu ở `src/types/content.ts`. Không viết nội dung bài học trong component.
+- `id` của bài và từ không được đổi sau khi phát hành, vì tiến độ người học trỏ tới `id`.
+- Phần tử chứa chữ Hán có `lang="zh-CN"`; Pinyin có `lang="zh-Latn-pinyin"`.
+- Từ mở rộng nằm trong `extra` của từng bài, `id` bắt đầu bằng `plus`, không tính vào tiến độ HSK. Trái nghĩa, gần nghĩa, lượng từ nằm trong `src/data/relations.json`; từ cùng chữ và câu ví dụ thêm được tự tìm trong `src/data/word-notes.ts`.
+- Dữ liệu người học lưu trong trình duyệt trước, có tài khoản thì được đồng bộ; đọc và ghi qua `createPersistentStore` (`src/lib/storage.ts`).
+- Số từ mỗi cấp theo HSK 3.0 (tổng 300 / 500 / 1.000 / 2.000 từ ở HSK 1 / 2 / 3 / 4), khai báo trong `src/data/levels.ts`. `id` của từ bắt đầu bằng cấp độ, ví dụ `hsk1-ni-hao`.
+- Dữ liệu nét chữ (`public/strokes/`) được `npm run strokes` chép từ gói `hanzi-writer-data` cho mọi chữ có trong `src/data/`. Lệnh này tự chạy trước `dev` và `build`.
+- Unit test đối chiếu Pinyin trong dữ liệu với từ điển `pinyin-pro`.
+- Giọng đọc lấy từ thiết bị của người học. Máy không có giọng tiếng Trung sẽ thấy hướng dẫn cài thêm.

@@ -129,7 +129,8 @@ export function CommandSearch() {
 
   const go = (href: string) => {
     setOpen(false);
-    router.push(href);
+    if (ALL_NAV_ITEMS.some((item) => item.external && item.href === href)) window.location.assign(href);
+    else router.push(href);
   };
 
   return (

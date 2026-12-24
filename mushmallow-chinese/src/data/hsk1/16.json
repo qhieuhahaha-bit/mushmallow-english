@@ -1,0 +1,345 @@
+{
+  "id": "hsk1-16",
+  "level": 1,
+  "order": 16,
+  "title": "Bữa ăn",
+  "titleZh": "你吃饭了吗",
+  "mark": "吃",
+  "description": "Gọi tên các bữa ăn và món quen thuộc.",
+  "words": [
+    {
+      "id": "hsk1-chi",
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning": "ăn",
+      "hanViet": "cật",
+      "pos": ["verb"],
+      "example": { "hanzi": "你想吃什么？", "pinyin": "Nǐ xiǎng chī shénme?", "vi": "Bạn muốn ăn gì?" }
+    },
+    {
+      "id": "hsk1-fan",
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "meaning": "cơm, bữa ăn",
+      "hanViet": "phạn",
+      "pos": ["noun"],
+      "example": { "hanzi": "我们去吃饭吧。", "pinyin": "Wǒmen qù chī fàn ba.", "vi": "Chúng ta đi ăn cơm đi." }
+    },
+    {
+      "id": "hsk1-zaofan",
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "meaning": "bữa sáng",
+      "pos": ["noun"],
+      "example": { "hanzi": "我七点吃早饭。", "pinyin": "Wǒ qī diǎn chī zǎofàn.", "vi": "Tôi ăn sáng lúc bảy giờ." }
+    },
+    {
+      "id": "hsk1-wufan",
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "meaning": "bữa trưa",
+      "hanViet": "ngọ phạn",
+      "pos": ["noun"],
+      "example": { "hanzi": "你吃午饭了吗？", "pinyin": "Nǐ chī wǔfàn le ma?", "vi": "Bạn ăn trưa chưa?" }
+    },
+    {
+      "id": "hsk1-wanfan",
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "meaning": "bữa tối",
+      "hanViet": "vãn phạn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "晚饭我们吃面条儿。",
+        "pinyin": "Wǎnfàn wǒmen chī miàntiáor.",
+        "vi": "Bữa tối chúng tôi ăn mì."
+      }
+    },
+    {
+      "id": "hsk1-cai",
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "meaning": "món ăn, rau",
+      "hanViet": "thái",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "妈妈做的菜很好吃。",
+        "pinyin": "Māma zuò de cài hěn hǎochī.",
+        "vi": "Món mẹ nấu rất ngon."
+      }
+    },
+    {
+      "id": "hsk1-miantiaor",
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "meaning": "mì sợi",
+      "pos": ["noun"],
+      "example": { "hanzi": "我想吃面条儿。", "pinyin": "Wǒ xiǎng chī miàntiáor.", "vi": "Tôi muốn ăn mì." }
+    },
+    {
+      "id": "hsk1-jiaozi",
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "meaning": "sủi cảo",
+      "hanViet": "giảo tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "我会做饺子。", "pinyin": "Wǒ huì zuò jiǎozi.", "vi": "Tôi biết làm sủi cảo." }
+    },
+    {
+      "id": "hsk1-baozi",
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "meaning": "bánh bao",
+      "hanViet": "bao tử",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "早上我吃了两个包子。",
+        "pinyin": "Zǎoshang wǒ chī le liǎng gè bāozi.",
+        "vi": "Buổi sáng tôi ăn hai cái bánh bao."
+      }
+    },
+    {
+      "id": "hsk1-mianbao",
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "meaning": "bánh mì",
+      "hanViet": "miến bao",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "妹妹喜欢吃面包。",
+        "pinyin": "Mèimei xǐhuan chī miànbāo.",
+        "vi": "Em gái thích ăn bánh mì."
+      }
+    },
+    {
+      "id": "hsk1-jidan",
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "meaning": "trứng gà",
+      "hanViet": "kê đản",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我早饭吃了两个鸡蛋。",
+        "pinyin": "Wǒ zǎofàn chī le liǎng gè jīdàn.",
+        "vi": "Bữa sáng tôi ăn hai quả trứng."
+      }
+    },
+    {
+      "id": "hsk1-zuo-fan",
+      "hanzi": "做饭",
+      "pinyin": "zuò fàn",
+      "meaning": "nấu cơm",
+      "pos": ["phrase"],
+      "example": { "hanzi": "爸爸在做饭。", "pinyin": "Bàba zài zuò fàn.", "vi": "Bố đang nấu cơm." }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus1-fancai",
+      "hanzi": "饭菜",
+      "pinyin": "fàncài",
+      "meaning": "cơm canh, món ăn",
+      "hanViet": "phạn thái",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今天的饭菜很好吃。",
+        "pinyin": "Jīntiān de fàncài hěn hǎochī.",
+        "vi": "Cơm hôm nay rất ngon."
+      }
+    },
+    {
+      "id": "plus1-zhou",
+      "hanzi": "粥",
+      "pinyin": "zhōu",
+      "meaning": "cháo",
+      "hanViet": "chúc",
+      "pos": ["noun"],
+      "example": { "hanzi": "我早上喝粥。", "pinyin": "Wǒ zǎoshang hē zhōu.", "vi": "Buổi sáng tôi ăn cháo." }
+    },
+    {
+      "id": "plus1-doujiang",
+      "hanzi": "豆浆",
+      "pinyin": "dòujiāng",
+      "meaning": "sữa đậu nành",
+      "hanViet": "đậu tương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他每天喝一杯豆浆。",
+        "pinyin": "Tā měitiān hē yì bēi dòujiāng.",
+        "vi": "Mỗi ngày anh ấy uống một cốc sữa đậu nành."
+      }
+    },
+    {
+      "id": "plus1-youtiao",
+      "hanzi": "油条",
+      "pinyin": "yóutiáo",
+      "meaning": "quẩy",
+      "hanViet": "du điều",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "中国人早饭爱吃油条。",
+        "pinyin": "Zhōngguó rén zǎofàn ài chī yóutiáo.",
+        "vi": "Người Trung Quốc thích ăn quẩy buổi sáng."
+      }
+    },
+    {
+      "id": "plus1-chaofan",
+      "hanzi": "炒饭",
+      "pinyin": "chǎofàn",
+      "meaning": "cơm rang",
+      "hanViet": "sao phạn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我要一个鸡蛋炒饭。",
+        "pinyin": "Wǒ yào yí gè jīdàn chǎofàn.",
+        "vi": "Cho tôi một suất cơm rang trứng."
+      }
+    },
+    {
+      "id": "plus1-hefen",
+      "hanzi": "河粉",
+      "pinyin": "héfěn",
+      "meaning": "phở, bánh phở",
+      "hanViet": "hà phấn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "越南河粉很有名。",
+        "pinyin": "Yuènán héfěn hěn yǒumíng.",
+        "vi": "Phở Việt Nam rất nổi tiếng."
+      }
+    },
+    {
+      "id": "plus1-mifen",
+      "hanzi": "米粉",
+      "pinyin": "mǐfěn",
+      "meaning": "bún, bún gạo",
+      "hanViet": "mễ phấn",
+      "pos": ["noun"],
+      "example": { "hanzi": "中午我吃米粉。", "pinyin": "Zhōngwǔ wǒ chī mǐfěn.", "vi": "Buổi trưa tôi ăn bún." }
+    },
+    {
+      "id": "plus1-doufu",
+      "hanzi": "豆腐",
+      "pinyin": "dòufu",
+      "meaning": "đậu phụ",
+      "hanViet": "đậu hủ",
+      "pos": ["noun"],
+      "example": { "hanzi": "这个豆腐很便宜。", "pinyin": "Zhège dòufu hěn piányi.", "vi": "Đậu phụ này rất rẻ." }
+    },
+    {
+      "id": "plus1-niurou",
+      "hanzi": "牛肉",
+      "pinyin": "niúròu",
+      "meaning": "thịt bò",
+      "hanViet": "ngưu nhục",
+      "pos": ["noun"],
+      "example": { "hanzi": "我不吃牛肉。", "pinyin": "Wǒ bù chī niúròu.", "vi": "Tôi không ăn thịt bò." }
+    },
+    {
+      "id": "plus1-jirou",
+      "hanzi": "鸡肉",
+      "pinyin": "jīròu",
+      "meaning": "thịt gà",
+      "hanViet": "kê nhục",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "妈妈做的鸡肉很好吃。",
+        "pinyin": "Māma zuò de jīròu hěn hǎochī.",
+        "vi": "Thịt gà mẹ nấu rất ngon."
+      }
+    },
+    {
+      "id": "plus1-zhurou",
+      "hanzi": "猪肉",
+      "pinyin": "zhūròu",
+      "meaning": "thịt lợn",
+      "hanViet": "trư nhục",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "猪肉多少钱一斤？",
+        "pinyin": "Zhūròu duōshao qián yì jīn?",
+        "vi": "Thịt lợn bao nhiêu tiền nửa ký?"
+      }
+    },
+    {
+      "id": "plus1-shucai",
+      "hanzi": "蔬菜",
+      "pinyin": "shūcài",
+      "meaning": "rau củ",
+      "hanViet": "sơ thái",
+      "pos": ["noun"],
+      "example": { "hanzi": "你要多吃蔬菜。", "pinyin": "Nǐ yào duō chī shūcài.", "vi": "Bạn phải ăn nhiều rau." }
+    },
+    {
+      "id": "plus1-yexiao",
+      "hanzi": "夜宵",
+      "pinyin": "yèxiāo",
+      "meaning": "bữa khuya",
+      "hanViet": "dạ tiêu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "晚上十点我们吃夜宵。",
+        "pinyin": "Wǎnshang shí diǎn wǒmen chī yèxiāo.",
+        "vi": "Mười giờ tối chúng tôi ăn khuya."
+      }
+    },
+    {
+      "id": "plus1-chunjuan",
+      "hanzi": "春卷",
+      "pinyin": "chūnjuǎn",
+      "meaning": "nem rán, chả giò",
+      "hanViet": "xuân quyển",
+      "pos": ["noun"],
+      "example": { "hanzi": "这是越南春卷。", "pinyin": "Zhè shì Yuènán chūnjuǎn.", "vi": "Đây là nem rán Việt Nam." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-16-g1",
+      "title": "Đã làm rồi với 了",
+      "structure": "Động từ + 了 (+ số lượng + danh từ)",
+      "explanation": "了 cho biết hành động đã xảy ra. Hỏi thì thêm 吗 ở cuối.",
+      "pitfall": "Phủ định dùng 没 và bỏ 了: 我没吃, không nói 我没吃了.",
+      "examples": [
+        { "hanzi": "我吃了两个包子。", "pinyin": "Wǒ chī le liǎng gè bāozi.", "vi": "Tôi đã ăn hai cái bánh bao." },
+        { "hanzi": "你吃饭了吗？", "pinyin": "Nǐ chī fàn le ma?", "vi": "Bạn ăn cơm chưa?" },
+        { "hanzi": "我没吃早饭。", "pinyin": "Wǒ méi chī zǎofàn.", "vi": "Tôi chưa ăn sáng." }
+      ]
+    },
+    {
+      "id": "hsk1-16-g2",
+      "title": "Rủ nhau với 吧",
+      "structure": "Câu + 吧。",
+      "explanation": "吧 ở cuối câu làm lời rủ hoặc đề nghị nhẹ nhàng, giống “đi, nhé”.",
+      "examples": [
+        { "hanzi": "我们吃饺子吧。", "pinyin": "Wǒmen chī jiǎozi ba.", "vi": "Chúng ta ăn sủi cảo đi." },
+        { "hanzi": "休息一下吧。", "pinyin": "Xiūxi yíxià ba.", "vi": "Nghỉ một chút đi." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-16-o1",
+      "tokens": ["我", "吃", "了", "两", "个", "包子"],
+      "sentence": {
+        "hanzi": "我吃了两个包子。",
+        "pinyin": "Wǒ chī le liǎng gè bāozi.",
+        "vi": "Tôi đã ăn hai cái bánh bao."
+      }
+    },
+    {
+      "id": "hsk1-16-o2",
+      "tokens": ["妈妈", "做", "的", "菜", "很", "好吃"],
+      "sentence": {
+        "hanzi": "妈妈做的菜很好吃。",
+        "pinyin": "Māma zuò de cài hěn hǎochī.",
+        "vi": "Món mẹ nấu rất ngon."
+      }
+    },
+    {
+      "id": "hsk1-16-o3",
+      "tokens": ["我们", "吃", "饺子", "吧"],
+      "sentence": { "hanzi": "我们吃饺子吧。", "pinyin": "Wǒmen chī jiǎozi ba.", "vi": "Chúng ta ăn sủi cảo đi." }
+    }
+  ]
+}

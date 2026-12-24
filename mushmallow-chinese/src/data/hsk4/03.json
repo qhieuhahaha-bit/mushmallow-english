@@ -1,0 +1,300 @@
+{
+  "id": "hsk4-03",
+  "level": 4,
+  "order": 3,
+  "title": "Bảo vệ môi trường",
+  "titleZh": "保护环境",
+  "mark": "环",
+  "description": "Nói về ô nhiễm, rác thải và nêu ý kiến.",
+  "words": [
+    {
+      "id": "hsk4-baohu",
+      "hanzi": "保护",
+      "pinyin": "bǎohù",
+      "meaning": "bảo vệ",
+      "hanViet": "bảo hộ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "保护环境是每个人的责任。",
+        "pinyin": "Bǎohù huánjìng shì měi gè rén de zérèn.",
+        "vi": "Bảo vệ môi trường là trách nhiệm của mỗi người."
+      }
+    },
+    {
+      "id": "hsk4-wuran",
+      "hanzi": "污染",
+      "pinyin": "wūrǎn",
+      "meaning": "ô nhiễm, làm ô nhiễm",
+      "hanViet": "ô nhiễm",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这条河被污染了。",
+        "pinyin": "Zhè tiáo hé bèi wūrǎn le.",
+        "vi": "Con sông này đã bị ô nhiễm."
+      }
+    },
+    {
+      "id": "hsk4-laji",
+      "hanzi": "垃圾",
+      "pinyin": "lājī",
+      "meaning": "rác",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请不要乱扔垃圾。",
+        "pinyin": "Qǐng búyào luàn rēng lājī.",
+        "vi": "Xin đừng vứt rác bừa bãi."
+      }
+    },
+    {
+      "id": "hsk4-jianshao",
+      "hanzi": "减少",
+      "pinyin": "jiǎnshǎo",
+      "meaning": "giảm bớt",
+      "hanViet": "giảm thiểu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们应该减少用电。",
+        "pinyin": "Wǒmen yīnggāi jiǎnshǎo yòng diàn.",
+        "vi": "Chúng ta nên giảm dùng điện."
+      }
+    },
+    {
+      "id": "hsk4-suliao",
+      "hanzi": "塑料",
+      "pinyin": "sùliào",
+      "meaning": "nhựa",
+      "hanViet": "tố liệu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我买东西时不用塑料袋。",
+        "pinyin": "Wǒ mǎi dōngxi shí bú yòng sùliào dài.",
+        "vi": "Khi mua đồ tôi không dùng túi nhựa."
+      }
+    },
+    {
+      "id": "hsk4-langfei",
+      "hanzi": "浪费",
+      "pinyin": "làngfèi",
+      "meaning": "lãng phí",
+      "hanViet": "lãng phí",
+      "pos": ["verb"],
+      "example": { "hanzi": "别浪费水。", "pinyin": "Bié làngfèi shuǐ.", "vi": "Đừng lãng phí nước." }
+    },
+    {
+      "id": "hsk4-kongqi",
+      "hanzi": "空气",
+      "pinyin": "kōngqì",
+      "meaning": "không khí",
+      "hanViet": "không khí",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "山上的空气很新鲜。",
+        "pinyin": "Shān shang de kōngqì hěn xīnxiān.",
+        "vi": "Không khí trên núi rất trong lành."
+      }
+    },
+    {
+      "id": "hsk4-zhichi",
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "meaning": "ủng hộ",
+      "hanViet": "chi trì",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "很多人支持这个计划。",
+        "pinyin": "Hěn duō rén zhīchí zhège jìhuà.",
+        "vi": "Rất nhiều người ủng hộ kế hoạch này."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus4-huishou",
+      "hanzi": "回收",
+      "pinyin": "huíshōu",
+      "meaning": "thu gom tái chế",
+      "hanViet": "hồi thu",
+      "pos": ["verb"],
+      "example": { "hanzi": "旧报纸可以回收。", "pinyin": "Jiù bàozhǐ kěyǐ huíshōu.", "vi": "Báo cũ có thể tái chế." }
+    },
+    {
+      "id": "plus4-laji-fenlei",
+      "hanzi": "垃圾分类",
+      "pinyin": "lājī fēnlèi",
+      "meaning": "phân loại rác",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我们小区要求垃圾分类。",
+        "pinyin": "Wǒmen xiǎoqū yāoqiú lājī fēnlèi.",
+        "vi": "Khu tôi yêu cầu phân loại rác."
+      }
+    },
+    {
+      "id": "plus4-suliaodai",
+      "hanzi": "塑料袋",
+      "pinyin": "sùliàodài",
+      "meaning": "túi ni lông",
+      "hanViet": "tố liệu đại",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请少用塑料袋。",
+        "pinyin": "Qǐng shǎo yòng sùliàodài.",
+        "vi": "Hãy hạn chế dùng túi ni lông."
+      }
+    },
+    {
+      "id": "plus4-nengyuan",
+      "hanzi": "能源",
+      "pinyin": "néngyuán",
+      "meaning": "năng lượng",
+      "hanViet": "năng nguyên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "太阳能是一种新能源。",
+        "pinyin": "Tàiyángnéng shì yì zhǒng xīn néngyuán.",
+        "vi": "Năng lượng mặt trời là một nguồn năng lượng mới."
+      }
+    },
+    {
+      "id": "plus4-taiyangneng",
+      "hanzi": "太阳能",
+      "pinyin": "tàiyángnéng",
+      "meaning": "năng lượng mặt trời",
+      "hanViet": "thái dương năng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他们家用太阳能热水器。",
+        "pinyin": "Tāmen jiā yòng tàiyángnéng rèshuǐqì.",
+        "vi": "Nhà họ dùng bình nước nóng năng lượng mặt trời."
+      }
+    },
+    {
+      "id": "plus4-pohuai",
+      "hanzi": "破坏",
+      "pinyin": "pòhuài",
+      "meaning": "phá hoại",
+      "hanViet": "phá hoại",
+      "pos": ["verb"],
+      "example": { "hanzi": "不要破坏环境。", "pinyin": "Bú yào pòhuài huánjìng.", "vi": "Đừng phá hoại môi trường." }
+    },
+    {
+      "id": "plus4-lvhua",
+      "hanzi": "绿化",
+      "pinyin": "lǜhuà",
+      "meaning": "phủ xanh",
+      "hanViet": "lục hóa",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这个城市绿化得很好。",
+        "pinyin": "Zhège chéngshì lǜhuà de hěn hǎo.",
+        "vi": "Thành phố này phủ xanh rất tốt."
+      }
+    },
+    {
+      "id": "plus4-wumai",
+      "hanzi": "雾霾",
+      "pinyin": "wùmái",
+      "meaning": "khói bụi, sương mù ô nhiễm",
+      "hanViet": "vụ mai",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "冬天北方常有雾霾。",
+        "pinyin": "Dōngtiān běifāng cháng yǒu wùmái.",
+        "vi": "Mùa đông miền Bắc hay có khói bụi."
+      }
+    },
+    {
+      "id": "plus4-feishui",
+      "hanzi": "废水",
+      "pinyin": "fèishuǐ",
+      "meaning": "nước thải",
+      "hanViet": "phế thủy",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "工厂的废水污染了河。",
+        "pinyin": "Gōngchǎng de fèishuǐ wūrǎn le hé.",
+        "vi": "Nước thải nhà máy làm ô nhiễm sông."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-03-g1",
+      "title": "Cùng với… với 随着",
+      "structure": "随着 + sự thay đổi，kết quả",
+      "explanation": "Một sự thay đổi kéo theo một thay đổi khác.",
+      "pitfall": "随着 đi với cụm chỉ sự thay đổi như 城市的发展, không đi với danh từ đứng yên.",
+      "examples": [
+        {
+          "hanzi": "随着天气变冷，感冒的人多了。",
+          "pinyin": "Suízhe tiānqì biàn lěng, gǎnmào de rén duō le.",
+          "vi": "Trời trở lạnh, người bị cảm cũng nhiều lên."
+        },
+        {
+          "hanzi": "随着城市的发展，车越来越多。",
+          "pinyin": "Suízhe chéngshì de fāzhǎn, chē yuè lái yuè duō.",
+          "vi": "Thành phố càng phát triển, xe càng nhiều."
+        },
+        {
+          "hanzi": "随着经济的发展，生活越来越方便。",
+          "pinyin": "Suízhe jīngjì de fāzhǎn, shēnghuó yuè lái yuè fāngbiàn.",
+          "vi": "Kinh tế phát triển, cuộc sống ngày càng thuận tiện."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-03-g2",
+      "title": "Bất kể… đều… với 不管…都…",
+      "structure": "不管 + câu có từ hỏi hoặc lựa chọn，A + 都…",
+      "explanation": "Kết quả giống nhau trong mọi trường hợp.",
+      "pitfall": "Sau 不管 phải có từ hỏi (怎么样, 多, 谁…) hoặc lựa chọn (去不去). Không nói 不管很忙.",
+      "examples": [
+        {
+          "hanzi": "不管天气怎么样，他都去跑步。",
+          "pinyin": "Bùguǎn tiānqì zěnmeyàng, tā dōu qù pǎobù.",
+          "vi": "Bất kể thời tiết thế nào, anh ấy đều đi chạy bộ."
+        },
+        {
+          "hanzi": "不管多忙，她都坚持锻炼。",
+          "pinyin": "Bùguǎn duō máng, tā dōu jiānchí duànliàn.",
+          "vi": "Dù bận đến đâu, cô ấy vẫn kiên trì tập luyện."
+        },
+        {
+          "hanzi": "不管你去不去，我都去。",
+          "pinyin": "Bùguǎn nǐ qù bu qù, wǒ dōu qù.",
+          "vi": "Bất kể bạn có đi hay không, tôi đều đi."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-03-o1",
+      "tokens": ["请", "不要", "乱", "扔", "垃圾"],
+      "sentence": {
+        "hanzi": "请不要乱扔垃圾。",
+        "pinyin": "Qǐng búyào luàn rēng lājī.",
+        "vi": "Xin đừng vứt rác bừa bãi."
+      }
+    },
+    {
+      "id": "hsk4-03-o2",
+      "tokens": ["山上", "的", "空气", "很", "新鲜"],
+      "sentence": {
+        "hanzi": "山上的空气很新鲜。",
+        "pinyin": "Shān shang de kōngqì hěn xīnxiān.",
+        "vi": "Không khí trên núi rất trong lành."
+      }
+    },
+    {
+      "id": "hsk4-03-o3",
+      "tokens": ["不管", "多忙", "她", "都", "坚持", "锻炼"],
+      "alternatives": [["她", "不管", "多忙", "都", "坚持", "锻炼"]],
+      "sentence": {
+        "hanzi": "不管多忙，她都坚持锻炼。",
+        "pinyin": "Bùguǎn duō máng, tā dōu jiānchí duànliàn.",
+        "vi": "Dù bận đến đâu, cô ấy vẫn kiên trì tập luyện."
+      }
+    }
+  ]
+}

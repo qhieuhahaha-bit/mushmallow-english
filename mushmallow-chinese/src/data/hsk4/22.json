@@ -1,0 +1,352 @@
+{
+  "id": "hsk4-22",
+  "level": 4,
+  "order": 22,
+  "title": "Tuổi tác và đời người",
+  "titleZh": "从小到老",
+  "mark": "龄",
+  "description": "Nói về các giai đoạn trong đời và cách gọi người.",
+  "words": [
+    {
+      "id": "hsk4-nianling",
+      "hanzi": "年龄",
+      "pinyin": "niánlíng",
+      "meaning": "tuổi, độ tuổi",
+      "hanViet": "niên linh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "不好意思，问一下您的年龄。",
+        "pinyin": "Bù hǎoyìsi, wèn yíxià nín de niánlíng.",
+        "vi": "Xin lỗi, cho tôi hỏi tuổi của ông."
+      }
+    },
+    {
+      "id": "hsk4-tongnian",
+      "hanzi": "童年",
+      "pinyin": "tóngnián",
+      "meaning": "tuổi thơ",
+      "hanViet": "đồng niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的童年是在农村过的。",
+        "pinyin": "Wǒ de tóngnián shì zài nóngcūn guò de.",
+        "vi": "Tuổi thơ của tôi trôi qua ở nông thôn."
+      }
+    },
+    {
+      "id": "hsk4-shaonian",
+      "hanzi": "少年",
+      "pinyin": "shàonián",
+      "meaning": "thiếu niên",
+      "hanViet": "thiếu niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他少年的时候就开始学画画。",
+        "pinyin": "Tā shàonián de shíhou jiù kāishǐ xué huà huà.",
+        "vi": "Từ thời thiếu niên anh ấy đã học vẽ."
+      }
+    },
+    {
+      "id": "hsk4-qingnian",
+      "hanzi": "青年",
+      "pinyin": "qīngnián",
+      "meaning": "thanh niên",
+      "hanViet": "thanh niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这些青年都很努力。",
+        "pinyin": "Zhèxiē qīngnián dōu hěn nǔlì.",
+        "vi": "Những thanh niên này đều rất chăm chỉ."
+      }
+    },
+    {
+      "id": "hsk4-zhongnian",
+      "hanzi": "中年",
+      "pinyin": "zhōngnián",
+      "meaning": "trung niên",
+      "hanViet": "trung niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "那位中年人是我们的经理。",
+        "pinyin": "Nà wèi zhōngnián rén shì wǒmen de jīnglǐ.",
+        "vi": "Người trung niên kia là giám đốc của chúng tôi."
+      }
+    },
+    {
+      "id": "hsk4-laonian",
+      "hanzi": "老年",
+      "pinyin": "lǎonián",
+      "meaning": "tuổi già",
+      "hanViet": "lão niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "老年人要注意身体。",
+        "pinyin": "Lǎonián rén yào zhùyì shēntǐ.",
+        "vi": "Người già phải chú ý sức khỏe."
+      }
+    },
+    {
+      "id": "hsk4-yisheng",
+      "hanzi": "一生",
+      "pinyin": "yìshēng",
+      "meaning": "cả đời",
+      "hanViet": "nhất sinh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他一生都在研究历史。",
+        "pinyin": "Tā yìshēng dōu zài yánjiū lìshǐ.",
+        "vi": "Cả đời ông ấy nghiên cứu lịch sử."
+      }
+    },
+    {
+      "id": "hsk4-rensheng",
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "meaning": "cuộc đời",
+      "hanViet": "nhân sinh",
+      "pos": ["noun"],
+      "example": { "hanzi": "人生的路很长。", "pinyin": "Rénshēng de lù hěn cháng.", "vi": "Đường đời còn dài." }
+    },
+    {
+      "id": "hsk4-guniang",
+      "hanzi": "姑娘",
+      "pinyin": "gūniang",
+      "meaning": "cô gái",
+      "hanViet": "cô nương",
+      "pos": ["noun"],
+      "example": { "hanzi": "那个姑娘是谁？", "pinyin": "Nàge gūniang shì shéi?", "vi": "Cô gái kia là ai?" }
+    },
+    {
+      "id": "hsk4-xiaohuozi",
+      "hanzi": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "meaning": "chàng trai",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个小伙子很能干活儿。",
+        "pinyin": "Zhège xiǎohuǒzi hěn néng gànhuór.",
+        "vi": "Chàng trai này làm việc rất khỏe."
+      }
+    },
+    {
+      "id": "hsk4-nanshi",
+      "hanzi": "男士",
+      "pinyin": "nánshì",
+      "meaning": "quý ông, nam giới",
+      "hanViet": "nam sĩ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "男士洗手间在右边。",
+        "pinyin": "Nánshì xǐshǒujiān zài yòubian.",
+        "vi": "Nhà vệ sinh nam ở bên phải."
+      }
+    },
+    {
+      "id": "hsk4-nanxing",
+      "hanzi": "男性",
+      "pinyin": "nánxìng",
+      "meaning": "nam giới",
+      "hanViet": "nam tính",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个工作男性女性都可以申请。",
+        "pinyin": "Zhège gōngzuò nánxìng nǚxìng dōu kěyǐ shēnqǐng.",
+        "vi": "Công việc này nam nữ đều nộp đơn được."
+      }
+    },
+    {
+      "id": "hsk4-nvxing",
+      "hanzi": "女性",
+      "pinyin": "nǚxìng",
+      "meaning": "nữ giới",
+      "hanViet": "nữ tính",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "公司里女性比较多。",
+        "pinyin": "Gōngsī li nǚxìng bǐjiào duō.",
+        "vi": "Trong công ty nữ khá đông."
+      }
+    },
+    {
+      "id": "hsk4-xingbie",
+      "hanzi": "性别",
+      "pinyin": "xìngbié",
+      "meaning": "giới tính",
+      "hanViet": "tính biệt",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请填写姓名和性别。",
+        "pinyin": "Qǐng tiánxiě xìngmíng hé xìngbié.",
+        "vi": "Xin điền họ tên và giới tính."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus4-qingchun",
+      "hanzi": "青春",
+      "pinyin": "qīngchūn",
+      "meaning": "tuổi thanh xuân",
+      "hanViet": "thanh xuân",
+      "pos": ["noun"],
+      "example": { "hanzi": "青春是很美的。", "pinyin": "Qīngchūn shì hěn měi de.", "vi": "Thanh xuân thật đẹp." }
+    },
+    {
+      "id": "plus4-qingshaonian",
+      "hanzi": "青少年",
+      "pinyin": "qīngshàonián",
+      "meaning": "thanh thiếu niên",
+      "hanViet": "thanh thiếu niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这本书适合青少年看。",
+        "pinyin": "Zhè běn shū shìhé qīngshàonián kàn.",
+        "vi": "Sách này hợp với thanh thiếu niên."
+      }
+    },
+    {
+      "id": "plus4-shouming",
+      "hanzi": "寿命",
+      "pinyin": "shòumìng",
+      "meaning": "tuổi thọ",
+      "hanViet": "thọ mệnh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "人的寿命越来越长。",
+        "pinyin": "Rén de shòumìng yuè lái yuè cháng.",
+        "vi": "Tuổi thọ con người ngày càng dài."
+      }
+    },
+    {
+      "id": "plus4-yibeizi",
+      "hanzi": "一辈子",
+      "pinyin": "yíbèizi",
+      "meaning": "cả đời",
+      "hanViet": "nhất bối tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "他教了一辈子书。", "pinyin": "Tā jiāo le yíbèizi shū.", "vi": "Ông ấy dạy học cả đời." }
+    },
+    {
+      "id": "plus4-nianqingren",
+      "hanzi": "年轻人",
+      "pinyin": "niánqīngrén",
+      "meaning": "người trẻ",
+      "hanViet": "niên khinh nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "年轻人喜欢新东西。",
+        "pinyin": "Niánqīngrén xǐhuan xīn dōngxi.",
+        "vi": "Người trẻ thích cái mới."
+      }
+    },
+    {
+      "id": "plus4-laotaitai",
+      "hanzi": "老太太",
+      "pinyin": "lǎotàitai",
+      "meaning": "bà cụ",
+      "hanViet": "lão thái thái",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "那位老太太八十多岁了。",
+        "pinyin": "Nà wèi lǎotàitai bāshí duō suì le.",
+        "vi": "Bà cụ đó hơn tám mươi tuổi rồi."
+      }
+    },
+    {
+      "id": "plus4-laotour",
+      "hanzi": "老头儿",
+      "pinyin": "lǎotóur",
+      "meaning": "ông lão",
+      "hanViet": "lão đầu nhi",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "公园里有一个老头儿在下棋。",
+        "pinyin": "Gōngyuán li yǒu yí gè lǎotóur zài xià qí.",
+        "vi": "Trong công viên có ông lão đang đánh cờ."
+      }
+    },
+    {
+      "id": "plus4-chengzhang",
+      "hanzi": "成长",
+      "pinyin": "chéngzhǎng",
+      "meaning": "trưởng thành, lớn lên",
+      "hanViet": "thành trưởng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "孩子在快乐中成长。",
+        "pinyin": "Háizi zài kuàilè zhōng chéngzhǎng.",
+        "vi": "Trẻ lớn lên trong niềm vui."
+      }
+    },
+    {
+      "id": "plus4-tonglingren",
+      "hanzi": "同龄人",
+      "pinyin": "tónglíngrén",
+      "meaning": "người cùng lứa",
+      "hanViet": "đồng linh nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "他比同龄人高。", "pinyin": "Tā bǐ tónglíngrén gāo.", "vi": "Cậu ấy cao hơn bạn cùng lứa." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-22-g1",
+      "title": "Hỏi tuổi lịch sự",
+      "structure": "您多大年龄了？/ 您今年多大？",
+      "explanation": "Với trẻ nhỏ hỏi 几岁, với người lớn hỏi 多大, với người già hỏi 多大年龄.",
+      "pitfall": "Hỏi người lớn tuổi bằng 你几岁 là thiếu lịch sự.",
+      "examples": [
+        {
+          "hanzi": "您今年多大年龄了？",
+          "pinyin": "Nín jīnnián duō dà niánlíng le?",
+          "vi": "Năm nay bác bao nhiêu tuổi rồi ạ?"
+        },
+        { "hanzi": "你弟弟多大了？", "pinyin": "Nǐ dìdi duō dà le?", "vi": "Em trai bạn bao nhiêu tuổi rồi?" }
+      ]
+    },
+    {
+      "id": "hsk4-22-g2",
+      "title": "Từ thời … đã: 从……就",
+      "structure": "从 + mốc thời gian + 起 / 就 + động từ",
+      "explanation": "Việc bắt đầu sớm và kéo dài đến nay.",
+      "examples": [
+        {
+          "hanzi": "他从少年时就喜欢音乐。",
+          "pinyin": "Tā cóng shàonián shí jiù xǐhuan yīnyuè.",
+          "vi": "Từ thời thiếu niên cậu ấy đã thích âm nhạc."
+        },
+        {
+          "hanzi": "我从去年起学汉语。",
+          "pinyin": "Wǒ cóng qùnián qǐ xué Hànyǔ.",
+          "vi": "Tôi học tiếng Trung từ năm ngoái."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-22-o1",
+      "tokens": ["人生", "的", "路", "很", "长"],
+      "sentence": { "hanzi": "人生的路很长。", "pinyin": "Rénshēng de lù hěn cháng.", "vi": "Đường đời còn dài." }
+    },
+    {
+      "id": "hsk4-22-o2",
+      "tokens": ["他", "一生", "都", "在", "研究", "历史"],
+      "sentence": {
+        "hanzi": "他一生都在研究历史。",
+        "pinyin": "Tā yìshēng dōu zài yánjiū lìshǐ.",
+        "vi": "Cả đời ông ấy nghiên cứu lịch sử."
+      }
+    },
+    {
+      "id": "hsk4-22-o3",
+      "tokens": ["请", "填写", "姓名", "和", "性别"],
+      "alternatives": [["请", "填写", "性别", "和", "姓名"]],
+      "sentence": {
+        "hanzi": "请填写姓名和性别。",
+        "pinyin": "Qǐng tiánxiě xìngmíng hé xìngbié.",
+        "vi": "Xin điền họ tên và giới tính."
+      }
+    }
+  ]
+}

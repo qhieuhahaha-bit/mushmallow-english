@@ -1,0 +1,379 @@
+{
+  "id": "hsk2-17",
+  "level": 2,
+  "order": 17,
+  "title": "Đi nước ngoài",
+  "titleZh": "出国",
+  "mark": "外",
+  "description": "Kể trải nghiệm đi xa, đặt phòng và mua sắm trên mạng.",
+  "words": [
+    {
+      "id": "hsk2-chuguo",
+      "hanzi": "出国",
+      "pinyin": "chūguó",
+      "meaning": "ra nước ngoài",
+      "hanViet": "xuất quốc",
+      "pos": ["verb"],
+      "example": { "hanzi": "我想出国学习。", "pinyin": "Wǒ xiǎng chūguó xuéxí.", "vi": "Tôi muốn ra nước ngoài học." }
+    },
+    {
+      "id": "hsk2-waiguo",
+      "hanzi": "外国",
+      "pinyin": "wàiguó",
+      "meaning": "nước ngoài",
+      "hanViet": "ngoại quốc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他有很多外国朋友。",
+        "pinyin": "Tā yǒu hěn duō wàiguó péngyou.",
+        "vi": "Anh ấy có rất nhiều bạn nước ngoài."
+      }
+    },
+    {
+      "id": "hsk2-chumen",
+      "hanzi": "出门",
+      "pinyin": "chūmén",
+      "meaning": "ra khỏi nhà",
+      "hanViet": "xuất môn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他早上八点出门。",
+        "pinyin": "Tā zǎoshang bā diǎn chūmén.",
+        "vi": "Anh ấy ra khỏi nhà lúc tám giờ sáng."
+      }
+    },
+    {
+      "id": "hsk2-jiudian",
+      "hanzi": "酒店",
+      "pinyin": "jiǔdiàn",
+      "meaning": "khách sạn",
+      "hanViet": "tửu điếm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们住的酒店很大。",
+        "pinyin": "Wǒmen zhù de jiǔdiàn hěn dà.",
+        "vi": "Khách sạn chúng tôi ở rất lớn."
+      }
+    },
+    {
+      "id": "hsk2-shangchang",
+      "hanzi": "商场",
+      "pinyin": "shāngchǎng",
+      "meaning": "trung tâm thương mại",
+      "hanViet": "thương trường",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个商场有很多人。",
+        "pinyin": "Zhège shāngchǎng yǒu hěn duō rén.",
+        "vi": "Trung tâm thương mại này rất đông người."
+      }
+    },
+    {
+      "id": "hsk2-yaodian",
+      "hanzi": "药店",
+      "pinyin": "yàodiàn",
+      "meaning": "hiệu thuốc",
+      "hanViet": "dược điếm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "酒店旁边有一个药店。",
+        "pinyin": "Jiǔdiàn pángbiān yǒu yí gè yàodiàn.",
+        "vi": "Bên cạnh khách sạn có một hiệu thuốc."
+      }
+    },
+    {
+      "id": "hsk2-shangwang",
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "meaning": "lên mạng",
+      "hanViet": "thượng võng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这里可以上网吗？",
+        "pinyin": "Zhèlǐ kěyǐ shàngwǎng ma?",
+        "vi": "Ở đây vào mạng được không?"
+      }
+    },
+    {
+      "id": "hsk2-wangshang",
+      "hanzi": "网上",
+      "pinyin": "wǎngshang",
+      "meaning": "trên mạng",
+      "hanViet": "võng thượng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我在网上买衣服。",
+        "pinyin": "Wǒ zài wǎngshang mǎi yīfu.",
+        "vi": "Tôi mua quần áo trên mạng."
+      }
+    },
+    {
+      "id": "hsk2-wan-2",
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "meaning": "mười nghìn",
+      "hanViet": "vạn",
+      "pos": ["numeral"],
+      "example": {
+        "hanzi": "这个手机一万块钱。",
+        "pinyin": "Zhège shǒujī yí wàn kuài qián.",
+        "vi": "Chiếc điện thoại này mười nghìn đồng."
+      }
+    },
+    {
+      "id": "hsk2-ming",
+      "hanzi": "名",
+      "pinyin": "míng",
+      "meaning": "người (lượng từ trang trọng); tên",
+      "hanViet": "danh",
+      "pos": ["noun", "measure"],
+      "example": { "hanzi": "她是一名医生。", "pinyin": "Tā shì yì míng yīshēng.", "vi": "Cô ấy là một bác sĩ." }
+    },
+    {
+      "id": "hsk2-guo-2",
+      "hanzi": "过",
+      "pinyin": "guo",
+      "meaning": "từng, đã từng",
+      "pos": ["particle"],
+      "example": { "hanzi": "我去过中国。", "pinyin": "Wǒ qùguo Zhōngguó.", "vi": "Tôi đã từng đi Trung Quốc." }
+    },
+    {
+      "id": "hsk2-huai",
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "meaning": "hỏng, xấu",
+      "hanViet": "hoại",
+      "pos": ["adjective"],
+      "example": { "hanzi": "我的电脑坏了。", "pinyin": "Wǒ de diànnǎo huài le.", "vi": "Máy tính của tôi hỏng rồi." }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus2-haiguan",
+      "hanzi": "海关",
+      "pinyin": "hǎiguān",
+      "meaning": "hải quan",
+      "hanViet": "hải quan",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "过海关要看护照。",
+        "pinyin": "Guò hǎiguān yào kàn hùzhào.",
+        "vi": "Qua hải quan phải xem hộ chiếu."
+      }
+    },
+    {
+      "id": "plus2-xinglixiang",
+      "hanzi": "行李箱",
+      "pinyin": "xínglixiāng",
+      "meaning": "va li",
+      "hanViet": "hành lý tương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的行李箱很重。",
+        "pinyin": "Wǒ de xínglixiāng hěn zhòng.",
+        "vi": "Va li của tôi rất nặng."
+      }
+    },
+    {
+      "id": "plus2-waibi",
+      "hanzi": "外币",
+      "pinyin": "wàibì",
+      "meaning": "ngoại tệ",
+      "hanViet": "ngoại tệ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "机场可以换外币。",
+        "pinyin": "Jīchǎng kěyǐ huàn wàibì.",
+        "vi": "Ở sân bay đổi được ngoại tệ."
+      }
+    },
+    {
+      "id": "plus2-huilv",
+      "hanzi": "汇率",
+      "pinyin": "huìlǜ",
+      "meaning": "tỷ giá",
+      "hanViet": "hối suất",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今天的汇率是多少？",
+        "pinyin": "Jīntiān de huìlǜ shì duōshao?",
+        "vi": "Tỷ giá hôm nay là bao nhiêu?"
+      }
+    },
+    {
+      "id": "plus2-shicha",
+      "hanzi": "时差",
+      "pinyin": "shíchā",
+      "meaning": "chênh lệch múi giờ",
+      "hanViet": "thời sai",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "越南和中国有一个小时时差。",
+        "pinyin": "Yuènán hé Zhōngguó yǒu yí gè xiǎoshí shíchā.",
+        "vi": "Việt Nam và Trung Quốc lệch nhau một tiếng."
+      }
+    },
+    {
+      "id": "plus2-lvxingshe",
+      "hanzi": "旅行社",
+      "pinyin": "lǚxíngshè",
+      "meaning": "công ty du lịch",
+      "hanViet": "lữ hành xã",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我在旅行社买的票。",
+        "pinyin": "Wǒ zài lǚxíngshè mǎi de piào.",
+        "vi": "Tôi mua vé ở công ty du lịch."
+      }
+    },
+    {
+      "id": "plus2-qiantai",
+      "hanzi": "前台",
+      "pinyin": "qiántái",
+      "meaning": "quầy lễ tân",
+      "hanViet": "tiền đài",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请去前台拿房卡。",
+        "pinyin": "Qǐng qù qiántái ná fángkǎ.",
+        "vi": "Mời ra lễ tân lấy thẻ phòng."
+      }
+    },
+    {
+      "id": "plus2-fangka",
+      "hanzi": "房卡",
+      "pinyin": "fángkǎ",
+      "meaning": "thẻ phòng",
+      "hanViet": "phòng ca",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的房卡不见了。",
+        "pinyin": "Wǒ de fángkǎ bú jiàn le.",
+        "vi": "Thẻ phòng của tôi mất rồi."
+      }
+    },
+    {
+      "id": "plus2-tuifang",
+      "hanzi": "退房",
+      "pinyin": "tuìfáng",
+      "meaning": "trả phòng",
+      "hanViet": "thoái phòng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们中午十二点退房。",
+        "pinyin": "Wǒmen zhōngwǔ shí'èr diǎn tuìfáng.",
+        "vi": "Mười hai giờ trưa chúng tôi trả phòng."
+      }
+    },
+    {
+      "id": "plus2-wuxianwang",
+      "hanzi": "无线网",
+      "pinyin": "wúxiànwǎng",
+      "meaning": "wifi",
+      "hanViet": "vô tuyến võng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "酒店有无线网吗？",
+        "pinyin": "Jiǔdiàn yǒu wúxiànwǎng ma?",
+        "vi": "Khách sạn có wifi không?"
+      }
+    },
+    {
+      "id": "plus2-yimin",
+      "hanzi": "移民",
+      "pinyin": "yímín",
+      "meaning": "định cư nước ngoài, di dân",
+      "hanViet": "di dân",
+      "pos": ["verb"],
+      "example": { "hanzi": "他们全家移民了。", "pinyin": "Tāmen quánjiā yímín le.", "vi": "Cả nhà họ đi định cư rồi." }
+    },
+    {
+      "id": "plus2-techan",
+      "hanzi": "特产",
+      "pinyin": "tèchǎn",
+      "meaning": "đặc sản",
+      "hanViet": "đặc sản",
+      "pos": ["noun"],
+      "example": { "hanzi": "我买了很多特产。", "pinyin": "Wǒ mǎi le hěn duō tèchǎn.", "vi": "Tôi mua nhiều đặc sản." }
+    },
+    {
+      "id": "plus2-fanyi-ruanjian",
+      "hanzi": "翻译软件",
+      "pinyin": "fānyì ruǎnjiàn",
+      "meaning": "ứng dụng dịch",
+      "hanViet": "phiên dịch nhuyễn kiện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "出国的时候我用翻译软件。",
+        "pinyin": "Chūguó de shíhou wǒ yòng fānyì ruǎnjiàn.",
+        "vi": "Đi nước ngoài tôi dùng ứng dụng dịch."
+      }
+    },
+    {
+      "id": "plus2-mianshuidian",
+      "hanzi": "免税店",
+      "pinyin": "miǎnshuìdiàn",
+      "meaning": "cửa hàng miễn thuế",
+      "hanViet": "miễn thuế điếm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她在免税店买东西。",
+        "pinyin": "Tā zài miǎnshuìdiàn mǎi dōngxi.",
+        "vi": "Cô ấy mua đồ ở cửa hàng miễn thuế."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-17-g1",
+      "title": "Đã từng: 过",
+      "structure": "Động từ + 过",
+      "explanation": "Nói về trải nghiệm đã có trong đời. Phủ định là 没……过.",
+      "pitfall": "Khác 了: 我去了中国 là “tôi đã đi” trong một lần cụ thể, 我去过中国 là “tôi từng đi rồi”.",
+      "examples": [
+        {
+          "hanzi": "你吃过中国菜吗？",
+          "pinyin": "Nǐ chīguo Zhōngguó cài ma?",
+          "vi": "Bạn từng ăn món Trung Quốc chưa?"
+        },
+        { "hanzi": "我没去过北京。", "pinyin": "Wǒ méi qùguo Běijīng.", "vi": "Tôi chưa từng đi Bắc Kinh." }
+      ]
+    },
+    {
+      "id": "hsk2-17-g2",
+      "title": "Đếm hàng vạn: 万",
+      "structure": "Số + 万",
+      "explanation": "Tiếng Trung đếm theo từng nhóm mười nghìn.",
+      "pitfall": "Mười nghìn là 一万, không nói 十千. Một trăm nghìn là 十万, một triệu là 一百万.",
+      "examples": [
+        { "hanzi": "这个车十万块。", "pinyin": "Zhège chē shí wàn kuài.", "vi": "Chiếc xe này một trăm nghìn đồng." },
+        {
+          "hanzi": "我们学校有一万名学生。",
+          "pinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuéshēng.",
+          "vi": "Trường tôi có mười nghìn sinh viên."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-17-o1",
+      "tokens": ["你", "吃", "过", "中国", "菜", "吗"],
+      "sentence": {
+        "hanzi": "你吃过中国菜吗？",
+        "pinyin": "Nǐ chīguo Zhōngguó cài ma?",
+        "vi": "Bạn từng ăn món Trung Quốc chưa?"
+      }
+    },
+    {
+      "id": "hsk2-17-o2",
+      "tokens": ["我", "没", "去", "过", "北京"],
+      "sentence": { "hanzi": "我没去过北京。", "pinyin": "Wǒ méi qùguo Běijīng.", "vi": "Tôi chưa từng đi Bắc Kinh." }
+    },
+    {
+      "id": "hsk2-17-o3",
+      "tokens": ["我", "的", "电脑", "坏", "了"],
+      "sentence": { "hanzi": "我的电脑坏了。", "pinyin": "Wǒ de diànnǎo huài le.", "vi": "Máy tính của tôi hỏng rồi." }
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "hsk3-15",
+  "level": 3,
+  "order": 15,
+  "title": "Ngân hàng và tiền",
+  "titleZh": "去银行",
+  "mark": "银",
+  "description": "Nói số đo, giá tiền và thanh toán.",
+  "words": [
+    {
+      "id": "hsk3-yinhang",
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "meaning": "ngân hàng",
+      "hanViet": "ngân hàng",
+      "pos": ["noun"],
+      "example": { "hanzi": "银行几点开门？", "pinyin": "Yínháng jǐ diǎn kāi mén?", "vi": "Ngân hàng mấy giờ mở cửa?" }
+    },
+    {
+      "id": "hsk3-ka",
+      "hanzi": "卡",
+      "pinyin": "kǎ",
+      "meaning": "thẻ",
+      "pos": ["noun"],
+      "example": { "hanzi": "我的卡不见了。", "pinyin": "Wǒ de kǎ bújiàn le.", "vi": "Thẻ của tôi mất rồi." }
+    },
+    {
+      "id": "hsk3-yinhangka",
+      "hanzi": "银行卡",
+      "pinyin": "yínhángkǎ",
+      "meaning": "thẻ ngân hàng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我想办一张银行卡。",
+        "pinyin": "Wǒ xiǎng bàn yì zhāng yínhángkǎ.",
+        "vi": "Tôi muốn làm một thẻ ngân hàng."
+      }
+    },
+    {
+      "id": "hsk3-xinyongka",
+      "hanzi": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "meaning": "thẻ tín dụng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这里可以刷信用卡吗？",
+        "pinyin": "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma?",
+        "vi": "Ở đây quẹt thẻ tín dụng được không?"
+      }
+    },
+    {
+      "id": "hsk3-jiao-2",
+      "hanzi": "角",
+      "pinyin": "jiǎo",
+      "meaning": "hào (1/10 đồng); góc",
+      "hanViet": "giác",
+      "pos": ["measure"],
+      "example": { "hanzi": "这个本子八角钱。", "pinyin": "Zhège běnzi bā jiǎo qián.", "vi": "Quyển vở này tám hào." }
+    },
+    {
+      "id": "hsk3-mao",
+      "hanzi": "毛",
+      "pinyin": "máo",
+      "meaning": "hào (khi nói); lông",
+      "hanViet": "mao",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "苹果三块五毛一斤。",
+        "pinyin": "Píngguǒ sān kuài wǔ máo yì jīn.",
+        "vi": "Táo ba đồng năm hào một cân."
+      }
+    },
+    {
+      "id": "hsk3-jin",
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "meaning": "cân Trung Quốc (0,5 kg)",
+      "hanViet": "cân",
+      "pos": ["measure"],
+      "example": { "hanzi": "我买了两斤苹果。", "pinyin": "Wǒ mǎi le liǎng jīn píngguǒ.", "vi": "Tôi mua hai cân táo." }
+    },
+    {
+      "id": "hsk3-gongjin",
+      "hanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "meaning": "ki-lô-gam",
+      "hanViet": "công cân",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这个箱子十公斤。",
+        "pinyin": "Zhège xiāngzi shí gōngjīn.",
+        "vi": "Cái thùng này mười ki-lô-gam."
+      }
+    },
+    {
+      "id": "hsk3-mi",
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "meaning": "mét; gạo",
+      "hanViet": "mễ",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "前面一百米就是银行。",
+        "pinyin": "Qiánmiàn yì bǎi mǐ jiù shì yínháng.",
+        "vi": "Ngân hàng ở ngay phía trước một trăm mét."
+      }
+    },
+    {
+      "id": "hsk3-zhang-2",
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "meaning": "tờ, tấm (lượng từ cho vật phẳng)",
+      "hanViet": "trương",
+      "pos": ["verb", "measure"],
+      "example": { "hanzi": "请给我一张纸。", "pinyin": "Qǐng gěi wǒ yì zhāng zhǐ.", "vi": "Cho tôi một tờ giấy." }
+    },
+    {
+      "id": "hsk3-duan-2",
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "meaning": "đoạn, quãng",
+      "hanViet": "đoạn",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "我们走了一段路。",
+        "pinyin": "Wǒmen zǒu le yí duàn lù.",
+        "vi": "Chúng tôi đã đi một đoạn đường."
+      }
+    },
+    {
+      "id": "hsk3-yigong",
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "meaning": "tổng cộng",
+      "hanViet": "nhất cộng",
+      "pos": ["adverb"],
+      "example": { "hanzi": "一共多少钱？", "pinyin": "Yígòng duōshao qián?", "vi": "Tổng cộng bao nhiêu tiền?" }
+    },
+    {
+      "id": "hsk3-jia",
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "meaning": "cộng, thêm",
+      "hanViet": "gia",
+      "pos": ["verb"],
+      "example": { "hanzi": "三加五是八。", "pinyin": "Sān jiā wǔ shì bā.", "vi": "Ba cộng năm là tám." }
+    },
+    {
+      "id": "hsk3-cha",
+      "hanzi": "差",
+      "pinyin": "chà",
+      "meaning": "thiếu, kém",
+      "hanViet": "sai",
+      "pos": ["adjective", "verb"],
+      "example": {
+        "hanzi": "现在差五分八点。",
+        "pinyin": "Xiànzài chà wǔ fēn bā diǎn.",
+        "vi": "Bây giờ là tám giờ kém năm."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus3-qukuan",
+      "hanzi": "取款",
+      "pinyin": "qǔkuǎn",
+      "meaning": "rút tiền",
+      "hanViet": "thủ khoản",
+      "pos": ["verb"],
+      "example": { "hanzi": "我去银行取款。", "pinyin": "Wǒ qù yínháng qǔkuǎn.", "vi": "Tôi đi ngân hàng rút tiền." }
+    },
+    {
+      "id": "plus3-qukuanji",
+      "hanzi": "取款机",
+      "pinyin": "qǔkuǎnjī",
+      "meaning": "máy ATM",
+      "hanViet": "thủ khoản cơ",
+      "pos": ["noun"],
+      "example": { "hanzi": "附近有取款机吗？", "pinyin": "Fùjìn yǒu qǔkuǎnjī ma?", "vi": "Gần đây có máy ATM không?" }
+    },
+    {
+      "id": "plus3-cunqian",
+      "hanzi": "存钱",
+      "pinyin": "cúnqián",
+      "meaning": "gửi tiền, để dành tiền",
+      "hanViet": "tồn tiền",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "她每个月都存钱。",
+        "pinyin": "Tā měi gè yuè dōu cúnqián.",
+        "vi": "Tháng nào cô ấy cũng để dành tiền."
+      }
+    },
+    {
+      "id": "plus3-zhuanzhang",
+      "hanzi": "转账",
+      "pinyin": "zhuǎnzhàng",
+      "meaning": "chuyển khoản",
+      "hanViet": "chuyển trướng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我用手机给你转账。",
+        "pinyin": "Wǒ yòng shǒujī gěi nǐ zhuǎnzhàng.",
+        "vi": "Tôi chuyển khoản cho bạn bằng điện thoại."
+      }
+    },
+    {
+      "id": "plus3-zhanghu",
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "meaning": "tài khoản",
+      "hanViet": "trướng hộ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我想开一个账户。",
+        "pinyin": "Wǒ xiǎng kāi yí gè zhànghù.",
+        "vi": "Tôi muốn mở một tài khoản."
+      }
+    },
+    {
+      "id": "plus3-lixi",
+      "hanzi": "利息",
+      "pinyin": "lìxī",
+      "meaning": "tiền lãi",
+      "hanViet": "lợi tức",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这家银行的利息高。",
+        "pinyin": "Zhè jiā yínháng de lìxī gāo.",
+        "vi": "Lãi ngân hàng này cao."
+      }
+    },
+    {
+      "id": "plus3-daikuan",
+      "hanzi": "贷款",
+      "pinyin": "dàikuǎn",
+      "meaning": "khoản vay, vay tiền",
+      "hanViet": "thải khoản",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他买房子用了贷款。",
+        "pinyin": "Tā mǎi fángzi yòng le dàikuǎn.",
+        "vi": "Anh ấy vay tiền mua nhà."
+      }
+    },
+    {
+      "id": "plus3-yingbi",
+      "hanzi": "硬币",
+      "pinyin": "yìngbì",
+      "meaning": "tiền xu",
+      "hanViet": "ngạnh tệ",
+      "pos": ["noun"],
+      "example": { "hanzi": "我只有几个硬币。", "pinyin": "Wǒ zhǐ yǒu jǐ gè yìngbì.", "vi": "Tôi chỉ có mấy đồng xu." }
+    },
+    {
+      "id": "plus3-zhibi",
+      "hanzi": "纸币",
+      "pinyin": "zhǐbì",
+      "meaning": "tiền giấy",
+      "hanViet": "chỉ tệ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "现在用纸币的人很少。",
+        "pinyin": "Xiànzài yòng zhǐbì de rén hěn shǎo.",
+        "vi": "Giờ ít người dùng tiền giấy."
+      }
+    },
+    {
+      "id": "plus3-meiyuan",
+      "hanzi": "美元",
+      "pinyin": "měiyuán",
+      "meaning": "đô la Mỹ",
+      "hanViet": "mỹ nguyên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我想换一百美元。",
+        "pinyin": "Wǒ xiǎng huàn yìbǎi měiyuán.",
+        "vi": "Tôi muốn đổi một trăm đô."
+      }
+    },
+    {
+      "id": "plus3-qianzi",
+      "hanzi": "签字",
+      "pinyin": "qiānzì",
+      "meaning": "ký tên",
+      "hanViet": "thiêm tự",
+      "pos": ["verb"],
+      "example": { "hanzi": "请在这里签字。", "pinyin": "Qǐng zài zhèlǐ qiānzì.", "vi": "Xin ký vào đây." }
+    },
+    {
+      "id": "plus3-limi",
+      "hanzi": "厘米",
+      "pinyin": "límǐ",
+      "meaning": "xăng-ti-mét",
+      "hanViet": "ly mễ",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "他高一百七十厘米。",
+        "pinyin": "Tā gāo yìbǎi qīshí límǐ.",
+        "vi": "Anh ấy cao một trăm bảy mươi phân."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-15-g1",
+      "title": "Nói giá tiền",
+      "structure": "Số + 块 + số + 毛",
+      "explanation": "Khi nói thì dùng 块, 毛. Trên giấy tờ viết 元, 角. Chữ 毛 cuối có thể bỏ.",
+      "pitfall": "1 斤 chỉ bằng nửa ki-lô-gam. Mua 1 kg thì nói 一公斤 hoặc 两斤.",
+      "examples": [
+        { "hanzi": "一共十二块五。", "pinyin": "Yígòng shí'èr kuài wǔ.", "vi": "Tổng cộng mười hai đồng rưỡi." },
+        { "hanzi": "西瓜一块八一斤。", "pinyin": "Xīguā yí kuài bā yì jīn.", "vi": "Dưa hấu một đồng tám một cân." }
+      ]
+    },
+    {
+      "id": "hsk3-15-g2",
+      "title": "Giờ kém: 差",
+      "structure": "差 + số phút + giờ",
+      "explanation": "“Kém năm phút tám giờ” là 差五分八点.",
+      "pitfall": "Phút kém đứng trước giờ, ngược với “tám giờ kém năm”.",
+      "examples": [
+        {
+          "hanzi": "差十分九点了，快走吧。",
+          "pinyin": "Chà shí fēn jiǔ diǎn le, kuài zǒu ba.",
+          "vi": "Chín giờ kém mười rồi, đi nhanh thôi."
+        },
+        {
+          "hanzi": "现在差一刻六点。",
+          "pinyin": "Xiànzài chà yí kè liù diǎn.",
+          "vi": "Bây giờ là sáu giờ kém mười lăm."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-15-g3",
+      "title": "Ước lượng bằng hai số liền nhau",
+      "structure": "hai số liền nhau + lượng từ + danh từ",
+      "explanation": "三四个 là ba hoặc bốn cái. Giữa hai số không có dấu, không có từ nối.",
+      "examples": [
+        {
+          "hanzi": "桌子上有三四本书。",
+          "pinyin": "Zhuōzi shang yǒu sān sì běn shū.",
+          "vi": "Trên bàn có ba bốn quyển sách."
+        },
+        {
+          "hanzi": "我等了十五六分钟。",
+          "pinyin": "Wǒ děng le shíwǔ liù fēnzhōng.",
+          "vi": "Tôi đợi mười lăm, mười sáu phút."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-15-o1",
+      "tokens": ["这里", "可以", "刷", "信用卡", "吗"],
+      "sentence": {
+        "hanzi": "这里可以刷信用卡吗？",
+        "pinyin": "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma?",
+        "vi": "Ở đây quẹt thẻ tín dụng được không?"
+      }
+    },
+    {
+      "id": "hsk3-15-o2",
+      "tokens": ["我", "买", "了", "两", "斤", "苹果"],
+      "sentence": {
+        "hanzi": "我买了两斤苹果。",
+        "pinyin": "Wǒ mǎi le liǎng jīn píngguǒ.",
+        "vi": "Tôi mua hai cân táo."
+      }
+    },
+    {
+      "id": "hsk3-15-o3",
+      "tokens": ["我", "想", "办", "一", "张", "银行卡"],
+      "sentence": {
+        "hanzi": "我想办一张银行卡。",
+        "pinyin": "Wǒ xiǎng bàn yì zhāng yínhángkǎ.",
+        "vi": "Tôi muốn làm một thẻ ngân hàng."
+      }
+    }
+  ]
+}

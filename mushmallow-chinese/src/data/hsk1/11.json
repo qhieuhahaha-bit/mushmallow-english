@@ -1,0 +1,301 @@
+{
+  "id": "hsk1-11",
+  "level": 1,
+  "order": 11,
+  "title": "Ở đâu",
+  "titleZh": "你在哪儿",
+  "mark": "在",
+  "description": "Hỏi và nói vị trí, nơi ở.",
+  "words": [
+    {
+      "id": "hsk1-zai",
+      "hanzi": "在",
+      "pinyin": "zài",
+      "meaning": "ở, đang ở",
+      "hanViet": "tại",
+      "pos": ["verb", "preposition", "adverb"],
+      "example": { "hanzi": "妈妈在家。", "pinyin": "Māma zài jiā.", "vi": "Mẹ ở nhà." }
+    },
+    {
+      "id": "hsk1-zher",
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "meaning": "đây, chỗ này",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "请坐这儿。", "pinyin": "Qǐng zuò zhèr.", "vi": "Mời ngồi đây." }
+    },
+    {
+      "id": "hsk1-zheli",
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "meaning": "đây, chỗ này",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "这里有很多人。", "pinyin": "Zhèlǐ yǒu hěn duō rén.", "vi": "Ở đây có rất nhiều người." }
+    },
+    {
+      "id": "hsk1-nar",
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "meaning": "đó, chỗ kia",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "他在那儿看书。", "pinyin": "Tā zài nàr kàn shū.", "vi": "Anh ấy đọc sách ở đằng kia." }
+    },
+    {
+      "id": "hsk1-nali",
+      "hanzi": "那里",
+      "pinyin": "nàlǐ",
+      "meaning": "đó, chỗ kia",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "那里的菜很好吃。", "pinyin": "Nàlǐ de cài hěn hǎochī.", "vi": "Món ăn ở đó rất ngon." }
+    },
+    {
+      "id": "hsk1-nar-2",
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "meaning": "đâu, chỗ nào",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你去哪儿？", "pinyin": "Nǐ qù nǎr?", "vi": "Bạn đi đâu?" }
+    },
+    {
+      "id": "hsk1-nali-2",
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "meaning": "đâu, chỗ nào",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你家在哪里？", "pinyin": "Nǐ jiā zài nǎlǐ?", "vi": "Nhà bạn ở đâu?" }
+    },
+    {
+      "id": "hsk1-zhebian",
+      "hanzi": "这边",
+      "pinyin": "zhèbiān",
+      "meaning": "bên này",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "请来这边。", "pinyin": "Qǐng lái zhèbiān.", "vi": "Mời đi lối này." }
+    },
+    {
+      "id": "hsk1-nabian",
+      "hanzi": "那边",
+      "pinyin": "nàbiān",
+      "meaning": "bên kia",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "商店在那边。", "pinyin": "Shāngdiàn zài nàbiān.", "vi": "Cửa hàng ở bên kia." }
+    },
+    {
+      "id": "hsk1-bian",
+      "hanzi": "边",
+      "pinyin": "biān",
+      "meaning": "bên, phía",
+      "hanViet": "biên",
+      "pos": ["noun"],
+      "example": { "hanzi": "我们坐那边吧。", "pinyin": "Wǒmen zuò nàbiān ba.", "vi": "Chúng ta ngồi phía kia đi." }
+    },
+    {
+      "id": "hsk1-li",
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "meaning": "trong",
+      "hanViet": "lý",
+      "pos": ["noun"],
+      "example": { "hanzi": "他在房间里。", "pinyin": "Tā zài fángjiān li.", "vi": "Anh ấy ở trong phòng." }
+    },
+    {
+      "id": "hsk1-zhu",
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "meaning": "ở, sống",
+      "hanViet": "trú",
+      "pos": ["verb"],
+      "example": { "hanzi": "我住在北京。", "pinyin": "Wǒ zhù zài Běijīng.", "vi": "Tôi sống ở Bắc Kinh." }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus1-na-bian",
+      "hanzi": "哪边",
+      "pinyin": "nǎ biān",
+      "meaning": "bên nào",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "请问，车站在哪边？",
+        "pinyin": "Qǐngwèn, chēzhàn zài nǎ biān?",
+        "vi": "Xin hỏi, bến xe ở bên nào?"
+      }
+    },
+    {
+      "id": "plus1-wuli",
+      "hanzi": "屋里",
+      "pinyin": "wūlǐ",
+      "meaning": "trong nhà, trong phòng",
+      "hanViet": "ốc lý",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他在屋里看书。",
+        "pinyin": "Tā zài wūlǐ kàn shū.",
+        "vi": "Anh ấy đang đọc sách trong phòng."
+      }
+    },
+    {
+      "id": "plus1-gebi",
+      "hanzi": "隔壁",
+      "pinyin": "gébì",
+      "meaning": "bên cạnh, sát vách",
+      "hanViet": "cách bích",
+      "pos": ["noun"],
+      "example": { "hanzi": "他住在我隔壁。", "pinyin": "Tā zhù zài wǒ gébì.", "vi": "Anh ấy sống sát vách nhà tôi." }
+    },
+    {
+      "id": "plus1-loushang",
+      "hanzi": "楼上",
+      "pinyin": "lóushàng",
+      "meaning": "tầng trên",
+      "hanViet": "lâu thượng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的房间在楼上。",
+        "pinyin": "Wǒ de fángjiān zài lóushàng.",
+        "vi": "Phòng tôi ở tầng trên."
+      }
+    },
+    {
+      "id": "plus1-louxia",
+      "hanzi": "楼下",
+      "pinyin": "lóuxià",
+      "meaning": "tầng dưới",
+      "hanViet": "lâu hạ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "楼下有一个超市。",
+        "pinyin": "Lóuxià yǒu yí gè chāoshì.",
+        "vi": "Dưới nhà có một siêu thị."
+      }
+    },
+    {
+      "id": "plus1-jiali",
+      "hanzi": "家里",
+      "pinyin": "jiālǐ",
+      "meaning": "trong nhà, ở nhà",
+      "hanViet": "gia lý",
+      "pos": ["noun"],
+      "example": { "hanzi": "家里没有人。", "pinyin": "Jiālǐ méiyǒu rén.", "vi": "Trong nhà không có ai." }
+    },
+    {
+      "id": "plus1-weizhi",
+      "hanzi": "位置",
+      "pinyin": "wèizhì",
+      "meaning": "vị trí",
+      "hanViet": "vị trí",
+      "pos": ["noun"],
+      "example": { "hanzi": "这个位置很好。", "pinyin": "Zhège wèizhì hěn hǎo.", "vi": "Vị trí này rất tốt." }
+    },
+    {
+      "id": "plus1-weiyu",
+      "hanzi": "位于",
+      "pinyin": "wèiyú",
+      "meaning": "nằm ở",
+      "hanViet": "vị vu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "河内位于越南北部。",
+        "pinyin": "Hénèi wèiyú Yuènán běibù.",
+        "vi": "Hà Nội nằm ở miền Bắc Việt Nam."
+      }
+    },
+    {
+      "id": "plus1-zhuzhi",
+      "hanzi": "住址",
+      "pinyin": "zhùzhǐ",
+      "meaning": "địa chỉ nhà",
+      "hanViet": "trú chỉ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请写一下你的住址。",
+        "pinyin": "Qǐng xiě yíxià nǐ de zhùzhǐ.",
+        "vi": "Hãy viết địa chỉ nhà bạn."
+      }
+    },
+    {
+      "id": "plus1-jiaoluo",
+      "hanzi": "角落",
+      "pinyin": "jiǎoluò",
+      "meaning": "góc",
+      "hanViet": "giác lạc",
+      "pos": ["noun"],
+      "example": { "hanzi": "椅子在房间的角落。", "pinyin": "Yǐzi zài fángjiān de jiǎoluò.", "vi": "Ghế ở góc phòng." }
+    },
+    {
+      "id": "plus1-chu",
+      "hanzi": "处",
+      "pinyin": "chù",
+      "meaning": "nơi, chỗ",
+      "hanViet": "xứ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这是我的住处，不是别处。",
+        "pinyin": "Zhè shì wǒ de zhùchù, bú shì bié chù.",
+        "vi": "Đây là chỗ ở của tôi, không phải nơi khác."
+      }
+    },
+    {
+      "id": "plus1-dao-jia",
+      "hanzi": "到家",
+      "pinyin": "dào jiā",
+      "meaning": "về đến nhà",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我晚上八点到家。",
+        "pinyin": "Wǒ wǎnshang bā diǎn dào jiā.",
+        "vi": "Tám giờ tối tôi về đến nhà."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-11-g1",
+      "title": "Nói vị trí với 在",
+      "structure": "A + 在 + nơi chốn",
+      "explanation": "在 là động từ “ở”. Phủ định là 不在.",
+      "pitfall": "Đừng thêm 是: “tôi ở nhà” là 我在家, không nói 我是在家.",
+      "examples": [
+        { "hanzi": "我在学校。", "pinyin": "Wǒ zài xuéxiào.", "vi": "Tôi ở trường." },
+        { "hanzi": "老师不在这儿。", "pinyin": "Lǎoshī bú zài zhèr.", "vi": "Thầy không ở đây." },
+        {
+          "hanzi": "你的手机在桌子上。",
+          "pinyin": "Nǐ de shǒujī zài zhuōzi shang.",
+          "vi": "Điện thoại của bạn ở trên bàn."
+        }
+      ]
+    },
+    {
+      "id": "hsk1-11-g2",
+      "title": "Làm gì ở đâu",
+      "structure": "A + 在 + nơi chốn + động từ",
+      "explanation": "Nơi chốn đứng trước động từ.",
+      "pitfall": "Tiếng Việt nói “ăn cơm ở nhà”, tiếng Trung nói 在家吃饭.",
+      "examples": [
+        { "hanzi": "我在家吃饭。", "pinyin": "Wǒ zài jiā chī fàn.", "vi": "Tôi ăn cơm ở nhà." },
+        { "hanzi": "他在医院工作。", "pinyin": "Tā zài yīyuàn gōngzuò.", "vi": "Anh ấy làm việc ở bệnh viện." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-11-o1",
+      "tokens": ["你家", "在", "哪里"],
+      "sentence": { "hanzi": "你家在哪里？", "pinyin": "Nǐ jiā zài nǎlǐ?", "vi": "Nhà bạn ở đâu?" }
+    },
+    {
+      "id": "hsk1-11-o2",
+      "tokens": ["他", "在", "医院", "工作"],
+      "sentence": {
+        "hanzi": "他在医院工作。",
+        "pinyin": "Tā zài yīyuàn gōngzuò.",
+        "vi": "Anh ấy làm việc ở bệnh viện."
+      }
+    },
+    {
+      "id": "hsk1-11-o3",
+      "tokens": ["我", "住", "在", "学校", "里"],
+      "sentence": { "hanzi": "我住在学校里。", "pinyin": "Wǒ zhù zài xuéxiào li.", "vi": "Tôi sống ở trong trường." }
+    }
+  ]
+}

@@ -133,6 +133,54 @@ end $$;
 select pg_temp.expect((select count(*) from public.answer_keys) = 0, 'learner cannot read answer_keys');
 reset role;
 
+/* ------------------- Mushmallow Chinese progress (own rows) ------------------- */
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-00000000000a","role":"authenticated"}', true);
+insert into public.chinese_progress (user_id, data) values ('00000000-0000-0000-0000-00000000000a', '{"version":1}');
+update public.chinese_progress set data = '{"version":1,"lastPath":"/hsk"}' where revision = 1;
+select pg_temp.expect((select revision = 2 and data ->> 'lastPath' = '/hsk' from public.chinese_progress), 'A saves Chinese progress and the revision goes up');
+do $$ begin
+  update public.chinese_progress set data = '{}' where revision = 1;
+  if found then raise exception 'RLS TEST FAILED: stale save accepted'; end if;
+  raise notice 'ok - a save based on an old revision changes nothing';
+end $$;
+do $$ begin
+  update public.chinese_progress set data = '[]';
+  raise exception 'RLS TEST FAILED: Chinese progress accepted a list';
+exception when check_violation then raise notice 'ok - Chinese progress must be an object';
+end $$;
+do $$ begin
+  update public.chinese_progress set data = jsonb_build_object('x', repeat('a', 2000001));
+  raise exception 'RLS TEST FAILED: huge Chinese progress accepted';
+exception when check_violation then raise notice 'ok - Chinese progress has a size limit';
+end $$;
+do $$ begin
+  update public.chinese_progress set revision = 1;
+  raise exception 'RLS TEST FAILED: A set the revision';
+exception when insufficient_privilege then raise notice 'ok - A cannot set the revision';
+end $$;
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-00000000000b","role":"authenticated"}', true);
+select pg_temp.expect((select count(*) from public.chinese_progress) = 0, 'B cannot read A Chinese progress');
+do $$ begin
+  update public.chinese_progress set data = '{}' where user_id = '00000000-0000-0000-0000-00000000000a';
+  if found then raise exception 'RLS TEST FAILED: B changed A Chinese progress'; end if;
+  raise notice 'ok - B cannot change A Chinese progress';
+end $$;
+do $$ begin
+  insert into public.chinese_progress (user_id, data) values ('00000000-0000-0000-0000-00000000000a', '{}');
+  raise exception 'RLS TEST FAILED: B wrote A Chinese progress';
+exception when insufficient_privilege then raise notice 'ok - B cannot insert for A';
+end $$;
+reset role;
+set local role anon;
+select set_config('request.jwt.claims', '{"role":"anon"}', true);
+do $$ begin
+  perform 1 from public.chinese_progress;
+  raise exception 'RLS TEST FAILED: guest read Chinese progress';
+exception when insufficient_privilege then raise notice 'ok - guest cannot read Chinese progress';
+end $$;
+reset role;
+
 /* -------------------------------- Learner B -------------------------------- */
 set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-0000-0000-00000000000b","role":"authenticated"}', true);

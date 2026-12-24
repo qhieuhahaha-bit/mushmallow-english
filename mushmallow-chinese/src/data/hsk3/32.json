@@ -1,0 +1,401 @@
+{
+  "id": "hsk3-32",
+  "level": 3,
+  "order": 32,
+  "title": "Điện thoại và mạng",
+  "titleZh": "手机和网站",
+  "mark": "网",
+  "description": "Gửi thư điện tử, đọc tin và dùng thiết bị.",
+  "words": [
+    {
+      "id": "hsk3-wangzhan",
+      "hanzi": "网站",
+      "pinyin": "wǎngzhàn",
+      "meaning": "trang web",
+      "hanViet": "võng trạm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个网站很有用。",
+        "pinyin": "Zhège wǎngzhàn hěn yǒuyòng.",
+        "vi": "Trang web này rất hữu ích."
+      }
+    },
+    {
+      "id": "hsk3-youjian",
+      "hanzi": "邮件",
+      "pinyin": "yóujiàn",
+      "meaning": "thư, thư điện tử",
+      "hanViet": "bưu kiện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我给经理发了一个邮件。",
+        "pinyin": "Wǒ gěi jīnglǐ fā le yí gè yóujiàn.",
+        "vi": "Tôi đã gửi giám đốc một email."
+      }
+    },
+    {
+      "id": "hsk3-youxiang",
+      "hanzi": "邮箱",
+      "pinyin": "yóuxiāng",
+      "meaning": "hộp thư",
+      "hanViet": "bưu tương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请写下你的邮箱。",
+        "pinyin": "Qǐng xiě xià nǐ de yóuxiāng.",
+        "vi": "Hãy viết địa chỉ email của bạn."
+      }
+    },
+    {
+      "id": "hsk3-haoma",
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "meaning": "số (điện thoại, phòng)",
+      "hanViet": "hiệu mã",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你的手机号码是多少？",
+        "pinyin": "Nǐ de shǒujī hàomǎ shì duōshao?",
+        "vi": "Số điện thoại của bạn là bao nhiêu?"
+      }
+    },
+    {
+      "id": "hsk3-kaiji",
+      "hanzi": "开机",
+      "pinyin": "kāijī",
+      "meaning": "bật máy",
+      "hanViet": "khai cơ",
+      "pos": ["verb"],
+      "example": { "hanzi": "电脑开机很慢。", "pinyin": "Diànnǎo kāijī hěn màn.", "vi": "Máy tính khởi động rất chậm." }
+    },
+    {
+      "id": "hsk3-guanji",
+      "hanzi": "关机",
+      "pinyin": "guānjī",
+      "meaning": "tắt máy",
+      "hanViet": "quan cơ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他的手机关机了。",
+        "pinyin": "Tā de shǒujī guānjī le.",
+        "vi": "Điện thoại anh ấy tắt máy rồi."
+      }
+    },
+    {
+      "id": "hsk3-erji",
+      "hanzi": "耳机",
+      "pinyin": "ěrjī",
+      "meaning": "tai nghe",
+      "hanViet": "nhĩ cơ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我喜欢用耳机听歌。",
+        "pinyin": "Wǒ xǐhuan yòng ěrjī tīng gē.",
+        "vi": "Tôi thích nghe nhạc bằng tai nghe."
+      }
+    },
+    {
+      "id": "hsk3-dianzishu",
+      "hanzi": "电子书",
+      "pinyin": "diànzǐshū",
+      "meaning": "sách điện tử",
+      "hanViet": "điện tử thư",
+      "pos": ["noun"],
+      "example": { "hanzi": "我常看电子书。", "pinyin": "Wǒ cháng kàn diànzǐshū.", "vi": "Tôi hay đọc sách điện tử." }
+    },
+    {
+      "id": "hsk3-xinwen",
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "meaning": "tin tức",
+      "hanViet": "tân văn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "爸爸每天晚上看新闻。",
+        "pinyin": "Bàba měi tiān wǎnshang kàn xīnwén.",
+        "vi": "Tối nào bố cũng xem tin tức."
+      }
+    },
+    {
+      "id": "hsk3-baozhi",
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "meaning": "báo giấy",
+      "hanViet": "báo chỉ",
+      "pos": ["noun"],
+      "example": { "hanzi": "爷爷喜欢看报纸。", "pinyin": "Yéye xǐhuan kàn bàozhǐ.", "vi": "Ông thích đọc báo." }
+    },
+    {
+      "id": "hsk3-guanzhu",
+      "hanzi": "关注",
+      "pinyin": "guānzhù",
+      "meaning": "theo dõi, chú ý",
+      "hanViet": "quan chú",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "很多人关注这件事。",
+        "pinyin": "Hěn duō rén guānzhù zhè jiàn shì.",
+        "vi": "Nhiều người theo dõi chuyện này."
+      }
+    },
+    {
+      "id": "hsk3-fa",
+      "hanzi": "发",
+      "pinyin": "fā",
+      "meaning": "gửi, phát",
+      "hanViet": "phát",
+      "pos": ["verb"],
+      "example": { "hanzi": "请把照片发给我。", "pinyin": "Qǐng bǎ zhàopiàn fā gěi wǒ.", "vi": "Hãy gửi ảnh cho tôi." }
+    },
+    {
+      "id": "hsk3-shou-3",
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "meaning": "nhận, thu",
+      "hanViet": "thu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这里不收信用卡。",
+        "pinyin": "Zhèlǐ bù shōu xìnyòngkǎ.",
+        "vi": "Ở đây không nhận thẻ tín dụng."
+      }
+    },
+    {
+      "id": "hsk3-shoudao-2",
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "meaning": "nhận được",
+      "hanViet": "thu đáo",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我收到你的邮件了。",
+        "pinyin": "Wǒ shōudào nǐ de yóujiàn le.",
+        "vi": "Tôi nhận được email của bạn rồi."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus3-wangluo",
+      "hanzi": "网络",
+      "pinyin": "wǎngluò",
+      "meaning": "mạng",
+      "hanViet": "võng lạc",
+      "pos": ["noun"],
+      "example": { "hanzi": "这里的网络很慢。", "pinyin": "Zhèlǐ de wǎngluò hěn màn.", "vi": "Mạng ở đây rất chậm." }
+    },
+    {
+      "id": "plus3-chongdian",
+      "hanzi": "充电",
+      "pinyin": "chōngdiàn",
+      "meaning": "sạc pin",
+      "hanViet": "sung điện",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我的手机要充电了。",
+        "pinyin": "Wǒ de shǒujī yào chōngdiàn le.",
+        "vi": "Điện thoại tôi phải sạc rồi."
+      }
+    },
+    {
+      "id": "plus3-dianchi",
+      "hanzi": "电池",
+      "pinyin": "diànchí",
+      "meaning": "pin",
+      "hanViet": "điện trì",
+      "pos": ["noun"],
+      "example": { "hanzi": "电池没有电了。", "pinyin": "Diànchí méiyǒu diàn le.", "vi": "Hết pin rồi." }
+    },
+    {
+      "id": "plus3-pingmu",
+      "hanzi": "屏幕",
+      "pinyin": "píngmù",
+      "meaning": "màn hình",
+      "hanViet": "bình mạc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "手机屏幕坏了。",
+        "pinyin": "Shǒujī píngmù huài le.",
+        "vi": "Màn hình điện thoại hỏng rồi."
+      }
+    },
+    {
+      "id": "plus3-jianpan",
+      "hanzi": "键盘",
+      "pinyin": "jiànpán",
+      "meaning": "bàn phím",
+      "hanViet": "kiện bàn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个键盘很好用。",
+        "pinyin": "Zhège jiànpán hěn hǎo yòng.",
+        "vi": "Bàn phím này rất dễ dùng."
+      }
+    },
+    {
+      "id": "plus3-ruanjian",
+      "hanzi": "软件",
+      "pinyin": "ruǎnjiàn",
+      "meaning": "phần mềm",
+      "hanViet": "nhuyễn kiện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个软件可以学汉语。",
+        "pinyin": "Zhège ruǎnjiàn kěyǐ xué Hànyǔ.",
+        "vi": "Phần mềm này học được tiếng Trung."
+      }
+    },
+    {
+      "id": "plus3-xiazai",
+      "hanzi": "下载",
+      "pinyin": "xiàzài",
+      "meaning": "tải xuống",
+      "hanViet": "hạ tải",
+      "pos": ["verb"],
+      "example": { "hanzi": "我下载了一首歌。", "pinyin": "Wǒ xiàzài le yì shǒu gē.", "vi": "Tôi tải một bài hát." }
+    },
+    {
+      "id": "plus3-shangchuan",
+      "hanzi": "上传",
+      "pinyin": "shàngchuán",
+      "meaning": "tải lên",
+      "hanViet": "thượng truyền",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "照片已经上传了。",
+        "pinyin": "Zhàopiàn yǐjīng shàngchuán le.",
+        "vi": "Ảnh đã tải lên rồi."
+      }
+    },
+    {
+      "id": "plus3-denglu",
+      "hanzi": "登录",
+      "pinyin": "dēnglù",
+      "meaning": "đăng nhập",
+      "hanViet": "đăng lục",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请先登录网站。",
+        "pinyin": "Qǐng xiān dēnglù wǎngzhàn.",
+        "vi": "Hãy đăng nhập trang web trước."
+      }
+    },
+    {
+      "id": "plus3-zhuce",
+      "hanzi": "注册",
+      "pinyin": "zhùcè",
+      "meaning": "đăng ký (tài khoản)",
+      "hanViet": "chú sách",
+      "pos": ["verb"],
+      "example": { "hanzi": "注册不要钱。", "pinyin": "Zhùcè bú yào qián.", "vi": "Đăng ký không mất tiền." }
+    },
+    {
+      "id": "plus3-dianzan",
+      "hanzi": "点赞",
+      "pinyin": "diǎnzàn",
+      "meaning": "bấm thích, like",
+      "hanViet": "điểm tán",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "很多人给我点赞。",
+        "pinyin": "Hěn duō rén gěi wǒ diǎnzàn.",
+        "vi": "Nhiều người bấm thích cho tôi."
+      }
+    },
+    {
+      "id": "plus3-pengyouquan",
+      "hanzi": "朋友圈",
+      "pinyin": "péngyǒuquān",
+      "meaning": "bảng tin WeChat (Moments)",
+      "hanViet": "bằng hữu quyển",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她每天都发朋友圈。",
+        "pinyin": "Tā měitiān dōu fā péngyǒuquān.",
+        "vi": "Ngày nào cô ấy cũng đăng bảng tin."
+      }
+    },
+    {
+      "id": "plus3-sousuo",
+      "hanzi": "搜索",
+      "pinyin": "sōusuǒ",
+      "meaning": "tìm kiếm",
+      "hanViet": "sưu sách",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "你可以在网上搜索。",
+        "pinyin": "Nǐ kěyǐ zài wǎngshang sōusuǒ.",
+        "vi": "Bạn có thể tìm trên mạng."
+      }
+    },
+    {
+      "id": "plus3-jingyin",
+      "hanzi": "静音",
+      "pinyin": "jìngyīn",
+      "meaning": "chế độ im lặng",
+      "hanViet": "tĩnh âm",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "看电影的时候手机要静音。",
+        "pinyin": "Kàn diànyǐng de shíhou shǒujī yào jìngyīn.",
+        "vi": "Xem phim phải để điện thoại im lặng."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-32-g1",
+      "title": "Gửi cho ai: 发给",
+      "structure": "把 + vật + 发给 / 送给 / 借给 + người",
+      "explanation": "给 đứng ngay sau động từ, người nhận theo sau.",
+      "examples": [
+        {
+          "hanzi": "我把邮件发给他了。",
+          "pinyin": "Wǒ bǎ yóujiàn fā gěi tā le.",
+          "vi": "Tôi gửi email cho anh ấy rồi."
+        },
+        { "hanzi": "他把书借给我了。", "pinyin": "Tā bǎ shū jiè gěi wǒ le.", "vi": "Anh ấy cho tôi mượn sách rồi." }
+      ]
+    },
+    {
+      "id": "hsk3-32-g2",
+      "title": "Làm được, không làm được",
+      "structure": "Động từ + 得 / 不 + kết quả",
+      "explanation": "Chen 得 để nói “làm được”, chen 不 để nói “không làm được”.",
+      "pitfall": "“Nghe không rõ” là 听不清楚, không nói 不能听清楚 trong khẩu ngữ.",
+      "examples": [
+        { "hanzi": "你听得见吗？", "pinyin": "Nǐ tīng de jiàn ma?", "vi": "Bạn nghe thấy không?" },
+        {
+          "hanzi": "字太小，我看不清楚。",
+          "pinyin": "Zì tài xiǎo, wǒ kàn bù qīngchu.",
+          "vi": "Chữ nhỏ quá, tôi nhìn không rõ."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-32-o1",
+      "tokens": ["请", "把", "照片", "发给", "我"],
+      "sentence": { "hanzi": "请把照片发给我。", "pinyin": "Qǐng bǎ zhàopiàn fā gěi wǒ.", "vi": "Hãy gửi ảnh cho tôi." }
+    },
+    {
+      "id": "hsk3-32-o2",
+      "tokens": ["我", "收到", "你", "的", "邮件", "了"],
+      "sentence": {
+        "hanzi": "我收到你的邮件了。",
+        "pinyin": "Wǒ shōudào nǐ de yóujiàn le.",
+        "vi": "Tôi nhận được email của bạn rồi."
+      }
+    },
+    {
+      "id": "hsk3-32-o3",
+      "tokens": ["你", "的", "手机", "号码", "是", "多少"],
+      "sentence": {
+        "hanzi": "你的手机号码是多少？",
+        "pinyin": "Nǐ de shǒujī hàomǎ shì duōshao?",
+        "vi": "Số điện thoại của bạn là bao nhiêu?"
+      }
+    }
+  ]
+}

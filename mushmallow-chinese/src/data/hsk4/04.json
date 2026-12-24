@@ -1,0 +1,338 @@
+{
+  "id": "hsk4-04",
+  "level": 4,
+  "order": 4,
+  "title": "Khí hậu và nhiệt độ",
+  "titleZh": "气候和温度",
+  "mark": "温",
+  "description": "Nói nhiệt độ, nóng lạnh và dự báo thời tiết.",
+  "words": [
+    {
+      "id": "hsk4-qihou",
+      "hanzi": "气候",
+      "pinyin": "qìhòu",
+      "meaning": "khí hậu",
+      "hanViet": "khí hậu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "南方的气候比较暖和。",
+        "pinyin": "Nánfāng de qìhòu bǐjiào nuǎnhuo.",
+        "vi": "Khí hậu miền Nam khá ấm áp."
+      }
+    },
+    {
+      "id": "hsk4-qiwen",
+      "hanzi": "气温",
+      "pinyin": "qìwēn",
+      "meaning": "nhiệt độ không khí",
+      "hanViet": "khí ôn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今天最高气温三十五度。",
+        "pinyin": "Jīntiān zuì gāo qìwēn sānshíwǔ dù.",
+        "vi": "Nhiệt độ cao nhất hôm nay là ba mươi lăm độ."
+      }
+    },
+    {
+      "id": "hsk4-wendu",
+      "hanzi": "温度",
+      "pinyin": "wēndù",
+      "meaning": "nhiệt độ",
+      "hanViet": "ôn độ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "房间里的温度正合适。",
+        "pinyin": "Fángjiān li de wēndù zhèng héshì.",
+        "vi": "Nhiệt độ trong phòng vừa đẹp."
+      }
+    },
+    {
+      "id": "hsk4-ling-xia",
+      "hanzi": "零下",
+      "pinyin": "líng xià",
+      "meaning": "dưới không (độ)",
+      "hanViet": "linh hạ",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "北京冬天常常零下十度。",
+        "pinyin": "Běijīng dōngtiān chángcháng língxià shí dù.",
+        "vi": "Mùa đông Bắc Kinh thường âm mười độ."
+      }
+    },
+    {
+      "id": "hsk4-sheshidu",
+      "hanzi": "摄氏度",
+      "pinyin": "shèshìdù",
+      "meaning": "độ C",
+      "hanViet": "nhiếp thị độ",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "水到一百摄氏度就开了。",
+        "pinyin": "Shuǐ dào yì bǎi shèshìdù jiù kāi le.",
+        "vi": "Nước đến một trăm độ C thì sôi."
+      }
+    },
+    {
+      "id": "hsk4-diwen",
+      "hanzi": "低温",
+      "pinyin": "dīwēn",
+      "meaning": "nhiệt độ thấp",
+      "hanViet": "đê ôn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这种花怕低温。",
+        "pinyin": "Zhè zhǒng huā pà dīwēn.",
+        "vi": "Loài hoa này sợ nhiệt độ thấp."
+      }
+    },
+    {
+      "id": "hsk4-gaowen",
+      "hanzi": "高温",
+      "pinyin": "gāowēn",
+      "meaning": "nhiệt độ cao, nắng nóng",
+      "hanViet": "cao ôn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "高温天气要多喝水。",
+        "pinyin": "Gāowēn tiānqì yào duō hē shuǐ.",
+        "vi": "Trời nắng nóng phải uống nhiều nước."
+      }
+    },
+    {
+      "id": "hsk4-jiangwen",
+      "hanzi": "降温",
+      "pinyin": "jiàngwēn",
+      "meaning": "hạ nhiệt, trở lạnh",
+      "hanViet": "giáng ôn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "明天要降温，多穿点儿。",
+        "pinyin": "Míngtiān yào jiàngwēn, duō chuān diǎnr.",
+        "vi": "Mai trời trở lạnh, mặc thêm vào."
+      }
+    },
+    {
+      "id": "hsk4-hanleng",
+      "hanzi": "寒冷",
+      "pinyin": "hánlěng",
+      "meaning": "giá rét",
+      "hanViet": "hàn lãnh",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "他不习惯寒冷的冬天。",
+        "pinyin": "Tā bù xíguàn hánlěng de dōngtiān.",
+        "vi": "Anh ấy không quen mùa đông giá rét."
+      }
+    },
+    {
+      "id": "hsk4-nuanhuo",
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "meaning": "ấm áp",
+      "hanViet": "noãn hòa",
+      "pos": ["adjective", "verb"],
+      "example": {
+        "hanzi": "春天来了，天气暖和了。",
+        "pinyin": "Chūntiān lái le, tiānqì nuǎnhuo le.",
+        "vi": "Xuân đến, trời ấm lên rồi."
+      }
+    },
+    {
+      "id": "hsk4-liang",
+      "hanzi": "凉",
+      "pinyin": "liáng",
+      "meaning": "mát, nguội",
+      "hanViet": "lương",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "快吃吧，菜要凉了。",
+        "pinyin": "Kuài chī ba, cài yào liáng le.",
+        "vi": "Ăn nhanh đi, thức ăn sắp nguội rồi."
+      }
+    },
+    {
+      "id": "hsk4-yangguang",
+      "hanzi": "阳光",
+      "pinyin": "yángguāng",
+      "meaning": "ánh nắng",
+      "hanViet": "dương quang",
+      "pos": ["noun"],
+      "example": { "hanzi": "今天阳光真好。", "pinyin": "Jīntiān yángguāng zhēn hǎo.", "vi": "Hôm nay nắng đẹp thật." }
+    },
+    {
+      "id": "hsk4-yun",
+      "hanzi": "云",
+      "pinyin": "yún",
+      "meaning": "mây",
+      "hanViet": "vân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "天上一点儿云都没有。",
+        "pinyin": "Tiānshàng yìdiǎnr yún dōu méiyǒu.",
+        "vi": "Trên trời không có một gợn mây."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus4-shidu",
+      "hanzi": "湿度",
+      "pinyin": "shīdù",
+      "meaning": "độ ẩm",
+      "hanViet": "thấp độ",
+      "pos": ["noun"],
+      "example": { "hanzi": "今天的湿度很高。", "pinyin": "Jīntiān de shīdù hěn gāo.", "vi": "Độ ẩm hôm nay rất cao." }
+    },
+    {
+      "id": "plus4-ganzao",
+      "hanzi": "干燥",
+      "pinyin": "gānzào",
+      "meaning": "khô hanh",
+      "hanViet": "can táo",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "北京的冬天很干燥。",
+        "pinyin": "Běijīng de dōngtiān hěn gānzào.",
+        "vi": "Mùa đông Bắc Kinh rất hanh."
+      }
+    },
+    {
+      "id": "plus4-yanre",
+      "hanzi": "炎热",
+      "pinyin": "yánrè",
+      "meaning": "nóng bức",
+      "hanViet": "viêm nhiệt",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "炎热的夏天终于过去了。",
+        "pinyin": "Yánrè de xiàtiān zhōngyú guòqù le.",
+        "vi": "Mùa hè nóng bức cuối cùng đã qua."
+      }
+    },
+    {
+      "id": "plus4-redai",
+      "hanzi": "热带",
+      "pinyin": "rèdài",
+      "meaning": "nhiệt đới",
+      "hanViet": "nhiệt đới",
+      "pos": ["noun"],
+      "example": { "hanzi": "越南在热带地区。", "pinyin": "Yuènán zài rèdài dìqū.", "vi": "Việt Nam ở vùng nhiệt đới." }
+    },
+    {
+      "id": "plus4-yubao",
+      "hanzi": "预报",
+      "pinyin": "yùbào",
+      "meaning": "dự báo",
+      "hanViet": "dự báo",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "电视上预报明天有雪。",
+        "pinyin": "Diànshì shang yùbào míngtiān yǒu xuě.",
+        "vi": "Tivi dự báo mai có tuyết."
+      }
+    },
+    {
+      "id": "plus4-jiebing",
+      "hanzi": "结冰",
+      "pinyin": "jiébīng",
+      "meaning": "đóng băng",
+      "hanViet": "kết băng",
+      "pos": ["verb"],
+      "example": { "hanzi": "河水结冰了。", "pinyin": "Hé shuǐ jiébīng le.", "vi": "Nước sông đóng băng rồi." }
+    },
+    {
+      "id": "plus4-hongshui",
+      "hanzi": "洪水",
+      "pinyin": "hóngshuǐ",
+      "meaning": "lũ lụt",
+      "hanViet": "hồng thủy",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "去年这里发生了洪水。",
+        "pinyin": "Qùnián zhèlǐ fāshēng le hóngshuǐ.",
+        "vi": "Năm ngoái ở đây xảy ra lũ."
+      }
+    },
+    {
+      "id": "plus4-qihou-bianhua",
+      "hanzi": "气候变化",
+      "pinyin": "qìhòu biànhuà",
+      "meaning": "biến đổi khí hậu",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "气候变化影响每个人。",
+        "pinyin": "Qìhòu biànhuà yǐngxiǎng měi gè rén.",
+        "vi": "Biến đổi khí hậu ảnh hưởng mọi người."
+      }
+    },
+    {
+      "id": "plus4-biannuan",
+      "hanzi": "变暖",
+      "pinyin": "biànnuǎn",
+      "meaning": "nóng lên",
+      "hanViet": "biến noãn",
+      "pos": ["verb"],
+      "example": { "hanzi": "地球正在变暖。", "pinyin": "Dìqiú zhèngzài biànnuǎn.", "vi": "Trái đất đang nóng lên." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-04-g1",
+      "title": "Không một chút nào: 一点儿……都没",
+      "structure": "一点儿 + (danh từ) + 都 / 也 + 不 / 没",
+      "explanation": "Phủ định hoàn toàn. 一点儿 đứng trước, 都 hoặc 也 đứng ngay trước từ phủ định.",
+      "examples": [
+        { "hanzi": "我一点儿都不冷。", "pinyin": "Wǒ yìdiǎnr dōu bù lěng.", "vi": "Tôi không lạnh chút nào." },
+        {
+          "hanzi": "他一点儿钱也没带。",
+          "pinyin": "Tā yìdiǎnr qián yě méi dài.",
+          "vi": "Anh ấy không mang một đồng nào."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-04-g2",
+      "title": "Đọc nhiệt độ",
+      "structure": "(零下) + số + 度",
+      "explanation": "Khi nói chỉ cần 度. Nhiệt độ âm thêm 零下 đứng trước số.",
+      "pitfall": "“Âm năm độ” là 零下五度, không đặt 零下 sau số.",
+      "examples": [
+        {
+          "hanzi": "今天零下五度，太冷了。",
+          "pinyin": "Jīntiān língxià wǔ dù, tài lěng le.",
+          "vi": "Hôm nay âm năm độ, lạnh quá."
+        },
+        {
+          "hanzi": "他发烧了，三十九度。",
+          "pinyin": "Tā fāshāo le, sānshíjiǔ dù.",
+          "vi": "Anh ấy bị sốt, ba mươi chín độ."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-04-o1",
+      "tokens": ["我", "一点儿", "都", "不", "冷"],
+      "sentence": { "hanzi": "我一点儿都不冷。", "pinyin": "Wǒ yìdiǎnr dōu bù lěng.", "vi": "Tôi không lạnh chút nào." }
+    },
+    {
+      "id": "hsk4-04-o2",
+      "tokens": ["南方", "的", "气候", "比较", "暖和"],
+      "sentence": {
+        "hanzi": "南方的气候比较暖和。",
+        "pinyin": "Nánfāng de qìhòu bǐjiào nuǎnhuo.",
+        "vi": "Khí hậu miền Nam khá ấm áp."
+      }
+    },
+    {
+      "id": "hsk4-04-o3",
+      "tokens": ["高温", "天气", "要", "多", "喝", "水"],
+      "sentence": {
+        "hanzi": "高温天气要多喝水。",
+        "pinyin": "Gāowēn tiānqì yào duō hē shuǐ.",
+        "vi": "Trời nắng nóng phải uống nhiều nước."
+      }
+    }
+  ]
+}

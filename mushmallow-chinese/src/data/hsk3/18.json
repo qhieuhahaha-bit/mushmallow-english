@@ -1,0 +1,374 @@
+{
+  "id": "hsk3-18",
+  "level": 3,
+  "order": 18,
+  "title": "Sớm, muộn và thứ tự",
+  "titleZh": "先后",
+  "mark": "先",
+  "description": "Kể việc theo trình tự và nói đến muộn.",
+  "words": [
+    {
+      "id": "hsk3-xian",
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "meaning": "trước, trước tiên",
+      "hanViet": "tiên",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "你先走吧，我等一会儿。",
+        "pinyin": "Nǐ xiān zǒu ba, wǒ děng yíhuìr.",
+        "vi": "Bạn đi trước đi, tôi đợi một lát."
+      }
+    },
+    {
+      "id": "hsk3-ranhou",
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "meaning": "sau đó",
+      "hanViet": "nhiên hậu",
+      "pos": ["conjunction"],
+      "example": {
+        "hanzi": "先洗手，然后吃饭。",
+        "pinyin": "Xiān xǐ shǒu, ránhòu chī fàn.",
+        "vi": "Rửa tay trước, sau đó ăn cơm."
+      }
+    },
+    {
+      "id": "hsk3-zuihou",
+      "hanzi": "最后",
+      "pinyin": "zuìhòu",
+      "meaning": "cuối cùng (thứ tự sau cùng)",
+      "hanViet": "tối hậu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他是最后一个来的。",
+        "pinyin": "Tā shì zuìhòu yí gè lái de.",
+        "vi": "Anh ấy là người đến sau cùng."
+      }
+    },
+    {
+      "id": "hsk3-zhongyu",
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "meaning": "cuối cùng (sau nhiều chờ đợi)",
+      "hanViet": "chung vu",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "我终于找到工作了。",
+        "pinyin": "Wǒ zhōngyú zhǎo dào gōngzuò le.",
+        "vi": "Cuối cùng tôi đã tìm được việc."
+      }
+    },
+    {
+      "id": "hsk3-zhidao",
+      "hanzi": "直到",
+      "pinyin": "zhídào",
+      "meaning": "mãi đến",
+      "hanViet": "trực đáo",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他直到十二点才睡。",
+        "pinyin": "Tā zhídào shí'èr diǎn cái shuì.",
+        "vi": "Mãi đến mười hai giờ anh ấy mới ngủ."
+      }
+    },
+    {
+      "id": "hsk3-cai",
+      "hanzi": "才",
+      "pinyin": "cái",
+      "meaning": "mới (muộn, khó)",
+      "hanViet": "tài",
+      "pos": ["adverb"],
+      "example": { "hanzi": "你怎么现在才来？", "pinyin": "Nǐ zěnme xiànzài cái lái?", "vi": "Sao giờ bạn mới đến?" }
+    },
+    {
+      "id": "hsk3-you",
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "meaning": "lại (đã xảy ra)",
+      "hanViet": "hựu",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "他今天又迟到了。",
+        "pinyin": "Tā jīntiān yòu chídào le.",
+        "vi": "Hôm nay cậu ấy lại đến muộn."
+      }
+    },
+    {
+      "id": "hsk3-mashang",
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "meaning": "ngay lập tức",
+      "hanViet": "mã thượng",
+      "pos": ["adverb"],
+      "example": { "hanzi": "我马上就到。", "pinyin": "Wǒ mǎshàng jiù dào.", "vi": "Tôi đến ngay đây." }
+    },
+    {
+      "id": "hsk3-chidao",
+      "hanzi": "迟到",
+      "pinyin": "chídào",
+      "meaning": "đến muộn, trễ giờ",
+      "hanViet": "trì đáo",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "别迟到，早点儿起床。",
+        "pinyin": "Bié chídào, zǎo diǎnr qǐchuáng.",
+        "vi": "Đừng đến muộn, dậy sớm một chút."
+      }
+    },
+    {
+      "id": "hsk3-wandian",
+      "hanzi": "晚点",
+      "pinyin": "wǎndiǎn",
+      "meaning": "trễ giờ (tàu, máy bay)",
+      "hanViet": "vãn điểm",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "火车晚点了一个小时。",
+        "pinyin": "Huǒchē wǎndiǎn le yí gè xiǎoshí.",
+        "vi": "Tàu hỏa trễ một tiếng."
+      }
+    },
+    {
+      "id": "hsk3-ke-2",
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "meaning": "một khắc (15 phút)",
+      "hanViet": "khắc",
+      "pos": ["measure"],
+      "example": { "hanzi": "现在七点一刻。", "pinyin": "Xiànzài qī diǎn yí kè.", "vi": "Bây giờ là bảy giờ mười lăm." }
+    },
+    {
+      "id": "hsk3-bantian",
+      "hanzi": "半天",
+      "pinyin": "bàntiān",
+      "meaning": "nửa ngày; một lúc lâu",
+      "hanViet": "bán thiên",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我找了半天才找到。",
+        "pinyin": "Wǒ zhǎo le bàntiān cái zhǎo dào.",
+        "vi": "Tôi tìm mãi mới thấy."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus3-suihou",
+      "hanzi": "随后",
+      "pinyin": "suíhòu",
+      "meaning": "ngay sau đó",
+      "hanViet": "tùy hậu",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "你先走，我随后就到。",
+        "pinyin": "Nǐ xiān zǒu, wǒ suíhòu jiù dào.",
+        "vi": "Bạn đi trước, tôi đến ngay sau."
+      }
+    },
+    {
+      "id": "plus3-like",
+      "hanzi": "立刻",
+      "pinyin": "lìkè",
+      "meaning": "lập tức",
+      "hanViet": "lập khắc",
+      "pos": ["adverb"],
+      "example": { "hanzi": "他立刻站了起来。", "pinyin": "Tā lìkè zhàn le qǐlái.", "vi": "Anh ấy lập tức đứng dậy." }
+    },
+    {
+      "id": "plus3-liji",
+      "hanzi": "立即",
+      "pinyin": "lìjí",
+      "meaning": "ngay lập tức",
+      "hanViet": "lập tức",
+      "pos": ["adverb"],
+      "example": { "hanzi": "请立即出发。", "pinyin": "Qǐng lìjí chūfā.", "vi": "Hãy xuất phát ngay lập tức." }
+    },
+    {
+      "id": "plus3-zuichu",
+      "hanzi": "最初",
+      "pinyin": "zuìchū",
+      "meaning": "ban đầu",
+      "hanViet": "tối sơ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "最初我不喜欢这里。",
+        "pinyin": "Zuìchū wǒ bù xǐhuan zhèlǐ.",
+        "vi": "Ban đầu tôi không thích nơi này."
+      }
+    },
+    {
+      "id": "plus3-rengjiu",
+      "hanzi": "仍旧",
+      "pinyin": "réngjiù",
+      "meaning": "vẫn như cũ",
+      "hanViet": "nhưng cựu",
+      "pos": ["adverb"],
+      "example": { "hanzi": "他仍旧住在那儿。", "pinyin": "Tā réngjiù zhù zài nàr.", "vi": "Anh ấy vẫn sống ở đó." }
+    },
+    {
+      "id": "plus3-shizhong",
+      "hanzi": "始终",
+      "pinyin": "shǐzhōng",
+      "meaning": "từ đầu đến cuối, trước sau",
+      "hanViet": "thủy chung",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "他始终没有说话。",
+        "pinyin": "Tā shǐzhōng méiyǒu shuōhuà.",
+        "vi": "Từ đầu đến cuối anh ấy không nói."
+      }
+    },
+    {
+      "id": "plus3-yixiazi",
+      "hanzi": "一下子",
+      "pinyin": "yíxiàzi",
+      "meaning": "bỗng chốc",
+      "hanViet": "nhất hạ tử",
+      "pos": ["adverb"],
+      "example": { "hanzi": "天一下子黑了。", "pinyin": "Tiān yíxiàzi hēi le.", "vi": "Trời bỗng chốc tối sầm." }
+    },
+    {
+      "id": "plus3-xianhou",
+      "hanzi": "先后",
+      "pinyin": "xiānhòu",
+      "meaning": "lần lượt",
+      "hanViet": "tiên hậu",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "他先后去过三个国家。",
+        "pinyin": "Tā xiānhòu qùguo sān gè guójiā.",
+        "vi": "Anh ấy lần lượt đi ba nước."
+      }
+    },
+    {
+      "id": "plus3-zaodianr",
+      "hanzi": "早点儿",
+      "pinyin": "zǎodiǎnr",
+      "meaning": "sớm một chút",
+      "hanViet": "tảo điểm nhi",
+      "pos": ["adverb"],
+      "example": { "hanzi": "明天早点儿来。", "pinyin": "Míngtiān zǎodiǎnr lái.", "vi": "Mai đến sớm một chút." }
+    },
+    {
+      "id": "plus3-danwu",
+      "hanzi": "耽误",
+      "pinyin": "dānwu",
+      "meaning": "làm lỡ",
+      "hanViet": "đam ngộ",
+      "pos": ["verb"],
+      "example": { "hanzi": "别耽误上课。", "pinyin": "Bié dānwu shàngkè.", "vi": "Đừng để lỡ giờ học." }
+    },
+    {
+      "id": "plus3-yanwu",
+      "hanzi": "延误",
+      "pinyin": "yánwù",
+      "meaning": "trễ (chuyến)",
+      "hanViet": "diên ngộ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "飞机延误了两个小时。",
+        "pinyin": "Fēijī yánwù le liǎng gè xiǎoshí.",
+        "vi": "Máy bay trễ hai tiếng."
+      }
+    },
+    {
+      "id": "plus3-qiangxian",
+      "hanzi": "抢先",
+      "pinyin": "qiǎngxiān",
+      "meaning": "giành làm trước",
+      "hanViet": "thưởng tiên",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他抢先回答了问题。",
+        "pinyin": "Tā qiǎngxiān huídá le wèntí.",
+        "vi": "Cậu ấy giành trả lời trước."
+      }
+    },
+    {
+      "id": "plus3-yici",
+      "hanzi": "依次",
+      "pinyin": "yīcì",
+      "meaning": "theo thứ tự",
+      "hanViet": "y thứ",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "请大家依次上车。",
+        "pinyin": "Qǐng dàjiā yīcì shàng chē.",
+        "vi": "Mời mọi người lần lượt lên xe."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-18-g1",
+      "title": "Đã và mới: 就 với 才",
+      "structure": "Thời gian + 就 / 才 + động từ",
+      "explanation": "就 cho là sớm, nhanh. 才 cho là muộn, chậm.",
+      "pitfall": "Câu có 才 thường không có 了 ở cuối: 他十点才来.",
+      "examples": [
+        { "hanzi": "他六点就来了。", "pinyin": "Tā liù diǎn jiù lái le.", "vi": "Sáu giờ anh ấy đã đến rồi." },
+        { "hanzi": "他十点才来。", "pinyin": "Tā shí diǎn cái lái.", "vi": "Mười giờ anh ấy mới đến." }
+      ]
+    },
+    {
+      "id": "hsk3-18-g2",
+      "title": "Lại: 又 và 再",
+      "structure": "又 + động từ + 了 / 再 + động từ",
+      "explanation": "又 nói việc đã lặp lại. 再 nói việc sẽ làm thêm.",
+      "pitfall": "“Hôm qua lại đến” là 昨天又来了, “mai lại đến” là 明天再来.",
+      "examples": [
+        { "hanzi": "昨天又下雨了。", "pinyin": "Zuótiān yòu xià yǔ le.", "vi": "Hôm qua lại mưa." },
+        {
+          "hanzi": "我明天再给你打电话。",
+          "pinyin": "Wǒ míngtiān zài gěi nǐ dǎ diànhuà.",
+          "vi": "Mai tôi lại gọi cho bạn."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-18-g3",
+      "title": "Trước … rồi: 先……，然后……",
+      "structure": "先 + việc A，再 / 然后 + việc B",
+      "explanation": "Kể hai việc theo thứ tự.",
+      "examples": [
+        {
+          "hanzi": "我先洗澡，然后睡觉。",
+          "pinyin": "Wǒ xiān xǐzǎo, ránhòu shuìjiào.",
+          "vi": "Tôi tắm trước rồi đi ngủ."
+        },
+        {
+          "hanzi": "你先吃饭，再做作业。",
+          "pinyin": "Nǐ xiān chī fàn, zài zuò zuòyè.",
+          "vi": "Con ăn cơm trước rồi hãy làm bài tập."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-18-o1",
+      "tokens": ["他", "今天", "又", "迟到", "了"],
+      "alternatives": [["今天", "他", "又", "迟到", "了"]],
+      "sentence": {
+        "hanzi": "他今天又迟到了。",
+        "pinyin": "Tā jīntiān yòu chídào le.",
+        "vi": "Hôm nay cậu ấy lại đến muộn."
+      }
+    },
+    {
+      "id": "hsk3-18-o2",
+      "tokens": ["先", "洗手", "然后", "吃饭"],
+      "sentence": {
+        "hanzi": "先洗手然后吃饭。",
+        "pinyin": "Xiān xǐ shǒu ránhòu chī fàn.",
+        "vi": "Rửa tay trước, sau đó ăn cơm."
+      }
+    },
+    {
+      "id": "hsk3-18-o3",
+      "tokens": ["你", "怎么", "现在", "才", "来"],
+      "sentence": { "hanzi": "你怎么现在才来？", "pinyin": "Nǐ zěnme xiànzài cái lái?", "vi": "Sao giờ bạn mới đến?" }
+    }
+  ]
+}

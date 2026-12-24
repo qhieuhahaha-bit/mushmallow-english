@@ -1,0 +1,341 @@
+{
+  "id": "hsk3-10",
+  "level": 3,
+  "order": 10,
+  "title": "Giữ nhà sạch sẽ",
+  "titleZh": "打扫房间",
+  "mark": "扫",
+  "description": "Nói việc dọn dẹp, tắm giặt.",
+  "words": [
+    {
+      "id": "hsk3-dasao",
+      "hanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "meaning": "dọn dẹp",
+      "hanViet": "đả tảo",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "周末我打扫房间。",
+        "pinyin": "Zhōumò wǒ dǎsǎo fángjiān.",
+        "vi": "Cuối tuần tôi dọn phòng."
+      }
+    },
+    {
+      "id": "hsk3-sao",
+      "hanzi": "扫",
+      "pinyin": "sǎo",
+      "meaning": "quét",
+      "hanViet": "tảo",
+      "pos": ["verb"],
+      "example": { "hanzi": "你扫地，我洗碗。", "pinyin": "Nǐ sǎo dì, wǒ xǐ wǎn.", "vi": "Bạn quét nhà, tôi rửa bát." }
+    },
+    {
+      "id": "hsk3-shua",
+      "hanzi": "刷",
+      "pinyin": "shuā",
+      "meaning": "chải, đánh (răng), quẹt (thẻ)",
+      "hanViet": "loát",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "睡觉前要刷牙。",
+        "pinyin": "Shuìjiào qián yào shuā yá.",
+        "vi": "Trước khi ngủ phải đánh răng."
+      }
+    },
+    {
+      "id": "hsk3-yashua",
+      "hanzi": "牙刷",
+      "pinyin": "yáshuā",
+      "meaning": "bàn chải đánh răng",
+      "hanViet": "nha loát",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我想换一个新牙刷。",
+        "pinyin": "Wǒ xiǎng huàn yí gè xīn yáshuā.",
+        "vi": "Tôi muốn thay bàn chải mới."
+      }
+    },
+    {
+      "id": "hsk3-xizao",
+      "hanzi": "洗澡",
+      "pinyin": "xǐzǎo",
+      "meaning": "tắm",
+      "hanViet": "tẩy táo",
+      "pos": ["verb"],
+      "example": { "hanzi": "他正在洗澡呢。", "pinyin": "Tā zhèngzài xǐzǎo ne.", "vi": "Anh ấy đang tắm." }
+    },
+    {
+      "id": "hsk3-xiyiji",
+      "hanzi": "洗衣机",
+      "pinyin": "xǐyījī",
+      "meaning": "máy giặt",
+      "hanViet": "tẩy y cơ",
+      "pos": ["noun"],
+      "example": { "hanzi": "洗衣机坏了。", "pinyin": "Xǐyījī huài le.", "vi": "Máy giặt hỏng rồi." }
+    },
+    {
+      "id": "hsk3-weishengjian",
+      "hanzi": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "meaning": "nhà vệ sinh",
+      "hanViet": "vệ sinh gian",
+      "pos": ["noun"],
+      "example": { "hanzi": "卫生间在左边。", "pinyin": "Wèishēngjiān zài zuǒbian.", "vi": "Nhà vệ sinh ở bên trái." }
+    },
+    {
+      "id": "hsk3-ganjing",
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "meaning": "sạch sẽ",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "你的房间真干净。",
+        "pinyin": "Nǐ de fángjiān zhēn gānjìng.",
+        "vi": "Phòng của bạn sạch thật."
+      }
+    },
+    {
+      "id": "hsk3-zang",
+      "hanzi": "脏",
+      "pinyin": "zāng",
+      "meaning": "bẩn",
+      "hanViet": "tảng",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "衣服脏了，洗一洗吧。",
+        "pinyin": "Yīfu zāng le, xǐ yi xǐ ba.",
+        "vi": "Quần áo bẩn rồi, giặt đi."
+      }
+    },
+    {
+      "id": "hsk3-jiu",
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "meaning": "cũ",
+      "hanViet": "cựu",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这个沙发太旧了。", "pinyin": "Zhège shāfā tài jiù le.", "vi": "Cái ghế sofa này cũ quá." }
+    },
+    {
+      "id": "hsk3-wuzi",
+      "hanzi": "屋子",
+      "pinyin": "wūzi",
+      "meaning": "căn phòng, căn nhà",
+      "hanViet": "ốc tử",
+      "pos": ["noun"],
+      "example": { "hanzi": "屋子里没有人。", "pinyin": "Wūzi li méiyǒu rén.", "vi": "Trong nhà không có ai." }
+    },
+    {
+      "id": "hsk3-shi",
+      "hanzi": "室",
+      "pinyin": "shì",
+      "meaning": "phòng (dùng trong từ ghép)",
+      "hanViet": "thất",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他在休息室等你。",
+        "pinyin": "Tā zài xiūxishì děng nǐ.",
+        "vi": "Anh ấy đợi bạn ở phòng nghỉ."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus3-xiyifen",
+      "hanzi": "洗衣粉",
+      "pinyin": "xǐyīfěn",
+      "meaning": "bột giặt",
+      "hanViet": "tẩy y phấn",
+      "pos": ["noun"],
+      "example": { "hanzi": "家里没有洗衣粉了。", "pinyin": "Jiālǐ méiyǒu xǐyīfěn le.", "vi": "Nhà hết bột giặt rồi." }
+    },
+    {
+      "id": "plus3-feizao",
+      "hanzi": "肥皂",
+      "pinyin": "féizào",
+      "meaning": "xà phòng",
+      "hanViet": "phì tạo",
+      "pos": ["noun"],
+      "example": { "hanzi": "用肥皂洗手。", "pinyin": "Yòng féizào xǐ shǒu.", "vi": "Rửa tay bằng xà phòng." }
+    },
+    {
+      "id": "plus3-xifashui",
+      "hanzi": "洗发水",
+      "pinyin": "xǐfāshuǐ",
+      "meaning": "dầu gội",
+      "hanViet": "tẩy phát thủy",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这种洗发水很香。",
+        "pinyin": "Zhè zhǒng xǐfāshuǐ hěn xiāng.",
+        "vi": "Loại dầu gội này rất thơm."
+      }
+    },
+    {
+      "id": "plus3-muyulu",
+      "hanzi": "沐浴露",
+      "pinyin": "mùyùlù",
+      "meaning": "sữa tắm",
+      "hanViet": "mộc dục lộ",
+      "pos": ["noun"],
+      "example": { "hanzi": "酒店里有沐浴露。", "pinyin": "Jiǔdiàn li yǒu mùyùlù.", "vi": "Khách sạn có sữa tắm." }
+    },
+    {
+      "id": "plus3-lajitong",
+      "hanzi": "垃圾桶",
+      "pinyin": "lājītǒng",
+      "meaning": "thùng rác",
+      "hanViet": "lạp sắc dũng",
+      "pos": ["noun"],
+      "example": { "hanzi": "垃圾桶在门后面。", "pinyin": "Lājītǒng zài mén hòumiàn.", "vi": "Thùng rác ở sau cửa." }
+    },
+    {
+      "id": "plus3-tuodi",
+      "hanzi": "拖地",
+      "pinyin": "tuōdì",
+      "meaning": "lau nhà",
+      "hanViet": "đà địa",
+      "pos": ["verb"],
+      "example": { "hanzi": "我扫地，你拖地。", "pinyin": "Wǒ sǎo dì, nǐ tuōdì.", "vi": "Tôi quét nhà, bạn lau nhà." }
+    },
+    {
+      "id": "plus3-saozhou",
+      "hanzi": "扫帚",
+      "pinyin": "sàozhou",
+      "meaning": "cái chổi",
+      "hanViet": "tảo trửu",
+      "pos": ["noun"],
+      "example": { "hanzi": "扫帚在哪儿？", "pinyin": "Sàozhou zài nǎr?", "vi": "Cái chổi ở đâu?" }
+    },
+    {
+      "id": "plus3-xichenqi",
+      "hanzi": "吸尘器",
+      "pinyin": "xīchénqì",
+      "meaning": "máy hút bụi",
+      "hanViet": "hấp trần khí",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "用吸尘器打扫很快。",
+        "pinyin": "Yòng xīchénqì dǎsǎo hěn kuài.",
+        "vi": "Dọn bằng máy hút bụi rất nhanh."
+      }
+    },
+    {
+      "id": "plus3-huichen",
+      "hanzi": "灰尘",
+      "pinyin": "huīchén",
+      "meaning": "bụi",
+      "hanViet": "hôi trần",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "桌子上有很多灰尘。",
+        "pinyin": "Zhuōzi shang yǒu hěn duō huīchén.",
+        "vi": "Trên bàn nhiều bụi."
+      }
+    },
+    {
+      "id": "plus3-xishou",
+      "hanzi": "洗手",
+      "pinyin": "xǐshǒu",
+      "meaning": "rửa tay",
+      "hanViet": "tẩy thủ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "吃饭以前要洗手。",
+        "pinyin": "Chī fàn yǐqián yào xǐshǒu.",
+        "vi": "Trước khi ăn phải rửa tay."
+      }
+    },
+    {
+      "id": "plus3-zhengqi",
+      "hanzi": "整齐",
+      "pinyin": "zhěngqí",
+      "meaning": "ngăn nắp",
+      "hanViet": "chỉnh tề",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "她的房间很整齐。",
+        "pinyin": "Tā de fángjiān hěn zhěngqí.",
+        "vi": "Phòng cô ấy rất ngăn nắp."
+      }
+    },
+    {
+      "id": "plus3-jiawu",
+      "hanzi": "家务",
+      "pinyin": "jiāwù",
+      "meaning": "việc nhà",
+      "hanViet": "gia vụ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们一起做家务。",
+        "pinyin": "Wǒmen yìqǐ zuò jiāwù.",
+        "vi": "Chúng tôi cùng làm việc nhà."
+      }
+    },
+    {
+      "id": "plus3-liang",
+      "hanzi": "晾",
+      "pinyin": "liàng",
+      "meaning": "phơi (quần áo)",
+      "hanViet": "lượng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "妈妈在外面晾衣服。",
+        "pinyin": "Māma zài wàimiàn liàng yīfu.",
+        "vi": "Mẹ đang phơi quần áo bên ngoài."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-10-g1",
+      "title": "Kết quả: 干净, 完, 好 sau động từ",
+      "structure": "Động từ + 干净 / 完 / 好",
+      "explanation": "Tính từ đứng ngay sau động từ để nói kết quả.",
+      "examples": [
+        { "hanzi": "我把衣服洗干净了。", "pinyin": "Wǒ bǎ yīfu xǐ gānjìng le.", "vi": "Tôi giặt sạch quần áo rồi." },
+        { "hanzi": "房间打扫好了。", "pinyin": "Fángjiān dǎsǎo hǎo le.", "vi": "Phòng dọn xong rồi." }
+      ]
+    },
+    {
+      "id": "hsk3-10-g2",
+      "title": "Trước khi, sau khi",
+      "structure": "Việc + 前 / 后，+ việc",
+      "explanation": "前 và 后 đứng sau việc làm mốc.",
+      "pitfall": "Ngược tiếng Việt: “trước khi ngủ” là 睡觉前.",
+      "examples": [
+        { "hanzi": "吃饭前要洗手。", "pinyin": "Chī fàn qián yào xǐ shǒu.", "vi": "Trước khi ăn phải rửa tay." },
+        {
+          "hanzi": "下课后，我们打扫教室。",
+          "pinyin": "Xiàkè hòu, wǒmen dǎsǎo jiàoshì.",
+          "vi": "Sau khi tan học, chúng tôi dọn lớp."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk3-10-o1",
+      "tokens": ["我", "把", "衣服", "洗", "干净", "了"],
+      "sentence": {
+        "hanzi": "我把衣服洗干净了。",
+        "pinyin": "Wǒ bǎ yīfu xǐ gānjìng le.",
+        "vi": "Tôi giặt sạch quần áo rồi."
+      }
+    },
+    {
+      "id": "hsk3-10-o2",
+      "tokens": ["睡觉", "前", "要", "刷", "牙"],
+      "sentence": {
+        "hanzi": "睡觉前要刷牙。",
+        "pinyin": "Shuìjiào qián yào shuā yá.",
+        "vi": "Trước khi ngủ phải đánh răng."
+      }
+    },
+    {
+      "id": "hsk3-10-o3",
+      "tokens": ["他", "正在", "洗澡", "呢"],
+      "sentence": { "hanzi": "他正在洗澡呢。", "pinyin": "Tā zhèngzài xǐzǎo ne.", "vi": "Anh ấy đang tắm." }
+    }
+  ]
+}

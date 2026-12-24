@@ -1,0 +1,276 @@
+{
+  "id": "hsk1-04",
+  "level": 1,
+  "order": 4,
+  "title": "Tôi, bạn và mọi người",
+  "titleZh": "你我他",
+  "mark": "我",
+  "description": "Cách xưng hô và gọi tên một nhóm người.",
+  "words": [
+    {
+      "id": "hsk1-wo",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning": "tôi, mình",
+      "hanViet": "ngã",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "我是学生。", "pinyin": "Wǒ shì xuéshēng.", "vi": "Tôi là học sinh." }
+    },
+    {
+      "id": "hsk1-ni",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaning": "bạn, anh, chị",
+      "hanViet": "nhĩ",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你好吗？", "pinyin": "Nǐ hǎo ma?", "vi": "Bạn khỏe không?" }
+    },
+    {
+      "id": "hsk1-ta",
+      "hanzi": "他",
+      "pinyin": "tā",
+      "meaning": "anh ấy, ông ấy",
+      "hanViet": "tha",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "他是我爸爸。", "pinyin": "Tā shì wǒ bàba.", "vi": "Ông ấy là bố tôi." }
+    },
+    {
+      "id": "hsk1-ta-2",
+      "hanzi": "她",
+      "pinyin": "tā",
+      "meaning": "cô ấy, bà ấy",
+      "hanViet": "tha",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "她是我妈妈。", "pinyin": "Tā shì wǒ māma.", "vi": "Bà ấy là mẹ tôi." }
+    },
+    {
+      "id": "hsk1-ta-3",
+      "hanzi": "它",
+      "pinyin": "tā",
+      "meaning": "nó (con vật, đồ vật)",
+      "hanViet": "tha",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "它是我的小猫。", "pinyin": "Tā shì wǒ de xiǎo māo.", "vi": "Nó là con mèo nhỏ của tôi." }
+    },
+    {
+      "id": "hsk1-women",
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "meaning": "chúng tôi, chúng ta",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "我们是同学。", "pinyin": "Wǒmen shì tóngxué.", "vi": "Chúng tôi là bạn cùng lớp." }
+    },
+    {
+      "id": "hsk1-nimen",
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "meaning": "các bạn",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "你们好！", "pinyin": "Nǐmen hǎo!", "vi": "Chào các bạn!" }
+    },
+    {
+      "id": "hsk1-tamen",
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "meaning": "họ (nam, hoặc cả nam và nữ)",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "他们在学校。", "pinyin": "Tāmen zài xuéxiào.", "vi": "Họ ở trường." }
+    },
+    {
+      "id": "hsk1-tamen-2",
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "meaning": "họ (toàn nữ)",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "她们都是老师。", "pinyin": "Tāmen dōu shì lǎoshī.", "vi": "Họ đều là cô giáo." }
+    },
+    {
+      "id": "hsk1-tamen-3",
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "meaning": "chúng (con vật, đồ vật)",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "它们是我家的狗。",
+        "pinyin": "Tāmen shì wǒ jiā de gǒu.",
+        "vi": "Chúng là chó của nhà tôi."
+      }
+    },
+    {
+      "id": "hsk1-men",
+      "hanzi": "们",
+      "pinyin": "men",
+      "meaning": "hậu tố chỉ nhiều người",
+      "hanViet": "môn",
+      "pos": ["phrase"],
+      "example": { "hanzi": "老师们很忙。", "pinyin": "Lǎoshīmen hěn máng.", "vi": "Các thầy cô rất bận." }
+    },
+    {
+      "id": "hsk1-dajia",
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "meaning": "mọi người",
+      "hanViet": "đại gia",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "大家好！", "pinyin": "Dàjiā hǎo!", "vi": "Chào mọi người!" }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus1-zan",
+      "hanzi": "咱",
+      "pinyin": "zán",
+      "meaning": "chúng mình (gồm cả người nghe)",
+      "hanViet": "ta",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "咱一起去吧！", "pinyin": "Zán yìqǐ qù ba!", "vi": "Chúng mình cùng đi đi!" }
+    },
+    {
+      "id": "plus1-an",
+      "hanzi": "俺",
+      "pinyin": "ǎn",
+      "meaning": "tôi, tui (khẩu ngữ miền Bắc)",
+      "hanViet": "yêm",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "俺是山东人。", "pinyin": "Ǎn shì Shāndōng rén.", "vi": "Tui là người Sơn Đông." }
+    },
+    {
+      "id": "plus1-benren",
+      "hanzi": "本人",
+      "pinyin": "běnrén",
+      "meaning": "bản thân tôi, chính người đó",
+      "hanViet": "bản nhân",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "请您本人来。", "pinyin": "Qǐng nín běnrén lái.", "vi": "Mời chính ngài đến ạ." }
+    },
+    {
+      "id": "plus1-liang-ge-ren",
+      "hanzi": "两个人",
+      "pinyin": "liǎng gè rén",
+      "meaning": "hai người",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "我们两个人都是学生。",
+        "pinyin": "Wǒmen liǎng gè rén dōu shì xuéshēng.",
+        "vi": "Hai chúng tôi đều là học sinh."
+      }
+    },
+    {
+      "id": "plus1-suoyouren",
+      "hanzi": "所有人",
+      "pinyin": "suǒyǒurén",
+      "meaning": "tất cả mọi người",
+      "hanViet": "sở hữu nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "所有人都来了。", "pinyin": "Suǒyǒurén dōu lái le.", "vi": "Tất cả mọi người đều đến rồi." }
+    },
+    {
+      "id": "plus1-dahuor",
+      "hanzi": "大伙儿",
+      "pinyin": "dàhuǒr",
+      "meaning": "mọi người (khẩu ngữ)",
+      "hanViet": "đại hỏa nhi",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "大伙儿都很高兴。", "pinyin": "Dàhuǒr dōu hěn gāoxìng.", "vi": "Mọi người đều rất vui." }
+    },
+    {
+      "id": "plus1-renjia",
+      "hanzi": "人家",
+      "pinyin": "rénjia",
+      "meaning": "người ta",
+      "hanViet": "nhân gia",
+      "pos": ["pronoun"],
+      "example": { "hanzi": "人家已经走了。", "pinyin": "Rénjia yǐjīng zǒu le.", "vi": "Người ta đi rồi." }
+    },
+    {
+      "id": "plus1-renmen",
+      "hanzi": "人们",
+      "pinyin": "rénmen",
+      "meaning": "mọi người, người ta (nói chung)",
+      "hanViet": "nhân môn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "人们都喜欢春天。",
+        "pinyin": "Rénmen dōu xǐhuan chūntiān.",
+        "vi": "Ai cũng thích mùa xuân."
+      }
+    },
+    {
+      "id": "plus1-mouren",
+      "hanzi": "某人",
+      "pinyin": "mǒurén",
+      "meaning": "người nào đó",
+      "hanViet": "mỗ nhân",
+      "pos": ["pronoun"],
+      "example": {
+        "hanzi": "他在等某人的电话。",
+        "pinyin": "Tā zài děng mǒurén de diànhuà.",
+        "vi": "Anh ấy đang chờ điện thoại của ai đó."
+      }
+    },
+    {
+      "id": "plus1-moshengren",
+      "hanzi": "陌生人",
+      "pinyin": "mòshēngrén",
+      "meaning": "người lạ",
+      "hanViet": "mạch sinh nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "不要跟陌生人走。", "pinyin": "Búyào gēn mòshēngrén zǒu.", "vi": "Đừng đi theo người lạ." }
+    },
+    {
+      "id": "plus1-shuren",
+      "hanzi": "熟人",
+      "pinyin": "shúrén",
+      "meaning": "người quen",
+      "hanViet": "thục nhân",
+      "pos": ["noun"],
+      "example": { "hanzi": "他是我的熟人。", "pinyin": "Tā shì wǒ de shúrén.", "vi": "Anh ấy là người quen của tôi." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-04-g1",
+      "title": "Số nhiều với 们",
+      "structure": "Đại từ hoặc danh từ chỉ người + 们",
+      "explanation": "Thêm 们 để chỉ nhiều người: 我 thành 我们, 老师 thành 老师们.",
+      "pitfall": "Đã có số lượng thì không dùng 们: “ba thầy giáo” là 三个老师, không nói 三个老师们.",
+      "examples": [
+        { "hanzi": "我们是学生。", "pinyin": "Wǒmen shì xuéshēng.", "vi": "Chúng tôi là học sinh." },
+        { "hanzi": "同学们好！", "pinyin": "Tóngxuémen hǎo!", "vi": "Chào các bạn học sinh!" },
+        { "hanzi": "三个老师在学校。", "pinyin": "Sān gè lǎoshī zài xuéxiào.", "vi": "Ba thầy cô ở trường." }
+      ]
+    },
+    {
+      "id": "hsk1-04-g2",
+      "title": "Một từ cho nhiều cách xưng hô",
+      "structure": "我 / 你 / 他 / 她",
+      "explanation": "Tiếng Trung không đổi cách xưng hô theo tuổi như tiếng Việt. Với người lớn tuổi hoặc cần lịch sự, dùng 您 thay cho 你.",
+      "pitfall": "他, 她, 它 đọc giống nhau, chỉ khác chữ viết.",
+      "examples": [
+        { "hanzi": "您好，老师！", "pinyin": "Nín hǎo, lǎoshī!", "vi": "Em chào thầy ạ!" },
+        {
+          "hanzi": "她是我姐姐，他是我弟弟。",
+          "pinyin": "Tā shì wǒ jiějie, tā shì wǒ dìdi.",
+          "vi": "Cô ấy là chị tôi, cậu ấy là em trai tôi."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-04-o1",
+      "tokens": ["我们", "是", "学生"],
+      "sentence": { "hanzi": "我们是学生。", "pinyin": "Wǒmen shì xuéshēng.", "vi": "Chúng tôi là học sinh." }
+    },
+    {
+      "id": "hsk1-04-o2",
+      "tokens": ["他", "是", "我", "爸爸"],
+      "sentence": { "hanzi": "他是我爸爸。", "pinyin": "Tā shì wǒ bàba.", "vi": "Ông ấy là bố tôi." }
+    },
+    {
+      "id": "hsk1-04-o3",
+      "tokens": ["她们", "都", "是", "老师"],
+      "sentence": { "hanzi": "她们都是老师。", "pinyin": "Tāmen dōu shì lǎoshī.", "vi": "Họ đều là cô giáo." }
+    }
+  ]
+}

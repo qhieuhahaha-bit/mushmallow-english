@@ -1,0 +1,342 @@
+{
+  "id": "hsk2-05",
+  "level": 2,
+  "order": 5,
+  "title": "Bên trái, bên phải",
+  "titleZh": "在哪边",
+  "mark": "右",
+  "description": "Chỉ vị trí và tìm chỗ.",
+  "words": [
+    {
+      "id": "hsk2-shangmian",
+      "hanzi": "上面",
+      "pinyin": "shàngmiàn",
+      "meaning": "bên trên",
+      "hanViet": "thượng diện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "手机在书上面。",
+        "pinyin": "Shǒujī zài shū shàngmiàn.",
+        "vi": "Điện thoại ở trên quyển sách."
+      }
+    },
+    {
+      "id": "hsk2-xiamian",
+      "hanzi": "下面",
+      "pinyin": "xiàmiàn",
+      "meaning": "bên dưới",
+      "hanViet": "hạ diện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "小狗在桌子下面。",
+        "pinyin": "Xiǎo gǒu zài zhuōzi xiàmiàn.",
+        "vi": "Con chó nhỏ ở dưới bàn."
+      }
+    },
+    {
+      "id": "hsk2-qianmian",
+      "hanzi": "前面",
+      "pinyin": "qiánmiàn",
+      "meaning": "phía trước",
+      "hanViet": "tiền diện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "前面有一个超市。",
+        "pinyin": "Qiánmiàn yǒu yí gè chāoshì.",
+        "vi": "Phía trước có một siêu thị."
+      }
+    },
+    {
+      "id": "hsk2-houmian",
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "meaning": "phía sau",
+      "hanViet": "hậu diện",
+      "pos": ["noun"],
+      "example": { "hanzi": "他坐在我后面。", "pinyin": "Tā zuò zài wǒ hòumiàn.", "vi": "Cậu ấy ngồi sau tôi." }
+    },
+    {
+      "id": "hsk2-limian",
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "meaning": "bên trong",
+      "hanViet": "lý diện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "房间里面有人吗？",
+        "pinyin": "Fángjiān lǐmiàn yǒu rén ma?",
+        "vi": "Trong phòng có ai không?"
+      }
+    },
+    {
+      "id": "hsk2-waimian",
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "meaning": "bên ngoài",
+      "hanViet": "ngoại diện",
+      "pos": ["noun"],
+      "example": { "hanzi": "外面下雪了。", "pinyin": "Wàimiàn xià xuě le.", "vi": "Bên ngoài có tuyết rơi rồi." }
+    },
+    {
+      "id": "hsk2-zuo",
+      "hanzi": "左",
+      "pinyin": "zuǒ",
+      "meaning": "trái, bên trái",
+      "hanViet": "tả",
+      "pos": ["noun"],
+      "example": { "hanzi": "请往左走。", "pinyin": "Qǐng wǎng zuǒ zǒu.", "vi": "Xin đi về phía bên trái." }
+    },
+    {
+      "id": "hsk2-you",
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "meaning": "phải, bên phải",
+      "hanViet": "hữu",
+      "pos": ["noun"],
+      "example": { "hanzi": "往右走就到了。", "pinyin": "Wǎng yòu zǒu jiù dào le.", "vi": "Đi về bên phải là tới." }
+    },
+    {
+      "id": "hsk2-zuobian",
+      "hanzi": "左边",
+      "pinyin": "zuǒbian",
+      "meaning": "trái, bên trái",
+      "hanViet": "tả biên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "左边那个人是谁？",
+        "pinyin": "Zuǒbian nàge rén shì shéi?",
+        "vi": "Người ở bên trái là ai?"
+      }
+    },
+    {
+      "id": "hsk2-youbian",
+      "hanzi": "右边",
+      "pinyin": "yòubian",
+      "meaning": "phải, bên phải",
+      "hanViet": "hữu biên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "药店在超市右边。",
+        "pinyin": "Yàodiàn zài chāoshì yòubian.",
+        "vi": "Hiệu thuốc ở bên phải siêu thị."
+      }
+    },
+    {
+      "id": "hsk2-men",
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "cửa",
+      "hanViet": "môn",
+      "pos": ["noun"],
+      "example": { "hanzi": "请开一下门。", "pinyin": "Qǐng kāi yíxià mén.", "vi": "Làm ơn mở cửa giúp." }
+    },
+    {
+      "id": "hsk2-menkou",
+      "hanzi": "门口",
+      "pinyin": "ménkǒu",
+      "meaning": "cửa ra vào",
+      "hanViet": "môn khẩu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我在学校门口等你。",
+        "pinyin": "Wǒ zài xuéxiào ménkǒu děng nǐ.",
+        "vi": "Tôi đợi bạn ở cổng trường."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus2-shangbian",
+      "hanzi": "上边",
+      "pinyin": "shàngbiān",
+      "meaning": "phía trên",
+      "hanViet": "thượng biên",
+      "pos": ["noun"],
+      "example": { "hanzi": "书在桌子上边。", "pinyin": "Shū zài zhuōzi shàngbiān.", "vi": "Sách ở trên bàn." }
+    },
+    {
+      "id": "plus2-xiabian",
+      "hanzi": "下边",
+      "pinyin": "xiàbiān",
+      "meaning": "phía dưới",
+      "hanViet": "hạ biên",
+      "pos": ["noun"],
+      "example": { "hanzi": "猫在椅子下边。", "pinyin": "Māo zài yǐzi xiàbiān.", "vi": "Con mèo ở dưới ghế." }
+    },
+    {
+      "id": "plus2-qianbian",
+      "hanzi": "前边",
+      "pinyin": "qiánbiān",
+      "meaning": "phía trước",
+      "hanViet": "tiền biên",
+      "pos": ["noun"],
+      "example": { "hanzi": "学校在前边。", "pinyin": "Xuéxiào zài qiánbiān.", "vi": "Trường ở phía trước." }
+    },
+    {
+      "id": "plus2-houbian",
+      "hanzi": "后边",
+      "pinyin": "hòubiān",
+      "meaning": "phía sau",
+      "hanViet": "hậu biên",
+      "pos": ["noun"],
+      "example": { "hanzi": "我坐在他后边。", "pinyin": "Wǒ zuò zài tā hòubiān.", "vi": "Tôi ngồi sau anh ấy." }
+    },
+    {
+      "id": "plus2-libian",
+      "hanzi": "里边",
+      "pinyin": "lǐbiān",
+      "meaning": "bên trong",
+      "hanViet": "lý biên",
+      "pos": ["noun"],
+      "example": { "hanzi": "里边有人吗？", "pinyin": "Lǐbiān yǒu rén ma?", "vi": "Bên trong có người không?" }
+    },
+    {
+      "id": "plus2-zhengmian",
+      "hanzi": "正面",
+      "pinyin": "zhèngmiàn",
+      "meaning": "mặt trước, chính diện",
+      "hanViet": "chính diện",
+      "pos": ["noun"],
+      "example": { "hanzi": "请看正面。", "pinyin": "Qǐng kàn zhèngmiàn.", "vi": "Xin nhìn mặt trước." }
+    },
+    {
+      "id": "plus2-beimian",
+      "hanzi": "背面",
+      "pinyin": "bèimiàn",
+      "meaning": "mặt sau",
+      "hanViet": "bối diện",
+      "pos": ["noun"],
+      "example": { "hanzi": "背面也有字。", "pinyin": "Bèimiàn yě yǒu zì.", "vi": "Mặt sau cũng có chữ." }
+    },
+    {
+      "id": "plus2-damen",
+      "hanzi": "大门",
+      "pinyin": "dàmén",
+      "meaning": "cổng lớn",
+      "hanViet": "đại môn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "学校大门在左边。",
+        "pinyin": "Xuéxiào dàmén zài zuǒbian.",
+        "vi": "Cổng trường ở bên trái."
+      }
+    },
+    {
+      "id": "plus2-houmen",
+      "hanzi": "后门",
+      "pinyin": "hòumén",
+      "meaning": "cửa sau",
+      "hanViet": "hậu môn",
+      "pos": ["noun"],
+      "example": { "hanzi": "他从后门进去了。", "pinyin": "Tā cóng hòumén jìnqù le.", "vi": "Anh ấy vào bằng cửa sau." }
+    },
+    {
+      "id": "plus2-zhongyang",
+      "hanzi": "中央",
+      "pinyin": "zhōngyāng",
+      "meaning": "chính giữa",
+      "hanViet": "trung ương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "桌子在房间中央。",
+        "pinyin": "Zhuōzi zài fángjiān zhōngyāng.",
+        "vi": "Cái bàn ở chính giữa phòng."
+      }
+    },
+    {
+      "id": "plus2-liangpang",
+      "hanzi": "两旁",
+      "pinyin": "liǎngpáng",
+      "meaning": "hai bên",
+      "hanViet": "lưỡng bàng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "路两旁都是树。",
+        "pinyin": "Lù liǎngpáng dōu shì shù.",
+        "vi": "Hai bên đường toàn là cây."
+      }
+    },
+    {
+      "id": "plus2-sizhou",
+      "hanzi": "四周",
+      "pinyin": "sìzhōu",
+      "meaning": "xung quanh",
+      "hanViet": "tứ chu",
+      "pos": ["noun"],
+      "example": { "hanzi": "四周没有人。", "pinyin": "Sìzhōu méiyǒu rén.", "vi": "Xung quanh không có ai." }
+    },
+    {
+      "id": "plus2-neibu",
+      "hanzi": "内部",
+      "pinyin": "nèibù",
+      "meaning": "bên trong, nội bộ",
+      "hanViet": "nội bộ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这是公司内部的事。",
+        "pinyin": "Zhè shì gōngsī nèibù de shì.",
+        "vi": "Đây là chuyện nội bộ công ty."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-05-g1",
+      "title": "Vị trí so với vật khác",
+      "structure": "A + 在 + B + 前面 / 后面 / 左边……",
+      "explanation": "Vật làm mốc đứng trước, từ chỉ vị trí đứng sau.",
+      "pitfall": "Ngược tiếng Việt: “phía trước trường” là 学校前面. Nói 前面学校 là “ngôi trường ở phía trước”.",
+      "examples": [
+        { "hanzi": "车站在学校前面。", "pinyin": "Chēzhàn zài xuéxiào qiánmiàn.", "vi": "Bến xe ở phía trước trường." },
+        {
+          "hanzi": "我家右边是一个书店。",
+          "pinyin": "Wǒ jiā yòubian shì yí gè shūdiàn.",
+          "vi": "Bên phải nhà tôi là một hiệu sách."
+        }
+      ]
+    },
+    {
+      "id": "hsk2-05-g2",
+      "title": "Chỉ đường với 往",
+      "structure": "往 + hướng + động từ",
+      "explanation": "往 đứng trước hướng đi.",
+      "examples": [
+        { "hanzi": "往前走，再往左走。", "pinyin": "Wǎng qián zǒu, zài wǎng zuǒ zǒu.", "vi": "Đi thẳng, rồi rẽ trái." },
+        {
+          "hanzi": "往右看，那就是我家。",
+          "pinyin": "Wǎng yòu kàn, nà jiù shì wǒ jiā.",
+          "vi": "Nhìn sang phải, đó chính là nhà tôi."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-05-o1",
+      "tokens": ["小狗", "在", "桌子", "下面"],
+      "sentence": {
+        "hanzi": "小狗在桌子下面。",
+        "pinyin": "Xiǎo gǒu zài zhuōzi xiàmiàn.",
+        "vi": "Con chó nhỏ ở dưới bàn."
+      }
+    },
+    {
+      "id": "hsk2-05-o2",
+      "tokens": ["我", "在", "学校", "门口", "等", "你"],
+      "sentence": {
+        "hanzi": "我在学校门口等你。",
+        "pinyin": "Wǒ zài xuéxiào ménkǒu děng nǐ.",
+        "vi": "Tôi đợi bạn ở cổng trường."
+      }
+    },
+    {
+      "id": "hsk2-05-o3",
+      "tokens": ["前面", "有", "一", "个", "超市"],
+      "sentence": {
+        "hanzi": "前面有一个超市。",
+        "pinyin": "Qiánmiàn yǒu yí gè chāoshì.",
+        "vi": "Phía trước có một siêu thị."
+      }
+    }
+  ]
+}

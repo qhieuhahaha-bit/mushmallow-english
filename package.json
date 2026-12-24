@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "scripts/build-chinese.sh",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

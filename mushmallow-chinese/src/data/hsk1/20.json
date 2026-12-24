@@ -1,0 +1,346 @@
+{
+  "id": "hsk1-20",
+  "level": 1,
+  "order": 20,
+  "title": "Thời tiết",
+  "titleZh": "今天天气怎么样",
+  "mark": "雨",
+  "description": "Nói về trời nóng, lạnh, mưa và sở thích.",
+  "words": [
+    {
+      "id": "hsk1-tianqi",
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "meaning": "thời tiết",
+      "hanViet": "thiên khí",
+      "pos": ["noun"],
+      "example": { "hanzi": "今天天气很好。", "pinyin": "Jīntiān tiānqì hěn hǎo.", "vi": "Thời tiết hôm nay rất đẹp." }
+    },
+    {
+      "id": "hsk1-leng",
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "meaning": "lạnh",
+      "hanViet": "lãnh",
+      "pos": ["adjective"],
+      "example": { "hanzi": "这里非常冷。", "pinyin": "Zhèlǐ fēicháng lěng.", "vi": "Ở đây vô cùng lạnh." }
+    },
+    {
+      "id": "hsk1-re",
+      "hanzi": "热",
+      "pinyin": "rè",
+      "meaning": "nóng",
+      "hanViet": "nhiệt",
+      "pos": ["adjective"],
+      "example": { "hanzi": "昨天太热了。", "pinyin": "Zuótiān tài rè le.", "vi": "Hôm qua nóng quá." }
+    },
+    {
+      "id": "hsk1-yu",
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "meaning": "mưa",
+      "hanViet": "vũ",
+      "pos": ["noun"],
+      "example": { "hanzi": "今天的雨很大。", "pinyin": "Jīntiān de yǔ hěn dà.", "vi": "Mưa hôm nay rất to." }
+    },
+    {
+      "id": "hsk1-xia-yu",
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "meaning": "trời mưa",
+      "pos": ["phrase"],
+      "example": { "hanzi": "外边下雨了。", "pinyin": "Wàibian xià yǔ le.", "vi": "Bên ngoài mưa rồi." }
+    },
+    {
+      "id": "hsk1-xue-2",
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "meaning": "tuyết",
+      "hanViet": "tuyết",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "外边的雪真大。",
+        "pinyin": "Wàibian de xuě zhēn dà.",
+        "vi": "Tuyết bên ngoài rơi dày thật."
+      }
+    },
+    {
+      "id": "hsk1-wai",
+      "hanzi": "外",
+      "pinyin": "wài",
+      "meaning": "ngoài, bên ngoài",
+      "hanViet": "ngoại",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "房间外有一只狗。",
+        "pinyin": "Fángjiān wài yǒu yì zhī gǒu.",
+        "vi": "Ngoài phòng có một con chó."
+      }
+    },
+    {
+      "id": "hsk1-waibian",
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "meaning": "ngoài, bên ngoài",
+      "hanViet": "ngoại biên",
+      "pos": ["noun"],
+      "example": { "hanzi": "外边很冷。", "pinyin": "Wàibian hěn lěng.", "vi": "Bên ngoài rất lạnh." }
+    },
+    {
+      "id": "hsk1-youdianr",
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "meaning": "hơi (ý không hài lòng)",
+      "pos": ["adverb"],
+      "example": { "hanzi": "我有点儿忙。", "pinyin": "Wǒ yǒudiǎnr máng.", "vi": "Tôi hơi bận." }
+    },
+    {
+      "id": "hsk1-xihuan",
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "meaning": "thích",
+      "hanViet": "hỷ hoan",
+      "pos": ["verb"],
+      "example": { "hanzi": "我不喜欢下雨。", "pinyin": "Wǒ bù xǐhuan xià yǔ.", "vi": "Tôi không thích trời mưa." }
+    },
+    {
+      "id": "hsk1-juede",
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "meaning": "thấy, cảm thấy",
+      "hanViet": "giác đắc",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我觉得今天很热。",
+        "pinyin": "Wǒ juéde jīntiān hěn rè.",
+        "vi": "Tôi thấy hôm nay rất nóng."
+      }
+    },
+    {
+      "id": "hsk1-dou",
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "meaning": "đều",
+      "hanViet": "đô",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "我们都喜欢吃水果。",
+        "pinyin": "Wǒmen dōu xǐhuan chī shuǐguǒ.",
+        "vi": "Chúng tôi đều thích ăn hoa quả."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus1-qingtian",
+      "hanzi": "晴天",
+      "pinyin": "qíngtiān",
+      "meaning": "trời nắng, trời quang",
+      "hanViet": "tình thiên",
+      "pos": ["noun"],
+      "example": { "hanzi": "明天是晴天。", "pinyin": "Míngtiān shì qíngtiān.", "vi": "Mai trời nắng." }
+    },
+    {
+      "id": "plus1-yintian",
+      "hanzi": "阴天",
+      "pinyin": "yīntiān",
+      "meaning": "trời âm u",
+      "hanViet": "âm thiên",
+      "pos": ["noun"],
+      "example": { "hanzi": "我不喜欢阴天。", "pinyin": "Wǒ bù xǐhuan yīntiān.", "vi": "Tôi không thích trời âm u." }
+    },
+    {
+      "id": "plus1-duoyun",
+      "hanzi": "多云",
+      "pinyin": "duōyún",
+      "meaning": "nhiều mây",
+      "hanViet": "đa vân",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "今天多云，没有雨。",
+        "pinyin": "Jīntiān duōyún, méiyǒu yǔ.",
+        "vi": "Hôm nay nhiều mây, không mưa."
+      }
+    },
+    {
+      "id": "plus1-xiaxue",
+      "hanzi": "下雪",
+      "pinyin": "xiàxuě",
+      "meaning": "tuyết rơi",
+      "hanViet": "hạ tuyết",
+      "pos": ["verb"],
+      "example": { "hanzi": "北京下雪了。", "pinyin": "Běijīng xiàxuě le.", "vi": "Bắc Kinh có tuyết rơi rồi." }
+    },
+    {
+      "id": "plus1-dayu",
+      "hanzi": "大雨",
+      "pinyin": "dàyǔ",
+      "meaning": "mưa to",
+      "hanViet": "đại vũ",
+      "pos": ["noun"],
+      "example": { "hanzi": "外边下大雨了。", "pinyin": "Wàibian xià dàyǔ le.", "vi": "Bên ngoài mưa to rồi." }
+    },
+    {
+      "id": "plus1-xiaoyu",
+      "hanzi": "小雨",
+      "pinyin": "xiǎoyǔ",
+      "meaning": "mưa nhỏ",
+      "hanViet": "tiểu vũ",
+      "pos": ["noun"],
+      "example": { "hanzi": "上午有小雨。", "pinyin": "Shàngwǔ yǒu xiǎoyǔ.", "vi": "Buổi sáng có mưa nhỏ." }
+    },
+    {
+      "id": "plus1-lei",
+      "hanzi": "雷",
+      "pinyin": "léi",
+      "meaning": "sấm, sét",
+      "hanViet": "lôi",
+      "pos": ["noun"],
+      "example": { "hanzi": "外边打雷了。", "pinyin": "Wàibian dǎ léi le.", "vi": "Bên ngoài có sấm rồi." }
+    },
+    {
+      "id": "plus1-shandian",
+      "hanzi": "闪电",
+      "pinyin": "shǎndiàn",
+      "meaning": "chớp, tia chớp",
+      "hanViet": "thiểm điện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你看见闪电了吗？",
+        "pinyin": "Nǐ kànjiàn shǎndiàn le ma?",
+        "vi": "Bạn có thấy chớp không?"
+      }
+    },
+    {
+      "id": "plus1-taifeng",
+      "hanzi": "台风",
+      "pinyin": "táifēng",
+      "meaning": "bão",
+      "hanViet": "đài phong",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "台风来了，别出门。",
+        "pinyin": "Táifēng lái le, bié chūmén.",
+        "vi": "Bão đến rồi, đừng ra ngoài."
+      }
+    },
+    {
+      "id": "plus1-wu",
+      "hanzi": "雾",
+      "pinyin": "wù",
+      "meaning": "sương mù",
+      "hanViet": "vụ",
+      "pos": ["noun"],
+      "example": { "hanzi": "早上有大雾。", "pinyin": "Zǎoshang yǒu dà wù.", "vi": "Buổi sáng có sương mù dày." }
+    },
+    {
+      "id": "plus1-caihong",
+      "hanzi": "彩虹",
+      "pinyin": "cǎihóng",
+      "meaning": "cầu vồng",
+      "hanViet": "thái hồng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "看，天上有彩虹！",
+        "pinyin": "Kàn, tiān shang yǒu cǎihóng!",
+        "vi": "Nhìn kìa, trên trời có cầu vồng!"
+      }
+    },
+    {
+      "id": "plus1-tianqi-yubao",
+      "hanzi": "天气预报",
+      "pinyin": "tiānqì yùbào",
+      "meaning": "dự báo thời tiết",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "天气预报说明天下雨。",
+        "pinyin": "Tiānqì yùbào shuō míngtiān xià yǔ.",
+        "vi": "Dự báo nói mai mưa."
+      }
+    },
+    {
+      "id": "plus1-chaoshi",
+      "hanzi": "潮湿",
+      "pinyin": "cháoshī",
+      "meaning": "ẩm ướt",
+      "hanViet": "triều thấp",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这儿的天气很潮湿。",
+        "pinyin": "Zhèr de tiānqì hěn cháoshī.",
+        "vi": "Thời tiết ở đây rất ẩm."
+      }
+    },
+    {
+      "id": "plus1-menre",
+      "hanzi": "闷热",
+      "pinyin": "mēnrè",
+      "meaning": "oi bức",
+      "hanViet": "muộn nhiệt",
+      "pos": ["adjective"],
+      "example": { "hanzi": "今天太闷热了。", "pinyin": "Jīntiān tài mēnrè le.", "vi": "Hôm nay oi quá." }
+    },
+    {
+      "id": "plus1-yuji",
+      "hanzi": "雨季",
+      "pinyin": "yǔjì",
+      "meaning": "mùa mưa",
+      "hanViet": "vũ quý",
+      "pos": ["noun"],
+      "example": { "hanzi": "现在是雨季。", "pinyin": "Xiànzài shì yǔjì.", "vi": "Bây giờ là mùa mưa." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-20-g1",
+      "title": "Hơi, có chút: 有点儿",
+      "structure": "有点儿 + tính từ",
+      "explanation": "Nói hơi quá mức mình muốn, thường mang ý không hài lòng.",
+      "pitfall": "Khác 一点儿 đứng sau tính từ khi so sánh: 有点儿贵 là “hơi đắt”, 便宜一点儿 là “rẻ hơn một chút”.",
+      "examples": [
+        { "hanzi": "今天有点儿冷。", "pinyin": "Jīntiān yǒudiǎnr lěng.", "vi": "Hôm nay hơi lạnh." },
+        { "hanzi": "这件衣服有点儿贵。", "pinyin": "Zhè jiàn yīfu yǒudiǎnr guì.", "vi": "Chiếc áo này hơi đắt." }
+      ]
+    },
+    {
+      "id": "hsk1-20-g2",
+      "title": "Đều: 都",
+      "structure": "Chủ ngữ số nhiều + 都 + động từ",
+      "explanation": "都 đứng sau những thứ nó gộp lại và trước động từ.",
+      "pitfall": "都 không đứng đầu câu: “mọi người đều thích” là 大家都喜欢.",
+      "examples": [
+        { "hanzi": "大家都来了。", "pinyin": "Dàjiā dōu lái le.", "vi": "Mọi người đều đến rồi." },
+        { "hanzi": "爸爸妈妈都很忙。", "pinyin": "Bàba māma dōu hěn máng.", "vi": "Bố mẹ đều rất bận." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk1-20-o1",
+      "tokens": ["今天", "天气", "怎么样"],
+      "sentence": {
+        "hanzi": "今天天气怎么样？",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "vi": "Thời tiết hôm nay thế nào?"
+      }
+    },
+    {
+      "id": "hsk1-20-o2",
+      "tokens": ["我们", "都", "喜欢", "吃", "水果"],
+      "sentence": {
+        "hanzi": "我们都喜欢吃水果。",
+        "pinyin": "Wǒmen dōu xǐhuan chī shuǐguǒ.",
+        "vi": "Chúng tôi đều thích ăn hoa quả."
+      }
+    },
+    {
+      "id": "hsk1-20-o3",
+      "tokens": ["这", "件", "衣服", "有点儿", "贵"],
+      "sentence": {
+        "hanzi": "这件衣服有点儿贵。",
+        "pinyin": "Zhè jiàn yīfu yǒudiǎnr guì.",
+        "vi": "Chiếc áo này hơi đắt."
+      }
+    }
+  ]
+}

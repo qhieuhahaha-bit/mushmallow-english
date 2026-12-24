@@ -1,0 +1,342 @@
+{
+  "id": "hsk4-14",
+  "level": 4,
+  "order": 14,
+  "title": "Đi ăn hàng",
+  "titleZh": "去餐厅",
+  "mark": "餐",
+  "description": "Chọn nhà hàng, rủ bạn ăn và tính tiền.",
+  "words": [
+    {
+      "id": "hsk4-canting",
+      "hanzi": "餐厅",
+      "pinyin": "cāntīng",
+      "meaning": "nhà hàng, phòng ăn",
+      "hanViet": "xan sảnh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这家餐厅晚上人很多。",
+        "pinyin": "Zhè jiā cāntīng wǎnshang rén hěn duō.",
+        "vi": "Nhà hàng này buổi tối rất đông."
+      }
+    },
+    {
+      "id": "hsk4-shitang",
+      "hanzi": "食堂",
+      "pinyin": "shítáng",
+      "meaning": "nhà ăn (trường, công ty)",
+      "hanViet": "thực đường",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "中午我在食堂吃饭。",
+        "pinyin": "Zhōngwǔ wǒ zài shítáng chī fàn.",
+        "vi": "Buổi trưa tôi ăn ở nhà ăn."
+      }
+    },
+    {
+      "id": "hsk4-kuaican",
+      "hanzi": "快餐",
+      "pinyin": "kuàicān",
+      "meaning": "đồ ăn nhanh",
+      "hanViet": "khoái xan",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "快餐吃多了对身体不好。",
+        "pinyin": "Kuàicān chī duō le duì shēntǐ bù hǎo.",
+        "vi": "Ăn nhiều đồ ăn nhanh không tốt cho sức khỏe."
+      }
+    },
+    {
+      "id": "hsk4-zhongcan",
+      "hanzi": "中餐",
+      "pinyin": "zhōngcān",
+      "meaning": "món ăn Trung Quốc",
+      "hanViet": "trung xan",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你会做中餐吗？",
+        "pinyin": "Nǐ huì zuò zhōngcān ma?",
+        "vi": "Bạn biết nấu món Trung không?"
+      }
+    },
+    {
+      "id": "hsk4-zaocan",
+      "hanzi": "早餐",
+      "pinyin": "zǎocān",
+      "meaning": "bữa sáng",
+      "hanViet": "tảo xan",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "酒店提供早餐。",
+        "pinyin": "Jiǔdiàn tígōng zǎocān.",
+        "vi": "Khách sạn có phục vụ bữa sáng."
+      }
+    },
+    {
+      "id": "hsk4-wucan",
+      "hanzi": "午餐",
+      "pinyin": "wǔcān",
+      "meaning": "bữa trưa",
+      "hanViet": "ngọ xan",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "午餐时间只有一个小时。",
+        "pinyin": "Wǔcān shíjiān zhǐyǒu yí gè xiǎoshí.",
+        "vi": "Giờ ăn trưa chỉ có một tiếng."
+      }
+    },
+    {
+      "id": "hsk4-wancan",
+      "hanzi": "晚餐",
+      "pinyin": "wǎncān",
+      "meaning": "bữa tối",
+      "hanViet": "vãn xan",
+      "pos": ["noun"],
+      "example": { "hanzi": "晚餐我们吃什么？", "pinyin": "Wǎncān wǒmen chī shénme?", "vi": "Bữa tối chúng ta ăn gì?" }
+    },
+    {
+      "id": "hsk4-chushi",
+      "hanzi": "厨师",
+      "pinyin": "chúshī",
+      "meaning": "đầu bếp",
+      "hanViet": "trù sư",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他爸爸是一位厨师。",
+        "pinyin": "Tā bàba shì yí wèi chúshī.",
+        "vi": "Bố anh ấy là đầu bếp."
+      }
+    },
+    {
+      "id": "hsk4-jiezhang",
+      "hanzi": "结账",
+      "pinyin": "jiézhàng",
+      "meaning": "thanh toán, tính tiền",
+      "hanViet": "kết trướng",
+      "pos": ["verb"],
+      "example": { "hanzi": "服务员，结账！", "pinyin": "Fúwùyuán, jiézhàng!", "vi": "Phục vụ ơi, tính tiền!" }
+    },
+    {
+      "id": "hsk4-xiaochi",
+      "hanzi": "小吃",
+      "pinyin": "xiǎochī",
+      "meaning": "món ăn vặt, quà vặt",
+      "hanViet": "tiểu cật",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这条街的小吃很多。",
+        "pinyin": "Zhè tiáo jiē de xiǎochī hěn duō.",
+        "vi": "Phố này nhiều quà vặt."
+      }
+    },
+    {
+      "id": "hsk4-meishi",
+      "hanzi": "美食",
+      "pinyin": "měishí",
+      "meaning": "món ngon, ẩm thực",
+      "hanViet": "mỹ thực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他去过很多地方，就为了吃美食。",
+        "pinyin": "Tā qùguo hěn duō dìfang, jiù wèile chī měishí.",
+        "vi": "Anh ấy đi nhiều nơi chỉ để ăn món ngon."
+      }
+    },
+    {
+      "id": "hsk4-jucan",
+      "hanzi": "聚餐",
+      "pinyin": "jùcān",
+      "meaning": "liên hoan, ăn cùng nhau",
+      "hanViet": "tụ xan",
+      "pos": ["verb"],
+      "example": { "hanzi": "周末公司聚餐。", "pinyin": "Zhōumò gōngsī jùcān.", "vi": "Cuối tuần công ty liên hoan." }
+    },
+    {
+      "id": "hsk4-dun",
+      "hanzi": "顿",
+      "pinyin": "dùn",
+      "meaning": "bữa (lượng từ)",
+      "hanViet": "đốn",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "我请你吃一顿饭。",
+        "pinyin": "Wǒ qǐng nǐ chī yí dùn fàn.",
+        "vi": "Tôi mời bạn một bữa cơm."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus4-xican",
+      "hanzi": "西餐",
+      "pinyin": "xīcān",
+      "meaning": "món Tây",
+      "hanViet": "tây xan",
+      "pos": ["noun"],
+      "example": { "hanzi": "我吃不惯西餐。", "pinyin": "Wǒ chī bú guàn xīcān.", "vi": "Tôi ăn không quen món Tây." }
+    },
+    {
+      "id": "plus4-zizhucan",
+      "hanzi": "自助餐",
+      "pinyin": "zìzhùcān",
+      "meaning": "buffet",
+      "hanViet": "tự trợ xan",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "酒店的早餐是自助餐。",
+        "pinyin": "Jiǔdiàn de zǎocān shì zìzhùcān.",
+        "vi": "Bữa sáng khách sạn là buffet."
+      }
+    },
+    {
+      "id": "plus4-zhaopaicai",
+      "hanzi": "招牌菜",
+      "pinyin": "zhāopáicài",
+      "meaning": "món tủ của quán",
+      "hanViet": "chiêu bài thái",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你们店的招牌菜是什么？",
+        "pinyin": "Nǐmen diàn de zhāopáicài shì shénme?",
+        "vi": "Món tủ của quán là gì?"
+      }
+    },
+    {
+      "id": "plus4-baojian",
+      "hanzi": "包间",
+      "pinyin": "bāojiān",
+      "meaning": "phòng riêng (nhà hàng)",
+      "hanViet": "bao gian",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们订了一个包间。",
+        "pinyin": "Wǒmen dìng le yí gè bāojiān.",
+        "vi": "Chúng tôi đặt một phòng riêng."
+      }
+    },
+    {
+      "id": "plus4-weikou",
+      "hanzi": "胃口",
+      "pinyin": "wèikǒu",
+      "meaning": "sự thèm ăn",
+      "hanViet": "vị khẩu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今天我没有胃口。",
+        "pinyin": "Jīntiān wǒ méiyǒu wèikǒu.",
+        "vi": "Hôm nay tôi không muốn ăn."
+      }
+    },
+    {
+      "id": "plus4-tese",
+      "hanzi": "特色",
+      "pinyin": "tèsè",
+      "meaning": "nét đặc sắc",
+      "hanViet": "đặc sắc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这是河内的特色小吃。",
+        "pinyin": "Zhè shì Hénèi de tèsè xiǎochī.",
+        "vi": "Đây là món vặt đặc sắc của Hà Nội."
+      }
+    },
+    {
+      "id": "plus4-sushi",
+      "hanzi": "素食",
+      "pinyin": "sùshí",
+      "meaning": "đồ chay",
+      "hanViet": "tố thực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她吃素食已经三年了。",
+        "pinyin": "Tā chī sùshí yǐjīng sān nián le.",
+        "vi": "Cô ấy ăn chay ba năm rồi."
+      }
+    },
+    {
+      "id": "plus4-xiaofei",
+      "hanzi": "小费",
+      "pinyin": "xiǎofèi",
+      "meaning": "tiền boa",
+      "hanViet": "tiểu phí",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "在中国不用给小费。",
+        "pinyin": "Zài Zhōngguó bú yòng gěi xiǎofèi.",
+        "vi": "Ở Trung Quốc không cần cho tiền boa."
+      }
+    },
+    {
+      "id": "plus4-waimaiyuan",
+      "hanzi": "外卖员",
+      "pinyin": "wàimàiyuán",
+      "meaning": "người giao đồ ăn",
+      "hanViet": "ngoại mại viên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "外卖员已经到楼下了。",
+        "pinyin": "Wàimàiyuán yǐjīng dào lóuxià le.",
+        "vi": "Shipper đến dưới nhà rồi."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-14-g1",
+      "title": "Có lợi, có hại: 对……好",
+      "structure": "A + 对 + B + 好 / 不好",
+      "explanation": "A tác động tốt hoặc xấu đến B.",
+      "examples": [
+        {
+          "hanzi": "早睡早起对身体好。",
+          "pinyin": "Zǎo shuì zǎo qǐ duì shēntǐ hǎo.",
+          "vi": "Ngủ sớm dậy sớm tốt cho sức khỏe."
+        },
+        {
+          "hanzi": "总看手机对眼睛不好。",
+          "pinyin": "Zǒng kàn shǒujī duì yǎnjing bù hǎo.",
+          "vi": "Cứ xem điện thoại suốt không tốt cho mắt."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-14-g2",
+      "title": "Quá nhiều: động từ + 多了",
+      "structure": "Động từ + 多了 / 少了 / 晚了",
+      "explanation": "Kết quả vượt quá mức nên có.",
+      "examples": [
+        { "hanzi": "我昨天喝多了。", "pinyin": "Wǒ zuótiān hē duō le.", "vi": "Hôm qua tôi uống quá chén." },
+        { "hanzi": "对不起，我来晚了。", "pinyin": "Duìbuqǐ, wǒ lái wǎn le.", "vi": "Xin lỗi, tôi đến muộn." }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk4-14-o1",
+      "tokens": ["我", "请", "你", "吃", "一", "顿", "饭"],
+      "sentence": {
+        "hanzi": "我请你吃一顿饭。",
+        "pinyin": "Wǒ qǐng nǐ chī yí dùn fàn.",
+        "vi": "Tôi mời bạn một bữa cơm."
+      }
+    },
+    {
+      "id": "hsk4-14-o2",
+      "tokens": ["早睡", "早起", "对", "身体", "好"],
+      "sentence": {
+        "hanzi": "早睡早起对身体好。",
+        "pinyin": "Zǎo shuì zǎo qǐ duì shēntǐ hǎo.",
+        "vi": "Ngủ sớm dậy sớm tốt cho sức khỏe."
+      }
+    },
+    {
+      "id": "hsk4-14-o3",
+      "tokens": ["你", "会", "做", "中餐", "吗"],
+      "sentence": {
+        "hanzi": "你会做中餐吗？",
+        "pinyin": "Nǐ huì zuò zhōngcān ma?",
+        "vi": "Bạn biết nấu món Trung không?"
+      }
+    }
+  ]
+}

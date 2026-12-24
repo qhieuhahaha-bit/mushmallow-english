@@ -1,0 +1,356 @@
+{
+  "id": "hsk2-14",
+  "level": 2,
+  "order": 14,
+  "title": "Giúp một tay",
+  "titleZh": "帮个忙",
+  "mark": "帮",
+  "description": "Nhờ vả, dặn dò và xin lỗi.",
+  "words": [
+    {
+      "id": "hsk2-bang",
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "meaning": "giúp, giúp đỡ",
+      "hanViet": "bang",
+      "pos": ["verb"],
+      "example": { "hanzi": "你能帮我吗？", "pinyin": "Nǐ néng bāng wǒ ma?", "vi": "Bạn giúp tôi được không?" }
+    },
+    {
+      "id": "hsk2-bangmang",
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "meaning": "giúp, giúp đỡ",
+      "hanViet": "bang mang",
+      "pos": ["verb"],
+      "example": { "hanzi": "谢谢你来帮忙。", "pinyin": "Xièxie nǐ lái bāngmáng.", "vi": "Cảm ơn bạn đã đến giúp." }
+    },
+    {
+      "id": "hsk2-gaosu",
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "meaning": "nói cho biết",
+      "hanViet": "cáo tố",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请告诉他我来了。",
+        "pinyin": "Qǐng gàosu tā wǒ lái le.",
+        "vi": "Hãy báo cho anh ấy là tôi đã đến."
+      }
+    },
+    {
+      "id": "hsk2-jieshao",
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "meaning": "giới thiệu",
+      "hanViet": "giới thiệu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我来介绍一下，这是我朋友。",
+        "pinyin": "Wǒ lái jièshào yíxià, zhè shì wǒ péngyou.",
+        "vi": "Để tôi giới thiệu, đây là bạn tôi."
+      }
+    },
+    {
+      "id": "hsk2-bu-haoyisi",
+      "hanzi": "不好意思",
+      "pinyin": "bù hǎoyìsi",
+      "meaning": "ngại quá, xin lỗi",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "不好意思，我来晚了。",
+        "pinyin": "Bù hǎoyìsi, wǒ lái wǎn le.",
+        "vi": "Xin lỗi, tôi đến muộn."
+      }
+    },
+    {
+      "id": "hsk2-song",
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "meaning": "tặng, tiễn, đưa",
+      "hanViet": "tống",
+      "pos": ["verb"],
+      "example": { "hanzi": "我送你回家吧。", "pinyin": "Wǒ sòng nǐ huí jiā ba.", "vi": "Để tôi đưa bạn về nhà." }
+    },
+    {
+      "id": "hsk2-rang",
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "meaning": "bảo, để cho",
+      "hanViet": "nhượng",
+      "pos": ["verb"],
+      "example": { "hanzi": "妈妈不让我出去。", "pinyin": "Māma bú ràng wǒ chūqù.", "vi": "Mẹ không cho tôi ra ngoài." }
+    },
+    {
+      "id": "hsk2-bie",
+      "hanzi": "别",
+      "pinyin": "bié",
+      "meaning": "đừng",
+      "hanViet": "biệt",
+      "pos": ["adverb"],
+      "example": { "hanzi": "别说话了。", "pinyin": "Bié shuōhuà le.", "vi": "Đừng nói chuyện nữa." }
+    },
+    {
+      "id": "hsk2-wang-2",
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "meaning": "quên",
+      "hanViet": "vong",
+      "pos": ["verb"],
+      "example": { "hanzi": "我忘了他的名字。", "pinyin": "Wǒ wàng le tā de míngzi.", "vi": "Tôi quên tên anh ấy rồi." }
+    },
+    {
+      "id": "hsk2-jide",
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "meaning": "nhớ",
+      "hanViet": "ký đắc",
+      "pos": ["verb"],
+      "example": { "hanzi": "你还记得我吗？", "pinyin": "Nǐ hái jìde wǒ ma?", "vi": "Bạn còn nhớ tôi không?" }
+    },
+    {
+      "id": "hsk2-gen",
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "meaning": "với, cùng",
+      "hanViet": "cân",
+      "pos": ["preposition", "conjunction"],
+      "example": { "hanzi": "我跟你一起去。", "pinyin": "Wǒ gēn nǐ yìqǐ qù.", "vi": "Tôi đi cùng bạn." }
+    },
+    {
+      "id": "hsk2-shiqing",
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "meaning": "sự việc",
+      "hanViet": "sự tình",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这件事情我知道了。",
+        "pinyin": "Zhè jiàn shìqing wǒ zhīdào le.",
+        "vi": "Việc này tôi biết rồi."
+      }
+    }
+  ],
+  "extra": [
+    {
+      "id": "plus2-bangshou",
+      "hanzi": "帮手",
+      "pinyin": "bāngshou",
+      "meaning": "người giúp việc, người phụ",
+      "hanViet": "bang thủ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他是我的好帮手。",
+        "pinyin": "Tā shì wǒ de hǎo bāngshou.",
+        "vi": "Anh ấy là người phụ đắc lực của tôi."
+      }
+    },
+    {
+      "id": "plus2-zhuangao",
+      "hanzi": "转告",
+      "pinyin": "zhuǎngào",
+      "meaning": "nhắn lại",
+      "hanViet": "chuyển cáo",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请转告他，我明天去。",
+        "pinyin": "Qǐng zhuǎngào tā, wǒ míngtiān qù.",
+        "vi": "Nhờ nhắn anh ấy là mai tôi đi."
+      }
+    },
+    {
+      "id": "plus2-baituo",
+      "hanzi": "拜托",
+      "pinyin": "bàituō",
+      "meaning": "nhờ vả",
+      "hanViet": "bái thác",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这件事就拜托你了。",
+        "pinyin": "Zhè jiàn shì jiù bàituō nǐ le.",
+        "vi": "Việc này nhờ bạn cả nhé."
+      }
+    },
+    {
+      "id": "plus2-rexin",
+      "hanzi": "热心",
+      "pinyin": "rèxīn",
+      "meaning": "nhiệt tình giúp đỡ",
+      "hanViet": "nhiệt tâm",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "她是一个热心的人。",
+        "pinyin": "Tā shì yí gè rèxīn de rén.",
+        "vi": "Cô ấy là người nhiệt tình."
+      }
+    },
+    {
+      "id": "plus2-songhuo",
+      "hanzi": "送货",
+      "pinyin": "sònghuò",
+      "meaning": "giao hàng",
+      "hanViet": "tống hóa",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我们可以送货到家。",
+        "pinyin": "Wǒmen kěyǐ sònghuò dào jiā.",
+        "vi": "Chúng tôi có thể giao hàng tận nhà."
+      }
+    },
+    {
+      "id": "plus2-jiaogei",
+      "hanzi": "交给",
+      "pinyin": "jiāogěi",
+      "meaning": "giao cho",
+      "hanViet": "giao cấp",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请把书交给老师。",
+        "pinyin": "Qǐng bǎ shū jiāogěi lǎoshī.",
+        "vi": "Hãy đưa sách cho thầy."
+      }
+    },
+    {
+      "id": "plus2-laoji",
+      "hanzi": "牢记",
+      "pinyin": "láojì",
+      "meaning": "nhớ kỹ",
+      "hanViet": "lao ký",
+      "pos": ["verb"],
+      "example": { "hanzi": "请牢记这句话。", "pinyin": "Qǐng láojì zhè jù huà.", "vi": "Hãy nhớ kỹ câu này." }
+    },
+    {
+      "id": "plus2-chu-zhuyi",
+      "hanzi": "出主意",
+      "pinyin": "chū zhǔyi",
+      "meaning": "hiến kế",
+      "hanViet": "xuất chủ ý",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "你帮我出主意吧。",
+        "pinyin": "Nǐ bāng wǒ chū zhǔyi ba.",
+        "vi": "Bạn bày cách giúp tôi đi."
+      }
+    },
+    {
+      "id": "plus2-da-ba-shou",
+      "hanzi": "搭把手",
+      "pinyin": "dā bǎ shǒu",
+      "meaning": "phụ một tay",
+      "hanViet": "đáp bả thủ",
+      "pos": ["verb"],
+      "example": { "hanzi": "来，搭把手！", "pinyin": "Lái, dā bǎ shǒu!", "vi": "Lại đây, phụ một tay!" }
+    },
+    {
+      "id": "plus2-daiti",
+      "hanzi": "代替",
+      "pinyin": "dàitì",
+      "meaning": "thay thế",
+      "hanViet": "đại thế",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "今天我代替他上课。",
+        "pinyin": "Jīntiān wǒ dàitì tā shàngkè.",
+        "vi": "Hôm nay tôi dạy thay anh ấy."
+      }
+    },
+    {
+      "id": "plus2-zhufu",
+      "hanzi": "嘱咐",
+      "pinyin": "zhǔfù",
+      "meaning": "dặn dò",
+      "hanViet": "chúc phó",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "妈妈嘱咐我多穿衣服。",
+        "pinyin": "Māma zhǔfù wǒ duō chuān yīfu.",
+        "vi": "Mẹ dặn tôi mặc thêm áo."
+      }
+    },
+    {
+      "id": "plus2-qiu",
+      "hanzi": "求",
+      "pinyin": "qiú",
+      "meaning": "xin, cầu xin",
+      "hanViet": "cầu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我有一件事求你。",
+        "pinyin": "Wǒ yǒu yí jiàn shì qiú nǐ.",
+        "vi": "Tôi có một việc xin bạn."
+      }
+    },
+    {
+      "id": "plus2-xiaolao",
+      "hanzi": "效劳",
+      "pinyin": "xiàoláo",
+      "meaning": "phục vụ, giúp sức",
+      "hanViet": "hiệu lao",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "很高兴为您效劳。",
+        "pinyin": "Hěn gāoxìng wèi nín xiàoláo.",
+        "vi": "Rất vui được phục vụ ngài."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk2-14-g1",
+      "title": "Bảo, để ai làm gì: 让",
+      "structure": "A + 让 + B + động từ",
+      "explanation": "Người được bảo đứng ngay sau 让. Phủ định là 不让.",
+      "examples": [
+        {
+          "hanzi": "老师让我们写汉字。",
+          "pinyin": "Lǎoshī ràng wǒmen xiě Hànzì.",
+          "vi": "Thầy bảo chúng tôi viết chữ Hán."
+        },
+        {
+          "hanzi": "爸爸不让他玩儿手机。",
+          "pinyin": "Bàba bú ràng tā wánr shǒujī.",
+          "vi": "Bố không cho cậu ấy chơi điện thoại."
+        }
+      ]
+    },
+    {
+      "id": "hsk2-14-g2",
+      "title": "Đừng: 别",
+      "structure": "别 + động từ (+ 了)",
+      "explanation": "Khuyên hoặc bảo ai không làm gì. Thêm 了 khi việc đang diễn ra.",
+      "examples": [
+        { "hanzi": "别忘了吃药。", "pinyin": "Bié wàng le chī yào.", "vi": "Đừng quên uống thuốc." },
+        {
+          "hanzi": "别看电视了，睡觉吧。",
+          "pinyin": "Bié kàn diànshì le, shuìjiào ba.",
+          "vi": "Đừng xem tivi nữa, đi ngủ đi."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk2-14-o1",
+      "tokens": ["妈妈", "不", "让", "我", "出去"],
+      "sentence": {
+        "hanzi": "妈妈不让我出去。",
+        "pinyin": "Māma bú ràng wǒ chūqù.",
+        "vi": "Mẹ không cho tôi ra ngoài."
+      }
+    },
+    {
+      "id": "hsk2-14-o2",
+      "tokens": ["我", "忘", "了", "他", "的", "名字"],
+      "sentence": {
+        "hanzi": "我忘了他的名字。",
+        "pinyin": "Wǒ wàng le tā de míngzi.",
+        "vi": "Tôi quên tên anh ấy rồi."
+      }
+    },
+    {
+      "id": "hsk2-14-o3",
+      "tokens": ["我", "跟", "你", "一起", "去"],
+      "sentence": { "hanzi": "我跟你一起去。", "pinyin": "Wǒ gēn nǐ yìqǐ qù.", "vi": "Tôi đi cùng bạn." }
+    }
+  ]
+}

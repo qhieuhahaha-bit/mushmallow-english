@@ -31,9 +31,10 @@ export function NavLinks({ onNavigate, collapsible = false }: { onNavigate?: () 
               const active = isActivePath(pathname, item.href);
               const tone = TONE_CLASSES[item.tone];
               const Icon = item.icon;
+              const Anchor = item.external ? "a" : Link;
               return (
                 <li key={item.href}>
-                  <Link
+                  <Anchor
                     href={item.href}
                     onClick={onNavigate}
                     aria-current={active ? "page" : undefined}
@@ -54,7 +55,7 @@ export function NavLinks({ onNavigate, collapsible = false }: { onNavigate?: () 
                       <Icon className="size-[1.1rem]" aria-hidden />
                     </span>
                     <span className={cn("truncate", collapsible && "sidebar-collapsed:sr-only")}>{item.title}</span>
-                  </Link>
+                  </Anchor>
                 </li>
               );
             })}
