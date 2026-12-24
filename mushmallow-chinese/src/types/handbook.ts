@@ -1,5 +1,10 @@
 import type { Sample, Sentence } from "@/types/content";
 
+/** One line of a dialogue when it has a speaker. */
+export interface HandbookExample extends Sentence {
+  speaker?: string;
+}
+
 /** One thing to look up: a pair of words, a rule, an idiom, a custom. */
 export interface HandbookEntry {
   /** Chinese, Vietnamese or both. Left out for a plain list of phrases. */
@@ -11,7 +16,7 @@ export interface HandbookEntry {
   note?: string;
   /** What learners say by mistake; the first example is the right way. */
   wrong?: string;
-  examples?: Sentence[];
+  examples?: HandbookExample[];
   samples?: Sample[];
 }
 

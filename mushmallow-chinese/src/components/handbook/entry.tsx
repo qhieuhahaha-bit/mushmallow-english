@@ -1,6 +1,7 @@
 import { X } from "lucide-react";
 
 import { ChineseSentence } from "@/components/chinese/chinese-sentence";
+import { ListenButton } from "@/components/chinese/listen-button";
 import { MixedText } from "@/components/chinese/mixed-text";
 import { SampleChip } from "@/components/chinese/sample-chip";
 import type { HandbookEntry } from "@/types/handbook";
@@ -40,10 +41,14 @@ export function Entry({ entry }: { entry: HandbookEntry }) {
           </s>
         </p>
       )}
+      {examples?.[0]?.speaker && (
+        <ListenButton lines={examples.map(({ hanzi, speaker }) => ({ text: hanzi, speaker }))} label="Nghe cả đoạn" />
+      )}
       {examples && (
         <ul className="mt-4 grid gap-4 first:mt-0">
           {examples.map((example) => (
             <li key={example.hanzi}>
+              {example.speaker && <p className="ml-13 text-sm font-medium text-muted-foreground">{example.speaker}</p>}
               <ChineseSentence sentence={example} />
             </li>
           ))}

@@ -67,6 +67,7 @@ export function useVoiceStatus(): VoiceStatus {
 /** Read Chinese text aloud, replacing anything still being read. */
 export function speak(text: string, rate: SpeechRate, onEnd?: () => void) {
   if (!("speechSynthesis" in window)) return onEnd?.();
+  giveWay?.();
   speechSynthesis.cancel();
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = "zh-CN";
@@ -86,8 +87,20 @@ export interface SpokenLine {
   pitch: number;
 }
 
-/** Read lines one after another. Returns a function that stops the reading without calling `onEnd`. */
-export function speakLines(lines: readonly SpokenLine[], rate: number, onEnd: () => void): () => void {
+/** Stops the reading that gives way when something else is played. */
+let giveWay: (() => void) | undefined;
+
+/**
+ * Read lines one after another. Returns a function that stops the reading without calling `onEnd`.
+ * With `onInterrupt`, the reading also stops, and says so, as soon as anything else is played.
+ */
+export function speakLines(
+  lines: readonly SpokenLine[],
+  rate: number,
+  onEnd: () => void,
+  onInterrupt?: () => void,
+): () => void {
+  giveWay?.();
   // Chrome cuts utterances off after about 15 seconds, so read sentence by sentence.
   const queue = lines.flatMap(({ text, pitch }) =>
     (text.match(/[^。！？]+[。！？”]*/g) ?? []).map((sentence, i, all) => ({
@@ -102,7 +115,10 @@ export function speakLines(lines: readonly SpokenLine[], rate: number, onEnd: ()
   const read = (index: number) => {
     if (!active) return;
     const item = queue[index];
-    if (!item) return onEnd();
+    if (!item) {
+      stop();
+      return onEnd();
+    }
     const utterance = new SpeechSynthesisUtterance(item.sentence);
     utterance.lang = "zh-CN";
     if (voice) utterance.voice = voice;
@@ -122,11 +138,19 @@ export function speakLines(lines: readonly SpokenLine[], rate: number, onEnd: ()
     speechSynthesis.speak(utterance);
   };
 
-  speechSynthesis.cancel();
-  read(0);
-  return () => {
+  const interrupt = () => {
+    stop();
+    onInterrupt?.();
+  };
+  const stop = () => {
     active = false;
     clearTimeout(timer);
+    if (giveWay === interrupt) giveWay = undefined;
     speechSynthesis.cancel();
   };
+
+  speechSynthesis.cancel();
+  if (onInterrupt) giveWay = interrupt;
+  read(0);
+  return stop;
 }

@@ -1,6 +1,8 @@
 import type { HandbookGuide, HandbookOutline } from "@/types/handbook";
 
 import customs from "./van-hoa.json";
+import dialogues from "./hoi-thoai.json";
+import workDialogues from "./hoi-thoai-hoc-lam.json";
 import grammar from "./ngu-phap.json";
 import idioms from "./thanh-ngu.json";
 import lookalikes from "./tu-de-nham.json";
@@ -18,6 +20,8 @@ export const HANDBOOK: HandbookGuide[] = [
   measures,
   grammar,
   phrases,
+  dialogues,
+  workDialogues,
   idioms,
   customs,
   slang,
