@@ -4,7 +4,7 @@
   "level": "intermediate",
   "lessonKind": "grammar",
   "position": 4,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "modal verbs",
     "must",
@@ -105,7 +105,56 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "2. Lỗi sai thường gặp"
+      "text": "2. Mức độ chắc chắn"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mức",
+        "Động từ",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "gần như chắc chắn",
+          "must",
+          "He must be tired. (đã làm 12 tiếng)"
+        ],
+        [
+          "có thể",
+          "may / might / could",
+          "It might rain."
+        ],
+        [
+          "gần như không thể",
+          "can't",
+          "That can't be true."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Banning cars could reduce pollution, but it might also hurt small businesses.",
+      "vi": "Cấm ô tô có thể giảm ô nhiễm, nhưng cũng có thể gây hại cho doanh nghiệp nhỏ.",
+      "highlight": [
+        "could reduce",
+        "might also hurt"
+      ],
+      "comment": "Trong Task 2, *could, may, might* giúp tránh khẳng định quá mức."
+    },
+    {
+      "type": "example",
+      "en": "They must have left already; the lights are off.",
+      "vi": "Hẳn là họ đã về rồi; đèn tắt hết.",
+      "highlight": [
+        "must have left"
+      ],
+      "comment": "Suy đoán về quá khứ: must + have + V3."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
     },
     {
       "type": "mistake",
@@ -124,6 +173,18 @@
       "wrong": "You must not to smoke here.",
       "right": "You must not smoke here.",
       "explanation": "Không có to sau must not."
+    },
+    {
+      "type": "mistake",
+      "wrong": "It can be rain tomorrow.",
+      "right": "It may rain tomorrow.",
+      "explanation": "Khả năng cho một dịp cụ thể: *may / might / could* + V."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He mustn't be at home; his car isn't there.",
+      "right": "He can't be at home; his car isn't there.",
+      "explanation": "Suy đoán phủ định dùng *can't*."
     }
   ]
 }

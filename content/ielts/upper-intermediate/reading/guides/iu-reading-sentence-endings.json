@@ -1,0 +1,120 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "reading_skill",
+  "position": 13,
+  "estMinutes": 12,
+  "tags": [
+    "matching_features"
+  ],
+  "slug": "iu-reading-sentence-endings",
+  "titleEn": "Matching Sentence Endings",
+  "titleVi": "Nối hai nửa câu",
+  "summary": "Dùng cả ngữ pháp và nghĩa để ghép nửa đầu với nửa sau của câu.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Luật của dạng bài"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Có **nhiều nửa sau hơn** nửa đầu, nên có đáp án thừa.",
+        "Các nửa đầu **theo đúng thứ tự** thông tin trong bài, nên hãy đi lần lượt.",
+        "Nửa sau không theo thứ tự nào."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Lọc bằng ngữ pháp trước"
+    },
+    {
+      "type": "example",
+      "en": "The decline of the port was mainly due to",
+      "vi": "Sự suy tàn của cảng chủ yếu là do",
+      "highlight": [
+        "due to"
+      ],
+      "comment": "Sau \"due to\" phải là **cụm danh từ hoặc V-ing**: *the arrival of larger ships* hợp; *ships became larger* bị loại."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Nửa đầu kết thúc bằng",
+        "Nửa sau phải bắt đầu bằng"
+      ],
+      "rows": [
+        [
+          "due to, in spite of, despite",
+          "danh từ / V-ing"
+        ],
+        [
+          "because, although, whereas",
+          "chủ ngữ + động từ"
+        ],
+        [
+          "decided, refused, was able",
+          "to + động từ"
+        ],
+        [
+          "prevented people from",
+          "V-ing"
+        ],
+        [
+          "the first scientist",
+          "to + động từ / who + động từ"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Rồi kiểm tra bằng nghĩa"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Đọc nửa đầu, quét tìm chỗ tương ứng trong bài.",
+        "Tự hoàn thành câu bằng lời của bạn **trước khi** đọc các nửa sau.",
+        "Chọn nửa sau cùng nghĩa, rồi đọc lại cả câu."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Hợp ngữ pháp chưa đủ",
+      "text": "Thường có 2–3 nửa sau đúng ngữ pháp. Một câu nghe hợp lý ngoài đời vẫn sai nếu bài không nói vậy."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The port declined despite ships became larger.",
+      "right": "The port declined because ships became larger.",
+      "explanation": "\"Despite\" không đi với mệnh đề."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chọn nửa sau trước, tìm trong bài sau",
+      "right": "Tìm trong bài trước, chọn sau",
+      "explanation": "Đọc các lựa chọn trước dễ bị dẫn dắt."
+    }
+  ]
+}

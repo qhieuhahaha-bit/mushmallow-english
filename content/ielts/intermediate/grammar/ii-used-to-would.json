@@ -4,7 +4,7 @@
   "level": "intermediate",
   "lessonKind": "grammar",
   "position": 10,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "used to",
     "would",
@@ -83,7 +83,52 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "2. Lỗi sai thường gặp"
+      "text": "2. used to, be used to, get used to"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mẫu",
+        "Nghĩa",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "used to + V",
+          "trước đây từng",
+          "I used to live here."
+        ],
+        [
+          "would + V",
+          "thói quen lặp lại ngày xưa",
+          "We would swim every day."
+        ],
+        [
+          "be used to + V-ing",
+          "đã quen",
+          "I'm used to getting up early."
+        ],
+        [
+          "get used to + V-ing",
+          "dần quen",
+          "You'll get used to driving on the left."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "My father used to have a motorbike, and he would take me to school on it.",
+      "vi": "Bố tôi từng có xe máy, và ông thường chở tôi đi học bằng xe đó.",
+      "highlight": [
+        "used to have",
+        "would take"
+      ],
+      "comment": "Trạng thái (*have, be, live*) chỉ dùng *used to*, không dùng *would*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi sai thường gặp"
     },
     {
       "type": "mistake",
@@ -102,6 +147,18 @@
       "wrong": "She didn't used to like coffee.",
       "right": "She didn't use to like coffee.",
       "explanation": "Sau didn't dùng use to."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I would be shy when I was a child.",
+      "right": "I used to be shy when I was a child.",
+      "explanation": "*Be* chỉ trạng thái nên dùng *used to*."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I'm used to work at night.",
+      "right": "I'm used to working at night.",
+      "explanation": "Sau *be used to* là V-ing."
     }
   ]
 }

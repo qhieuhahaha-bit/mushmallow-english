@@ -1,0 +1,104 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-reading-gap-completion-quiz",
+  "title": "Điền từ vào câu và ghi chú",
+  "focus": "mixed",
+  "lessonSlug": "ib-reading-gap-completion",
+  "position": 14,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-reading-gap-completion-q01",
+      "type": "mcq",
+      "prompt": "Instruction: \"ONE WORD ONLY\". Text: \"The walls are made of dark stone.\" Question: \"The walls are made of ___.\"",
+      "explanationVi": "Chỉ được một từ, và bài ghi \"stone\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "stone",
+      "options": [
+        "dark stone",
+        "the stone",
+        "stone",
+        "stones"
+      ]
+    },
+    {
+      "key": "ib-reading-gap-completion-q02",
+      "type": "mcq",
+      "prompt": "Which kind of word fits: \"Workers used several ___ to move the rocks\"?",
+      "explanationVi": "\"Several\" luôn đi với danh từ số nhiều.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "a plural noun",
+      "options": [
+        "an adjective",
+        "a singular noun",
+        "a plural noun",
+        "a verb"
+      ]
+    },
+    {
+      "key": "ib-reading-gap-completion-q03",
+      "type": "mcq",
+      "prompt": "Instruction: \"NO MORE THAN TWO WORDS\". Which answer is too long?",
+      "explanationVi": "\"The old bridge\" có ba từ; \"part-time\" tính là một từ.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "the old bridge",
+      "options": [
+        "river bank",
+        "bridge",
+        "the old bridge",
+        "part-time staff"
+      ]
+    },
+    {
+      "key": "ib-reading-gap-completion-q04",
+      "type": "gap_fill",
+      "prompt": "Text: \"The team found a gold ring under the floor.\" Question: \"A gold ___ was found under the floor.\" Write one word.",
+      "explanationVi": "Chép từ \"ring\" trong bài.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": [
+        "ring"
+      ]
+    },
+    {
+      "key": "ib-reading-gap-completion-q05",
+      "type": "gap_fill",
+      "prompt": "Text: \"Lessons last forty minutes and begin at nine.\" Question: \"Each lesson takes forty ___.\" Write one word.",
+      "explanationVi": "Giữ nguyên số nhiều \"minutes\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": [
+        "minutes"
+      ]
+    }
+  ]
+}

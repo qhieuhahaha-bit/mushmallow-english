@@ -1,0 +1,135 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "reading_skill",
+  "position": 11,
+  "estMinutes": 15,
+  "tags": [
+    "tfng",
+    "mcq"
+  ],
+  "slug": "ii-reading-paraphrase",
+  "titleEn": "Recognising Paraphrase",
+  "titleVi": "Nhận ra cách diễn đạt lại",
+  "summary": "Câu hỏi hiếm khi dùng đúng từ trong bài. Nhận ra bốn kiểu viết lại giúp bạn tìm đáp án nhanh và chắc hơn.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bốn kiểu viết lại thường gặp"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Kiểu",
+        "Trong bài đọc",
+        "Trong câu hỏi"
+      ],
+      "rows": [
+        [
+          "Từ đồng nghĩa",
+          "The scheme was **abandoned**.",
+          "The project was **given up**."
+        ],
+        [
+          "Đổi loại từ",
+          "Sales **grew rapidly**.",
+          "There was **rapid growth** in sales."
+        ],
+        [
+          "Đổi cấu trúc",
+          "Farmers **use** less water.",
+          "Less water **is used** by farmers."
+        ],
+        [
+          "Phủ định từ trái nghĩa",
+          "The method is **not cheap**.",
+          "The method is **expensive**."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Phân tích một ví dụ"
+    },
+    {
+      "type": "example",
+      "en": "Few of the original houses survived the fire of 1850.",
+      "vi": "Rất ít căn nhà ban đầu còn sót lại sau trận hoả hoạn năm 1850.",
+      "highlight": [
+        "Few of the original houses",
+        "survived"
+      ],
+      "comment": "Câu hỏi có thể viết: *Most of the first buildings were destroyed in 1850.* \"Few … survived\" = \"most … were destroyed\"."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Từ nhỏ làm đổi nghĩa"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cặp dễ nhầm",
+        "Khác nhau"
+      ],
+      "rows": [
+        [
+          "few / a few",
+          "*few* = rất ít, gần như không (nghĩa tiêu cực); *a few* = một vài"
+        ],
+        [
+          "may cause / causes",
+          "*may* chỉ là khả năng"
+        ],
+        [
+          "be linked to / be caused by",
+          "có liên hệ, không khẳng định nguyên nhân"
+        ],
+        [
+          "at least 50 / up to 50",
+          "ít nhất 50 / nhiều nhất 50"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Luyện hằng ngày",
+      "text": "Sau mỗi bài luyện, chép 5 cặp \"từ trong câu hỏi – từ trong bài\". Sau vài tuần bạn sẽ thấy nhiều cặp lặp lại."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Text: \"may reduce stress\" → \"reduces stress\" là TRUE",
+      "right": "Chưa đủ: \"may\" chỉ là khả năng",
+      "explanation": "Câu hỏi khẳng định mạnh hơn bài thì không khớp."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Tìm đúng từ khoá giống hệt",
+      "right": "Tìm ý có cùng nghĩa",
+      "explanation": "Người ra đề chủ động tránh lặp từ khoá."
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "level": "advanced",
   "lessonKind": "grammar",
   "position": 13,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "participles",
     "accuracy",
@@ -92,7 +92,39 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "3. Lỗi thường gặp"
+      "text": "3. Kiểm tra nhanh trong bài viết"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Khoanh mọi cụm V-ing hoặc V3 ở **đầu câu**.",
+        "Hỏi \"ai làm việc này?\".",
+        "Nhìn chủ ngữ ngay sau dấu phẩy: có đúng là người hoặc vật đó không?"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Faced with rising costs, many families have given up their cars.",
+      "vi": "Đối mặt với chi phí tăng, nhiều gia đình đã bỏ ô tô.",
+      "highlight": [
+        "Faced with rising costs, many families"
+      ],
+      "comment": "*Many families* đối mặt với chi phí: đúng."
+    },
+    {
+      "type": "example",
+      "en": "Judging by the figures, demand has already peaked.",
+      "vi": "Xét theo số liệu, nhu cầu đã đạt đỉnh.",
+      "highlight": [
+        "Judging by the figures"
+      ],
+      "comment": "Cụm cố định như *judging by, considering, given* được chấp nhận dù không cùng chủ ngữ."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi thường gặp"
     },
     {
       "type": "mistake",
@@ -105,6 +137,18 @@
       "wrong": "Being expensive, we did not buy it.",
       "right": "Because it was expensive, we did not buy it.",
       "explanation": "Cái đắt là đồ vật, không phải we."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Looking at the graph, sales rose sharply.",
+      "right": "As the graph shows, sales rose sharply.",
+      "explanation": "*Sales* không thể \"nhìn\" biểu đồ. Lỗi này rất hay gặp ở Task 1."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Having studied abroad, the job was easy to get.",
+      "right": "Having studied abroad, she found it easy to get the job.",
+      "explanation": "Người đi học là *she*, không phải *the job*."
     }
   ]
 }

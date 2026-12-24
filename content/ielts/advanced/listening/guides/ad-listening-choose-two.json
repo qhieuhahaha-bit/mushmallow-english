@@ -1,0 +1,135 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "listening_skill",
+  "position": 12,
+  "estMinutes": 15,
+  "tags": [
+    "section:3",
+    "section:2"
+  ],
+  "slug": "ad-listening-choose-two",
+  "titleEn": "Choose TWO and Dense Discussion",
+  "titleVi": "Chọn hai đáp án trong đoạn dày thông tin",
+  "summary": "Năm lựa chọn, hai đáp án, và cả năm đều có thể được nhắc. Cách ghi nhận từng lựa chọn khi nghe.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bản chất dạng bài"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Hai câu dùng chung một bộ năm lựa chọn (A–E). Mỗi đáp án đúng được 1 điểm.",
+        "Các lựa chọn **không** được nhắc theo thứ tự A–E.",
+        "Người nói có thể nhắc đến cả năm; ba ý bị loại, nhẹ hơn hoặc thuộc về người khác."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Hệ thống đánh dấu"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ký hiệu",
+        "Khi nào"
+      ],
+      "rows": [
+        [
+          "✓",
+          "Được xác nhận rõ"
+        ],
+        [
+          "?",
+          "Được nhắc nhưng chưa rõ, chờ thêm"
+        ],
+        [
+          "✗",
+          "Bị phủ nhận hoặc chỉ là ý của người khác"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Cost wasn't really a concern, given the grant. What did hold us back was finding volunteers, and then, of course, the weather turned.",
+      "vi": "Chi phí thực ra không đáng lo vì có tài trợ. Điều cản trở chúng tôi là tìm tình nguyện viên, rồi tất nhiên thời tiết trở xấu.",
+      "highlight": [
+        "Cost wasn't really a concern",
+        "What did hold us back",
+        "the weather turned"
+      ],
+      "comment": "Câu hỏi về **hai khó khăn**: chi phí ✗, tình nguyện viên ✓, thời tiết ✓."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Câu chẻ báo đáp án"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cấu trúc",
+        "Thường báo hiệu"
+      ],
+      "rows": [
+        [
+          "What did surprise me was…",
+          "đáp án cho \"surprised\""
+        ],
+        [
+          "It wasn't X so much as Y",
+          "Y đúng, X yếu"
+        ],
+        [
+          "Not only X but Y as well",
+          "cả hai đúng"
+        ],
+        [
+          "X aside, …",
+          "X không phải ý chính"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "It wasn't the data so much as the way it was presented that let us down.",
+      "vi": "Không hẳn là do dữ liệu mà do cách trình bày khiến chúng tôi thất bại.",
+      "highlight": [
+        "so much as",
+        "the way it was presented"
+      ],
+      "comment": "Đáp án: **cách trình bày**."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chốt hai đáp án đầu tiên nghe được",
+      "right": "Giữ dấu \"?\" đến hết đoạn",
+      "explanation": "Đáp án thứ hai có thể ở cuối đoạn."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Không chắc nên bỏ cả câu",
+      "right": "Ghi hai lựa chọn chưa bị ✗",
+      "explanation": "Loại được ba ý là đủ có đáp án."
+    }
+  ]
+}

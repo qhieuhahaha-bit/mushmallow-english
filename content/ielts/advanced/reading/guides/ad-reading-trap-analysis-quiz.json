@@ -1,0 +1,123 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-reading-trap-analysis-quiz",
+  "title": "Từ giới hạn và đáp án gần đúng",
+  "focus": "mixed",
+  "lessonSlug": "ad-reading-trap-analysis",
+  "position": 13,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ad-reading-trap-analysis-q01",
+      "type": "mcq",
+      "prompt": "Text: \"The drug eased symptoms in some patients.\" Statement: \"The drug cured some patients.\"",
+      "explanationVi": "Giảm triệu chứng không loại trừ cũng không xác nhận việc khỏi bệnh.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "NOT GIVEN",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ad-reading-trap-analysis-q02",
+      "type": "mcq",
+      "prompt": "Text: \"Trade had declined long before the plague arrived.\" Statement: \"The plague caused trade to start declining.\"",
+      "explanationVi": "Suy giảm bắt đầu trước đó nên không thể do dịch bệnh.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "FALSE",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ad-reading-trap-analysis-q03",
+      "type": "mcq",
+      "prompt": "Text: \"It is among the largest libraries in Europe.\" Statement: \"It is Europe's largest library.\"",
+      "explanationVi": "\"Among the largest\" không xác nhận cũng không loại trừ vị trí số một.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "NOT GIVEN",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ad-reading-trap-analysis-q04",
+      "type": "mcq",
+      "prompt": "Text: \"Diet was one of several factors.\" Statement: \"Diet was the only factor.\"",
+      "explanationVi": "\"One of several\" trái với \"only\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "FALSE",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ad-reading-trap-analysis-q05",
+      "type": "mcq",
+      "prompt": "Text: \"The new engine is as quiet as the old one.\" Statement: \"The new engine is quieter than the old one.\"",
+      "explanationVi": "Ngang nhau thì không thể êm hơn.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "FALSE",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "ad-reading-trap-analysis-q06",
+      "type": "mcq",
+      "prompt": "Two statements can both be true, but the text does not confirm yours. The answer is",
+      "explanationVi": "Không mâu thuẫn và không được xác nhận là NOT GIVEN.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 4,
+      "answer": "NOT GIVEN",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "level": "advanced",
   "lessonKind": "grammar",
   "position": 12,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "modals",
     "speculation",
@@ -92,6 +92,70 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Thang chắc chắn về quá khứ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mức",
+        "Mẫu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "gần như chắc",
+          "must have V3",
+          "They must have known."
+        ],
+        [
+          "khá có thể",
+          "may well have V3",
+          "It may well have begun earlier."
+        ],
+        [
+          "có thể",
+          "might / could have V3",
+          "It could have been stolen."
+        ],
+        [
+          "gần như không thể",
+          "can't / couldn't have V3",
+          "He can't have seen it."
+        ],
+        [
+          "đáng lẽ (không làm)",
+          "should / ought to have V3",
+          "We should have checked."
+        ],
+        [
+          "không cần mà đã làm",
+          "needn't have V3",
+          "You needn't have waited."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The settlement may well have been abandoned because the river changed course.",
+      "vi": "Khu định cư rất có thể đã bị bỏ hoang vì dòng sông đổi hướng.",
+      "highlight": [
+        "may well have been abandoned"
+      ],
+      "comment": "Mẫu bị động: modal + have been + V3, hay gặp ở Reading Passage 3."
+    },
+    {
+      "type": "example",
+      "en": "The crisis could have been avoided had the warnings been taken seriously.",
+      "vi": "Khủng hoảng đã có thể tránh được nếu các cảnh báo được xem trọng.",
+      "highlight": [
+        "could have been avoided",
+        "had the warnings been taken"
+      ],
+      "comment": "Kết hợp với đảo ngữ điều kiện loại 3."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -105,6 +169,18 @@
       "wrong": "She can't have not seen it.",
       "right": "She must have seen it.",
       "explanation": "Tránh phủ định kép."
+    },
+    {
+      "type": "mistake",
+      "wrong": "They must had left.",
+      "right": "They must have left.",
+      "explanation": "Sau modal luôn là *have* nguyên mẫu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He mustn't have received it.",
+      "right": "He can't have received it.",
+      "explanation": "Suy đoán phủ định về quá khứ trong tiếng Anh – Anh dùng *can't have*."
     }
   ]
 }

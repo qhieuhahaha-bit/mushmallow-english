@@ -1,0 +1,112 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-listening-multiple-choice-quiz",
+  "title": "Trắc nghiệm trong bài nghe",
+  "focus": "mixed",
+  "lessonSlug": "ii-listening-multiple-choice",
+  "position": 14,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-listening-multiple-choice-q01",
+      "type": "mcq",
+      "prompt": "\"You'd think the food was the problem, but it was the noise that drove us out.\" Why did they leave?",
+      "explanationVi": "\"You'd think…\" báo điều sẽ bị phủ nhận.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "It was too loud",
+      "options": [
+        "The food was bad",
+        "It was too expensive",
+        "They were full",
+        "It was too loud"
+      ]
+    },
+    {
+      "key": "ii-listening-multiple-choice-q02",
+      "type": "mcq",
+      "prompt": "\"We looked at red and blue, but in the end we went for green.\" Which colour was chosen?",
+      "explanationVi": "\"In the end\" = quyết định cuối.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "green",
+      "options": [
+        "red",
+        "blue",
+        "green",
+        "all three"
+      ]
+    },
+    {
+      "key": "ii-listening-multiple-choice-q03",
+      "type": "mcq",
+      "prompt": "Before the recording starts, you should",
+      "explanationVi": "Ghi tắt giúp mắt đọc nhanh khi nghe.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "reduce each option to a key word",
+      "options": [
+        "choose the longest option",
+        "translate every option",
+        "close your eyes",
+        "reduce each option to a key word"
+      ]
+    },
+    {
+      "key": "ii-listening-multiple-choice-q04",
+      "type": "mcq",
+      "prompt": "\"The guide was friendly, though what impressed me most was the view.\" What did the speaker like best?",
+      "explanationVi": "\"What impressed me most\" trả lời câu hỏi \"best\".",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "the view",
+      "options": [
+        "the view",
+        "the guide",
+        "the price",
+        "the weather"
+      ]
+    },
+    {
+      "key": "ii-listening-multiple-choice-q05",
+      "type": "mcq",
+      "prompt": "An option uses exactly the same words as the recording. This option is",
+      "explanationVi": "Trùng từ không bảo đảm đúng; phải so nghĩa.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "possibly a trap",
+      "options": [
+        "always correct",
+        "always wrong",
+        "not in the test",
+        "possibly a trap"
+      ]
+    }
+  ]
+}

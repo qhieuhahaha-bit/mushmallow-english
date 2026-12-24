@@ -1,0 +1,95 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-writing-task-1-bar-chart-quiz",
+  "title": "Task 1: biểu đồ cột, làm từng bước",
+  "focus": "mixed",
+  "lessonSlug": "ib-writing-task-1-bar-chart",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Writing: định dạng và tiêu chí chấm",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"
+      },
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "Bài mẫu, số liệu và ví dụ do AI soạn mới (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-writing-task-1-bar-chart-q01",
+      "type": "mcq",
+      "prompt": "Which sentence belongs in the overview?",
+      "explanationVi": "Overview nêu ý lớn, không cần số cụ thể và không nêu ý kiến.",
+      "skillTags": [
+        "writing.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Watching TV was the most popular activity in both years.",
+      "options": [
+        "Reading was 40% in 2010.",
+        "I think TV is bad for people.",
+        "Watching TV was the most popular activity in both years.",
+        "In 2020, 45% played sport."
+      ]
+    },
+    {
+      "key": "ib-writing-task-1-bar-chart-q02",
+      "type": "mcq",
+      "prompt": "\"Video games increased ___ 20% to 50%.\"",
+      "explanationVi": "From … to …",
+      "skillTags": [
+        "writing.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "from",
+      "options": [
+        "by",
+        "at",
+        "with",
+        "from"
+      ]
+    },
+    {
+      "key": "ib-writing-task-1-bar-chart-q03",
+      "type": "mcq",
+      "prompt": "What is the best way to group this chart into two body paragraphs?",
+      "explanationVi": "Nhóm theo xu hướng giúp so sánh dễ.",
+      "skillTags": [
+        "writing.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Activities that rose and activities that fell",
+      "options": [
+        "By the alphabet",
+        "One sentence per number",
+        "Activities that rose and activities that fell",
+        "Good and bad activities"
+      ]
+    },
+    {
+      "key": "ib-writing-task-1-bar-chart-q04",
+      "type": "gap_fill",
+      "prompt": "Sport rose from 25% to 45%, so it increased by ___ percentage points. Write a number.",
+      "explanationVi": "45 − 25 = 20.",
+      "skillTags": [
+        "writing.strategy"
+      ],
+      "difficulty": 1,
+      "answer": [
+        "20",
+        "twenty"
+      ]
+    }
+  ]
+}

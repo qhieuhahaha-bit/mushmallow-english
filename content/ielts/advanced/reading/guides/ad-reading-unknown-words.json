@@ -1,0 +1,163 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "reading_skill",
+  "position": 14,
+  "estMinutes": 15,
+  "tags": [
+    "summary_completion"
+  ],
+  "slug": "ad-reading-unknown-words",
+  "titleEn": "Working Out Unfamiliar Words",
+  "titleVi": "Đoán nghĩa từ học thuật lạ",
+  "summary": "Dùng tiền tố, gốc từ và ngữ cảnh để hiểu đủ nghĩa một từ lạ mà không dừng lại lâu.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Bài đọc thường tự giải thích"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dấu hiệu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Định nghĩa trong dấu phẩy",
+          "Phytoplankton, **microscopic plants that drift in the sea**, produce oxygen."
+        ],
+        [
+          "*or* + từ dễ hơn",
+          "the cornea, **or front surface of the eye**"
+        ],
+        [
+          "*that is, in other words*",
+          "The bird is sedentary; **that is, it does not migrate**."
+        ],
+        [
+          "Trái nghĩa với *unlike, whereas*",
+          "**Unlike nocturnal species**, these hunt in daylight."
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Unlike its gregarious cousins, the leopard lives and hunts alone.",
+      "vi": "Khác với những họ hàng sống thành bầy, báo hoa mai sống và săn mồi một mình.",
+      "highlight": [
+        "gregarious",
+        "alone"
+      ],
+      "comment": "\"Unlike\" + \"alone\" → *gregarious* = sống theo bầy đàn."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Tiền tố và gốc từ đáng học"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Thành phần",
+        "Nghĩa",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "mal-",
+          "xấu, sai",
+          "malfunction, malnutrition"
+        ],
+        [
+          "sub-",
+          "dưới",
+          "subterranean, substandard"
+        ],
+        [
+          "inter- / intra-",
+          "giữa các / bên trong",
+          "international / intravenous"
+        ],
+        [
+          "-cide",
+          "giết",
+          "pesticide, insecticide"
+        ],
+        [
+          "bene-",
+          "tốt",
+          "beneficial, benefactor"
+        ],
+        [
+          "omni-",
+          "tất cả",
+          "omnivore, omnipresent"
+        ],
+        [
+          "ante- / anti-",
+          "trước / chống",
+          "antecedent / antibiotic"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Gốc từ chỉ là gợi ý",
+      "text": "*Invaluable* không phải là \"vô giá trị\" mà là \"cực kỳ quý giá\". *Inflammable* = dễ cháy. Luôn kiểm tra lại bằng ngữ cảnh."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Khi nào bỏ qua?"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Câu hỏi có hỏi đến câu chứa từ đó không? Không → **bỏ qua**.",
+        "Có → xác định loại từ và nghĩa **tích cực hay tiêu cực**. Thường vậy là đủ trả lời.",
+        "Vẫn không rõ → xem câu sau; người viết hay giải thích hoặc cho ví dụ."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The scheme proved ruinous: within a year, three of its backers were bankrupt.",
+      "vi": "Kế hoạch hoá ra tai hại: trong vòng một năm, ba nhà tài trợ đã phá sản.",
+      "highlight": [
+        "ruinous",
+        "bankrupt"
+      ],
+      "comment": "Dấu hai chấm báo phần giải thích: *ruinous* = gây thiệt hại nặng về tiền."
+    },
+    {
+      "type": "mistake",
+      "wrong": "invaluable = worthless",
+      "right": "invaluable = extremely useful",
+      "explanation": "Tiền tố in- ở đây không làm nghĩa thành \"không có giá trị\"."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dừng 2 phút vì một tên khoa học",
+      "right": "Coi tên đó là một nhãn X rồi đọc tiếp",
+      "explanation": "Tên loài hay hoá chất hiếm khi cần hiểu nghĩa."
+    }
+  ]
+}

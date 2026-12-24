@@ -4,7 +4,7 @@
   "level": "beginner",
   "lessonKind": "grammar",
   "position": 13,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "questions",
     "wh-words"
@@ -101,6 +101,89 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Trật tự từ trong câu hỏi"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ hỏi",
+        "Trợ động từ",
+        "Chủ ngữ",
+        "Động từ"
+      ],
+      "rows": [
+        [
+          "Where",
+          "do",
+          "you",
+          "live?"
+        ],
+        [
+          "When",
+          "did",
+          "she",
+          "arrive?"
+        ],
+        [
+          "Why",
+          "are",
+          "they",
+          "laughing?"
+        ],
+        [
+          "How long",
+          "have",
+          "you",
+          "studied English?"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Who called you last night?",
+      "vi": "Tối qua ai gọi cho bạn?",
+      "highlight": [
+        "Who called"
+      ],
+      "comment": "Hỏi về **chủ ngữ** thì không cần *did*."
+    },
+    {
+      "type": "example",
+      "en": "Who did you call last night?",
+      "vi": "Tối qua bạn gọi cho ai?",
+      "highlight": [
+        "did you call"
+      ],
+      "comment": "Hỏi về **tân ngữ** thì cần *did*."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "How + …",
+        "Hỏi về"
+      ],
+      "rows": [
+        [
+          "How often",
+          "tần suất: twice a week"
+        ],
+        [
+          "How far",
+          "khoảng cách: 5 km"
+        ],
+        [
+          "How much / How many",
+          "không đếm được / đếm được"
+        ],
+        [
+          "How long",
+          "thời gian: two hours"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -114,6 +197,18 @@
       "wrong": "What time you get up?",
       "right": "What time do you get up?",
       "explanation": "Cần trợ động từ do."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "explanation": "Thiếu trợ động từ *do*."
+    },
+    {
+      "type": "mistake",
+      "wrong": "How many money do you need?",
+      "right": "How much money do you need?",
+      "explanation": "*Money* không đếm được."
     }
   ]
 }

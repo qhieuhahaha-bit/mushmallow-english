@@ -14,6 +14,7 @@ import {
   IELTS_SKILL_CONTENT,
   ieltsLessons,
   ieltsPractice,
+  STRATEGY_KIND,
   ieltsTests,
   ieltsTopics,
   partNumber,
@@ -185,12 +186,46 @@ function Topics({ level }: { level: IeltsLevel }) {
 function Practice({ level, skill, focus }: { level: IeltsLevel; skill: string; focus: "reading" | "listening" }) {
   const tests = ieltsTests(level.slug, focus);
   const sets = ieltsPractice(level.slug, focus);
-  if (!sets.length && !tests.length) return <NotYet level={level} />;
+  const kind = STRATEGY_KIND[focus];
+  const strategies = ieltsLessons(level.slug, kind);
+  if (!sets.length && !tests.length && !strategies.length) return <NotYet level={level} />;
   const word = focus === "listening" ? "Part" : "Passage";
   const numbers = focus === "listening" ? [1, 2, 3, 4] : [1, 2, 3];
   const Icon = focus === "listening" ? Headphones : ListChecks;
   return (
     <div className="space-y-10">
+      {strategies.length > 0 && (
+        <section aria-labelledby="strategies" className="space-y-3">
+          <div>
+            <h2 id="strategies" className="text-xl font-semibold">
+              Cách làm từng dạng bài
+            </h2>
+            <p className="text-sm text-muted-foreground">
+              Mỗi bài có ví dụ, lỗi hay gặp và câu hỏi kiểm tra. Bốn cấp dạy các dạng khác nhau, xem thêm bên dưới.
+            </p>
+          </div>
+          <Lessons level={level} skill={skill} kind={kind} lessons={strategies} />
+          <details className="rounded-xl border bg-card p-4">
+            <summary className="cursor-pointer font-medium">Các dạng bài ở cấp khác</summary>
+            <div className="grid gap-4 pt-3 md:grid-cols-3">
+              {IELTS_LEVELS.filter((l) => l.slug !== level.slug).map((l) => (
+                <div key={l.slug} className="space-y-1">
+                  <p className="text-sm font-semibold">IELTS {l.title}</p>
+                  <ul className="space-y-1 text-sm">
+                    {ieltsLessons(l.slug, kind).map((s) => (
+                      <li key={s.slug}>
+                        <Link href={`/ielts/${l.slug}/${skill}/${s.slug}`} className="underline-offset-4 hover:underline">
+                          {s.titleVi}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </details>
+        </section>
+      )}
       <section aria-labelledby="full-tests" className="space-y-3">
         <div>
           <h2 id="full-tests" className="text-xl font-semibold">

@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "reading_skill",
+  "position": 14,
+  "estMinutes": 15,
+  "tags": [
+    "sentence_completion",
+    "summary_completion",
+    "gap_fill"
+  ],
+  "slug": "ib-reading-gap-completion",
+  "titleEn": "Completing Sentences and Notes",
+  "titleVi": "Điền từ vào câu và ghi chú",
+  "summary": "Đọc đúng giới hạn số từ, đoán loại từ cần điền và chép đúng từ trong bài.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Đọc giới hạn số từ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Hướng dẫn",
+        "Được viết",
+        "Không được viết"
+      ],
+      "rows": [
+        [
+          "ONE WORD ONLY",
+          "water",
+          "cold water"
+        ],
+        [
+          "NO MORE THAN TWO WORDS",
+          "cold water",
+          "very cold water"
+        ],
+        [
+          "ONE WORD AND/OR A NUMBER",
+          "20 / minutes / 20 minutes",
+          "20 long minutes"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Quá số từ là mất điểm",
+      "text": "Dù nghĩa đúng, viết dư một từ vẫn bị tính sai. Từ có gạch nối như *part-time* được tính là **một từ**."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Đoán loại từ trước khi tìm"
+    },
+    {
+      "type": "example",
+      "en": "The first shop opened in a small ___ near the river.",
+      "vi": "Cửa hàng đầu tiên mở trong một ___ nhỏ gần con sông.",
+      "highlight": [
+        "a small ___"
+      ],
+      "comment": "Sau \"a small\" phải là **danh từ số ít**, chỉ một nơi chốn: *building, house, street…*"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Trước chỗ trống",
+        "Loại từ cần điền"
+      ],
+      "rows": [
+        [
+          "a / an / the / this",
+          "danh từ"
+        ],
+        [
+          "to / can / will",
+          "động từ nguyên mẫu"
+        ],
+        [
+          "very / is / became",
+          "tính từ"
+        ],
+        [
+          "many / several / these",
+          "danh từ số nhiều"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Các bước làm"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Khoanh giới hạn số từ.",
+        "Đoán loại từ và ý nghĩa (người, nơi chốn, số, vật liệu…).",
+        "Quét bài bằng những từ quanh chỗ trống.",
+        "**Chép nguyên từ trong bài**, không đổi dạng, rồi đọc lại cả câu xem có đúng ngữ pháp không."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Text: Visitors must leave their bags in the lockers beside the entrance.",
+      "vi": "Bài đọc: Khách tham quan phải để túi trong các tủ khoá cạnh lối vào.",
+      "highlight": [
+        "lockers"
+      ],
+      "comment": "Câu hỏi: *Bags have to be put in the ___.* Đáp án: **lockers** (giữ nguyên số nhiều như trong bài)."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Bags have to be put in the locker. (bài ghi \"lockers\")",
+      "right": "lockers",
+      "explanation": "Thiếu -s là sai đáp án."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chỗ trống sau \"the\" mà lại điền \"the lockers\"",
+      "right": "lockers",
+      "explanation": "Đừng chép lại từ đã có sẵn trong câu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Tự nghĩ ra từ đồng nghĩa như \"cupboards\"",
+      "right": "Chép đúng từ trong bài: lockers",
+      "explanation": "Đề yêu cầu chọn từ **from the passage**."
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 
-import { ieltsLessons, ieltsPractice, ieltsSkillCount, ieltsTests, ieltsTopics, partNumber } from "@/lib/content/ielts";
+import { ieltsLessons, ieltsPractice, ieltsSkillCount, ieltsTests, ieltsTopics, partNumber, STRATEGY_KIND, strategyPractice } from "@/lib/content/ielts";
 import { getBundle, toPublicQuestion } from "@/lib/content/repository";
 import { isKeyText, multiSet, toggleChoice } from "@/lib/content/multi-select";
 import { questionSchema } from "@/lib/content/schema";
@@ -293,5 +293,26 @@ describe("flashcard scheduling (FSRS)", () => {
   it("formats the time until the next review in Vietnamese", () => {
     expect(formatInterval("2026-12-01T08:10:00Z", now)).toBe("10 phút nữa");
     expect(formatInterval("2026-12-04T08:00:00Z", now)).toBe("3 ngày nữa");
+  });
+});
+
+describe("IELTS strategy lessons", () => {
+  const levels = ["beginner", "intermediate", "upper-intermediate", "advanced"] as const;
+
+  it("every level has Reading and Listening strategies, each with a quiz", () => {
+    for (const level of levels)
+      for (const kind of Object.values(STRATEGY_KIND)) {
+        const lessons = ieltsLessons(level, kind);
+        expect(lessons.length, `${level} ${kind}`).toBeGreaterThanOrEqual(4);
+        for (const l of lessons) expect(getBundle().exercises.some((e) => e.lessonSlug === l.slug), l.slug).toBe(true);
+      }
+  });
+
+  it("links a strategy to practice sets that use its question type or part", () => {
+    for (const level of levels)
+      for (const l of Object.values(STRATEGY_KIND).flatMap((k) => ieltsLessons(level, k))) {
+        if (l.tags.includes("format")) continue;
+        expect(strategyPractice(l).length, l.slug).toBeGreaterThan(0);
+      }
   });
 });

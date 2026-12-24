@@ -1,0 +1,124 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "slug": "iu-reading-yes-no-not-given-quiz",
+  "title": "Yes / No / Not Given: quan điểm người viết",
+  "focus": "mixed",
+  "lessonSlug": "iu-reading-yes-no-not-given",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-reading-yes-no-not-given-q01",
+      "type": "mcq",
+      "prompt": "Text: \"It is often said that children learn languages effortlessly. Anyone who has watched a toddler struggle for a word will doubt it.\" The writer thinks children learn languages without effort.",
+      "explanationVi": "Câu sau thể hiện sự nghi ngờ của người viết.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "NO",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "iu-reading-yes-no-not-given-q02",
+      "type": "mcq",
+      "prompt": "Text: \"Tourism brings money, and few would deny that. Whether it brings happiness is another matter.\" The writer accepts that tourism has economic benefits.",
+      "explanationVi": "\"Few would deny that\" cho thấy người viết đồng ý.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "YES",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "iu-reading-yes-no-not-given-q03",
+      "type": "mcq",
+      "prompt": "Text: \"Supporters say the dam will create 2,000 jobs.\" The writer believes the dam will create 2,000 jobs.",
+      "explanationVi": "Đây là ý của người ủng hộ; không biết người viết nghĩ gì.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "NOT GIVEN",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "iu-reading-yes-no-not-given-q04",
+      "type": "mcq",
+      "prompt": "Text: \"The theory, elegant as it is, rests on very little data.\" The writer thinks the theory is poorly supported.",
+      "explanationVi": "\"Rests on very little data\" = thiếu cơ sở.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "YES",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ]
+    },
+    {
+      "key": "iu-reading-yes-no-not-given-q05",
+      "type": "mcq",
+      "prompt": "Which phrase signals the writer's own view?",
+      "explanationVi": "\"Hardly convincing\" là đánh giá của người viết.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "This argument is hardly convincing",
+      "options": [
+        "This argument is hardly convincing",
+        "It was once believed that",
+        "According to Brown",
+        "Some experts claim"
+      ]
+    },
+    {
+      "key": "iu-reading-yes-no-not-given-q06",
+      "type": "mcq",
+      "prompt": "Text: \"A ban would be a mistake.\" The writer supports a ban.",
+      "explanationVi": "Gọi lệnh cấm là sai lầm tức là phản đối.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "NO",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ]
+    }
+  ]
+}

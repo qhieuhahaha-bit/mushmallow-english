@@ -1,3 +1,5 @@
+import { RichText } from "./rich-text";
+
 export function DataTable({ caption, headers, rows }: { caption?: string; headers: string[]; rows: string[][] }) {
   return (
     <div className="overflow-x-auto rounded-xl border bg-card">
@@ -19,7 +21,7 @@ export function DataTable({ caption, headers, rows }: { caption?: string; header
             <tr key={i} className="border-t">
               {row.map((cell, j) => (
                 <td key={j} className="px-4 py-2.5 align-top leading-relaxed">
-                  {cell}
+                  <RichText text={cell} />
                 </td>
               ))}
             </tr>

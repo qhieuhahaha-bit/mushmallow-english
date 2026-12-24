@@ -1,0 +1,151 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "reading_skill",
+  "position": 12,
+  "estMinutes": 15,
+  "tags": [
+    "tfng",
+    "summary_completion"
+  ],
+  "slug": "ib-reading-skimming-scanning",
+  "titleEn": "Skimming and Scanning",
+  "titleVi": "Đọc lướt lấy ý và đọc quét tìm chi tiết",
+  "summary": "Hai cách đọc nhanh dùng cho gần như mọi câu hỏi: skimming để nắm ý chính, scanning để tìm đúng chi tiết.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Khác nhau ở đâu?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cách đọc",
+        "Mục đích",
+        "Mắt nhìn vào đâu"
+      ],
+      "rows": [
+        [
+          "Skimming",
+          "Biết đoạn văn nói về gì",
+          "Tiêu đề, câu đầu, câu cuối, từ lặp lại nhiều lần"
+        ],
+        [
+          "Scanning",
+          "Tìm một chi tiết",
+          "Số, năm, tên riêng (chữ hoa), từ trong ngoặc kép"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Skimming: thử với một đoạn"
+    },
+    {
+      "type": "example",
+      "en": "Bees do much more than make honey. As they fly from flower to flower, they carry pollen, and this helps many fruit plants to grow. Without bees, farmers would lose a large part of their crops.",
+      "vi": "Ong làm được nhiều điều hơn là tạo ra mật. Khi bay từ hoa này sang hoa khác, chúng mang theo phấn hoa, và điều này giúp nhiều cây ăn quả phát triển. Không có ong, nông dân sẽ mất phần lớn mùa màng.",
+      "highlight": [
+        "do much more than make honey",
+        "helps many fruit plants",
+        "farmers would lose"
+      ],
+      "comment": "Chỉ cần câu đầu và vài từ chính là đủ biết ý chính: **ong quan trọng với cây trồng**."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Scanning: chọn từ khoá để tìm"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Dễ tìm nhất**: số, năm, tên người, tên nơi chốn, vì chúng không đổi dạng.",
+        "**Tìm được**: danh từ cụ thể như *hospital, battery, whale*.",
+        "**Khó tìm**: từ chung chung như *important, people, change*. Đừng dùng các từ này để quét."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "In 1903, Marie Curie became the first woman to win a Nobel Prize.",
+      "vi": "Năm 1903, Marie Curie trở thành người phụ nữ đầu tiên giành giải Nobel.",
+      "highlight": [
+        "1903",
+        "Marie Curie",
+        "Nobel Prize"
+      ],
+      "comment": "Ba \"mỏ neo\" giúp mắt dừng lại ngay."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Từ trong câu hỏi thường được viết lại"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Trong câu hỏi",
+        "Trong bài đọc"
+      ],
+      "rows": [
+        [
+          "children",
+          "young people, boys and girls"
+        ],
+        [
+          "expensive",
+          "cost a lot, high prices"
+        ],
+        [
+          "begin",
+          "start, open, be founded"
+        ],
+        [
+          "more than half",
+          "the majority, 60%"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Quy tắc hai bước",
+      "text": "Quét bằng **tên hoặc số** để đến đúng chỗ, sau đó **đọc kỹ** cả câu trước và câu sau. Chỉ quét mà không đọc kỹ rất dễ chọn nhầm."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "5. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Thấy một từ giống hệt câu hỏi là chọn luôn",
+      "right": "Đọc cả câu để kiểm tra nghĩa",
+      "explanation": "Đề thường cố ý lặp từ ở chỗ không phải đáp án."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dừng lại tra từng từ mới",
+      "right": "Bỏ qua nếu vẫn hiểu ý câu",
+      "explanation": "Không cần hiểu hết mọi từ mới trả lời được."
+    }
+  ]
+}

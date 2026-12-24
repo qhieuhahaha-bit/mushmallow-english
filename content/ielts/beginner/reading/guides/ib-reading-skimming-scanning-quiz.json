@@ -1,0 +1,112 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-reading-skimming-scanning-quiz",
+  "title": "Đọc lướt lấy ý và đọc quét tìm chi tiết",
+  "focus": "mixed",
+  "lessonSlug": "ib-reading-skimming-scanning",
+  "position": 12,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-reading-skimming-scanning-q01",
+      "type": "mcq",
+      "prompt": "You want to know the main idea of a paragraph. What do you do?",
+      "explanationVi": "Muốn lấy ý chính thì đọc lướt câu đầu và câu cuối.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Skim the first and last sentences",
+      "options": [
+        "Skim the first and last sentences",
+        "Scan for numbers",
+        "Read every word twice",
+        "Look only at names"
+      ]
+    },
+    {
+      "key": "ib-reading-skimming-scanning-q02",
+      "type": "mcq",
+      "prompt": "Which word is the easiest to scan for?",
+      "explanationVi": "Tên riêng viết hoa và không bị đổi dạng.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "Tokyo",
+      "options": [
+        "Tokyo",
+        "important",
+        "people",
+        "good"
+      ]
+    },
+    {
+      "key": "ib-reading-skimming-scanning-q03",
+      "type": "mcq",
+      "prompt": "Question: \"Why was the ticket expensive?\" Which words might you see in the text?",
+      "explanationVi": "\"Cost a lot\" cùng nghĩa với \"expensive\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "the ticket cost a lot",
+      "options": [
+        "the ticket cost a lot",
+        "the ticket was cheap",
+        "the ticket was lost",
+        "the ticket was new"
+      ]
+    },
+    {
+      "key": "ib-reading-skimming-scanning-q04",
+      "type": "mcq",
+      "prompt": "Text: \"The bridge is 300 metres long. Around 5,000 cars cross it every day.\" How many cars use the bridge daily?",
+      "explanationVi": "300 là chiều dài; 5.000 là số xe mỗi ngày.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "5,000",
+      "options": [
+        "300",
+        "5,000",
+        "5,300",
+        "500"
+      ]
+    },
+    {
+      "key": "ib-reading-skimming-scanning-q05",
+      "type": "mcq",
+      "prompt": "Text: \"The school began with 20 pupils. Today the majority of its 400 pupils are girls.\" Which is true?",
+      "explanationVi": "\"The majority\" nghĩa là hơn một nửa.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "More than half of the pupils are girls",
+      "options": [
+        "More than half of the pupils are girls",
+        "All pupils are girls",
+        "There are 20 girls",
+        "Boys are not allowed"
+      ]
+    }
+  ]
+}

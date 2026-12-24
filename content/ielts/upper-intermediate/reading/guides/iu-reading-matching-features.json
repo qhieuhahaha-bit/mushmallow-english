@@ -1,0 +1,122 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "reading_skill",
+  "position": 12,
+  "estMinutes": 15,
+  "tags": [
+    "matching_features"
+  ],
+  "slug": "iu-reading-matching-features",
+  "titleEn": "Matching Features: People and Theories",
+  "titleVi": "Nối phát biểu với người hoặc nhóm",
+  "summary": "Nối nhận định với nhà nghiên cứu, giai đoạn hoặc loại vật: cách lập bảng tên và tránh nhầm người.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Luật của dạng bài"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Danh sách lựa chọn (A, B, C…) là tên người, giai đoạn, địa điểm hoặc loại.",
+        "Một lựa chọn **có thể dùng nhiều lần**, và có lựa chọn **không dùng** (đề ghi *NB You may use any letter more than once*).",
+        "Câu hỏi không theo thứ tự bài, nhưng **tên trong danh sách** thường theo thứ tự xuất hiện."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Các bước làm"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Quét và **khoanh mọi chỗ** xuất hiện của từng tên. Một người thường xuất hiện ở hai chỗ xa nhau.",
+        "Đọc quanh mỗi tên, ghi 3–5 từ tóm ý người đó nghĩ gì.",
+        "Đọc câu hỏi và ghép với phần tóm ý, không đọc lại cả bài."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Bẫy: ai nói điều đó?"
+    },
+    {
+      "type": "example",
+      "en": "Okafor's data, which Lindqvist dismissed as incomplete, have since been confirmed by two further surveys.",
+      "vi": "Dữ liệu của Okafor, bị Lindqvist bác bỏ là chưa đầy đủ, về sau đã được hai khảo sát khác xác nhận.",
+      "highlight": [
+        "Okafor's data",
+        "Lindqvist dismissed"
+      ],
+      "comment": "*Criticised the work of another researcher* → **Lindqvist**, dù câu bắt đầu bằng tên Okafor."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cấu trúc",
+        "Cẩn thận vì"
+      ],
+      "rows": [
+        [
+          "X, whose work Y criticised",
+          "Y là người phê bình"
+        ],
+        [
+          "X was challenged by Y",
+          "bị động: Y là người phản bác"
+        ],
+        [
+          "Unlike X, Y held that…",
+          "ý kiến theo sau là của Y"
+        ],
+        [
+          "he, she, the latter, her colleague",
+          "phải tìm lại tên phía trước"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "*the former* và *the latter*",
+      "text": "Với hai tên vừa nhắc, **the former** = người thứ nhất, **the latter** = người thứ hai."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Gặp tên gần nhất là chọn",
+      "right": "Xác định chủ ngữ của động từ *argue, reject, find*",
+      "explanation": "Câu học thuật hay chèn thêm một tên khác ở giữa."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Nghĩ mỗi tên dùng đúng một lần",
+      "right": "Đọc lại hướng dẫn",
+      "explanation": "Có tên dùng hai lần và có tên không dùng."
+    }
+  ]
+}

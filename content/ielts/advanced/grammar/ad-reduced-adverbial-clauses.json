@@ -4,7 +4,7 @@
   "level": "advanced",
   "lessonKind": "grammar",
   "position": 14,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "reduction",
     "adverbial clauses",
@@ -82,6 +82,63 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Bảng rút gọn đầy đủ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mệnh đề gốc",
+        "Rút gọn"
+      ],
+      "rows": [
+        [
+          "While she was working abroad, …",
+          "While working abroad, …"
+        ],
+        [
+          "When it is heated, …",
+          "When heated, …"
+        ],
+        [
+          "After he had finished, …",
+          "After finishing / Having finished, …"
+        ],
+        [
+          "Although it was criticised, …",
+          "Although criticised, …"
+        ],
+        [
+          "If it is necessary, …",
+          "If necessary, …"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Although widely criticised at the time, the reform is now regarded as a success.",
+      "vi": "Dù bị chỉ trích rộng rãi vào thời điểm đó, cuộc cải cách nay được coi là thành công.",
+      "highlight": [
+        "Although widely criticised at the time"
+      ],
+      "comment": "Lược *it was*; chủ ngữ hai vế cùng là *the reform*."
+    },
+    {
+      "type": "example",
+      "en": "Once established, such habits are difficult to break.",
+      "vi": "Một khi đã hình thành, những thói quen như vậy khó bỏ.",
+      "highlight": [
+        "Once established"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Điều kiện bắt buộc",
+      "text": "Chủ ngữ bị lược phải **trùng** với chủ ngữ mệnh đề chính. Nếu không, bạn tạo ra bổ ngữ treo."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -95,6 +152,18 @@
       "wrong": "If using carefully, the tool is safe.",
       "right": "If used carefully, the tool is safe.",
       "explanation": "Công cụ được dùng nên là bị động."
+    },
+    {
+      "type": "mistake",
+      "wrong": "While walking home, it started to rain.",
+      "right": "While I was walking home, it started to rain.",
+      "explanation": "*It* không phải người đang đi bộ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "When was heated, the metal expands.",
+      "right": "When heated, the metal expands.",
+      "explanation": "Lược cả chủ ngữ và *be*."
     }
   ]
 }

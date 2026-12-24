@@ -1,0 +1,164 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "reading_skill",
+  "position": 13,
+  "estMinutes": 15,
+  "tags": [
+    "tfng",
+    "ynng",
+    "matching_info"
+  ],
+  "slug": "ad-reading-trap-analysis",
+  "titleEn": "Qualifiers and Near-Miss Answers",
+  "titleVi": "Từ giới hạn và đáp án gần đúng",
+  "summary": "Từ band 7 lên 8+, lỗi thường nằm ở một từ: phạm vi, mức độ, thời điểm hoặc quan hệ nhân quả.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Sáu chỗ lệch nhỏ mà quan trọng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Loại lệch",
+        "Bài đọc",
+        "Câu cho sẵn (không khớp)"
+      ],
+      "rows": [
+        [
+          "Phạm vi",
+          "most coastal towns",
+          "all coastal towns"
+        ],
+        [
+          "Mức độ",
+          "contributed to the decline",
+          "was the sole cause of the decline"
+        ],
+        [
+          "Thời điểm",
+          "had begun before the war",
+          "began as a result of the war"
+        ],
+        [
+          "Chắc chắn",
+          "may have been used as",
+          "was used as"
+        ],
+        [
+          "So sánh",
+          "as fast as",
+          "faster than"
+        ],
+        [
+          "Đối tượng",
+          "those who completed the course",
+          "those who enrolled"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Khi nào lệch thành FALSE, khi nào NOT GIVEN?"
+    },
+    {
+      "type": "example",
+      "en": "Rising rents contributed to the closure of several theatres.",
+      "vi": "Tiền thuê tăng góp phần khiến một số nhà hát đóng cửa.",
+      "highlight": [
+        "contributed to",
+        "several"
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu cho sẵn",
+        "Đáp án",
+        "Lý do"
+      ],
+      "rows": [
+        [
+          "Rising rents played a part in theatre closures.",
+          "TRUE",
+          "\"contributed to\""
+        ],
+        [
+          "Rising rents were the only reason theatres closed.",
+          "FALSE",
+          "\"contributed to\" cho thấy còn yếu tố khác"
+        ],
+        [
+          "Rising rents were the main reason theatres closed.",
+          "NOT GIVEN",
+          "Không nói yếu tố nào lớn nhất"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Phép thử",
+      "text": "Hỏi: \"Hai câu có thể **cùng đúng** không?\" Không thể → FALSE. Có thể nhưng bài không xác nhận → NOT GIVEN."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. So sánh ẩn"
+    },
+    {
+      "type": "example",
+      "en": "The northern route was shorter but no safer.",
+      "vi": "Tuyến phía bắc ngắn hơn nhưng không an toàn hơn.",
+      "highlight": [
+        "no safer"
+      ],
+      "comment": "\"No safer\" = độ an toàn không hơn. Câu \"The northern route was more dangerous\" → NOT GIVEN."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Sổ lỗi cho người nhắm band 8"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Ghi lại nguyên văn câu hỏi sai và câu trong bài.",
+        "Khoanh **đúng một từ** tạo ra khác biệt.",
+        "Xếp vào một trong sáu loại ở bảng trên.",
+        "Sau 5 đề, xem loại nào chiếm nhiều nhất và luyện riêng loại đó."
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"one of the oldest\" → \"the oldest\" là TRUE",
+      "right": "Không khớp: *one of* chỉ nói nằm trong nhóm lâu đời nhất",
+      "explanation": "Kiểm tra mọi dạng so sánh nhất."
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"had already begun\" → bắt đầu do sự kiện đó",
+      "right": "Đã bắt đầu **trước** sự kiện đó",
+      "explanation": "Thì quá khứ hoàn thành quyết định thứ tự."
+    }
+  ]
+}

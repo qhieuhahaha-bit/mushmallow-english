@@ -27,6 +27,8 @@ import {
   ieltsPractice,
   ieltsTests,
   ieltsTopics,
+  STRATEGY_KIND,
+  strategyPractice,
   type IeltsTest,
   type IeltsTopic,
 } from "@/lib/content/ielts";
@@ -52,7 +54,7 @@ export function generateStaticParams() {
             ]
           : c.kind === "topics"
             ? ieltsTopics(level.slug).map((t) => t.topic.slug)
-            : [...ieltsPractice(level.slug, c.focus), ...ieltsTests(level.slug, c.focus)].map((e) => e.slug);
+            : [...ieltsLessons(level.slug, STRATEGY_KIND[c.focus]), ...ieltsPractice(level.slug, c.focus), ...ieltsTests(level.slug, c.focus)].map((e) => e.slug);
       return slugs.map((slug) => ({ level: level.slug, skill: skill.slug, slug }));
     }),
   );
@@ -85,6 +87,9 @@ async function resolve(props: Props): Promise<Resolved | null> {
     const topic = ieltsTopics(level.slug).find((t) => t.topic.slug === params.slug);
     return topic ? { level, skill, kind: "topic", topic } : null;
   }
+  const strategies = ieltsLessons(level.slug, STRATEGY_KIND[c.focus]);
+  const strategy = strategies.find((l) => l.slug === params.slug);
+  if (strategy) return { level, skill, kind: "lesson", lesson: strategy, siblings: strategies };
   const exercise = ieltsPractice(level.slug, c.focus).find((e) => e.slug === params.slug);
   if (exercise) return { level, skill, kind: "practice", exercise };
   const test = ieltsTests(level.slug, c.focus).find((t) => t.slug === params.slug);
@@ -132,6 +137,7 @@ function LessonView({ r }: { r: Extract<Resolved, { kind: "lesson" }> }) {
   const prev = siblings[i - 1];
   const next = siblings[i + 1];
   const quizzes = ieltsLessonQuizzes(lesson.slug);
+  const practice = strategyPractice(lesson);
   const href = (slug: string) => `/ielts/${level.slug}/${skill.slug}/${slug}`;
 
   return (
@@ -172,6 +178,26 @@ function LessonView({ r }: { r: Extract<Resolved, { kind: "lesson" }> }) {
           <ExerciseRunner slug={q.slug} questions={publicQuestions(q)} />
         </section>
       ))}
+
+      {practice.length > 0 && (
+        <section aria-labelledby="apply" className="space-y-3">
+          <h2 id="apply" className="text-xl font-semibold">
+            Áp dụng vào bài luyện
+          </h2>
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {practice.map((e) => (
+              <li key={e.slug}>
+                <Button asChild variant="outline" className="h-auto w-full justify-between py-3 text-left whitespace-normal">
+                  <Link href={href(e.slug)}>
+                    <span lang="en">{e.title}</span>
+                    <ArrowRight aria-hidden />
+                  </Link>
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section aria-label="Tiến độ" className="flex flex-wrap items-center gap-3 rounded-xl border bg-card p-5">
         <Suspense fallback={<Skeleton className="h-10 w-56" />}>

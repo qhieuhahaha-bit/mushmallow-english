@@ -1,0 +1,218 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "advanced",
+  "lessonKind": "writing_guide",
+  "position": 11,
+  "estMinutes": 25,
+  "tags": [
+    "writing",
+    "task 1",
+    "mixed charts"
+  ],
+  "slug": "ad-writing-task-1-mixed-charts",
+  "titleEn": "Task 1: Combining Two Visuals",
+  "titleVi": "Task 1: kết hợp hai biểu đồ",
+  "summary": "Tìm mối liên hệ giữa hai hình, viết overview tổng hợp và dẫn số có chọn lọc.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Writing: định dạng và tiêu chí chấm",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing"
+      },
+      {
+        "title": "British Council – IELTS Writing test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/writing"
+      },
+      {
+        "title": "Bài mẫu, số liệu và ví dụ do AI soạn mới (không sao chép đề thật)"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Đề bài"
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Task 1",
+      "text": "**The table shows how electricity was generated in one country in 2005 and 2023, and the chart shows the average household price of electricity in the same years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.**"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Source",
+        "2005 (%)",
+        "2023 (%)"
+      ],
+      "rows": [
+        [
+          "Coal",
+          "52",
+          "14"
+        ],
+        [
+          "Gas",
+          "28",
+          "31"
+        ],
+        [
+          "Nuclear",
+          "15",
+          "13"
+        ],
+        [
+          "Wind and solar",
+          "5",
+          "42"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Year",
+        "Average price (cents per unit)"
+      ],
+      "rows": [
+        [
+          "2005",
+          "12"
+        ],
+        [
+          "2011",
+          "16"
+        ],
+        [
+          "2017",
+          "21"
+        ],
+        [
+          "2023",
+          "18"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Tư duy tổng hợp"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mỗi hình có **một thông điệp**: (1) than nhường chỗ cho gió và mặt trời; (2) giá tăng đến 2017 rồi giảm.",
+        "**Đặt cạnh nhau** nhưng không khẳng định nhân quả: dùng *over the same period, meanwhile*, **không** dùng *because of this*."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Bài mẫu"
+    },
+    {
+      "type": "example",
+      "en": "The table compares the sources of one country's electricity in 2005 and 2023, while the chart traces the average price paid by households between those years.",
+      "vi": "Bảng so sánh các nguồn điện của một nước năm 2005 và 2023, còn biểu đồ cho thấy diễn biến giá trung bình mà hộ gia đình trả giữa hai năm đó.",
+      "highlight": [
+        "while the chart traces"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Overall, the country moved decisively away from coal and towards renewable energy, which had become its leading source by the end of the period. Over the same years, electricity became more expensive, although prices had begun to ease by 2023.",
+      "vi": "Nhìn chung, nước này rời bỏ than đá một cách dứt khoát để chuyển sang năng lượng tái tạo, nguồn dẫn đầu vào cuối giai đoạn. Cũng trong thời gian ấy, điện đắt hơn, dù giá đã bắt đầu hạ vào năm 2023.",
+      "highlight": [
+        "moved decisively away from",
+        "Over the same years",
+        "had begun to ease"
+      ],
+      "comment": "Một câu cho mỗi hình, nối bằng thời gian chứ không bằng nhân quả."
+    },
+    {
+      "type": "example",
+      "en": "In 2005, more than half of all electricity (52%) came from coal, whereas wind and solar combined contributed a mere 5%. By 2023, this picture had been almost entirely reversed: coal had shrunk to 14%, and the share of renewables had increased more than eightfold to 42%. The other two sources changed little by comparison, with gas edging up from 28% to 31% and nuclear power slipping from 15% to 13%.",
+      "vi": "Năm 2005, hơn một nửa lượng điện (52%) đến từ than, trong khi gió và mặt trời cộng lại chỉ góp 5%. Đến 2023, bức tranh gần như đảo ngược hoàn toàn: than co lại còn 14%, còn tỉ trọng năng lượng tái tạo tăng hơn tám lần lên 42%. Hai nguồn còn lại thay đổi ít hơn, với khí đốt nhích từ 28% lên 31% và điện hạt nhân giảm nhẹ từ 15% xuống 13%.",
+      "highlight": [
+        "a mere 5%",
+        "almost entirely reversed",
+        "more than eightfold",
+        "edging up"
+      ],
+      "comment": "42 : 5 = 8,4 nên viết \"more than eightfold\"."
+    },
+    {
+      "type": "example",
+      "en": "Prices followed a less straightforward path. Having stood at 12 cents per unit in 2005, the average climbed steadily to a peak of 21 cents in 2017, an increase of 75%. It then fell back to 18 cents in 2023, which was nevertheless half as high again as the original figure.",
+      "vi": "Giá đi theo con đường ít thẳng hơn. Từ mức 12 xu mỗi đơn vị năm 2005, giá trung bình tăng đều lên đỉnh 21 xu năm 2017, tức tăng 75%. Sau đó giá lùi về 18 xu năm 2023, dù vậy vẫn cao gấp rưỡi con số ban đầu.",
+      "highlight": [
+        "Having stood at",
+        "a peak of 21 cents",
+        "half as high again as"
+      ],
+      "comment": "21/12 = 1,75; 18/12 = 1,5."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Bài tham khảo",
+      "text": "Do AI soạn theo tiêu chí công khai, chưa được giám khảo chấm."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Diễn đạt chính xác ở trình độ cao"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ý",
+        "Cách nói"
+      ],
+      "rows": [
+        [
+          "chỉ vỏn vẹn",
+          "a mere 5%"
+        ],
+        [
+          "nhích lên / xuống",
+          "edge up / slip"
+        ],
+        [
+          "gấp rưỡi",
+          "half as high again as; one and a half times"
+        ],
+        [
+          "tăng gấp tám",
+          "increase eightfold"
+        ],
+        [
+          "lần lượt",
+          "31% and 13% **respectively**"
+        ],
+        [
+          "nhường vị trí",
+          "be overtaken by; give way to"
+        ]
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "Prices rose because the country used more wind power.",
+      "right": "Over the same period, prices rose.",
+      "explanation": "Hai hình không chứng minh quan hệ nhân quả."
+    },
+    {
+      "type": "mistake",
+      "wrong": "increased eight times to 42% (từ 5%)",
+      "right": "increased more than eightfold to 42%",
+      "explanation": "*Eightfold* rõ nghĩa và gọn hơn."
+    }
+  ]
+}

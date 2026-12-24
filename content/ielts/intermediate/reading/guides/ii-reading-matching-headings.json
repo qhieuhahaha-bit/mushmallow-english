@@ -1,0 +1,124 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "reading_skill",
+  "position": 12,
+  "estMinutes": 18,
+  "tags": [
+    "matching_headings"
+  ],
+  "slug": "ii-reading-matching-headings",
+  "titleEn": "Matching Headings",
+  "titleVi": "Nối tiêu đề với đoạn văn",
+  "summary": "Chọn tiêu đề tóm tắt cả đoạn, không phải tiêu đề chỉ trùng một chi tiết.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Luật của dạng bài"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Số tiêu đề luôn **nhiều hơn** số đoạn, nên sẽ có tiêu đề thừa.",
+        "Mỗi tiêu đề chỉ dùng **một lần**.",
+        "Tiêu đề được đánh số La Mã nhỏ (i, ii, iii…); bạn ghi số đó, không chép cả tiêu đề.",
+        "Danh sách tiêu đề nằm **trước** bài đọc trong đề, nên hãy làm dạng này trước các dạng khác của bài."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Các bước làm"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Đọc nhanh danh sách tiêu đề, gạch chân 1–2 từ quyết định trong mỗi tiêu đề.",
+        "Đọc một đoạn, **chưa nhìn tiêu đề**, tự nói ý chính trong 5–7 từ.",
+        "Tìm tiêu đề giống ý của bạn nhất. Nếu phân vân giữa hai, ghi cả hai và đi tiếp.",
+        "Làm đoạn dễ trước; tiêu đề đã dùng thì gạch bỏ."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Ví dụ: chi tiết và ý chính"
+    },
+    {
+      "type": "example",
+      "en": "At first, the new trams were empty. Many residents complained about the noise, and shopkeepers feared that they would lose customers. Within two years, however, passenger numbers had doubled, and the same shopkeepers were asking for more stops.",
+      "vi": "Lúc đầu, tàu điện mới vắng khách. Nhiều người dân phàn nàn về tiếng ồn, và các chủ cửa hàng sợ mất khách. Tuy nhiên, trong vòng hai năm, lượng khách tăng gấp đôi, và chính các chủ cửa hàng ấy lại xin thêm điểm dừng.",
+      "highlight": [
+        "At first",
+        "however",
+        "asking for more stops"
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tiêu đề",
+        "Chọn?",
+        "Vì sao"
+      ],
+      "rows": [
+        [
+          "Complaints about noise",
+          "Không",
+          "Chỉ là một chi tiết ở câu 2"
+        ],
+        [
+          "A change in public opinion",
+          "**Có**",
+          "Bao trùm cả đoạn: phản đối rồi ủng hộ"
+        ],
+        [
+          "The cost of building trams",
+          "Không",
+          "Không được nhắc đến"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Chú ý từ chuyển ý",
+      "text": "Sau **however, but, yet, in fact, today** thường là ý chính thật sự của đoạn. Câu đầu đôi khi chỉ là phần dẫn."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chọn tiêu đề vì có từ giống trong đoạn",
+      "right": "Kiểm tra tiêu đề có bao trùm cả đoạn không",
+      "explanation": "Tiêu đề bẫy thường lặp lại một từ nổi bật."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chỉ đọc câu đầu của mỗi đoạn",
+      "right": "Đọc câu đầu, câu cuối và chỗ có từ chuyển ý",
+      "explanation": "Ý chính có thể nằm giữa hoặc cuối đoạn."
+    }
+  ]
+}

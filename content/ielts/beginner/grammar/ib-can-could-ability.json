@@ -4,7 +4,7 @@
   "level": "beginner",
   "lessonKind": "grammar",
   "position": 15,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "modals",
     "can",
@@ -83,6 +83,64 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Cấu trúc và câu hỏi"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dạng",
+        "Can",
+        "Could"
+      ],
+      "rows": [
+        [
+          "Khẳng định",
+          "I can swim.",
+          "I could swim at six."
+        ],
+        [
+          "Phủ định",
+          "I can't swim.",
+          "I couldn't swim then."
+        ],
+        [
+          "Câu hỏi",
+          "Can you swim?",
+          "Could you swim at six?"
+        ],
+        [
+          "Tương lai",
+          "I will be able to swim soon.",
+          "(không dùng could)"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "I couldn't find my keys this morning, so I was late.",
+      "vi": "Sáng nay tôi không tìm được chìa khoá nên bị muộn.",
+      "highlight": [
+        "couldn't find"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Was the shop open? – Yes, and I was able to buy the last ticket.",
+      "vi": "Cửa hàng có mở không? – Có, và tôi đã mua được tấm vé cuối cùng.",
+      "highlight": [
+        "was able to buy"
+      ],
+      "comment": "Làm được việc gì trong **một lần cụ thể** ở quá khứ: dùng *was/were able to* hoặc *managed to*, không dùng *could*."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Dùng trong Speaking",
+      "text": "*I can cook simple dishes, but I can't bake.* Nói cả điều làm được và chưa làm được để câu trả lời dài hơn."
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -96,6 +154,12 @@
       "wrong": "He cans play chess.",
       "right": "He can play chess.",
       "explanation": "Can không thêm s."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I will can drive next year.",
+      "right": "I will be able to drive next year.",
+      "explanation": "Không dùng *will can*."
     }
   ]
 }

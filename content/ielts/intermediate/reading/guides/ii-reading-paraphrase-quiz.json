@@ -1,0 +1,125 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-reading-paraphrase-quiz",
+  "title": "Nhận ra cách diễn đạt lại",
+  "focus": "mixed",
+  "lessonSlug": "ii-reading-paraphrase",
+  "position": 11,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ii-reading-paraphrase-q01",
+      "type": "mcq",
+      "prompt": "Which sentence means the same as \"Few people attended the meeting\"?",
+      "explanationVi": "\"Few\" = rất ít, không nhiều.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "Not many people came to the meeting",
+      "options": [
+        "A few people came and it went well",
+        "Nobody came to the meeting",
+        "Many people came to the meeting",
+        "Not many people came to the meeting"
+      ]
+    },
+    {
+      "key": "ii-reading-paraphrase-q02",
+      "type": "mcq",
+      "prompt": "\"The company cut its workforce by half.\" Which is closest in meaning?",
+      "explanationVi": "\"Workforce\" là số nhân viên.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "The company now employs 50% fewer people",
+      "options": [
+        "The company now pays half the salary",
+        "The staff work half a day",
+        "Half of the company was sold",
+        "The company now employs 50% fewer people"
+      ]
+    },
+    {
+      "key": "ii-reading-paraphrase-q03",
+      "type": "mcq",
+      "prompt": "Text: \"Coffee has been linked to better memory.\" Which statement goes too far?",
+      "explanationVi": "\"Linked to\" không khẳng định nguyên nhân.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "Coffee causes better memory",
+      "options": [
+        "Coffee and memory may be connected",
+        "A connection has been reported",
+        "Coffee causes better memory",
+        "Research has looked at coffee and memory"
+      ]
+    },
+    {
+      "key": "ii-reading-paraphrase-q04",
+      "type": "mcq",
+      "prompt": "\"Up to 200 guests can be seated.\" This means the hall seats",
+      "explanationVi": "\"Up to\" = tối đa.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "200 at most",
+      "options": [
+        "at least 200",
+        "exactly 200 every time",
+        "200 at most",
+        "more than 200"
+      ]
+    },
+    {
+      "key": "ii-reading-paraphrase-q05",
+      "type": "gap_fill",
+      "prompt": "Text: \"Production increased sharply.\" Question: \"There was a sharp ___ in production.\" Write the noun.",
+      "explanationVi": "Đổi động từ \"increased\" thành danh từ \"increase\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": [
+        "increase"
+      ]
+    },
+    {
+      "key": "ii-reading-paraphrase-q06",
+      "type": "mcq",
+      "prompt": "\"The task is far from simple\" means the task is",
+      "explanationVi": "\"Far from simple\" = không đơn giản chút nào.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 2,
+      "answer": "difficult",
+      "options": [
+        "difficult",
+        "easy",
+        "distant",
+        "short"
+      ]
+    }
+  ]
+}

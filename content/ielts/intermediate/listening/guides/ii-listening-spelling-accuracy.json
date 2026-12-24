@@ -1,0 +1,155 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "listening_skill",
+  "position": 13,
+  "estMinutes": 15,
+  "tags": [
+    "section:1",
+    "section:4"
+  ],
+  "slug": "ii-listening-spelling-accuracy",
+  "titleEn": "Spelling, Plurals and Word Limits",
+  "titleVi": "Chính tả, số nhiều và số từ",
+  "summary": "Nghe đúng mà viết sai vẫn mất điểm. Đây là danh sách kiểm tra cho 30 giây cuối mỗi phần.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Từ hay viết sai"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đúng",
+        "Lỗi hay gặp"
+      ],
+      "rows": [
+        [
+          "accommodation",
+          "accomodation"
+        ],
+        [
+          "environment",
+          "enviroment"
+        ],
+        [
+          "government",
+          "goverment"
+        ],
+        [
+          "February",
+          "Febuary"
+        ],
+        [
+          "Wednesday",
+          "Wensday"
+        ],
+        [
+          "necessary",
+          "neccesary"
+        ],
+        [
+          "library",
+          "libary"
+        ],
+        [
+          "restaurant",
+          "restaurent"
+        ],
+        [
+          "temperature",
+          "temprature"
+        ],
+        [
+          "questionnaire",
+          "questionaire"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Nghe số nhiều"
+    },
+    {
+      "type": "example",
+      "en": "Most of the visitors come from local schools.",
+      "vi": "Phần lớn khách tham quan đến từ các trường địa phương.",
+      "highlight": [
+        "visitors",
+        "schools"
+      ],
+      "comment": "Âm -s rất nhẹ. Hãy dùng ngữ pháp: \"Most of the\" + danh từ số nhiều."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dấu hiệu",
+        "Cần"
+      ],
+      "rows": [
+        [
+          "a, an, one, each, every",
+          "số ít"
+        ],
+        [
+          "two, several, many, a range of, most",
+          "số nhiều"
+        ],
+        [
+          "động từ theo sau: is / are",
+          "cho biết số ít hay số nhiều"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Quy tắc viết đáp án"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Anh – Anh hay Anh – Mỹ đều được: *colour / color*, *centre / center*.",
+        "Số viết bằng chữ hay chữ số đều được: *15* hoặc *fifteen*.",
+        "Từ có gạch nối tính là **một từ**: *check-in*.",
+        "Không viết lại từ đã có sẵn quanh chỗ trống."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Kiểm tra 3 bước",
+      "text": "**1.** Đúng số từ? **2.** Cần -s không? **3.** Chính tả từng chữ?"
+    },
+    {
+      "type": "mistake",
+      "wrong": "two student",
+      "right": "two students",
+      "explanation": "Sau \"two\" cần số nhiều."
+    },
+    {
+      "type": "mistake",
+      "wrong": "the ___ garden: viết \"the rose\"",
+      "right": "rose",
+      "explanation": "\"The\" đã có sẵn, viết thêm là thừa từ."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "beginner",
+  "lessonKind": "reading_skill",
+  "position": 13,
+  "estMinutes": 18,
+  "tags": [
+    "tfng"
+  ],
+  "slug": "ib-reading-true-false-not-given",
+  "titleEn": "True, False, Not Given",
+  "titleVi": "Dạng True / False / Not Given",
+  "summary": "Phân biệt chắc chắn False (bài nói ngược lại) và Not Given (bài không nói), chỗ người mới sai nhiều nhất.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Ba đáp án nghĩa là gì?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đáp án",
+        "Nghĩa",
+        "Tự hỏi"
+      ],
+      "rows": [
+        [
+          "TRUE",
+          "Câu cho sẵn **khớp** với thông tin trong bài",
+          "Bài có nói đúng điều này không?"
+        ],
+        [
+          "FALSE",
+          "Bài nói **ngược lại**",
+          "Tôi có chỉ ra được câu trái ngược không?"
+        ],
+        [
+          "NOT GIVEN",
+          "Bài **không có** thông tin để xác nhận hay phủ nhận",
+          "Tôi đang đoán hay đang đọc thấy?"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Một câu văn, ba câu hỏi"
+    },
+    {
+      "type": "example",
+      "en": "The hotel has forty rooms, and most of them look over the sea.",
+      "vi": "Khách sạn có bốn mươi phòng, và phần lớn nhìn ra biển.",
+      "highlight": [
+        "forty rooms",
+        "most of them look over the sea"
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu cho sẵn",
+        "Đáp án",
+        "Vì sao"
+      ],
+      "rows": [
+        [
+          "More than half of the rooms have a sea view.",
+          "TRUE",
+          "\"most of them\" = hơn một nửa"
+        ],
+        [
+          "Every room has a sea view.",
+          "FALSE",
+          "Bài nói \"most\", tức là không phải tất cả"
+        ],
+        [
+          "The rooms with a sea view are more expensive.",
+          "NOT GIVEN",
+          "Bài không hề nhắc đến giá phòng"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Mẹo phân biệt False và Not Given",
+      "text": "Muốn chọn **FALSE**, bạn phải gạch chân được từ trong bài làm cho câu đó sai. Không gạch được thì là **NOT GIVEN**."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Các bước làm"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Đọc câu cho sẵn, gạch chân **chủ ngữ**, **hành động** và **từ giới hạn** (*all, some, only, first, never*).",
+        "Quét bài để tìm chỗ nói về chủ đề đó. Các câu hỏi dạng này thường đi theo thứ tự bài đọc.",
+        "So sánh từng phần đã gạch chân với câu trong bài.",
+        "Nếu tìm 1–2 phút không thấy, chọn NOT GIVEN rồi đi tiếp."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chọn TRUE vì điều đó đúng ngoài đời",
+      "right": "Chỉ dựa vào bài đọc",
+      "explanation": "Kiến thức của bạn không được tính. Bài không nói thì là NOT GIVEN."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Viết YES / NO cho dạng TRUE / FALSE",
+      "right": "Viết đúng từ mà đề yêu cầu",
+      "explanation": "Đọc kỹ hướng dẫn: đề ghi TRUE thì viết TRUE."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Bỏ qua các từ *all, only, always*",
+      "right": "Kiểm tra các từ này trước tiên",
+      "explanation": "Một từ giới hạn có thể biến TRUE thành FALSE."
+    }
+  ]
+}

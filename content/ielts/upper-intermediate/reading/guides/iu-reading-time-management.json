@@ -1,0 +1,137 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "reading_skill",
+  "position": 15,
+  "estMinutes": 12,
+  "tags": [
+    "format"
+  ],
+  "slug": "iu-reading-time-management",
+  "titleEn": "Managing 60 Minutes",
+  "titleVi": "Quản lý 60 phút cho 40 câu",
+  "summary": "Phân bổ thời gian, thứ tự làm các dạng câu và cách quyết định bỏ qua một câu.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Phân bổ thời gian"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Bài đọc",
+        "Thời gian gợi ý",
+        "Ghi chú"
+      ],
+      "rows": [
+        [
+          "Passage 1",
+          "17 phút",
+          "Thường dễ nhất; tiết kiệm được 3 phút"
+        ],
+        [
+          "Passage 2",
+          "20 phút",
+          "Hay có nối tiêu đề hoặc nối tên"
+        ],
+        [
+          "Passage 3",
+          "23 phút",
+          "Lập luận trừu tượng, cần đọc kỹ hơn"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Đây là gợi ý, không phải quy định. Hãy điều chỉnh theo kết quả luyện tập của bạn."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Thứ tự làm trong một bài"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Nối tiêu đề** (nếu có): vừa làm vừa hiểu cấu trúc bài.",
+        "**Các dạng theo thứ tự bài**: True/False, trắc nghiệm, hoàn thành câu.",
+        "**Các dạng không theo thứ tự**: nối tên, tìm đoạn chứa thông tin.",
+        "**Câu hỏi về cả bài**: mục đích, tiêu đề phù hợp nhất."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Quy tắc 90 giây"
+    },
+    {
+      "type": "callout",
+      "tone": "remember",
+      "title": "Mỗi câu chỉ đáng 1 điểm",
+      "text": "Một câu khó và một câu dễ có điểm như nhau. Quá 90 giây chưa ra thì **ghi đáp án tạm**, đánh dấu và đi tiếp."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Tự phân tích sau mỗi đề"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Nguyên nhân sai",
+        "Cách sửa"
+      ],
+      "rows": [
+        [
+          "Không hiểu từ",
+          "Học từ vựng theo chủ đề"
+        ],
+        [
+          "Tìm sai chỗ",
+          "Luyện chọn từ khoá và diễn đạt lại"
+        ],
+        [
+          "Hiểu đoạn nhưng chọn sai",
+          "Xem lại các kiểu bẫy của dạng đó"
+        ],
+        [
+          "Không kịp giờ",
+          "Đo thời gian từng bài đọc"
+        ],
+        [
+          "Sai chính tả, quá số từ",
+          "Dành 1 phút cuối mỗi bài để soát"
+        ]
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "Làm lại nhiều đề mà không xem vì sao sai",
+      "right": "Dành thời gian xem lại lâu bằng thời gian làm",
+      "explanation": "Không phân tích thì lỗi cũ lặp lại."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dành 30 phút cho Passage 1 để chắc điểm",
+      "right": "Giữ khoảng 17–20 phút",
+      "explanation": "Bạn sẽ mất những câu dễ ở Passage 3."
+    }
+  ]
+}

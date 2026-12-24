@@ -4,7 +4,7 @@
   "level": "upper-intermediate",
   "lessonKind": "grammar",
   "position": 9,
-  "estMinutes": 20,
+  "estMinutes": 25,
   "tags": [
     "conditionals",
     "linking",
@@ -103,6 +103,64 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "2. Phân biệt các từ dễ nhầm"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ",
+        "Nghĩa",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "unless",
+          "trừ khi (= if … not)",
+          "Unless we act, it will worsen."
+        ],
+        [
+          "provided (that)",
+          "miễn là",
+          "Provided that it is safe…"
+        ],
+        [
+          "in case",
+          "phòng khi",
+          "Take a coat in case it gets cold."
+        ],
+        [
+          "otherwise",
+          "nếu không thì",
+          "Hurry, otherwise we'll be late."
+        ],
+        [
+          "even if",
+          "ngay cả khi",
+          "Even if taxes rise, …"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Fines will change behaviour only if they are high enough to hurt.",
+      "vi": "Tiền phạt chỉ thay đổi hành vi nếu đủ cao để gây thiệt hại.",
+      "highlight": [
+        "only if"
+      ],
+      "comment": "*Only if* nêu điều kiện bắt buộc; hữu ích để giới hạn quan điểm."
+    },
+    {
+      "type": "example",
+      "en": "Supposing the bridge were closed, how would people get to work?",
+      "vi": "Giả sử cây cầu bị đóng, mọi người đi làm bằng cách nào?",
+      "highlight": [
+        "Supposing",
+        "were closed"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "3. Lỗi thường gặp"
     },
     {
@@ -116,6 +174,18 @@
       "wrong": "Otherwise you hurry, you'll be late.",
       "right": "Hurry; otherwise, you'll be late.",
       "explanation": "Otherwise không đứng trước mệnh đề điều kiện."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Unless you don't hurry, you'll be late.",
+      "right": "Unless you hurry, you'll be late.",
+      "explanation": "*Unless* đã mang nghĩa phủ định."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Take an umbrella if it rains. (ý: phòng khi mưa)",
+      "right": "Take an umbrella in case it rains.",
+      "explanation": "*In case* = chuẩn bị trước."
     }
   ]
 }

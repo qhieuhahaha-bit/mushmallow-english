@@ -1,0 +1,127 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "reading_skill",
+  "position": 14,
+  "estMinutes": 15,
+  "tags": [
+    "summary_completion"
+  ],
+  "slug": "ii-reading-summary-tables",
+  "titleEn": "Summaries, Tables and Flow Charts",
+  "titleVi": "Điền tóm tắt, bảng và sơ đồ",
+  "summary": "Tóm tắt có hoặc không có danh sách từ, bảng và sơ đồ quy trình: cách khoanh vùng và kiểm tra ngữ pháp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Hai loại tóm tắt"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Loại",
+        "Bạn điền gì",
+        "Bẫy chính"
+      ],
+      "rows": [
+        [
+          "Lấy từ trong bài",
+          "Chép nguyên từ",
+          "Quá số từ, sai chính tả"
+        ],
+        [
+          "Chọn từ danh sách A–I",
+          "Ghi chữ cái",
+          "Từ trong danh sách là **từ đồng nghĩa**, không giống bài"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Vị trí đáp án",
+      "text": "Đáp án của một bản tóm tắt thường nằm gọn trong **một phần** của bài, nhưng không nhất thiết đúng thứ tự. Tìm phần đó trước bằng tiêu đề của bản tóm tắt."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Dùng ngữ pháp để loại đáp án"
+    },
+    {
+      "type": "example",
+      "en": "The process requires a constant ___ of fresh water.",
+      "vi": "Quy trình này cần một ___ nước sạch liên tục.",
+      "highlight": [
+        "a constant ___ of"
+      ],
+      "comment": "Cần danh từ số ít đi với \"of\": *supply* hợp; *supplies* (số nhiều) và *supplied* (động từ) bị loại."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Sơ đồ quy trình và bảng"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Sơ đồ (flow chart)**: tìm từ chỉ trình tự *first, then, once, after, finally* trong bài.",
+        "**Bảng (table)**: đọc tên cột để biết loại thông tin (năm, vật liệu, công dụng), rồi quét theo tên hàng.",
+        "**Sơ đồ hình vẽ (diagram)**: đáp án có thể **không** theo thứ tự bài; dựa vào các nhãn đã cho sẵn."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Once the leaves have dried, they are crushed and stored in wooden boxes.",
+      "vi": "Khi lá đã khô, chúng được nghiền nát và cất trong hộp gỗ.",
+      "highlight": [
+        "Once",
+        "crushed",
+        "stored"
+      ],
+      "comment": "Thứ tự: khô → nghiền → cất."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Kiểm tra lần cuối"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Đọc lại cả câu tóm tắt: có đúng ngữ pháp không?",
+        "Nghĩa có khớp với bài không?",
+        "Số từ có trong giới hạn không?"
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "the leaves are ___ (bài: \"they are crushed\") → crush",
+      "right": "crushed",
+      "explanation": "Sau \"are\" cần quá khứ phân từ, và phải chép đúng dạng trong bài."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Điền hết theo cảm giác \"nghe xuôi tai\"",
+      "right": "Đối chiếu từng chỗ với bài",
+      "explanation": "Đáp án sai thường vẫn hợp ngữ pháp."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "reading_skill",
+  "position": 14,
+  "estMinutes": 15,
+  "tags": [
+    "mcq",
+    "multi_select"
+  ],
+  "slug": "iu-reading-multiple-choice",
+  "titleEn": "Multiple Choice and Choose TWO",
+  "titleVi": "Trắc nghiệm và dạng chọn hai đáp án",
+  "summary": "Loại đáp án sai có hệ thống: biết bốn kiểu bẫy để không chọn theo cảm giác.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Luật của dạng bài"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Câu hỏi trắc nghiệm đi **theo thứ tự** bài đọc.",
+        "*Choose TWO letters*: hai đáp án, mỗi đáp án đúng 1 điểm; ghi theo thứ tự nào cũng được."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Bốn kiểu đáp án sai"
+    },
+    {
+      "type": "example",
+      "en": "Although the vaccine was developed in only eleven months, its approval was delayed by a shortage of trained inspectors.",
+      "vi": "Dù vắc-xin được phát triển chỉ trong mười một tháng, việc phê duyệt bị chậm do thiếu thanh tra viên được đào tạo.",
+      "highlight": [
+        "approval was delayed",
+        "shortage of trained inspectors"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Câu hỏi: *Why was approval of the vaccine late?*"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Lựa chọn",
+        "Kiểu"
+      ],
+      "rows": [
+        [
+          "There were too few qualified people to check it.",
+          "**Đúng**: diễn đạt lại"
+        ],
+        [
+          "Its development took too long.",
+          "Trái với bài (\"only eleven months\")"
+        ],
+        [
+          "The factory was too small.",
+          "Không được nhắc đến"
+        ],
+        [
+          "It was developed in eleven months.",
+          "Đúng sự thật nhưng **không trả lời câu hỏi**"
+        ],
+        [
+          "No inspectors were available.",
+          "Quá mạnh: \"shortage\" không phải là \"không có ai\""
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Các bước làm"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Che các lựa chọn, đọc câu hỏi rồi tìm đáp án trong bài bằng lời của bạn.",
+        "Mở các lựa chọn, tìm ý giống nhất.",
+        "Với hai lựa chọn còn lại, tìm **một từ** làm cho một câu sai."
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Dạng \"main purpose\" hoặc \"best title\"",
+      "text": "Để làm **sau cùng**. Loại lựa chọn chỉ đúng với một đoạn, và lựa chọn rộng hơn nội dung bài."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chọn đáp án có nhiều từ giống bài nhất",
+      "right": "So nghĩa, không so từ",
+      "explanation": "Đáp án đúng thường được viết lại; đáp án bẫy thường chép từ trong bài."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dạng Choose TWO chỉ ghi một chữ vì không chắc",
+      "right": "Luôn ghi đủ hai chữ",
+      "explanation": "Bỏ trống chắc chắn mất điểm; đoán thì còn cơ hội."
+    }
+  ]
+}

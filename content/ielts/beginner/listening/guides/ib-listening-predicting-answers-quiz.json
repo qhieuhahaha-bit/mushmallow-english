@@ -1,0 +1,108 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-listening-predicting-answers-quiz",
+  "title": "Đoán đáp án trước khi nghe",
+  "focus": "mixed",
+  "lessonSlug": "ib-listening-predicting-answers",
+  "position": 13,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-listening-predicting-answers-q01",
+      "type": "mcq",
+      "prompt": "\"Travel to the farm by ___.\" What kind of answer do you expect?",
+      "explanationVi": "\"By\" + phương tiện.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "a kind of transport",
+      "options": [
+        "a kind of transport",
+        "a time",
+        "a price",
+        "a person's name"
+      ]
+    },
+    {
+      "key": "ib-listening-predicting-answers-q02",
+      "type": "mcq",
+      "prompt": "\"Price per night: £___\". What do you listen for?",
+      "explanationVi": "Có dấu £ nên cần con số.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "a number",
+      "options": [
+        "a day",
+        "a colour",
+        "a number",
+        "a place"
+      ]
+    },
+    {
+      "key": "ib-listening-predicting-answers-q03",
+      "type": "mcq",
+      "prompt": "The form says \"Occupation\". What might you hear?",
+      "explanationVi": "Occupation = nghề nghiệp.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "\"What do you do for a living?\"",
+      "options": [
+        "\"How old are you?\"",
+        "\"Where are you from?\"",
+        "\"What do you do for a living?\"",
+        "\"How will you pay?\""
+      ]
+    },
+    {
+      "key": "ib-listening-predicting-answers-q04",
+      "type": "mcq",
+      "prompt": "Instruction: ONE WORD ONLY. Which answer is acceptable?",
+      "explanationVi": "Chỉ \"towel\" là một từ.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "towel",
+      "options": [
+        "swimming pool",
+        "a towel",
+        "towel",
+        "two towels"
+      ]
+    },
+    {
+      "key": "ib-listening-predicting-answers-q05",
+      "type": "gap_fill",
+      "prompt": "You hear: \"All the drinks are free, apart from coffee.\" The form says \"You must pay for: ___\". Write one word.",
+      "explanationVi": "\"Apart from\" = trừ.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": [
+        "coffee"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "upper-intermediate",
+  "slug": "iu-reading-multiple-choice-quiz",
+  "title": "Trắc nghiệm và dạng chọn hai đáp án",
+  "focus": "mixed",
+  "lessonSlug": "iu-reading-multiple-choice",
+  "position": 14,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "iu-reading-multiple-choice-q01",
+      "type": "mcq",
+      "prompt": "Text: \"Sales fell not because of price but because buyers had lost trust.\" Why did sales fall?",
+      "explanationVi": "\"Not because of price but because…\" loại lựa chọn về giá.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "Customers no longer trusted the company",
+      "options": [
+        "The product cost too much",
+        "Customers no longer trusted the company",
+        "There were fewer shops",
+        "Prices were changed"
+      ]
+    },
+    {
+      "key": "iu-reading-multiple-choice-q02",
+      "type": "mcq",
+      "prompt": "An option is true according to the text but does not answer the question. You should",
+      "explanationVi": "Đúng sự thật nhưng không trả lời câu hỏi vẫn là sai.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "reject it",
+      "options": [
+        "reject it",
+        "choose it",
+        "choose it if it is long",
+        "change the question"
+      ]
+    },
+    {
+      "key": "iu-reading-multiple-choice-q03",
+      "type": "mcq",
+      "prompt": "Text: \"Some species were slow to adapt.\" Which option is too strong?",
+      "explanationVi": "\"All … failed\" mạnh hơn \"some … slow\".",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "All species failed to adapt",
+      "options": [
+        "Certain species adapted slowly",
+        "All species failed to adapt",
+        "Not every species adapted quickly",
+        "Adaptation took time for some"
+      ]
+    },
+    {
+      "key": "iu-reading-multiple-choice-q04",
+      "type": "mcq",
+      "prompt": "When should you answer \"What is the writer's main purpose?\"",
+      "explanationVi": "Sau khi làm các câu chi tiết bạn đã hiểu cả bài.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "Last",
+      "options": [
+        "Last",
+        "First",
+        "Before reading",
+        "Never"
+      ]
+    },
+    {
+      "key": "iu-reading-multiple-choice-q05",
+      "type": "mcq",
+      "prompt": "In \"Choose TWO letters\", the two answers",
+      "explanationVi": "Thứ tự viết không quan trọng.",
+      "skillTags": [
+        "reading.strategy"
+      ],
+      "difficulty": 3,
+      "answer": "can be written in either order",
+      "options": [
+        "must be in alphabetical order",
+        "count as half a mark each",
+        "are always next to each other",
+        "can be written in either order"
+      ]
+    }
+  ]
+}

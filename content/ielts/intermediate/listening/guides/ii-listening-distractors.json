@@ -1,0 +1,119 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "listening_skill",
+  "position": 11,
+  "estMinutes": 15,
+  "tags": [
+    "section:1"
+  ],
+  "slug": "ii-listening-distractors",
+  "titleEn": "Distractors and Corrections",
+  "titleVi": "Bẫy và lời tự sửa",
+  "summary": "Người nói thường nêu 2–3 thông tin rồi mới chốt. Học các tín hiệu để biết đâu là đáp án cuối cùng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Ba kiểu bẫy"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Kiểu",
+        "Bạn nghe",
+        "Đáp án"
+      ],
+      "rows": [
+        [
+          "Tự sửa",
+          "It's on Tuesday, no, sorry, **Thursday**.",
+          "Thursday"
+        ],
+        [
+          "Bị từ chối",
+          "We could meet at six. – I'm working then. How about **seven**?",
+          "seven"
+        ],
+        [
+          "Đã thay đổi",
+          "It used to cost £10, but it's **£12** now.",
+          "£12"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Tín hiệu cần chú ý"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Sửa lại**: *sorry, I mean, actually, no wait, let me check*",
+        "**Thay đổi**: *used to, originally, until last year, but now*",
+        "**Từ chối**: *I'm afraid, unfortunately, that won't work, I'd rather*",
+        "**Chốt lại**: *let's go for, that's settled, in that case, fine*"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "We'd planned to go by coach, but the prices have gone up, so we've booked the train instead.",
+      "vi": "Chúng tôi định đi xe khách, nhưng giá đã tăng nên chúng tôi đặt tàu hoả thay thế.",
+      "highlight": [
+        "We'd planned",
+        "so we've booked the train instead"
+      ],
+      "comment": "*Transport: ___* → **train**. \"We'd planned\" báo trước rằng kế hoạch đã đổi."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Bẫy đúng thông tin, sai đối tượng"
+    },
+    {
+      "type": "example",
+      "en": "Adults pay nine pounds and students pay six, but on Mondays it's five for everyone.",
+      "vi": "Người lớn trả chín bảng, sinh viên sáu bảng, nhưng thứ Hai thì mọi người đều trả năm bảng.",
+      "highlight": [
+        "students pay six",
+        "on Mondays"
+      ],
+      "comment": "Có ba mức giá. Phải đọc lại câu hỏi: giá **cho ai**, **ngày nào**?"
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Viết tạm rồi sửa",
+      "text": "Ghi ngay con số đầu tiên bằng nét mờ. Nếu nghe tín hiệu sửa, gạch đi và ghi số mới."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Dừng nghe khi vừa có con số",
+      "right": "Nghe thêm một câu nữa",
+      "explanation": "Lời sửa thường đến trong vòng 1–2 câu."
+    },
+    {
+      "type": "mistake",
+      "wrong": "originally Monday → Monday",
+      "right": "Chờ thông tin sau \"but now\"",
+      "explanation": "*Originally* = ban đầu, tức là đã khác."
+    }
+  ]
+}

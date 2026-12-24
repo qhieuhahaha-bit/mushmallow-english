@@ -1,0 +1,142 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "listening_skill",
+  "position": 13,
+  "estMinutes": 15,
+  "tags": [
+    "section:3",
+    "section:4"
+  ],
+  "slug": "iu-listening-connected-speech",
+  "titleEn": "Connected Speech",
+  "titleVi": "Nối âm, nuốt âm và dạng yếu",
+  "summary": "Vì sao từ quen mà nghe không ra: ba hiện tượng làm câu nói khác hẳn câu viết.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Ba hiện tượng"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Hiện tượng",
+        "Câu viết",
+        "Nghe gần như"
+      ],
+      "rows": [
+        [
+          "Nối âm (linking)",
+          "an old apple",
+          "a-nol-dapple"
+        ],
+        [
+          "Nuốt âm (elision)",
+          "next week",
+          "nex week"
+        ],
+        [
+          "Biến âm (assimilation)",
+          "ten people",
+          "tem people"
+        ],
+        [
+          "Dạng yếu",
+          "cup of tea",
+          "cuppa tea"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Các cụm rút gọn hay gặp"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đầy đủ",
+        "Nói nhanh"
+      ],
+      "rows": [
+        [
+          "should have",
+          "/ˈʃʊdəv/"
+        ],
+        [
+          "going to",
+          "/ˈɡʌnə/ (thân mật)"
+        ],
+        [
+          "what do you",
+          "/ˈwɒdʒə/"
+        ],
+        [
+          "kind of",
+          "/ˈkaɪndə/"
+        ],
+        [
+          "because",
+          "/kəz/"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "We should have asked them for a bit of advice.",
+      "vi": "Đáng lẽ chúng ta nên xin họ vài lời khuyên.",
+      "highlight": [
+        "should have",
+        "for a bit of"
+      ],
+      "comment": "Các từ nhấn chỉ có *asked* và *advice*; các từ còn lại đọc lướt."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. can hay can't?"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**can** thường yếu: /kən/. *You can PARK here.*",
+        "**can't** được nhấn, nguyên âm dài: /kɑːnt/ (Anh). *You CAN'T park here.*"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Cách luyện trên trang này",
+      "text": "Nghe một đoạn 10 giây, chép chính tả, rồi mở lời thoại để so. Khoanh những chỗ bạn nghe sai và gọi tên hiện tượng."
+    },
+    {
+      "type": "mistake",
+      "wrong": "\"fifteen or fifty\"? chỉ dựa vào chữ cuối",
+      "right": "Nghe trọng âm: fifTEEN, FIFty",
+      "explanation": "Âm cuối có thể bị nuốt trong câu nói nhanh."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Nghe \"should of\" rồi viết như vậy",
+      "right": "should have",
+      "explanation": "Dạng yếu của *have* nghe giống *of*."
+    }
+  ]
+}

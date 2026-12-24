@@ -1,0 +1,148 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "intermediate",
+  "lessonKind": "reading_skill",
+  "position": 13,
+  "estMinutes": 15,
+  "tags": [
+    "matching_info"
+  ],
+  "slug": "ii-reading-matching-information",
+  "titleEn": "Matching Information to Paragraphs",
+  "titleVi": "Tìm đoạn chứa thông tin",
+  "summary": "Dạng \"Which paragraph contains…\": câu hỏi không theo thứ tự bài đọc, nên cần cách làm riêng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Khác gì với nối tiêu đề?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Điểm so sánh",
+        "Nối tiêu đề",
+        "Tìm đoạn chứa thông tin"
+      ],
+      "rows": [
+        [
+          "Tìm gì",
+          "Ý chính của cả đoạn",
+          "Một chi tiết cụ thể trong đoạn"
+        ],
+        [
+          "Thứ tự",
+          "Đi theo từng đoạn",
+          "**Không** theo thứ tự bài"
+        ],
+        [
+          "Dùng lại đáp án",
+          "Không",
+          "Có thể, nếu đề ghi *You may use any letter more than once*"
+        ],
+        [
+          "Đoạn thừa",
+          "Mỗi đoạn được hỏi có một tiêu đề",
+          "Có đoạn không được dùng"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Chú ý danh từ đầu câu hỏi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Câu hỏi thường bắt đầu bằng một danh từ cho biết **loại thông tin** cần tìm."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Cụm mở đầu",
+        "Cần tìm trong bài"
+      ],
+      "rows": [
+        [
+          "a reference to…",
+          "chỉ cần được nhắc đến"
+        ],
+        [
+          "an example of…",
+          "ví dụ cụ thể: *such as, for instance*"
+        ],
+        [
+          "a reason why…",
+          "nguyên nhân: *because, due to, since*"
+        ],
+        [
+          "a comparison between…",
+          "hai thứ được so sánh: *whereas, more than*"
+        ],
+        [
+          "a description of how…",
+          "các bước hoặc cách hoạt động"
+        ],
+        [
+          "a prediction about…",
+          "tương lai: *will, is likely to, by 2050*"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Unlike the older model, which needed two operators, the new machine can be run by one person.",
+      "vi": "Khác với mẫu cũ cần hai người vận hành, máy mới có thể do một người điều khiển.",
+      "highlight": [
+        "Unlike the older model"
+      ],
+      "comment": "Đây là đáp án cho *a comparison between two versions of a device*."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Các bước làm"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Làm dạng này sau cùng** trong bài đọc: lúc đó bạn đã biết đoạn nào nói gì.",
+        "Gạch chân loại thông tin và chủ đề trong mỗi câu hỏi.",
+        "Đọc nhanh từng đoạn và thử với **tất cả** câu hỏi còn lại, thay vì tìm từng câu một trong cả bài."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Tìm lần lượt theo thứ tự câu hỏi",
+      "right": "Đi theo từng đoạn và kiểm tra mọi câu",
+      "explanation": "Đáp án câu 1 có thể nằm ở đoạn cuối."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Chọn đoạn có cùng chủ đề nhưng thiếu loại thông tin",
+      "right": "Kiểm tra có đúng \"reason\", \"example\"… không",
+      "explanation": "Đoạn nói về chi phí chưa chắc nêu **lý do** chi phí tăng."
+    }
+  ]
+}

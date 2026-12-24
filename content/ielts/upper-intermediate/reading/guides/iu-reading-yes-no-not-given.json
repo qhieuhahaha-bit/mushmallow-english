@@ -1,0 +1,153 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "upper-intermediate",
+  "lessonKind": "reading_skill",
+  "position": 11,
+  "estMinutes": 18,
+  "tags": [
+    "ynng"
+  ],
+  "slug": "iu-reading-yes-no-not-given",
+  "titleEn": "Yes, No, Not Given: The Writer's Views",
+  "titleVi": "Yes / No / Not Given: quan điểm người viết",
+  "summary": "Dạng này hỏi người viết nghĩ gì, không hỏi sự thật. Cần tách ý kiến của người viết với ý kiến được trích lại.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Reading: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading"
+      },
+      {
+        "title": "British Council – IELTS Reading test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/reading"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Khác True/False/Not Given ở đâu?"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Điểm so sánh",
+        "True / False / Not Given",
+        "Yes / No / Not Given"
+      ],
+      "rows": [
+        [
+          "Hỏi về",
+          "Thông tin thực tế",
+          "**Quan điểm, nhận định** của người viết"
+        ],
+        [
+          "Hay gặp ở",
+          "Bài miêu tả, kể sự việc",
+          "Bài lập luận, thường là Passage 3"
+        ],
+        [
+          "NOT GIVEN nghĩa là",
+          "Bài không có thông tin",
+          "Không biết người viết nghĩ gì về điều đó"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Ai đang nói?"
+    },
+    {
+      "type": "example",
+      "en": "Critics argue that zoos are cruel, but this overlooks the role they now play in saving species.",
+      "vi": "Những người chỉ trích cho rằng sở thú tàn nhẫn, nhưng lập luận này bỏ qua vai trò hiện nay của chúng trong việc cứu các loài.",
+      "highlight": [
+        "Critics argue",
+        "but this overlooks"
+      ],
+      "comment": "Câu \"The writer believes zoos are cruel\" → **NO**. Đó là ý của *critics*; người viết phản bác bằng \"this overlooks\"."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dấu hiệu ý kiến người khác",
+        "Dấu hiệu ý kiến người viết"
+      ],
+      "rows": [
+        [
+          "Critics argue, It is often claimed, Some believe",
+          "In fact, Clearly, Surprisingly"
+        ],
+        [
+          "According to Lee, Supporters say",
+          "This overlooks, This is hardly convincing"
+        ],
+        [
+          "It was once thought",
+          "should, must, it would be a mistake to"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Mức độ mạnh yếu"
+    },
+    {
+      "type": "example",
+      "en": "The results are encouraging, although it would be premature to call them conclusive.",
+      "vi": "Kết quả đáng khích lệ, dù còn quá sớm để coi là kết luận chắc chắn.",
+      "highlight": [
+        "encouraging",
+        "premature"
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Câu cho sẵn",
+        "Đáp án",
+        "Vì sao"
+      ],
+      "rows": [
+        [
+          "The results give grounds for hope.",
+          "YES",
+          "encouraging"
+        ],
+        [
+          "The results settle the question.",
+          "NO",
+          "\"premature to call them conclusive\""
+        ],
+        [
+          "The results surprised the researchers.",
+          "NOT GIVEN",
+          "Không nói về sự ngạc nhiên"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Lỗi hay gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Coi ý kiến được trích là của người viết",
+      "right": "Tìm từ phản ứng ngay sau đó: *but, yet, this ignores…*",
+      "explanation": "Người viết hay nêu ý người khác để phản bác."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Suy luận quá xa: \"người viết chắc cũng nghĩ vậy\"",
+      "right": "Chọn NOT GIVEN khi không có câu nào thể hiện",
+      "explanation": "Dạng này kiểm tra điều được viết ra hoặc ngụ ý rõ ràng."
+    }
+  ]
+}

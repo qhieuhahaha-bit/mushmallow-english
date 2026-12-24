@@ -1,0 +1,108 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "beginner",
+  "slug": "ib-listening-numbers-names-quiz",
+  "title": "Nghe số, ngày tháng và đánh vần",
+  "focus": "mixed",
+  "lessonSlug": "ib-listening-numbers-names",
+  "position": 12,
+  "instructions": "Chọn đáp án đúng hoặc điền từ thích hợp.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "IELTS – Academic Listening: định dạng và các dạng câu hỏi",
+        "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening"
+      },
+      {
+        "title": "British Council – IELTS Listening test format",
+        "url": "https://takeielts.britishcouncil.org/what-is-ielts/how-it-works/test-format/listening"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "ib-listening-numbers-names-q01",
+      "type": "mcq",
+      "prompt": "You hear: \"Call me on oh one double six three.\" You write",
+      "explanationVi": "\"Double six\" = 66.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "01663",
+      "options": [
+        "01263",
+        "01663",
+        "01636",
+        "0166"
+      ]
+    },
+    {
+      "key": "ib-listening-numbers-names-q02",
+      "type": "mcq",
+      "prompt": "You hear: \"The lesson starts at a quarter past four.\" What time is it?",
+      "explanationVi": "\"A quarter past four\" = 4 giờ 15.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "4.15",
+      "options": [
+        "3.45",
+        "4.15",
+        "4.45",
+        "4.40"
+      ]
+    },
+    {
+      "key": "ib-listening-numbers-names-q03",
+      "type": "mcq",
+      "prompt": "You hear: \"It's fifteen pounds. No, wait, that's for children. For adults it's eighteen.\" How much is an adult ticket?",
+      "explanationVi": "Giá người lớn được nói sau khi sửa lại.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "£18",
+      "options": [
+        "£15",
+        "£50",
+        "£80",
+        "£18"
+      ]
+    },
+    {
+      "key": "ib-listening-numbers-names-q04",
+      "type": "mcq",
+      "prompt": "In \"thirty\", which part is stressed?",
+      "explanationVi": "THIRty: nhấn âm đầu; thirTEEN: nhấn âm cuối.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": "the first part",
+      "options": [
+        "the second part",
+        "both parts equally",
+        "the first part",
+        "no part"
+      ]
+    },
+    {
+      "key": "ib-listening-numbers-names-q05",
+      "type": "gap_fill",
+      "prompt": "You hear: \"The surname is spelt K, E, double L, Y.\" Surname: ___",
+      "explanationVi": "\"Double L\" = LL.",
+      "skillTags": [
+        "listening.strategy"
+      ],
+      "difficulty": 1,
+      "answer": [
+        "Kelly"
+      ]
+    }
+  ]
+}
