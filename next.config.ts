@@ -8,6 +8,13 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  // Mushmallow Chinese is a static export in public/chinese, where every page is an .html file.
+  async rewrites() {
+    return [
+      { source: "/chinese", destination: "/chinese/index.html" },
+      { source: "/chinese/:path*", destination: "/chinese/:path*.html" },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

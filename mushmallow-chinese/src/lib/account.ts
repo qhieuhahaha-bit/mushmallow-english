@@ -177,7 +177,11 @@ export async function signUp(email: string, password: string): Promise<{ error: 
   try {
     const { data, error } = await (
       await connect()
-    ).auth.signUp({ email, password, options: { emailRedirectTo: `${location.origin}/tai-khoan` } });
+    ).auth.signUp({
+      email,
+      password,
+      options: { emailRedirectTo: `${location.origin}${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/tai-khoan` },
+    });
     return { error: error && describe(error), confirm: !data.session };
   } catch {
     return { error: FALLBACK, confirm: false };

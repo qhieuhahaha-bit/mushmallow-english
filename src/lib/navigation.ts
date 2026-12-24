@@ -9,6 +9,7 @@ import {
   Gamepad2,
   GraduationCap,
   Headphones,
+  Languages,
   LayoutDashboard,
   Layers,
   Library,
@@ -38,6 +39,8 @@ export interface NavItem {
   tone: Tone;
   /** The plan phase in which this page gets its real functionality. */
   phase: number;
+  /** A separate app on this site: opened with a full page load. */
+  external?: boolean;
 }
 
 export interface NavGroup {
@@ -77,6 +80,15 @@ export const NAV_GROUPS: NavGroup[] = [
         icon: GraduationCap,
         tone: "sky",
         phase: 4,
+      },
+      {
+        title: "Tiếng Trung HSK 1–4",
+        keywords: ["tiếng trung", "chinese", "hsk", "mushmallow chinese"],
+        href: "/chinese",
+        icon: Languages,
+        tone: "lavender",
+        phase: 9,
+        external: true,
       },
     ],
   },

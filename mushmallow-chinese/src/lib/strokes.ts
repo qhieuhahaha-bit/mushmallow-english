@@ -6,7 +6,9 @@ export interface CharacterStrokes {
 
 /** Load stroke data copied into public/strokes by scripts/sync-strokes.mjs. */
 export async function loadStrokes(character: string): Promise<CharacterStrokes> {
-  const response = await fetch(`/strokes/${character.codePointAt(0)?.toString(16)}.json`);
+  const response = await fetch(
+    `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/strokes/${character.codePointAt(0)?.toString(16)}.json`,
+  );
   if (!response.ok) throw new Error(`No stroke data for ${character}`);
   return response.json();
 }

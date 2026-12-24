@@ -1,6 +1,6 @@
 # Mushmallow Chinese
 
-Web app học tiếng Trung cho người Việt, từ con số 0 đến HSK 4. App độc lập với Mushmallow English ở thư mục cha: có `package.json` riêng, không dùng chung code và không cần backend.
+Web app học tiếng Trung cho người Việt, từ con số 0 đến HSK 4. App độc lập với Mushmallow English ở thư mục cha: có `package.json` riêng, không dùng chung code.
 
 ## Chạy
 
@@ -31,7 +31,9 @@ Cần chạy `npm run build` trước `npm start`. Cổng 3000 đang bận thì 
 
 ### Đưa lên mạng
 
-Tạo project trên Vercel từ repo này, đặt **Root Directory** là `mushmallow-chinese`. Không cần biến môi trường.
+Ứng dụng nằm chung trang với Mushmallow English, ở <https://mushmallow-english.vercel.app/chinese>. Mỗi lần trang chính build, `scripts/build-chinese.sh` ở thư mục gốc xuất ứng dụng này thành trang tĩnh vào `public/chinese`. Gộp code vào `main` là cả hai cùng lên, không cần project Vercel riêng.
+
+Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT_PUBLIC_BASE_PATH` ở đầu.
 
 ## Tiến độ
 
