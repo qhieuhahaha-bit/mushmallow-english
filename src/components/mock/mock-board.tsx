@@ -11,14 +11,20 @@ const fmt = (b: number) => b.toLocaleString("vi-VN", { minimumFractionDigits: 1 
 /**
  * The four papers of a full mock in exam order, each with the learner's latest
  * band, and the overall band once all four are there. Signed-in learners see
- * the bands of their account; guests see those kept in this browser.
+ * the bands of their account, guests those kept in this browser; a part the
+ * site has not marked uses the band the learner typed in, if any.
  */
 export function MockBoard({ slug, mock, saved }: { slug: string; mock: MockSlugs; saved: Bands | null }) {
   const client = useIsClient();
   const all = [mock.listening, mock.reading, ...mock.writing, ...mock.speaking];
-  const bands: Bands =
-    saved ??
-    (client ? Object.fromEntries(all.flatMap((s) => (rememberedBand(s) === undefined ? [] : [[s, rememberedBand(s)!]]))) : {});
+  const local = (source: "site" | "self"): Bands =>
+    client
+      ? Object.fromEntries(all.flatMap((s) => (rememberedBand(s, source) === undefined ? [] : [[s, rememberedBand(s, source)!]])))
+      : {};
+  const own = local("self");
+  const marked = saved ?? local("site");
+  const bands: Bands = { ...own, ...marked };
+  const hasOwn = Object.keys(own).some((s) => !(s in marked));
   const skills = skillBands(mock, bands);
   const overall = overallOf(skills);
   const partsDone = (slugs: readonly string[]) => slugs.filter((s) => s in bands).length;
@@ -43,6 +49,7 @@ export function MockBoard({ slug, mock, saved }: { slug: string; mock: MockSlugs
             ? `Đã có điểm ${done}/4 kỹ năng. Đủ cả bốn thì band tổng hiện ở đây.`
             : "Trung bình bốn kỹ năng, làm tròn đến 0,5 như IELTS. Lấy điểm lần làm gần nhất của từng phần."}
         </p>
+        {hasOwn && <p className="basis-full text-sm text-muted-foreground">Có band do bạn tự nhập từ AI bên ngoài.</p>}
       </section>
       <ol className="grid gap-3 md:grid-cols-2">
         {steps.map((s, i) => (

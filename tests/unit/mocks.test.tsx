@@ -1,12 +1,18 @@
 import { join } from "node:path";
-import { render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { fireEvent, render, screen } from "@testing-library/react";
+import { describe, expect, it, vi } from "vitest";
 
+import { CopyForAi } from "@/components/ai/copy-for-ai";
 import { axisTicks, PromptChart } from "@/components/ai/prompt-chart";
+import { PromptStudio } from "@/components/ai/prompt-studio";
 import { loadContentFiles } from "@/lib/content/load";
+import { markingBrief } from "@/lib/content/marking-brief";
 import { validateContent } from "@/lib/content/validate";
 import { visualText } from "@/lib/content/visual-text";
 import { overallOf, skillBands } from "@/lib/learning/mock-score";
+
+vi.mock("@/lib/learning/ai-actions", () => ({ getWritingFeedback: vi.fn(), getSpeakingFeedback: vi.fn() }));
+vi.mock("@/lib/learning/actions", () => ({ gradeTest: vi.fn() }));
 
 const { bundle } = validateContent(loadContentFiles(join(process.cwd(), "content")).raw);
 const mock = { listening: "l", reading: "r", writing: ["w1", "w2"], speaking: ["s1", "s2", "s3"] };
@@ -71,5 +77,33 @@ describe("Writing task 1 visuals", () => {
     expect(text("line")).toMatch(/^Line chart: .+\nYear \|/);
     expect(text("process")).toMatch(/\n1\. /);
     expect(text("maps")).toMatch(/^Two maps/);
+  });
+});
+
+describe("marking by an outside AI", () => {
+  it("copies the question, its data and the criteria of the task", () => {
+    const task1 = markingBrief(bundle.prompts.find((p) => p.visual?.type === "bar")!);
+    expect(task1).toMatch(/Writing Task 1/);
+    expect(task1).toMatch(/Task Achievement/);
+    expect(task1).toMatch(/Bar chart:/);
+    const part2 = markingBrief(bundle.prompts.find((p) => p.task === "part2")!);
+    expect(part2).toMatch(/You should say:\n• /);
+    expect(part2).toMatch(/không chấm phát âm/);
+    expect(part2).not.toMatch(/Task Response/);
+  });
+
+  it("shows the text to copy by hand when the browser refuses", async () => {
+    Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: () => Promise.reject(new Error("no")) } });
+    render(<CopyForAi slug="x" brief="BRIEF" answer="My answer" />);
+    fireEvent.click(screen.getByRole("button", { name: "Chép bài để nhờ AI chấm" }));
+    expect(await screen.findByLabelText(/không cho chép tự động/)).toHaveValue("BRIEF\nMy answer");
+  });
+
+  it("hides the site's own marking button while its AI is off", () => {
+    const prompt = { slug: "x", skill: "writing", target: { min: 150, max: 200 }, brief: "B" } as const;
+    const { rerender } = render(<PromptStudio prompt={prompt} loginHref="/login" aiEnabled={false} />);
+    expect(screen.queryByRole("button", { name: "Gửi cho AI chấm" })).toBeNull();
+    rerender(<PromptStudio prompt={prompt} loginHref="/login" aiEnabled />);
+    expect(screen.getByRole("button", { name: "Gửi cho AI chấm" })).toBeInTheDocument();
   });
 });

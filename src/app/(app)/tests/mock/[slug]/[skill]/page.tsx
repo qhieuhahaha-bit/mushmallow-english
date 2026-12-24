@@ -9,6 +9,8 @@ import { SittingClock } from "@/components/mock/sitting-clock";
 import { PageHeader } from "@/components/page-header";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { aiConfigured } from "@/lib/ai/provider";
+import { markingBrief } from "@/lib/content/marking-brief";
 import { allMocks, findMock, mockParts } from "@/lib/content/mocks";
 import { findIeltsLevel } from "@/lib/navigation";
 
@@ -78,8 +80,9 @@ export default async function Page(props: Props) {
           <TabsContent key={p.slug} value={p.slug} forceMount className="space-y-6 data-[state=inactive]:hidden">
             <PromptTask prompt={p} />
             <PromptStudio
+              aiEnabled={aiConfigured()}
               loginHref={`/login?next=${encodeURIComponent(here)}`}
-              prompt={{ slug: p.slug, skill: p.skill, target: p.target, timeLimitMin: p.timeLimitMin }}
+              prompt={{ slug: p.slug, skill: p.skill, target: p.target, timeLimitMin: p.timeLimitMin, brief: markingBrief(p) }}
             />
           </TabsContent>
         ))}

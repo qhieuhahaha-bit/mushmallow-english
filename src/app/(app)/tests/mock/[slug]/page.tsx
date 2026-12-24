@@ -58,8 +58,8 @@ export default async function Page(props: Props) {
         <Board mock={mock} />
       </Suspense>
       <Callout tone="info" title="Cách tính điểm">
-        Listening và Reading có band ngay khi nộp. Writing và Speaking do AI chấm nên cần đăng nhập; AI chưa đánh giá
-        được phát âm. Mọi band ở đây là ước lượng để tự luyện, không thay điểm thi thật.
+        Listening và Reading có band ngay khi nộp. Với Writing và Speaking, bấm “Chép bài để nhờ AI chấm”, dán
+        sang AI bạn hay dùng rồi nhập band nhận được; AI chưa đánh giá được phát âm. Mọi band ở đây là ước lượng để tự luyện, không thay điểm thi thật.
       </Callout>
     </div>
   );
