@@ -1,0 +1,213 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-final-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn chuẩn bị cho hội chợ khoa học.",
+    "speakers": [
+      {
+        "id": "vy",
+        "name": "Vy",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "leo",
+        "name": "Leo",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "vy",
+        "text": "Leo, have you decided what to make for the science fair?"
+      },
+      {
+        "id": "s2",
+        "speaker": "leo",
+        "text": "Yes. I'm building a robot that waters plants."
+      },
+      {
+        "id": "s3",
+        "speaker": "vy",
+        "text": "Cool! How does it know when a plant is thirsty?"
+      },
+      {
+        "id": "s4",
+        "speaker": "leo",
+        "text": "It has a sensor in the soil. When the soil is dry, the robot moves to the plant."
+      },
+      {
+        "id": "s5",
+        "speaker": "vy",
+        "text": "Is it expensive to make?"
+      },
+      {
+        "id": "s6",
+        "speaker": "leo",
+        "text": "Not really. The body is an old plastic bottle. The battery was the most expensive part."
+      },
+      {
+        "id": "s7",
+        "speaker": "vy",
+        "text": "How long have you been working on it?"
+      },
+      {
+        "id": "s8",
+        "speaker": "leo",
+        "text": "For five weeks. It should be ready by Thursday, one day before the fair."
+      },
+      {
+        "id": "s9",
+        "speaker": "vy",
+        "text": "Is there anything it can't do?"
+      },
+      {
+        "id": "s10",
+        "speaker": "leo",
+        "text": "Well, it can't go up stairs. I'll work on that next year."
+      },
+      {
+        "id": "s11",
+        "speaker": "vy",
+        "text": "I think you'll win."
+      },
+      {
+        "id": "s12",
+        "speaker": "leo",
+        "text": "I don't know. Kate's telescope looks amazing."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 10: Communication in the Future"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 11: Science and Technology"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-final-2-n01",
+      "type": "form_completion",
+      "prompt": "Leo's robot gives water to ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "plants"
+      ],
+      "explanationVi": "Bài nghe: “a robot that waters plants”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "a robot that waters plants"
+      }
+    },
+    {
+      "key": "g8-final-2-n02",
+      "type": "form_completion",
+      "prompt": "A sensor tells the robot when the ___ is dry.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "soil"
+      ],
+      "explanationVi": "Bài nghe: “When the soil is dry”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "When the soil is dry"
+      }
+    },
+    {
+      "key": "g8-final-2-n03",
+      "type": "form_completion",
+      "prompt": "The most expensive part was the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "battery"
+      ],
+      "explanationVi": "Bài nghe: “The battery was the most expensive part”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "The battery was the most expensive part"
+      }
+    },
+    {
+      "key": "g8-final-2-n04",
+      "type": "form_completion",
+      "prompt": "Leo has worked on it for ___ weeks.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "five",
+        "5"
+      ],
+      "explanationVi": "Bài nghe: “For five weeks”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "For five weeks"
+      }
+    },
+    {
+      "key": "g8-final-2-n05",
+      "type": "form_completion",
+      "prompt": "The robot can't go up ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "stairs"
+      ],
+      "explanationVi": "Bài nghe: “it can't go up stairs”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "it can't go up stairs"
+      }
+    }
+  ]
+}

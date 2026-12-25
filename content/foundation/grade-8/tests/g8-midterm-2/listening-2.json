@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-midterm-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một bạn kể lại trải nghiệm trong trận động đất.",
+    "speakers": [
+      {
+        "id": "sam",
+        "name": "Sam",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "sam",
+        "text": "I'll never forget the fourth of March. I was visiting my aunt, who lives in a small town near the mountains."
+      },
+      {
+        "id": "s2",
+        "speaker": "sam",
+        "text": "At about ten in the evening, I was reading in bed when the dog started to bark. It wouldn't stop. A few seconds later, the whole house began to shake."
+      },
+      {
+        "id": "s3",
+        "speaker": "sam",
+        "text": "At first, I thought a big lorry was passing. Then books fell off the shelf, and my aunt shouted, “Get under the table!” We stayed there until the shaking stopped. It only lasted twenty seconds, but it felt like an hour."
+      },
+      {
+        "id": "s4",
+        "speaker": "sam",
+        "text": "When we went outside, all the neighbours were standing in the street. Luckily, nobody was hurt, although the old school had lost part of its roof."
+      },
+      {
+        "id": "s5",
+        "speaker": "sam",
+        "text": "We spent the night in the car because my aunt was afraid to go back in. The next day, I helped her to make an emergency kit with water, a torch and a radio. I've made one for my family, too."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-midterm-2-n06",
+      "type": "mcq",
+      "prompt": "What was Sam doing before the earthquake?",
+      "options": [
+        "Sleeping",
+        "Talking to his aunt",
+        "Reading"
+      ],
+      "answer": "Reading",
+      "explanationVi": "Bài nghe: “I was reading in bed”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I was reading in bed"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n07",
+      "type": "mcq",
+      "prompt": "What did Sam think at first?",
+      "options": [
+        "The dog was ill.",
+        "A lorry was going past.",
+        "It was a storm."
+      ],
+      "answer": "A lorry was going past.",
+      "explanationVi": "Bài nghe: “I thought a big lorry was passing”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "I thought a big lorry was passing"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n08",
+      "type": "mcq",
+      "prompt": "What did they do during the earthquake?",
+      "options": [
+        "They ran outside.",
+        "They stood by the door.",
+        "They stayed under a table."
+      ],
+      "answer": "They stayed under a table.",
+      "explanationVi": "Bài nghe: “Get under the table”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "Get under the table"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n09",
+      "type": "mcq",
+      "prompt": "What happened to the school?",
+      "options": [
+        "It fell down completely.",
+        "Its roof was damaged.",
+        "Nothing happened to it."
+      ],
+      "answer": "Its roof was damaged.",
+      "explanationVi": "Bài nghe: “the old school had lost part of its roof”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "the old school had lost part of its roof"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n10",
+      "type": "mcq",
+      "prompt": "Where did they sleep that night?",
+      "options": [
+        "In the car",
+        "In the house",
+        "At a neighbour's house"
+      ],
+      "answer": "In the car",
+      "explanationVi": "Bài nghe: “We spent the night in the car”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "We spent the night in the car"
+      }
+    }
+  ]
+}

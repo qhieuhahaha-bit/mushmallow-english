@@ -1,0 +1,201 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-midterm-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn bàn kế hoạch đi xem phim cuối tuần.",
+    "speakers": [
+      {
+        "id": "anna",
+        "name": "Anna",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "minh",
+        "name": "Minh",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "anna",
+        "text": "Minh, do you want to see a film this weekend?"
+      },
+      {
+        "id": "s2",
+        "speaker": "minh",
+        "text": "Sure! What's on?"
+      },
+      {
+        "id": "s3",
+        "speaker": "anna",
+        "text": "There's a new comedy called The Lost Penguin. My sister saw it and laughed all the time."
+      },
+      {
+        "id": "s4",
+        "speaker": "minh",
+        "text": "Sounds good. Is it on Saturday?"
+      },
+      {
+        "id": "s5",
+        "speaker": "anna",
+        "text": "It's on both days, but I have a piano lesson on Saturday. Let's go on Sunday."
+      },
+      {
+        "id": "s6",
+        "speaker": "minh",
+        "text": "OK. How shall we get there? By bus?"
+      },
+      {
+        "id": "s7",
+        "speaker": "anna",
+        "text": "The bus is always full on Sundays. Why don't we cycle? It's only two kilometres."
+      },
+      {
+        "id": "s8",
+        "speaker": "minh",
+        "text": "Good idea. How much is a ticket?"
+      },
+      {
+        "id": "s9",
+        "speaker": "anna",
+        "text": "Sixty thousand dong, but with a student card it's only forty-five."
+      },
+      {
+        "id": "s10",
+        "speaker": "minh",
+        "text": "Great. I'll bring my card."
+      },
+      {
+        "id": "s11",
+        "speaker": "anna",
+        "text": "Me too. And let's meet at the bridge at two."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-midterm-2-n01",
+      "type": "form_completion",
+      "prompt": "The film is a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "comedy"
+      ],
+      "explanationVi": "Bài nghe: “There's a new comedy”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "There's a new comedy"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n02",
+      "type": "form_completion",
+      "prompt": "They will go on ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Sunday"
+      ],
+      "explanationVi": "Bài nghe: “Let's go on Sunday”. Thứ Bảy Anna bận học đàn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Let's go on Sunday"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n03",
+      "type": "form_completion",
+      "prompt": "They will go by ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bike",
+        "bicycle"
+      ],
+      "explanationVi": "Bài nghe: “Why don't we cycle”. Cycle = đi bằng xe đạp; xe buýt thì luôn đông.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Why don't we cycle"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n04",
+      "type": "form_completion",
+      "prompt": "A ticket with a student card costs ___ thousand dong.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "45",
+        "forty-five",
+        "forty five"
+      ],
+      "explanationVi": "Bài nghe: “with a student card it's only forty-five”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "with a student card it's only forty-five"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n05",
+      "type": "form_completion",
+      "prompt": "They will meet at the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bridge"
+      ],
+      "explanationVi": "Bài nghe: “let's meet at the bridge at two”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "let's meet at the bridge at two"
+      }
+    }
+  ]
+}

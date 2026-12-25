@@ -1,0 +1,178 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-final-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bài nói về một phát minh của học sinh giúp người bán hàng rong.",
+    "speakers": [
+      {
+        "id": "minh",
+        "name": "Minh Anh",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "minh",
+        "text": "Good afternoon, everybody. I'm Minh Anh, and our team invented the Cool Cart."
+      },
+      {
+        "id": "s2",
+        "speaker": "minh",
+        "text": "The idea came from a conversation. My friend's mother sells fruit in the street. One hot afternoon, she told us that she threw away about a third of her fruit every day because of the heat. A fridge was impossible. It's heavy, and there's nowhere to plug it in."
+      },
+      {
+        "id": "s3",
+        "speaker": "minh",
+        "text": "While we were looking for a solution, our physics teacher told us about clay pots. When water slowly dries on the outside of a pot, the inside gets cooler. People have used this for thousands of years."
+      },
+      {
+        "id": "s4",
+        "speaker": "minh",
+        "text": "So we built a cart with two layers of clay and wet sand between them. On top, there's a small solar panel that runs a fan. Our first model was too heavy to push. The second one leaked. The third one works."
+      },
+      {
+        "id": "s5",
+        "speaker": "minh",
+        "text": "With the Cool Cart, fruit stays fresh for three days instead of one. It costs about as much as a cheap phone. Four sellers have been testing it since June, and they've asked us for only one change. They'd like an umbrella on it, for themselves!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 4: For a Better Community"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 5: Inventions"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-final-1-n06",
+      "type": "mcq",
+      "prompt": "What problem did the fruit seller have?",
+      "options": [
+        "People didn't buy her fruit.",
+        "Her fruit went bad in the heat.",
+        "She couldn't push her cart."
+      ],
+      "answer": "Her fruit went bad in the heat.",
+      "explanationVi": "Bài nghe: “she threw away about a third of her fruit every day because of the heat”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "she threw away about a third of her fruit every day because of the heat"
+      }
+    },
+    {
+      "key": "g10-final-1-n07",
+      "type": "mcq",
+      "prompt": "Why wasn't a fridge a good answer?",
+      "options": [
+        "It costs too much.",
+        "It is too small.",
+        "There is no electricity in the street."
+      ],
+      "answer": "There is no electricity in the street.",
+      "explanationVi": "Bài nghe: “there's nowhere to plug it in”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "there's nowhere to plug it in"
+      }
+    },
+    {
+      "key": "g10-final-1-n08",
+      "type": "mcq",
+      "prompt": "Where did the main idea for the cart come from?",
+      "options": [
+        "An old method of cooling",
+        "A physics competition",
+        "A video about fridges"
+      ],
+      "answer": "An old method of cooling",
+      "explanationVi": "Bài nghe: “People have used this for thousands of years”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "People have used this for thousands of years"
+      }
+    },
+    {
+      "key": "g10-final-1-n09",
+      "type": "mcq",
+      "prompt": "What was wrong with the second model?",
+      "options": [
+        "It was too heavy.",
+        "It was too expensive.",
+        "Water came out of it."
+      ],
+      "answer": "Water came out of it.",
+      "explanationVi": "Bài nghe: “The second one leaked”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "The second one leaked"
+      }
+    },
+    {
+      "key": "g10-final-1-n10",
+      "type": "mcq",
+      "prompt": "What change do the sellers want?",
+      "options": [
+        "Something to protect them from the sun",
+        "A bigger fan",
+        "A lower price"
+      ],
+      "answer": "Something to protect them from the sun",
+      "explanationVi": "Bài nghe: “They'd like an umbrella on it, for themselves”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "They'd like an umbrella on it, for themselves"
+      }
+    }
+  ]
+}

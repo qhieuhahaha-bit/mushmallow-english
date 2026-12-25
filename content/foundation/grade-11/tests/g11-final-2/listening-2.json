@@ -1,0 +1,183 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-final-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một nhà sinh vật học nói về giun đất.",
+    "speakers": [
+      {
+        "id": "patel",
+        "name": "Dr Patel",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "patel",
+        "text": "If I asked you to name an important animal, you'd probably say the tiger or the whale. Nobody ever says the worm. Today, I'd like to change that."
+      },
+      {
+        "id": "s2",
+        "speaker": "patel",
+        "text": "There can be hundreds of worms under one square metre of healthy soil. They eat dead leaves and turn them into food for plants. The tunnels they make let air and water into the ground. Without them, heavy rain would simply run off the surface and cause floods."
+      },
+      {
+        "id": "s3",
+        "speaker": "patel",
+        "text": "Charles Darwin studied worms for many years. He even played the piano to them, to find out if they could hear. They couldn't, but they reacted when he put their pots on top of the piano, because they could feel the vibration."
+      },
+      {
+        "id": "s4",
+        "speaker": "patel",
+        "text": "Sadly, on many farms the number of worms has fallen sharply. Ploughing cuts them up, and some chemicals kill them. The farmers aren't bad people. They just don't see what's happening under their feet."
+      },
+      {
+        "id": "s5",
+        "speaker": "patel",
+        "text": "So here's my suggestion. Dig a hole in your school garden the size of a shoe box and count the worms. If you find more than ten, your soil is in good shape. If you find none, stop using chemicals and leave the dead leaves on the ground."
+      },
+      {
+        "id": "s6",
+        "speaker": "patel",
+        "text": "Then send me your results. We're making a map of worms for the whole country, and so far, two hundred schools have helped us."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 6: Preserving Our Heritage"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 7: Education Options for School-leavers"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 8: Becoming Independent"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 9: Social Issues"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 10: The Ecosystem"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-final-2-n06",
+      "type": "mcq",
+      "prompt": "Why does Dr Patel mention tigers and whales?",
+      "options": [
+        "They are in danger.",
+        "People think of them before worms.",
+        "They eat worms."
+      ],
+      "answer": "People think of them before worms.",
+      "explanationVi": "Bài nghe: “Nobody ever says the worm”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "Nobody ever says the worm"
+      }
+    },
+    {
+      "key": "g11-final-2-n07",
+      "type": "mcq",
+      "prompt": "How do worms help to prevent floods?",
+      "options": [
+        "They drink the water.",
+        "They let water go into the ground.",
+        "They hold the plants."
+      ],
+      "answer": "They let water go into the ground.",
+      "explanationVi": "Bài nghe: “The tunnels they make let air and water into the ground”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "The tunnels they make let air and water into the ground"
+      }
+    },
+    {
+      "key": "g11-final-2-n08",
+      "type": "mcq",
+      "prompt": "What did Darwin discover about worms?",
+      "options": [
+        "They can feel vibrations.",
+        "They like piano music.",
+        "They can hear loud sounds."
+      ],
+      "answer": "They can feel vibrations.",
+      "explanationVi": "Bài nghe: “they could feel the vibration”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "they could feel the vibration"
+      }
+    },
+    {
+      "key": "g11-final-2-n09",
+      "type": "mcq",
+      "prompt": "What does Dr Patel say about farmers?",
+      "options": [
+        "They don't care about nature.",
+        "They use too few chemicals.",
+        "They don't notice the problem."
+      ],
+      "answer": "They don't notice the problem.",
+      "explanationVi": "Bài nghe: “They just don't see what's happening under their feet”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "They just don't see what's happening under their feet"
+      }
+    },
+    {
+      "key": "g11-final-2-n10",
+      "type": "mcq",
+      "prompt": "What does he ask students to do?",
+      "options": [
+        "Count worms and report the number",
+        "Collect worms for his laboratory",
+        "Plant trees in the school garden"
+      ],
+      "answer": "Count worms and report the number",
+      "explanationVi": "Bài nghe: “Then send me your results”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Then send me your results"
+      }
+    }
+  ]
+}

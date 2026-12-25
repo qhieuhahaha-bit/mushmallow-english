@@ -1,0 +1,205 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-midterm-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Trang hỏi Jack về câu lạc bộ đồ thủ công.",
+    "speakers": [
+      {
+        "id": "trang",
+        "name": "Trang",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "jack",
+        "name": "Jack",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "trang",
+        "text": "Hi, Jack. Someone told me you run a craft club. Can I join?"
+      },
+      {
+        "id": "s2",
+        "speaker": "jack",
+        "text": "Of course! We meet every Wednesday after school."
+      },
+      {
+        "id": "s3",
+        "speaker": "trang",
+        "text": "What do you make?"
+      },
+      {
+        "id": "s4",
+        "speaker": "jack",
+        "text": "Last month we made bracelets. This month we're learning to make paper lanterns."
+      },
+      {
+        "id": "s5",
+        "speaker": "trang",
+        "text": "That sounds fun. How many members are there?"
+      },
+      {
+        "id": "s6",
+        "speaker": "jack",
+        "text": "There were fifteen, but three have moved to the chess club, so twelve now."
+      },
+      {
+        "id": "s7",
+        "speaker": "trang",
+        "text": "Do I have to pay?"
+      },
+      {
+        "id": "s8",
+        "speaker": "jack",
+        "text": "It's free, but you need to bring your own scissors."
+      },
+      {
+        "id": "s9",
+        "speaker": "trang",
+        "text": "OK. Where do you meet?"
+      },
+      {
+        "id": "s10",
+        "speaker": "jack",
+        "text": "We used to meet in the art room. It's being painted now, so we're in the kitchen."
+      },
+      {
+        "id": "s11",
+        "speaker": "trang",
+        "text": "The kitchen? That's unusual!"
+      },
+      {
+        "id": "s12",
+        "speaker": "jack",
+        "text": "Yes, but there's plenty of space, and sometimes we get cookies."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 1: Leisure Time"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 2: Life in the Countryside"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-midterm-1-n01",
+      "type": "form_completion",
+      "prompt": "The club meets every ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Wednesday"
+      ],
+      "explanationVi": "Bài nghe: “We meet every Wednesday after school”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "We meet every Wednesday after school"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n02",
+      "type": "form_completion",
+      "prompt": "This month, they are making paper ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "lanterns",
+        "lantern"
+      ],
+      "explanationVi": "Bài nghe: “learning to make paper lanterns”. Vòng tay (bracelets) là của tháng trước.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "learning to make paper lanterns"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n03",
+      "type": "form_completion",
+      "prompt": "The club has ___ members now.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "explanationVi": "Bài nghe: “so twelve now”. 15 người, trừ 3 người đã chuyển.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "so twelve now"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n04",
+      "type": "form_completion",
+      "prompt": "Members need to bring their own ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "scissors"
+      ],
+      "explanationVi": "Bài nghe: “you need to bring your own scissors”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "you need to bring your own scissors"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n05",
+      "type": "form_completion",
+      "prompt": "At the moment, they meet in the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "kitchen"
+      ],
+      "explanationVi": "Bài nghe: “so we're in the kitchen”. Phòng mĩ thuật đang được sơn lại.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "so we're in the kitchen"
+      }
+    }
+  ]
+}

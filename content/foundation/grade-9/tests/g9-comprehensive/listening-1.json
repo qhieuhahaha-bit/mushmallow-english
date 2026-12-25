@@ -1,0 +1,228 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-comprehensive-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn chuẩn bị bài thuyết trình về lối sống xưa và nay.",
+    "speakers": [
+      {
+        "id": "mai",
+        "name": "Mai",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "david",
+        "name": "David",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "mai",
+        "text": "David, we need to finish our presentation about life in the past. How many slides do we have?"
+      },
+      {
+        "id": "s2",
+        "speaker": "david",
+        "text": "Nine. The teacher said no more than ten, so we can add one."
+      },
+      {
+        "id": "s3",
+        "speaker": "mai",
+        "text": "Let's add one about food. My grandmother told me people cooked with wood in those days."
+      },
+      {
+        "id": "s4",
+        "speaker": "david",
+        "text": "Good idea. I've already written the part about games. Children made their own kites."
+      },
+      {
+        "id": "s5",
+        "speaker": "mai",
+        "text": "Great. Have you got any photos?"
+      },
+      {
+        "id": "s6",
+        "speaker": "david",
+        "text": "Yes, my uncle has some old ones of a market. They're from 1985."
+      },
+      {
+        "id": "s7",
+        "speaker": "mai",
+        "text": "Perfect. How long should we speak for?"
+      },
+      {
+        "id": "s8",
+        "speaker": "david",
+        "text": "Twelve minutes, and then there are questions."
+      },
+      {
+        "id": "s9",
+        "speaker": "mai",
+        "text": "I'm nervous about the questions!"
+      },
+      {
+        "id": "s10",
+        "speaker": "david",
+        "text": "Don't be. Let's practise on Thursday after school."
+      },
+      {
+        "id": "s11",
+        "speaker": "mai",
+        "text": "OK. We can use the computer lab. The library is too quiet."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 1: Local Community"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 2: City Life"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 3: Healthy Living for Teens"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 4: Remembering the Past"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 5: Our Experiences"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 6: Vietnamese Lifestyle: Then and Now"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 10: Planet Earth"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 11: Electronic Devices"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 12: Career Choices"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-comprehensive-n01",
+      "type": "form_completion",
+      "prompt": "They have ___ slides now.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "nine",
+        "9"
+      ],
+      "explanationVi": "Bài nghe: “Nine. The teacher said no more than ten”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "Nine. The teacher said no more than ten"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n02",
+      "type": "form_completion",
+      "prompt": "Mai wants to add a slide about ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "food"
+      ],
+      "explanationVi": "Bài nghe: “Let's add one about food”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "Let's add one about food"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n03",
+      "type": "form_completion",
+      "prompt": "In the past, children made their own ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "kites",
+        "kite"
+      ],
+      "explanationVi": "Bài nghe: “Children made their own kites”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Children made their own kites"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n04",
+      "type": "form_completion",
+      "prompt": "They should speak for ___ minutes.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "explanationVi": "Bài nghe: “Twelve minutes”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "Twelve minutes"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n05",
+      "type": "form_completion",
+      "prompt": "They will practise on ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Thursday"
+      ],
+      "explanationVi": "Bài nghe: “Let's practise on Thursday after school”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "Let's practise on Thursday after school"
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-final-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn chuẩn bị đăng ký tham gia một dự án tình nguyện.",
+    "speakers": [
+      {
+        "id": "nga",
+        "name": "Nga",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "alex",
+        "name": "Alex",
+        "gender": "male",
+        "accent": "en-US"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "nga",
+        "text": "Alex, have you seen the poster about the reading project?"
+      },
+      {
+        "id": "s2",
+        "speaker": "alex",
+        "text": "No. What's it about?"
+      },
+      {
+        "id": "s3",
+        "speaker": "nga",
+        "text": "Volunteers record books for blind children. You read a story aloud, and they turn it into an audio book."
+      },
+      {
+        "id": "s4",
+        "speaker": "alex",
+        "text": "That's a lovely idea. Do we have to go somewhere to record?"
+      },
+      {
+        "id": "s5",
+        "speaker": "nga",
+        "text": "You can do it at home with an app, but the first recording is at the radio station."
+      },
+      {
+        "id": "s6",
+        "speaker": "alex",
+        "text": "Cool! How many books do they want?"
+      },
+      {
+        "id": "s7",
+        "speaker": "nga",
+        "text": "They've finished thirty-five so far. They'd like to have a hundred by December."
+      },
+      {
+        "id": "s8",
+        "speaker": "alex",
+        "text": "Is there any training?"
+      },
+      {
+        "id": "s9",
+        "speaker": "nga",
+        "text": "Yes, two hours on Saturday morning. An actor will teach us how to use our voices."
+      },
+      {
+        "id": "s10",
+        "speaker": "alex",
+        "text": "I'm not sure about my accent. Is that a problem?"
+      },
+      {
+        "id": "s11",
+        "speaker": "nga",
+        "text": "They say accents are fine, but you have to speak slowly."
+      },
+      {
+        "id": "s12",
+        "speaker": "alex",
+        "text": "OK, I'm in. When's the deadline?"
+      },
+      {
+        "id": "s13",
+        "speaker": "nga",
+        "text": "The fifteenth. We should send the email tonight."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 4: For a Better Community"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 5: Inventions"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-final-1-n01",
+      "type": "form_completion",
+      "prompt": "The project makes audio books for ___ children.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "blind"
+      ],
+      "explanationVi": "Bài nghe: “record books for blind children”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "record books for blind children"
+      }
+    },
+    {
+      "key": "g10-final-1-n02",
+      "type": "form_completion",
+      "prompt": "The first recording takes place at the ___ station.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "radio"
+      ],
+      "explanationVi": "Bài nghe: “the first recording is at the radio station”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the first recording is at the radio station"
+      }
+    },
+    {
+      "key": "g10-final-1-n03",
+      "type": "form_completion",
+      "prompt": "So far, ___ books have been finished.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "35",
+        "thirty-five",
+        "thirty five"
+      ],
+      "explanationVi": "Bài nghe: “They've finished thirty-five so far”. 100 là mục tiêu đến tháng 12.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "They've finished thirty-five so far"
+      }
+    },
+    {
+      "key": "g10-final-1-n04",
+      "type": "form_completion",
+      "prompt": "An ___ will teach the training session.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "actor"
+      ],
+      "explanationVi": "Bài nghe: “An actor will teach us how to use our voices”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "An actor will teach us how to use our voices"
+      }
+    },
+    {
+      "key": "g10-final-1-n05",
+      "type": "form_completion",
+      "prompt": "Volunteers have to speak ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "slowly"
+      ],
+      "explanationVi": "Bài nghe: “you have to speak slowly”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "you have to speak slowly"
+      }
+    }
+  ]
+}

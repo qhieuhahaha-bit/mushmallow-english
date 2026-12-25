@@ -1,0 +1,183 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-final-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Diễn giả kể về việc đổi nghề và học suốt đời.",
+    "speakers": [
+      {
+        "id": "amy",
+        "name": "Amy",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "amy",
+        "text": "I've had four careers. I've been a dancer, a waitress, a lorry driver and, for the last eleven years, a surgeon's assistant. When I say this at parties, people think I can't make up my mind. I see it differently."
+      },
+      {
+        "id": "s2",
+        "speaker": "amy",
+        "text": "I stopped dancing at twenty-six because of a knee injury. I thought my life was over. I took a job in a restaurant, just to pay the rent. But I noticed something. I could carry six plates and remember twelve orders, because dancing had trained my balance and my memory. Nothing you learn is ever wasted."
+      },
+      {
+        "id": "s3",
+        "speaker": "amy",
+        "text": "Later, I drove lorries across Europe. Those were long, lonely hours, so I listened to audio books, mostly about the human body. I wanted to understand my knee. By the time I'd driven a million kilometres, I knew more about bones than some students."
+      },
+      {
+        "id": "s4",
+        "speaker": "amy",
+        "text": "At thirty-nine, I went back to college. On the first day, a young man asked me to take his coat. He thought I was the cleaner. I passed the final exam with the highest mark in the class. He came second, and we've been friends ever since."
+      },
+      {
+        "id": "s5",
+        "speaker": "amy",
+        "text": "People ask me how I found the courage. To be honest, I was terrified. But I asked myself one question. “In five years, I'll be forty-four anyway. Do I want to be forty-four with a new career or without one?”"
+      },
+      {
+        "id": "s6",
+        "speaker": "amy",
+        "text": "So don't put off learning until you feel ready. You never will. Just sign up."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 6: Artificial Intelligence"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 7: The Mass Media"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 8: Wildlife Conservation"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 9: Career Paths"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 10: Lifelong Learning"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-final-2-n06",
+      "type": "mcq",
+      "prompt": "What do people often think when they hear about Amy's careers?",
+      "options": [
+        "She is very rich.",
+        "She can't decide what to do.",
+        "She is not telling the truth."
+      ],
+      "answer": "She can't decide what to do.",
+      "explanationVi": "Bài nghe: “people think I can't make up my mind”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "people think I can't make up my mind"
+      }
+    },
+    {
+      "key": "g12-final-2-n07",
+      "type": "mcq",
+      "prompt": "What did Amy discover when she was a waitress?",
+      "options": [
+        "Her earlier skills were still useful.",
+        "She disliked working with people.",
+        "She needed more money."
+      ],
+      "answer": "Her earlier skills were still useful.",
+      "explanationVi": "Bài nghe: “Nothing you learn is ever wasted”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "Nothing you learn is ever wasted"
+      }
+    },
+    {
+      "key": "g12-final-2-n08",
+      "type": "mcq",
+      "prompt": "Why did Amy start listening to books about the body?",
+      "options": [
+        "She was preparing for college.",
+        "She was interested in her injury.",
+        "A doctor told her to."
+      ],
+      "answer": "She was interested in her injury.",
+      "explanationVi": "Bài nghe: “I wanted to understand my knee”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "I wanted to understand my knee"
+      }
+    },
+    {
+      "key": "g12-final-2-n09",
+      "type": "mcq",
+      "prompt": "What happened on her first day at college?",
+      "options": [
+        "She was late.",
+        "She lost her coat.",
+        "A student thought she worked there."
+      ],
+      "answer": "A student thought she worked there.",
+      "explanationVi": "Bài nghe: “He thought I was the cleaner”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "He thought I was the cleaner"
+      }
+    },
+    {
+      "key": "g12-final-2-n10",
+      "type": "mcq",
+      "prompt": "What helped Amy decide to go back to college?",
+      "options": [
+        "Her friends encouraged her.",
+        "She felt completely ready.",
+        "She realised that time would pass anyway."
+      ],
+      "answer": "She realised that time would pass anyway.",
+      "explanationVi": "Bài nghe: “In five years, I'll be forty-four anyway”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "In five years, I'll be forty-four anyway"
+      }
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-midterm-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Bà Harris gọi điện cho công ty du lịch.",
+    "speakers": [
+      {
+        "id": "agent",
+        "name": "Travel agent",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "harris",
+        "name": "Mrs Harris",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "agent",
+        "text": "World Tours, good afternoon."
+      },
+      {
+        "id": "s2",
+        "speaker": "harris",
+        "text": "Hello. I'm interested in your tour to Hue and Hoi An. Is it still available?"
+      },
+      {
+        "id": "s3",
+        "speaker": "agent",
+        "text": "Yes, we have places on the tour that leaves on the ninth of April."
+      },
+      {
+        "id": "s4",
+        "speaker": "harris",
+        "text": "How long is it?"
+      },
+      {
+        "id": "s5",
+        "speaker": "agent",
+        "text": "Six days. You'll spend three in Hue and three in Hoi An."
+      },
+      {
+        "id": "s6",
+        "speaker": "harris",
+        "text": "How do we travel between the two cities?"
+      },
+      {
+        "id": "s7",
+        "speaker": "agent",
+        "text": "By train. The line along the coast is one of the most beautiful in the country."
+      },
+      {
+        "id": "s8",
+        "speaker": "harris",
+        "text": "Lovely. My husband doesn't eat meat. Will that be a problem?"
+      },
+      {
+        "id": "s9",
+        "speaker": "agent",
+        "text": "Not at all. Hue is well known for its vegetarian food."
+      },
+      {
+        "id": "s10",
+        "speaker": "harris",
+        "text": "And do we need to pay now?"
+      },
+      {
+        "id": "s11",
+        "speaker": "agent",
+        "text": "You can pay twenty per cent today and the rest in March."
+      },
+      {
+        "id": "s12",
+        "speaker": "harris",
+        "text": "Good. Can I send you our passports by email?"
+      },
+      {
+        "id": "s13",
+        "speaker": "agent",
+        "text": "Yes, please. I also recommend bringing an umbrella. It often rains there."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-midterm-2-n01",
+      "type": "form_completion",
+      "prompt": "The tour leaves on ___ April.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "9",
+        "9th",
+        "ninth",
+        "nine"
+      ],
+      "explanationVi": "Bài nghe: “leaves on the ninth of April”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "leaves on the ninth of April"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n02",
+      "type": "form_completion",
+      "prompt": "The tour lasts ___ days.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "six",
+        "6"
+      ],
+      "explanationVi": "Bài nghe: “Six days”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Six days"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n03",
+      "type": "form_completion",
+      "prompt": "Visitors travel between the two cities by ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "train"
+      ],
+      "explanationVi": "Bài nghe: “By train”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "By train"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n04",
+      "type": "form_completion",
+      "prompt": "Mrs Harris should pay ___ per cent today.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "20",
+        "twenty"
+      ],
+      "explanationVi": "Bài nghe: “You can pay twenty per cent today”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "You can pay twenty per cent today"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n05",
+      "type": "form_completion",
+      "prompt": "The agent recommends bringing an ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "umbrella"
+      ],
+      "explanationVi": "Bài nghe: “I also recommend bringing an umbrella”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "I also recommend bringing an umbrella"
+      }
+    }
+  ]
+}

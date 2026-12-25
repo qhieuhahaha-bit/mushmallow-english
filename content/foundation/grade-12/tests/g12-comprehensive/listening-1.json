@@ -1,0 +1,231 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-comprehensive-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn lập kế hoạch cho một dự án xanh ở khu phố.",
+    "speakers": [
+      {
+        "id": "mia",
+        "name": "Mia",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "son",
+        "name": "Son",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "mia",
+        "text": "Son, the council has answered our letter about the empty land behind the station."
+      },
+      {
+        "id": "s2",
+        "speaker": "son",
+        "text": "Really? What did they say?"
+      },
+      {
+        "id": "s3",
+        "speaker": "mia",
+        "text": "We can use it for three years. They want us to send a plan by the end of October."
+      },
+      {
+        "id": "s4",
+        "speaker": "son",
+        "text": "That's great news. What do people in the area want?"
+      },
+      {
+        "id": "s5",
+        "speaker": "mia",
+        "text": "I asked sixty neighbours. Most of them would like a garden, but a lot of parents want a playground, too."
+      },
+      {
+        "id": "s6",
+        "speaker": "son",
+        "text": "Can we do both?"
+      },
+      {
+        "id": "s7",
+        "speaker": "mia",
+        "text": "I think so, if we keep the garden small. The bigger problem is the soil. It's full of broken glass."
+      },
+      {
+        "id": "s8",
+        "speaker": "son",
+        "text": "We could get volunteers to clean it. What about water?"
+      },
+      {
+        "id": "s9",
+        "speaker": "mia",
+        "text": "There's an old well. An engineer is going to test it on Friday."
+      },
+      {
+        "id": "s10",
+        "speaker": "son",
+        "text": "OK. And money? We'll need seeds and tools."
+      },
+      {
+        "id": "s11",
+        "speaker": "mia",
+        "text": "The bank gives small grants to projects like ours. The most we can get is nine hundred dollars."
+      },
+      {
+        "id": "s12",
+        "speaker": "son",
+        "text": "I'll fill in the form. I've done it before for the football club."
+      },
+      {
+        "id": "s13",
+        "speaker": "mia",
+        "text": "Thanks. And I'll draw the map. Let's show it to everyone at the meeting in the café next week."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 1: Life Stories We Admire"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 2: A Multicultural World"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 3: Green Living"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 4: Urbanisation"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 5: The World of Work"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 6: Artificial Intelligence"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 7: The Mass Media"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 8: Wildlife Conservation"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 9: Career Paths"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 10: Lifelong Learning"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-comprehensive-n01",
+      "type": "form_completion",
+      "prompt": "They can use the land for ___ years.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "three",
+        "3"
+      ],
+      "explanationVi": "Bài nghe: “We can use it for three years”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "We can use it for three years"
+      }
+    },
+    {
+      "key": "g12-comprehensive-n02",
+      "type": "form_completion",
+      "prompt": "Many parents want a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "playground"
+      ],
+      "explanationVi": "Bài nghe: “a lot of parents want a playground”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "a lot of parents want a playground"
+      }
+    },
+    {
+      "key": "g12-comprehensive-n03",
+      "type": "form_completion",
+      "prompt": "The soil is full of broken ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "glass"
+      ],
+      "explanationVi": "Bài nghe: “It's full of broken glass”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "It's full of broken glass"
+      }
+    },
+    {
+      "key": "g12-comprehensive-n04",
+      "type": "form_completion",
+      "prompt": "An ___ will test the well on Friday.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "engineer"
+      ],
+      "explanationVi": "Bài nghe: “An engineer is going to test it on Friday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "An engineer is going to test it on Friday"
+      }
+    },
+    {
+      "key": "g12-comprehensive-n05",
+      "type": "form_completion",
+      "prompt": "The bank can give them up to ___ dollars.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "900",
+        "nine hundred"
+      ],
+      "explanationVi": "Bài nghe: “The most we can get is nine hundred dollars”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "The most we can get is nine hundred dollars"
+      }
+    }
+  ]
+}

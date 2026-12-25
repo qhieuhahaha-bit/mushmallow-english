@@ -1,0 +1,214 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-final-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một học sinh gọi điện đặt bánh cho buổi tiệc của lớp.",
+    "speakers": [
+      {
+        "id": "man",
+        "name": "Shop assistant",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "hoa",
+        "name": "Hoa",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "man",
+        "text": "Sunny Bakery. How can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "hoa",
+        "text": "Hello. I'd like to order some food for our class party, please."
+      },
+      {
+        "id": "s3",
+        "speaker": "man",
+        "text": "Sure. What would you like?"
+      },
+      {
+        "id": "s4",
+        "speaker": "hoa",
+        "text": "Thirty small cakes, please. Oh, wait. Two students can't come. Make it twenty-eight."
+      },
+      {
+        "id": "s5",
+        "speaker": "man",
+        "text": "No problem. Chocolate or lemon?"
+      },
+      {
+        "id": "s6",
+        "speaker": "hoa",
+        "text": "Lemon, please. Some of my friends don't like chocolate. And we need some drinks, too."
+      },
+      {
+        "id": "s7",
+        "speaker": "man",
+        "text": "We have orange juice and milk."
+      },
+      {
+        "id": "s8",
+        "speaker": "hoa",
+        "text": "Juice, please. Ten bottles."
+      },
+      {
+        "id": "s9",
+        "speaker": "man",
+        "text": "When do you need everything?"
+      },
+      {
+        "id": "s10",
+        "speaker": "hoa",
+        "text": "On Friday morning, before nine o'clock."
+      },
+      {
+        "id": "s11",
+        "speaker": "man",
+        "text": "And where is the party?"
+      },
+      {
+        "id": "s12",
+        "speaker": "hoa",
+        "text": "It's in the music room. That's on the second floor."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 2: Healthy Living"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 3: Community Service"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 4: Music and Arts"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 5: Food and Drink"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 6: A Visit to a School"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-final-1-n01",
+      "type": "form_completion",
+      "prompt": "Number of cakes: ___",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "28",
+        "twenty-eight",
+        "twenty eight"
+      ],
+      "explanationVi": "Bài nghe: “Make it twenty-eight”. Lúc đầu Hoa nói 30, sau đó đổi lại vì hai bạn không đến.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Make it twenty-eight"
+      }
+    },
+    {
+      "key": "g7-final-1-n02",
+      "type": "form_completion",
+      "prompt": "Kind of cake: ___",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "lemon"
+      ],
+      "explanationVi": "Bài nghe: “Lemon, please”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Lemon, please"
+      }
+    },
+    {
+      "key": "g7-final-1-n03",
+      "type": "form_completion",
+      "prompt": "Drinks: ten bottles of orange ___",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "juice"
+      ],
+      "explanationVi": "Bài nghe: “Juice, please. Ten bottles”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "Juice, please. Ten bottles"
+      }
+    },
+    {
+      "key": "g7-final-1-n04",
+      "type": "form_completion",
+      "prompt": "Day: ___ morning",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Friday"
+      ],
+      "explanationVi": "Bài nghe: “On Friday morning”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "On Friday morning"
+      }
+    },
+    {
+      "key": "g7-final-1-n05",
+      "type": "form_completion",
+      "prompt": "Place: the ___ room, second floor",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "music"
+      ],
+      "explanationVi": "Bài nghe: “It's in the music room”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s12",
+        "quote": "It's in the music room"
+      }
+    }
+  ]
+}

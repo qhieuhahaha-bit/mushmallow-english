@@ -1,0 +1,177 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-midterm-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một nhà tâm lí học nói về khoảng cách thế hệ.",
+    "speakers": [
+      {
+        "id": "moore",
+        "name": "Dr Moore",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "moore",
+        "text": "When people talk about the generation gap, they usually talk about music, clothes and phones. In my work with families, I've found that the real problem is something else. It's time."
+      },
+      {
+        "id": "s2",
+        "speaker": "moore",
+        "text": "Let me give you an example. A father came to see me because his seventeen-year-old daughter, as he put it, never talked to him. I asked him when he usually tried to talk to her. “When I get home,” he said, “at about ten.” By then, of course, she was tired or doing homework."
+      },
+      {
+        "id": "s3",
+        "speaker": "moore",
+        "text": "I suggested one small change. On Saturday mornings, he used to go to the market alone. I told him to take her with him, and not to ask any questions about school. Just walk, and buy vegetables."
+      },
+      {
+        "id": "s4",
+        "speaker": "moore",
+        "text": "For three weeks, they hardly spoke. In the fourth week, while they were choosing tomatoes, she told him that she didn't want to study law, as he had planned. She wanted to be a nurse."
+      },
+      {
+        "id": "s5",
+        "speaker": "moore",
+        "text": "He was shocked, but he remembered my advice and didn't argue. He asked her why. They talked all the way home."
+      },
+      {
+        "id": "s6",
+        "speaker": "moore",
+        "text": "You see, teenagers often find it easier to talk when they're doing something and don't have to look at you. So don't call a family meeting. Wash the dishes together."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 1: A Long and Healthy Life"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 2: The Generation Gap"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 3: Cities of the Future"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-midterm-1-n06",
+      "type": "mcq",
+      "prompt": "According to Dr Moore, what is the real cause of the generation gap?",
+      "options": [
+        "Different tastes in music",
+        "A lack of time together",
+        "The use of phones"
+      ],
+      "answer": "A lack of time together",
+      "explanationVi": "Bài nghe: “It's time”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "It's time"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n07",
+      "type": "mcq",
+      "prompt": "What was wrong with the way the father tried to talk to his daughter?",
+      "options": [
+        "He spoke too loudly.",
+        "He talked only about law.",
+        "He chose a bad moment."
+      ],
+      "answer": "He chose a bad moment.",
+      "explanationVi": "Bài nghe: “she was tired or doing homework”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "she was tired or doing homework"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n08",
+      "type": "mcq",
+      "prompt": "What did Dr Moore tell the father to do?",
+      "options": [
+        "Take his daughter to the market",
+        "Help his daughter with homework",
+        "Come home earlier every day"
+      ],
+      "answer": "Take his daughter to the market",
+      "explanationVi": "Bài nghe: “I told him to take her with him”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "I told him to take her with him"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n09",
+      "type": "mcq",
+      "prompt": "What did the daughter tell her father?",
+      "options": [
+        "She disliked going to the market.",
+        "She wanted a different career.",
+        "She had failed her exams."
+      ],
+      "answer": "She wanted a different career.",
+      "explanationVi": "Bài nghe: “She wanted to be a nurse”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "She wanted to be a nurse"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n10",
+      "type": "mcq",
+      "prompt": "What does Dr Moore think helps teenagers talk?",
+      "options": [
+        "Looking them in the eye",
+        "Holding family meetings",
+        "Doing an activity with them"
+      ],
+      "answer": "Doing an activity with them",
+      "explanationVi": "Bài nghe: “when they're doing something and don't have to look at you”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "when they're doing something and don't have to look at you"
+      }
+    }
+  ]
+}

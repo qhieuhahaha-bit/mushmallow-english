@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-final-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Thầy Khoa nói với phụ huynh về việc thanh thiếu niên dùng mạng xã hội.",
+    "speakers": [
+      {
+        "id": "khoa",
+        "name": "Mr Khoa",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "khoa",
+        "text": "Good evening, parents. Thank you for coming on such a rainy night. I'd like to talk about teenagers and social media."
+      },
+      {
+        "id": "s2",
+        "speaker": "khoa",
+        "text": "In a survey last month, we asked our Grade 8 students how long they spend on their phones each day. The average was three and a half hours. Some of you look surprised. So were we."
+      },
+      {
+        "id": "s3",
+        "speaker": "khoa",
+        "text": "Now, I'm not here to tell you to take the phones away. If you do that, children will just use a friend's phone, and they'll stop talking to you about it."
+      },
+      {
+        "id": "s4",
+        "speaker": "khoa",
+        "text": "What works better is making rules together. For example, in my house, nobody uses a phone at the dinner table. And that includes me, although I find it difficult!"
+      },
+      {
+        "id": "s5",
+        "speaker": "khoa",
+        "text": "Also, please listen to your children. More than half of the students said they felt stressed, but only a few had told their parents. If something seems wrong, our school counsellor is here every afternoon. You don't need to make an appointment."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 1: Leisure Time"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 2: Life in the Countryside"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 4: Ethnic Groups of Viet Nam"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 5: Our Customs and Traditions"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 6: Lifestyles"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-final-1-n06",
+      "type": "mcq",
+      "prompt": "What did the survey ask about?",
+      "options": [
+        "Time spent on phones",
+        "Homework",
+        "Family rules"
+      ],
+      "answer": "Time spent on phones",
+      "explanationVi": "Bài nghe: “how long they spend on their phones each day”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "how long they spend on their phones each day"
+      }
+    },
+    {
+      "key": "g8-final-1-n07",
+      "type": "mcq",
+      "prompt": "Why doesn't Mr Khoa want parents to take phones away?",
+      "options": [
+        "Phones are expensive.",
+        "Children will hide things from them.",
+        "Children need them for school."
+      ],
+      "answer": "Children will hide things from them.",
+      "explanationVi": "Bài nghe: “they'll stop talking to you about it”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "they'll stop talking to you about it"
+      }
+    },
+    {
+      "key": "g8-final-1-n08",
+      "type": "mcq",
+      "prompt": "What is the rule in Mr Khoa's house?",
+      "options": [
+        "No phones after nine o'clock",
+        "No phones for children",
+        "No phones during dinner"
+      ],
+      "answer": "No phones during dinner",
+      "explanationVi": "Bài nghe: “nobody uses a phone at the dinner table”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "nobody uses a phone at the dinner table"
+      }
+    },
+    {
+      "key": "g8-final-1-n09",
+      "type": "mcq",
+      "prompt": "What do we learn about the students who felt stressed?",
+      "options": [
+        "Most of them saw a doctor.",
+        "They were not in Grade 8.",
+        "Most of them didn't tell their parents."
+      ],
+      "answer": "Most of them didn't tell their parents.",
+      "explanationVi": "Bài nghe: “only a few had told their parents”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "only a few had told their parents"
+      }
+    },
+    {
+      "key": "g8-final-1-n10",
+      "type": "mcq",
+      "prompt": "What does Mr Khoa say about the counsellor?",
+      "options": [
+        "She only works in the morning.",
+        "You can see her without booking.",
+        "She visits families at home."
+      ],
+      "answer": "You can see her without booking.",
+      "explanationVi": "Bài nghe: “You don't need to make an appointment”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "You don't need to make an appointment"
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-final-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bài nói về cách một ngôi làng giảm rác thải nhựa.",
+    "speakers": [
+      {
+        "id": "ryan",
+        "name": "Ryan",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "ryan",
+        "text": "Imagine an island with four hundred people and forty thousand visitors a year. Now imagine the rubbish. That was the situation on the island where I work."
+      },
+      {
+        "id": "s2",
+        "speaker": "ryan",
+        "text": "When I arrived in 2019, there was plastic everywhere. The government had sent machines to burn it, but the smoke made people ill. So the village decided that the best rubbish is the rubbish that never arrives."
+      },
+      {
+        "id": "s3",
+        "speaker": "ryan",
+        "text": "They started with bottles. Visitors now get a metal bottle at the port, and there are twenty places where they can fill it for free. If they return the bottle when they leave, they get their money back. If not, they have a nice souvenir."
+      },
+      {
+        "id": "s4",
+        "speaker": "ryan",
+        "text": "The shops weren't happy at first, because they earned a lot from selling water. So the village asked them to look after the water machines and paid them for it. After that, the shops became our biggest supporters."
+      },
+      {
+        "id": "s5",
+        "speaker": "ryan",
+        "text": "We still have problems. The sea brings us rubbish from other places, and there's nothing we can do about that alone. But we send eighty per cent less plastic to the mainland than we did five years ago."
+      },
+      {
+        "id": "s6",
+        "speaker": "ryan",
+        "text": "If I could change one thing, I'd make every company collect the packages it sells. Until then, bring your own bottle!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 9: Protecting the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 10: Ecotourism"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-final-2-n06",
+      "type": "mcq",
+      "prompt": "Why did the village stop burning plastic?",
+      "options": [
+        "It was too expensive.",
+        "The machines broke down.",
+        "It was bad for people's health."
+      ],
+      "answer": "It was bad for people's health.",
+      "explanationVi": "Bài nghe: “the smoke made people ill”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "the smoke made people ill"
+      }
+    },
+    {
+      "key": "g10-final-2-n07",
+      "type": "mcq",
+      "prompt": "What can visitors do with the metal bottle?",
+      "options": [
+        "Buy it in the shops",
+        "Return it and get money back",
+        "Fill it once only"
+      ],
+      "answer": "Return it and get money back",
+      "explanationVi": "Bài nghe: “they get their money back”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "they get their money back"
+      }
+    },
+    {
+      "key": "g10-final-2-n08",
+      "type": "mcq",
+      "prompt": "How did the village win the support of the shops?",
+      "options": [
+        "It lowered their taxes.",
+        "It let them sell cheaper water.",
+        "It gave them paid work."
+      ],
+      "answer": "It gave them paid work.",
+      "explanationVi": "Bài nghe: “asked them to look after the water machines and paid them for it”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "asked them to look after the water machines and paid them for it"
+      }
+    },
+    {
+      "key": "g10-final-2-n09",
+      "type": "mcq",
+      "prompt": "What problem can't the village solve alone?",
+      "options": [
+        "Rubbish that comes from the sea",
+        "Too many tourists",
+        "A lack of drinking water"
+      ],
+      "answer": "Rubbish that comes from the sea",
+      "explanationVi": "Bài nghe: “The sea brings us rubbish from other places”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "The sea brings us rubbish from other places"
+      }
+    },
+    {
+      "key": "g10-final-2-n10",
+      "type": "mcq",
+      "prompt": "What would Ryan like companies to do?",
+      "options": [
+        "Take back their packages",
+        "Stop selling water",
+        "Give people free bottles"
+      ],
+      "answer": "Take back their packages",
+      "explanationVi": "Bài nghe: “I'd make every company collect the packages it sells”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I'd make every company collect the packages it sells"
+      }
+    }
+  ]
+}

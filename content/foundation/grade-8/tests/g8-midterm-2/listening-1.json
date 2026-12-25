@@ -1,0 +1,200 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-midterm-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một khách hàng gọi điện đổi hàng mua trên mạng.",
+    "speakers": [
+      {
+        "id": "man",
+        "name": "Assistant",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "linh",
+        "name": "Linh",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "man",
+        "text": "Good morning, E-Shop customer service."
+      },
+      {
+        "id": "s2",
+        "speaker": "linh",
+        "text": "Hello. I bought a backpack from your website last week, and there's a problem."
+      },
+      {
+        "id": "s3",
+        "speaker": "man",
+        "text": "I'm sorry to hear that. What's wrong with it?"
+      },
+      {
+        "id": "s4",
+        "speaker": "linh",
+        "text": "I ordered a blue one, but you sent me a green one. Also, one pocket is broken."
+      },
+      {
+        "id": "s5",
+        "speaker": "man",
+        "text": "Oh dear. When did it arrive?"
+      },
+      {
+        "id": "s6",
+        "speaker": "linh",
+        "text": "On Monday. I was at school, so I only opened it yesterday."
+      },
+      {
+        "id": "s7",
+        "speaker": "man",
+        "text": "That's fine. You can return things within fourteen days. Would you like your money back?"
+      },
+      {
+        "id": "s8",
+        "speaker": "linh",
+        "text": "No, I'd like the right colour, please. It's for a trip."
+      },
+      {
+        "id": "s9",
+        "speaker": "man",
+        "text": "No problem. Please put the backpack in its box, and our driver will collect it."
+      },
+      {
+        "id": "s10",
+        "speaker": "linh",
+        "text": "Do I have to pay for that?"
+      },
+      {
+        "id": "s11",
+        "speaker": "man",
+        "text": "No, it's free. And we'll give you a ten per cent discount next time."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-midterm-2-n01",
+      "type": "form_completion",
+      "prompt": "Linh bought a ___ on the website.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "backpack"
+      ],
+      "explanationVi": "Bài nghe: “I bought a backpack from your website”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I bought a backpack from your website"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n02",
+      "type": "form_completion",
+      "prompt": "She ordered a ___ one.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "blue"
+      ],
+      "explanationVi": "Bài nghe: “I ordered a blue one”. Cửa hàng gửi nhầm màu xanh lá (green).",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I ordered a blue one"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n03",
+      "type": "form_completion",
+      "prompt": "One ___ is broken.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "pocket"
+      ],
+      "explanationVi": "Bài nghe: “one pocket is broken”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "one pocket is broken"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n04",
+      "type": "form_completion",
+      "prompt": "Customers can return things within ___ days.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "14",
+        "fourteen"
+      ],
+      "explanationVi": "Bài nghe: “within fourteen days”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "within fourteen days"
+      }
+    },
+    {
+      "key": "g8-midterm-2-n05",
+      "type": "form_completion",
+      "prompt": "Next time, she will get a discount of ___ per cent.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "10",
+        "ten"
+      ],
+      "explanationVi": "Bài nghe: “a ten per cent discount next time”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "a ten per cent discount next time"
+      }
+    }
+  ]
+}

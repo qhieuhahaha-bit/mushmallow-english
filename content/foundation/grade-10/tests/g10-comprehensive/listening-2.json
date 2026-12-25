@@ -1,0 +1,224 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-comprehensive-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Phỏng vấn một nhạc sĩ dùng công nghệ để dạy nhạc cho trẻ em vùng xa.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Interviewer",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "tran",
+        "name": "Mr Tran",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Mr Tran, you're a well-known musician, but you spend three days a week teaching children online. Why?"
+      },
+      {
+        "id": "s2",
+        "speaker": "tran",
+        "text": "I grew up in the mountains. There was no music teacher in my school. I learnt from the radio, and I learnt a lot of things wrong! I don't want that to happen to other children."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "How do you teach an instrument through a screen?"
+      },
+      {
+        "id": "s4",
+        "speaker": "tran",
+        "text": "It's not ideal. You can't touch a child's hand and move it to the right place. So I ask an older student in each village to help. I train those helpers first."
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "What instruments do the children play?"
+      },
+      {
+        "id": "s6",
+        "speaker": "tran",
+        "text": "At the beginning, I planned to teach the violin. Then I realised that there were beautiful bamboo flutes in every village, and nobody was playing them. So we use those. They cost almost nothing."
+      },
+      {
+        "id": "s7",
+        "speaker": "host",
+        "text": "What has been the biggest surprise?"
+      },
+      {
+        "id": "s8",
+        "speaker": "tran",
+        "text": "The grandparents. They came to listen, and then they started to correct me! They knew songs that I'd never heard. We've recorded sixty of them so far."
+      },
+      {
+        "id": "s9",
+        "speaker": "host",
+        "text": "And what's next?"
+      },
+      {
+        "id": "s10",
+        "speaker": "tran",
+        "text": "In December, the children are coming to the city to give a concert. They'll play their grandparents' songs with a full orchestra. Tickets are free, but you'll need to book, because I think the hall will be full."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 4: For a Better Community"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 5: Inventions"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 9: Protecting the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 10: Ecotourism"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-comprehensive-n06",
+      "type": "mcq",
+      "prompt": "Why did Mr Tran start teaching online?",
+      "options": [
+        "He wanted to earn more money.",
+        "He is too old to travel.",
+        "He had no good teacher when he was young."
+      ],
+      "answer": "He had no good teacher when he was young.",
+      "explanationVi": "Bài nghe: “There was no music teacher in my school”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "There was no music teacher in my school"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n07",
+      "type": "mcq",
+      "prompt": "How does he solve the problem of teaching through a screen?",
+      "options": [
+        "He sends the children videos.",
+        "He visits each village every week.",
+        "He has helpers in the villages."
+      ],
+      "answer": "He has helpers in the villages.",
+      "explanationVi": "Bài nghe: “I ask an older student in each village to help”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I ask an older student in each village to help"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n08",
+      "type": "mcq",
+      "prompt": "Why do the children learn the flute?",
+      "options": [
+        "Flutes are easy to find in the villages.",
+        "It is easier than other instruments.",
+        "Their parents asked for it."
+      ],
+      "answer": "Flutes are easy to find in the villages.",
+      "explanationVi": "Bài nghe: “there were beautiful bamboo flutes in every village”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "there were beautiful bamboo flutes in every village"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n09",
+      "type": "mcq",
+      "prompt": "What surprised Mr Tran?",
+      "options": [
+        "The children learnt very fast.",
+        "Older people taught him new songs.",
+        "Many people wanted violins."
+      ],
+      "answer": "Older people taught him new songs.",
+      "explanationVi": "Bài nghe: “They knew songs that I'd never heard”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "They knew songs that I'd never heard"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n10",
+      "type": "mcq",
+      "prompt": "What does he say about the concert?",
+      "options": [
+        "It will be in a village.",
+        "People should book their seats.",
+        "Tickets are expensive."
+      ],
+      "answer": "People should book their seats.",
+      "explanationVi": "Bài nghe: “you'll need to book”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "you'll need to book"
+      }
+    }
+  ]
+}

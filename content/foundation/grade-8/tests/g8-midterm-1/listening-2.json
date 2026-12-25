@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-midterm-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Chị Hà kể về việc chuyển từ thành phố về nông thôn.",
+    "speakers": [
+      {
+        "id": "ha",
+        "name": "Ha",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "ha",
+        "text": "Three years ago, I left my job in a bank in the city and moved to a village by the sea. My friends thought I was making a big mistake."
+      },
+      {
+        "id": "s2",
+        "speaker": "ha",
+        "text": "The first few months were hard. I didn't know how to grow anything, and the nights were so quiet that I couldn't sleep. I missed the cafés more than anything else."
+      },
+      {
+        "id": "s3",
+        "speaker": "ha",
+        "text": "What saved me was my neighbour, Mrs Tu. She's eighty, and she knows everything about vegetables. She came to my garden every morning and showed me what to do."
+      },
+      {
+        "id": "s4",
+        "speaker": "ha",
+        "text": "Now I grow herbs and sell them online to restaurants in the city. I earn less money than before, but I also spend much less."
+      },
+      {
+        "id": "s5",
+        "speaker": "ha",
+        "text": "People often ask me if I'm lonely here. In fact, I know more people in this village than I did in ten years in the city. The only thing I'd like to change is the Internet. It's terribly slow when it rains."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 1: Leisure Time"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 2: Life in the Countryside"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-midterm-1-n06",
+      "type": "mcq",
+      "prompt": "What did Ha's friends think about her decision?",
+      "options": [
+        "It was brave.",
+        "It was wrong.",
+        "It was funny."
+      ],
+      "answer": "It was wrong.",
+      "explanationVi": "Bài nghe: “My friends thought I was making a big mistake”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "My friends thought I was making a big mistake"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n07",
+      "type": "mcq",
+      "prompt": "What did Ha miss most in the beginning?",
+      "options": [
+        "The cafés",
+        "Her job",
+        "Her friends"
+      ],
+      "answer": "The cafés",
+      "explanationVi": "Bài nghe: “I missed the cafés more than anything else”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I missed the cafés more than anything else"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n08",
+      "type": "mcq",
+      "prompt": "How did Mrs Tu help Ha?",
+      "options": [
+        "She gave her money.",
+        "She found her a job.",
+        "She taught her how to garden."
+      ],
+      "answer": "She taught her how to garden.",
+      "explanationVi": "Bài nghe: “showed me what to do”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "showed me what to do"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n09",
+      "type": "mcq",
+      "prompt": "What does Ha do now?",
+      "options": [
+        "She works in a restaurant.",
+        "She sells herbs online.",
+        "She works for a bank."
+      ],
+      "answer": "She sells herbs online.",
+      "explanationVi": "Bài nghe: “sell them online to restaurants in the city”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "sell them online to restaurants in the city"
+      }
+    },
+    {
+      "key": "g8-midterm-1-n10",
+      "type": "mcq",
+      "prompt": "What does Ha complain about?",
+      "options": [
+        "The Internet",
+        "The people",
+        "The quiet nights"
+      ],
+      "answer": "The Internet",
+      "explanationVi": "Bài nghe: “It's terribly slow when it rains”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "It's terribly slow when it rains"
+      }
+    }
+  ]
+}

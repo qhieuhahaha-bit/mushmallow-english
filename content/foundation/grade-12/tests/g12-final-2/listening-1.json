@@ -1,0 +1,226 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-final-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn hỏi về khoá học buổi tối cho người trưởng thành.",
+    "speakers": [
+      {
+        "id": "clerk",
+        "name": "Course adviser",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "long",
+        "name": "Mr Long",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "clerk",
+        "text": "Good evening, Lifelong Learning Centre."
+      },
+      {
+        "id": "s2",
+        "speaker": "long",
+        "text": "Hello. I'd like to take an evening course. I'm a driver, but I'm thinking of changing my career."
+      },
+      {
+        "id": "s3",
+        "speaker": "clerk",
+        "text": "What do you have in mind?"
+      },
+      {
+        "id": "s4",
+        "speaker": "long",
+        "text": "Something with computers, perhaps."
+      },
+      {
+        "id": "s5",
+        "speaker": "clerk",
+        "text": "Our most popular course is web design. It's twelve weeks long."
+      },
+      {
+        "id": "s6",
+        "speaker": "long",
+        "text": "Is it suitable for beginners? I'm fifty-one, and I've hardly ever used a computer."
+      },
+      {
+        "id": "s7",
+        "speaker": "clerk",
+        "text": "In that case, I'd recommend the basic skills course first. It's only four weeks."
+      },
+      {
+        "id": "s8",
+        "speaker": "long",
+        "text": "That sounds sensible. What days is it on?"
+      },
+      {
+        "id": "s9",
+        "speaker": "clerk",
+        "text": "Mondays and Wednesdays, from seven to nine."
+      },
+      {
+        "id": "s10",
+        "speaker": "long",
+        "text": "I work late on Mondays. Is it possible to watch a recording?"
+      },
+      {
+        "id": "s11",
+        "speaker": "clerk",
+        "text": "Yes, we record every class. You also get a tutor who you can email at any time."
+      },
+      {
+        "id": "s12",
+        "speaker": "long",
+        "text": "Excellent. How much is it?"
+      },
+      {
+        "id": "s13",
+        "speaker": "clerk",
+        "text": "It's normally eighty dollars, but it's half price for people over fifty."
+      },
+      {
+        "id": "s14",
+        "speaker": "long",
+        "text": "Lucky me! What should I bring?"
+      },
+      {
+        "id": "s15",
+        "speaker": "clerk",
+        "text": "Just a notebook. We have laptops for everyone. Classes are in the building behind the town hall."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 6: Artificial Intelligence"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 7: The Mass Media"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 8: Wildlife Conservation"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 9: Career Paths"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 10: Lifelong Learning"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-final-2-n01",
+      "type": "form_completion",
+      "prompt": "Mr Long works as a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "driver"
+      ],
+      "explanationVi": "Bài nghe: “I'm a driver”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I'm a driver"
+      }
+    },
+    {
+      "key": "g12-final-2-n02",
+      "type": "form_completion",
+      "prompt": "The adviser recommends a course that lasts ___ weeks.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "four",
+        "4"
+      ],
+      "explanationVi": "Bài nghe: “It's only four weeks”. 12 tuần là khoá thiết kế web.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "It's only four weeks"
+      }
+    },
+    {
+      "key": "g12-final-2-n03",
+      "type": "form_completion",
+      "prompt": "If he misses a class, he can watch a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "recording"
+      ],
+      "explanationVi": "Bài nghe: “Is it possible to watch a recording”. Người tư vấn trả lời là có, lớp nào cũng được ghi lại.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "Is it possible to watch a recording"
+      }
+    },
+    {
+      "key": "g12-final-2-n04",
+      "type": "form_completion",
+      "prompt": "The course will cost him ___ dollars.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanationVi": "Bài nghe: “it's half price for people over fifty”. Giá thường là 80 đô-la, giảm một nửa còn 40.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "it's half price for people over fifty"
+      }
+    },
+    {
+      "key": "g12-final-2-n05",
+      "type": "form_completion",
+      "prompt": "He should bring a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "notebook"
+      ],
+      "explanationVi": "Bài nghe: “Just a notebook”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "Just a notebook"
+      }
+    }
+  ]
+}

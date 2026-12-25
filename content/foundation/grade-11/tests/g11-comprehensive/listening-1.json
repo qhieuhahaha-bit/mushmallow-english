@@ -1,0 +1,230 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-comprehensive-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn hỏi về phòng cho thuê gần trường đại học.",
+    "speakers": [
+      {
+        "id": "owner",
+        "name": "Mrs Bell",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "tuan",
+        "name": "Tuan",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "owner",
+        "text": "Hello, Mrs Bell speaking."
+      },
+      {
+        "id": "s2",
+        "speaker": "tuan",
+        "text": "Good evening. I saw your advertisement for a room. Is it still free?"
+      },
+      {
+        "id": "s3",
+        "speaker": "owner",
+        "text": "Yes, it is. It's on the third floor, and it has a small balcony."
+      },
+      {
+        "id": "s4",
+        "speaker": "tuan",
+        "text": "How far is it from the university?"
+      },
+      {
+        "id": "s5",
+        "speaker": "owner",
+        "text": "About fifteen minutes on foot, or five by bike. There's a safe place to leave your bike."
+      },
+      {
+        "id": "s6",
+        "speaker": "tuan",
+        "text": "What's the rent?"
+      },
+      {
+        "id": "s7",
+        "speaker": "owner",
+        "text": "A hundred and twenty dollars a month. That includes water but not electricity."
+      },
+      {
+        "id": "s8",
+        "speaker": "tuan",
+        "text": "I see. Can I use the kitchen?"
+      },
+      {
+        "id": "s9",
+        "speaker": "owner",
+        "text": "Of course. You'll share it with two other students. They're both studying medicine, so it's a quiet house."
+      },
+      {
+        "id": "s10",
+        "speaker": "tuan",
+        "text": "That suits me. Are there any rules?"
+      },
+      {
+        "id": "s11",
+        "speaker": "owner",
+        "text": "No pets, and no visitors after ten. And I ask everybody to separate their rubbish."
+      },
+      {
+        "id": "s12",
+        "speaker": "tuan",
+        "text": "That's no problem. Could I come and see it tomorrow?"
+      },
+      {
+        "id": "s13",
+        "speaker": "owner",
+        "text": "Yes, but come after four. I have a dentist's appointment at two."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 1: A Long and Healthy Life"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 2: The Generation Gap"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 3: Cities of the Future"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 4: ASEAN and Viet Nam"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 5: Global Warming"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 6: Preserving Our Heritage"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 7: Education Options for School-leavers"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 8: Becoming Independent"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 9: Social Issues"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 10: The Ecosystem"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-comprehensive-n01",
+      "type": "form_completion",
+      "prompt": "The room has a small ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "balcony"
+      ],
+      "explanationVi": "Bài nghe: “it has a small balcony”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "it has a small balcony"
+      }
+    },
+    {
+      "key": "g11-comprehensive-n02",
+      "type": "form_completion",
+      "prompt": "The university is ___ minutes away on foot.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "15",
+        "fifteen"
+      ],
+      "explanationVi": "Bài nghe: “About fifteen minutes on foot”. 5 phút là khi đi xe đạp.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "About fifteen minutes on foot"
+      }
+    },
+    {
+      "key": "g11-comprehensive-n03",
+      "type": "form_completion",
+      "prompt": "The rent does not include ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "electricity"
+      ],
+      "explanationVi": "Bài nghe: “That includes water but not electricity”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "That includes water but not electricity"
+      }
+    },
+    {
+      "key": "g11-comprehensive-n04",
+      "type": "form_completion",
+      "prompt": "The two other students are studying ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "medicine"
+      ],
+      "explanationVi": "Bài nghe: “They're both studying medicine”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "They're both studying medicine"
+      }
+    },
+    {
+      "key": "g11-comprehensive-n05",
+      "type": "form_completion",
+      "prompt": "Everybody must separate their ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "rubbish"
+      ],
+      "explanationVi": "Bài nghe: “I ask everybody to separate their rubbish”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "I ask everybody to separate their rubbish"
+      }
+    }
+  ]
+}

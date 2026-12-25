@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-final-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một nhà khoa học trẻ nói về dự án bảo vệ rùa biển.",
+    "speakers": [
+      {
+        "id": "oliver",
+        "name": "Oliver",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "oliver",
+        "text": "Good morning. My name's Oliver, and I work on an island where sea turtles lay their eggs."
+      },
+      {
+        "id": "s2",
+        "speaker": "oliver",
+        "text": "Did you know that only about one in a thousand baby turtles lives to become an adult? Birds and crabs eat many of them. That's natural. What isn't natural is the light from hotels."
+      },
+      {
+        "id": "s3",
+        "speaker": "oliver",
+        "text": "You see, baby turtles find the sea by moving towards the brightest place. For millions of years, that was the moon on the water. Now they often walk the wrong way, towards the hotels, and die on the road."
+      },
+      {
+        "id": "s4",
+        "speaker": "oliver",
+        "text": "We talked to the hotel owners. At first, they weren't interested. They said that tourists liked bright gardens. So we invited them to watch the turtles with us one night. That changed everything. Now eleven hotels turn off their garden lights from May to September."
+      },
+      {
+        "id": "s5",
+        "speaker": "oliver",
+        "text": "The results have been better than we expected. Last year, nearly all the baby turtles on our beach reached the water. And here's something the owners didn't expect: more tourists are coming, because they want to see the turtles in the dark."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 10: Planet Earth"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 11: Electronic Devices"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 12: Career Choices"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-final-2-n06",
+      "type": "mcq",
+      "prompt": "What does Oliver say about birds and crabs?",
+      "options": [
+        "They are the biggest problem.",
+        "It is normal that they eat baby turtles.",
+        "Tourists feed them."
+      ],
+      "answer": "It is normal that they eat baby turtles.",
+      "explanationVi": "Bài nghe: “That's natural”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "That's natural"
+      }
+    },
+    {
+      "key": "g9-final-2-n07",
+      "type": "mcq",
+      "prompt": "Why do baby turtles go the wrong way?",
+      "options": [
+        "The hotel lights are brighter than the sea.",
+        "They are looking for food.",
+        "They follow the birds."
+      ],
+      "answer": "The hotel lights are brighter than the sea.",
+      "explanationVi": "Bài nghe: “by moving towards the brightest place”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "by moving towards the brightest place"
+      }
+    },
+    {
+      "key": "g9-final-2-n08",
+      "type": "mcq",
+      "prompt": "What made the hotel owners change their minds?",
+      "options": [
+        "A new law",
+        "Letters from tourists",
+        "Seeing the turtles themselves"
+      ],
+      "answer": "Seeing the turtles themselves",
+      "explanationVi": "Bài nghe: “we invited them to watch the turtles with us one night”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "we invited them to watch the turtles with us one night"
+      }
+    },
+    {
+      "key": "g9-final-2-n09",
+      "type": "mcq",
+      "prompt": "What do the hotels do from May to September?",
+      "options": [
+        "They close.",
+        "They build new roads.",
+        "They keep their gardens dark."
+      ],
+      "answer": "They keep their gardens dark.",
+      "explanationVi": "Bài nghe: “turn off their garden lights from May to September”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "turn off their garden lights from May to September"
+      }
+    },
+    {
+      "key": "g9-final-2-n10",
+      "type": "mcq",
+      "prompt": "What surprised the hotel owners?",
+      "options": [
+        "They got more visitors.",
+        "Fewer turtles came.",
+        "Electricity became cheaper."
+      ],
+      "answer": "They got more visitors.",
+      "explanationVi": "Bài nghe: “more tourists are coming”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "more tourists are coming"
+      }
+    }
+  ]
+}

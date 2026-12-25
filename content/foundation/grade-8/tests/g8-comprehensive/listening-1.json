@@ -1,0 +1,240 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-comprehensive-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn đăng ký chuyến đi dọn rác ở bãi biển.",
+    "speakers": [
+      {
+        "id": "woman",
+        "name": "Woman",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "tim",
+        "name": "Tim",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "woman",
+        "text": "Hello, Clean Coast. Can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "tim",
+        "text": "Hi. I'd like to join your beach clean-up."
+      },
+      {
+        "id": "s3",
+        "speaker": "woman",
+        "text": "Wonderful! The next one is on the twenty-second of June."
+      },
+      {
+        "id": "s4",
+        "speaker": "tim",
+        "text": "What time does it start?"
+      },
+      {
+        "id": "s5",
+        "speaker": "woman",
+        "text": "At seven in the morning. It'll finish before lunch."
+      },
+      {
+        "id": "s6",
+        "speaker": "tim",
+        "text": "Where do we meet?"
+      },
+      {
+        "id": "s7",
+        "speaker": "woman",
+        "text": "Next to the lighthouse. You can't miss it."
+      },
+      {
+        "id": "s8",
+        "speaker": "tim",
+        "text": "What do I need to bring?"
+      },
+      {
+        "id": "s9",
+        "speaker": "woman",
+        "text": "We'll give you gloves and bags. Please bring your own water bottle, because we don't use plastic cups."
+      },
+      {
+        "id": "s10",
+        "speaker": "tim",
+        "text": "Sure. Is it OK if I come with my sister? She's eleven."
+      },
+      {
+        "id": "s11",
+        "speaker": "woman",
+        "text": "Yes, but children under twelve need to come with a parent."
+      },
+      {
+        "id": "s12",
+        "speaker": "tim",
+        "text": "I'll ask my mum, then."
+      },
+      {
+        "id": "s13",
+        "speaker": "woman",
+        "text": "Lovely. After the clean-up, there'll be a talk about turtles."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 1: Leisure Time"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 2: Life in the Countryside"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 4: Ethnic Groups of Viet Nam"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 5: Our Customs and Traditions"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 6: Lifestyles"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 10: Communication in the Future"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 11: Science and Technology"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-comprehensive-n01",
+      "type": "form_completion",
+      "prompt": "The next clean-up is on ___ June.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "22",
+        "22nd",
+        "twenty-second",
+        "twenty second"
+      ],
+      "explanationVi": "Bài nghe: “the twenty-second of June”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "the twenty-second of June"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n02",
+      "type": "form_completion",
+      "prompt": "Volunteers meet next to the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "lighthouse"
+      ],
+      "explanationVi": "Bài nghe: “Next to the lighthouse”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Next to the lighthouse"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n03",
+      "type": "form_completion",
+      "prompt": "Tim should bring his own water ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bottle"
+      ],
+      "explanationVi": "Bài nghe: “bring your own water bottle”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "bring your own water bottle"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n04",
+      "type": "form_completion",
+      "prompt": "Children under ___ must come with a parent.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "12",
+        "twelve"
+      ],
+      "explanationVi": "Bài nghe: “children under twelve need to come with a parent”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "children under twelve need to come with a parent"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n05",
+      "type": "form_completion",
+      "prompt": "After the clean-up, there is a talk about ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "turtles",
+        "turtle"
+      ],
+      "explanationVi": "Bài nghe: “a talk about turtles”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "a talk about turtles"
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-final-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn đặt chuyến đi du lịch sinh thái qua điện thoại.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "emma",
+        "name": "Emma",
+        "gender": "female",
+        "accent": "en-AU"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Mekong Green Tours, good morning."
+      },
+      {
+        "id": "s2",
+        "speaker": "emma",
+        "text": "Hi. My friend and I would like to visit the bird forest. Do you have a tour next week?"
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "We do. There's one on Wednesday. It leaves very early, though, at half past four."
+      },
+      {
+        "id": "s4",
+        "speaker": "emma",
+        "text": "In the morning? Why so early?"
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "The birds leave the forest at sunrise. If you come later, you'll only see trees!"
+      },
+      {
+        "id": "s6",
+        "speaker": "emma",
+        "text": "Fair enough. How do we travel?"
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "By boat. We use small boats without engines, because noise frightens the birds."
+      },
+      {
+        "id": "s8",
+        "speaker": "emma",
+        "text": "Sounds peaceful. What should we wear?"
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "Dark colours, please. Nothing white or red. And bring some insect spray."
+      },
+      {
+        "id": "s10",
+        "speaker": "emma",
+        "text": "Is breakfast included?"
+      },
+      {
+        "id": "s11",
+        "speaker": "guide",
+        "text": "Yes, at a local farm. You can also buy honey there."
+      },
+      {
+        "id": "s12",
+        "speaker": "emma",
+        "text": "How much is it?"
+      },
+      {
+        "id": "s13",
+        "speaker": "guide",
+        "text": "Forty dollars each. Ten per cent of that goes to a project that protects the forest."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 9: Protecting the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 10: Ecotourism"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-final-2-n01",
+      "type": "form_completion",
+      "prompt": "The tour is on ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Wednesday"
+      ],
+      "explanationVi": "Bài nghe: “There's one on Wednesday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "There's one on Wednesday"
+      }
+    },
+    {
+      "key": "g10-final-2-n02",
+      "type": "form_completion",
+      "prompt": "The boats have no ___ because the birds don't like noise.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "engines",
+        "engine"
+      ],
+      "explanationVi": "Bài nghe: “small boats without engines”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "small boats without engines"
+      }
+    },
+    {
+      "key": "g10-final-2-n03",
+      "type": "form_completion",
+      "prompt": "Visitors should wear ___ colours.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "dark"
+      ],
+      "explanationVi": "Bài nghe: “Dark colours, please”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "Dark colours, please"
+      }
+    },
+    {
+      "key": "g10-final-2-n04",
+      "type": "form_completion",
+      "prompt": "They will have breakfast at a local ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "farm"
+      ],
+      "explanationVi": "Bài nghe: “at a local farm”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "at a local farm"
+      }
+    },
+    {
+      "key": "g10-final-2-n05",
+      "type": "form_completion",
+      "prompt": "The tour costs ___ dollars for each person.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanationVi": "Bài nghe: “Forty dollars each”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "Forty dollars each"
+      }
+    }
+  ]
+}

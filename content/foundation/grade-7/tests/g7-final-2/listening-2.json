@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-final-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Tom kể về chuyến đi New Zealand.",
+    "speakers": [
+      {
+        "id": "tom",
+        "name": "Tom",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "tom",
+        "text": "Last summer, my family went to New Zealand for ten days. The flight took more than eleven hours, and I couldn't sleep at all."
+      },
+      {
+        "id": "s2",
+        "speaker": "tom",
+        "text": "We first stayed in Auckland. My parents loved the harbour, but I thought the city was a bit boring."
+      },
+      {
+        "id": "s3",
+        "speaker": "tom",
+        "text": "Then we drove to a small village. There, a Maori family taught us a traditional dance. It was very loud, and my little sister was frightened at first. Then she didn't want to stop!"
+      },
+      {
+        "id": "s4",
+        "speaker": "tom",
+        "text": "I also wanted to see a kiwi. You know, the bird that can't fly. Kiwis come out at night, so we walked in the forest with a guide after dinner. We heard one, but we didn't see it."
+      },
+      {
+        "id": "s5",
+        "speaker": "tom",
+        "text": "The weather wasn't great. It rained for four days. But I'd like to go back one day, because the mountains are so beautiful. Next time, I want to go skiing."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 10: Energy Sources"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 11: Travelling in the Future"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 12: English-Speaking Countries"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-final-2-n06",
+      "type": "mcq",
+      "prompt": "What does Tom say about the flight?",
+      "options": [
+        "He didn't sleep.",
+        "It was short.",
+        "It was late."
+      ],
+      "answer": "He didn't sleep.",
+      "explanationVi": "Bài nghe: “I couldn't sleep at all”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "I couldn't sleep at all"
+      }
+    },
+    {
+      "key": "g7-final-2-n07",
+      "type": "mcq",
+      "prompt": "What did Tom think of Auckland?",
+      "options": [
+        "It was beautiful.",
+        "It wasn't very interesting.",
+        "It was too noisy."
+      ],
+      "answer": "It wasn't very interesting.",
+      "explanationVi": "Bài nghe: “I thought the city was a bit boring”. Bố mẹ Tom thích, còn Tom thì không.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I thought the city was a bit boring"
+      }
+    },
+    {
+      "key": "g7-final-2-n08",
+      "type": "mcq",
+      "prompt": "How did Tom's sister feel about the dance in the end?",
+      "options": [
+        "She enjoyed it.",
+        "She was frightened.",
+        "She was tired."
+      ],
+      "answer": "She enjoyed it.",
+      "explanationVi": "Bài nghe: “Then she didn't want to stop”. Lúc đầu em sợ, sau thì rất thích.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "Then she didn't want to stop"
+      }
+    },
+    {
+      "key": "g7-final-2-n09",
+      "type": "mcq",
+      "prompt": "What happened in the forest?",
+      "options": [
+        "They saw a kiwi.",
+        "They lost their guide.",
+        "They heard a kiwi."
+      ],
+      "answer": "They heard a kiwi.",
+      "explanationVi": "Bài nghe: “We heard one, but we didn't see it”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "We heard one, but we didn't see it"
+      }
+    },
+    {
+      "key": "g7-final-2-n10",
+      "type": "mcq",
+      "prompt": "Why does Tom want to go back?",
+      "options": [
+        "The weather is good.",
+        "The mountains are beautiful.",
+        "The food is cheap."
+      ],
+      "answer": "The mountains are beautiful.",
+      "explanationVi": "Bài nghe: “because the mountains are so beautiful”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "because the mountains are so beautiful"
+      }
+    }
+  ]
+}

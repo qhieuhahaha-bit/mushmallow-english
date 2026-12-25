@@ -1,0 +1,232 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-comprehensive-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn học bàn về dự án làm vườn trên mái trường.",
+    "speakers": [
+      {
+        "id": "jane",
+        "name": "Jane",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "bao",
+        "name": "Bao",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "jane",
+        "text": "Bao, the head teacher has agreed to our roof garden!"
+      },
+      {
+        "id": "s2",
+        "speaker": "bao",
+        "text": "Fantastic! When can we start?"
+      },
+      {
+        "id": "s3",
+        "speaker": "jane",
+        "text": "In April, after the exams. She's given us four hundred dollars."
+      },
+      {
+        "id": "s4",
+        "speaker": "bao",
+        "text": "Is that enough? Soil isn't cheap."
+      },
+      {
+        "id": "s5",
+        "speaker": "jane",
+        "text": "My uncle runs a farm. He'll give us the soil for free. We should spend the money on wooden boxes."
+      },
+      {
+        "id": "s6",
+        "speaker": "bao",
+        "text": "Good. And what shall we grow? I'd love to have strawberries."
+      },
+      {
+        "id": "s7",
+        "speaker": "jane",
+        "text": "Maybe later. The biology teacher suggested herbs because they grow quickly."
+      },
+      {
+        "id": "s8",
+        "speaker": "bao",
+        "text": "OK. Who's going to water them during the summer holiday?"
+      },
+      {
+        "id": "s9",
+        "speaker": "jane",
+        "text": "I've made a timetable. Every student comes once in two weeks."
+      },
+      {
+        "id": "s10",
+        "speaker": "bao",
+        "text": "What will we do with the herbs?"
+      },
+      {
+        "id": "s11",
+        "speaker": "jane",
+        "text": "The school kitchen will use some, and we'll sell the rest at the summer fair."
+      },
+      {
+        "id": "s12",
+        "speaker": "bao",
+        "text": "And the money?"
+      },
+      {
+        "id": "s13",
+        "speaker": "jane",
+        "text": "It'll go towards new books for the library."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 4: For a Better Community"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 5: Inventions"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 9: Protecting the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 10: Ecotourism"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-comprehensive-n01",
+      "type": "form_completion",
+      "prompt": "They will start the garden in ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "April"
+      ],
+      "explanationVi": "Bài nghe: “In April, after the exams”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "In April, after the exams"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n02",
+      "type": "form_completion",
+      "prompt": "They will spend the money on wooden ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "boxes",
+        "box"
+      ],
+      "explanationVi": "Bài nghe: “spend the money on wooden boxes”. Đất (soil) được cho miễn phí.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "spend the money on wooden boxes"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n03",
+      "type": "form_completion",
+      "prompt": "First, they will grow ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "herbs",
+        "herb"
+      ],
+      "explanationVi": "Bài nghe: “The biology teacher suggested herbs”. Dâu tây để sau.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "The biology teacher suggested herbs"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n04",
+      "type": "form_completion",
+      "prompt": "They will sell some of the herbs at the summer ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fair"
+      ],
+      "explanationVi": "Bài nghe: “we'll sell the rest at the summer fair”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "we'll sell the rest at the summer fair"
+      }
+    },
+    {
+      "key": "g10-comprehensive-n05",
+      "type": "form_completion",
+      "prompt": "The money will be used to buy ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "books",
+        "book"
+      ],
+      "explanationVi": "Bài nghe: “new books for the library”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "new books for the library"
+      }
+    }
+  ]
+}

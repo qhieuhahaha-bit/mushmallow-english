@@ -1,0 +1,212 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-final-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một nhà khoa học trả lời phỏng vấn về cuộc sống trên trạm vũ trụ.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Interviewer",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "lee",
+        "name": "Dr Lee",
+        "gender": "female",
+        "accent": "en-US"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Dr Lee, you spent six months on a space station. What was a normal day like?"
+      },
+      {
+        "id": "s2",
+        "speaker": "lee",
+        "text": "Busy! We woke up at six, and we worked until about seven in the evening. We did a lot of experiments, mostly with plants."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "What did you eat?"
+      },
+      {
+        "id": "s4",
+        "speaker": "lee",
+        "text": "Our food was dried, so we added hot water. It wasn't bad, but everything tasted a bit weak in space. I put hot sauce on everything!"
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "Was it hard to sleep?"
+      },
+      {
+        "id": "s6",
+        "speaker": "lee",
+        "text": "Not at all. You sleep in a bag that is fixed to the wall. The noise of the machines was a problem, but I wore earplugs."
+      },
+      {
+        "id": "s7",
+        "speaker": "host",
+        "text": "What was the hardest thing?"
+      },
+      {
+        "id": "s8",
+        "speaker": "lee",
+        "text": "People think it was the danger. For me, it was missing my son's birthday. He turned ten while I was up there. We had a video call, but it wasn't the same."
+      },
+      {
+        "id": "s9",
+        "speaker": "host",
+        "text": "Would you go again?"
+      },
+      {
+        "id": "s10",
+        "speaker": "lee",
+        "text": "Tomorrow, if they asked me. When you look at Earth from space, you see no borders. Everyone should see that once."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 10: Communication in the Future"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 11: Science and Technology"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-final-2-n06",
+      "type": "mcq",
+      "prompt": "What did Dr Lee study most in space?",
+      "options": [
+        "Stars",
+        "Plants",
+        "Machines"
+      ],
+      "answer": "Plants",
+      "explanationVi": "Bài nghe: “mostly with plants”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "mostly with plants"
+      }
+    },
+    {
+      "key": "g8-final-2-n07",
+      "type": "mcq",
+      "prompt": "What did she think of the food?",
+      "options": [
+        "It was too hot.",
+        "It had little taste.",
+        "There wasn't enough."
+      ],
+      "answer": "It had little taste.",
+      "explanationVi": "Bài nghe: “everything tasted a bit weak in space”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "everything tasted a bit weak in space"
+      }
+    },
+    {
+      "key": "g8-final-2-n08",
+      "type": "mcq",
+      "prompt": "Why did she wear earplugs?",
+      "options": [
+        "Her colleagues talked a lot.",
+        "She had ear problems.",
+        "The machines were noisy."
+      ],
+      "answer": "The machines were noisy.",
+      "explanationVi": "Bài nghe: “The noise of the machines was a problem”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "The noise of the machines was a problem"
+      }
+    },
+    {
+      "key": "g8-final-2-n09",
+      "type": "mcq",
+      "prompt": "What was hardest for Dr Lee?",
+      "options": [
+        "Being away on her son's birthday",
+        "The danger",
+        "The long working day"
+      ],
+      "answer": "Being away on her son's birthday",
+      "explanationVi": "Bài nghe: “it was missing my son's birthday”. Cô nói người khác tưởng là nguy hiểm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "it was missing my son's birthday"
+      }
+    },
+    {
+      "key": "g8-final-2-n10",
+      "type": "mcq",
+      "prompt": "How does she feel about going again?",
+      "options": [
+        "She would love to.",
+        "She isn't sure.",
+        "She thinks once is enough."
+      ],
+      "answer": "She would love to.",
+      "explanationVi": "Bài nghe: “Tomorrow, if they asked me”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "Tomorrow, if they asked me"
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-final-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một chuyên gia nói về cuộc sống ở các siêu đô thị.",
+    "speakers": [
+      {
+        "id": "chen",
+        "name": "Dr Chen",
+        "gender": "female",
+        "accent": "en-US"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "chen",
+        "text": "Every year, millions of people move to cities, and the biggest ones are still growing. The usual story is that cities are bad for us: noisy, dirty, stressful. I'd like to offer you a different view."
+      },
+      {
+        "id": "s2",
+        "speaker": "chen",
+        "text": "Think about energy. A family in a city flat usually uses less heating and drives less than a family in a big house in the suburbs. When people live closer together, buses and trains make sense. In other words, crowded can be green."
+      },
+      {
+        "id": "s3",
+        "speaker": "chen",
+        "text": "Cities also give people choices. I once interviewed a woman who had moved from a farm to a factory job in the city. Her room was tiny, and she worked long hours. I asked her if she regretted moving. She looked at me as if I were mad. “At home,” she said, “everybody decided for me. Here, I decide.”"
+      },
+      {
+        "id": "s4",
+        "speaker": "chen",
+        "text": "So what's the real problem? It isn't size. It's speed. When a city grows faster than its pipes, schools and hospitals, people suffer. A city of ten million can work beautifully, and a town of fifty thousand can be a disaster."
+      },
+      {
+        "id": "s5",
+        "speaker": "chen",
+        "text": "The most successful cities I've studied have one thing in common. They planned the streets before people arrived. They didn't build the houses. People can do that by themselves. But they marked where the roads, the water and the parks would go."
+      },
+      {
+        "id": "s6",
+        "speaker": "chen",
+        "text": "It's not exciting. No politician ever became famous for a pipe. But it's the most valuable thing a growing city can do."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 1: Life Stories We Admire"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 2: A Multicultural World"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 3: Green Living"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 4: Urbanisation"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 5: The World of Work"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-final-1-n06",
+      "type": "mcq",
+      "prompt": "What does Dr Chen say about people who live in city flats?",
+      "options": [
+        "They are unhappy.",
+        "They often use less energy.",
+        "They drive more than others."
+      ],
+      "answer": "They often use less energy.",
+      "explanationVi": "Bài nghe: “usually uses less heating and drives less”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "usually uses less heating and drives less"
+      }
+    },
+    {
+      "key": "g12-final-1-n07",
+      "type": "mcq",
+      "prompt": "Why did the woman prefer the city?",
+      "options": [
+        "She was free to make her own choices.",
+        "Her work was easier.",
+        "Her room was bigger."
+      ],
+      "answer": "She was free to make her own choices.",
+      "explanationVi": "Bài nghe: “Here, I decide”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "Here, I decide"
+      }
+    },
+    {
+      "key": "g12-final-1-n08",
+      "type": "mcq",
+      "prompt": "What does Dr Chen think is the real problem of cities?",
+      "options": [
+        "They are too large.",
+        "They are too noisy.",
+        "They grow too quickly."
+      ],
+      "answer": "They grow too quickly.",
+      "explanationVi": "Bài nghe: “It's speed”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "It's speed"
+      }
+    },
+    {
+      "key": "g12-final-1-n09",
+      "type": "mcq",
+      "prompt": "What do successful cities do?",
+      "options": [
+        "They build houses for everyone.",
+        "They limit the number of people.",
+        "They plan streets and services early."
+      ],
+      "answer": "They plan streets and services early.",
+      "explanationVi": "Bài nghe: “They planned the streets before people arrived”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "They planned the streets before people arrived"
+      }
+    },
+    {
+      "key": "g12-final-1-n10",
+      "type": "mcq",
+      "prompt": "What does she suggest about politicians?",
+      "options": [
+        "They know little about cities.",
+        "Useful work like this doesn't make them famous.",
+        "They spend too much on parks."
+      ],
+      "answer": "Useful work like this doesn't make them famous.",
+      "explanationVi": "Bài nghe: “No politician ever became famous for a pipe”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "No politician ever became famous for a pipe"
+      }
+    }
+  ]
+}

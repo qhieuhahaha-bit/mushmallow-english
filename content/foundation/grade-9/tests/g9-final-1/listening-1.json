@@ -1,0 +1,214 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-final-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Lan hỏi ông về thời ông đi học.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Lan",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "grandpa",
+        "name": "Grandpa",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lan",
+        "text": "Grandpa, what was your school like when you were my age?"
+      },
+      {
+        "id": "s2",
+        "speaker": "grandpa",
+        "text": "Very simple. The walls were made of bamboo, and when it rained, our books got wet."
+      },
+      {
+        "id": "s3",
+        "speaker": "lan",
+        "text": "How many students were there in your class?"
+      },
+      {
+        "id": "s4",
+        "speaker": "grandpa",
+        "text": "Fifty-two! We sat four at a desk."
+      },
+      {
+        "id": "s5",
+        "speaker": "lan",
+        "text": "Did you have a school uniform?"
+      },
+      {
+        "id": "s6",
+        "speaker": "grandpa",
+        "text": "No. I had two shirts, and I wore the better one on Mondays."
+      },
+      {
+        "id": "s7",
+        "speaker": "lan",
+        "text": "How did you get to school?"
+      },
+      {
+        "id": "s8",
+        "speaker": "grandpa",
+        "text": "I walked. My friend had a buffalo, and sometimes we rode on it. That was fun."
+      },
+      {
+        "id": "s9",
+        "speaker": "lan",
+        "text": "What was your favourite subject?"
+      },
+      {
+        "id": "s10",
+        "speaker": "grandpa",
+        "text": "History. I wanted to be a teacher, but my parents needed me on the farm."
+      },
+      {
+        "id": "s11",
+        "speaker": "lan",
+        "text": "Do you still see your old friends?"
+      },
+      {
+        "id": "s12",
+        "speaker": "grandpa",
+        "text": "Once a year. We meet every spring and sing our old songs."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 1: Local Community"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 2: City Life"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 3: Healthy Living for Teens"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 4: Remembering the Past"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 5: Our Experiences"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 6: Vietnamese Lifestyle: Then and Now"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-final-1-n01",
+      "type": "form_completion",
+      "prompt": "The walls of the school were made of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bamboo"
+      ],
+      "explanationVi": "Bài nghe: “The walls were made of bamboo”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "The walls were made of bamboo"
+      }
+    },
+    {
+      "key": "g9-final-1-n02",
+      "type": "form_completion",
+      "prompt": "There were ___ students in the class.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "52",
+        "fifty-two",
+        "fifty two"
+      ],
+      "explanationVi": "Bài nghe: “Fifty-two”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Fifty-two"
+      }
+    },
+    {
+      "key": "g9-final-1-n03",
+      "type": "form_completion",
+      "prompt": "Sometimes Grandpa rode to school on a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "buffalo"
+      ],
+      "explanationVi": "Bài nghe: “My friend had a buffalo”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "My friend had a buffalo"
+      }
+    },
+    {
+      "key": "g9-final-1-n04",
+      "type": "form_completion",
+      "prompt": "His favourite subject was ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "history"
+      ],
+      "explanationVi": "Bài nghe: “History. I wanted to be a teacher”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "History. I wanted to be a teacher"
+      }
+    },
+    {
+      "key": "g9-final-1-n05",
+      "type": "form_completion",
+      "prompt": "He meets his old friends every ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "spring"
+      ],
+      "explanationVi": "Bài nghe: “We meet every spring”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s12",
+        "quote": "We meet every spring"
+      }
+    }
+  ]
+}

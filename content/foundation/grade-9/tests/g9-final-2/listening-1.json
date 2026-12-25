@@ -1,0 +1,215 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-final-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hùng hỏi chị họ về khoá học nghề.",
+    "speakers": [
+      {
+        "id": "hung",
+        "name": "Hung",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "thao",
+        "name": "Thao",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "hung",
+        "text": "Thao, you're studying at a vocational college, aren't you? What's your course?"
+      },
+      {
+        "id": "s2",
+        "speaker": "thao",
+        "text": "Electronics. I'm learning to repair phones and tablets."
+      },
+      {
+        "id": "s3",
+        "speaker": "hung",
+        "text": "How long does the course take?"
+      },
+      {
+        "id": "s4",
+        "speaker": "thao",
+        "text": "Eighteen months. I finish next summer."
+      },
+      {
+        "id": "s5",
+        "speaker": "hung",
+        "text": "Do you spend a lot of time in the classroom?"
+      },
+      {
+        "id": "s6",
+        "speaker": "thao",
+        "text": "Only one day a week. The rest of the time, we're in the workshop."
+      },
+      {
+        "id": "s7",
+        "speaker": "hung",
+        "text": "Is it difficult to find a job afterwards?"
+      },
+      {
+        "id": "s8",
+        "speaker": "thao",
+        "text": "Not really. Last year, ninety per cent of the students found work within three months."
+      },
+      {
+        "id": "s9",
+        "speaker": "hung",
+        "text": "What do you like most?"
+      },
+      {
+        "id": "s10",
+        "speaker": "thao",
+        "text": "The teamwork. But you need to be patient, because the parts are tiny."
+      },
+      {
+        "id": "s11",
+        "speaker": "hung",
+        "text": "Would you like to work for a big company?"
+      },
+      {
+        "id": "s12",
+        "speaker": "thao",
+        "text": "No. I'd like to open my own shop one day."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 10: Planet Earth"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 11: Electronic Devices"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 12: Career Choices"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-final-2-n01",
+      "type": "form_completion",
+      "prompt": "Thao is learning to repair phones and ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "tablets",
+        "tablet"
+      ],
+      "explanationVi": "Bài nghe: “learning to repair phones and tablets”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "learning to repair phones and tablets"
+      }
+    },
+    {
+      "key": "g9-final-2-n02",
+      "type": "form_completion",
+      "prompt": "The course takes ___ months.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "18",
+        "eighteen"
+      ],
+      "explanationVi": "Bài nghe: “Eighteen months”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Eighteen months"
+      }
+    },
+    {
+      "key": "g9-final-2-n03",
+      "type": "form_completion",
+      "prompt": "Students spend most of their time in the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "workshop"
+      ],
+      "explanationVi": "Bài nghe: “we're in the workshop”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "we're in the workshop"
+      }
+    },
+    {
+      "key": "g9-final-2-n04",
+      "type": "form_completion",
+      "prompt": "Last year, ___ per cent of the students found work quickly.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "90",
+        "ninety"
+      ],
+      "explanationVi": "Bài nghe: “ninety per cent of the students found work”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "ninety per cent of the students found work"
+      }
+    },
+    {
+      "key": "g9-final-2-n05",
+      "type": "form_completion",
+      "prompt": "Thao wants to open her own ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "shop"
+      ],
+      "explanationVi": "Bài nghe: “open my own shop one day”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s12",
+        "quote": "open my own shop one day"
+      }
+    }
+  ]
+}

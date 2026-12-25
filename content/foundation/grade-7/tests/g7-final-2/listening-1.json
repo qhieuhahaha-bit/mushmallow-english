@@ -1,0 +1,206 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-final-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Mai phỏng vấn thầy Long về việc tiết kiệm điện ở trường.",
+    "speakers": [
+      {
+        "id": "mai",
+        "name": "Mai",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "long",
+        "name": "Mr Long",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "mai",
+        "text": "Mr Long, how is our school saving energy this year?"
+      },
+      {
+        "id": "s2",
+        "speaker": "long",
+        "text": "Well, in September we put solar panels on the roof of the library."
+      },
+      {
+        "id": "s3",
+        "speaker": "mai",
+        "text": "How many panels are there?"
+      },
+      {
+        "id": "s4",
+        "speaker": "long",
+        "text": "There are twenty-four now. Next year we'll have forty."
+      },
+      {
+        "id": "s5",
+        "speaker": "mai",
+        "text": "What do we use the electricity for?"
+      },
+      {
+        "id": "s6",
+        "speaker": "long",
+        "text": "Mainly for the lights. The computers still use power from the city."
+      },
+      {
+        "id": "s7",
+        "speaker": "mai",
+        "text": "How can students help?"
+      },
+      {
+        "id": "s8",
+        "speaker": "long",
+        "text": "It's easy. When you leave a room, turn off the fans. Many classes forget that."
+      },
+      {
+        "id": "s9",
+        "speaker": "mai",
+        "text": "Is there a prize for the best class?"
+      },
+      {
+        "id": "s10",
+        "speaker": "long",
+        "text": "Yes. The class that saves the most energy will visit a wind farm in May."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 10: Energy Sources"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 11: Travelling in the Future"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 12: English-Speaking Countries"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-final-2-n01",
+      "type": "form_completion",
+      "prompt": "The solar panels are on the roof of the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "library"
+      ],
+      "explanationVi": "Bài nghe: “on the roof of the library”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "on the roof of the library"
+      }
+    },
+    {
+      "key": "g7-final-2-n02",
+      "type": "form_completion",
+      "prompt": "There are ___ panels now.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "24",
+        "twenty-four",
+        "twenty four"
+      ],
+      "explanationVi": "Bài nghe: “There are twenty-four now”. 40 là số của năm sau.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "There are twenty-four now"
+      }
+    },
+    {
+      "key": "g7-final-2-n03",
+      "type": "form_completion",
+      "prompt": "The electricity is mainly for the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "lights",
+        "light"
+      ],
+      "explanationVi": "Bài nghe: “Mainly for the lights”. Máy tính vẫn dùng điện của thành phố.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Mainly for the lights"
+      }
+    },
+    {
+      "key": "g7-final-2-n04",
+      "type": "form_completion",
+      "prompt": "Students should turn off the ___ when they leave a room.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fans",
+        "fan"
+      ],
+      "explanationVi": "Bài nghe: “turn off the fans”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "turn off the fans"
+      }
+    },
+    {
+      "key": "g7-final-2-n05",
+      "type": "form_completion",
+      "prompt": "The best class will visit a ___ farm.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "wind"
+      ],
+      "explanationVi": "Bài nghe: “will visit a wind farm in May”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "will visit a wind farm in May"
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-midterm-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn học sinh lớp 11 xin tư vấn về lựa chọn sau khi tốt nghiệp.",
+    "speakers": [
+      {
+        "id": "adviser",
+        "name": "Adviser",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "khoi",
+        "name": "Khoi",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "adviser",
+        "text": "Come in, Khoi. So, what are your plans for after school?"
+      },
+      {
+        "id": "s2",
+        "speaker": "khoi",
+        "text": "My parents want me to go to university, but I'd rather learn a trade. I'm interested in restoring old furniture."
+      },
+      {
+        "id": "s3",
+        "speaker": "adviser",
+        "text": "That's unusual. There's a good college in the north that teaches that."
+      },
+      {
+        "id": "s4",
+        "speaker": "khoi",
+        "text": "How long does it take to finish?"
+      },
+      {
+        "id": "s5",
+        "speaker": "adviser",
+        "text": "Two years. The first year is mostly theory, and in the second you do an apprenticeship."
+      },
+      {
+        "id": "s6",
+        "speaker": "khoi",
+        "text": "Do they pay you during the apprenticeship?"
+      },
+      {
+        "id": "s7",
+        "speaker": "adviser",
+        "text": "Yes, but not much. It should cover your rent."
+      },
+      {
+        "id": "s8",
+        "speaker": "khoi",
+        "text": "What do I need to get in?"
+      },
+      {
+        "id": "s9",
+        "speaker": "adviser",
+        "text": "They don't look at your marks very much. You'll have an interview, and you must show them something you've made."
+      },
+      {
+        "id": "s10",
+        "speaker": "khoi",
+        "text": "I repaired my grandmother's chair last summer."
+      },
+      {
+        "id": "s11",
+        "speaker": "adviser",
+        "text": "Perfect. Take some photos of it. The deadline is the thirtieth of June."
+      },
+      {
+        "id": "s12",
+        "speaker": "khoi",
+        "text": "Do you think my parents will agree?"
+      },
+      {
+        "id": "s13",
+        "speaker": "adviser",
+        "text": "Take them to the open day in May. When they see the workshops, they may change their minds."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 6: Preserving Our Heritage"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 7: Education Options for School-leavers"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 8: Becoming Independent"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-midterm-2-n01",
+      "type": "form_completion",
+      "prompt": "Khoi wants to restore old ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "furniture"
+      ],
+      "explanationVi": "Bài nghe: “restoring old furniture”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "restoring old furniture"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n02",
+      "type": "form_completion",
+      "prompt": "The course takes ___ years.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "explanationVi": "Bài nghe: “Two years”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Two years"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n03",
+      "type": "form_completion",
+      "prompt": "The money from the apprenticeship should cover his ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "rent"
+      ],
+      "explanationVi": "Bài nghe: “It should cover your rent”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "It should cover your rent"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n04",
+      "type": "form_completion",
+      "prompt": "He should take photos of the ___ he repaired.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "chair"
+      ],
+      "explanationVi": "Bài nghe: “I repaired my grandmother's chair”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "I repaired my grandmother's chair"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n05",
+      "type": "form_completion",
+      "prompt": "His parents should visit the college in ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "May"
+      ],
+      "explanationVi": "Bài nghe: “Take them to the open day in May”. Tháng 6 là hạn nộp đơn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "Take them to the open day in May"
+      }
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-midterm-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bác sĩ Mills nói chuyện trên đài về áp lực thi cử.",
+    "speakers": [
+      {
+        "id": "mills",
+        "name": "Dr Mills",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "mills",
+        "text": "Hello, listeners. This week I've had dozens of messages from students who are preparing for exams, so let's talk about stress."
+      },
+      {
+        "id": "s2",
+        "speaker": "mills",
+        "text": "First of all, a little stress is not a bad thing. It helps you to focus. The problem starts when it affects your sleep or your appetite."
+      },
+      {
+        "id": "s3",
+        "speaker": "mills",
+        "text": "Many students tell me they study until two in the morning. I understand why, but it doesn't work. Your brain stores what you've learnt while you're asleep. If you cut your sleep, you cut your memory."
+      },
+      {
+        "id": "s4",
+        "speaker": "mills",
+        "text": "Here's what I suggest. Study for forty-five minutes, then stop for ten. During the break, don't look at a screen. Walk around, drink some water, or talk to your dog!"
+      },
+      {
+        "id": "s5",
+        "speaker": "mills",
+        "text": "The night before the exam, pack your bag and go to bed early. Don't open a new book. It will only make you worry."
+      },
+      {
+        "id": "s6",
+        "speaker": "mills",
+        "text": "And parents, please don't ask “What mark did you get?” the moment your child comes home. Ask “How are you?” first."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 1: Local Community"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 2: City Life"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 3: Healthy Living for Teens"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-midterm-1-n06",
+      "type": "mcq",
+      "prompt": "Why is Dr Mills talking about stress?",
+      "options": [
+        "She is taking an exam.",
+        "Students have written to her about it.",
+        "It is her first programme."
+      ],
+      "answer": "Students have written to her about it.",
+      "explanationVi": "Bài nghe: “I've had dozens of messages from students”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "I've had dozens of messages from students"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n07",
+      "type": "mcq",
+      "prompt": "What does she say about a little stress?",
+      "options": [
+        "It always harms your sleep.",
+        "It can be useful.",
+        "It is worse than you think."
+      ],
+      "answer": "It can be useful.",
+      "explanationVi": "Bài nghe: “It helps you to focus”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "It helps you to focus"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n08",
+      "type": "mcq",
+      "prompt": "Why is studying very late a bad idea?",
+      "options": [
+        "You make more mistakes at night.",
+        "You wake up your family.",
+        "You remember less."
+      ],
+      "answer": "You remember less.",
+      "explanationVi": "Bài nghe: “If you cut your sleep, you cut your memory”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "If you cut your sleep, you cut your memory"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n09",
+      "type": "mcq",
+      "prompt": "What should students do in their breaks?",
+      "options": [
+        "Move around",
+        "Watch a short video",
+        "Read a new book"
+      ],
+      "answer": "Move around",
+      "explanationVi": "Bài nghe: “Walk around, drink some water”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Walk around, drink some water"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n10",
+      "type": "mcq",
+      "prompt": "What advice does she give parents?",
+      "options": [
+        "Show interest in how your child feels first.",
+        "Check your child's bag.",
+        "Ask about marks every day."
+      ],
+      "answer": "Show interest in how your child feels first.",
+      "explanationVi": "Bài nghe: “Ask ‘How are you?’ first”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "Ask “How are you?” first"
+      }
+    }
+  ]
+}
