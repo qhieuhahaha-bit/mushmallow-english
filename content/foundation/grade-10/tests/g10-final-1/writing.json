@@ -1,0 +1,160 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-final-1-writing",
+  "title": "Viết",
+  "focus": "mixed",
+  "instructions": "Làm theo yêu cầu của từng nhóm câu. Viết đủ cả câu, kể cả phần cho sẵn.",
+  "position": 5,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 4: For a Better Community"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 5: Inventions"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-final-1-q33",
+      "type": "word_form",
+      "prompt": "She made a generous ___ to the local charity.",
+      "word": "DONATE",
+      "answer": [
+        "donation"
+      ],
+      "explanationVi": "Sau tính từ generous cần danh từ: donation.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "group": "Viết dạng đúng của từ in hoa"
+    },
+    {
+      "key": "g10-final-1-q34",
+      "type": "word_form",
+      "prompt": "Computers are very ___ in education.",
+      "word": "USE",
+      "answer": [
+        "useful"
+      ],
+      "explanationVi": "Sau are very cần tính từ: useful.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-final-1-q35",
+      "type": "word_form",
+      "prompt": "Protecting the environment is everyone's ___.",
+      "word": "RESPONSIBLE",
+      "answer": [
+        "responsibility"
+      ],
+      "explanationVi": "Sau sở hữu cách cần danh từ: responsibility.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-final-1-q36",
+      "type": "sentence_transformation",
+      "prompt": "He began to learn the piano when he was six.",
+      "lead": "He has",
+      "answer": [
+        "He has learnt the piano since he was six.",
+        "He has learned the piano since he was six.",
+        "He has been learning the piano since he was six.",
+        "He has learnt to play the piano since he was six.",
+        "He has learned to play the piano since he was six.",
+        "He has played the piano since he was six."
+      ],
+      "explanationVi": "began … when → hiện tại hoàn thành + since.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3,
+      "group": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng từ cho sẵn"
+    },
+    {
+      "key": "g10-final-1-q37",
+      "type": "sentence_transformation",
+      "prompt": "During our visit to the museum, it started to rain.",
+      "lead": "While we",
+      "answer": [
+        "While we were visiting the museum, it started to rain."
+      ],
+      "explanationVi": "While + quá khứ tiếp diễn.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-final-1-q38",
+      "type": "sentence_transformation",
+      "prompt": "It is a good idea to use public transport.",
+      "lead": "Using",
+      "answer": [
+        "Using public transport is a good idea."
+      ],
+      "explanationVi": "Danh động từ làm chủ ngữ.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-final-1-q39",
+      "type": "sentence_transformation",
+      "prompt": "They deliver food to poor families every week.",
+      "lead": "Food",
+      "answer": [
+        "Food is delivered to poor families every week.",
+        "Food is delivered to poor families every week by them.",
+        "Food is delivered to poor families by them every week."
+      ],
+      "explanationVi": "Bị động hiện tại đơn.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-final-1-q40",
+      "type": "sentence_transformation",
+      "prompt": "I haven't seen Peter for two years.",
+      "lead": "The last time",
+      "answer": [
+        "The last time I saw Peter was two years ago."
+      ],
+      "explanationVi": "haven't + V3 + for = the last time … was … ago.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

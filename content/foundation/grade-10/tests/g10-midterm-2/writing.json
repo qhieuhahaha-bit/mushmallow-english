@@ -1,0 +1,155 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-midterm-2-writing",
+  "title": "Viết",
+  "focus": "mixed",
+  "instructions": "Làm theo yêu cầu của từng nhóm câu. Viết đủ cả câu, kể cả phần cho sẵn.",
+  "position": 5,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-midterm-2-q33",
+      "type": "word_form",
+      "prompt": "Men and women should have ___ opportunities.",
+      "word": "EQUALITY",
+      "answer": [
+        "equal"
+      ],
+      "explanationVi": "Trước danh từ cần tính từ: equal.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "group": "Viết dạng đúng của từ in hoa"
+    },
+    {
+      "key": "g10-midterm-2-q34",
+      "type": "word_form",
+      "prompt": "The organisation gives ___ advice to farmers.",
+      "word": "TECHNOLOGY",
+      "answer": [
+        "technical",
+        "technological"
+      ],
+      "explanationVi": "Trước danh từ advice cần tính từ: technical.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-midterm-2-q35",
+      "type": "word_form",
+      "prompt": "Online learning helps students become more ___.",
+      "word": "DEPEND",
+      "answer": [
+        "independent"
+      ],
+      "explanationVi": "Sau become more cần tính từ: independent (tự lập).",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-midterm-2-q36",
+      "type": "sentence_transformation",
+      "prompt": "People should give girls the same chances as boys.",
+      "lead": "Girls",
+      "answer": [
+        "Girls should be given the same chances as boys.",
+        "Girls should be given the same chances as boys by people."
+      ],
+      "explanationVi": "should be + V3.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3,
+      "group": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng từ cho sẵn"
+    },
+    {
+      "key": "g10-midterm-2-q37",
+      "type": "sentence_transformation",
+      "prompt": "No other city in Viet Nam is larger than Ho Chi Minh City.",
+      "lead": "Ho Chi Minh City is",
+      "answer": [
+        "Ho Chi Minh City is the largest city in Viet Nam.",
+        "Ho Chi Minh City is the largest city in Vietnam.",
+        "Ho Chi Minh City is the largest in Viet Nam.",
+        "Ho Chi Minh City is the largest in Vietnam."
+      ],
+      "explanationVi": "Không gì hơn = nhất.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-2-q38",
+      "type": "sentence_transformation",
+      "prompt": "UNICEF is an organisation. It helps children all over the world.",
+      "lead": "UNICEF is an organisation",
+      "answer": [
+        "UNICEF is an organisation which helps children all over the world.",
+        "UNICEF is an organisation that helps children all over the world."
+      ],
+      "explanationVi": "which / that thay cho organisation.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-2-q39",
+      "type": "sentence_transformation",
+      "prompt": "Face-to-face classes are more interesting than online classes.",
+      "lead": "Online classes are not",
+      "answer": [
+        "Online classes are not as interesting as face-to-face classes.",
+        "Online classes are not so interesting as face-to-face classes.",
+        "Online classes are not more interesting than face-to-face classes."
+      ],
+      "explanationVi": "more … than ↔ not as … as.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-2-q40",
+      "type": "sentence_transformation",
+      "prompt": "My teacher is Ms Hoa. Her lessons are always fun.",
+      "lead": "My teacher is Ms Hoa,",
+      "answer": [
+        "My teacher is Ms Hoa, whose lessons are always fun."
+      ],
+      "explanationVi": "whose thay cho her.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

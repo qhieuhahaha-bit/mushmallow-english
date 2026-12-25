@@ -1,0 +1,161 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-final-2-writing",
+  "title": "Viết",
+  "focus": "mixed",
+  "instructions": "Làm theo yêu cầu của từng nhóm câu. Viết đủ cả câu, kể cả phần cho sẵn.",
+  "position": 4,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 10: Communication in the Future"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 11: Science and Technology"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-final-2-q33",
+      "type": "word_form",
+      "prompt": "The telephone is one of the greatest ___ in history.",
+      "word": "INVENT",
+      "answer": [
+        "inventions"
+      ],
+      "explanationVi": "one of the + so sánh nhất + danh từ số nhiều.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "group": "Viết dạng đúng của từ in hoa"
+    },
+    {
+      "key": "g8-final-2-q34",
+      "type": "word_form",
+      "prompt": "He is a famous ___ who studies the stars.",
+      "word": "SCIENCE",
+      "answer": [
+        "scientist"
+      ],
+      "explanationVi": "Chỉ người: scientist.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g8-final-2-q35",
+      "type": "word_form",
+      "prompt": "Email makes ___ faster.",
+      "word": "COMMUNICATE",
+      "answer": [
+        "communication"
+      ],
+      "explanationVi": "Sau makes cần danh từ làm tân ngữ: communication.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g8-final-2-q36",
+      "type": "sentence_transformation",
+      "prompt": "“I am building a robot,” Nam said.",
+      "lead": "Nam said",
+      "answer": [
+        "Nam said he was building a robot.",
+        "Nam said that he was building a robot."
+      ],
+      "explanationVi": "Lùi thì: am → was.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3,
+      "group": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng từ cho sẵn"
+    },
+    {
+      "key": "g8-final-2-q37",
+      "type": "sentence_transformation",
+      "prompt": "“Do you like science?” she asked me.",
+      "lead": "She asked me",
+      "answer": [
+        "She asked me if I liked science.",
+        "She asked me whether I liked science."
+      ],
+      "explanationVi": "Câu hỏi Yes/No: if / whether.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g8-final-2-q38",
+      "type": "sentence_transformation",
+      "prompt": "“Where is the lab?” he asked.",
+      "lead": "He asked",
+      "answer": [
+        "He asked where the lab was."
+      ],
+      "explanationVi": "Trật tự câu kể, lùi thì.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g8-final-2-q39",
+      "type": "sentence_transformation",
+      "prompt": "That laptop belongs to them.",
+      "lead": "That laptop",
+      "answer": [
+        "That laptop is theirs."
+      ],
+      "explanationVi": "belong to them = theirs.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g8-final-2-q40",
+      "type": "sentence_transformation",
+      "prompt": "“I will call you tomorrow,” Lan told me.",
+      "lead": "Lan told me",
+      "answer": [
+        "Lan told me she would call me the next day.",
+        "Lan told me that she would call me the next day.",
+        "Lan told me she would call me the following day.",
+        "Lan told me that she would call me the following day."
+      ],
+      "explanationVi": "will → would; tomorrow → the next day.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

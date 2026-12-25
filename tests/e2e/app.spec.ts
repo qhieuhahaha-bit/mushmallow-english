@@ -389,6 +389,10 @@ test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
     await expect(page.getByRole("link", { name: new RegExp(`giữa học kì 1 – Lớp ${grade}`) }).first()).toBeVisible();
     await expect(page.getByText("Đề đang được biên soạn.")).toHaveCount(0);
   }
+  await page.goto("/tests/g12-final-1");
+  for (const name of [/Phát âm và trọng âm/, /Điền mệnh đề vào đoạn văn/, /Đọc hiểu/, /Viết/])
+    await expect(page.getByRole("heading", { name }).first()).toBeVisible();
+  await expect(page.getByText("Put the sentences in the correct order.").first()).toBeVisible();
   await page.goto("/tests/ielts");
   await expect(page.getByRole("link", { name: /Listening Test 1/ }).first()).toBeVisible();
   await expect(page.getByRole("link", { name: /Listening Test 1 \(Intermediate\)/ })).toBeVisible();
@@ -459,7 +463,10 @@ test("an unknown game is not found", async ({ page }) => {
 test("writing practice lists prompts and a guest is asked to sign in", async ({ page }) => {
   await page.goto("/ielts/beginner/writing");
   await page.getByRole("tab", { name: /Task 2/ }).click();
-  await page.getByRole("link", { name: /homework/i }).first().click();
+  await page
+    .getByRole("link", { name: /homework/i })
+    .first()
+    .click();
   await expect(page.getByRole("button", { name: "Gửi cho AI chấm" })).toBeDisabled();
   await page.getByLabel("Bài viết của bạn").fill(Array(40).fill("word").join(" "));
   await page.getByRole("button", { name: "Gửi cho AI chấm" }).click();
@@ -481,7 +488,10 @@ test("the mistake notebook is private: a guest is sent to sign in", async ({ pag
 test("grade 7 has its five tests and one opens with 40 questions", async ({ page }) => {
   await page.goto("/tests/foundation/7");
   await expect(page.getByRole("link", { name: /Lớp 7/ }).first()).toBeVisible();
-  await page.getByRole("link", { name: /giữa học kì 1/i }).first().click();
+  await page
+    .getByRole("link", { name: /giữa học kì 1/i })
+    .first()
+    .click();
   await expect(page.getByText(/40 câu/).first()).toBeVisible();
 });
 
@@ -634,7 +644,10 @@ test("a listening test has a map to label and questions with two answers", async
 
 test("a full mock lists four papers and adds up a guest's bands", async ({ page }) => {
   await page.goto("/tests/ielts");
-  await page.getByRole("link", { name: /Full Mock 1/ }).first().click();
+  await page
+    .getByRole("link", { name: /Full Mock 1/ })
+    .first()
+    .click();
   await expect(page).toHaveURL(/\/tests\/mock\/ib-full-mock-1$/);
   await expect(page.getByText("Đã có điểm 0/4 kỹ năng", { exact: false })).toBeVisible();
 

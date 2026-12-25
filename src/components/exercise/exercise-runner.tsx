@@ -339,7 +339,7 @@ function QuestionPrompt({ question: q, id }: { question: PublicQuestion; id: str
       );
     default:
       return (
-        <p id={id} lang="en" className="text-lg leading-relaxed font-medium">
+        <p id={id} lang="en" className="text-lg leading-relaxed font-medium whitespace-pre-line">
           <MarkedText text={q.prompt} />
         </p>
       );

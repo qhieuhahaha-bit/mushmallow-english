@@ -75,17 +75,15 @@ function Sitting({ slug, sections, timeLimitMin }: { slug: string; sections: Tes
                 <h2 id={`section-${s.slug}`} className="text-lg font-semibold">
                   {ROMAN[si]}. {s.title}
                 </h2>
-                {s.instructions && (
-                  <p lang="en" className="text-sm text-muted-foreground">
-                    {s.instructions}
-                  </p>
-                )}
+                {s.instructions && <p className="text-sm text-muted-foreground">{s.instructions}</p>}
               </div>
               {s.passage && (
                 <article lang="en" data-highlightable className="space-y-3 rounded-xl border bg-card p-5">
                   {s.passage.title && <h3 className="font-serif text-xl font-semibold">{s.passage.title}</h3>}
                   {s.passage.paragraphs.map((p) => (
                     <p key={p.label} className="leading-relaxed">
+                      {/* Questions refer to "paragraph B", explanations to "Đoạn B". */}
+                      <span className="mr-2 font-semibold text-sky-ink">{p.label}</span>
                       {p.text}
                     </p>
                   ))}
