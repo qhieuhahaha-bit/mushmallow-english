@@ -1,17 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Languages, Square, Volume2 } from "lucide-react";
+import { ArrowRight, Languages } from "lucide-react";
 
 import { GridMark } from "@/components/chinese/grid-mark";
+import { ListenButton } from "@/components/chinese/listen-button";
 import { SpeakButton } from "@/components/chinese/speak-button";
 import { StoryQuiz } from "@/components/story/story-quiz";
 import { Button } from "@/components/ui/button";
-import { recordActivity, recordStory, useProgress } from "@/lib/progress";
+import { recordStory, useProgress } from "@/lib/progress";
 import { chapterHref, unitHref } from "@/lib/routes";
 import { useSettings } from "@/lib/settings";
-import { speakLines, useVoiceStatus } from "@/lib/speech";
 import { cn } from "@/lib/utils";
 import type { StoryChapter, StoryLine, StoryOutline, StoryWord } from "@/types/story";
 
@@ -102,40 +102,6 @@ function Line({
   );
 }
 
-/** Reads the chapter aloud, with a pitch for each speaker. */
-function ListenButton({ lines }: { lines: StoryLine[] }) {
-  const { speechRate } = useSettings();
-  const status = useVoiceStatus();
-  const [playing, setPlaying] = useState(false);
-  const stop = useRef<(() => void) | null>(null);
-  useEffect(() => () => stop.current?.(), []);
-
-  function toggle() {
-    stop.current?.();
-    stop.current = null;
-    if (playing) return setPlaying(false);
-    recordActivity();
-    const speakers = [...new Set(lines.map((line) => line.speaker?.name))];
-    setPlaying(true);
-    stop.current = speakLines(
-      lines.map((line) => ({
-        text: plain(line),
-        pitch: PITCHES[speakers.indexOf(line.speaker?.name) % PITCHES.length]!,
-      })),
-      speechRate,
-      () => setPlaying(false),
-    );
-  }
-
-  return (
-    <Button variant="outline" disabled={status === "unsupported"} onClick={toggle}>
-      {playing ? <Square /> : <Volume2 />} {playing ? "Dừng nghe" : "Nghe cả chương"}
-    </Button>
-  );
-}
-
-const PITCHES = [1, 1.25, 0.8, 1.1];
-
 export function StoryReader({ chapter, next }: { chapter: StoryChapter; next: StoryOutline | null }) {
   const progress = useProgress();
   const [showVi, setShowVi] = useState(false);
@@ -145,7 +111,10 @@ export function StoryReader({ chapter, next }: { chapter: StoryChapter; next: St
   return (
     <>
       <div className="mt-6 mb-8 flex flex-wrap items-center gap-3 border-b pb-6">
-        <ListenButton lines={chapter.lines} />
+        <ListenButton
+          lines={chapter.lines.map((line) => ({ text: plain(line), speaker: line.speaker?.name }))}
+          label="Nghe cả chương"
+        />
         <Button variant="outline" aria-pressed={showVi} onClick={() => setShowVi(!showVi)}>
           <Languages /> {showVi ? "Ẩn bản dịch" : "Hiện bản dịch"}
         </Button>
