@@ -38,7 +38,11 @@ export default async function Page(props: Props) {
       <PageHeader
         eyebrow="English Foundation"
         title={`Đề kiểm tra lớp ${g}`}
-        description="Theo dạng đề quen thuộc ở Hà Nội: trắc nghiệm phát âm, từ vựng, ngữ pháp, biển báo, đọc hiểu, cùng phần viết ngắn (dạng đúng của từ, viết lại câu)."
+        description={
+          g === 6
+            ? "Theo dạng đề quen thuộc ở Hà Nội: trắc nghiệm phát âm, từ vựng, ngữ pháp, biển báo, đọc hiểu, cùng phần viết ngắn (dạng đúng của từ, viết lại câu)."
+            : "Mỗi đề gồm 40 câu ngữ pháp và từ vựng của các unit đã học. Phần phát âm, đọc hiểu và viết sẽ được bổ sung sau."
+        }
       />
       <TestTypeGrid types={FOUNDATION_TEST_TYPES} tests={testsForLevel(`g${g}`)} />
     </div>

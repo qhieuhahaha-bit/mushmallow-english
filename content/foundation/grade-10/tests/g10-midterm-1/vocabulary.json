@@ -1,0 +1,345 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-midterm-1-vocabulary",
+  "title": "Từ vựng",
+  "focus": "vocabulary",
+  "instructions": "Chọn từ đúng, hoặc điền một từ để hoàn thành cụm từ có nghĩa cho trong ngoặc.",
+  "position": 1,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-midterm-1-v01",
+      "type": "mcq",
+      "prompt": "Washing up is the ___ I like least.",
+      "options": [
+        "breadwinner",
+        "laundry",
+        "value",
+        "chore"
+      ],
+      "answer": "chore",
+      "explanationVi": "chore: việc nhà. Rửa bát là việc nhà tôi ít thích nhất.",
+      "skillTags": [
+        "vocab.family_life"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v02",
+      "type": "mcq",
+      "prompt": "Family meals ___ the bond between parents and children.",
+      "options": [
+        "adopt",
+        "hunt",
+        "deliver",
+        "strengthen"
+      ],
+      "answer": "strengthen",
+      "explanationVi": "strengthen: củng cố. Bữa cơm gia đình củng cố tình cảm cha mẹ và con cái.",
+      "skillTags": [
+        "vocab.family_life"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v03",
+      "type": "mcq",
+      "prompt": "Honesty is an important family ___.",
+      "options": [
+        "laundry",
+        "homemaker",
+        "chore",
+        "value"
+      ],
+      "answer": "value",
+      "explanationVi": "value: giá trị. Trung thực là một giá trị gia đình quan trọng.",
+      "skillTags": [
+        "vocab.family_life"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v04",
+      "type": "mcq",
+      "prompt": "A morning run is part of my daily ___.",
+      "options": [
+        "routine",
+        "laundry",
+        "value",
+        "homemaker"
+      ],
+      "answer": "routine",
+      "explanationVi": "routine: nếp sinh hoạt. Chạy buổi sáng là một phần nếp sinh hoạt của tôi.",
+      "skillTags": [
+        "vocab.family_life"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v05",
+      "type": "mcq",
+      "prompt": "He gave her flowers to show his ___.",
+      "options": [
+        "routine",
+        "gratitude",
+        "chore",
+        "laundry"
+      ],
+      "answer": "gratitude",
+      "explanationVi": "gratitude: lòng biết ơn. Anh ấy tặng hoa để tỏ lòng biết ơn.",
+      "skillTags": [
+        "vocab.family_life"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v06",
+      "type": "mcq",
+      "prompt": "Teachers ___ students to cycle to school.",
+      "options": [
+        "delay",
+        "adopt",
+        "encourage",
+        "strengthen"
+      ],
+      "answer": "encourage",
+      "explanationVi": "encourage: khuyến khích. Thầy cô khuyến khích học sinh đạp xe đến trường.",
+      "skillTags": [
+        "vocab.humans_and_the_environment"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v07",
+      "type": "mcq",
+      "prompt": "This tool helps you ___ your carbon footprint.",
+      "options": [
+        "delay",
+        "strengthen",
+        "calculate",
+        "adopt"
+      ],
+      "answer": "calculate",
+      "explanationVi": "calculate: tính toán. Công cụ này giúp bạn tính dấu chân carbon.",
+      "skillTags": [
+        "vocab.humans_and_the_environment"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v08",
+      "type": "mcq",
+      "prompt": "Air pollution is a serious ___ in big cities.",
+      "options": [
+        "chemical",
+        "material",
+        "issue",
+        "emission"
+      ],
+      "answer": "issue",
+      "explanationVi": "issue: vấn đề. Ô nhiễm không khí là vấn đề nghiêm trọng ở thành phố lớn.",
+      "skillTags": [
+        "vocab.humans_and_the_environment"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v09",
+      "type": "mcq",
+      "prompt": "The law limits the ___ of harmful gases.",
+      "options": [
+        "chemical",
+        "awareness",
+        "emission",
+        "issue"
+      ],
+      "answer": "emission",
+      "explanationVi": "emission: khí thải. Luật giới hạn việc thải khí độc.",
+      "skillTags": [
+        "vocab.humans_and_the_environment"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v10",
+      "type": "mcq",
+      "prompt": "The campaign raised ___ of plastic pollution.",
+      "options": [
+        "awareness",
+        "chemical",
+        "material",
+        "emission"
+      ],
+      "answer": "awareness",
+      "explanationVi": "awareness: nhận thức. Chiến dịch nâng cao nhận thức về ô nhiễm nhựa.",
+      "skillTags": [
+        "vocab.humans_and_the_environment"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v11",
+      "type": "mcq",
+      "prompt": "The judge made a kind ___ about her voice.",
+      "options": [
+        "runner-up",
+        "idol",
+        "participant",
+        "comment"
+      ],
+      "answer": "comment",
+      "explanationVi": "comment: lời nhận xét. Giám khảo có lời nhận xét tốt về giọng cô ấy.",
+      "skillTags": [
+        "vocab.music"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v12",
+      "type": "mcq",
+      "prompt": "Every ___ in the contest sang two songs.",
+      "options": [
+        "participant",
+        "comment",
+        "single",
+        "trumpet"
+      ],
+      "answer": "participant",
+      "explanationVi": "participant: người tham gia. Mỗi người tham gia cuộc thi hát hai bài.",
+      "skillTags": [
+        "vocab.music"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v13",
+      "type": "mcq",
+      "prompt": "She was the ___ in last year's contest.",
+      "options": [
+        "comment",
+        "runner-up",
+        "single",
+        "trumpet"
+      ],
+      "answer": "runner-up",
+      "explanationVi": "runner-up: á quân. Cô ấy là á quân cuộc thi năm ngoái.",
+      "skillTags": [
+        "vocab.music"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v14",
+      "type": "gap_fill",
+      "prompt": "It's my turn to put out the ___. (mang rác ra ngoài)",
+      "answer": [
+        "rubbish"
+      ],
+      "explanationVi": "put out the rubbish: mang rác ra ngoài.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v15",
+      "type": "gap_fill",
+      "prompt": "My brother does the heavy ___. (việc mang vác nặng)",
+      "answer": [
+        "lifting"
+      ],
+      "explanationVi": "heavy lifting: việc mang vác nặng.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v16",
+      "type": "gap_fill",
+      "prompt": "We should not waste natural ___. (tài nguyên thiên nhiên)",
+      "answer": [
+        "resources"
+      ],
+      "explanationVi": "natural resources: tài nguyên thiên nhiên.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v17",
+      "type": "gap_fill",
+      "prompt": "Turn off household ___ when you go out. (thiết bị gia dụng)",
+      "answer": [
+        "appliances"
+      ],
+      "explanationVi": "household appliances: thiết bị gia dụng.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v18",
+      "type": "gap_fill",
+      "prompt": "He became famous after a talent ___. (cuộc thi tài năng)",
+      "answer": [
+        "show"
+      ],
+      "explanationVi": "a talent show: cuộc thi tài năng.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v19",
+      "type": "gap_fill",
+      "prompt": "Nothing is better than a live ___. (buổi biểu diễn trực tiếp)",
+      "answer": [
+        "performance"
+      ],
+      "explanationVi": "a live performance: buổi biểu diễn trực tiếp.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-midterm-1-v20",
+      "type": "gap_fill",
+      "prompt": "Only four singers will reach the ___. (vào chung kết)",
+      "answer": [
+        "final"
+      ],
+      "explanationVi": "reach the final: vào chung kết.",
+      "skillTags": [
+        "vocab.collocation"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g9",
+  "lessonKind": "grammar",
+  "unit": 8,
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "relative",
+    "pronouns"
+  ],
+  "slug": "g9-u08-relative-pronouns",
+  "titleEn": "Relative pronouns: which, who, whose",
+  "titleVi": "Đại từ quan hệ: which, who, whose",
+  "summary": "Nối hai câu bằng đại từ quan hệ và chọn đúng who, which, whose.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "VietJack – Tiếng Anh 9 Global Success, Unit 8 (đối chiếu điểm ngữ pháp)",
+        "url": "https://vietjack.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Chọn đại từ quan hệ"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đại từ",
+        "Thay cho",
+        "Theo sau là"
+      ],
+      "rows": [
+        [
+          "who",
+          "người",
+          "động từ (hoặc S + V)"
+        ],
+        [
+          "which",
+          "vật, con vật",
+          "động từ (hoặc S + V)"
+        ],
+        [
+          "whose",
+          "sở hữu (của người hoặc vật)",
+          "danh từ"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Đại từ quan hệ đứng **ngay sau** danh từ mà nó bổ nghĩa."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The man who met us at the station is our guide.",
+      "vi": "Người đàn ông đón chúng tôi ở ga là hướng dẫn viên.",
+      "highlight": [
+        "who met us at the station"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "I know a girl whose father is a pilot.",
+      "vi": "Tôi biết một bạn nữ có bố là phi công.",
+      "highlight": [
+        "whose father"
+      ],
+      "comment": "*whose* + danh từ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The hotel who we stayed at was clean.",
+      "right": "The hotel which we stayed at was clean.",
+      "explanation": "*hotel* là vật."
+    },
+    {
+      "type": "mistake",
+      "wrong": "I met a boy which speaks four languages.",
+      "right": "I met a boy who speaks four languages.",
+      "explanation": "*boy* là người."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The guide who he helped us was kind.",
+      "right": "The guide who helped us was kind.",
+      "explanation": "Không lặp lại chủ ngữ."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 8** ở mục Bài tập."
+    }
+  ]
+}

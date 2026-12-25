@@ -384,8 +384,11 @@ test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
   for (const name of ["Giữa kì 1", "Cuối kì 1", "Giữa kì 2", "Cuối kì 2", "Tổng quát"]) {
     await expect(page.getByText(name, { exact: true }).first()).toBeVisible();
   }
-  await page.goto("/tests/foundation/8");
-  await expect(page.getByText("Đề đang được biên soạn.").first()).toBeVisible();
+  for (const grade of [8, 12]) {
+    await page.goto(`/tests/foundation/${grade}`);
+    await expect(page.getByRole("link", { name: new RegExp(`giữa học kì 1 – Lớp ${grade}`) }).first()).toBeVisible();
+    await expect(page.getByText("Đề đang được biên soạn.")).toHaveCount(0);
+  }
   await page.goto("/tests/ielts");
   await expect(page.getByRole("link", { name: /Listening Test 1/ }).first()).toBeVisible();
   await expect(page.getByRole("link", { name: /Listening Test 1 \(Intermediate\)/ })).toBeVisible();

@@ -1,0 +1,100 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g8",
+  "lessonKind": "grammar",
+  "unit": 12,
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "reported",
+    "questions"
+  ],
+  "slug": "g8-u12-reported-questions",
+  "titleEn": "Reported speech: questions",
+  "titleVi": "Câu tường thuật: câu hỏi",
+  "summary": "Kể lại câu hỏi Yes/No với if/whether và câu hỏi Wh-, theo trật tự câu kể.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets"
+      },
+      {
+        "title": "VietJack – Tiếng Anh 8 Global Success, Unit 12 (đối chiếu điểm ngữ pháp)",
+        "url": "https://vietjack.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Cấu trúc"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Loại câu hỏi",
+        "Câu tường thuật"
+      ],
+      "rows": [
+        [
+          "Yes/No",
+          "S + asked (+ O) + if / whether + S + V (lùi thì)"
+        ],
+        [
+          "Wh-",
+          "S + asked (+ O) + từ hỏi + S + V (lùi thì)"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Trật tự từ là **câu kể**: chủ ngữ đứng trước động từ, không có *do/does/did*, không có dấu hỏi.",
+        "Vẫn đổi thì, đại từ và từ chỉ thời gian như khi tường thuật câu kể."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "\"Do you believe in aliens?\" he asked me. → He asked me if I believed in aliens.",
+      "vi": "Anh ấy hỏi tôi có tin vào người ngoài hành tinh không.",
+      "highlight": [
+        "if I believed"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "\"Where is the telescope?\" she asked. → She asked where the telescope was.",
+      "vi": "Cô ấy hỏi kính thiên văn ở đâu.",
+      "highlight": [
+        "where the telescope was"
+      ],
+      "comment": "*was* đứng sau chủ ngữ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "He asked me where did I live.",
+      "right": "He asked me where I lived.",
+      "explanation": "Không dùng trợ động từ *did*."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She asked that I was tired.",
+      "right": "She asked if I was tired.",
+      "explanation": "Câu hỏi Yes/No dùng *if / whether*."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 12** ở mục Bài tập."
+    }
+  ]
+}

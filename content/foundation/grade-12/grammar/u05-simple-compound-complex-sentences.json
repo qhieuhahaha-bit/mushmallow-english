@@ -1,0 +1,110 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g12",
+  "lessonKind": "grammar",
+  "unit": 5,
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "simple",
+    "compound",
+    "complex"
+  ],
+  "slug": "g12-u05-simple-compound-complex-sentences",
+  "titleEn": "Simple, compound and complex sentences",
+  "titleVi": "Câu đơn, câu ghép và câu phức",
+  "summary": "Nhận biết và viết ba kiểu câu.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 5: The World of Work"
+      },
+      {
+        "title": "VietJack – Tiếng Anh 12 Global Success, Unit 5 (đối chiếu điểm ngữ pháp)",
+        "url": "https://vietjack.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ba kiểu câu"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Kiểu",
+        "Thành phần",
+        "Từ nối"
+      ],
+      "rows": [
+        [
+          "Câu đơn",
+          "một mệnh đề độc lập",
+          "không có"
+        ],
+        [
+          "Câu ghép",
+          "hai mệnh đề độc lập trở lên",
+          "and, but, or, so, yet; however, therefore…"
+        ],
+        [
+          "Câu phức",
+          "một mệnh đề độc lập + mệnh đề phụ thuộc",
+          "because, although, when, if, who, which…"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Mệnh đề phụ thuộc **không đứng một mình** thành câu.",
+        "Mệnh đề phụ thuộc đứng đầu thì có dấu phẩy."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "He applied for the job, but he didn't get an interview.",
+      "vi": "Anh ấy nộp đơn nhưng không được phỏng vấn.",
+      "highlight": [
+        ", but"
+      ],
+      "comment": "Câu ghép."
+    },
+    {
+      "type": "example",
+      "en": "Although the pay is low, the work is interesting.",
+      "vi": "Dù lương thấp, công việc rất thú vị.",
+      "highlight": [
+        "Although the pay is low"
+      ],
+      "comment": "Câu phức."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Because I was late for work.",
+      "right": "I was in trouble because I was late for work.",
+      "explanation": "Mệnh đề phụ thuộc không đứng một mình."
+    },
+    {
+      "type": "mistake",
+      "wrong": "She works hard, she earns a lot.",
+      "right": "She works hard, so she earns a lot.",
+      "explanation": "Hai mệnh đề độc lập cần từ nối."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 5** ở mục Bài tập."
+    }
+  ]
+}
