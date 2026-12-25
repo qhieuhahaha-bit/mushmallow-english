@@ -1,0 +1,136 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-midterm-2-reading",
+  "title": "Đọc hiểu",
+  "focus": "reading",
+  "instructions": "Đọc đoạn văn rồi chọn câu trả lời đúng.",
+  "position": 3,
+  "passage": {
+    "title": "Safer roads for students",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Two years ago, the road in front of Le Loi School was dangerous. More than a thousand students left at the same time, and many parents parked their motorbikes on the pavement. There were three small accidents in one month."
+      },
+      {
+        "label": "B",
+        "text": "The students decided to act. They drew a map of the problem and sent it to the local police. They suggested that Grades 6 and 7 should finish fifteen minutes earlier than Grades 8 and 9, and that parents should wait in the park across the street."
+      },
+      {
+        "label": "C",
+        "text": "The plan worked. Older students now wear yellow jackets and help younger ones cross the road. Since then, there have been no accidents outside the school."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-midterm-2-q28",
+      "type": "mcq",
+      "prompt": "Why was the road dangerous?",
+      "options": [
+        "It was very narrow.",
+        "Buses went too fast.",
+        "There were no traffic lights in the city.",
+        "Too many people were there at one time."
+      ],
+      "answer": "Too many people were there at one time.",
+      "explanationVi": "Đoạn A: hơn một nghìn học sinh ra về cùng lúc, xe đỗ trên vỉa hè.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Đọc đoạn văn và trả lời câu hỏi"
+    },
+    {
+      "key": "g7-midterm-2-q29",
+      "type": "mcq",
+      "prompt": "Who made the plan?",
+      "options": [
+        "The teachers",
+        "The parents",
+        "The students",
+        "The police"
+      ],
+      "answer": "The students",
+      "explanationVi": "Đoạn B: The students decided to act.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g7-midterm-2-q30",
+      "type": "mcq",
+      "prompt": "Who finishes school earlier now?",
+      "options": [
+        "Grades 6 and 7",
+        "Grades 8 and 9",
+        "All grades",
+        "Only Grade 6"
+      ],
+      "answer": "Grades 6 and 7",
+      "explanationVi": "Đoạn B: Grades 6 and 7 finish fifteen minutes earlier.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g7-midterm-2-q31",
+      "type": "mcq",
+      "prompt": "Where should parents wait?",
+      "options": [
+        "In the park",
+        "At the police station",
+        "In the school yard",
+        "On the pavement"
+      ],
+      "answer": "In the park",
+      "explanationVi": "Đoạn B, câu cuối.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g7-midterm-2-q32",
+      "type": "mcq",
+      "prompt": "What can we learn from the passage?",
+      "options": [
+        "Accidents cannot be stopped.",
+        "A simple plan can make roads safer.",
+        "Parents should not use motorbikes.",
+        "Students shouldn't cross roads."
+      ],
+      "answer": "A simple plan can make roads safer.",
+      "explanationVi": "Đoạn C: The plan worked.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

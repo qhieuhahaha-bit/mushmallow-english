@@ -1,0 +1,148 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-midterm-2-writing",
+  "title": "Viết",
+  "focus": "mixed",
+  "instructions": "Làm theo yêu cầu của từng nhóm câu. Viết đủ cả câu, kể cả phần cho sẵn.",
+  "position": 4,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-midterm-2-q33",
+      "type": "word_form",
+      "prompt": "Tourism is important to the ___ of the area.",
+      "word": "DEVELOP",
+      "answer": [
+        "development"
+      ],
+      "explanationVi": "Sau the cần danh từ: development.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2,
+      "group": "Viết dạng đúng của từ in hoa"
+    },
+    {
+      "key": "g9-midterm-2-q34",
+      "type": "word_form",
+      "prompt": "She speaks English ___.",
+      "word": "FLUENT",
+      "answer": [
+        "fluently"
+      ],
+      "explanationVi": "Bổ nghĩa cho động từ speaks: trạng từ fluently.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g9-midterm-2-q35",
+      "type": "word_form",
+      "prompt": "Son Doong is a ___ natural wonder.",
+      "word": "MAGNIFICENCE",
+      "answer": [
+        "magnificent"
+      ],
+      "explanationVi": "Trước cụm danh từ cần tính từ: magnificent.",
+      "skillTags": [
+        "vocab.word_form"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g9-midterm-2-q36",
+      "type": "sentence_transformation",
+      "prompt": "“Do you live near the beach?” the man asked Lan.",
+      "lead": "The man asked Lan",
+      "answer": [
+        "The man asked Lan if she lived near the beach.",
+        "The man asked Lan whether she lived near the beach."
+      ],
+      "explanationVi": "Câu hỏi Yes/No: if / whether, lùi thì.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3,
+      "group": "Viết lại câu sao cho nghĩa không đổi, bắt đầu bằng từ cho sẵn"
+    },
+    {
+      "key": "g9-midterm-2-q37",
+      "type": "sentence_transformation",
+      "prompt": "The girl is my cousin. She won the English contest.",
+      "lead": "The girl who",
+      "answer": [
+        "The girl who won the English contest is my cousin."
+      ],
+      "explanationVi": "who thay cho người, làm chủ ngữ.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g9-midterm-2-q38",
+      "type": "sentence_transformation",
+      "prompt": "This is the hotel. We stayed in it last summer.",
+      "lead": "This is the hotel where",
+      "answer": [
+        "This is the hotel where we stayed last summer."
+      ],
+      "explanationVi": "where = in which.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g9-midterm-2-q39",
+      "type": "sentence_transformation",
+      "prompt": "I met a boy. His father is a pilot.",
+      "lead": "I met a boy whose",
+      "answer": [
+        "I met a boy whose father is a pilot."
+      ],
+      "explanationVi": "whose + danh từ.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g9-midterm-2-q40",
+      "type": "sentence_transformation",
+      "prompt": "“Can I use your dictionary?” Mai asked me.",
+      "lead": "Mai asked me if",
+      "answer": [
+        "Mai asked me if she could use my dictionary."
+      ],
+      "explanationVi": "can → could; your → my.",
+      "skillTags": [
+        "writing.transform"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

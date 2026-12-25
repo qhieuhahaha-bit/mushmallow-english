@@ -1,0 +1,119 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-midterm-2-insertion",
+  "title": "Điền mệnh đề vào đoạn văn",
+  "focus": "reading",
+  "instructions": "Đọc bài và chọn cụm từ hoặc mệnh đề đúng cho mỗi chỗ trống (1)–(4).",
+  "position": 3,
+  "passage": {
+    "title": "Robots in the rice fields",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On a farm in Dong Thap, a drone flies over the rice every morning. It takes pictures (1) ___. The information is then sent to a computer, which decides where water or medicine is needed."
+      },
+      {
+        "label": "B",
+        "text": "Mr Bay, the owner, is 58 and used to walk around his fields for three hours a day. Now he (2) ___ while he drinks his tea. “At first, I looked at the drone as if (3) ___,” he laughs."
+      },
+      {
+        "label": "C",
+        "text": "The system is not perfect. Last May, it mistook the shadow of a tree for a disease and sprayed the wrong area. (4) ___. Mr Bay still checks the fields himself twice a week. “The machine has good eyes,” he says, “but it has no nose. I can smell when something is wrong.”"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 6: Artificial Intelligence"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 7: The Mass Media"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 8: Wildlife Conservation"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-midterm-2-q23",
+      "type": "mcq",
+      "prompt": "(1)",
+      "options": [
+        "too clear that plants can be seen",
+        "such clear that every plant can be seen",
+        "as clear than every plant can be seen",
+        "so clear that every sick plant can be seen"
+      ],
+      "answer": "so clear that every sick plant can be seen",
+      "explanationVi": "so + tính từ + that.",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 2,
+      "group": "Chọn cụm từ hoặc mệnh đề thích hợp cho mỗi chỗ trống"
+    },
+    {
+      "key": "g12-midterm-2-q24",
+      "type": "mcq",
+      "prompt": "(2)",
+      "options": [
+        "has the work done by a machine",
+        "has a machine done the work",
+        "gets the work do a machine",
+        "has the work do by a machine"
+      ],
+      "answer": "has the work done by a machine",
+      "explanationVi": "have + O + V3.",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g12-midterm-2-q25",
+      "type": "mcq",
+      "prompt": "(3)",
+      "options": [
+        "it coming from another planet",
+        "it will come from another planet",
+        "came it from another planet",
+        "it had come from another planet"
+      ],
+      "answer": "it had come from another planet",
+      "explanationVi": "as if + mệnh đề giả định lùi thì.",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g12-midterm-2-q26",
+      "type": "mcq",
+      "prompt": "(4)",
+      "options": [
+        "For this reason, it never makes mistakes",
+        "That is why he threw away his fields",
+        "That is why he does not trust it completely",
+        "Therefore, he no longer visits the farm"
+      ],
+      "answer": "That is why he does not trust it completely",
+      "explanationVi": "Hợp với câu sau: vẫn tự kiểm tra ruộng.",
+      "skillTags": [
+        "reading.sentence_completion"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

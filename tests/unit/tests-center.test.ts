@@ -9,14 +9,21 @@ import { tagLabel } from "@/lib/learning/tag-labels";
 const meta = { reviewStatus: "ai_draft", author: "test", sources: [] };
 
 describe("Test Center content", () => {
-  it("has every periodic test for grade 6, 40 questions each", () => {
-    const g6 = testsForLevel("g6");
-    expect(g6.map((t) => t.testType)).toEqual([...FOUNDATION_TEST_TYPES]);
-    for (const t of g6) {
-      expect(t.questionCount).toBe(40);
-      expect(t.units?.length).toBeGreaterThan(0);
-    }
-  });
+  it.each(["g6", "g7", "g8", "g9", "g10", "g11", "g12"] as const)(
+    "has every periodic test for %s: 40 questions, with pronunciation, reading and writing",
+    (level) => {
+      const tests = testsForLevel(level);
+      expect(tests.map((t) => t.testType)).toEqual([...FOUNDATION_TEST_TYPES]);
+      for (const t of tests) {
+        expect(t.questionCount).toBe(40);
+        expect(t.units?.length).toBeGreaterThan(0);
+        const types = new Set(t.partFiles.flatMap((e) => e.questions.map((q) => q.type)));
+        for (const type of ["odd_pronunciation", "odd_stress", "word_form", "sentence_transformation"] as const)
+          expect(types.has(type), `${t.slug}: ${type}`).toBe(true);
+        expect(t.partFiles.filter((e) => e.passage).length).toBeGreaterThanOrEqual(2);
+      }
+    },
+  );
 
   it("has an IELTS mini mock with Listening Parts 1–2 and Reading Passage 1", () => {
     const mock = allTests().find((t) => t.testType === "ielts_mock" && t.parts.every((p) => p.startsWith("ib-")));
