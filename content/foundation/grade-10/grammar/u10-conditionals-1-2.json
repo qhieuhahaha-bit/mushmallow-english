@@ -1,0 +1,107 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g10",
+  "lessonKind": "grammar",
+  "unit": 10,
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "conditionals",
+    "1",
+    "2"
+  ],
+  "slug": "g10-u10-conditionals-1-2",
+  "titleEn": "Conditional sentences: types 1 and 2",
+  "titleVi": "Câu điều kiện loại 1 và loại 2",
+  "summary": "Phân biệt điều có thể xảy ra với điều trái với hiện tại.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 10: Ecotourism"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "So sánh loại 1 và loại 2"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đặc điểm",
+        "Loại 1",
+        "Loại 2"
+      ],
+      "rows": [
+        [
+          "Mệnh đề if",
+          "hiện tại đơn",
+          "quá khứ đơn (be → were)"
+        ],
+        [
+          "Mệnh đề chính",
+          "will / can / may + V",
+          "would / could / might + V"
+        ],
+        [
+          "Ý nghĩa",
+          "có thể xảy ra",
+          "trái với hiện tại, khó xảy ra"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "If we don't protect the forest, the animals will disappear.",
+      "vi": "Nếu ta không bảo vệ rừng, các con vật sẽ biến mất.",
+      "highlight": [
+        "don't protect",
+        "will disappear"
+      ],
+      "comment": "Có thể xảy ra: loại 1."
+    },
+    {
+      "type": "example",
+      "en": "If I had more money, I would travel around the world.",
+      "vi": "Nếu có nhiều tiền hơn, tôi sẽ du lịch khắp thế giới.",
+      "highlight": [
+        "had",
+        "would travel"
+      ],
+      "comment": "Thực tế không có: loại 2."
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Lời khuyên: **If I were you, I would…**"
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "If I would have a car, I would drive there.",
+      "right": "If I had a car, I would drive there.",
+      "explanation": "Mệnh đề *if* không dùng *would*."
+    },
+    {
+      "type": "mistake",
+      "wrong": "If I am you, I would take a guide.",
+      "right": "If I were you, I would take a guide.",
+      "explanation": "Không thể là người khác: loại 2."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 10** ở mục Bài tập."
+    }
+  ]
+}

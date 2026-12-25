@@ -1,0 +1,111 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g9",
+  "lessonKind": "grammar",
+  "unit": 9,
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "defining",
+    "relative",
+    "clauses"
+  ],
+  "slug": "g9-u09-defining-relative-clauses",
+  "titleEn": "Defining relative clauses",
+  "titleVi": "Mệnh đề quan hệ xác định",
+  "summary": "Mệnh đề giúp xác định người hoặc vật nào; khi nào dùng that và khi nào bỏ được đại từ.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "VietJack – Tiếng Anh 9 Global Success, Unit 9 (đối chiếu điểm ngữ pháp)",
+        "url": "https://vietjack.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Mệnh đề quan hệ xác định"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "Cho biết **người nào, vật nào** đang được nói đến. Bỏ đi thì câu không rõ nghĩa.",
+        "**Không có dấu phẩy.** Có thể dùng **that** thay cho *who / which*."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Đại từ là",
+        "Có bỏ được không?",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Chủ ngữ",
+          "Không",
+          "People who speak two languages…"
+        ],
+        [
+          "Tân ngữ",
+          "Có",
+          "The word (that) you wrote is wrong."
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**where** thay cho nơi chốn: *the country **where** she was born*; **when** thay cho thời gian."
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The language that is spoken in Brazil is Portuguese.",
+      "vi": "Ngôn ngữ được nói ở Brazil là tiếng Bồ Đào Nha.",
+      "highlight": [
+        "that is spoken in Brazil"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "The book you lent me was very useful.",
+      "vi": "Cuốn sách bạn cho tôi mượn rất hữu ích.",
+      "highlight": [
+        "you lent me"
+      ],
+      "comment": "Bỏ được *that / which* vì là tân ngữ."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The people live here speak English.",
+      "right": "The people who live here speak English.",
+      "explanation": "Đại từ làm chủ ngữ thì không bỏ được."
+    },
+    {
+      "type": "mistake",
+      "wrong": "The film that I saw it was good.",
+      "right": "The film that I saw was good.",
+      "explanation": "Không lặp lại tân ngữ *it*."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 9** ở mục Bài tập."
+    }
+  ]
+}

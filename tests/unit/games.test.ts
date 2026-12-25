@@ -93,16 +93,15 @@ describe("game rounds", () => {
 });
 
 describe("game sources", () => {
-  it("offers real grade 6 and IELTS Beginner words, and every game can be played on them", () => {
+  it("offers real words for every grade and IELTS Beginner, and every game can be played on them", () => {
     const sources = gameSources();
-    for (const id of ["g6", "beginner"] as const) {
+    for (const id of ["g6", "g7", "g8", "g9", "g10", "g11", "g12", "beginner"] as const) {
       const s = sources.find((x) => x.id === id)!;
       expect(s.words).toBeGreaterThan(50);
       expect(s.scopes.length).toBeGreaterThan(3);
       const p = getGamePool(id);
       for (const g of GAMES) expect(canPlay(g.slug, p), `${id} ${g.slug}`).toBe(true);
     }
-    expect(sources.find((x) => x.id === "g8")!.words).toBe(0);
   });
 
   it("narrows to one unit and keeps test questions out of the grammar game", () => {

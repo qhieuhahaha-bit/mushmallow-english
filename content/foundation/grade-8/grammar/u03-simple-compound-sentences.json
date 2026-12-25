@@ -1,0 +1,122 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "lesson",
+  "level": "g8",
+  "lessonKind": "grammar",
+  "unit": 3,
+  "position": 1,
+  "estMinutes": 15,
+  "tags": [
+    "simple",
+    "compound",
+    "sentences"
+  ],
+  "slug": "g8-u03-simple-compound-sentences",
+  "titleEn": "Simple and compound sentences",
+  "titleVi": "Câu đơn và câu ghép",
+  "summary": "Nối hai mệnh đề bằng and, but, or, so hoặc however, therefore, otherwise, và đặt dấu câu cho đúng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers"
+      },
+      {
+        "title": "VietJack – Tiếng Anh 8 Global Success, Unit 3 (đối chiếu điểm ngữ pháp)",
+        "url": "https://vietjack.com/"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Câu đơn và câu ghép"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**Câu đơn** có một mệnh đề (một cặp chủ ngữ và động từ chính): *Teens love music.* Câu dài vẫn có thể là câu đơn: *Minh and Nam play football after school.*",
+        "**Câu ghép** có từ hai mệnh đề độc lập trở lên, nối bằng từ nối."
+      ]
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Từ nối",
+        "Ý nghĩa",
+        "Dấu câu"
+      ],
+      "rows": [
+        [
+          "and, but, or, so",
+          "thêm, trái ngược, lựa chọn, kết quả",
+          "…, and …"
+        ],
+        [
+          "however",
+          "tuy nhiên",
+          "…; however, …"
+        ],
+        [
+          "therefore",
+          "vì vậy",
+          "…; therefore, …"
+        ],
+        [
+          "otherwise",
+          "nếu không thì",
+          "…; otherwise, …"
+        ]
+      ]
+    },
+    {
+      "type": "example",
+      "en": "Mai was tired, but she finished her homework.",
+      "vi": "Mai mệt nhưng bạn ấy vẫn làm xong bài tập.",
+      "highlight": [
+        ", but"
+      ]
+    },
+    {
+      "type": "example",
+      "en": "You must hurry; otherwise, you will miss the bus.",
+      "vi": "Bạn phải nhanh lên, nếu không sẽ lỡ xe buýt.",
+      "highlight": [
+        "; otherwise,"
+      ],
+      "comment": "Trước *otherwise* là dấu chấm phẩy, sau nó là dấu phẩy."
+    },
+    {
+      "type": "example",
+      "en": "He practised every day; therefore, he won the contest.",
+      "vi": "Cậu ấy luyện tập mỗi ngày, vì vậy cậu ấy thắng cuộc thi.",
+      "highlight": [
+        "; therefore,"
+      ]
+    },
+    {
+      "type": "mistake",
+      "wrong": "I was ill, however I went to school.",
+      "right": "I was ill; however, I went to school.",
+      "explanation": "*However* cần dấu chấm phẩy phía trước và dấu phẩy phía sau."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Although he was tired, but he kept working.",
+      "right": "He was tired, but he kept working.",
+      "explanation": "Không dùng *although* và *but* trong cùng một câu."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Luyện tập",
+      "text": "Làm bài **Ngữ pháp Unit 3** ở mục Bài tập."
+    }
+  ]
+}

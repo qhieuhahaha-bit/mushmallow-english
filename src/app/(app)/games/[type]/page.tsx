@@ -54,12 +54,12 @@ async function Play({
         action={`/games/${game.slug}`}
         className="flex flex-wrap items-end gap-3 rounded-xl border bg-card p-4"
       >
-        <label className="space-y-1 text-sm font-medium">
+        <label className="w-full min-w-0 space-y-1 text-sm font-medium sm:w-auto sm:max-w-md">
           Nguồn từ và câu hỏi
           <select
             name="source"
             defaultValue={key}
-            className="block h-10 min-w-56 rounded-lg border bg-card px-3 text-base font-normal outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+            className="block h-10 w-full min-w-0 rounded-lg border bg-card px-3 text-base font-normal outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
           >
             {sources.map((s) => (
               <optgroup key={s.id} label={s.label}>
@@ -78,9 +78,6 @@ async function Play({
         <Button type="submit" variant="outline">
           Đổi nguồn
         </Button>
-        <p className="text-sm text-muted-foreground">
-          Lớp 7–12 và các cấp IELTS còn lại sẽ có khi nội dung được soạn xong.
-        </p>
       </form>
       {canPlay(game.slug, pool) ? (
         <GameRunner key={key} game={game.slug} source={key} pool={pool} backHref="/games" />
