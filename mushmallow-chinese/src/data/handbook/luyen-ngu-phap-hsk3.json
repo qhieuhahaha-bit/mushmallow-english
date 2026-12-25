@@ -1,0 +1,321 @@
+{
+  "id": "luyen-ngu-phap-hsk3",
+  "title": "Luyện ngữ pháp HSK 3",
+  "mark": "三",
+  "summary": "25 câu chọn từ: 把, 被, bổ ngữ, 才 và 就, từ nối theo cặp.",
+  "sections": [
+    {
+      "title": "Mẹo chọn nhanh",
+      "entries": [
+        {
+          "title": "“把” hay “被”",
+          "note": "Người làm + “把” + vật + động từ. Vật + “被” + người làm + động từ. Sau động từ phải có thêm kết quả, hướng hoặc “了”.",
+          "examples": [
+            { "hanzi": "弟弟把蛋糕吃了。", "pinyin": "Dìdi bǎ dàngāo chī le.", "vi": "Em trai ăn cái bánh rồi." },
+            { "hanzi": "蛋糕被弟弟吃了。", "pinyin": "Dàngāo bèi dìdi chī le.", "vi": "Cái bánh bị em trai ăn rồi." }
+          ]
+        },
+        {
+          "title": "“才” hay “就”",
+          "note": "“才” cho thấy muộn, lâu hoặc khó. “就” cho thấy sớm, nhanh hoặc dễ. Sau “才” thường không có “了”.",
+          "examples": [
+            { "hanzi": "他十点才来。", "pinyin": "Tā shí diǎn cái lái.", "vi": "Mãi mười giờ anh ấy mới đến." },
+            { "hanzi": "他八点就来了。", "pinyin": "Tā bā diǎn jiù lái le.", "vi": "Tám giờ anh ấy đã đến rồi." }
+          ]
+        },
+        {
+          "title": "“的”, “地” hay “得”",
+          "note": "Trước danh từ dùng “的”, trước động từ dùng “地”, sau động từ dùng “得”.",
+          "examples": [
+            { "hanzi": "认真的学生", "pinyin": "rènzhēn de xuésheng", "vi": "học sinh chăm chỉ" },
+            { "hanzi": "认真地学习", "pinyin": "rènzhēn de xuéxí", "vi": "học một cách chăm chỉ" },
+            { "hanzi": "学得很认真", "pinyin": "xué de hěn rènzhēn", "vi": "học rất chăm chỉ" }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "luyen-ngu-phap-hsk3-1",
+      "prompt": "请{}门关上。",
+      "answer": "把",
+      "others": ["被", "给了"],
+      "sentence": { "hanzi": "请把门关上。", "pinyin": "Qǐng bǎ mén guānshàng.", "vi": "Làm ơn đóng cửa lại." },
+      "why": "Tác động lên một vật cụ thể: “把” + vật + động từ + kết quả."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-2",
+      "prompt": "我的自行车{}哥哥骑走了。",
+      "answer": "被",
+      "others": ["把", "让给"],
+      "sentence": {
+        "hanzi": "我的自行车被哥哥骑走了。",
+        "pinyin": "Wǒ de zìxíngchē bèi gēge qí zǒu le.",
+        "vi": "Xe đạp của tôi bị anh trai đạp đi mất rồi."
+      },
+      "why": "Vật chịu tác động đứng đầu câu thì dùng “被”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-3",
+      "prompt": "他高兴{}笑了。",
+      "answer": "地",
+      "others": ["的", "得"],
+      "sentence": { "hanzi": "他高兴地笑了。", "pinyin": "Tā gāoxìng de xiào le.", "vi": "Anh ấy cười vui vẻ." },
+      "why": "Từ tả cách làm + “地” + động từ."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-4",
+      "prompt": "她跑{}很快。",
+      "answer": "得",
+      "others": ["地", "的"],
+      "sentence": { "hanzi": "她跑得很快。", "pinyin": "Tā pǎo de hěn kuài.", "vi": "Cô ấy chạy rất nhanh." },
+      "why": "Sau động từ, trước lời nhận xét là “得”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-5",
+      "prompt": "电影八点开始，他九点{}来。",
+      "answer": "才",
+      "others": ["就", "再"],
+      "sentence": {
+        "hanzi": "电影八点开始，他九点才来。",
+        "pinyin": "Diànyǐng bā diǎn kāishǐ, tā jiǔ diǎn cái lái.",
+        "vi": "Phim bắt đầu lúc tám giờ, mãi chín giờ anh ấy mới đến."
+      },
+      "why": "Đến muộn hơn mức mong đợi nên dùng “才”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-6",
+      "prompt": "他五岁{}会写字了。",
+      "answer": "就",
+      "others": ["才", "再"],
+      "sentence": {
+        "hanzi": "他五岁就会写字了。",
+        "pinyin": "Tā wǔ suì jiù huì xiě zì le.",
+        "vi": "Mới năm tuổi nó đã biết viết chữ rồi."
+      },
+      "why": "Sớm hơn bình thường, cuối câu có “了”, nên dùng “就”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-7",
+      "prompt": "这本书太有意思了，我想{}看一遍。",
+      "answer": "再",
+      "others": ["又", "才"],
+      "sentence": {
+        "hanzi": "这本书太有意思了，我想再看一遍。",
+        "pinyin": "Zhè běn shū tài yǒu yìsi le, wǒ xiǎng zài kàn yí biàn.",
+        "vi": "Quyển sách này hay quá, tôi muốn đọc lại lần nữa."
+      },
+      "why": "Việc chưa làm, định lặp lại thì dùng “再”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-8",
+      "prompt": "他昨天迟到，今天{}迟到了。",
+      "answer": "又",
+      "others": ["再", "还是"],
+      "sentence": {
+        "hanzi": "他昨天迟到，今天又迟到了。",
+        "pinyin": "Tā zuótiān chídào, jīntiān yòu chídào le.",
+        "vi": "Hôm qua nó đến muộn, hôm nay lại đến muộn."
+      },
+      "why": "Việc đã lặp lại rồi thì dùng “又”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-9",
+      "prompt": "{}你努力，就能学好。",
+      "answer": "只要",
+      "others": ["虽然", "不但"],
+      "sentence": {
+        "hanzi": "只要你努力，就能学好。",
+        "pinyin": "Zhǐyào nǐ nǔlì, jiù néng xué hǎo.",
+        "vi": "Chỉ cần bạn cố gắng là học tốt được."
+      },
+      "why": "“只要…就…” là chỉ cần… là…."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-10",
+      "prompt": "只有多练习，{}能说好。",
+      "answer": "才",
+      "others": ["就", "也"],
+      "sentence": {
+        "hanzi": "只有多练习，才能说好。",
+        "pinyin": "Zhǐyǒu duō liànxí, cáinéng shuō hǎo.",
+        "vi": "Chỉ có luyện nhiều mới nói tốt được."
+      },
+      "why": "“只有” đi cặp với “才”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-11",
+      "prompt": "如果明天下雨，我们{}不去了。",
+      "answer": "就",
+      "others": ["才", "但是"],
+      "sentence": {
+        "hanzi": "如果明天下雨，我们就不去了。",
+        "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+        "vi": "Nếu mai mưa thì chúng ta không đi nữa."
+      },
+      "why": "“如果…就…” là nếu… thì…."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-12",
+      "prompt": "她不但会唱歌，{}会跳舞。",
+      "answer": "而且",
+      "others": ["但是", "所以"],
+      "sentence": {
+        "hanzi": "她不但会唱歌，而且会跳舞。",
+        "pinyin": "Tā búdàn huì chànggē, érqiě huì tiàowǔ.",
+        "vi": "Cô ấy không những biết hát mà còn biết nhảy."
+      },
+      "why": "“不但” đi cặp với “而且”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-13",
+      "prompt": "天气越{}越冷了。",
+      "answer": "来",
+      "others": ["去", "走"],
+      "sentence": {
+        "hanzi": "天气越来越冷了。",
+        "pinyin": "Tiānqì yuè lái yuè lěng le.",
+        "vi": "Trời ngày càng lạnh."
+      },
+      "why": "“越来越 + tính từ” là ngày càng."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-14",
+      "prompt": "雨越下{}大。",
+      "answer": "越",
+      "others": ["更", "很"],
+      "sentence": { "hanzi": "雨越下越大。", "pinyin": "Yǔ yuè xià yuè dà.", "vi": "Mưa càng lúc càng to." },
+      "why": "“越 A 越 B” là càng A càng B."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-15",
+      "prompt": "我一到家{}给你打电话。",
+      "answer": "就",
+      "others": ["才", "还"],
+      "sentence": {
+        "hanzi": "我一到家就给你打电话。",
+        "pinyin": "Wǒ yí dào jiā jiù gěi nǐ dǎ diànhuà.",
+        "vi": "Tôi vừa về đến nhà là gọi cho bạn ngay."
+      },
+      "why": "“一…就…” là vừa… thì…."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-16",
+      "prompt": "这个字太小，我看不{}。",
+      "answer": "清楚",
+      "others": ["干净", "完成"],
+      "sentence": {
+        "hanzi": "这个字太小，我看不清楚。",
+        "pinyin": "Zhège zì tài xiǎo, wǒ kàn bu qīngchu.",
+        "vi": "Chữ này nhỏ quá, tôi nhìn không rõ."
+      },
+      "why": "Nhìn mà không rõ là “看不清楚”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-17",
+      "prompt": "作业太多了，我今天写不{}。",
+      "answer": "完",
+      "others": ["见", "起"],
+      "sentence": {
+        "hanzi": "作业太多了，我今天写不完。",
+        "pinyin": "Zuòyè tài duō le, wǒ jīntiān xiě bu wán.",
+        "vi": "Bài tập nhiều quá, hôm nay tôi viết không xong."
+      },
+      "why": "“写不完” là viết không xong."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-18",
+      "prompt": "除了星期天，我每天{}上班。",
+      "answer": "都",
+      "others": ["还", "才"],
+      "sentence": {
+        "hanzi": "除了星期天，我每天都上班。",
+        "pinyin": "Chúle xīngqītiān, wǒ měi tiān dōu shàngbān.",
+        "vi": "Trừ chủ nhật, ngày nào tôi cũng đi làm."
+      },
+      "why": "Loại trừ một cái, còn lại đều vậy: “除了…，都…”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-19",
+      "prompt": "除了汉语，他{}会说英语。",
+      "answer": "还",
+      "others": ["都", "才"],
+      "sentence": {
+        "hanzi": "除了汉语，他还会说英语。",
+        "pinyin": "Chúle Hànyǔ, tā hái huì shuō Yīngyǔ.",
+        "vi": "Ngoài tiếng Trung, anh ấy còn biết nói tiếng Anh."
+      },
+      "why": "Thêm vào điều đã có: “除了…，还…”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-20",
+      "prompt": "墙上挂{}一张地图。",
+      "answer": "着",
+      "others": ["地", "得"],
+      "sentence": {
+        "hanzi": "墙上挂着一张地图。",
+        "pinyin": "Qiáng shang guà zhe yì zhāng dìtú.",
+        "vi": "Trên tường treo một tấm bản đồ."
+      },
+      "why": "Trạng thái đang giữ nguyên thì dùng “着”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-21",
+      "prompt": "我跟他一样{}。",
+      "answer": "高",
+      "others": ["很高", "更高"],
+      "sentence": { "hanzi": "我跟他一样高。", "pinyin": "Wǒ gēn tā yíyàng gāo.", "vi": "Tôi cao bằng anh ấy." },
+      "why": "“A 跟 B 一样 + tính từ”, không thêm “很” hay “更”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-22",
+      "prompt": "外面很冷，你{}多穿点儿。",
+      "answer": "应该",
+      "others": ["敢", "愿意"],
+      "sentence": {
+        "hanzi": "外面很冷，你应该多穿点儿。",
+        "pinyin": "Wàimiàn hěn lěng, nǐ yīnggāi duō chuān diǎnr.",
+        "vi": "Bên ngoài lạnh lắm, bạn nên mặc thêm."
+      },
+      "why": "“应该” là nên, dùng để khuyên."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-23",
+      "prompt": "周末我一般在家看书{}听音乐。",
+      "answer": "或者",
+      "others": ["还是", "而且"],
+      "sentence": {
+        "hanzi": "周末我一般在家看书或者听音乐。",
+        "pinyin": "Zhōumò wǒ yìbān zài jiā kàn shū huòzhě tīng yīnyuè.",
+        "vi": "Cuối tuần tôi thường ở nhà đọc sách hoặc nghe nhạc."
+      },
+      "why": "Câu kể dùng “或者”, câu hỏi dùng “还是”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-24",
+      "prompt": "你先洗手，{}再吃饭。",
+      "answer": "然后",
+      "others": ["以前", "刚才"],
+      "sentence": {
+        "hanzi": "你先洗手，然后再吃饭。",
+        "pinyin": "Nǐ xiān xǐshǒu, ránhòu zài chī fàn.",
+        "vi": "Bạn rửa tay trước, sau đó hãy ăn cơm."
+      },
+      "why": "“先…然后再…” kể thứ tự."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk3-25",
+      "prompt": "他对中国文化很{}兴趣。",
+      "answer": "感",
+      "others": ["做", "是"],
+      "sentence": {
+        "hanzi": "他对中国文化很感兴趣。",
+        "pinyin": "Tā duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+        "vi": "Anh ấy rất hứng thú với văn hóa Trung Quốc."
+      },
+      "why": "“对…感兴趣” là hứng thú với…."
+    }
+  ],
+  "intro": "Khó nhất ở HSK 3 là câu “把” và phần đứng sau động từ. Đọc kỹ hai mẹo đầu trước khi làm."
+}
