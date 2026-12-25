@@ -1,0 +1,356 @@
+{
+  "id": "luyen-ngu-phap-hsk4",
+  "title": "Luyện ngữ pháp HSK 4",
+  "mark": "四",
+  "summary": "25 câu chọn từ: từ nối, phó từ và những cặp gần nghĩa hay ra thi.",
+  "sections": [
+    {
+      "title": "Mẹo chọn nhanh",
+      "entries": [
+        {
+          "title": "Nhìn vế sau để đoán vế trước",
+          "note": "“即使…也…” là dù có, “不管…都…” là bất kể, “既然…就…” là đã vậy thì, “尽管…但是…” là mặc dù.",
+          "examples": [
+            { "hanzi": "即使下雨，我也去。", "pinyin": "Jíshǐ xià yǔ, wǒ yě qù.", "vi": "Dù trời mưa tôi cũng đi." },
+            {
+              "hanzi": "既然下雨，我就不去了。",
+              "pinyin": "Jìrán xià yǔ, wǒ jiù bú qù le.",
+              "vi": "Trời đã mưa thì tôi không đi nữa."
+            }
+          ]
+        },
+        {
+          "title": "Sau “不管” phải có từ hỏi",
+          "note": "Dùng từ hỏi như “多”, “谁”, “怎么样” hoặc mẫu “去不去”. Sau “尽管” thì là một sự thật.",
+          "examples": [
+            {
+              "hanzi": "不管多忙，他都来。",
+              "pinyin": "Bùguǎn duō máng, tā dōu lái.",
+              "vi": "Dù bận đến đâu anh ấy cũng đến."
+            },
+            {
+              "hanzi": "尽管很忙，他还是来了。",
+              "pinyin": "Jǐnguǎn hěn máng, tā háishi lái le.",
+              "vi": "Mặc dù rất bận, anh ấy vẫn đến."
+            }
+          ]
+        },
+        {
+          "title": "Bất ngờ, quả nhiên, rốt cuộc",
+          "note": "“竟然” là không ngờ, “果然” là đúng như dự đoán, “到底” dùng trong câu hỏi để hỏi cho ra lẽ.",
+          "examples": [
+            {
+              "hanzi": "他竟然忘了我的名字。",
+              "pinyin": "Tā jìngrán wàng le wǒ de míngzi.",
+              "vi": "Anh ấy lại quên mất tên tôi."
+            },
+            { "hanzi": "你到底去不去？", "pinyin": "Nǐ dàodǐ qù bu qù?", "vi": "Rốt cuộc bạn có đi không?" }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "luyen-ngu-phap-hsk4-1",
+      "prompt": "{}明天下雨，我也要去。",
+      "answer": "即使",
+      "others": ["既然", "因为"],
+      "sentence": {
+        "hanzi": "即使明天下雨，我也要去。",
+        "pinyin": "Jíshǐ míngtiān xià yǔ, wǒ yě yào qù.",
+        "vi": "Dù mai có mưa tôi cũng phải đi."
+      },
+      "why": "Vế sau có “也” và việc chưa xảy ra nên dùng “即使”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-2",
+      "prompt": "{}你不想去，就别去了。",
+      "answer": "既然",
+      "others": ["即使", "不管"],
+      "sentence": {
+        "hanzi": "既然你不想去，就别去了。",
+        "pinyin": "Jìrán nǐ bù xiǎng qù, jiù bié qù le.",
+        "vi": "Bạn đã không muốn đi thì đừng đi nữa."
+      },
+      "why": "“既然…就…”: từ sự thật đã biết đi đến lời khuyên."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-3",
+      "prompt": "{}天气怎么样，他都去跑步。",
+      "answer": "不管",
+      "others": ["尽管", "既然"],
+      "sentence": {
+        "hanzi": "不管天气怎么样，他都去跑步。",
+        "pinyin": "Bùguǎn tiānqì zěnmeyàng, tā dōu qù pǎobù.",
+        "vi": "Bất kể thời tiết thế nào, anh ấy đều đi chạy bộ."
+      },
+      "why": "Có từ hỏi “怎么样” và “都” nên dùng “不管”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-4",
+      "prompt": "{}他很努力，但是这次没考好。",
+      "answer": "尽管",
+      "others": ["不管", "如果"],
+      "sentence": {
+        "hanzi": "尽管他很努力，但是这次没考好。",
+        "pinyin": "Jǐnguǎn tā hěn nǔlì, dànshì zhè cì méi kǎo hǎo.",
+        "vi": "Mặc dù anh ấy rất cố gắng, lần này vẫn thi không tốt."
+      },
+      "why": "Vế trước là sự thật, vế sau có “但是”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-5",
+      "prompt": "别玩儿手机了，{}你会迟到的。",
+      "answer": "否则",
+      "others": ["而且", "于是"],
+      "sentence": {
+        "hanzi": "别玩儿手机了，否则你会迟到的。",
+        "pinyin": "Bié wánr shǒujī le, fǒuzé nǐ huì chídào de.",
+        "vi": "Đừng nghịch điện thoại nữa, nếu không bạn sẽ muộn đấy."
+      },
+      "why": "“否则” là nếu không thì, nêu hậu quả."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-6",
+      "prompt": "他没带伞，{}在商店里等雨停。",
+      "answer": "于是",
+      "others": ["否则", "尽管"],
+      "sentence": {
+        "hanzi": "他没带伞，于是在商店里等雨停。",
+        "pinyin": "Tā méi dài sǎn, yúshì zài shāngdiàn li děng yǔ tíng.",
+        "vi": "Anh ấy không mang ô, thế là đứng trong cửa hàng đợi mưa tạnh."
+      },
+      "why": "“于是” nối việc trước với việc làm tiếp theo."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-7",
+      "prompt": "我等了他两个小时，他{}没来！",
+      "answer": "竟然",
+      "others": ["到底", "然后"],
+      "sentence": {
+        "hanzi": "我等了他两个小时，他竟然没来！",
+        "pinyin": "Wǒ děng le tā liǎng gè xiǎoshí, tā jìngrán méi lái!",
+        "vi": "Tôi đợi anh ấy hai tiếng, vậy mà anh ấy lại không đến!"
+      },
+      "why": "Kết quả ngoài dự đoán thì dùng “竟然”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-8",
+      "prompt": "你{}什么时候能到？我等了很久了。",
+      "answer": "到底",
+      "others": ["竟然", "果然"],
+      "sentence": {
+        "hanzi": "你到底什么时候能到？我等了很久了。",
+        "pinyin": "Nǐ dàodǐ shénme shíhou néng dào? Wǒ děng le hěn jiǔ le.",
+        "vi": "Rốt cuộc khi nào bạn mới đến được? Tôi đợi lâu lắm rồi."
+      },
+      "why": "“到底” dùng trong câu hỏi, tỏ ý sốt ruột."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-9",
+      "prompt": "{}他的帮助，我很快就找到了工作。",
+      "answer": "由于",
+      "others": ["对于", "至于"],
+      "sentence": {
+        "hanzi": "由于他的帮助，我很快就找到了工作。",
+        "pinyin": "Yóuyú tā de bāngzhù, wǒ hěn kuài jiù zhǎodào le gōngzuò.",
+        "vi": "Nhờ có sự giúp đỡ của anh ấy, tôi nhanh chóng tìm được việc."
+      },
+      "why": "“由于” nêu nguyên nhân. “对于” là đối với, “至于” là còn về."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-10",
+      "prompt": "这件事{}我负责。",
+      "answer": "由",
+      "others": ["被", "把"],
+      "sentence": {
+        "hanzi": "这件事由我负责。",
+        "pinyin": "Zhè jiàn shì yóu wǒ fùzé.",
+        "vi": "Việc này do tôi phụ trách."
+      },
+      "why": "“由 + người + động từ” cho biết ai chịu trách nhiệm."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-11",
+      "prompt": "{}经济的发展，人们的生活越来越好。",
+      "answer": "随着",
+      "others": ["按照", "除了"],
+      "sentence": {
+        "hanzi": "随着经济的发展，人们的生活越来越好。",
+        "pinyin": "Suízhe jīngjì de fāzhǎn, rénmen de shēnghuó yuè lái yuè hǎo.",
+        "vi": "Cùng với sự phát triển của kinh tế, đời sống người dân ngày càng tốt."
+      },
+      "why": "“随着 + sự thay đổi” là cùng với."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-12",
+      "prompt": "请{}说明书上的方法做。",
+      "answer": "按照",
+      "others": ["随着", "由于"],
+      "sentence": {
+        "hanzi": "请按照说明书上的方法做。",
+        "pinyin": "Qǐng ànzhào shuōmíngshū shang de fāngfǎ zuò.",
+        "vi": "Hãy làm theo cách trong sách hướng dẫn."
+      },
+      "why": "“按照” là làm theo quy định, cách thức."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-13",
+      "prompt": "他{}自己的名字都写错了。",
+      "answer": "连",
+      "others": ["把", "由"],
+      "sentence": {
+        "hanzi": "他连自己的名字都写错了。",
+        "pinyin": "Tā lián zìjǐ de míngzi dōu xiě cuò le.",
+        "vi": "Đến tên mình nó cũng viết sai."
+      },
+      "why": "“连…都…” là ngay cả… cũng…."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-14",
+      "prompt": "你去超市的时候，{}帮我买点儿水果吧。",
+      "answer": "顺便",
+      "others": ["随便", "故意"],
+      "sentence": {
+        "hanzi": "你去超市的时候，顺便帮我买点儿水果吧。",
+        "pinyin": "Nǐ qù chāoshì de shíhou, shùnbiàn bāng wǒ mǎi diǎnr shuǐguǒ ba.",
+        "vi": "Lúc đi siêu thị, bạn tiện thể mua giúp tôi ít hoa quả nhé."
+      },
+      "why": "“顺便” là tiện thể, “随便” là tùy ý."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-15",
+      "prompt": "对不起，我不是{}的。",
+      "answer": "故意",
+      "others": ["顺便", "专门"],
+      "sentence": {
+        "hanzi": "对不起，我不是故意的。",
+        "pinyin": "Duìbuqǐ, wǒ bú shì gùyì de.",
+        "vi": "Xin lỗi, tôi không cố ý."
+      },
+      "why": "“不是故意的” là câu xin lỗi quen thuộc."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-16",
+      "prompt": "吃药要{}，不能想起来才吃。",
+      "answer": "按时",
+      "others": ["及时", "平时"],
+      "sentence": {
+        "hanzi": "吃药要按时，不能想起来才吃。",
+        "pinyin": "Chīyào yào ànshí, bù néng xiǎng qǐlái cái chī.",
+        "vi": "Uống thuốc phải đúng giờ, không thể nhớ ra mới uống."
+      },
+      "why": "“按时” là đúng giờ đã định, “及时” là kịp lúc."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-17",
+      "prompt": "幸好医生来得很{}，他现在没事了。",
+      "answer": "及时",
+      "others": ["按时", "当时"],
+      "sentence": {
+        "hanzi": "幸好医生来得很及时，他现在没事了。",
+        "pinyin": "Xìnghǎo yīshēng lái de hěn jíshí, tā xiànzài méishì le.",
+        "vi": "May mà bác sĩ đến kịp lúc, giờ anh ấy không sao rồi."
+      },
+      "why": "“及时” là đúng lúc cần, làm được bổ ngữ sau “来得很”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-18",
+      "prompt": "他{}迟到，今天是第一次。",
+      "answer": "从来不",
+      "others": ["往往", "偶尔"],
+      "sentence": {
+        "hanzi": "他从来不迟到，今天是第一次。",
+        "pinyin": "Tā cónglái bù chídào, jīntiān shì dìyī cì.",
+        "vi": "Anh ấy chưa bao giờ đến muộn, hôm nay là lần đầu."
+      },
+      "why": "“从来不” là không bao giờ. Vế sau “第一次” loại hai đáp án kia."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-19",
+      "prompt": "周末他{}去爬山，几个月才一次。",
+      "answer": "偶尔",
+      "others": ["往往", "总是"],
+      "sentence": {
+        "hanzi": "周末他偶尔去爬山，几个月才一次。",
+        "pinyin": "Zhōumò tā ǒu'ěr qù páshān, jǐ gè yuè cái yí cì.",
+        "vi": "Cuối tuần thỉnh thoảng anh ấy mới đi leo núi, mấy tháng một lần."
+      },
+      "why": "Mấy tháng mới một lần thì là “偶尔” (thỉnh thoảng)."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-20",
+      "prompt": "这儿的风景真美，{}得来看看。",
+      "answer": "值",
+      "others": ["觉", "懂"],
+      "sentence": {
+        "hanzi": "这儿的风景真美，值得来看看。",
+        "pinyin": "Zhèr de fēngjǐng zhēn měi, zhídé lái kànkan.",
+        "vi": "Phong cảnh ở đây đẹp thật, đáng đến xem."
+      },
+      "why": "“值得 + động từ” là đáng làm gì."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-21",
+      "prompt": "这个箱子太重了，我搬不{}。",
+      "answer": "动",
+      "others": ["见", "懂"],
+      "sentence": {
+        "hanzi": "这个箱子太重了，我搬不动。",
+        "pinyin": "Zhège xiāngzi tài zhòng le, wǒ bān bu dòng.",
+        "vi": "Cái thùng này nặng quá, tôi khiêng không nổi."
+      },
+      "why": "“搬不动” là không đủ sức khiêng."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-22",
+      "prompt": "没有车了，我们{}走回家。",
+      "answer": "只好",
+      "others": ["幸好", "正好"],
+      "sentence": {
+        "hanzi": "没有车了，我们只好走回家。",
+        "pinyin": "Méiyǒu chē le, wǒmen zhǐhǎo zǒu huí jiā.",
+        "vi": "Hết xe rồi, chúng tôi đành đi bộ về nhà."
+      },
+      "why": "“只好” là đành phải, không còn cách nào khác."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-23",
+      "prompt": "快到了，还有五分钟，{}。",
+      "answer": "来得及",
+      "others": ["来不及", "对不起"],
+      "sentence": {
+        "hanzi": "快到了，还有五分钟，来得及。",
+        "pinyin": "Kuài dào le, háiyǒu wǔ fēnzhōng, láidejí.",
+        "vi": "Sắp đến rồi, còn năm phút, vẫn kịp."
+      },
+      "why": "“来得及” là kịp."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-24",
+      "prompt": "这篇文章{}写得好，而且内容很新。",
+      "answer": "不仅",
+      "others": ["不管", "不如"],
+      "sentence": {
+        "hanzi": "这篇文章不仅写得好，而且内容很新。",
+        "pinyin": "Zhè piān wénzhāng bùjǐn xiě de hǎo, érqiě nèiróng hěn xīn.",
+        "vi": "Bài viết này không những viết hay mà nội dung còn rất mới."
+      },
+      "why": "“不仅…而且…” là không những… mà còn…."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk4-25",
+      "prompt": "坐地铁{}走路快，这么近，走路吧。",
+      "answer": "不如",
+      "others": ["不仅", "不得不"],
+      "sentence": {
+        "hanzi": "坐地铁不如走路快，这么近，走路吧。",
+        "pinyin": "Zuò dìtiě bùrú zǒulù kuài, zhème jìn, zǒulù ba.",
+        "vi": "Đi tàu điện ngầm không nhanh bằng đi bộ, gần thế này thì đi bộ thôi."
+      },
+      "why": "“A 不如 B + tính từ” là A không bằng B."
+    }
+  ],
+  "intro": "HSK 4 hay hỏi các cặp từ nối. Nhìn vế sau có “也”, “都” hay “就” là đoán được vế trước."
+}

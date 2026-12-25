@@ -1,0 +1,336 @@
+{
+  "id": "luyen-ngu-phap-hsk2",
+  "title": "Luyện ngữ pháp HSK 2",
+  "mark": "二",
+  "summary": "25 câu chọn từ: so sánh, 过 và 了, 得, 从 và 离, từ nối.",
+  "sections": [
+    {
+      "title": "Mẹo chọn nhanh",
+      "entries": [
+        {
+          "title": "“从” hay “离”",
+          "note": "“从” là điểm bắt đầu của một chuyển động hay thời gian. “离” là khoảng cách giữa hai nơi, thường đi với “远” và “近”.",
+          "examples": [
+            { "hanzi": "我从家里来。", "pinyin": "Wǒ cóng jiā li lái.", "vi": "Tôi từ nhà đến." },
+            { "hanzi": "我家离学校很近。", "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.", "vi": "Nhà tôi gần trường." }
+          ]
+        },
+        {
+          "title": "“过” hay “了”",
+          "note": "“过” là đã từng, nói về trải nghiệm. “了” là việc đã xong.",
+          "examples": [
+            { "hanzi": "我去过北京。", "pinyin": "Wǒ qùguo Běijīng.", "vi": "Tôi từng đi Bắc Kinh." },
+            { "hanzi": "他去了北京。", "pinyin": "Tā qù le Běijīng.", "vi": "Anh ấy đi Bắc Kinh rồi." }
+          ]
+        },
+        {
+          "title": "So sánh với “比”",
+          "note": "A + “比” + B + tính từ. Không thêm “很” trước tính từ. Phủ định dùng “没有”.",
+          "examples": [
+            { "hanzi": "今天比昨天热。", "pinyin": "Jīntiān bǐ zuótiān rè.", "vi": "Hôm nay nóng hơn hôm qua." },
+            {
+              "hanzi": "今天没有昨天热。",
+              "pinyin": "Jīntiān méiyǒu zuótiān rè.",
+              "vi": "Hôm nay không nóng bằng hôm qua."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "luyen-ngu-phap-hsk2-1",
+      "prompt": "弟弟{}我高。",
+      "answer": "比",
+      "others": ["和", "从"],
+      "sentence": { "hanzi": "弟弟比我高。", "pinyin": "Dìdi bǐ wǒ gāo.", "vi": "Em trai cao hơn tôi." },
+      "why": "A + “比” + B + tính từ là A hơn B."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-2",
+      "prompt": "今天比昨天{}。",
+      "answer": "冷一点儿",
+      "others": ["很冷", "太冷"],
+      "sentence": {
+        "hanzi": "今天比昨天冷一点儿。",
+        "pinyin": "Jīntiān bǐ zuótiān lěng yìdiǎnr.",
+        "vi": "Hôm nay lạnh hơn hôm qua một chút."
+      },
+      "why": "Trong câu “比” không dùng “很” hay “太”. Mức độ đặt sau tính từ."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-3",
+      "prompt": "我{}他高，他比我高。",
+      "answer": "没有",
+      "others": ["比", "不是"],
+      "sentence": {
+        "hanzi": "我没有他高，他比我高。",
+        "pinyin": "Wǒ méiyǒu tā gāo, tā bǐ wǒ gāo.",
+        "vi": "Tôi không cao bằng anh ấy, anh ấy cao hơn tôi."
+      },
+      "why": "“没有” trong câu so sánh nghĩa là không bằng."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-4",
+      "prompt": "我去{}中国，很喜欢那儿。",
+      "answer": "过",
+      "others": ["着", "得"],
+      "sentence": {
+        "hanzi": "我去过中国，很喜欢那儿。",
+        "pinyin": "Wǒ qùguo Zhōngguó, hěn xǐhuan nàr.",
+        "vi": "Tôi từng đi Trung Quốc, rất thích nơi đó."
+      },
+      "why": "Đã từng trải qua thì dùng “过”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-5",
+      "prompt": "我没吃{}北京烤鸭。",
+      "answer": "过",
+      "others": ["了", "着"],
+      "sentence": {
+        "hanzi": "我没吃过北京烤鸭。",
+        "pinyin": "Wǒ méi chīguo Běijīng kǎoyā.",
+        "vi": "Tôi chưa từng ăn vịt quay Bắc Kinh."
+      },
+      "why": "Chưa từng: “没 + động từ + 过”. Sau “没” không dùng “了”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-6",
+      "prompt": "她汉语说{}很好。",
+      "answer": "得",
+      "others": ["的", "地"],
+      "sentence": {
+        "hanzi": "她汉语说得很好。",
+        "pinyin": "Tā Hànyǔ shuō de hěn hǎo.",
+        "vi": "Cô ấy nói tiếng Trung rất tốt."
+      },
+      "why": "Động từ + “得” + nhận xét."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-7",
+      "prompt": "我家{}公司很远。",
+      "answer": "离",
+      "others": ["从", "往"],
+      "sentence": {
+        "hanzi": "我家离公司很远。",
+        "pinyin": "Wǒ jiā lí gōngsī hěn yuǎn.",
+        "vi": "Nhà tôi cách công ty rất xa."
+      },
+      "why": "Khoảng cách giữa hai nơi dùng “离”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-8",
+      "prompt": "{}这儿到机场要一个小时。",
+      "answer": "从",
+      "others": ["离", "在"],
+      "sentence": {
+        "hanzi": "从这儿到机场要一个小时。",
+        "pinyin": "Cóng zhèr dào jīchǎng yào yí gè xiǎoshí.",
+        "vi": "Từ đây đến sân bay mất một tiếng."
+      },
+      "why": "“从…到…” là từ… đến…."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-9",
+      "prompt": "{}前走，就能看见车站。",
+      "answer": "往",
+      "others": ["离", "比"],
+      "sentence": {
+        "hanzi": "往前走，就能看见车站。",
+        "pinyin": "Wǎng qián zǒu, jiù néng kànjiàn chēzhàn.",
+        "vi": "Đi về phía trước là thấy bến xe."
+      },
+      "why": "“往 + hướng + động từ” chỉ hướng đi."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-10",
+      "prompt": "因为下雨，{}我没去跑步。",
+      "answer": "所以",
+      "others": ["但是", "虽然"],
+      "sentence": {
+        "hanzi": "因为下雨，所以我没去跑步。",
+        "pinyin": "Yīnwèi xià yǔ, suǒyǐ wǒ méi qù pǎobù.",
+        "vi": "Vì trời mưa nên tôi không đi chạy bộ."
+      },
+      "why": "“因为” đi cặp với “所以”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-11",
+      "prompt": "虽然很累，{}我很高兴。",
+      "answer": "但是",
+      "others": ["所以", "因为"],
+      "sentence": {
+        "hanzi": "虽然很累，但是我很高兴。",
+        "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+        "vi": "Tuy rất mệt nhưng tôi rất vui."
+      },
+      "why": "“虽然” đi cặp với “但是”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-12",
+      "prompt": "你想喝茶{}咖啡？",
+      "answer": "还是",
+      "others": ["但是", "也"],
+      "sentence": {
+        "hanzi": "你想喝茶还是咖啡？",
+        "pinyin": "Nǐ xiǎng hē chá háishi kāfēi?",
+        "vi": "Bạn muốn uống trà hay cà phê?"
+      },
+      "why": "“还是” dùng trong câu hỏi chọn một trong hai."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-13",
+      "prompt": "{}说话了，电影开始了。",
+      "answer": "别",
+      "others": ["没", "不是"],
+      "sentence": {
+        "hanzi": "别说话了，电影开始了。",
+        "pinyin": "Bié shuōhuà le, diànyǐng kāishǐ le.",
+        "vi": "Đừng nói chuyện nữa, phim bắt đầu rồi."
+      },
+      "why": "“别…了” là đừng… nữa."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-14",
+      "prompt": "火车{}要开了，快上车！",
+      "answer": "快",
+      "others": ["正在", "过"],
+      "sentence": {
+        "hanzi": "火车快要开了，快上车！",
+        "pinyin": "Huǒchē kuàiyào kāi le, kuài shàngchē!",
+        "vi": "Tàu sắp chạy rồi, mau lên tàu!"
+      },
+      "why": "“快要…了” là sắp xảy ra."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-15",
+      "prompt": "我{}写完作业，现在可以玩儿了。",
+      "answer": "已经",
+      "others": ["正在", "别"],
+      "sentence": {
+        "hanzi": "我已经写完作业，现在可以玩儿了。",
+        "pinyin": "Wǒ yǐjīng xiě wán zuòyè, xiànzài kěyǐ wánr le.",
+        "vi": "Tôi đã làm xong bài tập, bây giờ chơi được rồi."
+      },
+      "why": "“已经” là đã. Câu sau cho biết việc làm bài đã xong."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-16",
+      "prompt": "妈妈{}我早点儿睡觉。",
+      "answer": "让",
+      "others": ["比", "离"],
+      "sentence": {
+        "hanzi": "妈妈让我早点儿睡觉。",
+        "pinyin": "Māma ràng wǒ zǎodiǎnr shuìjiào.",
+        "vi": "Mẹ bảo tôi ngủ sớm."
+      },
+      "why": "“让” + người + động từ là bảo, cho ai làm gì."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-17",
+      "prompt": "我等了你半{}小时。",
+      "answer": "个",
+      "others": ["次", "点"],
+      "sentence": {
+        "hanzi": "我等了你半个小时。",
+        "pinyin": "Wǒ děng le nǐ bàn gè xiǎoshí.",
+        "vi": "Tôi đợi bạn nửa tiếng."
+      },
+      "why": "“半个小时” là nửa tiếng, cần “个”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-18",
+      "prompt": "这个电影我看过两{}。",
+      "answer": "次",
+      "others": ["个", "条"],
+      "sentence": {
+        "hanzi": "这个电影我看过两次。",
+        "pinyin": "Zhège diànyǐng wǒ kànguo liǎng cì.",
+        "vi": "Bộ phim này tôi xem hai lần rồi."
+      },
+      "why": "Đếm số lần dùng “次”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-19",
+      "prompt": "这条裤子{}长，有短的吗？",
+      "answer": "有点儿",
+      "others": ["一点儿", "一下"],
+      "sentence": {
+        "hanzi": "这条裤子有点儿长，有短的吗？",
+        "pinyin": "Zhè tiáo kùzi yǒudiǎnr cháng, yǒu duǎn de ma?",
+        "vi": "Chiếc quần này hơi dài, có cái ngắn không?"
+      },
+      "why": "“有点儿” đứng trước tính từ, thường mang ý chê. “一点儿” đứng sau."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-20",
+      "prompt": "请等{}，我马上来。",
+      "answer": "一下",
+      "others": ["有点儿", "一些"],
+      "sentence": {
+        "hanzi": "请等一下，我马上来。",
+        "pinyin": "Qǐng děng yíxià, wǒ mǎshàng lái.",
+        "vi": "Xin đợi một chút, tôi đến ngay."
+      },
+      "why": "Động từ + “一下” làm lời nói nhẹ hơn."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-21",
+      "prompt": "他是{}来的？坐飞机吗？",
+      "answer": "怎么",
+      "others": ["什么", "多少"],
+      "sentence": {
+        "hanzi": "他是怎么来的？坐飞机吗？",
+        "pinyin": "Tā shì zěnme lái de? Zuò fēijī ma?",
+        "vi": "Anh ấy đến bằng gì? Máy bay à?"
+      },
+      "why": "“是…的” hỏi cách thức của việc đã xảy ra."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-22",
+      "prompt": "我是昨天来{}。",
+      "answer": "的",
+      "others": ["了", "过"],
+      "sentence": { "hanzi": "我是昨天来的。", "pinyin": "Wǒ shì zuótiān lái de.", "vi": "Tôi đến từ hôm qua." },
+      "why": "“是…的” nhấn mạnh thời gian, nơi chốn hoặc cách làm."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-23",
+      "prompt": "你说得太快了，我听不{}。",
+      "answer": "懂",
+      "others": ["见过", "会"],
+      "sentence": {
+        "hanzi": "你说得太快了，我听不懂。",
+        "pinyin": "Nǐ shuō de tài kuài le, wǒ tīng bu dǒng.",
+        "vi": "Bạn nói nhanh quá, tôi nghe không hiểu."
+      },
+      "why": "Nghe mà không hiểu là “听不懂”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-24",
+      "prompt": "她一{}开车，一边唱歌。",
+      "answer": "边",
+      "others": ["下", "点儿"],
+      "sentence": {
+        "hanzi": "她一边开车，一边唱歌。",
+        "pinyin": "Tā yìbiān kāichē, yìbiān chànggē.",
+        "vi": "Cô ấy vừa lái xe vừa hát."
+      },
+      "why": "“一边…一边…” là hai việc cùng lúc."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk2-25",
+      "prompt": "下课以后我{}去打球。",
+      "answer": "要",
+      "others": ["过", "得了"],
+      "sentence": {
+        "hanzi": "下课以后我要去打球。",
+        "pinyin": "Xiàkè yǐhòu wǒ yào qù dǎ qiú.",
+        "vi": "Tan học xong tôi sẽ đi chơi bóng."
+      },
+      "why": "“要 + động từ” nói về dự định."
+    }
+  ],
+  "intro": "Phần này hay ra trong đề HSK 2. Bạn làm được trên 20 câu là vững."
+}

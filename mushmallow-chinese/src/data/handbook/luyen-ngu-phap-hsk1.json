@@ -1,0 +1,288 @@
+{
+  "id": "luyen-ngu-phap-hsk1",
+  "title": "Luyện ngữ pháp HSK 1",
+  "mark": "一",
+  "summary": "25 câu chọn từ: câu hỏi, lượng từ, phủ định, thời gian.",
+  "sections": [
+    {
+      "title": "Mẹo chọn nhanh",
+      "entries": [
+        {
+          "title": "Hỏi gì thì dùng từ hỏi nấy",
+          "note": "“谁” hỏi người, “哪儿” hỏi nơi, “几” hỏi số nhỏ, “多少” hỏi số lớn hoặc giá, “怎么” hỏi cách làm. Đã có từ hỏi thì không thêm “吗”.",
+          "examples": [
+            { "hanzi": "你去哪儿？", "pinyin": "Nǐ qù nǎr?", "vi": "Bạn đi đâu?" },
+            { "hanzi": "你怎么去？", "pinyin": "Nǐ zěnme qù?", "vi": "Bạn đi bằng gì?" }
+          ]
+        },
+        {
+          "title": "“不” hay “没”",
+          "note": "“不” cho hiện tại, tương lai và thói quen. “没” cho việc chưa xảy ra và luôn đi với “有”.",
+          "examples": [
+            { "hanzi": "我不喝茶。", "pinyin": "Wǒ bù hē chá.", "vi": "Tôi không uống trà." },
+            { "hanzi": "我没有茶。", "pinyin": "Wǒ méiyǒu chá.", "vi": "Tôi không có trà." }
+          ]
+        },
+        {
+          "title": "Số + lượng từ + danh từ",
+          "note": "Giữa số và danh từ phải có lượng từ. Không chắc thì “个” là lựa chọn an toàn nhất.",
+          "examples": [
+            { "hanzi": "三本书", "pinyin": "sān běn shū", "vi": "ba quyển sách" },
+            { "hanzi": "两个人", "pinyin": "liǎng gè rén", "vi": "hai người" }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "luyen-ngu-phap-hsk1-1",
+      "prompt": "你是学生{}？",
+      "answer": "吗",
+      "others": ["呢", "的"],
+      "sentence": { "hanzi": "你是学生吗？", "pinyin": "Nǐ shì xuésheng ma?", "vi": "Bạn là học sinh à?" },
+      "why": "Câu hỏi có hoặc không thêm “吗” ở cuối."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-2",
+      "prompt": "我很好，你{}？",
+      "answer": "呢",
+      "others": ["吗", "的"],
+      "sentence": { "hanzi": "我很好，你呢？", "pinyin": "Wǒ hěn hǎo, nǐ ne?", "vi": "Tôi khỏe, còn bạn?" },
+      "why": "“你呢？” hỏi lại cùng một chuyện, không phải nhắc lại cả câu."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-3",
+      "prompt": "{}是你的老师？",
+      "answer": "谁",
+      "others": ["什么", "哪儿"],
+      "sentence": { "hanzi": "谁是你的老师？", "pinyin": "Shéi shì nǐ de lǎoshī?", "vi": "Ai là thầy giáo của bạn?" },
+      "why": "Hỏi người thì dùng “谁”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-4",
+      "prompt": "你家有{}口人？",
+      "answer": "几",
+      "others": ["多少个", "什么"],
+      "sentence": { "hanzi": "你家有几口人？", "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?", "vi": "Nhà bạn có mấy người?" },
+      "why": "“几” đứng ngay trước lượng từ “口”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-5",
+      "prompt": "这个杯子{}钱？",
+      "answer": "多少",
+      "others": ["几个", "怎么"],
+      "sentence": {
+        "hanzi": "这个杯子多少钱？",
+        "pinyin": "Zhège bēizi duōshao qián?",
+        "vi": "Cái cốc này bao nhiêu tiền?"
+      },
+      "why": "Hỏi giá là “多少钱”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-6",
+      "prompt": "你{}去学校？坐车吗？",
+      "answer": "怎么",
+      "others": ["什么", "谁"],
+      "sentence": {
+        "hanzi": "你怎么去学校？坐车吗？",
+        "pinyin": "Nǐ zěnme qù xuéxiào? Zuò chē ma?",
+        "vi": "Bạn đến trường bằng gì? Đi xe à?"
+      },
+      "why": "“怎么 + động từ” hỏi cách làm. Câu sau “坐车吗” cho biết đang hỏi phương tiện."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-7",
+      "prompt": "我有三{}书。",
+      "answer": "本",
+      "others": ["口", "件"],
+      "sentence": { "hanzi": "我有三本书。", "pinyin": "Wǒ yǒu sān běn shū.", "vi": "Tôi có ba quyển sách." },
+      "why": "Lượng từ của sách là “本”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-8",
+      "prompt": "妈妈买了一{}衣服。",
+      "answer": "件",
+      "others": ["本", "口"],
+      "sentence": {
+        "hanzi": "妈妈买了一件衣服。",
+        "pinyin": "Māma mǎi le yí jiàn yīfu.",
+        "vi": "Mẹ mua một chiếc áo."
+      },
+      "why": "Lượng từ của áo là “件”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-9",
+      "prompt": "他有{}个孩子。",
+      "answer": "两",
+      "others": ["二", "第二"],
+      "sentence": { "hanzi": "他有两个孩子。", "pinyin": "Tā yǒu liǎng gè háizi.", "vi": "Anh ấy có hai đứa con." },
+      "why": "Trước lượng từ dùng “两”, không dùng “二”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-10",
+      "prompt": "我{}是中国人，是越南人。",
+      "answer": "不",
+      "others": ["没", "没有"],
+      "sentence": {
+        "hanzi": "我不是中国人，是越南人。",
+        "pinyin": "Wǒ bú shì Zhōngguó rén, shì Yuènán rén.",
+        "vi": "Tôi không phải người Trung Quốc, tôi là người Việt Nam."
+      },
+      "why": "Phủ định của “是” luôn là “不是”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-11",
+      "prompt": "我{}有手机。",
+      "answer": "没",
+      "others": ["不", "别"],
+      "sentence": { "hanzi": "我没有手机。", "pinyin": "Wǒ méiyǒu shǒujī.", "vi": "Tôi không có điện thoại." },
+      "why": "“有” chỉ phủ định bằng “没”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-12",
+      "prompt": "昨天我{}去学校。",
+      "answer": "没",
+      "others": ["不", "不是"],
+      "sentence": {
+        "hanzi": "昨天我没去学校。",
+        "pinyin": "Zuótiān wǒ méi qù xuéxiào.",
+        "vi": "Hôm qua tôi không đi học."
+      },
+      "why": "Việc trong quá khứ không xảy ra thì dùng “没”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-13",
+      "prompt": "这是我{}书。",
+      "answer": "的",
+      "others": ["是", "了"],
+      "sentence": { "hanzi": "这是我的书。", "pinyin": "Zhè shì wǒ de shū.", "vi": "Đây là sách của tôi." },
+      "why": "Người + “的” + vật chỉ sở hữu."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-14",
+      "prompt": "他{}北京工作。",
+      "answer": "在",
+      "others": ["是", "有"],
+      "sentence": {
+        "hanzi": "他在北京工作。",
+        "pinyin": "Tā zài Běijīng gōngzuò.",
+        "vi": "Anh ấy làm việc ở Bắc Kinh."
+      },
+      "why": "“在 + nơi chốn” đứng trước động từ."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-15",
+      "prompt": "桌子上{}一个苹果。",
+      "answer": "有",
+      "others": ["在", "和"],
+      "sentence": {
+        "hanzi": "桌子上有一个苹果。",
+        "pinyin": "Zhuōzi shang yǒu yí gè píngguǒ.",
+        "vi": "Trên bàn có một quả táo."
+      },
+      "why": "Nơi chốn + “有” + vật: ở đâu có cái gì."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-16",
+      "prompt": "我的手机{}桌子上。",
+      "answer": "在",
+      "others": ["有", "是"],
+      "sentence": {
+        "hanzi": "我的手机在桌子上。",
+        "pinyin": "Wǒ de shǒujī zài zhuōzi shang.",
+        "vi": "Điện thoại của tôi ở trên bàn."
+      },
+      "why": "Vật đã biết + “在” + nơi chốn."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-17",
+      "prompt": "今天{}冷。",
+      "answer": "很",
+      "others": ["是", "有"],
+      "sentence": { "hanzi": "今天很冷。", "pinyin": "Jīntiān hěn lěng.", "vi": "Hôm nay rất lạnh." },
+      "why": "Tính từ làm vị ngữ không dùng “是”, thường thêm “很”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-18",
+      "prompt": "这件衣服{}贵了！",
+      "answer": "太",
+      "others": ["很", "非常"],
+      "sentence": { "hanzi": "这件衣服太贵了！", "pinyin": "Zhè jiàn yīfu tài guì le!", "vi": "Chiếc áo này đắt quá!" },
+      "why": "Chỉ “太” đi thành cặp “太…了” để than hoặc khen."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-19",
+      "prompt": "我{}说一点儿汉语。",
+      "answer": "会",
+      "others": ["是", "在"],
+      "sentence": {
+        "hanzi": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "vi": "Tôi biết nói một chút tiếng Trung."
+      },
+      "why": "Biết nhờ học thì dùng “会”."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-20",
+      "prompt": "我可以{}这儿坐吗？",
+      "answer": "在",
+      "others": ["有", "和"],
+      "sentence": {
+        "hanzi": "我可以在这儿坐吗？",
+        "pinyin": "Wǒ kěyǐ zài zhèr zuò ma?",
+        "vi": "Tôi ngồi ở đây được không?"
+      },
+      "why": "“在这儿” là ở đây, đứng trước động từ."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-21",
+      "prompt": "爸爸{}妈妈都喜欢喝茶。",
+      "answer": "和",
+      "others": ["也", "都"],
+      "sentence": {
+        "hanzi": "爸爸和妈妈都喜欢喝茶。",
+        "pinyin": "Bàba hé māma dōu xǐhuan hē chá.",
+        "vi": "Bố và mẹ đều thích uống trà."
+      },
+      "why": "“和” nối hai danh từ."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-22",
+      "prompt": "他是学生，我{}是学生。",
+      "answer": "也",
+      "others": ["都", "和"],
+      "sentence": {
+        "hanzi": "他是学生，我也是学生。",
+        "pinyin": "Tā shì xuésheng, wǒ yě shì xuésheng.",
+        "vi": "Anh ấy là học sinh, tôi cũng là học sinh."
+      },
+      "why": "“也” là cũng, đứng sau chủ ngữ, trước động từ. “都” cần chủ ngữ số nhiều."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-23",
+      "prompt": "外边下雨{}。",
+      "answer": "了",
+      "others": ["吗", "的"],
+      "sentence": { "hanzi": "外边下雨了。", "pinyin": "Wàibian xià yǔ le.", "vi": "Bên ngoài mưa rồi." },
+      "why": "“了” cuối câu cho biết tình hình đã thay đổi."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-24",
+      "prompt": "你想喝{}？",
+      "answer": "什么",
+      "others": ["怎么", "哪儿"],
+      "sentence": { "hanzi": "你想喝什么？", "pinyin": "Nǐ xiǎng hē shénme?", "vi": "Bạn muốn uống gì?" },
+      "why": "“什么” hỏi đồ vật, đứng đúng chỗ của câu trả lời: 我想喝茶."
+    },
+    {
+      "id": "luyen-ngu-phap-hsk1-25",
+      "prompt": "他{}看电视呢。",
+      "answer": "在",
+      "others": ["有", "是"],
+      "sentence": { "hanzi": "他在看电视呢。", "pinyin": "Tā zài kàn diànshì ne.", "vi": "Anh ấy đang xem ti vi." },
+      "why": "“在 + động từ + 呢” là đang làm gì."
+    }
+  ],
+  "intro": "Đọc nhanh mấy mẹo dưới đây rồi làm bài. Sai câu nào thì xem giải thích ngay bên dưới."
+}
