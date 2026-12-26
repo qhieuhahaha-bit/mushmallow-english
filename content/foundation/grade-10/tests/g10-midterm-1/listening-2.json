@@ -1,0 +1,177 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-midterm-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Podcast về việc chia sẻ việc nhà trong gia đình.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Karen",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Welcome to Family Matters. I'm Karen, and today I want to talk about housework."
+      },
+      {
+        "id": "s2",
+        "speaker": "host",
+        "text": "A few months ago, I realised that I was doing nearly everything at home. I wasn't angry with my husband and children. They simply didn't notice. If you always find clean socks in the drawer, you never wonder how they got there."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "So I tried something. For one week, I wrote down every job I did and how long it took. I didn't say a word. Then, on Sunday, I put the list on the fridge. It was three pages long."
+      },
+      {
+        "id": "s4",
+        "speaker": "host",
+        "text": "My son read it and said, “Mum, this is a full-time job!” That evening, we divided the list. My husband took the cooking, which was brave, because he could only make omelettes. My son does the laundry now, and my daughter looks after the plants and the dog."
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "It isn't perfect. Last week, all our white shirts turned pink. I wanted to do the washing myself again, but I didn't. If you want people to learn, you have to let them make mistakes."
+      },
+      {
+        "id": "s6",
+        "speaker": "host",
+        "text": "And what do I do with my free time? I've joined a choir. I'm not very good, but nobody has asked me to leave yet!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-midterm-1-n06",
+      "type": "mcq",
+      "prompt": "Why didn't Karen's family help her at first?",
+      "options": [
+        "They weren't aware of how much she did.",
+        "They were too busy.",
+        "They refused to do it."
+      ],
+      "answer": "They weren't aware of how much she did.",
+      "explanationVi": "Bài nghe: “They simply didn't notice”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "They simply didn't notice"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n07",
+      "type": "mcq",
+      "prompt": "What did Karen do for a week?",
+      "options": [
+        "She stopped doing housework.",
+        "She made a list of her jobs.",
+        "She stayed with a friend."
+      ],
+      "answer": "She made a list of her jobs.",
+      "explanationVi": "Bài nghe: “I wrote down every job I did and how long it took”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "I wrote down every job I did and how long it took"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n08",
+      "type": "mcq",
+      "prompt": "What is Karen's husband responsible for now?",
+      "options": [
+        "Washing clothes",
+        "Cooking",
+        "Looking after the dog"
+      ],
+      "answer": "Cooking",
+      "explanationVi": "Bài nghe: “My husband took the cooking”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "My husband took the cooking"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n09",
+      "type": "mcq",
+      "prompt": "Why didn't Karen do the washing again after the accident with the shirts?",
+      "options": [
+        "She didn't have time.",
+        "Her son was angry.",
+        "She thinks people learn from mistakes."
+      ],
+      "answer": "She thinks people learn from mistakes.",
+      "explanationVi": "Bài nghe: “you have to let them make mistakes”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "you have to let them make mistakes"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n10",
+      "type": "mcq",
+      "prompt": "How does Karen use her free time?",
+      "options": [
+        "She works in an office.",
+        "She has cooking lessons.",
+        "She sings with a group."
+      ],
+      "answer": "She sings with a group.",
+      "explanationVi": "Bài nghe: “I've joined a choir”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I've joined a choir"
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-midterm-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn gọi điện đến phòng tập để hỏi thông tin.",
+    "speakers": [
+      {
+        "id": "staff",
+        "name": "Receptionist",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "hanh",
+        "name": "Hanh",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "staff",
+        "text": "Active Life Fitness Centre. How can I help?"
+      },
+      {
+        "id": "s2",
+        "speaker": "hanh",
+        "text": "Hello. I'd like to join, but I'm only sixteen. Is that OK?"
+      },
+      {
+        "id": "s3",
+        "speaker": "staff",
+        "text": "Yes, but if you're under eighteen, a parent has to sign the form."
+      },
+      {
+        "id": "s4",
+        "speaker": "hanh",
+        "text": "That's fine. Do you have any special classes for teenagers?"
+      },
+      {
+        "id": "s5",
+        "speaker": "staff",
+        "text": "We have three. The most popular one is boxing. There's also yoga and climbing."
+      },
+      {
+        "id": "s6",
+        "speaker": "hanh",
+        "text": "I think I'd prefer climbing. When is it?"
+      },
+      {
+        "id": "s7",
+        "speaker": "staff",
+        "text": "On Thursdays, from five to half past six."
+      },
+      {
+        "id": "s8",
+        "speaker": "hanh",
+        "text": "How much does it cost?"
+      },
+      {
+        "id": "s9",
+        "speaker": "staff",
+        "text": "It's twenty-five dollars a month for students. The normal price is forty."
+      },
+      {
+        "id": "s10",
+        "speaker": "hanh",
+        "text": "Do I need special shoes?"
+      },
+      {
+        "id": "s11",
+        "speaker": "staff",
+        "text": "You can borrow them here. Just bring a towel."
+      },
+      {
+        "id": "s12",
+        "speaker": "hanh",
+        "text": "And do I have to see a doctor first?"
+      },
+      {
+        "id": "s13",
+        "speaker": "staff",
+        "text": "You don't have to, but we'll ask you some questions about your health."
+      },
+      {
+        "id": "s14",
+        "speaker": "hanh",
+        "text": "Great. Can I try it once before I pay?"
+      },
+      {
+        "id": "s15",
+        "speaker": "staff",
+        "text": "Of course. The first lesson is free."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 1: A Long and Healthy Life"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 2: The Generation Gap"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 3: Cities of the Future"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-midterm-1-n01",
+      "type": "form_completion",
+      "prompt": "A ___ has to sign the form for people under eighteen.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "parent"
+      ],
+      "explanationVi": "Bài nghe: “a parent has to sign the form”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "a parent has to sign the form"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n02",
+      "type": "form_completion",
+      "prompt": "Hanh is interested in the ___ class.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "climbing"
+      ],
+      "explanationVi": "Bài nghe: “I'd prefer climbing”. Boxing chỉ là lớp đông người học nhất.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I'd prefer climbing"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n03",
+      "type": "form_completion",
+      "prompt": "Students pay ___ dollars a month.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "25",
+        "twenty-five",
+        "twenty five"
+      ],
+      "explanationVi": "Bài nghe: “twenty-five dollars a month for students”. 40 đô-la là giá thường.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "twenty-five dollars a month for students"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n04",
+      "type": "form_completion",
+      "prompt": "Hanh should bring a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "towel"
+      ],
+      "explanationVi": "Bài nghe: “Just bring a towel”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "Just bring a towel"
+      }
+    },
+    {
+      "key": "g11-midterm-1-n05",
+      "type": "form_completion",
+      "prompt": "The first lesson is ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "free"
+      ],
+      "explanationVi": "Bài nghe: “The first lesson is free”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "The first lesson is free"
+      }
+    }
+  ]
+}

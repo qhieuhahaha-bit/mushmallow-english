@@ -1,11 +1,14 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { useRef } from "react";
 
 import { isAnswered, QuestionCard } from "@/components/exercise/exercise-runner";
+import { ListeningPlayer } from "@/components/ielts/listening-view";
+import type { EvidenceHandle } from "@/components/ielts/reading-view";
 import { Skeleton } from "@/components/ui/skeleton";
 import type { PublicQuestion } from "@/lib/content/repository";
-import type { Passage } from "@/lib/content/schema";
+import type { Listening, Passage } from "@/lib/content/schema";
 
 import { ExamClock, ExamNavigator, ExamResult, ExamSubmitBar, FlagButton, OfflineNotice } from "./exam-parts";
 import { useExam, useIsClient } from "./use-exam";
@@ -15,6 +18,7 @@ export interface TestSection {
   title: string;
   instructions?: string;
   passage?: Passage;
+  listening?: Listening;
   questions: PublicQuestion[];
 }
 
@@ -36,6 +40,7 @@ function Sitting({ slug, sections, timeLimitMin }: { slug: string; sections: Tes
     sections.flatMap((s) => s.questions),
   );
   const graded = !!exam.graded;
+  const players = useRef(new Map<string, EvidenceHandle>());
   const starts = sections.map((_, i) => 1 + sections.slice(0, i).reduce((n, s) => n + s.questions.length, 0));
   const submit = () => {
     exam.submit();
@@ -89,6 +94,17 @@ function Sitting({ slug, sections, timeLimitMin }: { slug: string; sections: Tes
                   ))}
                 </article>
               )}
+              {s.listening && (
+                <ListeningPlayer
+                  inline
+                  listening={s.listening}
+                  graded={graded}
+                  ref={(h) => {
+                    if (h) players.current.set(s.slug, h);
+                    else players.current.delete(s.slug);
+                  }}
+                />
+              )}
               <ol className="space-y-4">
                 {s.questions.map((q, qi) => {
                   const n = starts[si] + qi;
@@ -109,7 +125,8 @@ function Sitting({ slug, sections, timeLimitMin }: { slug: string; sections: Tes
                         value={exam.responses[q.key] ?? ""}
                         onChange={(v) => exam.set(q.key, v)}
                         graded={exam.graded?.get(q.key) ?? null}
-                        evidenceLabel="Xem trong bài"
+                        onShowEvidence={s.listening ? (e) => players.current.get(s.slug)?.show(e) : undefined}
+                        evidenceLabel={s.listening ? "Nghe lại đoạn này" : "Xem trong bài"}
                       />
                     </li>
                   );
@@ -127,6 +144,7 @@ function Sitting({ slug, sections, timeLimitMin }: { slug: string; sections: Tes
             onSubmit={submit}
             onRetry={() => {
               exam.retry();
+              players.current.forEach((p) => p.clear());
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
           />

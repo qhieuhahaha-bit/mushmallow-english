@@ -63,6 +63,7 @@ async function Review({ searchParams }: { searchParams: Promise<Record<string, s
           slug: s.slug,
           title: s.title,
           passage: s.exercise.passage,
+          listening: s.exercise.listening,
           questions: s.questions,
         }))}
         graded={r.graded}

@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-final-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Ben kể về ngôi trường mới của mình.",
+    "speakers": [
+      {
+        "id": "ben",
+        "name": "Ben",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "ben",
+        "text": "Hi, I'm Ben. I'm in grade seven, and last month I moved to a new school in the city."
+      },
+      {
+        "id": "s2",
+        "speaker": "ben",
+        "text": "My old school was small, with only two hundred students. The new one has nearly a thousand! On my first day, I got lost twice."
+      },
+      {
+        "id": "s3",
+        "speaker": "ben",
+        "text": "The building is not very modern, but the teachers are wonderful. My favourite is Mr Hill, who teaches art. In his lessons, we don't just draw. We also learn how to make puppets."
+      },
+      {
+        "id": "s4",
+        "speaker": "ben",
+        "text": "The food is another good thing. Every day there is hot soup and fresh fruit. I miss my grandmother's noodles, though."
+      },
+      {
+        "id": "s5",
+        "speaker": "ben",
+        "text": "After school, I play in the school band. I wanted to play the guitar, but they already had three guitar players, so I play the drums. We're going to perform at the spring concert in March."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 2: Healthy Living"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 3: Community Service"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 4: Music and Arts"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 5: Food and Drink"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 6: A Visit to a School"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-final-1-n06",
+      "type": "mcq",
+      "prompt": "How is the new school different from the old one?",
+      "options": [
+        "It is more modern.",
+        "It has more students.",
+        "It is nearer his house."
+      ],
+      "answer": "It has more students.",
+      "explanationVi": "Bài nghe: “The new one has nearly a thousand”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "The new one has nearly a thousand"
+      }
+    },
+    {
+      "key": "g7-final-1-n07",
+      "type": "mcq",
+      "prompt": "What happened on Ben's first day?",
+      "options": [
+        "He was late for school.",
+        "He met Mr Hill.",
+        "He couldn't find his way."
+      ],
+      "answer": "He couldn't find his way.",
+      "explanationVi": "Bài nghe: “I got lost twice”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I got lost twice"
+      }
+    },
+    {
+      "key": "g7-final-1-n08",
+      "type": "mcq",
+      "prompt": "What does Ben like most about the school?",
+      "options": [
+        "The building",
+        "The music room",
+        "The teachers"
+      ],
+      "answer": "The teachers",
+      "explanationVi": "Bài nghe: “the teachers are wonderful”. Ben nói toà nhà không hiện đại lắm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "the teachers are wonderful"
+      }
+    },
+    {
+      "key": "g7-final-1-n09",
+      "type": "mcq",
+      "prompt": "What does Ben play in the band?",
+      "options": [
+        "The guitar",
+        "The drums",
+        "The piano"
+      ],
+      "answer": "The drums",
+      "explanationVi": "Bài nghe: “so I play the drums”. Ben muốn chơi ghi-ta nhưng ban nhạc đã đủ người.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "so I play the drums"
+      }
+    },
+    {
+      "key": "g7-final-1-n10",
+      "type": "mcq",
+      "prompt": "What will the band do in March?",
+      "options": [
+        "Play at a concert",
+        "Travel to another city",
+        "Buy new instruments"
+      ],
+      "answer": "Play at a concert",
+      "explanationVi": "Bài nghe: “We're going to perform at the spring concert in March”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "We're going to perform at the spring concert in March"
+      }
+    }
+  ]
+}

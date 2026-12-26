@@ -1,0 +1,222 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-midterm-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn hỏi về khoá học trực tuyến của một tổ chức quốc tế.",
+    "speakers": [
+      {
+        "id": "officer",
+        "name": "Officer",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "quan",
+        "name": "Quan",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "officer",
+        "text": "Hello, you're speaking to the youth programme office."
+      },
+      {
+        "id": "s2",
+        "speaker": "quan",
+        "text": "Hello. I'd like to ask about the online course on children's rights."
+      },
+      {
+        "id": "s3",
+        "speaker": "officer",
+        "text": "Of course. It's a six-week course, and it starts on the third of March."
+      },
+      {
+        "id": "s4",
+        "speaker": "quan",
+        "text": "Is it in English?"
+      },
+      {
+        "id": "s5",
+        "speaker": "officer",
+        "text": "Yes, but the videos have Vietnamese subtitles."
+      },
+      {
+        "id": "s6",
+        "speaker": "quan",
+        "text": "How much time do I need each week?"
+      },
+      {
+        "id": "s7",
+        "speaker": "officer",
+        "text": "About four hours. Two for the videos and two for the group project."
+      },
+      {
+        "id": "s8",
+        "speaker": "quan",
+        "text": "What do we do in the project?"
+      },
+      {
+        "id": "s9",
+        "speaker": "officer",
+        "text": "You work with students from other countries to design a poster."
+      },
+      {
+        "id": "s10",
+        "speaker": "quan",
+        "text": "Will I get a certificate?"
+      },
+      {
+        "id": "s11",
+        "speaker": "officer",
+        "text": "Yes, if you complete eighty per cent of the tasks."
+      },
+      {
+        "id": "s12",
+        "speaker": "quan",
+        "text": "Is there an age limit?"
+      },
+      {
+        "id": "s13",
+        "speaker": "officer",
+        "text": "You have to be at least fifteen."
+      },
+      {
+        "id": "s14",
+        "speaker": "quan",
+        "text": "Great, I'm sixteen. And is it free?"
+      },
+      {
+        "id": "s15",
+        "speaker": "officer",
+        "text": "It is. All you need is a computer. A phone screen is too small for some of the activities."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-midterm-2-n01",
+      "type": "form_completion",
+      "prompt": "The course lasts ___ weeks.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "six",
+        "6"
+      ],
+      "explanationVi": "Bài nghe: “It's a six-week course”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "It's a six-week course"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n02",
+      "type": "form_completion",
+      "prompt": "The videos have Vietnamese ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "subtitles",
+        "subtitle"
+      ],
+      "explanationVi": "Bài nghe: “the videos have Vietnamese subtitles”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the videos have Vietnamese subtitles"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n03",
+      "type": "form_completion",
+      "prompt": "In the group project, students design a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "poster"
+      ],
+      "explanationVi": "Bài nghe: “to design a poster”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "to design a poster"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n04",
+      "type": "form_completion",
+      "prompt": "To get a certificate, students must complete ___ per cent of the tasks.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "80",
+        "eighty"
+      ],
+      "explanationVi": "Bài nghe: “complete eighty per cent of the tasks”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "complete eighty per cent of the tasks"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n05",
+      "type": "form_completion",
+      "prompt": "Students need a ___ for the course.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "computer",
+        "laptop"
+      ],
+      "explanationVi": "Bài nghe: “All you need is a computer”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s15",
+        "quote": "All you need is a computer"
+      }
+    }
+  ]
+}

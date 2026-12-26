@@ -393,12 +393,28 @@ test("Test Center lists grade tests and IELTS tests", async ({ page }) => {
   for (const name of [/Phát âm và trọng âm/, /Điền mệnh đề vào đoạn văn/, /Đọc hiểu/, /Viết/])
     await expect(page.getByRole("heading", { name }).first()).toBeVisible();
   await expect(page.getByText("Put the sentences in the correct order.").first()).toBeVisible();
+  // Two listening parts; the transcript is not on offer while the test is being taken.
+  await expect(page.getByRole("heading", { name: /Nghe điền từ/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /Nghe hiểu/ })).toBeVisible();
+  await expect(page.getByText("Every year, millions of people move to cities")).toHaveCount(0);
   await page.goto("/tests/ielts");
   await expect(page.getByRole("link", { name: /Listening Test 1/ }).first()).toBeVisible();
   await expect(page.getByRole("link", { name: /Listening Test 1 \(Intermediate\)/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Mini Mock Test 1 \(Intermediate\)/ })).toBeVisible();
   await page.goto("/foundation/6/tests");
   await expect(page.getByRole("link", { name: /Đề kiểm tra giữa học kì 1/ })).toBeVisible();
+});
+
+test("a school test opens the transcript only when the device cannot read it aloud", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.speechSynthesis.getVoices = () => [{ lang: "vi-VN", name: "Tiếng Việt" } as SpeechSynthesisVoice];
+  });
+  await page.goto("/tests/g8-midterm-1");
+  await expect(page.getByText("Mở sau khi nộp bài.")).toHaveCount(2);
+  await page.getByRole("button", { name: "Phát bài nghe" }).first().click();
+  await page.getByRole("button", { name: "Hiện transcript" }).click();
+  await expect(page.getByText("We meet every Wednesday after school.")).toBeVisible();
+  await expect(page.getByText("Mở sau khi nộp bài.")).toHaveCount(1);
 });
 
 test("a school test keeps answers and flags after a reload and asks before submitting", async ({ page }) => {
@@ -485,14 +501,14 @@ test("the mistake notebook is private: a guest is sent to sign in", async ({ pag
   await expect(page).toHaveURL(/\/login\?next=%2Fmistakes/);
 });
 
-test("grade 7 has its five tests and one opens with 40 questions", async ({ page }) => {
+test("grade 7 has its five tests and one opens with 50 questions", async ({ page }) => {
   await page.goto("/tests/foundation/7");
   await expect(page.getByRole("link", { name: /Lớp 7/ }).first()).toBeVisible();
   await page
     .getByRole("link", { name: /giữa học kì 1/i })
     .first()
     .click();
-  await expect(page.getByText(/40 câu/).first()).toBeVisible();
+  await expect(page.getByText(/50 câu/).first()).toBeVisible();
 });
 
 test("grade 7 can be opened from the Foundation page and its sections have content", async ({ page }) => {

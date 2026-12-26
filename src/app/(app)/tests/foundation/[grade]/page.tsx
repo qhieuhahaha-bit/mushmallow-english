@@ -39,9 +39,11 @@ export default async function Page(props: Props) {
         eyebrow="English Foundation"
         title={`Đề kiểm tra lớp ${g}`}
         description={
-          g <= 9
+          g === 6
             ? "Theo dạng đề quen thuộc ở Hà Nội: trắc nghiệm phát âm, từ vựng, ngữ pháp, biển báo, đọc hiểu, cùng phần viết ngắn (dạng đúng của từ, viết lại câu)."
-            : "Theo các dạng bài của đề tốt nghiệp THPT từ 2025: điền từ vào thông báo, sắp xếp câu, điền mệnh đề vào đoạn văn, đọc hiểu; thêm phần phát âm, từ vựng, ngữ pháp và viết ngắn."
+            : g <= 9
+              ? "Theo dạng đề quen thuộc ở Hà Nội, thêm phần nghe: nghe, phát âm, từ vựng, ngữ pháp, biển báo, đọc hiểu, cùng phần viết ngắn (dạng đúng của từ, viết lại câu)."
+              : "Theo các dạng bài của đề tốt nghiệp THPT từ 2025: điền từ vào thông báo, sắp xếp câu, điền mệnh đề vào đoạn văn, đọc hiểu; thêm phần nghe, phát âm, từ vựng, ngữ pháp và viết ngắn."
         }
       />
       <TestTypeGrid types={FOUNDATION_TEST_TYPES} tests={testsForLevel(`g${g}`)} />

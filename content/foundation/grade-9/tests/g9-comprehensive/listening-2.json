@@ -1,0 +1,199 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-comprehensive-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bà Rosa, một kĩ sư, kể về con đường nghề nghiệp của mình.",
+    "speakers": [
+      {
+        "id": "rosa",
+        "name": "Rosa",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "rosa",
+        "text": "I design bridges. When I tell people that, they often ask, “Is that your husband's job?” No, it's mine!"
+      },
+      {
+        "id": "s2",
+        "speaker": "rosa",
+        "text": "I grew up beside a river. The only way to cross it was by boat, and when the water was high, we couldn't go to school. I was secretly pleased, but my father wasn't. He was a teacher. He used to say, “One day, somebody will build a bridge here.” I decided it would be me."
+      },
+      {
+        "id": "s3",
+        "speaker": "rosa",
+        "text": "At university, there were ninety students in my class, and only four were women. The work was hard, but what made it harder was that nobody asked for our ideas. So we formed a study group, and by the final year, our group had the best marks."
+      },
+      {
+        "id": "s4",
+        "speaker": "rosa",
+        "text": "Twenty years later, I went back to my village and built that bridge. It isn't the biggest or the most beautiful one I've designed. But on the day it opened, my father was the first person to walk across it. He was eighty-one."
+      },
+      {
+        "id": "s5",
+        "speaker": "rosa",
+        "text": "If you're choosing a career, don't only ask what job pays well. Ask what problem you'd like to solve."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 1: Local Community"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 2: City Life"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 3: Healthy Living for Teens"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 4: Remembering the Past"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 5: Our Experiences"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 6: Vietnamese Lifestyle: Then and Now"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 10: Planet Earth"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 11: Electronic Devices"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 12: Career Choices"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-comprehensive-n06",
+      "type": "mcq",
+      "prompt": "What do people often think about Rosa's job?",
+      "options": [
+        "It is a man's job.",
+        "It is dangerous.",
+        "It is well paid."
+      ],
+      "answer": "It is a man's job.",
+      "explanationVi": "Bài nghe: “Is that your husband's job”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "Is that your husband's job"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n07",
+      "type": "mcq",
+      "prompt": "How did Rosa feel when she couldn't go to school as a child?",
+      "options": [
+        "Sad",
+        "Worried",
+        "Happy"
+      ],
+      "answer": "Happy",
+      "explanationVi": "Bài nghe: “I was secretly pleased”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I was secretly pleased"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n08",
+      "type": "mcq",
+      "prompt": "What was the hardest thing for women at university?",
+      "options": [
+        "The exams",
+        "The cost",
+        "Their ideas were ignored."
+      ],
+      "answer": "Their ideas were ignored.",
+      "explanationVi": "Bài nghe: “nobody asked for our ideas”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "nobody asked for our ideas"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n09",
+      "type": "mcq",
+      "prompt": "Why is the bridge in her village special to Rosa?",
+      "options": [
+        "It is the biggest one.",
+        "Her father was the first to cross it.",
+        "It won a prize."
+      ],
+      "answer": "Her father was the first to cross it.",
+      "explanationVi": "Bài nghe: “my father was the first person to walk across it”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "my father was the first person to walk across it"
+      }
+    },
+    {
+      "key": "g9-comprehensive-n10",
+      "type": "mcq",
+      "prompt": "What is Rosa's advice about choosing a career?",
+      "options": [
+        "Choose a job with a high salary.",
+        "Think about what you want to change.",
+        "Follow your parents' job."
+      ],
+      "answer": "Think about what you want to change.",
+      "explanationVi": "Bài nghe: “Ask what problem you'd like to solve”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Ask what problem you'd like to solve"
+      }
+    }
+  ]
+}

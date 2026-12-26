@@ -1,0 +1,215 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-final-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn bàn về một chiến dịch chống bắt nạt ở trường.",
+    "speakers": [
+      {
+        "id": "ngoc",
+        "name": "Ngoc",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "will",
+        "name": "Will",
+        "gender": "male",
+        "accent": "en-AU"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "ngoc",
+        "text": "Will, I've been thinking about our campaign against bullying. A poster isn't enough."
+      },
+      {
+        "id": "s2",
+        "speaker": "will",
+        "text": "I agree. People don't read posters. What about a short film?"
+      },
+      {
+        "id": "s3",
+        "speaker": "ngoc",
+        "text": "That's what I was going to say! My sister can lend us a camera."
+      },
+      {
+        "id": "s4",
+        "speaker": "will",
+        "text": "Great. Who's going to act in it?"
+      },
+      {
+        "id": "s5",
+        "speaker": "ngoc",
+        "text": "I'll ask the drama club. We need five actors."
+      },
+      {
+        "id": "s6",
+        "speaker": "will",
+        "text": "Where can we film? The corridor is too noisy."
+      },
+      {
+        "id": "s7",
+        "speaker": "ngoc",
+        "text": "The library is closed on Friday afternoons, so we could use that."
+      },
+      {
+        "id": "s8",
+        "speaker": "will",
+        "text": "OK. How long should the film be?"
+      },
+      {
+        "id": "s9",
+        "speaker": "ngoc",
+        "text": "No longer than four minutes. We want people to share it online."
+      },
+      {
+        "id": "s10",
+        "speaker": "will",
+        "text": "And at the end, we should tell students where they can get help."
+      },
+      {
+        "id": "s11",
+        "speaker": "ngoc",
+        "text": "Good point. We could give the phone number of the helpline."
+      },
+      {
+        "id": "s12",
+        "speaker": "will",
+        "text": "When will we show it?"
+      },
+      {
+        "id": "s13",
+        "speaker": "ngoc",
+        "text": "On the first Monday of November, at the morning assembly."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 6: Preserving Our Heritage"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 7: Education Options for School-leavers"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 8: Becoming Independent"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 9: Social Issues"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 10: The Ecosystem"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-final-2-n01",
+      "type": "form_completion",
+      "prompt": "Ngoc and Will are going to make a short ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "film"
+      ],
+      "explanationVi": "Bài nghe: “What about a short film”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "What about a short film"
+      }
+    },
+    {
+      "key": "g11-final-2-n02",
+      "type": "form_completion",
+      "prompt": "Ngoc will ask the ___ club for actors.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "drama"
+      ],
+      "explanationVi": "Bài nghe: “I'll ask the drama club”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "I'll ask the drama club"
+      }
+    },
+    {
+      "key": "g11-final-2-n03",
+      "type": "form_completion",
+      "prompt": "They will film in the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "library"
+      ],
+      "explanationVi": "Bài nghe: “The library is closed on Friday afternoons, so we could use that”. Hành lang quá ồn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "The library is closed on Friday afternoons, so we could use that"
+      }
+    },
+    {
+      "key": "g11-final-2-n04",
+      "type": "form_completion",
+      "prompt": "The film should last no more than ___ minutes.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "four",
+        "4"
+      ],
+      "explanationVi": "Bài nghe: “No longer than four minutes”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "No longer than four minutes"
+      }
+    },
+    {
+      "key": "g11-final-2-n05",
+      "type": "form_completion",
+      "prompt": "They will show it on a ___ in November.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Monday"
+      ],
+      "explanationVi": "Bài nghe: “On the first Monday of November”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "On the first Monday of November"
+      }
+    }
+  ]
+}

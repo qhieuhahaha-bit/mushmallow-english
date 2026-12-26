@@ -1,0 +1,215 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-midterm-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn chuẩn bị cho ngày hội văn hoá quốc tế ở trường.",
+    "speakers": [
+      {
+        "id": "sarah",
+        "name": "Sarah",
+        "gender": "female",
+        "accent": "en-AU"
+      },
+      {
+        "id": "hieu",
+        "name": "Trung",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "sarah",
+        "text": "Trung, have you got a minute? I need some help with the culture festival."
+      },
+      {
+        "id": "s2",
+        "speaker": "hieu",
+        "text": "Sure. What's the problem?"
+      },
+      {
+        "id": "s3",
+        "speaker": "sarah",
+        "text": "We've got too many food stalls and hardly any activities. I was hoping you could teach people something."
+      },
+      {
+        "id": "s4",
+        "speaker": "hieu",
+        "text": "Well, I could teach calligraphy. I learnt it from my grandfather."
+      },
+      {
+        "id": "s5",
+        "speaker": "sarah",
+        "text": "Brilliant! What would you need?"
+      },
+      {
+        "id": "s6",
+        "speaker": "hieu",
+        "text": "Just paper, ink and a big table. I've got my own brushes."
+      },
+      {
+        "id": "s7",
+        "speaker": "sarah",
+        "text": "I'll find you a table. How many people could you teach at a time?"
+      },
+      {
+        "id": "s8",
+        "speaker": "hieu",
+        "text": "Ten at most. Otherwise, I can't help everyone."
+      },
+      {
+        "id": "s9",
+        "speaker": "sarah",
+        "text": "That's fine. We could have three sessions of twenty minutes each."
+      },
+      {
+        "id": "s10",
+        "speaker": "hieu",
+        "text": "OK. Where will I be? Somewhere quiet, I hope."
+      },
+      {
+        "id": "s11",
+        "speaker": "sarah",
+        "text": "You can have the chemistry lab. It's next to the hall, but the walls are thick."
+      },
+      {
+        "id": "s12",
+        "speaker": "hieu",
+        "text": "Perfect. And what do people do with their work?"
+      },
+      {
+        "id": "s13",
+        "speaker": "sarah",
+        "text": "They can take it home, or put it on the wall. We're also trying to have a festival without waste, so please use recycled paper."
+      },
+      {
+        "id": "s14",
+        "speaker": "hieu",
+        "text": "No problem. I'll buy some on Tuesday."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 1: Life Stories We Admire"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 2: A Multicultural World"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 3: Green Living"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-midterm-1-n01",
+      "type": "form_completion",
+      "prompt": "Trung is going to teach ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "calligraphy"
+      ],
+      "explanationVi": "Bài nghe: “I could teach calligraphy”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I could teach calligraphy"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n02",
+      "type": "form_completion",
+      "prompt": "Trung will bring his own ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "brushes",
+        "brush"
+      ],
+      "explanationVi": "Bài nghe: “I've got my own brushes”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I've got my own brushes"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n03",
+      "type": "form_completion",
+      "prompt": "Each session lasts ___ minutes.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "20",
+        "twenty"
+      ],
+      "explanationVi": "Bài nghe: “three sessions of twenty minutes each”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "three sessions of twenty minutes each"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n04",
+      "type": "form_completion",
+      "prompt": "The activity will take place in the ___ lab.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "chemistry"
+      ],
+      "explanationVi": "Bài nghe: “You can have the chemistry lab”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "You can have the chemistry lab"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n05",
+      "type": "form_completion",
+      "prompt": "Sarah asks Trung to use ___ paper.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "recycled"
+      ],
+      "explanationVi": "Bài nghe: “please use recycled paper”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "please use recycled paper"
+      }
+    }
+  ]
+}

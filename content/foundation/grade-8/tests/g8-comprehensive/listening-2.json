@@ -1,0 +1,199 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-comprehensive-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một hướng dẫn viên giới thiệu bảo tàng về đời sống các dân tộc.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Welcome to the Museum of Mountain Life. My name's Quang, and I grew up in one of the villages you'll learn about today."
+      },
+      {
+        "id": "s2",
+        "speaker": "guide",
+        "text": "We'll start on the ground floor with traditional clothes. Look carefully at the patterns. Each one tells a story. This red one, for instance, was made for a wedding, and it took a year to finish."
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "Upstairs, you'll find musical instruments. Unlike in most museums, you can touch them. In fact, please try the gongs. They're louder than you think!"
+      },
+      {
+        "id": "s4",
+        "speaker": "guide",
+        "text": "In the garden, there are three real houses. Workers took them apart, carried them here by lorry, and built them again. The tall one is a communal house. You can go inside, but please take off your shoes."
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "We'll finish at the café at about half past eleven. If you'd like to buy something, choose the bags. Women from my village make them, and they receive all the money."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 1: Leisure Time"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 2: Life in the Countryside"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 4: Ethnic Groups of Viet Nam"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 5: Our Customs and Traditions"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 6: Lifestyles"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 10: Communication in the Future"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 11: Science and Technology"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-comprehensive-n06",
+      "type": "mcq",
+      "prompt": "What does Quang say about himself?",
+      "options": [
+        "He built the museum.",
+        "He is a new guide.",
+        "He comes from a mountain village."
+      ],
+      "answer": "He comes from a mountain village.",
+      "explanationVi": "Bài nghe: “I grew up in one of the villages”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "I grew up in one of the villages"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n07",
+      "type": "mcq",
+      "prompt": "What was the red cloth made for?",
+      "options": [
+        "A festival",
+        "A wedding",
+        "A museum"
+      ],
+      "answer": "A wedding",
+      "explanationVi": "Bài nghe: “was made for a wedding”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "was made for a wedding"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n08",
+      "type": "mcq",
+      "prompt": "What is special about the instruments?",
+      "options": [
+        "They are very old.",
+        "They are copies.",
+        "Visitors can play them."
+      ],
+      "answer": "Visitors can play them.",
+      "explanationVi": "Bài nghe: “you can touch them”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "you can touch them"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n09",
+      "type": "mcq",
+      "prompt": "How did the houses come to the museum?",
+      "options": [
+        "They were brought in pieces.",
+        "They were always there.",
+        "They were bought from another museum."
+      ],
+      "answer": "They were brought in pieces.",
+      "explanationVi": "Bài nghe: “Workers took them apart, carried them here by lorry”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Workers took them apart, carried them here by lorry"
+      }
+    },
+    {
+      "key": "g8-comprehensive-n10",
+      "type": "mcq",
+      "prompt": "Why does Quang recommend the bags?",
+      "options": [
+        "The money goes to the women who make them.",
+        "They are cheap.",
+        "They are waterproof."
+      ],
+      "answer": "The money goes to the women who make them.",
+      "explanationVi": "Bài nghe: “they receive all the money”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "they receive all the money"
+      }
+    }
+  ]
+}

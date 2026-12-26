@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-midterm-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Cô y tá nói chuyện với học sinh về việc giữ gìn sức khoẻ.",
+    "speakers": [
+      {
+        "id": "nurse",
+        "name": "Ms Green",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "nurse",
+        "text": "Good morning, class. I'm Ms Green, the school nurse. Last week, twelve students came to see me. Most of them were not ill. They were just tired."
+      },
+      {
+        "id": "s2",
+        "speaker": "nurse",
+        "text": "When I asked them why, they gave me the same answer. They stay up late to play games on their phones."
+      },
+      {
+        "id": "s3",
+        "speaker": "nurse",
+        "text": "At your age, you need at least nine hours of sleep. So please leave your phone in another room at night."
+      },
+      {
+        "id": "s4",
+        "speaker": "nurse",
+        "text": "My second piece of advice is about breakfast. Don't skip it. You don't need a big meal. Some bread and an egg are fine."
+      },
+      {
+        "id": "s5",
+        "speaker": "nurse",
+        "text": "Finally, our school is starting a morning exercise club. It isn't in the sports hall. We'll meet in the school yard at half past six every Tuesday. I hope to see you there!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 2: Healthy Living"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 3: Community Service"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-midterm-1-n06",
+      "type": "mcq",
+      "prompt": "What was wrong with most of the students?",
+      "options": [
+        "They were tired.",
+        "They had a cold.",
+        "They were hungry."
+      ],
+      "answer": "They were tired.",
+      "explanationVi": "Bài nghe: “They were just tired”. Đa số không bị ốm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "They were just tired"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n07",
+      "type": "mcq",
+      "prompt": "Why did they have this problem?",
+      "options": [
+        "They had too much homework.",
+        "They used their phones late at night.",
+        "They got up too early."
+      ],
+      "answer": "They used their phones late at night.",
+      "explanationVi": "Bài nghe: “They stay up late to play games on their phones”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "They stay up late to play games on their phones"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n08",
+      "type": "mcq",
+      "prompt": "How many hours should the students sleep?",
+      "options": [
+        "Seven",
+        "Eight",
+        "Nine"
+      ],
+      "answer": "Nine",
+      "explanationVi": "Bài nghe: “you need at least nine hours of sleep”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "you need at least nine hours of sleep"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n09",
+      "type": "mcq",
+      "prompt": "What does the nurse say about breakfast?",
+      "options": [
+        "It must be a big meal.",
+        "A small one is enough.",
+        "You can skip it sometimes."
+      ],
+      "answer": "A small one is enough.",
+      "explanationVi": "Bài nghe: “You don't need a big meal”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "You don't need a big meal"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n10",
+      "type": "mcq",
+      "prompt": "Where will the exercise club meet?",
+      "options": [
+        "In the sports hall",
+        "In the park",
+        "In the school yard"
+      ],
+      "answer": "In the school yard",
+      "explanationVi": "Bài nghe: “We'll meet in the school yard”. Cô nói rõ không phải ở nhà thể thao.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "We'll meet in the school yard"
+      }
+    }
+  ]
+}

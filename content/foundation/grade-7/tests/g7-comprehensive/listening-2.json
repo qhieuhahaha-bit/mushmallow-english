@@ -1,0 +1,199 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-comprehensive-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một chương trình phát thanh nói về thực phẩm và giao thông trong tương lai.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Emma",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Welcome back to Young Radio. I'm Emma, and today we're talking about life in 2050. We asked two hundred students what they think."
+      },
+      {
+        "id": "s2",
+        "speaker": "host",
+        "text": "Let's begin with travel. Most students believe that cars will drive themselves. Only a few think that we'll have flying cars. “They're too dangerous,” one boy wrote."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "What about food? Many students think we'll eat less meat, because farms for animals need a lot of land and water. We might eat insects! I tried some last year in Thailand. They tasted like nuts."
+      },
+      {
+        "id": "s4",
+        "speaker": "host",
+        "text": "And school? Here I was surprised. I thought everybody would want to study at home with a robot teacher. But seventy per cent of the students still want to go to school. Why? Because their friends are there."
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "What do you think? Send us a voice message before Friday. The best one will win two concert tickets."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 2: Healthy Living"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 3: Community Service"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 4: Music and Arts"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 5: Food and Drink"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 6: A Visit to a School"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 10: Energy Sources"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 11: Travelling in the Future"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 12: English-Speaking Countries"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-comprehensive-n06",
+      "type": "mcq",
+      "prompt": "What do most students think about cars in 2050?",
+      "options": [
+        "They will fly.",
+        "They will be dangerous.",
+        "They won't need drivers."
+      ],
+      "answer": "They won't need drivers.",
+      "explanationVi": "Bài nghe: “Most students believe that cars will drive themselves”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "Most students believe that cars will drive themselves"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n07",
+      "type": "mcq",
+      "prompt": "Why might people eat less meat?",
+      "options": [
+        "Animal farms use too much land and water.",
+        "It will taste bad.",
+        "It isn't healthy."
+      ],
+      "answer": "Animal farms use too much land and water.",
+      "explanationVi": "Bài nghe: “farms for animals need a lot of land and water”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "farms for animals need a lot of land and water"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n08",
+      "type": "mcq",
+      "prompt": "What does Emma say about the insects she ate?",
+      "options": [
+        "They tasted like nuts.",
+        "They were expensive.",
+        "She didn't like them."
+      ],
+      "answer": "They tasted like nuts.",
+      "explanationVi": "Bài nghe: “They tasted like nuts”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "They tasted like nuts"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n09",
+      "type": "mcq",
+      "prompt": "Why do most students still want to go to school?",
+      "options": [
+        "They like their teachers.",
+        "They don't like robots.",
+        "They want to be with their friends."
+      ],
+      "answer": "They want to be with their friends.",
+      "explanationVi": "Bài nghe: “Because their friends are there”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Because their friends are there"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n10",
+      "type": "mcq",
+      "prompt": "What can the best message win?",
+      "options": [
+        "A trip to Thailand",
+        "Tickets for a concert",
+        "A robot"
+      ],
+      "answer": "Tickets for a concert",
+      "explanationVi": "Bài nghe: “The best one will win two concert tickets”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "The best one will win two concert tickets"
+      }
+    }
+  ]
+}

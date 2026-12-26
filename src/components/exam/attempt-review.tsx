@@ -4,13 +4,14 @@ import { Flag } from "lucide-react";
 
 import { QuestionCard } from "@/components/exercise/exercise-runner";
 import type { PublicQuestion } from "@/lib/content/repository";
-import type { Passage } from "@/lib/content/schema";
+import type { Listening, Passage } from "@/lib/content/schema";
 import type { GradedQuestion } from "@/lib/learning/actions";
 
 export interface ReviewSection {
   slug: string;
   title: string;
   passage?: Passage;
+  listening?: Listening;
   questions: PublicQuestion[];
 }
 
@@ -46,6 +47,21 @@ export function AttemptReviewList({
                   </p>
                 ))}
               </article>
+            </details>
+          )}
+          {s.listening && (
+            <details className="rounded-xl border bg-card p-4">
+              <summary className="cursor-pointer font-medium">Xem lại lời bài nghe</summary>
+              <div lang="en" className="mt-3 space-y-2 leading-relaxed">
+                {s.listening.segments.map((seg) => (
+                  <p key={seg.id}>
+                    <span className="font-semibold">
+                      {s.listening!.speakers.find((x) => x.id === seg.speaker)?.name}:{" "}
+                    </span>
+                    {seg.text}
+                  </p>
+                ))}
+              </div>
             </details>
           )}
           <ol className="space-y-4">

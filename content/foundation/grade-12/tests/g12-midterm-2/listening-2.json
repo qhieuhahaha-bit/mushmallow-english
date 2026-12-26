@@ -1,0 +1,203 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-midterm-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Phỏng vấn một biên tập viên về AI trong nghề báo.",
+    "speakers": [
+      {
+        "id": "host",
+        "name": "Interviewer",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "lopez",
+        "name": "Ms Lopez",
+        "gender": "female",
+        "accent": "en-US"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "host",
+        "text": "Ms Lopez, your newspaper started using artificial intelligence two years ago. Has it replaced any of your journalists?"
+      },
+      {
+        "id": "s2",
+        "speaker": "lopez",
+        "text": "No, although that was everybody's fear. What it has replaced is the boring part of the job. It writes the first version of weather reports and sports results, and a person checks them."
+      },
+      {
+        "id": "s3",
+        "speaker": "host",
+        "text": "Has it ever gone wrong?"
+      },
+      {
+        "id": "s4",
+        "speaker": "lopez",
+        "text": "Oh, yes. In the first month, it wrote about a football match so confidently that nobody checked the story. The match had been cancelled because of rain! We had to apologise. After that, we made a rule: nothing is published unless a human has read it."
+      },
+      {
+        "id": "s5",
+        "speaker": "host",
+        "text": "Do you tell your readers when a story has been written with AI?"
+      },
+      {
+        "id": "s6",
+        "speaker": "lopez",
+        "text": "Always. There's a small sign at the top. Some of my colleagues were against it. They thought readers would leave. In fact, a survey showed that readers trusted us more afterwards."
+      },
+      {
+        "id": "s7",
+        "speaker": "host",
+        "text": "What can't it do?"
+      },
+      {
+        "id": "s8",
+        "speaker": "lopez",
+        "text": "It can't knock on a door. Last month, one of my reporters spent an afternoon with a fisherman who had stopped talking to the press. They repaired a net together. In the end, he told her everything. No machine can do that."
+      },
+      {
+        "id": "s9",
+        "speaker": "host",
+        "text": "What would you say to a student who wants to become a journalist?"
+      },
+      {
+        "id": "s10",
+        "speaker": "lopez",
+        "text": "Learn to use the tools, of course. But above all, learn to listen. In a world full of text, the rarest thing is a story that nobody has told yet."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 6: Artificial Intelligence"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 7: The Mass Media"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 8: Wildlife Conservation"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-midterm-2-n06",
+      "type": "mcq",
+      "prompt": "What does AI do at the newspaper?",
+      "options": [
+        "It produces first drafts of simple reports.",
+        "It checks the journalists' stories.",
+        "It interviews people."
+      ],
+      "answer": "It produces first drafts of simple reports.",
+      "explanationVi": "Bài nghe: “It writes the first version of weather reports and sports results”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "It writes the first version of weather reports and sports results"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n07",
+      "type": "mcq",
+      "prompt": "What went wrong in the first month?",
+      "options": [
+        "The computers broke down.",
+        "A report was published about a match that didn't happen.",
+        "A reporter lost her job."
+      ],
+      "answer": "A report was published about a match that didn't happen.",
+      "explanationVi": "Bài nghe: “The match had been cancelled because of rain”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "The match had been cancelled because of rain"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n08",
+      "type": "mcq",
+      "prompt": "What was the result of telling readers about AI?",
+      "options": [
+        "They had more trust in the newspaper.",
+        "Many of them left.",
+        "They complained about the sign."
+      ],
+      "answer": "They had more trust in the newspaper.",
+      "explanationVi": "Bài nghe: “readers trusted us more afterwards”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "readers trusted us more afterwards"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n09",
+      "type": "mcq",
+      "prompt": "Why does Ms Lopez mention the fisherman?",
+      "options": [
+        "To explain how to repair a net",
+        "To show what only people can do",
+        "To give an example of false news"
+      ],
+      "answer": "To show what only people can do",
+      "explanationVi": "Bài nghe: “No machine can do that”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "No machine can do that"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n10",
+      "type": "mcq",
+      "prompt": "What skill does she think is most important for a journalist?",
+      "options": [
+        "Writing quickly",
+        "Using new tools",
+        "Listening to people"
+      ],
+      "answer": "Listening to people",
+      "explanationVi": "Bài nghe: “above all, learn to listen”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "above all, learn to listen"
+      }
+    }
+  ]
+}

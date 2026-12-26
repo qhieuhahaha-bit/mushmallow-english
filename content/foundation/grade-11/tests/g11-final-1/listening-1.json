@@ -1,0 +1,222 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-final-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn chuẩn bị cho diễn đàn thanh niên về biến đổi khí hậu.",
+    "speakers": [
+      {
+        "id": "linh",
+        "name": "Linh",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "adam",
+        "name": "Adam",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "linh",
+        "text": "Adam, are you ready for the youth forum?"
+      },
+      {
+        "id": "s2",
+        "speaker": "adam",
+        "text": "Almost. I still don't know much about our topic. It's rising sea levels, isn't it?"
+      },
+      {
+        "id": "s3",
+        "speaker": "linh",
+        "text": "They've changed it. We're talking about farming now."
+      },
+      {
+        "id": "s4",
+        "speaker": "adam",
+        "text": "Oh! Well, that's easier. When do we speak?"
+      },
+      {
+        "id": "s5",
+        "speaker": "linh",
+        "text": "On the second day, just after lunch."
+      },
+      {
+        "id": "s6",
+        "speaker": "adam",
+        "text": "Hmm, everyone will be sleepy. How long do we have?"
+      },
+      {
+        "id": "s7",
+        "speaker": "linh",
+        "text": "Eight minutes. So we should use pictures instead of long texts."
+      },
+      {
+        "id": "s8",
+        "speaker": "adam",
+        "text": "Good idea. Who's going to be there?"
+      },
+      {
+        "id": "s9",
+        "speaker": "linh",
+        "text": "About a hundred and fifty students from all over Southeast Asia."
+      },
+      {
+        "id": "s10",
+        "speaker": "adam",
+        "text": "I'm getting nervous. Where's the forum? Is it at the university again?"
+      },
+      {
+        "id": "s11",
+        "speaker": "linh",
+        "text": "No, it's at a hotel near the airport."
+      },
+      {
+        "id": "s12",
+        "speaker": "adam",
+        "text": "OK. Shall we meet tomorrow to practise?"
+      },
+      {
+        "id": "s13",
+        "speaker": "linh",
+        "text": "I can't. I have to pick up my passport. What about Sunday?"
+      },
+      {
+        "id": "s14",
+        "speaker": "adam",
+        "text": "Sunday's fine. I'll bring my camera so we can film ourselves."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 1: A Long and Healthy Life"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 2: The Generation Gap"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 3: Cities of the Future"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 4: ASEAN and Viet Nam"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 5: Global Warming"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-final-1-n01",
+      "type": "form_completion",
+      "prompt": "Their new topic is climate change and ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "farming"
+      ],
+      "explanationVi": "Bài nghe: “We're talking about farming now”. Chủ đề nước biển dâng đã bị đổi.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "We're talking about farming now"
+      }
+    },
+    {
+      "key": "g11-final-1-n02",
+      "type": "form_completion",
+      "prompt": "They have ___ minutes to speak.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "eight",
+        "8"
+      ],
+      "explanationVi": "Bài nghe: “Eight minutes”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Eight minutes"
+      }
+    },
+    {
+      "key": "g11-final-1-n03",
+      "type": "form_completion",
+      "prompt": "About ___ students will take part.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "150",
+        "one hundred and fifty",
+        "a hundred and fifty"
+      ],
+      "explanationVi": "Bài nghe: “About a hundred and fifty students”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "About a hundred and fifty students"
+      }
+    },
+    {
+      "key": "g11-final-1-n04",
+      "type": "form_completion",
+      "prompt": "The forum is at a ___ near the airport.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "hotel"
+      ],
+      "explanationVi": "Bài nghe: “it's at a hotel near the airport”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "it's at a hotel near the airport"
+      }
+    },
+    {
+      "key": "g11-final-1-n05",
+      "type": "form_completion",
+      "prompt": "They will practise on ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Sunday"
+      ],
+      "explanationVi": "Bài nghe: “Sunday's fine”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s14",
+        "quote": "Sunday's fine"
+      }
+    }
+  ]
+}

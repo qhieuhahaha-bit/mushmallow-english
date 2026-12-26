@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-midterm-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một nữ phi công kể về nghề của mình.",
+    "speakers": [
+      {
+        "id": "thu",
+        "name": "Thu",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "thu",
+        "text": "People sometimes look into the cockpit, see me, and ask when the pilot is coming. I smile and say, “She's already here.”"
+      },
+      {
+        "id": "s2",
+        "speaker": "thu",
+        "text": "When I was seventeen, I told my parents that I wanted to fly. My mother cried. My father said nothing for two days. Then he gave me a book about the first women pilots. He'd driven across the city to find it."
+      },
+      {
+        "id": "s3",
+        "speaker": "thu",
+        "text": "In my training school, there were three women and fifty-eight men. The instructors treated us fairly. Some of the other students were less kind. One said that I only had a place because I was a woman. I didn't argue with him. I just got a better mark in the flying test."
+      },
+      {
+        "id": "s4",
+        "speaker": "thu",
+        "text": "The job is wonderful, but I should be honest. You miss birthdays and holidays. My daughter once drew a picture of our family, and I was a small plane in the corner. I put it on the wall of my room, and I asked for fewer night flights after that."
+      },
+      {
+        "id": "s5",
+        "speaker": "thu",
+        "text": "Things are changing, though slowly. In the world as a whole, only about one in twenty airline pilots is a woman. That's why I visit schools. If one girl in each class thinks “I could do that”, I'm happy."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-midterm-2-n06",
+      "type": "mcq",
+      "prompt": "What do some passengers think when they see Thu?",
+      "options": [
+        "She is too young.",
+        "She isn't the pilot.",
+        "She is a famous person."
+      ],
+      "answer": "She isn't the pilot.",
+      "explanationVi": "Bài nghe: “ask when the pilot is coming”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "ask when the pilot is coming"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n07",
+      "type": "mcq",
+      "prompt": "How did Thu's father show his support?",
+      "options": [
+        "He gave her a book.",
+        "He paid for her course.",
+        "He took her to an airport."
+      ],
+      "answer": "He gave her a book.",
+      "explanationVi": "Bài nghe: “he gave me a book about the first women pilots”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "he gave me a book about the first women pilots"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n08",
+      "type": "mcq",
+      "prompt": "How did Thu answer the unkind student?",
+      "options": [
+        "She complained to the instructors.",
+        "She did better than him in a test.",
+        "She argued with him."
+      ],
+      "answer": "She did better than him in a test.",
+      "explanationVi": "Bài nghe: “I just got a better mark in the flying test”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "I just got a better mark in the flying test"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n09",
+      "type": "mcq",
+      "prompt": "What did Thu do after she saw her daughter's picture?",
+      "options": [
+        "She left her job.",
+        "She took her daughter on a flight.",
+        "She asked to work fewer nights."
+      ],
+      "answer": "She asked to work fewer nights.",
+      "explanationVi": "Bài nghe: “I asked for fewer night flights after that”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I asked for fewer night flights after that"
+      }
+    },
+    {
+      "key": "g10-midterm-2-n10",
+      "type": "mcq",
+      "prompt": "Why does Thu visit schools?",
+      "options": [
+        "To encourage girls",
+        "To sell books",
+        "To train new pilots"
+      ],
+      "answer": "To encourage girls",
+      "explanationVi": "Bài nghe: “If one girl in each class thinks ‘I could do that’, I'm happy”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "If one girl in each class thinks “I could do that”, I'm happy"
+      }
+    }
+  ]
+}

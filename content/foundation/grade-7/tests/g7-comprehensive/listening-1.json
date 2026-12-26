@@ -1,0 +1,227 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-comprehensive-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn học sinh đăng ký vào câu lạc bộ tình nguyện hè.",
+    "speakers": [
+      {
+        "id": "woman",
+        "name": "Woman",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "peter",
+        "name": "Peter",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "woman",
+        "text": "Good afternoon. Are you here for the summer volunteer club?"
+      },
+      {
+        "id": "s2",
+        "speaker": "peter",
+        "text": "Yes. My name's Peter, and I'm thirteen."
+      },
+      {
+        "id": "s3",
+        "speaker": "woman",
+        "text": "Great. We have two groups. One teaches English to small children, and the other plants trees."
+      },
+      {
+        "id": "s4",
+        "speaker": "peter",
+        "text": "I'd like to plant trees. I love working outside."
+      },
+      {
+        "id": "s5",
+        "speaker": "woman",
+        "text": "Good. That group meets twice a week, on Mondays and Thursdays."
+      },
+      {
+        "id": "s6",
+        "speaker": "peter",
+        "text": "What time?"
+      },
+      {
+        "id": "s7",
+        "speaker": "woman",
+        "text": "From seven to nine in the morning, before it gets too hot."
+      },
+      {
+        "id": "s8",
+        "speaker": "peter",
+        "text": "Do I need to bring anything?"
+      },
+      {
+        "id": "s9",
+        "speaker": "woman",
+        "text": "We have all the tools, but please bring a hat and some water."
+      },
+      {
+        "id": "s10",
+        "speaker": "peter",
+        "text": "OK. How do I get there?"
+      },
+      {
+        "id": "s11",
+        "speaker": "woman",
+        "text": "The club bus leaves from the post office at half past six."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 2: Healthy Living"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 3: Community Service"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 4: Music and Arts"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 5: Food and Drink"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 6: A Visit to a School"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 10: Energy Sources"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 11: Travelling in the Future"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 12: English-Speaking Countries"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-comprehensive-n01",
+      "type": "form_completion",
+      "prompt": "Peter's age: ___",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "13",
+        "thirteen"
+      ],
+      "explanationVi": "Bài nghe: “I'm thirteen”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I'm thirteen"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n02",
+      "type": "form_completion",
+      "prompt": "His group will plant ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "trees"
+      ],
+      "explanationVi": "Bài nghe: “I'd like to plant trees”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I'd like to plant trees"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n03",
+      "type": "form_completion",
+      "prompt": "The group meets on Mondays and ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Thursdays",
+        "Thursday"
+      ],
+      "explanationVi": "Bài nghe: “on Mondays and Thursdays”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "on Mondays and Thursdays"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n04",
+      "type": "form_completion",
+      "prompt": "He should bring a ___ and some water.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "hat"
+      ],
+      "explanationVi": "Bài nghe: “please bring a hat and some water”. Dụng cụ (tools) đã có sẵn.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "please bring a hat and some water"
+      }
+    },
+    {
+      "key": "g7-comprehensive-n05",
+      "type": "form_completion",
+      "prompt": "The club bus leaves from the ___ office.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "post"
+      ],
+      "explanationVi": "Bài nghe: “leaves from the post office”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "leaves from the post office"
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-midterm-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một phóng viên trường phỏng vấn cô Hiền ở làng gốm.",
+    "speakers": [
+      {
+        "id": "nam",
+        "name": "Nam",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "hien",
+        "name": "Mrs Hien",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "nam",
+        "text": "Mrs Hien, thank you for showing me your workshop. How long has your family been making pottery?"
+      },
+      {
+        "id": "s2",
+        "speaker": "hien",
+        "text": "My great-grandfather started, so my daughter is the fifth generation."
+      },
+      {
+        "id": "s3",
+        "speaker": "nam",
+        "text": "What's the most difficult part of the job?"
+      },
+      {
+        "id": "s4",
+        "speaker": "hien",
+        "text": "People think it's the painting. Actually, it's preparing the clay. It has to rest for thirty days before we can use it."
+      },
+      {
+        "id": "s5",
+        "speaker": "nam",
+        "text": "Who buys your products?"
+      },
+      {
+        "id": "s6",
+        "speaker": "hien",
+        "text": "We used to sell mainly to tourists. These days, most of our customers are hotels."
+      },
+      {
+        "id": "s7",
+        "speaker": "nam",
+        "text": "Are young people in the village interested in the craft?"
+      },
+      {
+        "id": "s8",
+        "speaker": "hien",
+        "text": "More than before. Last summer, forty students took our course."
+      },
+      {
+        "id": "s9",
+        "speaker": "nam",
+        "text": "And what are you making now?"
+      },
+      {
+        "id": "s10",
+        "speaker": "hien",
+        "text": "A set of teapots for a museum in Japan."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 1: Local Community"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 2: City Life"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 3: Healthy Living for Teens"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-midterm-1-n01",
+      "type": "form_completion",
+      "prompt": "Mrs Hien's daughter is the ___ generation of the family to make pottery.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fifth",
+        "5th"
+      ],
+      "explanationVi": "Bài nghe: “my daughter is the fifth generation”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "my daughter is the fifth generation"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n02",
+      "type": "form_completion",
+      "prompt": "The most difficult part is preparing the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "clay"
+      ],
+      "explanationVi": "Bài nghe: “it's preparing the clay”. Người ta tưởng là vẽ (painting).",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "it's preparing the clay"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n03",
+      "type": "form_completion",
+      "prompt": "Most customers now are ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "hotels",
+        "hotel"
+      ],
+      "explanationVi": "Bài nghe: “most of our customers are hotels”. Trước đây là khách du lịch.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "most of our customers are hotels"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n04",
+      "type": "form_completion",
+      "prompt": "Last summer, ___ students took the course.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "40",
+        "forty"
+      ],
+      "explanationVi": "Bài nghe: “forty students took our course”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "forty students took our course"
+      }
+    },
+    {
+      "key": "g9-midterm-1-n05",
+      "type": "form_completion",
+      "prompt": "She is making teapots for a ___ in Japan.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "museum"
+      ],
+      "explanationVi": "Bài nghe: “for a museum in Japan”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "for a museum in Japan"
+      }
+    }
+  ]
+}

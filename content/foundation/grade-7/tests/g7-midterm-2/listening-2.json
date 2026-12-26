@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-midterm-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Cô Taylor giới thiệu một lễ hội đua thuyền ở quê mình.",
+    "speakers": [
+      {
+        "id": "kate",
+        "name": "Kate",
+        "gender": "female",
+        "accent": "en-AU"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "kate",
+        "text": "Hello, everyone. I'm Kate, and I'd like to tell you about a festival in my town in Australia. It's called the Paper Boat Festival."
+      },
+      {
+        "id": "s2",
+        "speaker": "kate",
+        "text": "It takes place every January, when it's summer there. People make boats from paper and cardboard, and then they race them on the lake."
+      },
+      {
+        "id": "s3",
+        "speaker": "kate",
+        "text": "The boats have to carry two people. Of course, many of them sink, and everyone falls into the water. That's the best part!"
+      },
+      {
+        "id": "s4",
+        "speaker": "kate",
+        "text": "Last year, my brother and I built a boat that looked like a banana. We didn't win the race, but we got a prize for the funniest boat."
+      },
+      {
+        "id": "s5",
+        "speaker": "kate",
+        "text": "The festival isn't just for fun. Visitors pay five dollars, and the money goes to the children's hospital. If you visit Australia in January, please come. But bring some dry clothes!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-midterm-2-n06",
+      "type": "mcq",
+      "prompt": "When is the festival?",
+      "options": [
+        "In the summer",
+        "In the spring",
+        "In the winter"
+      ],
+      "answer": "In the summer",
+      "explanationVi": "Bài nghe: “when it's summer there”. Ở Úc, tháng 1 là mùa hè.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "when it's summer there"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n07",
+      "type": "mcq",
+      "prompt": "What are the boats made of?",
+      "options": [
+        "Wood",
+        "Paper and cardboard",
+        "Plastic"
+      ],
+      "answer": "Paper and cardboard",
+      "explanationVi": "Bài nghe: “People make boats from paper and cardboard”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "People make boats from paper and cardboard"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n08",
+      "type": "mcq",
+      "prompt": "What does Kate enjoy most?",
+      "options": [
+        "Eating bananas",
+        "Making the boats",
+        "Seeing people fall into the water"
+      ],
+      "answer": "Seeing people fall into the water",
+      "explanationVi": "Bài nghe: “everyone falls into the water”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "everyone falls into the water"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n09",
+      "type": "mcq",
+      "prompt": "What did Kate and her brother win?",
+      "options": [
+        "The race",
+        "Five dollars",
+        "A prize for a funny boat"
+      ],
+      "answer": "A prize for a funny boat",
+      "explanationVi": "Bài nghe: “we got a prize for the funniest boat”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "we got a prize for the funniest boat"
+      }
+    },
+    {
+      "key": "g7-midterm-2-n10",
+      "type": "mcq",
+      "prompt": "What happens to the visitors' money?",
+      "options": [
+        "It pays for the boats.",
+        "It helps a hospital.",
+        "It goes to the winners."
+      ],
+      "answer": "It helps a hospital.",
+      "explanationVi": "Bài nghe: “the money goes to the children's hospital”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "the money goes to the children's hospital"
+      }
+    }
+  ]
+}

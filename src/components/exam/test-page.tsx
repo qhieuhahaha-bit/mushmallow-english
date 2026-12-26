@@ -66,6 +66,7 @@ export function TestPage({ test, levelLabel }: { test: LoadedTest; levelLabel: s
             title: e.title,
             instructions: e.instructions,
             passage: e.passage,
+            listening: e.listening,
             questions: publicQuestions(e),
           }))}
         />

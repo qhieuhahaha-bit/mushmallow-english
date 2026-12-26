@@ -1,0 +1,212 @@
+{
+  "kind": "exercise",
+  "level": "g10",
+  "slug": "g10-midterm-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn gọi điện hỏi về lớp học âm nhạc.",
+    "speakers": [
+      {
+        "id": "clerk",
+        "name": "Receptionist",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "duc",
+        "name": "Duc",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "clerk",
+        "text": "Riverside Music Centre, can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "duc",
+        "text": "Yes, please. I'd like some information about your summer courses."
+      },
+      {
+        "id": "s3",
+        "speaker": "clerk",
+        "text": "Which instrument are you interested in? The guitar and piano classes are full, I'm afraid."
+      },
+      {
+        "id": "s4",
+        "speaker": "duc",
+        "text": "Actually, I'd like to learn the drums."
+      },
+      {
+        "id": "s5",
+        "speaker": "clerk",
+        "text": "Oh, good. There are still a few places. The class is on Tuesday and Friday evenings."
+      },
+      {
+        "id": "s6",
+        "speaker": "duc",
+        "text": "How long is each lesson?"
+      },
+      {
+        "id": "s7",
+        "speaker": "clerk",
+        "text": "Ninety minutes. It used to be an hour, but students asked for more time."
+      },
+      {
+        "id": "s8",
+        "speaker": "duc",
+        "text": "Do I need to buy my own drums?"
+      },
+      {
+        "id": "s9",
+        "speaker": "clerk",
+        "text": "No, but you'll need your own sticks. You can get them at our shop."
+      },
+      {
+        "id": "s10",
+        "speaker": "duc",
+        "text": "And how big are the classes?"
+      },
+      {
+        "id": "s11",
+        "speaker": "clerk",
+        "text": "Never more than six people."
+      },
+      {
+        "id": "s12",
+        "speaker": "duc",
+        "text": "Great. How do I sign up?"
+      },
+      {
+        "id": "s13",
+        "speaker": "clerk",
+        "text": "Just fill in the form on our website and bring a photo to the first lesson."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 10"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-midterm-1-n01",
+      "type": "form_completion",
+      "prompt": "Duc wants to learn the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "drums",
+        "drum"
+      ],
+      "explanationVi": "Bài nghe: “I'd like to learn the drums”. Lớp ghi-ta và piano đã đầy.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I'd like to learn the drums"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n02",
+      "type": "form_completion",
+      "prompt": "Each lesson lasts ___ minutes.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "90",
+        "ninety"
+      ],
+      "explanationVi": "Bài nghe: “Ninety minutes”. Trước đây là một tiếng, nay tăng lên.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "Ninety minutes"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n03",
+      "type": "form_completion",
+      "prompt": "Students must bring their own ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "sticks"
+      ],
+      "explanationVi": "Bài nghe: “you'll need your own sticks”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "you'll need your own sticks"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n04",
+      "type": "form_completion",
+      "prompt": "The largest number of students in a class is ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "six",
+        "6"
+      ],
+      "explanationVi": "Bài nghe: “Never more than six people”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "Never more than six people"
+      }
+    },
+    {
+      "key": "g10-midterm-1-n05",
+      "type": "form_completion",
+      "prompt": "Duc should bring a ___ to the first lesson.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "photo",
+        "photograph"
+      ],
+      "explanationVi": "Bài nghe: “bring a photo to the first lesson”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "bring a photo to the first lesson"
+      }
+    }
+  ]
+}

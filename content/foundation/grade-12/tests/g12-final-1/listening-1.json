@@ -1,0 +1,216 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-final-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một cuộc phỏng vấn xin việc làm thêm.",
+    "speakers": [
+      {
+        "id": "ross",
+        "name": "Mr Ross",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "vy",
+        "name": "Vy",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "ross",
+        "text": "Good morning, Vy. Thanks for coming. You've applied for the job at our information desk, haven't you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "vy",
+        "text": "That's right. I'm in my last year at school, so I'm looking for something part-time."
+      },
+      {
+        "id": "s3",
+        "speaker": "ross",
+        "text": "Have you worked with customers before?"
+      },
+      {
+        "id": "s4",
+        "speaker": "vy",
+        "text": "Yes. I worked in a bakery last summer for ten weeks."
+      },
+      {
+        "id": "s5",
+        "speaker": "ross",
+        "text": "Good. And which languages do you speak?"
+      },
+      {
+        "id": "s6",
+        "speaker": "vy",
+        "text": "English, and I've been learning Korean for two years."
+      },
+      {
+        "id": "s7",
+        "speaker": "ross",
+        "text": "That's useful. A lot of our visitors come from there. Now, the shifts. Could you work on Saturdays?"
+      },
+      {
+        "id": "s8",
+        "speaker": "vy",
+        "text": "Yes, all day. On Sundays, I'm only free in the afternoon."
+      },
+      {
+        "id": "s9",
+        "speaker": "ross",
+        "text": "Saturday is enough. We pay thirty-five thousand dong an hour, and you get a free lunch."
+      },
+      {
+        "id": "s10",
+        "speaker": "vy",
+        "text": "That sounds fair. Is there a uniform?"
+      },
+      {
+        "id": "s11",
+        "speaker": "ross",
+        "text": "A blue shirt. We'll give you two, but you'll need your own black trousers."
+      },
+      {
+        "id": "s12",
+        "speaker": "vy",
+        "text": "No problem. When will I hear from you?"
+      },
+      {
+        "id": "s13",
+        "speaker": "ross",
+        "text": "I'll phone you by Wednesday. If you get the job, there's half a day of training first."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 1: Life Stories We Admire"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 2: A Multicultural World"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 3: Green Living"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 4: Urbanisation"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 5: The World of Work"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-final-1-n01",
+      "type": "form_completion",
+      "prompt": "Last summer, Vy worked in a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bakery"
+      ],
+      "explanationVi": "Bài nghe: “I worked in a bakery last summer”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I worked in a bakery last summer"
+      }
+    },
+    {
+      "key": "g12-final-1-n02",
+      "type": "form_completion",
+      "prompt": "Vy has been learning ___ for two years.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Korean"
+      ],
+      "explanationVi": "Bài nghe: “I've been learning Korean for two years”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I've been learning Korean for two years"
+      }
+    },
+    {
+      "key": "g12-final-1-n03",
+      "type": "form_completion",
+      "prompt": "The pay is ___ thousand dong an hour.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "35",
+        "thirty-five",
+        "thirty five"
+      ],
+      "explanationVi": "Bài nghe: “thirty-five thousand dong an hour”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "thirty-five thousand dong an hour"
+      }
+    },
+    {
+      "key": "g12-final-1-n04",
+      "type": "form_completion",
+      "prompt": "Vy will need her own black ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "trousers"
+      ],
+      "explanationVi": "Bài nghe: “you'll need your own black trousers”. Áo (shirt) được phát.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "you'll need your own black trousers"
+      }
+    },
+    {
+      "key": "g12-final-1-n05",
+      "type": "form_completion",
+      "prompt": "Mr Ross will phone her by ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Wednesday"
+      ],
+      "explanationVi": "Bài nghe: “I'll phone you by Wednesday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "I'll phone you by Wednesday"
+      }
+    }
+  ]
+}

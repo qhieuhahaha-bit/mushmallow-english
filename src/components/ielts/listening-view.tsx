@@ -21,6 +21,9 @@ const SPEEDS = [0.75, 0.9, 1, 1.15] as const;
 /** Words per minute of the browser voice at rate 1, used to estimate timestamps. */
 const WPM = 165;
 
+/** Stops the player that is speaking now; the browser has one voice queue for the whole page. */
+let stopActive: (() => void) | null = null;
+
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 /**
@@ -33,11 +36,14 @@ export function ListeningPlayer({
   listening,
   graded,
   aside,
+  inline = false,
   ref,
 }: {
   listening: Listening;
   graded: boolean;
   aside?: ReactNode;
+  /** In a one-page school test: scrolls with the page, and the transcript opens only after submitting. */
+  inline?: boolean;
   ref?: Ref<EvidenceHandle>;
 }) {
   const supported = useSpeechSupported();
@@ -51,6 +57,9 @@ export function ListeningPlayer({
 
   const speakers = new Map(listening.speakers.map((s, i) => [s.id, { ...s, index: i }]));
   const segments = listening.segments;
+  // When the voice cannot play, reading the transcript is the only way to do the part.
+  const [failed, setFailed] = useState(false);
+  const locked = inline && !graded && supported && !failed;
 
   const starts: number[] = [];
   segments.reduce((t, seg, i) => {
@@ -64,10 +73,23 @@ export function ListeningPlayer({
     if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   };
 
-  useEffect(() => stop, []);
+  useEffect(
+    () => () => {
+      // Leaving the page or the part stops the voice.
+      run.current++;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    },
+    [],
+  );
 
   const playFrom = (start: number, only = false) => {
+    stopActive?.();
     const token = ++run.current;
+    stopActive = () => {
+      if (token !== run.current) return;
+      run.current++;
+      setPlaying(false);
+    };
     setPlaying(true);
     const step = (i: number) => {
       if (token !== run.current) return;
@@ -87,6 +109,7 @@ export function ListeningPlayer({
         onEnd: () => window.setTimeout(() => step(i + 1), 350),
         onProblem: (p) => {
           stop();
+          setFailed(true);
           reportSpeechProblem(p);
         },
       });
@@ -108,7 +131,10 @@ export function ListeningPlayer({
   return (
     <section
       aria-label="Bài nghe"
-      className="min-w-0 space-y-4 rounded-xl border bg-card p-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto"
+      className={cn(
+        "min-w-0 space-y-4 rounded-xl border bg-card p-5",
+        !inline && "lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto",
+      )}
     >
       <div className="flex flex-wrap items-start justify-between gap-2">
         <p className="text-sm leading-relaxed text-muted-foreground">{listening.contextVi}</p>
@@ -168,15 +194,19 @@ export function ListeningPlayer({
 
       <div className="flex flex-wrap items-center justify-between gap-2 border-t pt-3">
         <p className="text-sm font-semibold">Transcript</p>
-        <Button size="sm" variant="ghost" onClick={() => setShowTranscript((v) => !v)}>
-          {showTranscript ? <EyeOff aria-hidden /> : <Eye aria-hidden />}
-          {showTranscript ? "Ẩn transcript" : "Hiện transcript"}
-        </Button>
+        {locked ? (
+          <p className="text-sm text-muted-foreground">Mở sau khi nộp bài.</p>
+        ) : (
+          <Button size="sm" variant="ghost" onClick={() => setShowTranscript((v) => !v)}>
+            {showTranscript ? <EyeOff aria-hidden /> : <Eye aria-hidden />}
+            {showTranscript ? "Ẩn transcript" : "Hiện transcript"}
+          </Button>
+        )}
       </div>
-      {!showTranscript && !graded && (
+      {!showTranscript && !graded && !locked && (
         <p className="text-sm text-muted-foreground">Nên nghe và làm bài trước, rồi mới xem transcript để đối chiếu.</p>
       )}
-      {showTranscript && (
+      {showTranscript && !locked && (
         <ol lang="en" data-highlightable className="space-y-2">
           {segments.map((seg, i) => {
             const who = speakers.get(seg.speaker)!;

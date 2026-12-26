@@ -1,0 +1,211 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-midterm-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn chuẩn bị bản tin về động vật hoang dã cho đài phát thanh của trường.",
+    "speakers": [
+      {
+        "id": "kim",
+        "name": "Kim",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "jack",
+        "name": "Jack",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "kim",
+        "text": "Jack, our report about the bear centre goes out on Monday, and we've only got half of it."
+      },
+      {
+        "id": "s2",
+        "speaker": "jack",
+        "text": "I know. I spoke to the director this morning. She was really helpful."
+      },
+      {
+        "id": "s3",
+        "speaker": "kim",
+        "text": "What did she say?"
+      },
+      {
+        "id": "s4",
+        "speaker": "jack",
+        "text": "They have forty-seven bears at the moment. Most of them used to live in tiny cages on farms."
+      },
+      {
+        "id": "s5",
+        "speaker": "kim",
+        "text": "That's awful. What do they need most? Money?"
+      },
+      {
+        "id": "s6",
+        "speaker": "jack",
+        "text": "Actually, no. She said they need more vets. It's hard to find people with the right training."
+      },
+      {
+        "id": "s7",
+        "speaker": "kim",
+        "text": "That's interesting. Let's start the report with that."
+      },
+      {
+        "id": "s8",
+        "speaker": "jack",
+        "text": "Good idea. She's also sent me a recording of a bear playing in the water for the first time."
+      },
+      {
+        "id": "s9",
+        "speaker": "kim",
+        "text": "Perfect for radio! How long is our report?"
+      },
+      {
+        "id": "s10",
+        "speaker": "jack",
+        "text": "Six minutes. Then there's a quiz, and the winner can visit the centre."
+      },
+      {
+        "id": "s11",
+        "speaker": "kim",
+        "text": "Great. We should check the facts about bear farms."
+      },
+      {
+        "id": "s12",
+        "speaker": "jack",
+        "text": "I've already done that. I compared three sources."
+      },
+      {
+        "id": "s13",
+        "speaker": "kim",
+        "text": "You're a star. I'll write the introduction tonight, and you can have the music ready by Saturday."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 6: Artificial Intelligence"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 7: The Mass Media"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 8: Wildlife Conservation"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-midterm-2-n01",
+      "type": "form_completion",
+      "prompt": "The report will go out on ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Monday"
+      ],
+      "explanationVi": "Bài nghe: “goes out on Monday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "goes out on Monday"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n02",
+      "type": "form_completion",
+      "prompt": "The centre has ___ bears now.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "47",
+        "forty-seven",
+        "forty seven"
+      ],
+      "explanationVi": "Bài nghe: “They have forty-seven bears at the moment”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "They have forty-seven bears at the moment"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n03",
+      "type": "form_completion",
+      "prompt": "What the centre needs most is more ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "vets",
+        "vet"
+      ],
+      "explanationVi": "Bài nghe: “they need more vets”. Không phải tiền.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "they need more vets"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n04",
+      "type": "form_completion",
+      "prompt": "The winner of the ___ can visit the centre.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "quiz"
+      ],
+      "explanationVi": "Bài nghe: “there's a quiz, and the winner can visit the centre”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "there's a quiz, and the winner can visit the centre"
+      }
+    },
+    {
+      "key": "g12-midterm-2-n05",
+      "type": "form_completion",
+      "prompt": "Kim will write the ___ tonight.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "introduction"
+      ],
+      "explanationVi": "Bài nghe: “I'll write the introduction tonight”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "I'll write the introduction tonight"
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-final-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Chris kể về trải nghiệm đáng nhớ khi đi lặn biển.",
+    "speakers": [
+      {
+        "id": "chris",
+        "name": "Chris",
+        "gender": "male",
+        "accent": "en-AU"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "chris",
+        "text": "The best experience of my life? That's easy. It was seeing a whale shark last July."
+      },
+      {
+        "id": "s2",
+        "speaker": "chris",
+        "text": "I'd wanted to learn diving since I was a kid, but my mum thought it was too risky. When I turned fifteen, she finally said yes, but only if she could come with me. So we took the course together."
+      },
+      {
+        "id": "s3",
+        "speaker": "chris",
+        "text": "On the first day, she was much better than me! I kept breathing too fast. The teacher told me to count slowly in my head, and that helped."
+      },
+      {
+        "id": "s4",
+        "speaker": "chris",
+        "text": "On the last day, we went out to the reef. Suddenly the water went dark. I thought it was a cloud. Then I looked up, and there it was, as long as a bus, swimming right above us."
+      },
+      {
+        "id": "s5",
+        "speaker": "chris",
+        "text": "I had a camera with me, but I completely forgot to use it. So I don't have a single photo. Mum says it doesn't matter, because we'll both remember it for ever. Since then, I've stopped using sunscreen that can harm the reef, and I've joined a group that protects sharks."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 1: Local Community"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 2: City Life"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 3: Healthy Living for Teens"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 4: Remembering the Past"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 5: Our Experiences"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 6: Vietnamese Lifestyle: Then and Now"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-final-1-n06",
+      "type": "mcq",
+      "prompt": "Why hadn't Chris learnt to dive before?",
+      "options": [
+        "It was too expensive.",
+        "His mother thought it was dangerous.",
+        "He was afraid of sharks."
+      ],
+      "answer": "His mother thought it was dangerous.",
+      "explanationVi": "Bài nghe: “my mum thought it was too risky”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "my mum thought it was too risky"
+      }
+    },
+    {
+      "key": "g9-final-1-n07",
+      "type": "mcq",
+      "prompt": "What problem did Chris have on the first day?",
+      "options": [
+        "He couldn't swim well.",
+        "He breathed too quickly.",
+        "He lost his teacher."
+      ],
+      "answer": "He breathed too quickly.",
+      "explanationVi": "Bài nghe: “I kept breathing too fast”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "I kept breathing too fast"
+      }
+    },
+    {
+      "key": "g9-final-1-n08",
+      "type": "mcq",
+      "prompt": "What did Chris first think when the water went dark?",
+      "options": [
+        "There was a cloud.",
+        "It was a boat.",
+        "It was evening."
+      ],
+      "answer": "There was a cloud.",
+      "explanationVi": "Bài nghe: “I thought it was a cloud”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I thought it was a cloud"
+      }
+    },
+    {
+      "key": "g9-final-1-n09",
+      "type": "mcq",
+      "prompt": "Why doesn't Chris have any photos?",
+      "options": [
+        "He was too excited to remember his camera.",
+        "His camera broke.",
+        "His mother had the camera."
+      ],
+      "answer": "He was too excited to remember his camera.",
+      "explanationVi": "Bài nghe: “I completely forgot to use it”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "I completely forgot to use it"
+      }
+    },
+    {
+      "key": "g9-final-1-n10",
+      "type": "mcq",
+      "prompt": "What has Chris done since the trip?",
+      "options": [
+        "He has bought a new camera.",
+        "He has become a diving teacher.",
+        "He has joined a shark protection group."
+      ],
+      "answer": "He has joined a shark protection group.",
+      "explanationVi": "Bài nghe: “I've joined a group that protects sharks”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "I've joined a group that protects sharks"
+      }
+    }
+  ]
+}

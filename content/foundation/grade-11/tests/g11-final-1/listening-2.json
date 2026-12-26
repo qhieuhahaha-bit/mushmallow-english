@@ -1,0 +1,183 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-final-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Kiến trúc sư nói về việc biến một đường cao tốc thành công viên.",
+    "speakers": [
+      {
+        "id": "park",
+        "name": "Ms Park",
+        "gender": "female",
+        "accent": "en-US"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "park",
+        "text": "In the 1970s, my city built a huge road above an old stream. People were proud of it. It was a sign of progress. Thirty years later, more than a hundred and fifty thousand cars used it every day, and the road was falling apart."
+      },
+      {
+        "id": "s2",
+        "speaker": "park",
+        "text": "The city had two choices: repair the road, which would cost a fortune, or remove it. They removed it. Many people thought that was madness. Where would all those cars go?"
+      },
+      {
+        "id": "s3",
+        "speaker": "park",
+        "text": "The answer surprised everybody. A lot of them simply disappeared. The city had put on more buses and given them their own lanes, so many drivers left their cars at home."
+      },
+      {
+        "id": "s4",
+        "speaker": "park",
+        "text": "Today, there's a stream with trees and stepping stones where the road used to be. In summer, the air along the water is several degrees cooler than in the streets nearby. Fish and birds have come back."
+      },
+      {
+        "id": "s5",
+        "speaker": "park",
+        "text": "It isn't a perfect story. Some small shops had to move, and not all of them were treated well. When cities change, someone always pays. We need to be honest about who that is."
+      },
+      {
+        "id": "s6",
+        "speaker": "park",
+        "text": "When young architects ask me about the city of the future, they expect me to talk about robots and glass towers. I tell them that a smart city sometimes has less technology, not more."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 1: A Long and Healthy Life"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 2: The Generation Gap"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 3: Cities of the Future"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 4: ASEAN and Viet Nam"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 5: Global Warming"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-final-1-n06",
+      "type": "mcq",
+      "prompt": "What was the problem with the road thirty years after it was built?",
+      "options": [
+        "It was too narrow.",
+        "Nobody used it.",
+        "It was in bad condition."
+      ],
+      "answer": "It was in bad condition.",
+      "explanationVi": "Bài nghe: “the road was falling apart”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "the road was falling apart"
+      }
+    },
+    {
+      "key": "g11-final-1-n07",
+      "type": "mcq",
+      "prompt": "Why did many people disagree with removing the road?",
+      "options": [
+        "They were worried about traffic.",
+        "They liked how it looked.",
+        "It had just been repaired."
+      ],
+      "answer": "They were worried about traffic.",
+      "explanationVi": "Bài nghe: “Where would all those cars go”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "Where would all those cars go"
+      }
+    },
+    {
+      "key": "g11-final-1-n08",
+      "type": "mcq",
+      "prompt": "Why did the number of cars fall?",
+      "options": [
+        "Petrol became more expensive.",
+        "Bus services were improved.",
+        "Cars were banned."
+      ],
+      "answer": "Bus services were improved.",
+      "explanationVi": "Bài nghe: “The city had put on more buses and given them their own lanes”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "The city had put on more buses and given them their own lanes"
+      }
+    },
+    {
+      "key": "g11-final-1-n09",
+      "type": "mcq",
+      "prompt": "What negative effect does the speaker mention?",
+      "options": [
+        "Some shops lost their place.",
+        "The air became warmer.",
+        "The stream was dirty."
+      ],
+      "answer": "Some shops lost their place.",
+      "explanationVi": "Bài nghe: “Some small shops had to move”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Some small shops had to move"
+      }
+    },
+    {
+      "key": "g11-final-1-n10",
+      "type": "mcq",
+      "prompt": "What does the speaker want young architects to understand?",
+      "options": [
+        "Cities need more glass towers.",
+        "Robots will design cities.",
+        "New technology is not always the answer."
+      ],
+      "answer": "New technology is not always the answer.",
+      "explanationVi": "Bài nghe: “a smart city sometimes has less technology, not more”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "a smart city sometimes has less technology, not more"
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "kind": "exercise",
+  "level": "g7",
+  "slug": "g7-midterm-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Mai hỏi Nam về sở thích làm mô hình của bạn ấy.",
+    "speakers": [
+      {
+        "id": "mai",
+        "name": "Mai",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "nam",
+        "name": "Nam",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "mai",
+        "text": "Nam, your room is full of model houses! When did you start making them?"
+      },
+      {
+        "id": "s2",
+        "speaker": "nam",
+        "text": "I started when I was nine. My uncle gave me my first set."
+      },
+      {
+        "id": "s3",
+        "speaker": "mai",
+        "text": "What do you use? Wood?"
+      },
+      {
+        "id": "s4",
+        "speaker": "nam",
+        "text": "Not wood. It's too heavy. I use cardboard from old boxes, and some glue."
+      },
+      {
+        "id": "s5",
+        "speaker": "mai",
+        "text": "How often do you make them?"
+      },
+      {
+        "id": "s6",
+        "speaker": "nam",
+        "text": "I'm busy with homework during the week, so I only do it on Sundays."
+      },
+      {
+        "id": "s7",
+        "speaker": "mai",
+        "text": "And how long does one house take?"
+      },
+      {
+        "id": "s8",
+        "speaker": "nam",
+        "text": "Usually about four hours. This big one took six."
+      },
+      {
+        "id": "s9",
+        "speaker": "mai",
+        "text": "You should show them to people."
+      },
+      {
+        "id": "s10",
+        "speaker": "nam",
+        "text": "I will! There's a hobby show at the library next month."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 2: Healthy Living"
+      },
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 3: Community Service"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 7"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-midterm-1-n01",
+      "type": "form_completion",
+      "prompt": "Nam started his hobby when he was ___ years old.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "nine",
+        "9"
+      ],
+      "explanationVi": "Bài nghe: “I started when I was nine”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I started when I was nine"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n02",
+      "type": "form_completion",
+      "prompt": "He makes the houses from ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "cardboard"
+      ],
+      "explanationVi": "Bài nghe: “I use cardboard from old boxes”. Nam nói không dùng gỗ (wood).",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I use cardboard from old boxes"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n03",
+      "type": "form_completion",
+      "prompt": "He makes models on ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Sundays",
+        "Sunday"
+      ],
+      "explanationVi": "Bài nghe: “I only do it on Sundays”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I only do it on Sundays"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n04",
+      "type": "form_completion",
+      "prompt": "One house usually takes about ___ hours.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "four",
+        "4"
+      ],
+      "explanationVi": "Bài nghe: “Usually about four hours”. Sáu tiếng là của ngôi nhà lớn, không phải thời gian thường lệ.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "Usually about four hours"
+      }
+    },
+    {
+      "key": "g7-midterm-1-n05",
+      "type": "form_completion",
+      "prompt": "He will show his models at the ___ next month.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "library"
+      ],
+      "explanationVi": "Bài nghe: “There's a hobby show at the library next month”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "There's a hobby show at the library next month"
+      }
+    }
+  ]
+}

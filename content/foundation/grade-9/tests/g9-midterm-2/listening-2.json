@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g9",
+  "slug": "g9-midterm-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Một giáo viên nói về tiếng Anh trên thế giới.",
+    "speakers": [
+      {
+        "id": "ana",
+        "name": "Ana",
+        "gender": "female",
+        "accent": "en-US"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "ana",
+        "text": "When I first came to London to study, I was sure my English was excellent. I'd learnt it from American films for years. Then I asked for the restroom, and nobody understood me!"
+      },
+      {
+        "id": "s2",
+        "speaker": "ana",
+        "text": "In Britain, people say “toilet” or “loo”. And when my friend said she lived on the first floor, I waited for her downstairs. In Britain, the first floor is one floor up!"
+      },
+      {
+        "id": "s3",
+        "speaker": "ana",
+        "text": "At first I was embarrassed. I tried to hide my accent and copy British people. It was exhausting. One day my professor, who comes from India, said something I'll always remember. “Your accent tells people where you come from. Why would you hide that?”"
+      },
+      {
+        "id": "s4",
+        "speaker": "ana",
+        "text": "Now I teach English in Brazil. My students often ask me which English is the best, British or American. I tell them that most conversations in English today are between people who don't speak it as their first language. So being clear is more important than sounding like a film star."
+      },
+      {
+        "id": "s5",
+        "speaker": "ana",
+        "text": "Of course, you should still practise. My advice is to listen to as many different accents as you can. Start with songs, if you like, but don't stop there."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism"
+      },
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 9"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-midterm-2-n06",
+      "type": "mcq",
+      "prompt": "How did Ana learn English before she went to London?",
+      "options": [
+        "From films",
+        "At a British school",
+        "From an Indian teacher"
+      ],
+      "answer": "From films",
+      "explanationVi": "Bài nghe: “I'd learnt it from American films for years”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "I'd learnt it from American films for years"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n07",
+      "type": "mcq",
+      "prompt": "Why did Ana wait downstairs?",
+      "options": [
+        "She was early.",
+        "Her friend was in the toilet.",
+        "She misunderstood “the first floor”."
+      ],
+      "answer": "She misunderstood “the first floor”.",
+      "explanationVi": "Bài nghe: “In Britain, the first floor is one floor up”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "In Britain, the first floor is one floor up"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n08",
+      "type": "mcq",
+      "prompt": "What did the professor think about accents?",
+      "options": [
+        "Students should learn a British accent.",
+        "People should not hide them.",
+        "They are hard to change."
+      ],
+      "answer": "People should not hide them.",
+      "explanationVi": "Bài nghe: “Why would you hide that”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "Why would you hide that"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n09",
+      "type": "mcq",
+      "prompt": "What does Ana think is most important when you speak English?",
+      "options": [
+        "Sounding like a film star",
+        "Being understood easily",
+        "Using British words"
+      ],
+      "answer": "Being understood easily",
+      "explanationVi": "Bài nghe: “being clear is more important than sounding like a film star”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "being clear is more important than sounding like a film star"
+      }
+    },
+    {
+      "key": "g9-midterm-2-n10",
+      "type": "mcq",
+      "prompt": "What does she advise students to do?",
+      "options": [
+        "Listen to different accents",
+        "Only listen to songs",
+        "Watch American films"
+      ],
+      "answer": "Listen to different accents",
+      "explanationVi": "Bài nghe: “listen to as many different accents as you can”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "listen to as many different accents as you can"
+      }
+    }
+  ]
+}

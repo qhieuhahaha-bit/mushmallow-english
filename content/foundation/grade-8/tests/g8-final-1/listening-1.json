@@ -1,0 +1,219 @@
+{
+  "kind": "exercise",
+  "level": "g8",
+  "slug": "g8-final-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một du khách hỏi thông tin về chuyến thăm bản làng.",
+    "speakers": [
+      {
+        "id": "guide",
+        "name": "Guide",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "mark",
+        "name": "Mark",
+        "gender": "male",
+        "accent": "en-US"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "guide",
+        "text": "Good morning, Green Valley Tours."
+      },
+      {
+        "id": "s2",
+        "speaker": "mark",
+        "text": "Hi. I'm calling about your trip to the mountain village. How long is it?"
+      },
+      {
+        "id": "s3",
+        "speaker": "guide",
+        "text": "It's a two-day trip. You'll stay one night in a wooden house on stilts."
+      },
+      {
+        "id": "s4",
+        "speaker": "mark",
+        "text": "Great. What will we do there?"
+      },
+      {
+        "id": "s5",
+        "speaker": "guide",
+        "text": "On the first day, a local woman will teach you to weave. On the second day, there's a market."
+      },
+      {
+        "id": "s6",
+        "speaker": "mark",
+        "text": "Can we buy local food at the market?"
+      },
+      {
+        "id": "s7",
+        "speaker": "guide",
+        "text": "Yes. The honey is very famous."
+      },
+      {
+        "id": "s8",
+        "speaker": "mark",
+        "text": "How many people are in a group?"
+      },
+      {
+        "id": "s9",
+        "speaker": "guide",
+        "text": "No more than eight."
+      },
+      {
+        "id": "s10",
+        "speaker": "mark",
+        "text": "And the price?"
+      },
+      {
+        "id": "s11",
+        "speaker": "guide",
+        "text": "It's ninety dollars, and that includes all the meals."
+      },
+      {
+        "id": "s12",
+        "speaker": "mark",
+        "text": "Perfect. Is there anything I should know?"
+      },
+      {
+        "id": "s13",
+        "speaker": "guide",
+        "text": "It gets cold at night, so bring a warm jacket. And please ask before you take photos of people."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 1: Leisure Time"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 2: Life in the Countryside"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 4: Ethnic Groups of Viet Nam"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 5: Our Customs and Traditions"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 6: Lifestyles"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 8"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-final-1-n01",
+      "type": "form_completion",
+      "prompt": "The trip lasts ___ days.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "explanationVi": "Bài nghe: “It's a two-day trip”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "It's a two-day trip"
+      }
+    },
+    {
+      "key": "g8-final-1-n02",
+      "type": "form_completion",
+      "prompt": "On the first day, visitors learn to ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "weave"
+      ],
+      "explanationVi": "Bài nghe: “will teach you to weave”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "will teach you to weave"
+      }
+    },
+    {
+      "key": "g8-final-1-n03",
+      "type": "form_completion",
+      "prompt": "The village is famous for its ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "honey"
+      ],
+      "explanationVi": "Bài nghe: “The honey is very famous”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "The honey is very famous"
+      }
+    },
+    {
+      "key": "g8-final-1-n04",
+      "type": "form_completion",
+      "prompt": "The largest number of people in a group is ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "eight",
+        "8"
+      ],
+      "explanationVi": "Bài nghe: “No more than eight”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "No more than eight"
+      }
+    },
+    {
+      "key": "g8-final-1-n05",
+      "type": "form_completion",
+      "prompt": "Visitors should bring a warm ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "jacket"
+      ],
+      "explanationVi": "Bài nghe: “bring a warm jacket”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s13",
+        "quote": "bring a warm jacket"
+      }
+    }
+  ]
+}

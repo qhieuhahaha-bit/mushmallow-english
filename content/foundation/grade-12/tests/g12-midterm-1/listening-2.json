@@ -1,0 +1,177 @@
+{
+  "kind": "exercise",
+  "level": "g12",
+  "slug": "g12-midterm-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bài nói về cuộc đời của một người phụ nữ cứu rừng.",
+    "speakers": [
+      {
+        "id": "prof",
+        "name": "Professor King",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "prof",
+        "text": "Today's life story is about someone you may not have heard of. Wangari Maathai was born in a village in Kenya in 1940. In those days, few girls there went to school, but her older brother asked their mother why Wangari couldn't come with him. That simple question changed her life."
+      },
+      {
+        "id": "s2",
+        "speaker": "prof",
+        "text": "She was an excellent student and won a chance to study in the United States. Later, she became the first woman in East and Central Africa to earn a doctorate."
+      },
+      {
+        "id": "s3",
+        "speaker": "prof",
+        "text": "When she returned to her village, she was shocked. The trees were gone, and the stream she had played in as a child was dry. Women had to walk for hours to find firewood."
+      },
+      {
+        "id": "s4",
+        "speaker": "prof",
+        "text": "In 1977, she started to plant trees with a small group of women. The government's experts laughed. They said you needed a diploma to plant a tree! The women used old tins as pots, and they were paid a small amount for every tree that survived."
+      },
+      {
+        "id": "s5",
+        "speaker": "prof",
+        "text": "Not everyone was pleased. When she tried to stop a tall building in a public park in Nairobi, politicians attacked her in public and called her a crazy woman. But the building was never built."
+      },
+      {
+        "id": "s6",
+        "speaker": "prof",
+        "text": "By the time she received the Nobel Peace Prize in 2004, her movement had planted about thirty million trees. She used to tell a story about a hummingbird that tries to put out a forest fire with drops of water. The other animals ask what it thinks it's doing. The bird answers, “I'm doing the best I can.”"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 1: Life Stories We Admire"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 2: A Multicultural World"
+      },
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 3: Green Living"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 12"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-midterm-1-n06",
+      "type": "mcq",
+      "prompt": "How did Wangari get the chance to go to school?",
+      "options": [
+        "Her mother was a teacher.",
+        "The school offered her a place.",
+        "Her brother asked about it."
+      ],
+      "answer": "Her brother asked about it.",
+      "explanationVi": "Bài nghe: “her older brother asked their mother why Wangari couldn't come with him”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "her older brother asked their mother why Wangari couldn't come with him"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n07",
+      "type": "mcq",
+      "prompt": "What shocked her when she returned to her village?",
+      "options": [
+        "The environment had been destroyed.",
+        "Her family had moved away.",
+        "The school was closed."
+      ],
+      "answer": "The environment had been destroyed.",
+      "explanationVi": "Bài nghe: “The trees were gone”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "The trees were gone"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n08",
+      "type": "mcq",
+      "prompt": "What did the government's experts think?",
+      "options": [
+        "Ordinary women couldn't do the job.",
+        "The trees were too expensive.",
+        "The project was too small."
+      ],
+      "answer": "Ordinary women couldn't do the job.",
+      "explanationVi": "Bài nghe: “They said you needed a diploma to plant a tree”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "They said you needed a diploma to plant a tree"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n09",
+      "type": "mcq",
+      "prompt": "What happened after she opposed the building in the park?",
+      "options": [
+        "It was built in another city.",
+        "Politicians insulted her.",
+        "The government asked for her advice."
+      ],
+      "answer": "Politicians insulted her.",
+      "explanationVi": "Bài nghe: “politicians attacked her in public”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "politicians attacked her in public"
+      }
+    },
+    {
+      "key": "g12-midterm-1-n10",
+      "type": "mcq",
+      "prompt": "Why does the professor tell the hummingbird story?",
+      "options": [
+        "To explain how forest fires start",
+        "To describe the animals of Kenya",
+        "To show that small actions matter"
+      ],
+      "answer": "To show that small actions matter",
+      "explanationVi": "Bài nghe: “I'm doing the best I can”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I'm doing the best I can"
+      }
+    }
+  ]
+}

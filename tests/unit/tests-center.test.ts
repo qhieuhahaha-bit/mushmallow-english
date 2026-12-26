@@ -10,12 +10,13 @@ const meta = { reviewStatus: "ai_draft", author: "test", sources: [] };
 
 describe("Test Center content", () => {
   it.each(["g6", "g7", "g8", "g9", "g10", "g11", "g12"] as const)(
-    "has every periodic test for %s: 40 questions, with pronunciation, reading and writing",
+    "has every periodic test for %s: pronunciation, reading, writing, and listening from grade 7",
     (level) => {
       const tests = testsForLevel(level);
       expect(tests.map((t) => t.testType)).toEqual([...FOUNDATION_TEST_TYPES]);
       for (const t of tests) {
-        expect(t.questionCount).toBe(40);
+        expect(t.questionCount).toBe(level === "g6" ? 40 : 50);
+        expect(t.partFiles.filter((e) => e.listening)).toHaveLength(level === "g6" ? 0 : 2);
         expect(t.units?.length).toBeGreaterThan(0);
         const types = new Set(t.partFiles.flatMap((e) => e.questions.map((q) => q.type)));
         for (const type of ["odd_pronunciation", "odd_stress", "word_form", "sentence_transformation"] as const)

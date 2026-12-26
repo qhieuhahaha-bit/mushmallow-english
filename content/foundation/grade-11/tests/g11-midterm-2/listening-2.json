@@ -1,0 +1,177 @@
+{
+  "kind": "exercise",
+  "level": "g11",
+  "slug": "g11-midterm-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bài nói về cách một thị trấn cổ giữ gìn di sản.",
+    "speakers": [
+      {
+        "id": "marco",
+        "name": "Marco",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "marco",
+        "text": "I'm going to tell you about a mistake, because I think it's more useful than a success story."
+      },
+      {
+        "id": "s2",
+        "speaker": "marco",
+        "text": "Ten years ago, I was in charge of tourism in a small historic town. We had a beautiful old square and a festival that was four hundred years old. We wanted more visitors, so we advertised the festival everywhere. The first year, eight thousand people came. By the fifth year, it was ninety thousand."
+      },
+      {
+        "id": "s3",
+        "speaker": "marco",
+        "text": "We were delighted, until I noticed something. The local people had stopped coming. An old lady told me, “It used to be our party. Now we're the waiters.” I couldn't sleep that night."
+      },
+      {
+        "id": "s4",
+        "speaker": "marco",
+        "text": "So we did something that seemed crazy. We moved the date of the festival to the winter and stopped advertising it. We lost a lot of money that year. The hotel owners were furious."
+      },
+      {
+        "id": "s5",
+        "speaker": "marco",
+        "text": "But the town got its festival back. Grandparents taught the dances to children again. And slowly, visitors returned, though fewer of them. They stay longer, and they ask questions instead of only taking photos."
+      },
+      {
+        "id": "s6",
+        "speaker": "marco",
+        "text": "What did I learn? Heritage isn't stones and costumes. It's people who care about them. If you lose those people, all you have left is a theatre."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 6: Preserving Our Heritage"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 7: Education Options for School-leavers"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 8: Becoming Independent"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 11"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-midterm-2-n06",
+      "type": "mcq",
+      "prompt": "Why does Marco talk about a mistake?",
+      "options": [
+        "He wants to apologise.",
+        "He believes people can learn from it.",
+        "He was asked to do so."
+      ],
+      "answer": "He believes people can learn from it.",
+      "explanationVi": "Bài nghe: “I think it's more useful than a success story”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "I think it's more useful than a success story"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n07",
+      "type": "mcq",
+      "prompt": "What did Marco notice after five years?",
+      "options": [
+        "The square was damaged.",
+        "The townspeople no longer took part.",
+        "Visitors were spending less."
+      ],
+      "answer": "The townspeople no longer took part.",
+      "explanationVi": "Bài nghe: “The local people had stopped coming”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "The local people had stopped coming"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n08",
+      "type": "mcq",
+      "prompt": "What did the old lady mean by “Now we're the waiters”?",
+      "options": [
+        "The festival was now only for tourists.",
+        "Many people had found jobs.",
+        "The food was not good."
+      ],
+      "answer": "The festival was now only for tourists.",
+      "explanationVi": "Bài nghe: “It used to be our party”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "It used to be our party"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n09",
+      "type": "mcq",
+      "prompt": "What did the town do?",
+      "options": [
+        "It cancelled the festival.",
+        "It built new hotels.",
+        "It held the festival at a different time of year."
+      ],
+      "answer": "It held the festival at a different time of year.",
+      "explanationVi": "Bài nghe: “We moved the date of the festival to the winter”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "We moved the date of the festival to the winter"
+      }
+    },
+    {
+      "key": "g11-midterm-2-n10",
+      "type": "mcq",
+      "prompt": "What is Marco's main message?",
+      "options": [
+        "Local people are the heart of heritage.",
+        "Old buildings must be repaired.",
+        "Tourism always harms a town."
+      ],
+      "answer": "Local people are the heart of heritage.",
+      "explanationVi": "Bài nghe: “It's people who care about them”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "It's people who care about them"
+      }
+    }
+  ]
+}
