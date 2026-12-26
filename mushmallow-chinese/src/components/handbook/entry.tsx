@@ -4,10 +4,11 @@ import { ChineseSentence } from "@/components/chinese/chinese-sentence";
 import { ListenButton } from "@/components/chinese/listen-button";
 import { MixedText } from "@/components/chinese/mixed-text";
 import { SampleChip } from "@/components/chinese/sample-chip";
+import { Reading } from "@/components/handbook/reading";
 import type { HandbookEntry } from "@/types/handbook";
 
 export function Entry({ entry }: { entry: HandbookEntry }) {
-  const { title, pinyin, hanViet, meaning, note, wrong, examples, samples } = entry;
+  const { title, pinyin, hanViet, meaning, note, wrong, examples, samples, reading } = entry;
   return (
     <article className="rounded-xl border bg-card p-4 sm:p-5">
       {title && (
@@ -41,6 +42,7 @@ export function Entry({ entry }: { entry: HandbookEntry }) {
           </s>
         </p>
       )}
+      {reading && <Reading sentences={reading} />}
       {examples?.[0]?.speaker && (
         <ListenButton lines={examples.map(({ hanzi, speaker }) => ({ text: hanzi, speaker }))} label="Nghe cả đoạn" />
       )}

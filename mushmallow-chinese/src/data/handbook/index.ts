@@ -13,6 +13,10 @@ import grammarHsk4 from "./luyen-ngu-phap-hsk4.json";
 import measures from "./luong-tu.json";
 import mistakes from "./loi-hay-mac.json";
 import phrases from "./mau-cau.json";
+import readingHsk1 from "./luyen-doc-hsk1.json";
+import readingHsk2 from "./luyen-doc-hsk2.json";
+import readingHsk3 from "./luyen-doc-hsk3.json";
+import readingHsk4 from "./luyen-doc-hsk4.json";
 import sinoVietnamese from "./han-viet.json";
 import slang from "./khau-ngu.json";
 
@@ -30,6 +34,10 @@ export const HANDBOOK: HandbookGuide[] = [
   phrases,
   dialogues,
   workDialogues,
+  readingHsk1,
+  readingHsk2,
+  readingHsk3,
+  readingHsk4,
   idioms,
   customs,
   slang,

@@ -10,13 +10,13 @@ const questions = HANDBOOK.flatMap((guide) => guide.quiz ?? []);
 describe("handbook", () => {
   it("has one page per id, and only sections with something in them", () => {
     expect(new Set(HANDBOOK.map((guide) => guide.id)).size).toBe(HANDBOOK.length);
-    expect(entries.filter((e) => !e.note && !e.meaning && !e.examples && !e.samples)).toEqual([]);
+    expect(entries.filter((e) => !e.note && !e.meaning && !e.examples && !e.samples && !e.reading)).toEqual([]);
     expect(entries.filter((e) => e.wrong && !e.examples)).toEqual([]);
   });
 
   it("gives everything written in Chinese pinyin that fits it", () => {
     const texts = [
-      ...entries.flatMap((e) => [...(e.examples ?? []), ...(e.samples ?? [])]),
+      ...entries.flatMap((e) => [...(e.examples ?? []), ...(e.samples ?? []), ...(e.reading ?? [])]),
       ...entries.flatMap((e) => (e.title && e.pinyin ? [{ hanzi: e.title, pinyin: e.pinyin }] : [])),
       ...questions.map((q) => q.sentence),
     ];

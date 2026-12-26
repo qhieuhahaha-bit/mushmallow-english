@@ -6,7 +6,15 @@ import { cn } from "@/lib/utils";
 import type { Sentence } from "@/types/content";
 
 /** Characters, pinyin (when switched on), translation and audio for one sentence. */
-export function ChineseSentence({ sentence, className }: { sentence: Sentence; className?: string }) {
+export function ChineseSentence({
+  sentence,
+  hideVi,
+  className,
+}: {
+  sentence: Sentence;
+  hideVi?: boolean;
+  className?: string;
+}) {
   const { showPinyin } = useSettings();
   return (
     <div className={cn("flex items-start gap-3", className)}>
@@ -20,7 +28,7 @@ export function ChineseSentence({ sentence, className }: { sentence: Sentence; c
             {sentence.pinyin}
           </p>
         )}
-        <p className="text-muted-foreground">{sentence.vi}</p>
+        {!hideVi && <p className="text-muted-foreground">{sentence.vi}</p>}
       </div>
     </div>
   );

@@ -56,7 +56,7 @@ export function Quiz({ questions }: { questions: HandbookQuestion[] }) {
         </span>
         {after}
       </p>
-      <p className="mb-5 text-muted-foreground">{question.sentence.vi}</p>
+      <p className="mb-5 text-muted-foreground">{question.hint ?? question.sentence.vi}</p>
       <div className="grid gap-2 sm:grid-cols-3">
         {optionsOf(question, index).map((option) => (
           <button
