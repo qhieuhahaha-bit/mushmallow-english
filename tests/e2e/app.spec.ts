@@ -17,6 +17,8 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/foundation/6/tests", heading: /^Đề kiểm tra$/ },
   { path: "/foundation/7/grammar", heading: /^Ngữ pháp$/ },
   { path: "/ielts", heading: /Luyện thi IELTS theo 4 cấp độ/ },
+  { path: "/foundation/12/word-families", heading: /^Họ từ$/ },
+  { path: "/foundation/12/exercises/g12-u01-word-form", heading: /Họ từ Unit 1/ },
   { path: "/ielts/beginner", heading: /IELTS Beginner/ },
   { path: "/ielts/advanced", heading: /IELTS Advanced/ },
   { path: "/ielts/beginner/reading", heading: /^Reading$/ },
