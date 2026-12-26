@@ -94,11 +94,11 @@ export function WordCard({ item, program = "foundation" }: { item: LexicalItem; 
 
       {(item.synonyms.length > 0 || item.antonyms.length > 0) && (
         <section className="grid gap-3 sm:grid-cols-2">
-          <div className="space-y-1.5">
-            <h4 className="flex items-center gap-1.5 text-sm font-semibold tracking-wide text-muted-foreground uppercase">
-              <ArrowLeftRight className="size-4" aria-hidden /> Đồng nghĩa / gần nghĩa
-            </h4>
-            {item.synonyms.length ? (
+          {item.synonyms.length > 0 && (
+            <div className="space-y-1.5">
+              <h4 className="flex items-center gap-1.5 text-sm font-semibold tracking-wide text-muted-foreground uppercase">
+                <ArrowLeftRight className="size-4" aria-hidden /> Đồng nghĩa / gần nghĩa
+              </h4>
               <ul className="space-y-1 text-sm">
                 {item.synonyms.map((s) => (
                   <li key={s.text}>
@@ -109,13 +109,11 @@ export function WordCard({ item, program = "foundation" }: { item: LexicalItem; 
                   </li>
                 ))}
               </ul>
-            ) : (
-              <p className="text-sm text-muted-foreground">Không có</p>
-            )}
-          </div>
-          <div className="space-y-1.5">
-            <h4 className="text-sm font-semibold tracking-wide text-muted-foreground uppercase">Trái nghĩa</h4>
-            {item.antonyms.length ? (
+            </div>
+          )}
+          {item.antonyms.length > 0 && (
+            <div className="space-y-1.5">
+              <h4 className="text-sm font-semibold tracking-wide text-muted-foreground uppercase">Trái nghĩa</h4>
               <ul className="space-y-1 text-sm">
                 {item.antonyms.map((s) => (
                   <li key={s.text}>
@@ -126,10 +124,8 @@ export function WordCard({ item, program = "foundation" }: { item: LexicalItem; 
                   </li>
                 ))}
               </ul>
-            ) : (
-              <p className="text-sm text-muted-foreground">Không có từ trái nghĩa phổ biến</p>
-            )}
-          </div>
+            </div>
+          )}
         </section>
       )}
 
