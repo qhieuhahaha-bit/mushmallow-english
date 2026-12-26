@@ -52,7 +52,7 @@ Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
 - [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
 - [x] Truyện dài kỳ 159 chương đi cùng HSK 1–4
-- [x] Cẩm nang 15 chủ đề: mẹo Hán Việt, lỗi hay mắc, từ dễ nhầm, lượng từ, ngữ pháp, 100 câu luyện ngữ pháp theo cấp, mẫu câu, 20 hội thoại tình huống, thành ngữ, văn hóa, khẩu ngữ
+- [x] Cẩm nang 19 chủ đề: mẹo Hán Việt, lỗi hay mắc, từ dễ nhầm, lượng từ, ngữ pháp, 100 câu luyện ngữ pháp theo cấp, mẫu câu, 20 hội thoại tình huống, 20 bài luyện đọc theo cấp, thành ngữ, văn hóa, khẩu ngữ
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 - [x] Giai đoạn 5: kiểm tra tổng thể
 

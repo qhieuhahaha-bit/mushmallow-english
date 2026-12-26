@@ -18,6 +18,8 @@ export interface HandbookEntry {
   wrong?: string;
   examples?: HandbookExample[];
   samples?: Sample[];
+  /** A text to read, sentence by sentence. */
+  reading?: Sentence[];
 }
 
 export interface HandbookQuestion {
@@ -29,6 +31,8 @@ export interface HandbookQuestion {
   /** The prompt with the answer filled in. */
   sentence: Sentence;
   why: string;
+  /** Shown before answering in place of the translation, when that would give the answer away. */
+  hint?: string;
 }
 
 export interface HandbookGuide {
