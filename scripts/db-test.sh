@@ -53,8 +53,8 @@ begin
     then raise exception 'SEED TEST FAILED: tests not seeded'; end if;
   if not exists (
     select 1 from (select public.grade_test('g6-midterm-1', '{"g6-gk1-01":"a","g6-gk1-05":"b","g6-gk1-06":"a"}') as r) x
-    where (r ->> 'score')::numeric = 2 and (r ->> 'max')::numeric = 40 and r ->> 'band' is null
-      and (r ->> 'saved')::boolean = false and jsonb_array_length(r -> 'results') = 40
+    where (r ->> 'score')::numeric = 2 and (r ->> 'max')::numeric = 50 and r ->> 'band' is null
+      and (r ->> 'saved')::boolean = false and jsonb_array_length(r -> 'results') = 50
       and (r -> 'tags' -> 'grammar.present_simple' ->> 'correct')::int = 1
   ) then raise exception 'TEST GRADING FAILED: school test'; end if;
   if not exists (
@@ -73,10 +73,10 @@ begin
     then raise exception 'TEST GRADING FAILED: attempt not saved'; end if;
   if (select count(*) from public.attempts a join public.tests t on t.id = a.test_id
       where t.slug = 'g6-midterm-1' and a.mode = 'exam' and a.time_spent_s = 600 and a.tag_breakdown ? 'pron.sound'
-        and a.scaled_score = 0.25) <> 1
+        and a.scaled_score = 0.2) <> 1
     or (select count(*) from public.attempt_answers where flagged) <> 1
     or (select count(*) from public.attempt_answers aa join public.attempts a on a.id = aa.attempt_id
-        where a.user_id = '00000000-0000-0000-0000-0000000000c1') <> 40
+        where a.user_id = '00000000-0000-0000-0000-0000000000c1') <> 50
     or (select count(*) from public.mistakes where user_id = '00000000-0000-0000-0000-0000000000c1') <> 1
     then raise exception 'TEST GRADING FAILED: saved attempt is wrong'; end if;
   perform set_config('request.jwt.claims', '{}', true);

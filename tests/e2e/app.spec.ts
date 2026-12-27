@@ -432,7 +432,7 @@ test("a school test keeps answers and flags after a reload and asks before submi
   await q1.check();
   const flag = page.getByRole("button", { name: "Đánh dấu câu 2 để xem lại" });
   await flag.click();
-  await expect(page.getByText("Đã làm 1/40 · 1 đánh dấu")).toBeVisible();
+  await expect(page.getByText("Đã làm 1/50 · 1 đánh dấu")).toBeVisible();
   await page.reload();
   await expect(page.getByText("Đã khôi phục bài đang làm dở")).toBeVisible();
   await expect(page.getByRole("radio").first()).toBeChecked();

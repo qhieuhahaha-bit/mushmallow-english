@@ -1,0 +1,199 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-midterm-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Lan hỏi Tom về ngôi trường mới của bạn ấy.",
+    "speakers": [
+      {
+        "id": "lan",
+        "name": "Lan",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "tom",
+        "name": "Tom",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "lan",
+        "text": "Hi, Tom! Do you like your new school?"
+      },
+      {
+        "id": "s2",
+        "speaker": "tom",
+        "text": "Yes, I do. It's not big. It has only fifteen classrooms, but it's very nice."
+      },
+      {
+        "id": "s3",
+        "speaker": "lan",
+        "text": "How do you go to school? By bus?"
+      },
+      {
+        "id": "s4",
+        "speaker": "tom",
+        "text": "No, I walk. My house is near the school."
+      },
+      {
+        "id": "s5",
+        "speaker": "lan",
+        "text": "What's your favourite subject?"
+      },
+      {
+        "id": "s6",
+        "speaker": "tom",
+        "text": "I like maths, but my favourite subject is science. The lessons are fun."
+      },
+      {
+        "id": "s7",
+        "speaker": "lan",
+        "text": "Do you have a best friend there?"
+      },
+      {
+        "id": "s8",
+        "speaker": "tom",
+        "text": "Yes. His name is Peter. He's tall, and he has curly hair. He's very funny."
+      },
+      {
+        "id": "s9",
+        "speaker": "lan",
+        "text": "What do you do at break time?"
+      },
+      {
+        "id": "s10",
+        "speaker": "tom",
+        "text": "Peter plays football, but I usually go to the library. I love reading."
+      },
+      {
+        "id": "s11",
+        "speaker": "lan",
+        "text": "Me too!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-midterm-1-n01",
+      "type": "form_completion",
+      "prompt": "The school has ___ classrooms.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fifteen",
+        "15"
+      ],
+      "explanationVi": "Bài nghe: “only fifteen classrooms”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s2",
+        "quote": "only fifteen classrooms"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n02",
+      "type": "form_completion",
+      "prompt": "Tom's favourite subject is ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "science"
+      ],
+      "explanationVi": "Bài nghe: “my favourite subject is science”. Tom cũng thích toán (maths), nhưng môn thích nhất là khoa học.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s6",
+        "quote": "my favourite subject is science"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n03",
+      "type": "form_completion",
+      "prompt": "Tom's best friend is tall and has ___ hair.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "curly"
+      ],
+      "explanationVi": "Bài nghe: “he has curly hair”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "he has curly hair"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n04",
+      "type": "form_completion",
+      "prompt": "Peter is very ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "funny"
+      ],
+      "explanationVi": "Bài nghe: “He's very funny”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "He's very funny"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n05",
+      "type": "form_completion",
+      "prompt": "At break time, Tom usually goes to the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "library"
+      ],
+      "explanationVi": "Bài nghe: “I usually go to the library”. Người chơi bóng đá là Peter, không phải Tom.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "I usually go to the library"
+      }
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-comprehensive-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một bạn học sinh gọi điện đăng ký câu lạc bộ mùa hè.",
+    "speakers": [
+      {
+        "id": "mslee",
+        "name": "Ms Lee",
+        "gender": "female",
+        "accent": "en-GB"
+      },
+      {
+        "id": "duy",
+        "name": "Duy",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "mslee",
+        "text": "Good morning. Green Park Summer Club. Can I help you?"
+      },
+      {
+        "id": "s2",
+        "speaker": "duy",
+        "text": "Hello. My name's Duy. I'd like to join the club, please."
+      },
+      {
+        "id": "s3",
+        "speaker": "mslee",
+        "text": "Great! How old are you, Duy?"
+      },
+      {
+        "id": "s4",
+        "speaker": "duy",
+        "text": "I'm twelve."
+      },
+      {
+        "id": "s5",
+        "speaker": "mslee",
+        "text": "OK. We have swimming, chess and robot classes. Which one would you like?"
+      },
+      {
+        "id": "s6",
+        "speaker": "duy",
+        "text": "I can already swim, and I don't like chess very much. I'd like the robot class."
+      },
+      {
+        "id": "s7",
+        "speaker": "mslee",
+        "text": "Good choice. The class is on Tuesdays and Thursdays. It starts at nine o'clock in the morning."
+      },
+      {
+        "id": "s8",
+        "speaker": "duy",
+        "text": "How much is it?"
+      },
+      {
+        "id": "s9",
+        "speaker": "mslee",
+        "text": "It's thirty dollars for one month. You don't have to bring a computer, but you must bring your own lunch."
+      },
+      {
+        "id": "s10",
+        "speaker": "duy",
+        "text": "OK. Where is the club?"
+      },
+      {
+        "id": "s11",
+        "speaker": "mslee",
+        "text": "It's on River Street, opposite the post office."
+      },
+      {
+        "id": "s12",
+        "speaker": "duy",
+        "text": "Oh, I know that place. My school is behind it. Thank you very much!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 4: My Neighbourhood"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 5: Natural Wonders of Viet Nam"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 6: Our Tet Holiday"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 9: Cities of the World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 10: Our Houses in the Future"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 11: Our Greener World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 12: Robots"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-comprehensive-n01",
+      "type": "form_completion",
+      "prompt": "Duy is ___ years old.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "twelve",
+        "12"
+      ],
+      "explanationVi": "Bài nghe: “I'm twelve”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "I'm twelve"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n02",
+      "type": "form_completion",
+      "prompt": "Duy would like to join the ___ class.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "robot",
+        "robots"
+      ],
+      "explanationVi": "Bài nghe: “I'd like the robot class”. Duy đã biết bơi và không thích cờ vua lắm.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s6",
+        "quote": "I'd like the robot class"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n03",
+      "type": "form_completion",
+      "prompt": "The class starts at ___ o'clock.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "nine",
+        "9"
+      ],
+      "explanationVi": "Bài nghe: “It starts at nine o'clock in the morning”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "It starts at nine o'clock in the morning"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n04",
+      "type": "form_completion",
+      "prompt": "Duy must bring his own ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "lunch"
+      ],
+      "explanationVi": "Bài nghe: “you must bring your own lunch”. Không cần mang máy tính.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s9",
+        "quote": "you must bring your own lunch"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n05",
+      "type": "form_completion",
+      "prompt": "The club is opposite the post ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "office"
+      ],
+      "explanationVi": "Bài nghe: “opposite the post office”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "opposite the post office"
+      }
+    }
+  ]
+}

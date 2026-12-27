@@ -1,0 +1,209 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-final-1-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Một du khách hỏi đường một bạn học sinh.",
+    "speakers": [
+      {
+        "id": "visitor",
+        "name": "Mr Hill",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "hoa",
+        "name": "Hoa",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "visitor",
+        "text": "Excuse me. Is there a museum near here?"
+      },
+      {
+        "id": "s2",
+        "speaker": "hoa",
+        "text": "Yes, there is. Go straight along this street, then take the second turning on the left."
+      },
+      {
+        "id": "s3",
+        "speaker": "visitor",
+        "text": "The second on the left. OK. Is it far?"
+      },
+      {
+        "id": "s4",
+        "speaker": "hoa",
+        "text": "No, it isn't. It's about ten minutes on foot. The museum is next to the cinema."
+      },
+      {
+        "id": "s5",
+        "speaker": "visitor",
+        "text": "Great. Is it open today?"
+      },
+      {
+        "id": "s6",
+        "speaker": "hoa",
+        "text": "Yes, but it closes at five o'clock."
+      },
+      {
+        "id": "s7",
+        "speaker": "visitor",
+        "text": "And where can I buy some food after that?"
+      },
+      {
+        "id": "s8",
+        "speaker": "hoa",
+        "text": "There's a night market behind the temple. The noodles there are cheaper than in the restaurants."
+      },
+      {
+        "id": "s9",
+        "speaker": "visitor",
+        "text": "That's very kind of you. Is your neighbourhood always this busy?"
+      },
+      {
+        "id": "s10",
+        "speaker": "hoa",
+        "text": "Usually, yes. It's noisy, but the people are friendly. You must see the lake too. It's beautiful in the morning."
+      },
+      {
+        "id": "s11",
+        "speaker": "visitor",
+        "text": "That sounds great. Thank you!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 4: My Neighbourhood"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 5: Natural Wonders of Viet Nam"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 6: Our Tet Holiday"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-final-1-n01",
+      "type": "form_completion",
+      "prompt": "Take the second turning on the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "left"
+      ],
+      "explanationVi": "Bài nghe: “the second turning on the left”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s2",
+        "quote": "the second turning on the left"
+      }
+    },
+    {
+      "key": "g6-final-1-n02",
+      "type": "form_completion",
+      "prompt": "The museum is about ___ minutes on foot.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "ten",
+        "10"
+      ],
+      "explanationVi": "Bài nghe: “It's about ten minutes on foot”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "It's about ten minutes on foot"
+      }
+    },
+    {
+      "key": "g6-final-1-n03",
+      "type": "form_completion",
+      "prompt": "The museum is next to the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "cinema"
+      ],
+      "explanationVi": "Bài nghe: “The museum is next to the cinema”. Ngôi đền (temple) ở gần chợ đêm.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "The museum is next to the cinema"
+      }
+    },
+    {
+      "key": "g6-final-1-n04",
+      "type": "form_completion",
+      "prompt": "The museum closes at ___ o'clock.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "five",
+        "5"
+      ],
+      "explanationVi": "Bài nghe: “it closes at five o'clock”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s6",
+        "quote": "it closes at five o'clock"
+      }
+    },
+    {
+      "key": "g6-final-1-n05",
+      "type": "form_completion",
+      "prompt": "Hoa says the people in her neighbourhood are ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "friendly"
+      ],
+      "explanationVi": "Bài nghe: “the people are friendly”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "the people are friendly"
+      }
+    }
+  ]
+}

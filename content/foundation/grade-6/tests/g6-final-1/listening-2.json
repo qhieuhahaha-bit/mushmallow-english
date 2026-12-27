@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-final-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bạn Phong kể về Tết ở gia đình mình.",
+    "speakers": [
+      {
+        "id": "phong",
+        "name": "Phong",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "phong",
+        "text": "Hi, I'm Phong. Tet is my favourite time of the year because I can see all my cousins. They live in different cities, so we don't often meet."
+      },
+      {
+        "id": "s2",
+        "speaker": "phong",
+        "text": "Before Tet, everybody in my family helps. My father paints the front door, and my mother goes shopping. I clean the windows. My little sister puts flowers in the living room."
+      },
+      {
+        "id": "s3",
+        "speaker": "phong",
+        "text": "On the evening before Tet, we all make banh chung with my grandmother. It takes a long time to cook, so we sit by the fire and she tells us stories."
+      },
+      {
+        "id": "s4",
+        "speaker": "phong",
+        "text": "At Tet, children should say nice wishes to older people, and we get lucky money. We shouldn't open the red envelopes in front of them."
+      },
+      {
+        "id": "s5",
+        "speaker": "phong",
+        "text": "This year, on the third day of Tet, my family is visiting Ha Long Bay. We aren't staying in a hotel. We're sleeping on a boat! I must remember to bring my warm coat, because it can be cold there."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 4: My Neighbourhood"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 5: Natural Wonders of Viet Nam"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 6: Our Tet Holiday"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-final-1-n06",
+      "type": "mcq",
+      "prompt": "Why does Phong like Tet?",
+      "options": [
+        "He can meet his cousins.",
+        "He can visit many cities.",
+        "He can get new clothes."
+      ],
+      "answer": "He can meet his cousins.",
+      "explanationVi": "Bài nghe: “because I can see all my cousins”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "because I can see all my cousins"
+      }
+    },
+    {
+      "key": "g6-final-1-n07",
+      "type": "mcq",
+      "prompt": "What does Phong do before Tet?",
+      "options": [
+        "He paints the door.",
+        "He goes shopping.",
+        "He cleans the windows."
+      ],
+      "answer": "He cleans the windows.",
+      "explanationVi": "Bài nghe: “I clean the windows”. Bố sơn cửa, mẹ đi mua sắm.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "I clean the windows"
+      }
+    },
+    {
+      "key": "g6-final-1-n08",
+      "type": "mcq",
+      "prompt": "What does his grandmother do by the fire?",
+      "options": [
+        "She sings songs.",
+        "She tells stories.",
+        "She sleeps."
+      ],
+      "answer": "She tells stories.",
+      "explanationVi": "Bài nghe: “she tells us stories”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "she tells us stories"
+      }
+    },
+    {
+      "key": "g6-final-1-n09",
+      "type": "mcq",
+      "prompt": "What shouldn't children do in front of older people?",
+      "options": [
+        "Open the red envelopes",
+        "Say wishes",
+        "Get lucky money"
+      ],
+      "answer": "Open the red envelopes",
+      "explanationVi": "Bài nghe: “We shouldn't open the red envelopes in front of them”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "We shouldn't open the red envelopes in front of them"
+      }
+    },
+    {
+      "key": "g6-final-1-n10",
+      "type": "mcq",
+      "prompt": "Where is the family sleeping in Ha Long Bay?",
+      "options": [
+        "In a hotel",
+        "In a tent",
+        "On a boat"
+      ],
+      "answer": "On a boat",
+      "explanationVi": "Bài nghe: “We're sleeping on a boat”. Họ không ở khách sạn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "We're sleeping on a boat"
+      }
+    }
+  ]
+}

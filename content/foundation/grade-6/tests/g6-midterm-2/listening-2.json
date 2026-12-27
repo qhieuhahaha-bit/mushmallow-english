@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-midterm-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bạn Emma kể về chuyến đi tới một thành phố nổi tiếng.",
+    "speakers": [
+      {
+        "id": "emma",
+        "name": "Emma",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "emma",
+        "text": "Hi, everybody. I'm Emma, and I'd like to tell you about my holiday. Last month, I visited London with my aunt. We stayed there for four days."
+      },
+      {
+        "id": "s2",
+        "speaker": "emma",
+        "text": "On the first day, it rained all morning, so we didn't walk in the park. We went to a big museum and saw some very old toys."
+      },
+      {
+        "id": "s3",
+        "speaker": "emma",
+        "text": "On the second day, the weather was better. We took a boat trip on the river. That was the best part of my holiday! I took more than a hundred photos."
+      },
+      {
+        "id": "s4",
+        "speaker": "emma",
+        "text": "The food was good, but it was expensive. A sandwich cost more than a big lunch in my town. So we often bought food at the supermarket."
+      },
+      {
+        "id": "s5",
+        "speaker": "emma",
+        "text": "On the last day, we watched a tennis match. I play table tennis at school, but tennis is more exciting. Now I want to learn it. My aunt gave me her old racket yesterday!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 9: Cities of the World"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-midterm-2-n06",
+      "type": "mcq",
+      "prompt": "How long did Emma stay in London?",
+      "options": [
+        "Three days",
+        "Four days",
+        "A month"
+      ],
+      "answer": "Four days",
+      "explanationVi": "Bài nghe: “We stayed there for four days”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "We stayed there for four days"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n07",
+      "type": "mcq",
+      "prompt": "Why did they go to the museum on the first day?",
+      "options": [
+        "It was raining.",
+        "It was free.",
+        "It was near the park."
+      ],
+      "answer": "It was raining.",
+      "explanationVi": "Bài nghe: “it rained all morning”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "it rained all morning"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n08",
+      "type": "mcq",
+      "prompt": "What did Emma like best?",
+      "options": [
+        "The old toys",
+        "The food",
+        "The boat trip"
+      ],
+      "answer": "The boat trip",
+      "explanationVi": "Bài nghe: “That was the best part of my holiday”. “That” chỉ chuyến đi thuyền trên sông.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "That was the best part of my holiday"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n09",
+      "type": "mcq",
+      "prompt": "What does Emma say about the food in London?",
+      "options": [
+        "It was bad.",
+        "It was expensive.",
+        "It was very hot."
+      ],
+      "answer": "It was expensive.",
+      "explanationVi": "Bài nghe: “it was expensive”. Đồ ăn ngon nhưng đắt.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "it was expensive"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n10",
+      "type": "mcq",
+      "prompt": "What sport does Emma want to learn?",
+      "options": [
+        "Tennis",
+        "Table tennis",
+        "Football"
+      ],
+      "answer": "Tennis",
+      "explanationVi": "Bài nghe: “Now I want to learn it”. “it” là tennis. Bóng bàn thì Emma đã chơi ở trường.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "Now I want to learn it"
+      }
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-final-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai bạn lập kế hoạch cho Ngày Xanh ở trường.",
+    "speakers": [
+      {
+        "id": "nick",
+        "name": "Nick",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "mi",
+        "name": "Mi",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "nick",
+        "text": "Mi, our class needs some ideas for Green Day. When is it?"
+      },
+      {
+        "id": "s2",
+        "speaker": "mi",
+        "text": "It's on Friday, the twentieth of April."
+      },
+      {
+        "id": "s3",
+        "speaker": "nick",
+        "text": "What can we do? Shall we plant some trees?"
+      },
+      {
+        "id": "s4",
+        "speaker": "mi",
+        "text": "Class 6B is planting trees. Let's do something different. We can collect old bottles and make something from them."
+      },
+      {
+        "id": "s5",
+        "speaker": "nick",
+        "text": "Good idea! We can make flower pots."
+      },
+      {
+        "id": "s6",
+        "speaker": "mi",
+        "text": "Yes, and we can sell them to our parents."
+      },
+      {
+        "id": "s7",
+        "speaker": "nick",
+        "text": "How much for one pot?"
+      },
+      {
+        "id": "s8",
+        "speaker": "mi",
+        "text": "Ten thousand dong. If we sell fifty pots, we will have enough money for two new recycling bins."
+      },
+      {
+        "id": "s9",
+        "speaker": "nick",
+        "text": "Great. Where will we put the bins?"
+      },
+      {
+        "id": "s10",
+        "speaker": "mi",
+        "text": "One in the school yard and one near the canteen. A lot of students throw away paper and cans there."
+      },
+      {
+        "id": "s11",
+        "speaker": "nick",
+        "text": "I can make a poster too."
+      },
+      {
+        "id": "s12",
+        "speaker": "mi",
+        "text": "Perfect. And please tell everyone to bring a reusable bag, not a plastic one."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 9: Cities of the World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 10: Our Houses in the Future"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 11: Our Greener World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 12: Robots"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-final-2-n01",
+      "type": "form_completion",
+      "prompt": "Green Day is on ___, the twentieth of April.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Friday"
+      ],
+      "explanationVi": "Bài nghe: “It's on Friday”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s2",
+        "quote": "It's on Friday"
+      }
+    },
+    {
+      "key": "g6-final-2-n02",
+      "type": "form_completion",
+      "prompt": "Their class will collect old ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bottles",
+        "bottle"
+      ],
+      "explanationVi": "Bài nghe: “We can collect old bottles”. Lớp 6B mới là lớp trồng cây.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "We can collect old bottles"
+      }
+    },
+    {
+      "key": "g6-final-2-n03",
+      "type": "form_completion",
+      "prompt": "They will make flower ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "pots",
+        "pot"
+      ],
+      "explanationVi": "Bài nghe: “We can make flower pots”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "We can make flower pots"
+      }
+    },
+    {
+      "key": "g6-final-2-n04",
+      "type": "form_completion",
+      "prompt": "They want to buy two recycling ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bins",
+        "bin"
+      ],
+      "explanationVi": "Bài nghe: “two new recycling bins”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s8",
+        "quote": "two new recycling bins"
+      }
+    },
+    {
+      "key": "g6-final-2-n05",
+      "type": "form_completion",
+      "prompt": "Nick will make a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "poster"
+      ],
+      "explanationVi": "Bài nghe: “I can make a poster too”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s11",
+        "quote": "I can make a poster too"
+      }
+    }
+  ]
+}

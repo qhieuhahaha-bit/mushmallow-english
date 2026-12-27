@@ -1,0 +1,172 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-midterm-1-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Mai giới thiệu ngôi nhà và phòng của bạn ấy.",
+    "speakers": [
+      {
+        "id": "mai",
+        "name": "Mai",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "mai",
+        "text": "Hello, I'm Mai. I live with my parents and my little brother in a flat in Da Nang. It isn't a big flat. There are two bedrooms, a living room, a kitchen and a bathroom."
+      },
+      {
+        "id": "s2",
+        "speaker": "mai",
+        "text": "My favourite room is the kitchen. In the evening, my mum cooks there and we talk about our day."
+      },
+      {
+        "id": "s3",
+        "speaker": "mai",
+        "text": "I share a bedroom with my brother. My bed is next to the window. There's a desk between our beds, and there's a big picture of a cat above the desk."
+      },
+      {
+        "id": "s4",
+        "speaker": "mai",
+        "text": "My brother is five years old. He isn't very tidy. His toys are always under my bed!"
+      },
+      {
+        "id": "s5",
+        "speaker": "mai",
+        "text": "This Saturday, my best friend Chi is visiting me. We aren't watching TV. We're making a cake together. I can't wait!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-midterm-1-n06",
+      "type": "mcq",
+      "prompt": "Where does Mai live?",
+      "options": [
+        "In a town house",
+        "In a flat",
+        "In a country house"
+      ],
+      "answer": "In a flat",
+      "explanationVi": "Bài nghe: “in a flat in Da Nang”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "in a flat in Da Nang"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n07",
+      "type": "mcq",
+      "prompt": "What is Mai's favourite room?",
+      "options": [
+        "Her bedroom",
+        "The living room",
+        "The kitchen"
+      ],
+      "answer": "The kitchen",
+      "explanationVi": "Bài nghe: “My favourite room is the kitchen”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "My favourite room is the kitchen"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n08",
+      "type": "mcq",
+      "prompt": "Where is the picture of a cat?",
+      "options": [
+        "Above the desk",
+        "Next to the window",
+        "Under the bed"
+      ],
+      "answer": "Above the desk",
+      "explanationVi": "Bài nghe: “a big picture of a cat above the desk”. Bên cạnh cửa sổ là giường của Mai; dưới gầm giường là đồ chơi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "a big picture of a cat above the desk"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n09",
+      "type": "mcq",
+      "prompt": "What does Mai say about her brother?",
+      "options": [
+        "He is quiet.",
+        "He is not tidy.",
+        "He is seven years old."
+      ],
+      "answer": "He is not tidy.",
+      "explanationVi": "Bài nghe: “He isn't very tidy”. Em trai Mai năm tuổi.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "He isn't very tidy"
+      }
+    },
+    {
+      "key": "g6-midterm-1-n10",
+      "type": "mcq",
+      "prompt": "What are Mai and Chi doing this Saturday?",
+      "options": [
+        "Watching TV",
+        "Visiting a friend",
+        "Making a cake"
+      ],
+      "answer": "Making a cake",
+      "explanationVi": "Bài nghe: “We're making a cake together”. Hai bạn không xem TV.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "We're making a cake together"
+      }
+    }
+  ]
+}
