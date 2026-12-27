@@ -4,7 +4,9 @@ import { useState } from "react";
 import { ArrowRight, RotateCcw } from "lucide-react";
 
 import { ChineseSentence } from "@/components/chinese/chinese-sentence";
+import { ListenButton } from "@/components/chinese/listen-button";
 import { MixedText } from "@/components/chinese/mixed-text";
+import { Lines } from "@/components/handbook/lines";
 import { Feedback } from "@/components/lesson/feedback";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -47,6 +49,15 @@ export function Quiz({ questions }: { questions: HandbookQuestion[] }) {
       <p className="text-sm text-muted-foreground tabular-nums">
         Câu {index + 1}/{questions.length}
       </p>
+      {question.audio && (
+        <div className="mt-3 mb-4">
+          <ListenButton
+            key={question.id}
+            lines={question.audio.map(({ hanzi, speaker }) => ({ text: hanzi, speaker }))}
+            label="Nghe đoạn thoại"
+          />
+        </div>
+      )}
       <p lang="zh-CN" className="mt-2 text-2xl leading-relaxed font-medium">
         {before}
         <span className="mx-1 inline-block w-12 border-b-2 border-primary" aria-hidden />
@@ -85,6 +96,12 @@ export function Quiz({ questions }: { questions: HandbookQuestion[] }) {
             <p className="mt-3">
               <MixedText>{question.why}</MixedText>
             </p>
+            {question.audio && (
+              <>
+                <h3 className="mt-5 mb-3 font-semibold">Lời thoại</h3>
+                <Lines lines={question.audio} />
+              </>
+            )}
           </Feedback>
           <Button
             className="mt-4"

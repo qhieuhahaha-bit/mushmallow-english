@@ -1,0 +1,363 @@
+{
+  "id": "luyen-nghe-hsk3",
+  "title": "Luyện nghe HSK 3",
+  "mark": "音",
+  "summary": "12 đoạn thoại phải suy ra: hai người đang ở đâu, ai với ai, vì sao đổi ý.",
+  "sections": [
+    {
+      "title": "Mẹo nghe",
+      "entries": [
+        {
+          "title": "Đoán nơi chốn qua từ khóa",
+          "note": "“菜单” là nhà hàng, “房卡” là khách sạn, “借书” là thư viện, “发烧” là bệnh viện.",
+          "examples": [
+            {
+              "hanzi": "我想借这两本书。",
+              "pinyin": "Wǒ xiǎng jiè zhè liǎng běn shū.",
+              "vi": "Tôi muốn mượn hai quyển sách này."
+            }
+          ]
+        },
+        {
+          "title": "Chờ câu đổi ý",
+          "note": "“还是…吧” đứng sau một hồi bàn bạc thường là quyết định cuối cùng.",
+          "examples": [
+            {
+              "hanzi": "我们还是坐地铁吧。",
+              "pinyin": "Wǒmen háishi zuò dìtiě ba.",
+              "vi": "Mình đi tàu điện ngầm thì hơn."
+            }
+          ]
+        },
+        {
+          "title": "Giọng hỏi vặn",
+          "note": "“哪儿有时间啊” không hỏi nơi chốn mà nghĩa là không có thời gian.",
+          "examples": [
+            { "hanzi": "我哪儿有时间啊！", "pinyin": "Wǒ nǎr yǒu shíjiān a!", "vi": "Tôi làm gì có thời gian!" }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "luyen-nghe-hsk3-1",
+      "prompt": "他们在{}。",
+      "answer": "饭馆",
+      "others": ["超市", "图书馆"],
+      "sentence": { "hanzi": "他们在饭馆。", "pinyin": "Tāmen zài fànguǎn.", "vi": "Họ đang ở nhà hàng." },
+      "why": "Từ khóa: “菜单”, “点菜”.",
+      "hint": "Hai người đang ở đâu?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "您好，这是菜单，您现在点菜吗？",
+          "pinyin": "Nín hǎo, zhè shì càidān, nín xiànzài diǎncài ma?",
+          "vi": "Chào chị, đây là thực đơn, chị gọi món luôn chưa ạ?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "等一下，我还有一位朋友没到。",
+          "pinyin": "Děng yíxià, wǒ hái yǒu yí wèi péngyou méi dào.",
+          "vi": "Đợi một chút, tôi còn một người bạn chưa đến."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-2",
+      "prompt": "他们最后决定{}去。",
+      "answer": "坐地铁",
+      "others": ["打车", "骑自行车"],
+      "sentence": {
+        "hanzi": "他们最后决定坐地铁去。",
+        "pinyin": "Tāmen zuìhòu juédìng zuò dìtiě qù.",
+        "vi": "Cuối cùng họ quyết định đi tàu điện ngầm."
+      },
+      "why": "“还是坐地铁吧” là quyết định cuối.",
+      "hint": "Cuối cùng họ đi bằng gì?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "快迟到了，我们打车去吧。",
+          "pinyin": "Kuài chídào le, wǒmen dǎchē qù ba.",
+          "vi": "Sắp muộn rồi, mình bắt taxi đi."
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "这个时间路上车太多，还是坐地铁吧。",
+          "pinyin": "Zhège shíjiān lùshang chē tài duō, háishi zuò dìtiě ba.",
+          "vi": "Giờ này đường đông xe lắm, đi tàu điện ngầm thì hơn."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-3",
+      "prompt": "男的最可能是{}。",
+      "answer": "医生",
+      "others": ["司机", "经理"],
+      "sentence": {
+        "hanzi": "男的最可能是医生。",
+        "pinyin": "Nán de zuì kěnéng shì yīshēng.",
+        "vi": "Người nam rất có thể là bác sĩ."
+      },
+      "why": "Hỏi “哪儿不舒服” và dặn uống thuốc là việc của bác sĩ.",
+      "hint": "Người nam có thể là ai nhất?",
+      "audio": [
+        { "speaker": "Nam", "hanzi": "你哪儿不舒服？", "pinyin": "Nǐ nǎr bù shūfu?", "vi": "Cháu khó chịu ở đâu?" },
+        {
+          "speaker": "Nữ",
+          "hanzi": "我从昨天晚上开始发烧。",
+          "pinyin": "Wǒ cóng zuótiān wǎnshang kāishǐ fāshāo.",
+          "vi": "Cháu sốt từ tối qua."
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "先检查一下，然后我给你开点儿药。",
+          "pinyin": "Xiān jiǎnchá yíxià, ránhòu wǒ gěi nǐ kāi diǎnr yào.",
+          "vi": "Kiểm tra trước đã, sau đó tôi kê cho cháu ít thuốc."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-4",
+      "prompt": "女的周末要{}。",
+      "answer": "复习",
+      "others": ["爬山", "搬家"],
+      "sentence": {
+        "hanzi": "女的周末要复习。",
+        "pinyin": "Nǚ de zhōumò yào fùxí.",
+        "vi": "Cuối tuần người nữ phải ôn tập."
+      },
+      "why": "“哪儿有时间啊” là lời từ chối. Lý do là thứ hai phải thi.",
+      "hint": "Cuối tuần người nữ làm gì?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "周末跟我们去爬山吧。",
+          "pinyin": "Zhōumò gēn wǒmen qù páshān ba.",
+          "vi": "Cuối tuần đi leo núi với bọn mình đi."
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "我哪儿有时间啊，星期一有考试，得复习。",
+          "pinyin": "Wǒ nǎr yǒu shíjiān a, xīngqīyī yǒu kǎoshì, děi fùxí.",
+          "vi": "Mình làm gì có thời gian, thứ hai thi rồi, phải ôn bài."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-5",
+      "prompt": "钥匙在{}。",
+      "answer": "包里",
+      "others": ["桌子上", "车里"],
+      "sentence": { "hanzi": "钥匙在包里。", "pinyin": "Yàoshi zài bāo li.", "vi": "Chìa khóa ở trong cặp." },
+      "why": "Tìm trên bàn không có, cuối cùng thấy trong cặp.",
+      "hint": "Chìa khóa của người nam ở đâu?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "我的钥匙不见了，桌子上也没有。",
+          "pinyin": "Wǒ de yàoshi bújiàn le, zhuōzi shang yě méiyǒu.",
+          "vi": "Chìa khóa của anh mất đâu rồi, trên bàn cũng không có."
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "你看看包里有没有。",
+          "pinyin": "Nǐ kànkan bāo li yǒu méi yǒu.",
+          "vi": "Anh xem trong cặp có không."
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "啊，真的在这儿！",
+          "pinyin": "A, zhēn de zài zhèr!",
+          "vi": "A, đúng là ở đây thật!"
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-6",
+      "prompt": "女的为什么高兴？因为她{}。",
+      "answer": "找到工作了",
+      "others": ["要结婚了", "买新房子了"],
+      "sentence": {
+        "hanzi": "女的为什么高兴？因为她找到工作了。",
+        "pinyin": "Nǚ de wèi shénme gāoxìng? Yīnwèi tā zhǎodào gōngzuò le.",
+        "vi": "Người nữ vui vì tìm được việc rồi."
+      },
+      "why": "“那家公司决定要我了” nghĩa là được nhận vào làm.",
+      "hint": "Vì sao người nữ vui?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "你今天怎么这么高兴？要结婚了？",
+          "pinyin": "Nǐ jīntiān zěnme zhème gāoxìng? Yào jiéhūn le?",
+          "vi": "Sao hôm nay em vui thế? Sắp cưới à?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "不是，那家公司决定要我了，下周上班。",
+          "pinyin": "Bú shì, nà jiā gōngsī juédìng yào wǒ le, xià zhōu shàngbān.",
+          "vi": "Không phải, công ty đó nhận em rồi, tuần sau đi làm."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-7",
+      "prompt": "会议改到{}了。",
+      "answer": "星期四下午",
+      "others": ["星期三上午", "星期四上午"],
+      "sentence": {
+        "hanzi": "会议改到星期四下午了。",
+        "pinyin": "Huìyì gǎi dào xīngqīsì xiàwǔ le.",
+        "vi": "Cuộc họp đổi sang chiều thứ năm."
+      },
+      "why": "Nghe cả thứ lẫn buổi: “改到星期四下午”.",
+      "hint": "Cuộc họp đổi sang lúc nào?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "会议不是星期三上午吗？",
+          "pinyin": "Huìyì bú shì xīngqīsān shàngwǔ ma?",
+          "vi": "Cuộc họp không phải sáng thứ tư à?"
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "经理星期三有事，改到星期四下午了。",
+          "pinyin": "Jīnglǐ xīngqīsān yǒu shì, gǎi dào xīngqīsì xiàwǔ le.",
+          "vi": "Thứ tư quản lý có việc, đổi sang chiều thứ năm rồi."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-8",
+      "prompt": "女的觉得那条裙子{}。",
+      "answer": "有点儿短",
+      "others": ["太贵", "不好看"],
+      "sentence": {
+        "hanzi": "女的觉得那条裙子有点儿短。",
+        "pinyin": "Nǚ de juéde nà tiáo qúnzi yǒudiǎnr duǎn.",
+        "vi": "Người nữ thấy chiếc váy đó hơi ngắn."
+      },
+      "why": "Người nữ khen màu đẹp, chỉ chê “有点儿短”.",
+      "hint": "Người nữ thấy chiếc váy đó thế nào?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "这条裙子怎么样？才两百块。",
+          "pinyin": "Zhè tiáo qúnzi zěnmeyàng? Cái liǎng bǎi kuài.",
+          "vi": "Chiếc váy này thế nào? Có hai trăm tệ thôi."
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "颜色很漂亮，就是有点儿短。",
+          "pinyin": "Yánsè hěn piàoliang, jiùshì yǒudiǎnr duǎn.",
+          "vi": "Màu rất đẹp, chỉ là hơi ngắn."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-9",
+      "prompt": "照片中间的人是他{}。",
+      "answer": "爷爷",
+      "others": ["爸爸", "叔叔"],
+      "sentence": {
+        "hanzi": "照片中间的人是他爷爷。",
+        "pinyin": "Zhàopiàn zhōngjiān de rén shì tā yéye.",
+        "vi": "Người ở giữa ảnh là ông của anh ấy."
+      },
+      "why": "“中间的是我爷爷”, còn bố đứng bên cạnh.",
+      "hint": "Người ở giữa ảnh là ai?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "照片中间的是你爸爸吗？",
+          "pinyin": "Zhàopiàn zhōngjiān de shì nǐ bàba ma?",
+          "vi": "Người ở giữa ảnh là bố bạn à?"
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "中间的是我爷爷，旁边的才是我爸爸。",
+          "pinyin": "Zhōngjiān de shì wǒ yéye, pángbiān de cái shì wǒ bàba.",
+          "vi": "Ở giữa là ông mình, bên cạnh mới là bố mình."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-10",
+      "prompt": "女的让男的{}。",
+      "answer": "关窗户",
+      "others": ["开空调", "倒垃圾"],
+      "sentence": {
+        "hanzi": "女的让男的关窗户。",
+        "pinyin": "Nǚ de ràng nán de guān chuānghu.",
+        "vi": "Người nữ bảo người nam đóng cửa sổ."
+      },
+      "why": "“把窗户关上” là đóng cửa sổ lại.",
+      "hint": "Người nữ bảo người nam làm gì?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "外面刮风了，你把窗户关上吧。",
+          "pinyin": "Wàimiàn guāfēng le, nǐ bǎ chuānghu guānshàng ba.",
+          "vi": "Bên ngoài nổi gió rồi, anh đóng cửa sổ lại đi."
+        },
+        { "speaker": "Nam", "hanzi": "好，我马上去。", "pinyin": "Hǎo, wǒ mǎshàng qù.", "vi": "Ừ, anh đi ngay." }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-11",
+      "prompt": "他们以前是{}。",
+      "answer": "邻居",
+      "others": ["同学", "同事"],
+      "sentence": {
+        "hanzi": "他们以前是邻居。",
+        "pinyin": "Tāmen yǐqián shì línjū.",
+        "vi": "Trước đây họ là hàng xóm."
+      },
+      "why": "“住在你家楼上” là ở tầng trên cùng tòa nhà, tức là hàng xóm.",
+      "hint": "Trước đây hai người là gì của nhau?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "你还记得我吗？我以前住在你家楼上。",
+          "pinyin": "Nǐ hái jìde wǒ ma? Wǒ yǐqián zhù zài nǐ jiā lóushàng.",
+          "vi": "Anh còn nhớ em không? Trước đây em ở tầng trên nhà anh."
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "是你啊！搬走以后就没见过你了。",
+          "pinyin": "Shì nǐ a! Bānzǒu yǐhòu jiù méi jiànguo nǐ le.",
+          "vi": "Là em à! Từ khi em chuyển đi anh chưa gặp lại."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk3-12",
+      "prompt": "男的打算{}。",
+      "answer": "回家看父母",
+      "others": ["去上海旅游", "在家休息"],
+      "sentence": {
+        "hanzi": "男的打算回家看父母。",
+        "pinyin": "Nán de dǎsuàn huí jiā kàn fùmǔ.",
+        "vi": "Người nam định về nhà thăm bố mẹ."
+      },
+      "why": "Người nữ đi Thượng Hải, còn người nam về thăm bố mẹ.",
+      "hint": "Người nam định làm gì trong kỳ nghỉ?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "放假我要去上海玩儿，你呢？",
+          "pinyin": "Fàngjià wǒ yào qù Shànghǎi wánr, nǐ ne?",
+          "vi": "Nghỉ lễ em đi Thượng Hải chơi, còn anh?"
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "我一年没回家了，想回去看看父母。",
+          "pinyin": "Wǒ yì nián méi huí jiā le, xiǎng huíqù kànkan fùmǔ.",
+          "vi": "Một năm rồi anh chưa về nhà, muốn về thăm bố mẹ."
+        }
+      ]
+    }
+  ],
+  "intro": "Nhiều câu không nói thẳng đáp án. Bắt lấy vài từ khóa rồi suy ra nơi chốn hoặc quan hệ."
+}

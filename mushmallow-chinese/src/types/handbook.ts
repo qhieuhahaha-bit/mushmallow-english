@@ -33,6 +33,8 @@ export interface HandbookQuestion {
   why: string;
   /** Shown before answering in place of the translation, when that would give the answer away. */
   hint?: string;
+  /** A conversation to listen to first; its words stay hidden until the question is answered. */
+  audio?: HandbookExample[];
 }
 
 export interface HandbookGuide {

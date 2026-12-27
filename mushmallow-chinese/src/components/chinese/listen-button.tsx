@@ -9,6 +9,7 @@ import { useSettings } from "@/lib/settings";
 import { speakLines, useVoiceStatus } from "@/lib/speech";
 
 const PITCHES = [1, 1.25, 0.8, 1.1];
+const PITCH_OF: Record<string, number> = { Nam: 0.8, Nữ: 1.25 };
 
 /** Reads a story or a dialogue aloud, with a pitch for each speaker. */
 export function ListenButton({ lines, label }: { lines: { text: string; speaker?: string }[]; label: string }) {
@@ -26,7 +27,10 @@ export function ListenButton({ lines, label }: { lines: { text: string; speaker?
     const speakers = [...new Set(lines.map((line) => line.speaker))];
     setPlaying(true);
     stop.current = speakLines(
-      lines.map(({ text, speaker }) => ({ text, pitch: PITCHES[speakers.indexOf(speaker) % PITCHES.length]! })),
+      lines.map(({ text, speaker }) => ({
+        text,
+        pitch: PITCH_OF[speaker ?? ""] ?? PITCHES[speakers.indexOf(speaker) % PITCHES.length]!,
+      })),
       speechRate,
       () => setPlaying(false),
       () => setPlaying(false),
