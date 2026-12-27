@@ -10,6 +10,10 @@ import grammarHsk1 from "./luyen-ngu-phap-hsk1.json";
 import grammarHsk2 from "./luyen-ngu-phap-hsk2.json";
 import grammarHsk3 from "./luyen-ngu-phap-hsk3.json";
 import grammarHsk4 from "./luyen-ngu-phap-hsk4.json";
+import listeningHsk1 from "./luyen-nghe-hsk1.json";
+import listeningHsk2 from "./luyen-nghe-hsk2.json";
+import listeningHsk3 from "./luyen-nghe-hsk3.json";
+import listeningHsk4 from "./luyen-nghe-hsk4.json";
 import measures from "./luong-tu.json";
 import mistakes from "./loi-hay-mac.json";
 import phrases from "./mau-cau.json";
@@ -34,6 +38,10 @@ export const HANDBOOK: HandbookGuide[] = [
   phrases,
   dialogues,
   workDialogues,
+  listeningHsk1,
+  listeningHsk2,
+  listeningHsk3,
+  listeningHsk4,
   readingHsk1,
   readingHsk2,
   readingHsk3,

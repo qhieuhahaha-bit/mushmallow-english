@@ -18,7 +18,7 @@ describe("handbook", () => {
     const texts = [
       ...entries.flatMap((e) => [...(e.examples ?? []), ...(e.samples ?? []), ...(e.reading ?? [])]),
       ...entries.flatMap((e) => (e.title && e.pinyin ? [{ hanzi: e.title, pinyin: e.pinyin }] : [])),
-      ...questions.map((q) => q.sentence),
+      ...questions.flatMap((q) => [q.sentence, ...(q.audio ?? [])]),
     ];
     // Said "mǎmǎhūhū"; the dictionary the test uses lists 虎 as hǔ only.
     const wrong = texts.filter((t) => !t.hanzi.includes("马马虎虎") && !pinyinMatches(t.hanzi, t.pinyin));

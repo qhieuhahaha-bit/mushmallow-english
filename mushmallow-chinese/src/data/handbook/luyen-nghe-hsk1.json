@@ -1,0 +1,322 @@
+{
+  "id": "luyen-nghe-hsk1",
+  "title": "Luyện nghe HSK 1",
+  "mark": "听",
+  "summary": "12 đoạn thoại rất ngắn: mua đồ, giờ giấc, gia đình, thời tiết.",
+  "sections": [
+    {
+      "title": "Mẹo nghe",
+      "entries": [
+        {
+          "title": "Đọc câu hỏi trước",
+          "note": "Biết đang hỏi người, giờ hay giá tiền thì chỉ cần chờ đúng thông tin đó."
+        },
+        {
+          "title": "Số dễ nghe lẫn",
+          "note": "“四” (sì) và “十” (shí) khác nhau cả âm đầu lẫn thanh. Số hàng chục thì nghe xem “十” đứng trước hay sau.",
+          "examples": [
+            { "hanzi": "十四块", "pinyin": "shísì kuài", "vi": "mười bốn tệ" },
+            { "hanzi": "四十块", "pinyin": "sìshí kuài", "vi": "bốn mươi tệ" }
+          ]
+        },
+        {
+          "title": "Câu trả lời thường nằm ở câu sau",
+          "note": "Câu đầu hay là câu hỏi hoặc lời mời. Thông tin cần chọn thường ở người trả lời.",
+          "examples": [
+            { "hanzi": "你喝茶吗？", "pinyin": "Nǐ hē chá ma?", "vi": "Bạn uống trà không?" },
+            { "hanzi": "不，我喝水。", "pinyin": "Bù, wǒ hē shuǐ.", "vi": "Không, tôi uống nước." }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "luyen-nghe-hsk1-1",
+      "prompt": "他想喝{}。",
+      "answer": "茶",
+      "others": ["水", "牛奶"],
+      "sentence": { "hanzi": "他想喝茶。", "pinyin": "Tā xiǎng hē chá.", "vi": "Anh ấy muốn uống trà." },
+      "why": "Người nam nói “不喝水” rồi mới nói “我想喝茶”.",
+      "hint": "Người nam muốn uống gì?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "你想喝水吗？",
+          "pinyin": "Nǐ xiǎng hē shuǐ ma?",
+          "vi": "Anh muốn uống nước không?"
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "不喝水，我想喝茶。",
+          "pinyin": "Bù hē shuǐ, wǒ xiǎng hē chá.",
+          "vi": "Không uống nước, tôi muốn uống trà."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-2",
+      "prompt": "现在{}点。",
+      "answer": "九",
+      "others": ["八", "十"],
+      "sentence": { "hanzi": "现在九点。", "pinyin": "Xiànzài jiǔ diǎn.", "vi": "Bây giờ là chín giờ." },
+      "why": "“现在九点”. “十点” là giờ xem phim.",
+      "hint": "Bây giờ là mấy giờ?",
+      "audio": [
+        { "speaker": "Nữ", "hanzi": "现在几点了？", "pinyin": "Xiànzài jǐ diǎn le?", "vi": "Bây giờ mấy giờ rồi?" },
+        {
+          "speaker": "Nam",
+          "hanzi": "现在九点，我们十点看电影。",
+          "pinyin": "Xiànzài jiǔ diǎn, wǒmen shí diǎn kàn diànyǐng.",
+          "vi": "Bây giờ chín giờ, mười giờ chúng ta xem phim."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-3",
+      "prompt": "苹果{}块钱。",
+      "answer": "十四",
+      "others": ["四十", "四"],
+      "sentence": { "hanzi": "苹果十四块钱。", "pinyin": "Píngguǒ shísì kuài qián.", "vi": "Táo hết mười bốn tệ." },
+      "why": "“十” đứng trước “四” là 14.",
+      "hint": "Táo hết bao nhiêu tiền?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "这些苹果多少钱？",
+          "pinyin": "Zhèxiē píngguǒ duōshao qián?",
+          "vi": "Chỗ táo này bao nhiêu tiền?"
+        },
+        { "speaker": "Nữ", "hanzi": "十四块钱。", "pinyin": "Shísì kuài qián.", "vi": "Mười bốn tệ." }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-4",
+      "prompt": "她爸爸是{}。",
+      "answer": "老师",
+      "others": ["医生", "学生"],
+      "sentence": { "hanzi": "她爸爸是老师。", "pinyin": "Tā bàba shì lǎoshī.", "vi": "Bố cô ấy là giáo viên." },
+      "why": "“医生” là điều người nam đoán, người nữ trả lời “不是”.",
+      "hint": "Bố của người nữ làm nghề gì?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "你爸爸是医生吗？",
+          "pinyin": "Nǐ bàba shì yīshēng ma?",
+          "vi": "Bố bạn là bác sĩ à?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "不是，他是老师。",
+          "pinyin": "Bú shì, tā shì lǎoshī.",
+          "vi": "Không phải, bố tôi là giáo viên."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-5",
+      "prompt": "小猫在{}下面。",
+      "answer": "椅子",
+      "others": ["桌子", "床"],
+      "sentence": {
+        "hanzi": "小猫在椅子下面。",
+        "pinyin": "Xiǎomāo zài yǐzi xiàmiàn.",
+        "vi": "Mèo con ở dưới cái ghế."
+      },
+      "why": "“桌子” chỉ là điều người nữ đoán. Mèo ở dưới ghế.",
+      "hint": "Con mèo ở đâu?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "小猫呢？在桌子上吗？",
+          "pinyin": "Xiǎomāo ne? Zài zhuōzi shang ma?",
+          "vi": "Mèo con đâu? Ở trên bàn à?"
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "不在，它在椅子下面。",
+          "pinyin": "Bú zài, tā zài yǐzi xiàmiàn.",
+          "vi": "Không, nó ở dưới cái ghế."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-6",
+      "prompt": "女的家有{}口人。",
+      "answer": "五",
+      "others": ["三", "四"],
+      "sentence": {
+        "hanzi": "女的家有五口人。",
+        "pinyin": "Nǚ de jiā yǒu wǔ kǒu rén.",
+        "vi": "Nhà người nữ có năm người."
+      },
+      "why": "Người nữ nói thẳng “五口人”.",
+      "hint": "Nhà người nữ có mấy người?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "你家有四口人吗？",
+          "pinyin": "Nǐ jiā yǒu sì kǒu rén ma?",
+          "vi": "Nhà bạn có bốn người à?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "我家有五口人，我有两个妹妹。",
+          "pinyin": "Wǒ jiā yǒu wǔ kǒu rén, wǒ yǒu liǎng gè mèimei.",
+          "vi": "Nhà tôi có năm người, tôi có hai em gái."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-7",
+      "prompt": "今天天气{}。",
+      "answer": "很冷",
+      "others": ["很热", "不冷"],
+      "sentence": { "hanzi": "今天天气很冷。", "pinyin": "Jīntiān tiānqì hěn lěng.", "vi": "Hôm nay trời lạnh." },
+      "why": "“昨天很热，今天很冷”: để ý từ chỉ ngày.",
+      "hint": "Hôm nay thời tiết thế nào?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "vi": "Hôm nay thời tiết thế nào?"
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "昨天很热，今天很冷。",
+          "pinyin": "Zuótiān hěn rè, jīntiān hěn lěng.",
+          "vi": "Hôm qua rất nóng, hôm nay rất lạnh."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-8",
+      "prompt": "他们{}去北京。",
+      "answer": "明天",
+      "others": ["今天", "星期六"],
+      "sentence": {
+        "hanzi": "他们明天去北京。",
+        "pinyin": "Tāmen míngtiān qù Běijīng.",
+        "vi": "Ngày mai họ đi Bắc Kinh."
+      },
+      "why": "“我们明天去” là câu trả lời.",
+      "hint": "Họ đi Bắc Kinh lúc nào?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "我们今天去北京吗？",
+          "pinyin": "Wǒmen jīntiān qù Běijīng ma?",
+          "vi": "Hôm nay chúng ta đi Bắc Kinh à?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "今天不去，我们明天去。",
+          "pinyin": "Jīntiān bú qù, wǒmen míngtiān qù.",
+          "vi": "Hôm nay không đi, ngày mai chúng ta đi."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-9",
+      "prompt": "女的怎么去学校？她{}去。",
+      "answer": "坐出租车",
+      "others": ["坐飞机", "坐火车"],
+      "sentence": {
+        "hanzi": "女的怎么去学校？她坐出租车去。",
+        "pinyin": "Nǚ de zěnme qù xuéxiào? Tā zuò chūzūchē qù.",
+        "vi": "Người nữ đi taxi đến trường."
+      },
+      "why": "Trong bài chỉ nhắc đến “出租车”.",
+      "hint": "Người nữ đến trường bằng gì?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "你怎么去学校？",
+          "pinyin": "Nǐ zěnme qù xuéxiào?",
+          "vi": "Bạn đến trường bằng gì?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "下雨了，我坐出租车去。",
+          "pinyin": "Xià yǔ le, wǒ zuò chūzūchē qù.",
+          "vi": "Trời mưa rồi, tôi đi taxi."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-10",
+      "prompt": "她买了{}。",
+      "answer": "衣服",
+      "others": ["水果", "书"],
+      "sentence": { "hanzi": "她买了衣服。", "pinyin": "Tā mǎi le yīfu.", "vi": "Người nữ mua quần áo." },
+      "why": "“我买了一件衣服”. Người nữ không mua hoa quả.",
+      "hint": "Người nữ mua gì?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "你在超市买水果了吗？",
+          "pinyin": "Nǐ zài chāoshì mǎi shuǐguǒ le ma?",
+          "vi": "Bạn mua hoa quả ở siêu thị chưa?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "没有，我买了一件衣服。",
+          "pinyin": "Méiyǒu, wǒ mǎi le yí jiàn yīfu.",
+          "vi": "Chưa, tôi mua một chiếc áo."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-11",
+      "prompt": "男的在{}。",
+      "answer": "看书",
+      "others": ["睡觉", "做饭"],
+      "sentence": { "hanzi": "男的在看书。", "pinyin": "Nán de zài kàn shū.", "vi": "Người nam đang đọc sách." },
+      "why": "“我在看书呢” cho biết việc đang làm.",
+      "hint": "Người nam đang làm gì?",
+      "audio": [
+        {
+          "speaker": "Nữ",
+          "hanzi": "喂，你在睡觉吗？",
+          "pinyin": "Wèi, nǐ zài shuìjiào ma?",
+          "vi": "A lô, anh đang ngủ à?"
+        },
+        {
+          "speaker": "Nam",
+          "hanzi": "没有，我在看书呢。",
+          "pinyin": "Méiyǒu, wǒ zài kàn shū ne.",
+          "vi": "Không, tôi đang đọc sách."
+        }
+      ]
+    },
+    {
+      "id": "luyen-nghe-hsk1-12",
+      "prompt": "王小姐{}说汉语。",
+      "answer": "不会",
+      "others": ["会", "喜欢"],
+      "sentence": {
+        "hanzi": "王小姐不会说汉语。",
+        "pinyin": "Wáng xiǎojiě bú huì shuō Hànyǔ.",
+        "vi": "Cô Vương không biết nói tiếng Trung."
+      },
+      "why": "Người nữ nói: “她不会，我会”.",
+      "hint": "Cô Vương có biết nói tiếng Trung không?",
+      "audio": [
+        {
+          "speaker": "Nam",
+          "hanzi": "王小姐会说汉语吗？",
+          "pinyin": "Wáng xiǎojiě huì shuō Hànyǔ ma?",
+          "vi": "Cô Vương biết nói tiếng Trung không?"
+        },
+        {
+          "speaker": "Nữ",
+          "hanzi": "她不会，我会。",
+          "pinyin": "Tā bú huì, wǒ huì.",
+          "vi": "Cô ấy không biết, tôi biết."
+        }
+      ]
+    }
+  ],
+  "intro": "Phần bài tập ở cuối trang. Nghe trước khi nhìn chữ, nghe lại bao nhiêu lần cũng được. Nếu nhanh quá, bấm nút tốc độ ở góc trên để chỉnh chậm lại."
+}
