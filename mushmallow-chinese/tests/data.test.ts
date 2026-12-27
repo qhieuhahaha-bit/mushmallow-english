@@ -13,9 +13,6 @@ import type { ExamScene, ExamText } from "@/types/exam";
 
 import { pinyinMatches } from "../scripts/lib/pinyin.mjs";
 
-/** Levels with mock exams and extra words so far. */
-const FULL_LEVELS = HSK_LEVELS.filter((level) => level <= 5);
-
 describe("curriculum data", () => {
   it("has one stage per HSK level, adding up to 5,400 words", () => {
     expect(STAGES.flatMap((s) => s.level ?? [])).toEqual(HSK_LEVELS);
@@ -50,10 +47,10 @@ describe("curriculum data", () => {
     }
   });
 
-  it("adds extra words to every unit up to HSK 5, none of them from the list of its own level or an earlier one", () => {
+  it("adds extra words to every unit, none of them from the list of its own level or an earlier one", () => {
     const taughtAt = new Map(units.toReversed().flatMap((u) => u.words.map((w) => [w.hanzi, u.level] as const)));
     const extra = units.flatMap((u) => u.extra);
-    for (const unit of units.filter((u) => FULL_LEVELS.includes(u.level))) {
+    for (const unit of units) {
       expect(unit.extra.length, unit.id).toBeGreaterThanOrEqual(8);
       for (const word of unit.extra) expect(word.id.startsWith(`plus${unit.level}-`), word.id).toBe(true);
     }
@@ -102,7 +99,7 @@ describe("curriculum data", () => {
 
   it("has two mock exams per level with the parts of the official 2026 paper", () => {
     const counts = (paper: number) =>
-      FULL_LEVELS.map((level) =>
+      HSK_LEVELS.map((level) =>
         getExam(level, paper)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length)),
       );
     const official = [
@@ -130,16 +127,22 @@ describe("curriculum data", () => {
         [10, 10, 15],
         [1, 1],
       ],
+      [
+        [8, 20, 12],
+        [10, 10, 20],
+        [1, 1],
+      ],
     ];
     expect(counts(1)).toEqual(official);
     expect(counts(2)).toEqual(official);
-    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(FULL_LEVELS.length * 2);
+    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(HSK_LEVELS.length * 2);
     const minutes = [
       [12, 20],
       [17, 25, 10],
       [23, 30, 20],
       [20, 30, 25],
       [25, 35, 40],
+      [30, 40, 45],
     ];
     for (const exam of EXAMS) expect(exam.sections.map((section) => section.minutes)).toEqual(minutes[exam.level - 1]);
   });
@@ -151,10 +154,11 @@ describe("curriculum data", () => {
         parts.flatMap(partQuestions).map((_, i) => i + 1),
       );
       for (const group of parts.flatMap((part) => part.groups)) {
-        // Shared options are used once each, the example included.
+        // Shared options are used once each, the example included; HSK 6 prints one sentence too many.
         if (group.bank) {
           const used = [...group.questions.map((q) => q.answer), ...(group.example ? [group.example.answer] : [])];
-          expect([...used].sort(), group.questions[0]?.id).toEqual(group.bank.map((_, i) => i));
+          expect(new Set(used).size, group.questions[0]?.id).toBe(used.length);
+          expect(group.bank.length - used.length, group.questions[0]?.id).toBe(exam.level === 6 ? 1 : 0);
         }
         for (const question of group.questions) {
           const options = question.options ?? group.bank;
