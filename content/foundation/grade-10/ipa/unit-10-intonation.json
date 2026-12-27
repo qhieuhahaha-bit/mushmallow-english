@@ -1,0 +1,144 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt. Phiên âm theo Oxford Learner's Dictionaries.",
+  "kind": "lesson",
+  "level": "g10",
+  "lessonKind": "ipa",
+  "unit": 10,
+  "position": 10,
+  "estMinutes": 15,
+  "tags": [
+    "intonation",
+    "ngữ điệu",
+    "pronunciation",
+    "phát âm"
+  ],
+  "slug": "g10-ipa-intonation",
+  "titleEn": "Intonation: statements, commands, lists and questions",
+  "titleVi": "Ngữ điệu: câu kể, mệnh lệnh, liệt kê và câu hỏi",
+  "summary": "Xuống giọng (↘) báo hiệu đã nói xong hoặc chắc chắn. Lên giọng (↗) báo hiệu chưa xong hoặc đang chờ trả lời.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và trọng âm",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 10: Ecotourism, chủ điểm phát âm (từ ví dụ, câu và bài tập soạn mới)"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Quy tắc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Xuống giọng (↘) báo hiệu đã nói xong hoặc chắc chắn. Lên giọng (↗) báo hiệu chưa xong hoặc đang chờ trả lời."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Kiểu câu",
+        "Ngữ điệu",
+        "Ví dụ"
+      ],
+      "rows": [
+        [
+          "Câu kể",
+          "↘",
+          "I'll bring my own bottle. ↘"
+        ],
+        [
+          "Câu mệnh lệnh",
+          "↘",
+          "Turn off the lights. ↘"
+        ],
+        [
+          "Câu hỏi Wh-",
+          "↘",
+          "What is ecotourism? ↘"
+        ],
+        [
+          "Câu hỏi Yes/No",
+          "↗",
+          "Can we feed the birds? ↗"
+        ],
+        [
+          "Liệt kê",
+          "↗ … ↘",
+          "leaves ↗, stones ↗, and shells ↘"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo luyện",
+      "text": "Tự ghi mũi tên vào cuối mỗi câu trước khi đọc to đoạn hội thoại."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Về âm thanh",
+      "text": "Mũi tên cho biết giọng đi lên ↗, đi xuống ↘, xuống rồi lên ↘↗ hoặc giữ bằng rồi hơi lên →↗. Nút loa dùng giọng đọc có sẵn trên thiết bị, có thể không thể hiện đúng hoàn toàn nhịp điệu và ngữ điệu, nên hãy theo phần giải thích khi luyện."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Câu luyện tập"
+    },
+    {
+      "type": "example",
+      "en": "Don't throw rubbish into the river. ↘",
+      "vi": "Đừng ném rác xuống sông.",
+      "highlight": [
+        "river"
+      ],
+      "analysis": [],
+      "comment": "Mệnh lệnh: xuống giọng."
+    },
+    {
+      "type": "example",
+      "en": "Are there any tours for students? ↗",
+      "vi": "Có tour nào cho học sinh không?",
+      "highlight": [
+        "students"
+      ],
+      "analysis": [],
+      "comment": "Câu hỏi Yes/No: lên giọng."
+    },
+    {
+      "type": "example",
+      "en": "We saw monkeys ↗, birds ↗, and butterflies ↘.",
+      "vi": "Chúng tôi thấy khỉ, chim và bướm.",
+      "highlight": [
+        "monkeys",
+        "birds",
+        "butterflies"
+      ],
+      "analysis": [],
+      "comment": "Liệt kê: chỉ mục cuối xuống giọng."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Lên giọng ở cuối câu kể.",
+      "right": "I'll bring my own bottle. ↘",
+      "explanation": "Lên giọng làm câu nghe như đang hỏi hoặc thiếu tự tin."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Xuống giọng quá sớm khi liệt kê.",
+      "right": "monkeys ↗, birds ↗, and butterflies ↘",
+      "explanation": "Chỉ xuống giọng ở mục cuối."
+    }
+  ]
+}

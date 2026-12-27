@@ -52,11 +52,7 @@ function NotYet({ grade }: { grade: Grade }) {
   return (
     <EmptyState
       title="Mục này đang được biên soạn"
-      description={
-        grade <= 7
-          ? `Nội dung lớp ${grade} được thêm theo từng đợt. Bạn có thể xem các mục khác trong lúc chờ.`
-          : `Lớp ${grade} được biên soạn sau khi hoàn thành lớp 7.`
-      }
+      description={`Nội dung lớp ${grade} được thêm theo từng đợt. Bạn có thể xem các mục khác trong lúc chờ.`}
       action={
         <Button asChild variant="outline">
           <Link href={`/foundation/${grade}`}>Về trang lớp {grade}</Link>

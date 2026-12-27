@@ -1,0 +1,129 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 3,
+  "slug": "g11-u03-pronunciation",
+  "title": "Nối phụ âm cuối với nguyên âm đầu",
+  "focus": "pronunciation",
+  "lessonSlug": "g11-ipa-linking-consonant-vowel",
+  "position": 4,
+  "instructions": "Chọn câu trả lời đúng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và trọng âm",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 3: Cities of the Future, chủ điểm phát âm (từ ví dụ, câu và bài tập soạn mới)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u03-p-01",
+      "type": "mcq",
+      "prompt": "Cụm nào có nối phụ âm với nguyên âm?",
+      "options": [
+        "big city",
+        "work out",
+        "smart home",
+        "green space"
+      ],
+      "answer": "work out",
+      "explanationVi": "work kết thúc bằng /k/, out bắt đầu bằng /aʊ/.",
+      "skillTags": [
+        "pron.connected"
+      ],
+      "difficulty": 1
+    },
+    {
+      "key": "g11-u03-p-02",
+      "type": "mcq",
+      "prompt": "Cụm nào KHÔNG nối phụ âm với nguyên âm?",
+      "options": [
+        "clean water",
+        "find out",
+        "clean energy",
+        "check in"
+      ],
+      "answer": "clean water",
+      "explanationVi": "water bắt đầu bằng phụ âm /w/.",
+      "skillTags": [
+        "pron.connected"
+      ],
+      "difficulty": 1
+    },
+    {
+      "key": "g11-u03-p-03",
+      "type": "mcq",
+      "prompt": "Trong câu “Cities are full of cars.”, chỗ nào được nối?",
+      "options": [
+        "are full",
+        "Cities full",
+        "of cars",
+        "full of"
+      ],
+      "answer": "full of",
+      "explanationVi": "full kết thúc bằng /l/, of bắt đầu bằng nguyên âm.",
+      "skillTags": [
+        "pron.connected"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g11-u03-p-04",
+      "type": "mcq",
+      "prompt": "Trong cụm “an honest answer” có mấy chỗ nối phụ âm với nguyên âm?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": "2",
+      "explanationVi": "an‿honest (h câm) và honest‿answer.",
+      "skillTags": [
+        "pron.connected"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g11-u03-p-05",
+      "type": "mcq",
+      "prompt": "Vì sao “live in” có thể nối dù live viết kết thúc bằng chữ e?",
+      "options": [
+        "Vì e là nguyên âm",
+        "Vì in là giới từ",
+        "Vì live kết thúc bằng âm /v/",
+        "Vì live là động từ"
+      ],
+      "answer": "Vì live kết thúc bằng âm /v/",
+      "explanationVi": "Nối âm dựa vào âm cuối, không dựa vào chữ cuối.",
+      "skillTags": [
+        "pron.connected"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g11-u03-p-06",
+      "type": "mcq",
+      "prompt": "Cụm nào có thể nối phụ âm với nguyên âm?",
+      "options": [
+        "a useful app",
+        "an old house",
+        "ten Europeans",
+        "one year"
+      ],
+      "answer": "an old house",
+      "explanationVi": "useful, Europeans, year bắt đầu bằng âm /j/ nên không phải nguyên âm.",
+      "skillTags": [
+        "pron.connected"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

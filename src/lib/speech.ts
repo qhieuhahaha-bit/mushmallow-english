@@ -37,6 +37,17 @@ export function primeVoices() {
   window.speechSynthesis.addEventListener?.("voiceschanged", () => window.speechSynthesis.getVoices());
 }
 
+/** Drops marks that only guide the eye (↗ ↘ → ‿, the " / " between word groups) so the voice does not read them out. */
+export function speakable(text: string) {
+  return text
+    .replace(/[↗↘→]/g, "")
+    .replace(/‿/g, " ")
+    .replace(/,?\s+\/\s+/g, ", ")
+    .replace(/\s+([,.?!])/g, "$1")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
 export function speak(
   text: string,
   {
@@ -71,7 +82,7 @@ export function speak(
     return;
   }
 
-  const utterance = new SpeechSynthesisUtterance(text);
+  const utterance = new SpeechSynthesisUtterance(speakable(text));
   utterance.lang = voice?.lang ?? accent;
   if (voice) utterance.voice = voice;
   utterance.rate = rate;
