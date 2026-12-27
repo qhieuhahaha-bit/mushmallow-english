@@ -1,0 +1,134 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt. Phiên âm theo Oxford Learner's Dictionaries.",
+  "kind": "lesson",
+  "level": "g8",
+  "lessonKind": "ipa",
+  "unit": 12,
+  "position": 12,
+  "estMinutes": 15,
+  "tags": [
+    "intonation",
+    "ngữ điệu",
+    "pronunciation",
+    "phát âm"
+  ],
+  "slug": "g8-ipa-list-intonation",
+  "titleEn": "Intonation for making lists",
+  "titleVi": "Ngữ điệu khi liệt kê",
+  "summary": "Khi liệt kê, lên giọng (↗) ở từng mục và xuống giọng (↘) ở mục cuối cùng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và trọng âm",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets, chủ điểm phát âm (từ ví dụ, câu và bài tập soạn mới)"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "1. Quy tắc"
+    },
+    {
+      "type": "paragraph",
+      "text": "Khi liệt kê, lên giọng (↗) ở từng mục và xuống giọng (↘) ở mục cuối cùng."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Vị trí trong danh sách",
+        "Ngữ điệu",
+        "Ý nghĩa"
+      ],
+      "rows": [
+        [
+          "Các mục trước mục cuối",
+          "Lên giọng ↗",
+          "Danh sách còn tiếp"
+        ],
+        [
+          "Mục cuối cùng (sau and/or)",
+          "Xuống giọng ↘",
+          "Danh sách đã hết"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Mẹo luyện",
+      "text": "Nếu bạn lên giọng cả ở mục cuối, người nghe sẽ chờ bạn nói tiếp."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Về âm thanh",
+      "text": "Mũi tên cho biết giọng đi lên ↗, đi xuống ↘, xuống rồi lên ↘↗ hoặc giữ bằng rồi hơi lên →↗. Nút loa dùng giọng đọc có sẵn trên thiết bị, có thể không thể hiện đúng hoàn toàn nhịp điệu và ngữ điệu, nên hãy theo phần giải thích khi luyện."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2. Câu luyện tập"
+    },
+    {
+      "type": "example",
+      "en": "We need water ↗, food ↗, and air ↘.",
+      "vi": "Chúng ta cần nước, thức ăn và không khí.",
+      "highlight": [
+        "water",
+        "food",
+        "air"
+      ],
+      "analysis": [],
+      "comment": "water, food lên giọng; air xuống giọng."
+    },
+    {
+      "type": "example",
+      "en": "I can see Mars ↗, Venus ↗, Jupiter ↗, and Saturn ↘.",
+      "vi": "Tôi thấy sao Hoả, sao Kim, sao Mộc và sao Thổ.",
+      "highlight": [
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Saturn"
+      ],
+      "analysis": [],
+      "comment": "Ba mục đầu lên giọng, Saturn xuống giọng."
+    },
+    {
+      "type": "example",
+      "en": "Would you like tea ↗, coffee ↗, or juice ↘?",
+      "vi": "Bạn muốn uống trà, cà phê hay nước ép?",
+      "highlight": [
+        "tea",
+        "coffee",
+        "juice"
+      ],
+      "analysis": [],
+      "comment": "Danh sách lựa chọn cũng xuống giọng ở mục cuối."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Lỗi thường gặp"
+    },
+    {
+      "type": "mistake",
+      "wrong": "Xuống giọng ở mọi mục.",
+      "right": "red ↗, blue ↗, and green ↘",
+      "explanation": "Xuống giọng sớm làm người nghe tưởng danh sách đã hết."
+    },
+    {
+      "type": "mistake",
+      "wrong": "Nhấn mạnh từ \"and\".",
+      "right": "eggs, milk, and BREAD",
+      "explanation": "\"and\" đọc nhẹ /ən/ hoặc /ənd/, mục cuối mới được nhấn."
+    }
+  ]
+}

@@ -161,7 +161,7 @@ function LessonView({ r }: { r: Extract<Resolved, { kind: "lesson" }> }) {
           <ul className="flex flex-wrap gap-2">
             {practice.map((e) => (
               <li key={e.slug}>
-                <Button asChild variant="sage">
+                <Button asChild variant="sage" className="h-auto min-h-9 py-2 text-left whitespace-normal">
                   <Link href={`/foundation/${grade}/exercises/${e.slug}`}>
                     <ListChecks aria-hidden /> {e.title} ({e.questions.length} câu)
                   </Link>

@@ -1,0 +1,180 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 1,
+  "slug": "g10-u01-pronunciation",
+  "title": "Phát âm /br/, /kr/ và /tr/",
+  "focus": "pronunciation",
+  "lessonSlug": "g10-ipa-br-cr-tr",
+  "position": 4,
+  "instructions": "Chọn từ có phần gạch chân được phát âm khác với các từ còn lại, hoặc chọn câu trả lời đúng.",
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và trọng âm",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life, chủ điểm phát âm (từ ví dụ, câu và bài tập soạn mới)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u01-p-01",
+      "type": "odd_pronunciation",
+      "prompt": "",
+      "options": [
+        "br[[ea]]k",
+        "gr[[ea]]t",
+        "br[[ea]]kfast",
+        "st[[ea]]k"
+      ],
+      "answer": "br[[ea]]kfast",
+      "explanationVi": "break /breɪk/, great /ɡreɪt/, steak /steɪk/ có phần gạch chân đọc /eɪ/; breakfast /ˈbrekfəst/ có phần gạch chân đọc /e/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 1
+    },
+    {
+      "key": "g10-u01-p-02",
+      "type": "odd_pronunciation",
+      "prompt": "",
+      "options": [
+        "cr[[ea]]m",
+        "br[[ea]]dwinner",
+        "cl[[ea]]n",
+        "tr[[ea]]t"
+      ],
+      "answer": "br[[ea]]dwinner",
+      "explanationVi": "cream /kriːm/, treat /triːt/, clean /kliːn/ có phần gạch chân đọc /iː/; breadwinner /ˈbredwɪnə(r)/ có phần gạch chân đọc /e/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 1
+    },
+    {
+      "key": "g10-u01-p-03",
+      "type": "mcq",
+      "prompt": "Từ nào bắt đầu bằng cụm âm /kr/?",
+      "options": [
+        "Christmas",
+        "chair",
+        "church",
+        "chemistry"
+      ],
+      "answer": "Christmas",
+      "explanationVi": "Christmas /ˈkrɪsməs/ bắt đầu bằng /kr/; chemistry chỉ có /k/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-u01-p-04",
+      "type": "mcq",
+      "prompt": "Từ nào có chữ t câm?",
+      "options": [
+        "Christmas",
+        "train",
+        "truth",
+        "tradition"
+      ],
+      "answer": "Christmas",
+      "explanationVi": "Christmas /ˈkrɪsməs/ có chữ t câm.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-u01-p-05",
+      "type": "odd_pronunciation",
+      "prompt": "",
+      "options": [
+        "br[[o]]ther",
+        "m[[o]]ther",
+        "c[[ou]]ntry",
+        "cr[[o]]ss"
+      ],
+      "answer": "cr[[o]]ss",
+      "explanationVi": "brother /ˈbrʌðə(r)/, mother /ˈmʌðə(r)/, country /ˈkʌntri/ có phần gạch chân đọc /ʌ/; cross /krɒs/ có phần gạch chân đọc /ɒ/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-u01-p-06",
+      "type": "odd_pronunciation",
+      "prompt": "",
+      "options": [
+        "tr[[ai]]n",
+        "cr[[a]]ne",
+        "cr[[a]]sh",
+        "cr[[a]]zy"
+      ],
+      "answer": "cr[[a]]sh",
+      "explanationVi": "train /treɪn/, crane /kreɪn/, crazy /ˈkreɪzi/ có phần gạch chân đọc /eɪ/; crash /kræʃ/ có phần gạch chân đọc /æ/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-u01-p-07",
+      "type": "mcq",
+      "prompt": "Từ nào có phiên âm /kræʃ/?",
+      "options": [
+        "trash",
+        "crash",
+        "crew",
+        "true"
+      ],
+      "answer": "crash",
+      "explanationVi": "crash /kræʃ/, trash /træʃ/, crew /kruː/, true /truː/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-u01-p-08",
+      "type": "mcq",
+      "prompt": "Từ nào có phiên âm /truː/?",
+      "options": [
+        "crew",
+        "true",
+        "crane",
+        "train"
+      ],
+      "answer": "true",
+      "explanationVi": "crew /kruː/, true /truː/, crane /kreɪn/, train /treɪn/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-u01-p-09",
+      "type": "mcq",
+      "prompt": "Từ nào có phiên âm /kreɪn/?",
+      "options": [
+        "crane",
+        "train",
+        "crack",
+        "track"
+      ],
+      "answer": "crane",
+      "explanationVi": "crane /kreɪn/, train /treɪn/, crack /kræk/, track /træk/.",
+      "skillTags": [
+        "pron.sound"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { pickVoice } from "@/lib/speech";
+import { pickVoice, speakable } from "@/lib/speech";
 
 const v = (name: string, lang: string) => ({ name, lang }) as SpeechSynthesisVoice;
 
@@ -23,5 +23,15 @@ describe("pickVoice", () => {
 
   it("returns null when the device has no English voice", () => {
     expect(pickVoice([v("A", "vi-VN")], "en-GB")).toBeNull();
+  });
+});
+
+describe("speakable", () => {
+  it("drops intonation arrows, links and group slashes", () => {
+    expect(speakable("We need water ↗, food ↗, and air ↘.")).toBe("We need water, food, and air.");
+    expect(speakable("When I arrived →↗, it was closed ↘.")).toBe("When I arrived, it was closed.");
+    expect(speakable("If you work hard, / you'll find a job.")).toBe("If you work hard, you'll find a job.");
+    expect(speakable("an‿apple")).toBe("an apple");
+    expect(speakable("Do you like it? ↗")).toBe("Do you like it?");
   });
 });
