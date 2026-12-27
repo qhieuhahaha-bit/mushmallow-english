@@ -1,0 +1,268 @@
+{
+  "id": "hsk5-57",
+  "level": 5,
+  "order": 57,
+  "title": "Nói cho tự nhiên",
+  "titleZh": "口语里的小词",
+  "mark": "呀",
+  "description": "Từ cảm thán và câu cửa miệng.",
+  "words": [
+    {
+      "id": "hsk5-ai",
+      "hanzi": "哎",
+      "pinyin": "āi",
+      "meaning": "này, ơ kìa",
+      "pos": ["interjection"],
+      "example": {
+        "hanzi": "哎，你看，那不是小王吗？",
+        "pinyin": "Āi, nǐ kàn, nà bú shì Xiǎo Wáng ma?",
+        "vi": "Ơ kìa, đó chẳng phải Tiểu Vương sao?"
+      }
+    },
+    {
+      "id": "hsk5-ai-2",
+      "hanzi": "唉",
+      "pinyin": "ài",
+      "meaning": "haizz (thở dài)",
+      "pos": ["interjection"],
+      "example": { "hanzi": "唉，又下雨了。", "pinyin": "Ài, yòu xià yǔ le.", "vi": "Haizz, lại mưa rồi." }
+    },
+    {
+      "id": "hsk5-ha",
+      "hanzi": "哈",
+      "pinyin": "hā",
+      "meaning": "ha ha; ha",
+      "pos": ["interjection"],
+      "example": { "hanzi": "哈，我猜对了！", "pinyin": "Hā, wǒ cāi duì le!", "vi": "Ha, tôi đoán trúng rồi!" }
+    },
+    {
+      "id": "hsk5-ya",
+      "hanzi": "呀",
+      "pinyin": "yā",
+      "meaning": "ôi, a (ngạc nhiên)",
+      "pos": ["interjection"],
+      "example": { "hanzi": "呀，已经十点了！", "pinyin": "Yā, yǐjīng shí diǎn le!", "vi": "Ôi, đã mười giờ rồi!" }
+    },
+    {
+      "id": "hsk5-wei-2",
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "meaning": "cho ăn; này (gọi)",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "她每天喂小猫两次。",
+        "pinyin": "Tā měi tiān wèi xiǎo māo liǎng cì.",
+        "vi": "Mỗi ngày cô ấy cho mèo con ăn hai lần."
+      }
+    },
+    {
+      "id": "hsk5-shide",
+      "hanzi": "似的",
+      "pinyin": "shìde",
+      "meaning": "như là, giống như",
+      "hanViet": "tự đích",
+      "pos": ["particle"],
+      "example": {
+        "hanzi": "他高兴得像孩子似的。",
+        "pinyin": "Tā gāoxìng de xiàng háizi shìde.",
+        "vi": "Anh ấy vui như trẻ con."
+      }
+    },
+    {
+      "id": "hsk5-meifar",
+      "hanzi": "没法儿",
+      "pinyin": "méifǎr",
+      "meaning": "không có cách nào, chịu",
+      "hanViet": "một pháp",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "雨太大了，没法儿出门。",
+        "pinyin": "Yǔ tài dà le, méifǎr chūmén.",
+        "vi": "Mưa to quá, không ra ngoài được."
+      }
+    },
+    {
+      "id": "hsk5-shuobuding",
+      "hanzi": "说不定",
+      "pinyin": "shuōbudìng",
+      "meaning": "biết đâu, có khi",
+      "hanViet": "thuyết bất định",
+      "pos": ["verb", "adverb"],
+      "example": {
+        "hanzi": "别等了，说不定他不来了。",
+        "pinyin": "Bié děng le, shuōbudìng tā bù lái le.",
+        "vi": "Đừng đợi nữa, có khi anh ấy không đến đâu."
+      }
+    },
+    {
+      "id": "hsk5-budeliao",
+      "hanzi": "不得了",
+      "pinyin": "bùdéliǎo",
+      "meaning": "ghê gớm, vô cùng",
+      "hanViet": "bất đắc liễu",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "听到这个消息，她高兴得不得了。",
+        "pinyin": "Tīng dào zhège xiāoxi, tā gāoxìng de bùdéliǎo.",
+        "vi": "Nghe tin này cô ấy vui không tả nổi."
+      }
+    },
+    {
+      "id": "hsk5-liaobuqi",
+      "hanzi": "了不起",
+      "pinyin": "liǎobuqǐ",
+      "meaning": "giỏi ghê, đáng nể",
+      "hanViet": "liễu bất khởi",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "他一个人做完了，真了不起！",
+        "pinyin": "Tā yí gè rén zuò wán le, zhēn liǎobuqǐ!",
+        "vi": "Một mình anh ấy làm xong, giỏi thật!"
+      }
+    },
+    {
+      "id": "hsk5-buyaojin",
+      "hanzi": "不要紧",
+      "pinyin": "búyàojǐn",
+      "meaning": "không sao, không hề gì",
+      "hanViet": "bất yếu khẩn",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "不要紧，休息两天就好了。",
+        "pinyin": "Búyàojǐn, xiūxi liǎng tiān jiù hǎo le.",
+        "vi": "Không sao, nghỉ hai hôm là khỏi."
+      }
+    },
+    {
+      "id": "hsk5-yaobu",
+      "hanzi": "要不",
+      "pinyin": "yàobù",
+      "meaning": "hay là, nếu không thì",
+      "hanViet": "yếu bất",
+      "pos": ["conjunction"],
+      "example": {
+        "hanzi": "要不我们明天再去吧。",
+        "pinyin": "Yàobù wǒmen míngtiān zài qù ba.",
+        "vi": "Hay là mai mình hãy đi."
+      }
+    },
+    {
+      "id": "hsk5-yaobushi",
+      "hanzi": "要不是",
+      "pinyin": "yàobúshì",
+      "meaning": "nếu không phải vì",
+      "hanViet": "yếu bất thị",
+      "pos": ["conjunction"],
+      "example": {
+        "hanzi": "要不是你提醒，我就忘了。",
+        "pinyin": "Yàobúshì nǐ tíxǐng, wǒ jiù wàng le.",
+        "vi": "Nếu không có bạn nhắc thì tôi quên rồi."
+      }
+    },
+    {
+      "id": "hsk5-wanyi",
+      "hanzi": "万一",
+      "pinyin": "wànyī",
+      "meaning": "lỡ như",
+      "hanViet": "vạn nhất",
+      "pos": ["noun", "conjunction"],
+      "example": {
+        "hanzi": "带上伞吧，万一下雨呢？",
+        "pinyin": "Dàishang sǎn ba, wànyī xià yǔ ne?",
+        "vi": "Mang ô đi, lỡ mưa thì sao?"
+      }
+    },
+    {
+      "id": "hsk5-fanzheng",
+      "hanzi": "反正",
+      "pinyin": "fǎnzhèng",
+      "meaning": "dù sao, đằng nào",
+      "hanViet": "phản chính",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "反正明天不上班，晚点儿睡没关系。",
+        "pinyin": "Fǎnzhèng míngtiān bú shàngbān, wǎndiǎnr shuì méi guānxi.",
+        "vi": "Đằng nào mai cũng không đi làm, ngủ muộn chút không sao."
+      }
+    },
+    {
+      "id": "hsk5-gaitian",
+      "hanzi": "改天",
+      "pinyin": "gǎitiān",
+      "meaning": "hôm khác",
+      "hanViet": "cải thiên",
+      "pos": ["adverb"],
+      "example": {
+        "hanzi": "今天太忙，改天再聊吧。",
+        "pinyin": "Jīntiān tài máng, gǎitiān zài liáo ba.",
+        "vi": "Hôm nay bận quá, hôm khác nói tiếp nhé."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk5-57-g1",
+      "title": "Nếu không phải nhờ: 要不是……，就……",
+      "structure": "要不是 + việc đã xảy ra，(chủ ngữ) + 就 + kết quả không thành",
+      "explanation": "Nói ngược với sự thật: thực ra việc ở vế đầu đã xảy ra.",
+      "examples": [
+        {
+          "hanzi": "要不是下雨，我们就去爬山了。",
+          "pinyin": "Yàobúshì xià yǔ, wǒmen jiù qù pá shān le.",
+          "vi": "Nếu không mưa thì chúng tôi đã đi leo núi."
+        },
+        {
+          "hanzi": "要不是他帮忙，我就做不完了。",
+          "pinyin": "Yàobúshì tā bāngmáng, wǒ jiù zuò bu wán le.",
+          "vi": "Không có anh ấy giúp thì tôi đã làm không xong."
+        }
+      ]
+    },
+    {
+      "id": "hsk5-57-g2",
+      "title": "Giống như: 像……似的",
+      "structure": "像 + danh từ / câu + 似的",
+      "explanation": "似的 đọc shìde, đứng cuối cụm so sánh.",
+      "pitfall": "Chữ 似 ở đây đọc shì, không đọc sì.",
+      "examples": [
+        { "hanzi": "他累得像病了似的。", "pinyin": "Tā lèi de xiàng bìng le shìde.", "vi": "Anh ấy mệt như người ốm." },
+        {
+          "hanzi": "她们俩好得像一个人似的。",
+          "pinyin": "Tāmen liǎ hǎo de xiàng yí gè rén shìde.",
+          "vi": "Hai cô ấy thân nhau như một người."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk5-57-o1",
+      "tokens": ["她", "每天", "喂", "小猫", "两次"],
+      "alternatives": [["每天", "她", "喂", "小猫", "两次"]],
+      "sentence": {
+        "hanzi": "她每天喂小猫两次。",
+        "pinyin": "Tā měi tiān wèi xiǎo māo liǎng cì.",
+        "vi": "Mỗi ngày cô ấy cho mèo con ăn hai lần."
+      }
+    },
+    {
+      "id": "hsk5-57-o2",
+      "tokens": ["他", "高兴", "得", "像", "孩子", "似的"],
+      "sentence": {
+        "hanzi": "他高兴得像孩子似的。",
+        "pinyin": "Tā gāoxìng de xiàng háizi shìde.",
+        "vi": "Anh ấy vui như trẻ con."
+      }
+    },
+    {
+      "id": "hsk5-57-o3",
+      "tokens": ["今天", "太", "忙", "改天", "再", "聊", "吧"],
+      "sentence": {
+        "hanzi": "今天太忙，改天再聊吧。",
+        "pinyin": "Jīntiān tài máng, gǎitiān zài liáo ba.",
+        "vi": "Hôm nay bận quá, hôm khác nói tiếp nhé."
+      }
+    }
+  ]
+}
