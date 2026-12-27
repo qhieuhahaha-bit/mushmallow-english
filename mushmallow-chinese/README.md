@@ -1,6 +1,6 @@
 # Mushmallow Chinese
 
-Web app học tiếng Trung cho người Việt, từ con số 0 đến HSK 5. App độc lập với Mushmallow English ở thư mục cha: có `package.json` riêng, không dùng chung code.
+Web app học tiếng Trung cho người Việt, từ con số 0 đến HSK 6. App độc lập với Mushmallow English ở thư mục cha: có `package.json` riêng, không dùng chung code.
 
 ## Chạy
 
@@ -49,7 +49,9 @@ Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT
 - [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
 - [x] Nội dung HSK 5 (đủ 1.600 từ, 100 bài)
-- [ ] HSK 6 (1.800 từ) và HSK 7–9 (5.600 từ)
+- [x] Nội dung HSK 6 (đủ 1.800 từ, 96 bài)
+- [ ] HSK 6: từ mở rộng, truyện và đề thi
+- [ ] HSK 7–9 (5.600 từ)
 - [x] 2.760 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
 - [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
@@ -89,9 +91,9 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 - Nội dung học nằm trong `src/data/`, theo kiểu ở `src/types/content.ts`. Không viết nội dung bài học trong component.
 - `id` của bài và từ không được đổi sau khi phát hành, vì tiến độ người học trỏ tới `id`.
 - Phần tử chứa chữ Hán có `lang="zh-CN"`; Pinyin có `lang="zh-Latn-pinyin"`.
-- Từ mở rộng nằm trong `extra` của từng bài, `id` bắt đầu bằng `plus`, không tính vào tiến độ HSK. Một số từ mở rộng ở HSK 1–4 gặp lại ở HSK 5 với `id` khác; cả hai đều giữ, vì tiến độ trỏ tới `id`. Trái nghĩa, gần nghĩa, lượng từ nằm trong `src/data/relations.json`; từ cùng chữ và câu ví dụ thêm được tự tìm trong `src/data/word-notes.ts`.
+- Từ mở rộng nằm trong `extra` của từng bài, `id` bắt đầu bằng `plus`, không tính vào tiến độ HSK. Một số từ mở rộng ở HSK 1–5 gặp lại ở HSK 5–6 với `id` khác; cả hai đều giữ, vì tiến độ trỏ tới `id`. Trái nghĩa, gần nghĩa, lượng từ nằm trong `src/data/relations.json`; từ cùng chữ và câu ví dụ thêm được tự tìm trong `src/data/word-notes.ts`.
 - Dữ liệu người học lưu trong trình duyệt trước, có tài khoản thì được đồng bộ; đọc và ghi qua `createPersistentStore` (`src/lib/storage.ts`).
-- Số từ mỗi cấp theo HSK 3.0 (tổng 300 / 500 / 1.000 / 2.000 / 3.600 từ ở HSK 1 / 2 / 3 / 4 / 5), khai báo trong `src/data/levels.ts`. `id` của từ bắt đầu bằng cấp độ, ví dụ `hsk1-ni-hao`.
+- Số từ mỗi cấp theo HSK 3.0 (tổng 300 / 500 / 1.000 / 2.000 / 3.600 / 5.400 từ ở HSK 1 / 2 / 3 / 4 / 5 / 6), khai báo trong `src/data/levels.ts`. `id` của từ bắt đầu bằng cấp độ, ví dụ `hsk1-ni-hao`.
 - Dữ liệu nét chữ (`public/strokes/`) được `npm run strokes` chép từ gói `hanzi-writer-data` cho mọi chữ có trong `src/data/`. Lệnh này tự chạy trước `dev` và `build`.
 - Unit test đối chiếu Pinyin trong dữ liệu với từ điển `pinyin-pro`.
 - Giọng đọc lấy từ thiết bị của người học. Máy không có giọng tiếng Trung sẽ thấy hướng dẫn cài thêm.

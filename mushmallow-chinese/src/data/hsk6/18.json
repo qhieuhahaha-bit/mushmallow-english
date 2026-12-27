@@ -1,0 +1,309 @@
+{
+  "id": "hsk6-18",
+  "level": 6,
+  "order": 18,
+  "title": "Chiến tranh và hòa bình",
+  "titleZh": "战争与和平",
+  "mark": "战",
+  "description": "Quân đội, vũ khí và mong ước hòa bình.",
+  "words": [
+    {
+      "id": "hsk6-jundui",
+      "hanzi": "军队",
+      "pinyin": "jūnduì",
+      "meaning": "quân đội",
+      "hanViet": "quân đội",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "军队的生活很紧张。",
+        "pinyin": "Jūnduì de shēnghuó hěn jǐnzhāng.",
+        "vi": "Đời sống trong quân đội rất khẩn trương."
+      }
+    },
+    {
+      "id": "hsk6-junren",
+      "hanzi": "军人",
+      "pinyin": "jūnrén",
+      "meaning": "quân nhân",
+      "hanViet": "quân nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他爷爷是一位老军人。",
+        "pinyin": "Tā yéye shì yí wèi lǎo jūnrén.",
+        "vi": "Ông anh ấy là một quân nhân già."
+      }
+    },
+    {
+      "id": "hsk6-budui",
+      "hanzi": "部队",
+      "pinyin": "bùduì",
+      "meaning": "bộ đội, đơn vị quân đội",
+      "hanViet": "bộ đội",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他在部队里学会了开车。",
+        "pinyin": "Tā zài bùduì li xuéhuì le kāichē.",
+        "vi": "Anh ấy học lái xe hồi ở bộ đội."
+      }
+    },
+    {
+      "id": "hsk6-shibing",
+      "hanzi": "士兵",
+      "pinyin": "shìbīng",
+      "meaning": "binh sĩ",
+      "hanViet": "sĩ binh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "士兵们每天早上五点起床。",
+        "pinyin": "Shìbīngmen měi tiān zǎoshang wǔ diǎn qǐchuáng.",
+        "vi": "Các binh sĩ dậy lúc năm giờ mỗi sáng."
+      }
+    },
+    {
+      "id": "hsk6-bing",
+      "hanzi": "兵",
+      "pinyin": "bīng",
+      "meaning": "lính",
+      "hanViet": "binh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他十八岁就去当兵了。",
+        "pinyin": "Tā shíbā suì jiù qù dāng bīng le.",
+        "vi": "Mười tám tuổi anh ấy đã đi lính."
+      }
+    },
+    {
+      "id": "hsk6-wuqi",
+      "hanzi": "武器",
+      "pinyin": "wǔqì",
+      "meaning": "vũ khí",
+      "hanViet": "vũ khí",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "知识是最好的武器。",
+        "pinyin": "Zhīshi shì zuì hǎo de wǔqì.",
+        "vi": "Tri thức là vũ khí tốt nhất."
+      }
+    },
+    {
+      "id": "hsk6-qiang",
+      "hanzi": "枪",
+      "pinyin": "qiāng",
+      "meaning": "súng",
+      "hanViet": "thương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "警察身上带着枪。",
+        "pinyin": "Jǐngchá shēn shang dàizhe qiāng.",
+        "vi": "Cảnh sát mang súng theo người."
+      }
+    },
+    {
+      "id": "hsk6-jian",
+      "hanzi": "剑",
+      "pinyin": "jiàn",
+      "meaning": "kiếm",
+      "hanViet": "kiếm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这把剑是古代留下来的。",
+        "pinyin": "Zhè bǎ jiàn shì gǔdài liúxia lái de.",
+        "vi": "Thanh kiếm này là từ thời cổ để lại."
+      }
+    },
+    {
+      "id": "hsk6-jian-2",
+      "hanzi": "箭",
+      "pinyin": "jiàn",
+      "meaning": "mũi tên",
+      "hanViet": "tiễn",
+      "pos": ["noun"],
+      "example": { "hanzi": "古人用箭打猎。", "pinyin": "Gǔrén yòng jiàn dǎliè.", "vi": "Người xưa dùng tên đi săn." }
+    },
+    {
+      "id": "hsk6-zhanzheng",
+      "hanzi": "战争",
+      "pinyin": "zhànzhēng",
+      "meaning": "chiến tranh",
+      "hanViet": "chiến tranh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "没有人喜欢战争。",
+        "pinyin": "Méiyǒu rén xǐhuan zhànzhēng.",
+        "vi": "Không ai thích chiến tranh."
+      }
+    },
+    {
+      "id": "hsk6-zhandou",
+      "hanzi": "战斗",
+      "pinyin": "zhàndòu",
+      "meaning": "chiến đấu",
+      "hanViet": "chiến đấu",
+      "pos": ["noun", "verb"],
+      "example": {
+        "hanzi": "这场战斗打了三天。",
+        "pinyin": "Zhè chǎng zhàndòu dǎ le sān tiān.",
+        "vi": "Trận chiến đấu này kéo dài ba ngày."
+      }
+    },
+    {
+      "id": "hsk6-zhansheng",
+      "hanzi": "战胜",
+      "pinyin": "zhànshèng",
+      "meaning": "chiến thắng, vượt qua",
+      "hanViet": "chiến thắng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "她最后战胜了疾病。",
+        "pinyin": "Tā zuìhòu zhànshèng le jíbìng.",
+        "vi": "Cuối cùng cô ấy đã chiến thắng bệnh tật."
+      }
+    },
+    {
+      "id": "hsk6-dazhang",
+      "hanzi": "打仗",
+      "pinyin": "dǎzhàng",
+      "meaning": "đánh trận",
+      "hanViet": "đả trượng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "奶奶小时候，那里正在打仗。",
+        "pinyin": "Nǎinai xiǎoshíhou, nàlǐ zhèngzài dǎzhàng.",
+        "vi": "Hồi bà còn nhỏ, nơi đó đang có chiến tranh."
+      }
+    },
+    {
+      "id": "hsk6-sheji",
+      "hanzi": "射击",
+      "pinyin": "shèjī",
+      "meaning": "bắn súng",
+      "hanViet": "xạ kích",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他是射击运动员。",
+        "pinyin": "Tā shì shèjī yùndòngyuán.",
+        "vi": "Anh ấy là vận động viên bắn súng."
+      }
+    },
+    {
+      "id": "hsk6-she",
+      "hanzi": "射",
+      "pinyin": "shè",
+      "meaning": "bắn, sút",
+      "hanViet": "xạ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "最后一分钟，他射进了一个球。",
+        "pinyin": "Zuìhòu yì fēnzhōng, tā shè jìn le yí gè qiú.",
+        "vi": "Phút cuối cùng, anh ấy sút vào một bàn."
+      }
+    },
+    {
+      "id": "hsk6-heping",
+      "hanzi": "和平",
+      "pinyin": "hépíng",
+      "meaning": "hòa bình",
+      "hanViet": "hòa bình",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们希望世界永远和平。",
+        "pinyin": "Wǒmen xīwàng shìjiè yǒngyuǎn hépíng.",
+        "vi": "Chúng tôi mong thế giới mãi hòa bình."
+      }
+    },
+    {
+      "id": "hsk6-zhanju",
+      "hanzi": "占据",
+      "pinyin": "zhànjù",
+      "meaning": "chiếm, choán",
+      "hanViet": "chiếm cứ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "工作占据了他大部分时间。",
+        "pinyin": "Gōngzuò zhànjù le tā dà bùfen shíjiān.",
+        "vi": "Công việc chiếm phần lớn thời gian của anh ấy."
+      }
+    },
+    {
+      "id": "hsk6-baoli",
+      "hanzi": "暴力",
+      "pinyin": "bàolì",
+      "meaning": "bạo lực",
+      "hanViet": "bạo lực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "暴力不能解决问题。",
+        "pinyin": "Bàolì bù néng jiějué wèntí.",
+        "vi": "Bạo lực không giải quyết được vấn đề."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk6-18-g1",
+      "title": "Không giải quyết được: 不能 + động từ",
+      "structure": "chủ ngữ trừu tượng + 不能 + động từ + tân ngữ",
+      "explanation": "Sự vật làm chủ ngữ, câu mang tính khái quát.",
+      "examples": [
+        {
+          "hanzi": "钱不能买到时间。",
+          "pinyin": "Qián bù néng mǎi dào shíjiān.",
+          "vi": "Tiền không mua được thời gian."
+        },
+        {
+          "hanzi": "生气不能改变结果。",
+          "pinyin": "Shēngqì bù néng gǎibiàn jiéguǒ.",
+          "vi": "Tức giận không thay đổi được kết quả."
+        }
+      ]
+    },
+    {
+      "id": "hsk6-18-g2",
+      "title": "Từ xưa còn đến nay: động từ + 下来",
+      "structure": "留 / 传 / 保存 + 下来",
+      "explanation": "下来 chỉ sự tiếp nối từ quá khứ đến hiện tại.",
+      "examples": [
+        {
+          "hanzi": "这个习惯是从古代传下来的。",
+          "pinyin": "Zhège xíguàn shì cóng gǔdài chuán xiàlái de.",
+          "vi": "Thói quen này truyền lại từ thời cổ."
+        },
+        {
+          "hanzi": "这些信都保存下来了。",
+          "pinyin": "Zhèxiē xìn dōu bǎocún xiàlái le.",
+          "vi": "Những lá thư này đều được giữ lại."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk6-18-o1",
+      "tokens": ["他", "十八岁", "就", "去", "当兵", "了"],
+      "sentence": {
+        "hanzi": "他十八岁就去当兵了。",
+        "pinyin": "Tā shíbā suì jiù qù dāng bīng le.",
+        "vi": "Mười tám tuổi anh ấy đã đi lính."
+      }
+    },
+    {
+      "id": "hsk6-18-o2",
+      "tokens": ["暴力", "不能", "解决", "问题"],
+      "sentence": {
+        "hanzi": "暴力不能解决问题。",
+        "pinyin": "Bàolì bù néng jiějué wèntí.",
+        "vi": "Bạo lực không giải quyết được vấn đề."
+      }
+    },
+    {
+      "id": "hsk6-18-o3",
+      "tokens": ["我们", "希望", "世界", "永远", "和平"],
+      "sentence": {
+        "hanzi": "我们希望世界永远和平。",
+        "pinyin": "Wǒmen xīwàng shìjiè yǒngyuǎn hépíng.",
+        "vi": "Chúng tôi mong thế giới mãi hòa bình."
+      }
+    }
+  ]
+}

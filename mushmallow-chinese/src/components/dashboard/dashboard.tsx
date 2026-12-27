@@ -69,7 +69,7 @@ function Stats({ progress }: { progress: ProgressState | null }) {
 function Path({ progress }: { progress: ProgressState | null }) {
   return (
     <section>
-      <h2 className="mb-4 text-xl font-semibold">Lộ trình đến HSK 5</h2>
+      <h2 className="mb-4 text-xl font-semibold">Lộ trình đến HSK 6</h2>
       <ol className="grid grid-cols-3 gap-x-3 gap-y-5 sm:grid-cols-6">
         {STAGES.map((stage) => {
           const state = progress && stageProgress(progress, stage);

@@ -7,7 +7,7 @@ export default function HomePage() {
   return (
     <>
       <PageHeader
-        title="Học tiếng Trung từ số 0 đến HSK 5"
+        title="Học tiếng Trung từ số 0 đến HSK 6"
         description="Đi lần lượt từng chặng. Bắt đầu ngay, không cần tài khoản."
       />
       <Dashboard units={UNIT_OUTLINE} chapters={STORY_OUTLINE} />

@@ -2,7 +2,7 @@ import type { Stage } from "@/types/content";
 
 /**
  * Word targets follow the HSK 3.0 syllabus (published November 2025, in force from July 2026):
- * 300 / 500 / 1.000 / 2.000 / 3.600 words in total by the end of HSK 1 / 2 / 3 / 4 / 5.
+ * 300 / 500 / 1.000 / 2.000 / 3.600 / 5.400 words in total by the end of HSK 1 / 2 / 3 / 4 / 5 / 6.
  */
 export const STAGES: Stage[] = [
   {
@@ -58,5 +58,14 @@ export const STAGES: Stage[] = [
     href: "/hsk/5",
     level: 5,
     newWords: 1600,
+  },
+  {
+    id: "hsk6",
+    title: "HSK 6",
+    mark: "六",
+    summary: "Xã hội, kinh tế, khoa học, văn hóa và cách diễn đạt trang trọng.",
+    href: "/hsk/6",
+    level: 6,
+    newWords: 1800,
   },
 ];

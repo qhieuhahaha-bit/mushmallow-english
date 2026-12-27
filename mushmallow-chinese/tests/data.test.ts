@@ -13,15 +13,18 @@ import type { ExamScene, ExamText } from "@/types/exam";
 
 import { pinyinMatches } from "../scripts/lib/pinyin.mjs";
 
+/** Levels with mock exams and extra words so far. */
+const FULL_LEVELS = HSK_LEVELS.filter((level) => level <= 5);
+
 describe("curriculum data", () => {
-  it("has one stage per HSK level, adding up to 3,600 words", () => {
+  it("has one stage per HSK level, adding up to 5,400 words", () => {
     expect(STAGES.flatMap((s) => s.level ?? [])).toEqual(HSK_LEVELS);
-    expect(STAGES.reduce((sum, s) => sum + (s.newWords ?? 0), 0)).toBe(3600);
+    expect(STAGES.reduce((sum, s) => sum + (s.newWords ?? 0), 0)).toBe(5400);
   });
 
-  it("only accepts levels 1 to 5 in URLs", () => {
-    expect(parseLevel("5")).toBe(5);
-    for (const bad of ["0", "6", "1.0", "", "abc"]) expect(parseLevel(bad)).toBeNull();
+  it("only accepts levels 1 to 6 in URLs", () => {
+    expect(parseLevel("6")).toBe(6);
+    for (const bad of ["0", "7", "1.0", "", "abc"]) expect(parseLevel(bad)).toBeNull();
   });
 
   it("numbers units from 1 and never reuses a unit or word id", () => {
@@ -47,10 +50,10 @@ describe("curriculum data", () => {
     }
   });
 
-  it("adds extra words to every unit none of them from the list of its own level or an earlier one", () => {
+  it("adds extra words to every unit up to HSK 5, none of them from the list of its own level or an earlier one", () => {
     const taughtAt = new Map(units.toReversed().flatMap((u) => u.words.map((w) => [w.hanzi, u.level] as const)));
     const extra = units.flatMap((u) => u.extra);
-    for (const unit of units) {
+    for (const unit of units.filter((u) => FULL_LEVELS.includes(u.level))) {
       expect(unit.extra.length, unit.id).toBeGreaterThanOrEqual(8);
       for (const word of unit.extra) expect(word.id.startsWith(`plus${unit.level}-`), word.id).toBe(true);
     }
@@ -99,7 +102,7 @@ describe("curriculum data", () => {
 
   it("has two mock exams per level with the parts of the official 2026 paper", () => {
     const counts = (paper: number) =>
-      HSK_LEVELS.map((level) =>
+      FULL_LEVELS.map((level) =>
         getExam(level, paper)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length)),
       );
     const official = [
@@ -130,7 +133,7 @@ describe("curriculum data", () => {
     ];
     expect(counts(1)).toEqual(official);
     expect(counts(2)).toEqual(official);
-    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(HSK_LEVELS.length * 2);
+    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(FULL_LEVELS.length * 2);
     const minutes = [
       [12, 20],
       [17, 25, 10],

@@ -82,7 +82,7 @@ export const NAV_GROUPS: NavGroup[] = [
         phase: 4,
       },
       {
-        title: "Tiếng Trung HSK 1–5",
+        title: "Tiếng Trung HSK 1–6",
         keywords: ["tiếng trung", "chinese", "hsk", "mushmallow chinese"],
         href: "/chinese",
         icon: Languages,
