@@ -63,6 +63,8 @@ const LABEL: Record<string, string> = {
   "reading.main_idea": "Ý chính",
   "reading.detail": "Đọc tìm chi tiết",
   "reading.vocabulary": "Đoán nghĩa từ trong bài",
+  "reading.reference": "Từ thay thế (it, they, this…)",
+  "reading.inference": "Suy luận từ bài đọc",
   "reading.tfng": "True / False / Not Given",
   "reading.ynng": "Yes / No / Not Given",
   "reading.not_given": "Nhận ra Not Given",

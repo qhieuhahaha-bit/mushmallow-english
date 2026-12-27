@@ -26,4 +26,5 @@ export const FOCUS_LABEL: Record<string, string> = {
   stress: "Trọng âm",
   word_form: "Từ loại",
   mixed: "Tổng hợp",
+  reading: "Đọc hiểu",
 };

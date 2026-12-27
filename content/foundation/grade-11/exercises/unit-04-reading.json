@@ -1,0 +1,274 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 4,
+  "slug": "g11-u04-reading",
+  "title": "Đọc hiểu: Eleven stalks of rice",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Eleven stalks of rice",
+    "introVi": "Ý nghĩa lá cờ ASEAN và một trại hè thanh niên.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Look closely at the flag of ASEAN, and you will find a bunch of rice stalks in a red circle. Rice is the food that the people of the region share, and the stalks stand for the member states. Each colour has a meaning as well: blue for peace and stability, red for courage and dynamism, white for purity and yellow for prosperity."
+      },
+      {
+        "label": "B",
+        "text": "The flag has grown together with the organisation. ASEAN was founded in Bangkok in August 1967 by five countries. Viet Nam became a member in July 1995. For many years, there were ten stalks. In October 2025, Timor-Leste joined as the eleventh member, and a year later a new version of the flag with eleven stalks was introduced."
+      },
+      {
+        "label": "C",
+        "text": "Symbols are easy to remember, but do young people feel that they belong to one community? At a summer camp in Da Nang, forty teenagers from different member states tried to answer that question. On the first evening, they stayed in national groups. Nobody enjoyed being the first to speak. Then the camp leaders suggested cooking dinner in mixed teams, with one rule: every team had to use rice."
+      },
+      {
+        "label": "D",
+        "text": "The kitchen soon became noisy. They found out that sticky rice with mango is claimed by several countries, and that everyone's grandmother makes the best version. By the end of the week, they had started a video channel for sharing recipes. “I used to think ASEAN was for presidents,” said one girl from Laos. “Working with these people changed my mind. It's also for people who burn rice together.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "stalk",
+        "pos": "n",
+        "ipa": "/stɔːk/",
+        "meaningVi": "cọng, nhánh (lúa)",
+        "example": {
+          "ref": "A",
+          "quote": "a bunch of rice stalks"
+        }
+      },
+      {
+        "term": "member state",
+        "pos": "n",
+        "meaningVi": "quốc gia thành viên",
+        "example": {
+          "ref": "A",
+          "quote": "the member states"
+        }
+      },
+      {
+        "term": "prosperity",
+        "pos": "n",
+        "ipa": "/prɒˈsperəti/",
+        "meaningVi": "sự thịnh vượng",
+        "example": {
+          "ref": "A",
+          "quote": "yellow for prosperity"
+        }
+      },
+      {
+        "term": "belong to",
+        "pos": "v",
+        "meaningVi": "thuộc về",
+        "example": {
+          "ref": "C",
+          "quote": "they belong to one community"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "V-ing làm chủ ngữ, tân ngữ, hoặc đứng sau giới từ",
+        "explanationVi": "Danh động từ: Working… (chủ ngữ), enjoy being (tân ngữ), for sharing (sau giới từ).",
+        "example": {
+          "ref": "D",
+          "quote": "Working with these people changed my mind"
+        },
+        "moreEn": "I'm interested in learning about ASEAN."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 4: ASEAN and Viet Nam, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "ASEAN – About ASEAN",
+        "url": "https://asean.org/about-asean"
+      },
+      {
+        "title": "Philippine News Agency – cờ và biểu tượng ASEAN cập nhật (11/2026)",
+        "url": "https://www.pna.gov.ph/article/cebu-protocol-ushers-in-updated-asean-flag-emblem-with-timor-lestes-inclusion"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u04-r-01",
+      "type": "mcq",
+      "prompt": "What do the rice stalks on the flag represent?",
+      "options": [
+        "The farmers of the region",
+        "The member states",
+        "The five founders only",
+        "Different kinds of food"
+      ],
+      "answer": "The member states",
+      "explanationVi": "Đoạn A: “the stalks stand for the member states”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "the stalks stand for the member states"
+      }
+    },
+    {
+      "key": "g11-u04-r-02",
+      "type": "mcq",
+      "prompt": "Which colour stands for courage?",
+      "options": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "answer": "Red",
+      "explanationVi": "Đoạn A: “red for courage and dynamism”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "red for courage and dynamism"
+      }
+    },
+    {
+      "key": "g11-u04-r-03",
+      "type": "mcq",
+      "prompt": "Why was a new version of the flag introduced?",
+      "options": [
+        "The old colours were unpopular.",
+        "The organisation moved to Bangkok.",
+        "Viet Nam asked for it.",
+        "A new country had joined."
+      ],
+      "answer": "A new country had joined.",
+      "explanationVi": "Đoạn B: “Timor-Leste joined as the eleventh member”. Thêm một thành viên nên cờ có 11 nhánh lúa thay vì 10.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Timor-Leste joined as the eleventh member"
+      }
+    },
+    {
+      "key": "g11-u04-r-04",
+      "type": "mcq",
+      "prompt": "What happened on the first evening of the camp?",
+      "options": [
+        "People stayed with others from their own country.",
+        "They made a video.",
+        "Everyone cooked dinner together in mixed teams.",
+        "Everyone cooked together."
+      ],
+      "answer": "People stayed with others from their own country.",
+      "explanationVi": "Đoạn C: “they stayed in national groups”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "they stayed in national groups"
+      }
+    },
+    {
+      "key": "g11-u04-r-05",
+      "type": "mcq",
+      "prompt": "The phrase “found out” in paragraph D is closest in meaning to ___.",
+      "options": [
+        "decided",
+        "discovered",
+        "forgot",
+        "denied"
+      ],
+      "answer": "discovered",
+      "explanationVi": "Đoạn D: “They found out that sticky rice with mango”. find out = phát hiện ra.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "They found out that sticky rice with mango"
+      }
+    },
+    {
+      "key": "g11-u04-r-06",
+      "type": "mcq",
+      "prompt": "What does the girl from Laos mean?",
+      "options": [
+        "She doesn't like politics.",
+        "Presidents should learn to cook with young people.",
+        "ASEAN is about ordinary people too.",
+        "Presidents should cook more."
+      ],
+      "answer": "ASEAN is about ordinary people too.",
+      "explanationVi": "Đoạn D: “I used to think ASEAN was for presidents”. Trước cô nghĩ ASEAN chỉ là việc của lãnh đạo, giờ cô thấy nó gắn với người trẻ bình thường.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I used to think ASEAN was for presidents"
+      }
+    },
+    {
+      "key": "g11-u04-r-07",
+      "type": "sentence_completion",
+      "prompt": "ASEAN was founded in ___ by five countries.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Bangkok",
+        "1967"
+      ],
+      "explanationVi": "Đoạn B: “ASEAN was founded in Bangkok in August 1967”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "ASEAN was founded in Bangkok in August 1967"
+      }
+    },
+    {
+      "key": "g11-u04-r-08",
+      "type": "sentence_completion",
+      "prompt": "Every team at the camp had to use ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "rice"
+      ],
+      "explanationVi": "Đoạn C: “every team had to use rice”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "every team had to use rice"
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 3,
+  "slug": "g9-u03-reading",
+  "title": "Đọc hiểu: The to-do list that got shorter",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The to-do list that got shorter",
+    "introVi": "Bạn Trang học cách sắp xếp thời gian.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Last October, Trang had a list of nineteen things to do before Friday. She had two tests, a presentation, piano practice and a cousin's birthday party. On Wednesday night, she sat in front of her desk and couldn't start anything. Then she began to cry."
+      },
+      {
+        "label": "B",
+        "text": "Her school counsellor, Ms Hoa, didn't tell her to work harder. She gave Trang three coloured pens. “Red is for things you must do this week,” she said. “Blue is for things you can do later. Green is for things that make you feel good.” Trang was surprised to see only five red lines. There was no green at all."
+      },
+      {
+        "label": "C",
+        "text": "“If you want to do well, you must rest,” Ms Hoa explained. “If you work for fifty minutes, you should take a break for ten. And you may ask for help. It isn't a sign of weakness.” Trang asked her brother to help with her slides and told her piano teacher that she needed one week off."
+      },
+      {
+        "label": "D",
+        "text": "She passed both tests. She still uses the three pens, and now she also helps younger students with their lists. Her first question is always the same: “Where is your green?”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "counsellor",
+        "pos": "n",
+        "ipa": "/ˈkaʊnsələ(r)/",
+        "meaningVi": "chuyên viên tư vấn",
+        "example": {
+          "ref": "B",
+          "quote": "Her school counsellor"
+        }
+      },
+      {
+        "term": "presentation",
+        "pos": "n",
+        "ipa": "/ˌpreznˈteɪʃn/",
+        "meaningVi": "bài thuyết trình",
+        "example": {
+          "ref": "A",
+          "quote": "two tests, a presentation"
+        }
+      },
+      {
+        "term": "take a break",
+        "pos": "v",
+        "meaningVi": "nghỉ giải lao",
+        "example": {
+          "ref": "C",
+          "quote": "you should take a break for ten"
+        }
+      },
+      {
+        "term": "weakness",
+        "pos": "n",
+        "ipa": "/ˈwiːknəs/",
+        "meaningVi": "sự yếu đuối",
+        "example": {
+          "ref": "C",
+          "quote": "It isn't a sign of weakness"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "If + S + V, S + must / should / may / can + V",
+        "explanationVi": "Câu điều kiện loại 1 có thể dùng động từ khuyết thiếu thay cho will.",
+        "example": {
+          "ref": "C",
+          "quote": "If you want to do well, you must rest"
+        },
+        "moreEn": "If you feel stressed, you should talk to someone."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 3: Healthy Living for Teens, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u03-r-01",
+      "type": "mcq",
+      "prompt": "Ms Hoa told Trang to study more.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “didn't tell her to work harder”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "didn't tell her to work harder"
+      }
+    },
+    {
+      "key": "g9-u03-r-02",
+      "type": "mcq",
+      "prompt": "Trang missed piano for a week.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “told her piano teacher that she needed one week off”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "told her piano teacher that she needed one week off"
+      }
+    },
+    {
+      "key": "g9-u03-r-03",
+      "type": "mcq",
+      "prompt": "What does green stand for?",
+      "options": [
+        "Things that make Trang happy",
+        "Things to do this week",
+        "Things she doesn't like",
+        "Things to do later"
+      ],
+      "answer": "Things that make Trang happy",
+      "explanationVi": "Đoạn B: “Green is for things that make you feel good”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Green is for things that make you feel good"
+      }
+    },
+    {
+      "key": "g9-u03-r-04",
+      "type": "mcq",
+      "prompt": "Why was there no green on Trang's list?",
+      "options": [
+        "She didn't like green.",
+        "She had finished everything.",
+        "She didn't plan any time to relax.",
+        "She had already finished all the green things."
+      ],
+      "answer": "She didn't plan any time to relax.",
+      "explanationVi": "Đoạn B: “There was no green at all”. Xanh lá là việc giúp thấy vui, mà Trang chỉ ghi toàn việc phải làm.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "There was no green at all"
+      }
+    },
+    {
+      "key": "g9-u03-r-05",
+      "type": "mcq",
+      "prompt": "What is the main message of the text?",
+      "options": [
+        "Students should do more homework in the evening.",
+        "Students should have fewer tests.",
+        "Coloured pens are cheap.",
+        "Good planning includes time to rest."
+      ],
+      "answer": "Good planning includes time to rest.",
+      "explanationVi": "Bài học của cô Hoa: phân loại việc và nhớ nghỉ ngơi.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g9-u03-r-06",
+      "type": "sentence_completion",
+      "prompt": "Trang had only ___ things that she had to do that week.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "five",
+        "5"
+      ],
+      "explanationVi": "Đoạn B: “Trang was surprised to see only five red lines”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Trang was surprised to see only five red lines"
+      }
+    },
+    {
+      "key": "g9-u03-r-07",
+      "type": "sentence_completion",
+      "prompt": "Trang's ___ helped her with her slides.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "brother"
+      ],
+      "explanationVi": "Đoạn C: “Trang asked her brother to help with her slides”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Trang asked her brother to help with her slides"
+      }
+    }
+  ]
+}

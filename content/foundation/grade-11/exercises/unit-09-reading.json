@@ -1,0 +1,267 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 9,
+  "slug": "g11-u09-reading",
+  "title": "Đọc hiểu: The bench",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The bench",
+    "introVi": "Một chiếc ghế trên sân trường và nạn cô lập bạn bè.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Bullying is not always loud. Sometimes it is an empty chair on both sides of you at lunch. Ha My knows this well. In Grade 9, a rumour spread about her, and for three months hardly anyone spoke to her. She didn't tell her parents because she thought they would worry. As a result, nobody knew why her marks were falling."
+      },
+      {
+        "label": "B",
+        "text": "When she moved to upper secondary school, she persuaded the student council to try something she had read about: a friendship bench. It is an ordinary bench, painted orange, in the middle of the yard. If you sit on it, you are telling others that you would like some company. Twenty student volunteers were trained to notice and to listen."
+      },
+      {
+        "label": "C",
+        "text": "For the first two weeks, the bench stayed empty. Sitting there meant admitting that you were lonely. Therefore, the volunteers changed the plan. They sat on it themselves, played cards and invited anyone who walked past. Soon it was simply the place where people talked. Although some students still made jokes about it, the number of reports of bullying went down by half in a year."
+      },
+      {
+        "label": "D",
+        "text": "A bench can't solve everything. Serious cases go to the school counsellor, and online bullying, in particular, is harder to see. However, My believes that it has changed one important thing. “In Grade 9, plenty of people felt sorry for me,” she says. “They told me later. The problem wasn't that they didn't care. They didn't know what to do. Now they know: sit down.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "bullying",
+        "pos": "n",
+        "ipa": "/ˈbʊliɪŋ/",
+        "meaningVi": "nạn bắt nạt",
+        "example": {
+          "ref": "A",
+          "quote": "Bullying is not always loud"
+        }
+      },
+      {
+        "term": "rumour",
+        "pos": "n",
+        "ipa": "/ˈruːmə(r)/",
+        "meaningVi": "tin đồn",
+        "example": {
+          "ref": "A",
+          "quote": "a rumour spread about her"
+        }
+      },
+      {
+        "term": "lonely",
+        "pos": "adj",
+        "ipa": "/ˈləʊnli/",
+        "meaningVi": "cô đơn",
+        "example": {
+          "ref": "C",
+          "quote": "you were lonely"
+        }
+      },
+      {
+        "term": "volunteer",
+        "pos": "n",
+        "ipa": "/ˌvɒlənˈtɪə(r)/",
+        "meaningVi": "tình nguyện viên",
+        "example": {
+          "ref": "B",
+          "quote": "Twenty student volunteers"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "As a result, / Therefore, / However, + S + V",
+        "explanationVi": "Từ nối giữa hai câu: kết quả (as a result, therefore) hoặc tương phản (however). Sau từ nối có dấu phẩy.",
+        "example": {
+          "ref": "C",
+          "quote": "Therefore, the volunteers changed the plan"
+        },
+        "moreEn": "He was afraid. However, he told a teacher."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 9: Social Issues, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u09-r-01",
+      "type": "mcq",
+      "prompt": "What does the empty chair in paragraph A show?",
+      "options": [
+        "My preferred to eat alone.",
+        "There are not enough students to fill the canteen.",
+        "Being left out can be a kind of bullying.",
+        "The school has too many chairs."
+      ],
+      "answer": "Being left out can be a kind of bullying.",
+      "explanationVi": "Đoạn A: “Sometimes it is an empty chair on both sides of you at lunch”. Không ai ngồi cạnh cũng là một kiểu bắt nạt: cô lập.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "Sometimes it is an empty chair on both sides of you at lunch"
+      }
+    },
+    {
+      "key": "g11-u09-r-02",
+      "type": "mcq",
+      "prompt": "Why didn't My tell her parents?",
+      "options": [
+        "She didn't want them to worry.",
+        "They already knew.",
+        "They were abroad.",
+        "They were angry about her marks."
+      ],
+      "answer": "She didn't want them to worry.",
+      "explanationVi": "Đoạn A: “because she thought they would worry”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "because she thought they would worry"
+      }
+    },
+    {
+      "key": "g11-u09-r-03",
+      "type": "mcq",
+      "prompt": "What does it mean when somebody sits on the bench?",
+      "options": [
+        "They have broken a rule.",
+        "They are waiting for a teacher.",
+        "They want to be alone.",
+        "They want someone to talk to."
+      ],
+      "answer": "They want someone to talk to.",
+      "explanationVi": "Đoạn B: “you would like some company”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "you would like some company"
+      }
+    },
+    {
+      "key": "g11-u09-r-04",
+      "type": "mcq",
+      "prompt": "Why was the bench empty at first?",
+      "options": [
+        "It was far from the yard.",
+        "Students were embarrassed to use it.",
+        "Teachers didn't allow students to sit on it.",
+        "It was freshly painted."
+      ],
+      "answer": "Students were embarrassed to use it.",
+      "explanationVi": "Đoạn C: “Sitting there meant admitting that you were lonely”. Ngồi vào ghế chẳng khác nào thừa nhận mình cô đơn, nên các bạn ngại.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Sitting there meant admitting that you were lonely"
+      }
+    },
+    {
+      "key": "g11-u09-r-05",
+      "type": "mcq",
+      "prompt": "The word “company” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "a business",
+        "a team leader",
+        "advice",
+        "someone to be with"
+      ],
+      "answer": "someone to be with",
+      "explanationVi": "Đoạn B: “you would like some company”. company ở đây là sự bầu bạn, có người ở bên.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "you would like some company"
+      }
+    },
+    {
+      "key": "g11-u09-r-06",
+      "type": "mcq",
+      "prompt": "What does My think was the problem in Grade 9?",
+      "options": [
+        "Nobody cared about her.",
+        "Nobody in her class felt sorry for her at that time.",
+        "People cared but didn't know how to help.",
+        "Teachers were too strict."
+      ],
+      "answer": "People cared but didn't know how to help.",
+      "explanationVi": "Đoạn D: “They didn't know what to do”. Các bạn có thương, chỉ là không biết phải làm gì.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "They didn't know what to do"
+      }
+    },
+    {
+      "key": "g11-u09-r-07",
+      "type": "sentence_completion",
+      "prompt": "The bench is painted ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "orange"
+      ],
+      "explanationVi": "Đoạn B: “painted orange”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "painted orange"
+      }
+    },
+    {
+      "key": "g11-u09-r-08",
+      "type": "sentence_completion",
+      "prompt": "Reports of bullying went down by ___ in a year.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "half"
+      ],
+      "explanationVi": "Đoạn C: “went down by half in a year”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "went down by half in a year"
+      }
+    }
+  ]
+}

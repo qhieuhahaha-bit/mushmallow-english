@@ -1,0 +1,270 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 1,
+  "slug": "g12-u01-reading",
+  "title": "Đọc hiểu: The woman who counted steps",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The woman who counted steps",
+    "introVi": "Cuộc đời một nữ hộ sinh vùng cao (nhân vật hư cấu).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The path from the health station in Ta Lung to the furthest village is 11,200 steps long. Mrs Vang Thi Mai knew this because she had counted them, usually at night and often in the rain. For thirty-four years, she was the only midwife in the valley."
+      },
+      {
+        "label": "B",
+        "text": "She was born in 1958, the third of seven children. When she was nine, her mother died while she was giving birth, because the nearest doctor was a day's walk away. Mai decided then what she was going to do. She was the first girl in her village to finish secondary school, and in 1979 she came back with a small bag of instruments and a certificate."
+      },
+      {
+        "label": "C",
+        "text": "At first, nobody opened the door to her. People trusted old customs more than a young woman with scissors. One stormy night in her second year, she was drying her shoes by the fire when a man shouted from the yard. His wife had been in pain for two days. Mai ran the whole way. Mother and baby survived, and the baby was named Mai. After that, the doors were open."
+      },
+      {
+        "label": "D",
+        "text": "By the time she retired in 2013, she had delivered 1,436 babies and had not lost a single mother in the last twenty years. A road has replaced the path, and an ambulance now covers the distance in twelve minutes. When a journalist asked whether she felt sad that nobody needed her long walks any more, she looked surprised. “That,” she said, “was what I was walking towards.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "midwife",
+        "pos": "n",
+        "ipa": "/ˈmɪdwaɪf/",
+        "meaningVi": "nữ hộ sinh, bà đỡ",
+        "example": {
+          "ref": "A",
+          "quote": "the only midwife in the valley"
+        }
+      },
+      {
+        "term": "certificate",
+        "pos": "n",
+        "ipa": "/səˈtɪfɪkət/",
+        "meaningVi": "chứng chỉ",
+        "example": {
+          "ref": "B",
+          "quote": "a certificate"
+        }
+      },
+      {
+        "term": "survive",
+        "pos": "v",
+        "ipa": "/səˈvaɪv/",
+        "meaningVi": "sống sót",
+        "example": {
+          "ref": "C",
+          "quote": "Mother and baby survived"
+        }
+      },
+      {
+        "term": "retire",
+        "pos": "v",
+        "ipa": "/rɪˈtaɪə(r)/",
+        "meaningVi": "nghỉ hưu",
+        "example": {
+          "ref": "D",
+          "quote": "By the time she retired"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "was / were + V-ing + when + quá khứ đơn",
+        "explanationVi": "Quá khứ tiếp diễn cho việc đang diễn ra, quá khứ đơn cho việc xen vào.",
+        "example": {
+          "ref": "C",
+          "quote": "she was drying her shoes by the fire when a man shouted from the yard"
+        },
+        "moreEn": "He was studying abroad when the war began."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 1: Life Stories We Admire, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u01-r-01",
+      "type": "mcq",
+      "prompt": "Why did Mai decide to become a midwife?",
+      "options": [
+        "Her father was a doctor.",
+        "A doctor in the next village advised her to.",
+        "A journalist advised her.",
+        "Her mother died in childbirth."
+      ],
+      "answer": "Her mother died in childbirth.",
+      "explanationVi": "Đoạn B: “her mother died while she was giving birth”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "her mother died while she was giving birth"
+      }
+    },
+    {
+      "key": "g12-u01-r-02",
+      "type": "mcq",
+      "prompt": "Why didn't people open the door to Mai at first?",
+      "options": [
+        "They were afraid of the storm.",
+        "They didn't trust modern methods.",
+        "They had already called the doctor from another village.",
+        "They disliked her family."
+      ],
+      "answer": "They didn't trust modern methods.",
+      "explanationVi": "Đoạn C: “People trusted old customs more than a young woman with scissors”. Người dân tin tục lệ cũ hơn cách đỡ đẻ mới.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "People trusted old customs more than a young woman with scissors"
+      }
+    },
+    {
+      "key": "g12-u01-r-03",
+      "type": "mcq",
+      "prompt": "The word “them” in paragraph A refers to ___.",
+      "options": [
+        "the villages",
+        "the children",
+        "the steps",
+        "the nights"
+      ],
+      "answer": "the steps",
+      "explanationVi": "Đoạn A: “she had counted them”. “them” là 11.200 bước chân được nói ở câu đầu.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "she had counted them"
+      }
+    },
+    {
+      "key": "g12-u01-r-04",
+      "type": "mcq",
+      "prompt": "The word “covers” in paragraph D is closest in meaning to ___.",
+      "options": [
+        "travels",
+        "protects",
+        "reports",
+        "hides"
+      ],
+      "answer": "travels",
+      "explanationVi": "Đoạn D: “covers the distance in twelve minutes”. cover a distance = đi hết một quãng đường.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "covers the distance in twelve minutes"
+      }
+    },
+    {
+      "key": "g12-u01-r-05",
+      "type": "mcq",
+      "prompt": "Which of the following is NOT true about Mai?",
+      "options": [
+        "She came back to work in 1979.",
+        "She worked for thirty-four years.",
+        "She finished secondary school.",
+        "She was the oldest child in her family."
+      ],
+      "answer": "She was the oldest child in her family.",
+      "explanationVi": "Đoạn B: “the third of seven children”. Bà là con thứ ba trong bảy người con.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "the third of seven children"
+      }
+    },
+    {
+      "key": "g12-u01-r-06",
+      "type": "mcq",
+      "prompt": "What can be inferred from Mai's last words?",
+      "options": [
+        "She is sad that nobody needs her any more.",
+        "Better health care was always her goal.",
+        "She doesn't like the new road.",
+        "She wants to walk again."
+      ],
+      "answer": "Better health care was always her goal.",
+      "explanationVi": "Đoạn D: “That,’ she said, ‘was what I was walking towards”. Điều bà mong suốt đời là người dân không còn cần những chuyến đi bộ ấy.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "That,” she said, “was what I was walking towards"
+      }
+    },
+    {
+      "key": "g12-u01-r-07",
+      "type": "mcq",
+      "prompt": "What made people change their minds about Mai?",
+      "options": [
+        "She saved a woman and her baby.",
+        "She walked to their houses every day for a year.",
+        "She built a road.",
+        "She counted the steps."
+      ],
+      "answer": "She saved a woman and her baby.",
+      "explanationVi": "Đoạn C: “Mother and baby survived”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Mother and baby survived"
+      }
+    },
+    {
+      "key": "g12-u01-r-08",
+      "type": "sentence_completion",
+      "prompt": "The nearest doctor was a day's ___ away.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "walk"
+      ],
+      "explanationVi": "Đoạn B: “the nearest doctor was a day's walk away”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "the nearest doctor was a day's walk away"
+      }
+    }
+  ]
+}

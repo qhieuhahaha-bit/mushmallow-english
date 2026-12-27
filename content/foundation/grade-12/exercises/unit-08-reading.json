@@ -1,0 +1,273 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 8,
+  "slug": "g12-u08-reading",
+  "title": "Đọc hiểu: The animal nobody has seen",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The animal nobody has seen",
+    "introVi": "Sao la, “kì lân châu Á”.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In 1992, scientists who were surveying the forests of Vu Quang, near the border between Viet Nam and Laos, saw something odd on the walls of hunters' houses. It was a pair of long, almost straight horns that didn't belong to any animal they knew. That was how the outside world learned about the saola."
+      },
+      {
+        "label": "B",
+        "text": "Few large mammals have been discovered in modern times, and few are so mysterious. People call the saola the Asian unicorn, although it has two horns. No biologist has ever reported seeing one in the wild. Almost everything we know comes from local people, from animals that were caught and soon died, and from a handful of photos. The most recent was taken by an automatic camera in 2013."
+      },
+      {
+        "label": "C",
+        "text": "The saola is critically endangered. Hunters don't usually want it. They set wire snares for wild pigs and deer, and the saola walks into them as well. Rangers have removed many thousands of snares from the forests, but a snare costs almost nothing and takes minutes to make. Unless new ones stop appearing, removing the old ones will never be enough."
+      },
+      {
+        "label": "D",
+        "text": "Conservationists are now searching in a different way. They collect water and leeches, small animals that drink blood, and test them for saola DNA. If any saolas are found, the plan is to bring them to a breeding centre, provided that enough are left. Some people ask whether it makes sense to spend so much on an animal that may already be gone. One ranger has a reply. “I look for it as if it were behind the next tree,” he says. “If we stop looking, it certainly won't be.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "endangered",
+        "pos": "adj",
+        "ipa": "/ɪnˈdeɪndʒəd/",
+        "meaningVi": "có nguy cơ tuyệt chủng",
+        "example": {
+          "ref": "C",
+          "quote": "critically endangered"
+        }
+      },
+      {
+        "term": "snare",
+        "pos": "n",
+        "ipa": "/sneə(r)/",
+        "meaningVi": "cái bẫy dây",
+        "example": {
+          "ref": "C",
+          "quote": "They set wire snares"
+        }
+      },
+      {
+        "term": "conservationist",
+        "pos": "n",
+        "ipa": "/ˌkɒnsəˈveɪʃənɪst/",
+        "meaningVi": "nhà bảo tồn",
+        "example": {
+          "ref": "D",
+          "quote": "Conservationists are now searching"
+        }
+      },
+      {
+        "term": "breeding centre",
+        "pos": "n",
+        "meaningVi": "trung tâm nhân giống",
+        "example": {
+          "ref": "D",
+          "quote": "bring them to a breeding centre"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "unless / provided that + S + V · as if + S + were",
+        "explanationVi": "Mệnh đề điều kiện: unless (trừ khi), provided that (miễn là). as if: như thể.",
+        "example": {
+          "ref": "C",
+          "quote": "Unless new ones stop appearing, removing the old ones will never be enough"
+        },
+        "moreEn": "You can visit the park provided that you follow the rules."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 8: Wildlife Conservation, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "WWF – Saola",
+        "url": "https://www.worldwildlife.org/species/saola/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u08-r-01",
+      "type": "mcq",
+      "prompt": "How did scientists first learn about the saola?",
+      "options": [
+        "They found it in a zoo.",
+        "They were shown one by hunters in the forest of Laos.",
+        "They saw its horns in hunters' houses.",
+        "They read about it in a book."
+      ],
+      "answer": "They saw its horns in hunters' houses.",
+      "explanationVi": "Đoạn A: “It was a pair of long, almost straight horns”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "It was a pair of long, almost straight horns"
+      }
+    },
+    {
+      "key": "g12-u08-r-02",
+      "type": "mcq",
+      "prompt": "Why is the name “Asian unicorn” a little strange?",
+      "options": [
+        "The saola has two horns.",
+        "It looks like a pig.",
+        "It doesn't live in Asia.",
+        "It has no horns."
+      ],
+      "answer": "The saola has two horns.",
+      "explanationVi": "Đoạn B: “although it has two horns”. Kì lân (unicorn) chỉ có một sừng.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "although it has two horns"
+      }
+    },
+    {
+      "key": "g12-u08-r-03",
+      "type": "mcq",
+      "prompt": "The phrase “a handful of” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "beautiful",
+        "old",
+        "a large collection of",
+        "a small number of"
+      ],
+      "answer": "a small number of",
+      "explanationVi": "Đoạn B: “a handful of photos”. a handful of = một số ít.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "a handful of photos"
+      }
+    },
+    {
+      "key": "g12-u08-r-04",
+      "type": "mcq",
+      "prompt": "What is the main danger to the saola?",
+      "options": [
+        "Wild pigs",
+        "Snares set for other animals",
+        "Leeches",
+        "Automatic cameras"
+      ],
+      "answer": "Snares set for other animals",
+      "explanationVi": "Đoạn C: “the saola walks into them as well”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the saola walks into them as well"
+      }
+    },
+    {
+      "key": "g12-u08-r-05",
+      "type": "mcq",
+      "prompt": "The word “ones” in “Unless new ones stop appearing” refers to ___.",
+      "options": [
+        "rangers",
+        "forests",
+        "snares",
+        "deer"
+      ],
+      "answer": "snares",
+      "explanationVi": "Đoạn C: “Unless new ones stop appearing”. “ones” thay cho snares (bẫy dây) ở các câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Unless new ones stop appearing"
+      }
+    },
+    {
+      "key": "g12-u08-r-06",
+      "type": "mcq",
+      "prompt": "Why do conservationists collect leeches?",
+      "options": [
+        "To look for saola DNA",
+        "To feed the saolas",
+        "To protect the saola from diseases",
+        "To clean the water"
+      ],
+      "answer": "To look for saola DNA",
+      "explanationVi": "Đoạn D: “test them for saola DNA”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "test them for saola DNA"
+      }
+    },
+    {
+      "key": "g12-u08-r-07",
+      "type": "mcq",
+      "prompt": "What does the ranger believe?",
+      "options": [
+        "The search costs too little.",
+        "We must not give up.",
+        "The saola lives behind his house.",
+        "The saola is easy to find."
+      ],
+      "answer": "We must not give up.",
+      "explanationVi": "Đoạn D: “If we stop looking, it certainly won't be”. Còn tìm thì còn hi vọng, ngừng tìm thì chắc chắn không còn.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "If we stop looking, it certainly won't be"
+      }
+    },
+    {
+      "key": "g12-u08-r-08",
+      "type": "sentence_completion",
+      "prompt": "The last photo of a saola was taken in ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "2013"
+      ],
+      "explanationVi": "Đoạn B: “The most recent was taken by an automatic camera in 2013”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The most recent was taken by an automatic camera in 2013"
+      }
+    }
+  ]
+}

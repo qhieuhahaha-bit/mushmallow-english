@@ -1,0 +1,266 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 2,
+  "slug": "g11-u02-reading",
+  "title": "Đọc hiểu: The translator",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The translator",
+    "introVi": "Một học sinh 16 tuổi làm “phiên dịch” giữa bà và em trai.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "At dinner in Gia Bao's house, three languages are spoken, and all of them are Vietnamese. His grandmother uses proverbs. His parents talk about work. His twelve-year-old brother uses words that he learnt from games. Bao, who is 16, sits in the middle and translates."
+      },
+      {
+        "label": "B",
+        "text": "The trouble usually starts with small things. His grandmother believes that children must not wear hats at the table and ought to finish every grain of rice. His brother thinks these rules make no sense. One evening, the boy said that something was “so sick”, and his grandmother went to find the medicine. Everyone laughed except her. She left the table early, and Bao understood that she was hurt."
+      },
+      {
+        "label": "C",
+        "text": "The next day, he had an idea. Each Sunday, one person teaches the others three expressions from their own time. The others have to use them correctly during the week. His grandmother's first lesson included a proverb about ants that fill their nest little by little. His brother uses it now whenever he saves money for a new game."
+      },
+      {
+        "label": "D",
+        "text": "There are still arguments. Bao's parents don't always agree with his grandmother, and his brother still wears his hat. But the family has learnt to ask “What do you mean?” before saying “You're wrong.” Last week, his grandmother looked at a new motorbike on TV. “So sick,” she said calmly, and finished her rice."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "proverb",
+        "pos": "n",
+        "ipa": "/ˈprɒvɜːb/",
+        "meaningVi": "tục ngữ",
+        "example": {
+          "ref": "A",
+          "quote": "His grandmother uses proverbs"
+        }
+      },
+      {
+        "term": "make sense",
+        "pos": "v",
+        "meaningVi": "hợp lí, có nghĩa",
+        "example": {
+          "ref": "B",
+          "quote": "these rules make no sense"
+        }
+      },
+      {
+        "term": "expression",
+        "pos": "n",
+        "ipa": "/ɪkˈspreʃn/",
+        "meaningVi": "cách nói",
+        "example": {
+          "ref": "C",
+          "quote": "three expressions from their own time"
+        }
+      },
+      {
+        "term": "argument",
+        "pos": "n",
+        "ipa": "/ˈɑːɡjumənt/",
+        "meaningVi": "cuộc tranh cãi",
+        "example": {
+          "ref": "D",
+          "quote": "There are still arguments"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "must / have to / ought to / should + V",
+        "explanationVi": "Nghĩa vụ và lời khuyên: must và have to (bắt buộc), ought to và should (nên). must not khác don't have to.",
+        "example": {
+          "ref": "C",
+          "quote": "The others have to use them correctly"
+        },
+        "moreEn": "You don't have to agree with me."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 2: The Generation Gap, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u02-r-01",
+      "type": "mcq",
+      "prompt": "What does the writer mean by “three languages” in paragraph A?",
+      "options": [
+        "Each generation speaks in its own way.",
+        "Bao studies foreign languages.",
+        "The family comes from three countries.",
+        "They watch foreign films."
+      ],
+      "answer": "Each generation speaks in its own way.",
+      "explanationVi": "Đoạn A: “all of them are Vietnamese”. Cả nhà đều nói tiếng Việt, nhưng mỗi thế hệ dùng từ ngữ khác nhau.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "all of them are Vietnamese"
+      }
+    },
+    {
+      "key": "g11-u02-r-02",
+      "type": "mcq",
+      "prompt": "Why did the grandmother go to find the medicine?",
+      "options": [
+        "She had a headache.",
+        "She had a bad headache that evening after dinner.",
+        "She misunderstood her grandson.",
+        "The food was bad."
+      ],
+      "answer": "She misunderstood her grandson.",
+      "explanationVi": "Đoạn B: “said that something was ‘so sick’” “So sick” là tiếng lóng nghĩa là “rất hay”, bà lại hiểu là bị ốm.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "said that something was “so sick”"
+      }
+    },
+    {
+      "key": "g11-u02-r-03",
+      "type": "mcq",
+      "prompt": "The word “hurt” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "bored",
+        "injured",
+        "hungry",
+        "upset"
+      ],
+      "answer": "upset",
+      "explanationVi": "Đoạn B: “Bao understood that she was hurt”. Ở đây hurt là buồn, tổn thương trong lòng, không phải bị thương.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Bao understood that she was hurt"
+      }
+    },
+    {
+      "key": "g11-u02-r-04",
+      "type": "mcq",
+      "prompt": "What was Bao's idea?",
+      "options": [
+        "They cook together on Sundays.",
+        "Family members teach each other expressions.",
+        "The children teach their grandmother computer games.",
+        "His brother must stop playing games."
+      ],
+      "answer": "Family members teach each other expressions.",
+      "explanationVi": "Đoạn C: “one person teaches the others three expressions”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "one person teaches the others three expressions"
+      }
+    },
+    {
+      "key": "g11-u02-r-05",
+      "type": "mcq",
+      "prompt": "When does the brother use his grandmother's proverb?",
+      "options": [
+        "When he saves money",
+        "When he eats rice",
+        "When he is late",
+        "When he sees ants"
+      ],
+      "answer": "When he saves money",
+      "explanationVi": "Đoạn C: “whenever he saves money for a new game”. Kiến tha lâu đầy tổ: để dành từng chút một.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "whenever he saves money for a new game"
+      }
+    },
+    {
+      "key": "g11-u02-r-06",
+      "type": "mcq",
+      "prompt": "What does the last paragraph suggest?",
+      "options": [
+        "The family no longer argues.",
+        "The grandmother wants to buy a motorbike.",
+        "The family understands each other better.",
+        "The brother has given up his hat."
+      ],
+      "answer": "The family understands each other better.",
+      "explanationVi": "Đoạn D: “the family has learnt to ask ‘What do you mean?’” Vẫn có tranh cãi, nhưng họ biết hỏi trước khi phán xét.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "the family has learnt to ask “What do you mean?”"
+      }
+    },
+    {
+      "key": "g11-u02-r-07",
+      "type": "sentence_completion",
+      "prompt": "According to his grandmother, children ought to finish every grain of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "rice"
+      ],
+      "explanationVi": "Đoạn B: “ought to finish every grain of rice”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "ought to finish every grain of rice"
+      }
+    },
+    {
+      "key": "g11-u02-r-08",
+      "type": "sentence_completion",
+      "prompt": "The proverb is about ___ that fill their nest.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "ants"
+      ],
+      "explanationVi": "Đoạn C: “a proverb about ants that fill their nest”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "a proverb about ants that fill their nest"
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 3,
+  "slug": "g8-u03-reading",
+  "title": "Đọc hiểu: No likes for a week",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "No likes for a week",
+    "introVi": "Một tuần không mạng xã hội của lớp 8B.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Do you check your phone as soon as you wake up? Most students in Class 8B did, so their teacher gave them a challenge: no social media for seven days."
+      },
+      {
+        "label": "B",
+        "text": "The first two days were the hardest. “I opened my bag fifty times, but my phone wasn't there,” says Nhi. Some students felt bored, and others worried about missing news from their friends. Two students gave up on Tuesday."
+      },
+      {
+        "label": "C",
+        "text": "By Thursday, things were different. Huy finished a book for the first time in a year. Nhi and her sister cooked dinner together, and they talked for two hours. “I usually look at photos of other girls and feel bad about myself,” she says. “That week, I didn't think about it.”"
+      },
+      {
+        "label": "D",
+        "text": "At the end of the week, twenty-six of the thirty students were still in the challenge. Did they delete their accounts? No. Social media helps them with schoolwork and clubs, so they don't want to stop using it. But they now have a class rule: no phones after 9 p.m., and nobody has to answer a message at once."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "challenge",
+        "pos": "n",
+        "ipa": "/ˈtʃælɪndʒ/",
+        "meaningVi": "thử thách",
+        "example": {
+          "ref": "A",
+          "quote": "gave them a challenge"
+        }
+      },
+      {
+        "term": "give up",
+        "pos": "v",
+        "meaningVi": "bỏ cuộc",
+        "example": {
+          "ref": "B",
+          "quote": "Two students gave up"
+        }
+      },
+      {
+        "term": "delete",
+        "pos": "v",
+        "ipa": "/dɪˈliːt/",
+        "meaningVi": "xoá",
+        "example": {
+          "ref": "D",
+          "quote": "Did they delete their accounts?"
+        }
+      },
+      {
+        "term": "account",
+        "pos": "n",
+        "ipa": "/əˈkaʊnt/",
+        "meaningVi": "tài khoản",
+        "example": {
+          "ref": "D",
+          "quote": "delete their accounts"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + V, but / so / and + S + V",
+        "explanationVi": "Câu ghép: hai vế đầy đủ nối bằng liên từ, trước liên từ có dấu phẩy.",
+        "example": {
+          "ref": "D",
+          "quote": "Social media helps them with schoolwork and clubs, so they don't want to stop using it"
+        },
+        "moreEn": "I was tired, but I finished my homework."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 3: Teenagers, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u03-r-01",
+      "type": "mcq",
+      "prompt": "The challenge was the teacher's idea.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “their teacher gave them a challenge”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "their teacher gave them a challenge"
+      }
+    },
+    {
+      "key": "g8-u03-r-02",
+      "type": "mcq",
+      "prompt": "All the students finished the challenge.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn D: “twenty-six of the thirty students were still in the challenge”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "D",
+        "quote": "twenty-six of the thirty students were still in the challenge"
+      }
+    },
+    {
+      "key": "g8-u03-r-03",
+      "type": "mcq",
+      "prompt": "What did Huy do during the week?",
+      "options": [
+        "He read a whole book.",
+        "He cooked dinner with his sister.",
+        "He cooked dinner."
+      ],
+      "answer": "He read a whole book.",
+      "explanationVi": "Đoạn C: “Huy finished a book for the first time in a year”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "Huy finished a book for the first time in a year"
+      }
+    },
+    {
+      "key": "g8-u03-r-04",
+      "type": "mcq",
+      "prompt": "How did social media sometimes make Nhi feel?",
+      "options": [
+        "Close to her sister",
+        "Unhappy with herself",
+        "Proud of her photos"
+      ],
+      "answer": "Unhappy with herself",
+      "explanationVi": "Đoạn C: “look at photos of other girls and feel bad about myself”. “feel bad about myself”: thấy không hài lòng về bản thân.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "look at photos of other girls and feel bad about myself"
+      }
+    },
+    {
+      "key": "g8-u03-r-05",
+      "type": "mcq",
+      "prompt": "What does the text say about social media?",
+      "options": [
+        "Students should delete all of their accounts at once.",
+        "It is the best way to make friends.",
+        "It is useful, but students should control it."
+      ],
+      "answer": "It is useful, but students should control it.",
+      "explanationVi": "Các bạn vẫn dùng vì có ích, nhưng đặt ra quy định để kiểm soát.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g8-u03-r-06",
+      "type": "sentence_completion",
+      "prompt": "The first two days were the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "hardest"
+      ],
+      "explanationVi": "Đoạn B: “The first two days were the hardest”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The first two days were the hardest"
+      }
+    },
+    {
+      "key": "g8-u03-r-07",
+      "type": "sentence_completion",
+      "prompt": "Now the students don't use their phones after ___ p.m.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "nine",
+        "9"
+      ],
+      "explanationVi": "Đoạn D: “no phones after 9 p.m.”",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "no phones after 9 p.m."
+      }
+    }
+  ]
+}

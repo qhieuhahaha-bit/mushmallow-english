@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 11,
+  "slug": "g8-u11-reading",
+  "title": "Đọc hiểu: The glove that talks",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The glove that talks",
+    "introVi": "Một phát minh của học sinh giúp người khiếm thính.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "At the National Science Fair last month, a crowd of people stood around a small table. On it, there was a black glove with wires and tiny sensors. When the inventor, 14-year-old Quoc Bao, put it on and moved his fingers, a voice from his phone said, “Hello. How are you?”"
+      },
+      {
+        "label": "B",
+        "text": "Bao told us that his cousin was deaf. “She uses sign language, but shopkeepers don't understand her,” he said. He explained that the glove changed hand signs into spoken words. He said that he had only fifty words in the glove at that time, but he was adding new ones every week."
+      },
+      {
+        "label": "C",
+        "text": "The invention wasn't an easy one. Bao said that his first glove was too heavy, and the second one got hot. His science teacher helped him to find smaller sensors. His cousin tested every glove and told him which signs were wrong."
+      },
+      {
+        "label": "D",
+        "text": "One of the judges said that the idea was simple but powerful. The glove won second prize. What did Bao's cousin say about it? She didn't use the glove to answer. She smiled and made a sign with her hand. This time, everybody understood."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "sensor",
+        "pos": "n",
+        "ipa": "/ˈsensə(r)/",
+        "meaningVi": "cảm biến",
+        "example": {
+          "ref": "A",
+          "quote": "tiny sensors"
+        }
+      },
+      {
+        "term": "deaf",
+        "pos": "adj",
+        "ipa": "/def/",
+        "meaningVi": "điếc, khiếm thính",
+        "example": {
+          "ref": "B",
+          "quote": "his cousin was deaf"
+        }
+      },
+      {
+        "term": "sign language",
+        "pos": "n",
+        "meaningVi": "ngôn ngữ kí hiệu",
+        "example": {
+          "ref": "B",
+          "quote": "She uses sign language"
+        }
+      },
+      {
+        "term": "inventor",
+        "pos": "n",
+        "ipa": "/ɪnˈventə(r)/",
+        "meaningVi": "nhà phát minh",
+        "example": {
+          "ref": "A",
+          "quote": "When the inventor"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + said (that) / told + O (that) + S + V (lùi thì)",
+        "explanationVi": "Câu tường thuật: hiện tại đơn lùi về quá khứ đơn; said không đi thẳng với người nghe, told thì có.",
+        "example": {
+          "ref": "B",
+          "quote": "Bao told us that his cousin was deaf"
+        },
+        "moreEn": "She said that she liked the robot."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 11: Science and Technology, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u11-r-01",
+      "type": "mcq",
+      "prompt": "The glove can say thousands of words.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “he had only fifty words in the glove”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "he had only fifty words in the glove"
+      }
+    },
+    {
+      "key": "g8-u11-r-02",
+      "type": "mcq",
+      "prompt": "Bao's cousin helped him to test the gloves.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “His cousin tested every glove”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "His cousin tested every glove"
+      }
+    },
+    {
+      "key": "g8-u11-r-03",
+      "type": "mcq",
+      "prompt": "What does the glove do?",
+      "options": [
+        "It changes signs into speech.",
+        "It teaches people to write.",
+        "It keeps hands warm."
+      ],
+      "answer": "It changes signs into speech.",
+      "explanationVi": "Đoạn B: “the glove changed hand signs into spoken words”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "the glove changed hand signs into spoken words"
+      }
+    },
+    {
+      "key": "g8-u11-r-04",
+      "type": "mcq",
+      "prompt": "What was the problem with the second glove?",
+      "options": [
+        "It was too small.",
+        "It got hot.",
+        "It was too heavy."
+      ],
+      "answer": "It got hot.",
+      "explanationVi": "Đoạn C: “the second one got hot”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the second one got hot"
+      }
+    },
+    {
+      "key": "g8-u11-r-05",
+      "type": "mcq",
+      "prompt": "Why does the writer say “everybody understood” at the end?",
+      "options": [
+        "She said “thank you” in a very loud voice.",
+        "The glove spoke for her.",
+        "Her smile and sign showed she was happy."
+      ],
+      "answer": "Her smile and sign showed she was happy.",
+      "explanationVi": "Đoạn D: “She smiled and made a sign with her hand”. Nụ cười và cử chỉ đã đủ để mọi người hiểu.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "She smiled and made a sign with her hand"
+      }
+    },
+    {
+      "key": "g8-u11-r-06",
+      "type": "sentence_completion",
+      "prompt": "Bao's glove won ___ prize.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "second"
+      ],
+      "explanationVi": "Đoạn D: “The glove won second prize”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "D",
+        "quote": "The glove won second prize"
+      }
+    },
+    {
+      "key": "g8-u11-r-07",
+      "type": "sentence_completion",
+      "prompt": "Bao's science ___ helped him to find smaller sensors.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "teacher"
+      ],
+      "explanationVi": "Đoạn C: “His science teacher helped him to find smaller sensors”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "His science teacher helped him to find smaller sensors"
+      }
+    }
+  ]
+}

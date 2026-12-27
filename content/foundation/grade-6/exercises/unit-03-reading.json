@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 3,
+  "slug": "g6-u03-reading",
+  "title": "Đọc hiểu: My friend next door",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "My friend next door",
+    "introVi": "Bạn Oanh viết về người bạn hàng xóm.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Look at this photo! This is my best friend, Khoa. He's wearing a yellow T-shirt and he's holding his dog, Bin. Khoa lives next door to me, and we go to the same school."
+      },
+      {
+        "label": "B",
+        "text": "Khoa has short black hair and a round face. He wears glasses. He isn't very sporty, but he's kind and creative. He makes toys from old boxes and gives them to the little children in our street. He's also a good listener. When I'm sad, I talk to him, and I always feel better."
+      },
+      {
+        "label": "C",
+        "text": "This week, Khoa is staying with his grandparents in Hue, so I'm looking after Bin. At the moment, Bin is sleeping on my schoolbag! On Sunday, Khoa is coming back, and we're having a picnic by the lake. I'm making his favourite cake now."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "creative",
+        "pos": "adj",
+        "ipa": "/kriˈeɪtɪv/",
+        "meaningVi": "sáng tạo",
+        "example": {
+          "ref": "B",
+          "quote": "he's kind and creative"
+        }
+      },
+      {
+        "term": "good listener",
+        "pos": "n",
+        "meaningVi": "người biết lắng nghe",
+        "example": {
+          "ref": "B",
+          "quote": "a good listener"
+        }
+      },
+      {
+        "term": "look after",
+        "pos": "v",
+        "meaningVi": "chăm sóc, trông nom",
+        "example": {
+          "ref": "C",
+          "quote": "I'm looking after Bin"
+        }
+      },
+      {
+        "term": "at the moment",
+        "pos": "adv",
+        "meaningVi": "ngay lúc này",
+        "example": {
+          "ref": "C",
+          "quote": "At the moment, Bin is sleeping"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + am / is / are + V-ing",
+        "explanationVi": "Hiện tại tiếp diễn: việc đang xảy ra, hoặc kế hoạch đã sắp xếp trong tương lai gần.",
+        "example": {
+          "ref": "C",
+          "quote": "On Sunday, Khoa is coming back"
+        },
+        "moreEn": "We are visiting Hue next week."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u03-r-01",
+      "type": "mcq",
+      "prompt": "Khoa is good at sport.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “He isn't very sporty”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "He isn't very sporty"
+      }
+    },
+    {
+      "key": "g6-u03-r-02",
+      "type": "mcq",
+      "prompt": "Khoa makes toys for children.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “He makes toys from old boxes and gives them to the little children”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "He makes toys from old boxes and gives them to the little children"
+      }
+    },
+    {
+      "key": "g6-u03-r-03",
+      "type": "mcq",
+      "prompt": "Who is Bin?",
+      "options": [
+        "A dog",
+        "A little child",
+        "Khoa's brother"
+      ],
+      "answer": "A dog",
+      "explanationVi": "Đoạn A: “he's holding his dog, Bin”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "he's holding his dog, Bin"
+      }
+    },
+    {
+      "key": "g6-u03-r-04",
+      "type": "mcq",
+      "prompt": "Why does Oanh talk to Khoa when she's sad?",
+      "options": [
+        "He gives her toys.",
+        "He tells funny stories.",
+        "He listens well."
+      ],
+      "answer": "He listens well.",
+      "explanationVi": "Đoạn B: “He's also a good listener”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "He's also a good listener"
+      }
+    },
+    {
+      "key": "g6-u03-r-05",
+      "type": "mcq",
+      "prompt": "What is Bin doing now?",
+      "options": [
+        "Playing with a schoolbag",
+        "Sleeping",
+        "Eating a cake"
+      ],
+      "answer": "Sleeping",
+      "explanationVi": "Đoạn C: “Bin is sleeping on my schoolbag”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Bin is sleeping on my schoolbag"
+      }
+    },
+    {
+      "key": "g6-u03-r-06",
+      "type": "sentence_completion",
+      "prompt": "This week, Khoa is with his ___ in Hue.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "grandparents"
+      ],
+      "explanationVi": "Đoạn C: “Khoa is staying with his grandparents in Hue”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "Khoa is staying with his grandparents in Hue"
+      }
+    },
+    {
+      "key": "g6-u03-r-07",
+      "type": "sentence_completion",
+      "prompt": "On Sunday, the friends are having a ___ by the lake.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "picnic"
+      ],
+      "explanationVi": "Đoạn C: “we're having a picnic by the lake”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "we're having a picnic by the lake"
+      }
+    }
+  ]
+}

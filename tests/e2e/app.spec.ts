@@ -25,6 +25,7 @@ const ROUTES: { path: string; heading: RegExp }[] = [
   { path: "/foundation/7/ipa/g7-ipa-ed-endings", heading: /-ed/ },
   { path: "/foundation/11/ipa/g11-ipa-question-tags", heading: /question tags/ },
   { path: "/foundation/12/stress-rules/g12-stress-exam-strategy", heading: /Exam strategy/ },
+  { path: "/foundation/8/exercises/g8-u07-reading", heading: /The turtle night/ },
   { path: "/foundation/10/exercises/g10-u04-pronunciation", heading: /Trọng âm/ },
   { path: "/ielts/beginner", heading: /IELTS Beginner/ },
   { path: "/ielts/advanced", heading: /IELTS Advanced/ },
@@ -357,6 +358,17 @@ test("a full Reading test numbers questions 1–40 across its passages", async (
   await expect(page.getByText("Đã làm 1/40 câu")).toBeVisible();
   await page.getByRole("tab", { name: /Passage 1/ }).click();
   await expect(page.getByLabel("Câu 8", { exact: true })).toHaveValue("machine");
+});
+
+test("a school unit has a reading text beside its questions, with study notes", async ({ page }) => {
+  await page.goto("/foundation/7/exercises");
+  await page.getByRole("link", { name: /Đọc hiểu: The windmill boy/ }).click();
+  await expect(page.getByRole("article", { name: "Bài đọc" })).toContainText("a wind turbine");
+  await page.getByRole("radiogroup", { name: "Câu 1", exact: true }).getByRole("radio").first().click();
+  await page.getByLabel("Câu 7", { exact: true }).fill("school");
+  await expect(page.getByText("Đã làm 2/7 câu")).toBeVisible();
+  await page.getByRole("button", { name: /Từ vựng & cấu trúc cần lưu ý/ }).click();
+  await expect(page.getByText("tua-bin gió")).toBeVisible();
 });
 
 test("study notes stay folded until the learner opens them", async ({ page }) => {

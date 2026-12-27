@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 6,
+  "slug": "g8-u06-reading",
+  "title": "Đọc hiểu: A home on wheels",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "A home on wheels",
+    "introVi": "Một gia đình sống và học trên chiếc xe tải nhỏ.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Ten-year-old Ella has had more than a hundred neighbours, but she doesn't remember all their names. She lives in a van with her parents and her brother, Jack. They move to a new place every two or three weeks."
+      },
+      {
+        "label": "B",
+        "text": "Her parents work online, and the children study online too. “If the Internet is slow, we will have a lesson on the beach,” their mother says. There isn't much space in the van, so everybody owns only one box of things. When Ella wants a new toy, she must give one away."
+      },
+      {
+        "label": "C",
+        "text": "Life on the road isn't always fun. The children don't have a bathroom of their own, and it is hard to say goodbye to friends. Last winter, the van broke down in the mountains, and they waited two days for help. An old couple gave them soup and a warm bed. “That was my favourite place,” says Jack."
+      },
+      {
+        "label": "D",
+        "text": "What will happen next? “If the children want to go to a normal school, we will stop,” their father says. Ella thinks about it for a second. “Maybe next year,” she answers. “First, I want to see the desert.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "van",
+        "pos": "n",
+        "ipa": "/væn/",
+        "meaningVi": "xe tải nhỏ, xe van",
+        "example": {
+          "ref": "A",
+          "quote": "She lives in a van"
+        }
+      },
+      {
+        "term": "space",
+        "pos": "n",
+        "ipa": "/speɪs/",
+        "meaningVi": "không gian, chỗ trống",
+        "example": {
+          "ref": "B",
+          "quote": "There isn't much space"
+        }
+      },
+      {
+        "term": "break down",
+        "pos": "v",
+        "meaningVi": "(xe) hỏng, chết máy",
+        "example": {
+          "ref": "C",
+          "quote": "the van broke down"
+        }
+      },
+      {
+        "term": "desert",
+        "pos": "n",
+        "ipa": "/ˈdezət/",
+        "meaningVi": "sa mạc",
+        "example": {
+          "ref": "D",
+          "quote": "I want to see the desert"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "If + S + V (hiện tại đơn), S + will + V",
+        "explanationVi": "Câu điều kiện loại 1. Không dùng will ở vế if.",
+        "example": {
+          "ref": "D",
+          "quote": "If the children want to go to a normal school, we will stop"
+        },
+        "moreEn": "If it rains, we will stay at home."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 6: Lifestyles, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u06-r-01",
+      "type": "mcq",
+      "prompt": "The family stays in one place for several months.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “They move to a new place every two or three weeks”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "They move to a new place every two or three weeks"
+      }
+    },
+    {
+      "key": "g8-u06-r-02",
+      "type": "mcq",
+      "prompt": "Everybody in the van has only a few things.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “everybody owns only one box of things”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "everybody owns only one box of things"
+      }
+    },
+    {
+      "key": "g8-u06-r-03",
+      "type": "mcq",
+      "prompt": "What must Ella do when she wants a new toy?",
+      "options": [
+        "Ask her brother",
+        "Give away an old one",
+        "Do online work"
+      ],
+      "answer": "Give away an old one",
+      "explanationVi": "Đoạn B: “she must give one away”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "she must give one away"
+      }
+    },
+    {
+      "key": "g8-u06-r-04",
+      "type": "mcq",
+      "prompt": "Why does Jack call it his “favourite place”?",
+      "options": [
+        "People there were kind to them.",
+        "It was the first place they visited.",
+        "He met many children."
+      ],
+      "answer": "People there were kind to them.",
+      "explanationVi": "Đoạn C: “An old couple gave them soup and a warm bed”. Khi xe hỏng, hai ông bà tốt bụng đã giúp cả nhà.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "An old couple gave them soup and a warm bed"
+      }
+    },
+    {
+      "key": "g8-u06-r-05",
+      "type": "mcq",
+      "prompt": "What does Ella want at the moment?",
+      "options": [
+        "To live with the old couple",
+        "To go to a normal school now",
+        "To keep travelling"
+      ],
+      "answer": "To keep travelling",
+      "explanationVi": "Đoạn D: “First, I want to see the desert”. “First” cho thấy em vẫn muốn đi tiếp đã.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "First, I want to see the desert"
+      }
+    },
+    {
+      "key": "g8-u06-r-06",
+      "type": "sentence_completion",
+      "prompt": "The children study ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "online"
+      ],
+      "explanationVi": "Đoạn B: “the children study online too”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "the children study online too"
+      }
+    },
+    {
+      "key": "g8-u06-r-07",
+      "type": "sentence_completion",
+      "prompt": "Last winter, the van broke down in the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "mountains"
+      ],
+      "explanationVi": "Đoạn C: “the van broke down in the mountains”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the van broke down in the mountains"
+      }
+    }
+  ]
+}

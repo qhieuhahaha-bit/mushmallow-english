@@ -1,0 +1,264 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 1,
+  "slug": "g11-u01-reading",
+  "title": "Đọc hiểu: The stair race",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The stair race",
+    "introVi": "Một cụ bà 81 tuổi leo cầu thang cùng hàng xóm.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When the lift in Mrs Hau's building broke down three years ago, she was 78 and lived on the ninth floor. The repair took five weeks. On the first day, she needed twenty-five minutes and four rests to reach her flat. By the last day, she needed eight minutes and no rests at all."
+      },
+      {
+        "label": "B",
+        "text": "The lift has worked perfectly since then, but Mrs Hau has never gone back to it. She climbs the stairs twice a day and has persuaded eleven neighbours to join her. They have even organised a race, which a teenage boy won and Mrs Hau finished in seventh place, ahead of his father."
+      },
+      {
+        "label": "C",
+        "text": "Doctors are not surprised. Climbing stairs strengthens the heart, the bones and the muscles, and it costs nothing. Dr Minh Ly, who treats elderly patients, warns that people with heart or knee problems should ask for advice first. “But for most of us,” she says, “the danger isn't the stairs. It's the sofa.”"
+      },
+      {
+        "label": "D",
+        "text": "What Mrs Hau values most, however, isn't her health. Before the lift broke down, she knew the names of two neighbours. Now she knows everyone's. People stop to talk on the landings, and somebody has put a bench and some plants on the fifth floor. When she was ill for a week last winter, nine people knocked on her door. “A lift is quick,” she says, “but nobody has ever made a friend in one.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "persuade",
+        "pos": "v",
+        "ipa": "/pəˈsweɪd/",
+        "meaningVi": "thuyết phục",
+        "example": {
+          "ref": "B",
+          "quote": "has persuaded eleven neighbours"
+        }
+      },
+      {
+        "term": "strengthen",
+        "pos": "v",
+        "ipa": "/ˈstreŋkθn/",
+        "meaningVi": "làm cho khoẻ hơn",
+        "example": {
+          "ref": "C",
+          "quote": "strengthens the heart"
+        }
+      },
+      {
+        "term": "muscle",
+        "pos": "n",
+        "ipa": "/ˈmʌsl/",
+        "meaningVi": "cơ bắp",
+        "example": {
+          "ref": "C",
+          "quote": "the bones and the muscles"
+        }
+      },
+      {
+        "term": "break down",
+        "pos": "v",
+        "meaningVi": "hỏng (máy móc)",
+        "example": {
+          "ref": "A",
+          "quote": "the lift in Mrs Hau's building broke down"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "quá khứ đơn (three years ago) / hiện tại hoàn thành (since then, never)",
+        "explanationVi": "Quá khứ đơn cho thời điểm đã xong; hiện tại hoàn thành cho việc kéo dài tới nay.",
+        "example": {
+          "ref": "B",
+          "quote": "The lift has worked perfectly since then"
+        },
+        "moreEn": "I started yoga last year and have felt better since then."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 1: A Long and Healthy Life, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u01-r-01",
+      "type": "mcq",
+      "prompt": "What is the best title for the passage?",
+      "options": [
+        "The dangers of climbing stairs",
+        "Why old people need lifts",
+        "Why every tall building needs a modern lift",
+        "How a broken lift changed a building"
+      ],
+      "answer": "How a broken lift changed a building",
+      "explanationVi": "Thang máy hỏng khiến bà Hậu và hàng xóm khoẻ hơn, thân nhau hơn.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g11-u01-r-02",
+      "type": "mcq",
+      "prompt": "How did Mrs Hau change during the five weeks?",
+      "options": [
+        "She started to use the lift.",
+        "She became much faster on the stairs.",
+        "She made friends with a doctor.",
+        "She got used to resting four times on the way up."
+      ],
+      "answer": "She became much faster on the stairs.",
+      "explanationVi": "Đoạn A: “she needed eight minutes and no rests at all”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "she needed eight minutes and no rests at all"
+      }
+    },
+    {
+      "key": "g11-u01-r-03",
+      "type": "mcq",
+      "prompt": "What is TRUE about the race?",
+      "options": [
+        "It took place in the lift.",
+        "Only old people took part.",
+        "Mrs Hau was faster than the winner's father.",
+        "The teenage boy finished just behind his own father."
+      ],
+      "answer": "Mrs Hau was faster than the winner's father.",
+      "explanationVi": "Đoạn B: “ahead of his father”. Bà về thứ bảy, trước bố của cậu thắng cuộc.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "ahead of his father"
+      }
+    },
+    {
+      "key": "g11-u01-r-04",
+      "type": "mcq",
+      "prompt": "Who should be careful, according to Dr Ly?",
+      "options": [
+        "People with bad knees",
+        "All her neighbours",
+        "People who sit on sofas",
+        "Teenagers"
+      ],
+      "answer": "People with bad knees",
+      "explanationVi": "Đoạn C: “people with heart or knee problems should ask for advice first”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "people with heart or knee problems should ask for advice first"
+      }
+    },
+    {
+      "key": "g11-u01-r-05",
+      "type": "mcq",
+      "prompt": "What does Dr Ly mean by “It's the sofa”?",
+      "options": [
+        "Old sofas are a common cause of accidents at home.",
+        "Sofas are often broken.",
+        "People fall off sofas.",
+        "Sitting too much is bad for us."
+      ],
+      "answer": "Sitting too much is bad for us.",
+      "explanationVi": "Đoạn C: “the danger isn't the stairs. It's the sofa”. Điều đáng lo là ngồi quá nhiều, ít vận động.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "the danger isn't the stairs. It's the sofa"
+      }
+    },
+    {
+      "key": "g11-u01-r-06",
+      "type": "mcq",
+      "prompt": "The word “it” in “has never gone back to it” refers to ___.",
+      "options": [
+        "the lift",
+        "the building",
+        "the race",
+        "the flat"
+      ],
+      "answer": "the lift",
+      "explanationVi": "Đoạn B: “The lift has worked perfectly since then”. “it” thay cho the lift ở đầu câu.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The lift has worked perfectly since then"
+      }
+    },
+    {
+      "key": "g11-u01-r-07",
+      "type": "sentence_completion",
+      "prompt": "Mrs Hau lives on the ___ floor.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "ninth",
+        "9th"
+      ],
+      "explanationVi": "Đoạn A: “lived on the ninth floor”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "lived on the ninth floor"
+      }
+    },
+    {
+      "key": "g11-u01-r-08",
+      "type": "sentence_completion",
+      "prompt": "When Mrs Hau was ill, ___ people knocked on her door.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "nine",
+        "9"
+      ],
+      "explanationVi": "Đoạn D: “nine people knocked on her door”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "nine people knocked on her door"
+      }
+    }
+  ]
+}

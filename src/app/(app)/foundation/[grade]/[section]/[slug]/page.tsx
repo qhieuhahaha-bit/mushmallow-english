@@ -8,6 +8,7 @@ import { BlockRenderer } from "@/components/content/block-renderer";
 import { Callout } from "@/components/content/callout";
 import { ContentProvenance } from "@/components/content/review-status-badge";
 import { ExerciseRunner } from "@/components/exercise/exercise-runner";
+import { ReadingView } from "@/components/ielts/reading-view";
 import { LessonProgressButton } from "@/components/foundation/lesson-progress";
 import { PageHeader } from "@/components/page-header";
 import { Badge } from "@/components/ui/badge";
@@ -285,7 +286,16 @@ function ExerciseView({ r }: { r: Extract<Resolved, { kind: "exercise" }> }) {
           </Button>
         )}
       </div>
-      <ExerciseRunner slug={exercise.slug} questions={publicQuestions(exercise)} />
+      {exercise.passage ? (
+        <ReadingView
+          slug={exercise.slug}
+          passage={exercise.passage}
+          questions={publicQuestions(exercise)}
+          study={exercise.study}
+        />
+      ) : (
+        <ExerciseRunner slug={exercise.slug} questions={publicQuestions(exercise)} />
+      )}
     </>
   );
 }

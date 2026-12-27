@@ -1,0 +1,271 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 9,
+  "slug": "g10-u09-reading",
+  "title": "Đọc hiểu: The man who planted a forest",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The man who planted a forest",
+    "introVi": "Jadav Payeng và khu rừng trên cồn cát.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In 1979, a teenager called Jadav Payeng found dozens of dead snakes on a sandbank in the Brahmaputra River, in the Indian state of Assam. A flood had carried them there, and there was not a single tree to protect them from the sun. He asked the elders of his village what would happen if people died in the same way one day. They told him that he should plant bamboo."
+      },
+      {
+        "label": "B",
+        "text": "So he did. He planted a little every day, for more than thirty years. He carried soil, water and even red ants, because he said that ants made the ground better. Later he added other trees. Nobody paid him, and for a long time almost nobody knew."
+      },
+      {
+        "label": "C",
+        "text": "In 2008, a group of wild elephants wandered into the area. Forest officers who were following them were astonished. They said that there was no forest on their map. Today it covers more than five hundred hectares, which is larger than Central Park in New York. Deer, rhinos and tigers have been seen there."
+      },
+      {
+        "label": "D",
+        "text": "Payeng received one of India's highest awards in 2015, but he still lives simply and sells milk from his cows. He once told a reporter that every child should plant two trees at school. The river still floods and still takes away land. But where the roots are, the ground stays."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "sandbank",
+        "pos": "n",
+        "ipa": "/ˈsændbæŋk/",
+        "meaningVi": "bãi cát, cồn cát",
+        "example": {
+          "ref": "A",
+          "quote": "on a sandbank"
+        }
+      },
+      {
+        "term": "root",
+        "pos": "n",
+        "ipa": "/ruːt/",
+        "meaningVi": "rễ cây",
+        "example": {
+          "ref": "D",
+          "quote": "where the roots are"
+        }
+      },
+      {
+        "term": "award",
+        "pos": "n",
+        "ipa": "/əˈwɔːd/",
+        "meaningVi": "giải thưởng",
+        "example": {
+          "ref": "D",
+          "quote": "one of India's highest awards"
+        }
+      },
+      {
+        "term": "wild",
+        "pos": "adj",
+        "ipa": "/waɪld/",
+        "meaningVi": "hoang dã",
+        "example": {
+          "ref": "C",
+          "quote": "a group of wild elephants"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + said / told + O + (that) + S + V (lùi thì)",
+        "explanationVi": "Câu tường thuật: lùi thì và đổi đại từ khi thuật lại lời nói.",
+        "example": {
+          "ref": "C",
+          "quote": "They said that there was no forest on their map"
+        },
+        "moreEn": "He told me that he wanted to protect animals."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 9: Protecting the Environment, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Mongabay – One man plants forest larger than Central Park",
+        "url": "https://news.mongabay.com/2014/11/one-man-plants-forest-larger-than-central-park/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u09-r-01",
+      "type": "mcq",
+      "prompt": "What did Payeng find on the sandbank in 1979?",
+      "options": [
+        "Red ants",
+        "Dead snakes",
+        "Bamboo",
+        "Wild elephants"
+      ],
+      "answer": "Dead snakes",
+      "explanationVi": "Đoạn A: “dozens of dead snakes on a sandbank”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "dozens of dead snakes on a sandbank"
+      }
+    },
+    {
+      "key": "g10-u09-r-02",
+      "type": "mcq",
+      "prompt": "Why did he bring ants to the place?",
+      "options": [
+        "He wanted to study how they lived on the sandbank.",
+        "He wanted to feed the birds.",
+        "He believed they improved the ground.",
+        "He was studying them."
+      ],
+      "answer": "He believed they improved the ground.",
+      "explanationVi": "Đoạn B: “he said that ants made the ground better”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "he said that ants made the ground better"
+      }
+    },
+    {
+      "key": "g10-u09-r-03",
+      "type": "mcq",
+      "prompt": "The word “astonished” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "very surprised",
+        "very angry",
+        "hurt",
+        "tired"
+      ],
+      "answer": "very surprised",
+      "explanationVi": "Đoạn C: “were astonished”. astonished = vô cùng ngạc nhiên.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "were astonished"
+      }
+    },
+    {
+      "key": "g10-u09-r-04",
+      "type": "mcq",
+      "prompt": "How did the officers discover the forest?",
+      "options": [
+        "They were looking for snakes.",
+        "They saw it on a map.",
+        "Payeng wrote to them.",
+        "They were following elephants."
+      ],
+      "answer": "They were following elephants.",
+      "explanationVi": "Đoạn C: “Forest officers who were following them”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Forest officers who were following them"
+      }
+    },
+    {
+      "key": "g10-u09-r-05",
+      "type": "mcq",
+      "prompt": "The word “it” in “Today it covers” refers to ___.",
+      "options": [
+        "the forest",
+        "the map",
+        "the river",
+        "Central Park"
+      ],
+      "answer": "the forest",
+      "explanationVi": "Đoạn C: “Today it covers more than five hundred hectares”. “it” là khu rừng mà các kiểm lâm vừa phát hiện ở câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Today it covers more than five hundred hectares"
+      }
+    },
+    {
+      "key": "g10-u09-r-06",
+      "type": "mcq",
+      "prompt": "What does the last sentence suggest?",
+      "options": [
+        "The ground is too hard for plants.",
+        "Trees protect the land from the river.",
+        "The river will soon take the whole forest away.",
+        "The river has disappeared."
+      ],
+      "answer": "Trees protect the land from the river.",
+      "explanationVi": "Đoạn D: “where the roots are, the ground stays”. Rễ cây giữ đất khỏi bị nước cuốn đi.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "where the roots are, the ground stays"
+      }
+    },
+    {
+      "key": "g10-u09-r-07",
+      "type": "sentence_completion",
+      "prompt": "The elders told Payeng to plant ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bamboo"
+      ],
+      "explanationVi": "Đoạn A: “he should plant bamboo”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "he should plant bamboo"
+      }
+    },
+    {
+      "key": "g10-u09-r-08",
+      "type": "sentence_completion",
+      "prompt": "Payeng earns money by selling ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "milk"
+      ],
+      "explanationVi": "Đoạn D: “sells milk from his cows”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "sells milk from his cows"
+      }
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 10,
+  "slug": "g12-u10-reading",
+  "title": "Đọc hiểu: Reading at sixty-nine",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Reading at sixty-nine",
+    "introVi": "Bà Ngà học đọc ở tuổi 69.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For sixty years, Mrs Nga had a trick. When someone handed her a form, she touched her pocket and said that she had forgotten her glasses. She didn't need glasses. She couldn't read. Her husband knew, and after he died nobody did."
+      },
+      {
+        "label": "B",
+        "text": "Then her granddaughter moved to Canada and began to send letters, real ones, because she thought her grandmother would enjoy them. Mrs Nga kept them under her pillow, unopened. One morning, she saw a notice at the community centre. She recognised only the picture: an open book and a cup of tea. She asked the young man at the desk what it said. He told her that it was a reading class for adults and that the tea was free. He didn't ask why she wanted to know."
+      },
+      {
+        "label": "C",
+        "text": "There were nine people in the class. The teacher, a retired nurse, never called them beginners. She pointed out that they had all run homes, businesses or farms without reading a word, which took more memory than most professors have. Progress was slow. Mrs Nga promised herself to learn five words a day, and she wrote them on the fridge, the door and once, by mistake, on the cat's bowl."
+      },
+      {
+        "label": "D",
+        "text": "It took her fourteen months to open the first letter. She read it aloud in the kitchen, stopping at every line. It wasn't an important letter. It was about snow, a broken bicycle and a noisy neighbour. She said later that it was the best thing she had ever read. Then she took out a pen. Her reply had eleven words and three mistakes, and her granddaughter has it on the wall. The class has twenty-six members now. When new people arrive and say that they have forgotten their glasses, Mrs Nga smiles, moves over and pours the tea."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "notice",
+        "pos": "n",
+        "ipa": "/ˈnəʊtɪs/",
+        "meaningVi": "thông báo",
+        "example": {
+          "ref": "B",
+          "quote": "she saw a notice at the community centre"
+        }
+      },
+      {
+        "term": "retired",
+        "pos": "adj",
+        "ipa": "/rɪˈtaɪəd/",
+        "meaningVi": "đã nghỉ hưu",
+        "example": {
+          "ref": "C",
+          "quote": "a retired nurse"
+        }
+      },
+      {
+        "term": "progress",
+        "pos": "n",
+        "ipa": "/ˈprəʊɡres/",
+        "meaningVi": "sự tiến bộ",
+        "example": {
+          "ref": "C",
+          "quote": "Progress was slow"
+        }
+      },
+      {
+        "term": "point out",
+        "pos": "v",
+        "meaningVi": "chỉ ra",
+        "example": {
+          "ref": "C",
+          "quote": "She pointed out that"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + asked + O + wh-word + S + V · S + promised / offered + to V",
+        "explanationVi": "Câu hỏi và lời hứa tường thuật: trật tự câu kể, lùi thì; promise, offer, agree đi với to V.",
+        "example": {
+          "ref": "B",
+          "quote": "She asked the young man at the desk what it said"
+        },
+        "moreEn": "He asked me where I had learnt English."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 10: Lifelong Learning, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u10-r-01",
+      "type": "mcq",
+      "prompt": "Why did Mrs Nga say she had forgotten her glasses?",
+      "options": [
+        "To hide that she couldn't read",
+        "To get help with her eyes",
+        "Because she had really left them at home",
+        "Because she disliked forms"
+      ],
+      "answer": "To hide that she couldn't read",
+      "explanationVi": "Đoạn A: “She couldn't read”. “Quên kính” chỉ là cái cớ để không ai biết bà không biết đọc.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "She couldn't read"
+      }
+    },
+    {
+      "key": "g12-u10-r-02",
+      "type": "mcq",
+      "prompt": "Why were the letters unopened?",
+      "options": [
+        "She had lost them.",
+        "She was angry with her granddaughter.",
+        "She couldn't read them.",
+        "They were not for her."
+      ],
+      "answer": "She couldn't read them.",
+      "explanationVi": "Đoạn B: “Mrs Nga kept them under her pillow, unopened”. Lúc đó bà chưa biết đọc nên chỉ cất thư dưới gối.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Mrs Nga kept them under her pillow, unopened"
+      }
+    },
+    {
+      "key": "g12-u10-r-03",
+      "type": "mcq",
+      "prompt": "What do we learn about the young man at the desk?",
+      "options": [
+        "He was surprised that she couldn't read.",
+        "He was too busy to help.",
+        "He was the teacher.",
+        "He was kind and didn't embarrass her."
+      ],
+      "answer": "He was kind and didn't embarrass her.",
+      "explanationVi": "Đoạn B: “He didn't ask why she wanted to know”. Cậu tế nhị không hỏi lí do, nên bà không phải ngượng.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "He didn't ask why she wanted to know"
+      }
+    },
+    {
+      "key": "g12-u10-r-04",
+      "type": "mcq",
+      "prompt": "Why did the teacher never call them beginners?",
+      "options": [
+        "They could all read a little.",
+        "She respected what they had already done.",
+        "They had all learned to read a little at home.",
+        "She had forgotten the word."
+      ],
+      "answer": "She respected what they had already done.",
+      "explanationVi": "Đoạn C: “they had all run homes, businesses or farms without reading a word”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "they had all run homes, businesses or farms without reading a word"
+      }
+    },
+    {
+      "key": "g12-u10-r-05",
+      "type": "mcq",
+      "prompt": "How long did it take Mrs Nga to open the first letter?",
+      "options": [
+        "Sixty years",
+        "Five days",
+        "Fourteen months",
+        "A year"
+      ],
+      "answer": "Fourteen months",
+      "explanationVi": "Đoạn D: “It took her fourteen months to open the first letter”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "It took her fourteen months to open the first letter"
+      }
+    },
+    {
+      "key": "g12-u10-r-06",
+      "type": "mcq",
+      "prompt": "The word “it” in “her granddaughter has it on the wall” refers to ___.",
+      "options": [
+        "the pen",
+        "Mrs Nga's reply",
+        "the first letter",
+        "the notice"
+      ],
+      "answer": "Mrs Nga's reply",
+      "explanationVi": "Đoạn D: “Her reply had eleven words and three mistakes, and her granddaughter has it on the wall”. “it” thay cho her reply, lá thư trả lời của bà.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Her reply had eleven words and three mistakes, and her granddaughter has it on the wall"
+      }
+    },
+    {
+      "key": "g12-u10-r-07",
+      "type": "mcq",
+      "prompt": "Why does Mrs Nga smile at new people who “have forgotten their glasses”?",
+      "options": [
+        "She understands their secret.",
+        "She thinks they are funny.",
+        "She thinks that they are too old to learn to read.",
+        "She can lend them hers."
+      ],
+      "answer": "She understands their secret.",
+      "explanationVi": "Đoạn D: “When new people arrive and say that they have forgotten their glasses”. Bà từng dùng đúng cách nói đó để giấu việc mình không biết đọc.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "When new people arrive and say that they have forgotten their glasses"
+      }
+    },
+    {
+      "key": "g12-u10-r-08",
+      "type": "sentence_completion",
+      "prompt": "Mrs Nga promised herself to learn ___ words a day.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "five",
+        "5"
+      ],
+      "explanationVi": "Đoạn C: “learn five words a day”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "learn five words a day"
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 4,
+  "slug": "g9-u04-reading",
+  "title": "Đọc hiểu: The postman's map",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The postman's map",
+    "introVi": "Tấm bản đồ kể chuyện một khu phố cũ.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "My great-grandfather was a postman in Hue in the 1950s. He died before I was born. Last summer, while my mother was cleaning the attic, she found an old map in his bag."
+      },
+      {
+        "label": "B",
+        "text": "It was hand-drawn, and it showed every house in his area. He used to write small notes next to them: “big dog”, “likes jokes”, “son is far away, read letters slowly”. In those days, many people couldn't read, so he read their letters to them."
+      },
+      {
+        "label": "C",
+        "text": "My mother and I took the map and walked along the same streets. Most of the houses were gone, but we found one with the same blue gate. An old lady was sitting outside. When I showed her the map, she looked at it for a long time. “He was reading my father's letter to us when my brother was born,” she said. “We named the baby after him.”"
+      },
+      {
+        "label": "D",
+        "text": "I wish I could ask my great-grandfather about those days. But I think I know him a little now. The map is on the wall in my room, and I'm making a new one of my own street. I've already written my first note: “yellow house, two cats, always says good morning”."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "great-grandfather",
+        "pos": "n",
+        "meaningVi": "cụ ông",
+        "example": {
+          "ref": "A",
+          "quote": "My great-grandfather was a postman"
+        }
+      },
+      {
+        "term": "attic",
+        "pos": "n",
+        "ipa": "/ˈætɪk/",
+        "meaningVi": "gác mái",
+        "example": {
+          "ref": "A",
+          "quote": "cleaning the attic"
+        }
+      },
+      {
+        "term": "hand-drawn",
+        "pos": "adj",
+        "meaningVi": "vẽ tay",
+        "example": {
+          "ref": "B",
+          "quote": "It was hand-drawn"
+        }
+      },
+      {
+        "term": "name after",
+        "pos": "v",
+        "meaningVi": "đặt tên theo",
+        "example": {
+          "ref": "C",
+          "quote": "We named the baby after him"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + wish + S + V2 / could + V",
+        "explanationVi": "Điều ước trái với hiện tại: sau wish động từ lùi về quá khứ.",
+        "example": {
+          "ref": "D",
+          "quote": "I wish I could ask my great-grandfather about those days"
+        },
+        "moreEn": "I wish I had a time machine."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 4: Remembering the Past, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u04-r-01",
+      "type": "mcq",
+      "prompt": "The writer met his great-grandfather.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “He died before I was born”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "He died before I was born"
+      }
+    },
+    {
+      "key": "g9-u04-r-02",
+      "type": "mcq",
+      "prompt": "The writer's mother found the map by chance.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “while my mother was cleaning the attic, she found an old map”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "A",
+        "quote": "while my mother was cleaning the attic, she found an old map"
+      }
+    },
+    {
+      "key": "g9-u04-r-03",
+      "type": "mcq",
+      "prompt": "Why did the postman read people's letters to them?",
+      "options": [
+        "The letters were written in a foreign language.",
+        "Many people couldn't read.",
+        "It was the law.",
+        "The letters were sad."
+      ],
+      "answer": "Many people couldn't read.",
+      "explanationVi": "Đoạn B: “many people couldn't read, so he read their letters to them”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "many people couldn't read, so he read their letters to them"
+      }
+    },
+    {
+      "key": "g9-u04-r-04",
+      "type": "mcq",
+      "prompt": "What do the postman's notes show about him?",
+      "options": [
+        "He wanted to be an artist.",
+        "He was often late.",
+        "He was afraid of dogs.",
+        "He cared about people."
+      ],
+      "answer": "He cared about people.",
+      "explanationVi": "Đoạn B: “son is far away, read letters slowly”. Ông để ý hoàn cảnh từng nhà để đối xử ân cần.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "son is far away, read letters slowly"
+      }
+    },
+    {
+      "key": "g9-u04-r-05",
+      "type": "mcq",
+      "prompt": "What is the writer doing now?",
+      "options": [
+        "Making a map of his street",
+        "Looking for the old lady's brother",
+        "Painting a yellow house",
+        "Writing to the old lady"
+      ],
+      "answer": "Making a map of his street",
+      "explanationVi": "Đoạn D: “I'm making a new one of my own street”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "I'm making a new one of my own street"
+      }
+    },
+    {
+      "key": "g9-u04-r-06",
+      "type": "sentence_completion",
+      "prompt": "The house they found still had a blue ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "gate"
+      ],
+      "explanationVi": "Đoạn C: “we found one with the same blue gate”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "we found one with the same blue gate"
+      }
+    },
+    {
+      "key": "g9-u04-r-07",
+      "type": "sentence_completion",
+      "prompt": "The old lady's family named a ___ after the postman.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "baby"
+      ],
+      "explanationVi": "Đoạn C: “We named the baby after him”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "We named the baby after him"
+      }
+    }
+  ]
+}

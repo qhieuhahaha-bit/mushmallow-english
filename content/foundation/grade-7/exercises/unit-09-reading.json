@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 9,
+  "slug": "g7-u09-reading",
+  "title": "Đọc hiểu: The festival of lost shoes",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The festival of lost shoes",
+    "introVi": "Một lễ hội vui ở một thị trấn nhỏ (tưởng tượng).",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Do you have an old shoe? In the small town of Brenton, people don't throw old shoes away. They keep them for the Lost Shoe Festival on the last Saturday of August."
+      },
+      {
+        "label": "B",
+        "text": "It started about sixty years ago. A farmer lost one of his shoes in a river. Ten kilometres away, a teacher found it and brought it back. The two men became friends, and every year they had dinner together on that day. Soon the whole town joined them."
+      },
+      {
+        "label": "C",
+        "text": "Today there is a parade in the morning. Everyone wears two different shoes! After that, children paint old shoes and put flowers in them. You can see them on every wall and window. In the afternoon, there is a shoe race on the river. The winner gets a golden shoe made of chocolate."
+      },
+      {
+        "label": "D",
+        "text": "Did the festival change the town? Yes, it did. “Years ago, nobody visited Brenton,” says the owner of a small hotel. “Now all my rooms are full in August. And we have the most beautiful windows in the country!”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "festival",
+        "pos": "n",
+        "ipa": "/ˈfestɪvl/",
+        "meaningVi": "lễ hội",
+        "example": {
+          "ref": "A",
+          "quote": "the Lost Shoe Festival"
+        }
+      },
+      {
+        "term": "parade",
+        "pos": "n",
+        "ipa": "/pəˈreɪd/",
+        "meaningVi": "cuộc diễu hành",
+        "example": {
+          "ref": "C",
+          "quote": "there is a parade in the morning"
+        }
+      },
+      {
+        "term": "whole",
+        "pos": "adj",
+        "ipa": "/həʊl/",
+        "meaningVi": "toàn bộ, cả",
+        "example": {
+          "ref": "B",
+          "quote": "the whole town"
+        }
+      },
+      {
+        "term": "owner",
+        "pos": "n",
+        "ipa": "/ˈəʊnə(r)/",
+        "meaningVi": "chủ (sở hữu)",
+        "example": {
+          "ref": "D",
+          "quote": "the owner of a small hotel"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Did + S + V? – Yes, S did. / No, S didn't.",
+        "explanationVi": "Câu hỏi Yes/No ở quá khứ đơn. Sau did, động từ ở nguyên thể.",
+        "example": {
+          "ref": "D",
+          "quote": "Did the festival change the town?"
+        },
+        "moreEn": "Did you enjoy the parade?"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 9: Festivals Around the World, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u09-r-01",
+      "type": "mcq",
+      "prompt": "People in Brenton throw old shoes away in August.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “people don't throw old shoes away”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "people don't throw old shoes away"
+      }
+    },
+    {
+      "key": "g7-u09-r-02",
+      "type": "mcq",
+      "prompt": "The farmer and the teacher became friends.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “The two men became friends”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "The two men became friends"
+      }
+    },
+    {
+      "key": "g7-u09-r-03",
+      "type": "mcq",
+      "prompt": "What do people wear in the parade?",
+      "options": [
+        "Farmers' clothes",
+        "Golden shoes",
+        "Two different shoes"
+      ],
+      "answer": "Two different shoes",
+      "explanationVi": "Đoạn C: “Everyone wears two different shoes!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "Everyone wears two different shoes!"
+      }
+    },
+    {
+      "key": "g7-u09-r-04",
+      "type": "mcq",
+      "prompt": "The word “it” in “brought it back” (paragraph B) refers to ___.",
+      "options": [
+        "the shoe",
+        "the dinner",
+        "the river"
+      ],
+      "answer": "the shoe",
+      "explanationVi": "Đoạn B: “a teacher found it and brought it back”. “it” là chiếc giày người nông dân làm mất.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "a teacher found it and brought it back"
+      }
+    },
+    {
+      "key": "g7-u09-r-05",
+      "type": "mcq",
+      "prompt": "Why is the hotel owner happy?",
+      "options": [
+        "August is quiet.",
+        "More visitors come.",
+        "The hotel has new windows."
+      ],
+      "answer": "More visitors come.",
+      "explanationVi": "Đoạn D: “Now all my rooms are full in August”. Trước đây không ai đến, giờ phòng kín khách.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Now all my rooms are full in August"
+      }
+    },
+    {
+      "key": "g7-u09-r-06",
+      "type": "sentence_completion",
+      "prompt": "Children put ___ in the old shoes.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "flowers"
+      ],
+      "explanationVi": "Đoạn C: “children paint old shoes and put flowers in them”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "children paint old shoes and put flowers in them"
+      }
+    },
+    {
+      "key": "g7-u09-r-07",
+      "type": "sentence_completion",
+      "prompt": "The winner's golden shoe is made of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "chocolate"
+      ],
+      "explanationVi": "Đoạn C: “a golden shoe made of chocolate”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "a golden shoe made of chocolate"
+      }
+    }
+  ]
+}

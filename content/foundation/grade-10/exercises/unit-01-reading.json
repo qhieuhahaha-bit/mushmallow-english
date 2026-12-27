@@ -1,0 +1,257 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 1,
+  "slug": "g10-u01-reading",
+  "title": "Đọc hiểu: The chore jar",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The chore jar",
+    "introVi": "Một gia đình chia việc nhà bằng cách bốc thăm.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In most homes, the person who notices the mess is the person who cleans it. In Quynh's family, that person was always her mother. She works full-time as an accountant, and until last year she also did nearly all the housework."
+      },
+      {
+        "label": "B",
+        "text": "Things changed on her birthday. Quynh asked what present she would like. “Two free evenings,” her mother answered. It was a joke, but nobody laughed. That night, Quynh and her father wrote every household chore on a piece of paper. There were forty-three. Her father, who thought he “helped a lot”, did four of them."
+      },
+      {
+        "label": "C",
+        "text": "Now the pieces of paper live in a glass jar on the fridge. Every Sunday evening, each family member takes out the same number, and exchanges are allowed. This week, Quynh's father is doing the ironing for the first time in his life. Her nine-year-old brother usually swaps heavy jobs for small ones, such as feeding the fish. Mistakes happen: a white shirt has turned pink, and the soup is sometimes strange."
+      },
+      {
+        "label": "D",
+        "text": "Quynh says the jar has changed more than the house. “We talk while we work, so I know my dad better,” she explains. Her mother has joined a yoga class. She still notices the mess before anyone else does. The difference is that she no longer has to say anything. She just points at the jar."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "household chore",
+        "pos": "n",
+        "meaningVi": "việc nhà",
+        "example": {
+          "ref": "B",
+          "quote": "every household chore"
+        }
+      },
+      {
+        "term": "ironing",
+        "pos": "n",
+        "ipa": "/ˈaɪənɪŋ/",
+        "meaningVi": "việc là (ủi) quần áo",
+        "example": {
+          "ref": "C",
+          "quote": "doing the ironing"
+        }
+      },
+      {
+        "term": "swap … for",
+        "pos": "v",
+        "meaningVi": "đổi … lấy",
+        "example": {
+          "ref": "C",
+          "quote": "swaps heavy jobs for small ones"
+        }
+      },
+      {
+        "term": "mess",
+        "pos": "n",
+        "ipa": "/mes/",
+        "meaningVi": "sự bừa bộn",
+        "example": {
+          "ref": "A",
+          "quote": "the person who notices the mess"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "hiện tại đơn / hiện tại tiếp diễn",
+        "explanationVi": "Hiện tại đơn cho thói quen; hiện tại tiếp diễn cho việc đang làm trong thời gian này (this week, now).",
+        "example": {
+          "ref": "C",
+          "quote": "This week, Quynh's father is doing the ironing"
+        },
+        "moreEn": "My mum usually cooks, but today my dad is cooking."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 1: Family Life, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u01-r-01",
+      "type": "mcq",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+        "The best birthday present for parents",
+        "A family's new way of sharing housework",
+        "A mother's career as an accountant",
+        "How to clean a house quickly"
+      ],
+      "answer": "A family's new way of sharing housework",
+      "explanationVi": "Cả bài kể vì sao và bằng cách nào gia đình Quỳnh chia lại việc nhà.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g10-u01-r-02",
+      "type": "mcq",
+      "prompt": "What did Quynh's mother want for her birthday?",
+      "options": [
+        "Help with her job",
+        "A yoga class",
+        "Some help with her work as an accountant",
+        "Some time for herself"
+      ],
+      "answer": "Some time for herself",
+      "explanationVi": "Đoạn B: “Two free evenings”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Two free evenings"
+      }
+    },
+    {
+      "key": "g10-u01-r-03",
+      "type": "mcq",
+      "prompt": "What did the list of chores show about Quynh's father?",
+      "options": [
+        "He did much less than he thought.",
+        "He spent more time on housework than his wife.",
+        "He disliked his children.",
+        "He did most of the work."
+      ],
+      "answer": "He did much less than he thought.",
+      "explanationVi": "Đoạn B: “who thought he ‘helped a lot’, did four of them”. Ông nghĩ mình giúp nhiều, nhưng chỉ làm 4 trong 43 việc.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "who thought he “helped a lot”, did four of them"
+      }
+    },
+    {
+      "key": "g10-u01-r-04",
+      "type": "mcq",
+      "prompt": "The word “them” in paragraph B refers to ___.",
+      "options": [
+        "the evenings",
+        "the parents",
+        "the chores",
+        "the pieces of furniture"
+      ],
+      "answer": "the chores",
+      "explanationVi": "Đoạn B: “did four of them”. “them” thay cho các việc nhà (household chores) vừa liệt kê.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "did four of them"
+      }
+    },
+    {
+      "key": "g10-u01-r-05",
+      "type": "mcq",
+      "prompt": "The word “swaps” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "finishes",
+        "exchanges",
+        "forgets",
+        "carries"
+      ],
+      "answer": "exchanges",
+      "explanationVi": "Đoạn C: “swaps heavy jobs for small ones”. swap = đổi.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "swaps heavy jobs for small ones"
+      }
+    },
+    {
+      "key": "g10-u01-r-06",
+      "type": "mcq",
+      "prompt": "Which of the following is NOT mentioned as a result of the jar?",
+      "options": [
+        "The family spends less money.",
+        "The family talks more.",
+        "The mother has a new hobby.",
+        "Some clothes were damaged."
+      ],
+      "answer": "The family spends less money.",
+      "explanationVi": "Bài nhắc đến việc trò chuyện, chiếc áo trắng hoá hồng và lớp yoga, không nhắc đến tiền.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2
+    },
+    {
+      "key": "g10-u01-r-07",
+      "type": "sentence_completion",
+      "prompt": "The family takes pieces of paper from the jar every ___ evening.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Sunday"
+      ],
+      "explanationVi": "Đoạn C: “Every Sunday evening, each family member”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "Every Sunday evening, each family member"
+      }
+    },
+    {
+      "key": "g10-u01-r-08",
+      "type": "sentence_completion",
+      "prompt": "Quynh's brother likes small jobs, such as feeding the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fish"
+      ],
+      "explanationVi": "Đoạn C: “such as feeding the fish”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "such as feeding the fish"
+      }
+    }
+  ]
+}

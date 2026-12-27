@@ -1,0 +1,267 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 10,
+  "slug": "g11-u10-reading",
+  "title": "Đọc hiểu: The otters and the forest under the sea",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The otters and the forest under the sea",
+    "introVi": "Khi rái cá biển biến mất, cả hệ sinh thái thay đổi.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Along the Pacific coast of North America, there are forests that few people ever see. They are under the water. Giant kelp, a kind of seaweed, can grow as tall as a ten-storey building, and it gives food and shelter to fish, crabs and seals."
+      },
+      {
+        "label": "B",
+        "text": "In the eighteenth and nineteenth centuries, fur hunters killed so many sea otters that the animals almost died out. Nobody expected what came next. Otters eat sea urchins, small round creatures covered in spines. Without otters, the urchin population exploded. The urchins ate the kelp, starting from the bottom, and in many places the underwater forests disappeared. The fish that depended on them went too."
+      },
+      {
+        "label": "C",
+        "text": "Scientists call an animal like the sea otter a keystone species. In a stone arch, the keystone is the piece at the top. It isn't bigger than the others, but if you take it away, the whole arch falls down. In the 1970s, after hunting had been banned, otters returned to some islands of Alaska. Where they came back, researchers found few urchins and thick kelp forests. Nearby islands without otters had almost no kelp at all."
+      },
+      {
+        "label": "D",
+        "text": "The lesson goes beyond the sea coast. In an ecosystem, everything is connected, though the connections are often invisible until one of them breaks. Kelp also takes in carbon dioxide as it grows, so a healthy otter population may even help the climate a little. It is a lot of work for an animal that spends much of its day floating on its back."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "seaweed",
+        "pos": "n",
+        "ipa": "/ˈsiːwiːd/",
+        "meaningVi": "rong biển",
+        "example": {
+          "ref": "A",
+          "quote": "a kind of seaweed"
+        }
+      },
+      {
+        "term": "shelter",
+        "pos": "n",
+        "ipa": "/ˈʃeltə(r)/",
+        "meaningVi": "nơi trú ẩn",
+        "example": {
+          "ref": "A",
+          "quote": "gives food and shelter to fish"
+        }
+      },
+      {
+        "term": "species",
+        "pos": "n",
+        "ipa": "/ˈspiːʃiːz/",
+        "meaningVi": "loài",
+        "example": {
+          "ref": "C",
+          "quote": "a keystone species"
+        }
+      },
+      {
+        "term": "ban",
+        "pos": "v",
+        "ipa": "/bæn/",
+        "meaningVi": "cấm",
+        "example": {
+          "ref": "C",
+          "quote": "after hunting had been banned"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "danh từ + danh từ (viết liền, viết rời, có gạch nối)",
+        "explanationVi": "Danh từ ghép: seaweed, sea otter, food chain. Danh từ đứng trước bổ nghĩa cho danh từ sau.",
+        "example": {
+          "ref": "B",
+          "quote": "fur hunters killed so many sea otters"
+        },
+        "moreEn": "The rainforest is home to many species."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 10: The Ecosystem, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "USGS – Jim Estes: how sea otters run the ecosystem",
+        "url": "https://usgs.gov/centers/werc/news/emeritus-and-distinguished-alumni-profile-jim-estes-explains-how-sea-otters-run"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u10-r-01",
+      "type": "mcq",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+        "How one animal keeps an ecosystem in balance",
+        "Why seaweed is good food",
+        "Why hunters should be allowed to return to Alaska",
+        "The tallest buildings in Alaska"
+      ],
+      "answer": "How one animal keeps an ecosystem in balance",
+      "explanationVi": "Bài dùng câu chuyện rái cá, nhím biển, tảo bẹ để nói về loài chủ chốt.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g11-u10-r-02",
+      "type": "mcq",
+      "prompt": "What happened when the otters almost disappeared?",
+      "options": [
+        "Hunters began to eat kelp.",
+        "Kelp forests grew larger.",
+        "The kelp forests grew larger and thicker.",
+        "The number of urchins grew quickly."
+      ],
+      "answer": "The number of urchins grew quickly.",
+      "explanationVi": "Đoạn B: “the urchin population exploded”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "the urchin population exploded"
+      }
+    },
+    {
+      "key": "g11-u10-r-03",
+      "type": "mcq",
+      "prompt": "The word “exploded” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "died suddenly",
+        "increased very fast",
+        "became angry",
+        "blew up with a bang"
+      ],
+      "answer": "increased very fast",
+      "explanationVi": "Đoạn B: “the urchin population exploded”. Ở đây explode là tăng vọt, không phải nổ.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "the urchin population exploded"
+      }
+    },
+    {
+      "key": "g11-u10-r-04",
+      "type": "mcq",
+      "prompt": "Why does the writer describe a stone arch?",
+      "options": [
+        "To describe an underwater building",
+        "To compare otters with hunters",
+        "To explain the idea of a keystone species",
+        "To describe a building that was found under the water"
+      ],
+      "answer": "To explain the idea of a keystone species",
+      "explanationVi": "Đoạn C: “if you take it away, the whole arch falls down”. Bỏ viên đá đỉnh vòm thì cả vòm sập, cũng như mất loài chủ chốt thì cả hệ sinh thái đổ theo.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "if you take it away, the whole arch falls down"
+      }
+    },
+    {
+      "key": "g11-u10-r-05",
+      "type": "mcq",
+      "prompt": "What did researchers find on islands where otters had returned?",
+      "options": [
+        "Many urchins",
+        "Plenty of kelp",
+        "More hunters",
+        "No fish"
+      ],
+      "answer": "Plenty of kelp",
+      "explanationVi": "Đoạn C: “few urchins and thick kelp forests”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "few urchins and thick kelp forests"
+      }
+    },
+    {
+      "key": "g11-u10-r-06",
+      "type": "mcq",
+      "prompt": "The word “them” in “the fish that depended on them” refers to ___.",
+      "options": [
+        "the spines",
+        "the otters",
+        "the hunters",
+        "the underwater forests"
+      ],
+      "answer": "the underwater forests",
+      "explanationVi": "Đoạn B: “the underwater forests disappeared. The fish that depended on them went too”. “them” thay cho the underwater forests ở câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "the underwater forests disappeared. The fish that depended on them went too"
+      }
+    },
+    {
+      "key": "g11-u10-r-07",
+      "type": "sentence_completion",
+      "prompt": "Sea urchins are small round creatures covered in ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "spines"
+      ],
+      "explanationVi": "Đoạn B: “small round creatures covered in spines”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "small round creatures covered in spines"
+      }
+    },
+    {
+      "key": "g11-u10-r-08",
+      "type": "sentence_completion",
+      "prompt": "Kelp takes in carbon ___ as it grows.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "dioxide"
+      ],
+      "explanationVi": "Đoạn D: “Kelp also takes in carbon dioxide as it grows”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Kelp also takes in carbon dioxide as it grows"
+      }
+    }
+  ]
+}

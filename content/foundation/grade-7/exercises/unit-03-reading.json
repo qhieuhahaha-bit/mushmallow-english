@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 3,
+  "slug": "g7-u03-reading",
+  "title": "Đọc hiểu: The umbrella project",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The umbrella project",
+    "introVi": "Một nhóm bạn giúp mọi người khỏi bị ướt mưa.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "It rains a lot in our town. Last September, Ngan saw an old woman at the bus stop. She had no umbrella and got very wet. Ngan told her friends about it, and the Umbrella Project began."
+      },
+      {
+        "label": "B",
+        "text": "First, they asked their neighbours for old umbrellas. They collected forty-two in one week, but a lot of them were broken. Ngan's grandfather taught the children to fix them. Then they painted the umbrellas yellow, so people could see them easily."
+      },
+      {
+        "label": "C",
+        "text": "In October, they put ten yellow umbrellas at each of three bus stops. The rule was simple: take one when it rains, and bring it back when it's dry. On the first day, eight umbrellas disappeared. “I was sad,” Ngan says. “But the next morning, six of them were back.”"
+      },
+      {
+        "label": "D",
+        "text": "People in the town helped too. A shop gave the group some new umbrellas, and a bus driver looked after the ones at his stop. Ngan learned something important. “Most people are honest,” she says, “if you give them a chance.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "neighbour",
+        "pos": "n",
+        "ipa": "/ˈneɪbə(r)/",
+        "meaningVi": "hàng xóm",
+        "example": {
+          "ref": "B",
+          "quote": "they asked their neighbours"
+        }
+      },
+      {
+        "term": "broken",
+        "pos": "adj",
+        "ipa": "/ˈbrəʊkən/",
+        "meaningVi": "bị hỏng",
+        "example": {
+          "ref": "B",
+          "quote": "a lot of them were broken"
+        }
+      },
+      {
+        "term": "fix",
+        "pos": "v",
+        "ipa": "/fɪks/",
+        "meaningVi": "sửa chữa",
+        "example": {
+          "ref": "B",
+          "quote": "taught the children to fix them"
+        }
+      },
+      {
+        "term": "honest",
+        "pos": "adj",
+        "ipa": "/ˈɒnɪst/",
+        "meaningVi": "trung thực",
+        "example": {
+          "ref": "D",
+          "quote": "Most people are honest"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + V2/-ed",
+        "explanationVi": "Quá khứ đơn: kể lại các việc đã xảy ra và kết thúc.",
+        "example": {
+          "ref": "B",
+          "quote": "Ngan's grandfather taught the children"
+        },
+        "moreEn": "We collected old books last month."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 3: Community Service, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u03-r-01",
+      "type": "mcq",
+      "prompt": "Ngan's grandfather helped the group.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “Ngan's grandfather taught the children to fix them”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "Ngan's grandfather taught the children to fix them"
+      }
+    },
+    {
+      "key": "g7-u03-r-02",
+      "type": "mcq",
+      "prompt": "All the umbrellas stayed at the bus stops on the first day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “On the first day, eight umbrellas disappeared”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "On the first day, eight umbrellas disappeared"
+      }
+    },
+    {
+      "key": "g7-u03-r-03",
+      "type": "mcq",
+      "prompt": "Why did the children paint the umbrellas yellow?",
+      "options": [
+        "To make them easy to see",
+        "To hide the broken parts",
+        "To sell them"
+      ],
+      "answer": "To make them easy to see",
+      "explanationVi": "Đoạn B: “so people could see them easily”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "so people could see them easily"
+      }
+    },
+    {
+      "key": "g7-u03-r-04",
+      "type": "mcq",
+      "prompt": "The word “disappeared” in paragraph C means ___.",
+      "options": [
+        "were broken",
+        "were not there any more",
+        "got wet"
+      ],
+      "answer": "were not there any more",
+      "explanationVi": "Đoạn C: “eight umbrellas disappeared”. disappear = biến mất.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "eight umbrellas disappeared"
+      }
+    },
+    {
+      "key": "g7-u03-r-05",
+      "type": "mcq",
+      "prompt": "What did Ngan learn?",
+      "options": [
+        "Umbrellas are expensive.",
+        "People don't like yellow.",
+        "She can trust most people."
+      ],
+      "answer": "She can trust most people.",
+      "explanationVi": "Đoạn D: “Most people are honest”. Phần lớn mọi người trung thực, tức là có thể tin họ.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Most people are honest"
+      }
+    },
+    {
+      "key": "g7-u03-r-06",
+      "type": "sentence_completion",
+      "prompt": "They put umbrellas at three bus ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "stops"
+      ],
+      "explanationVi": "Đoạn C: “at each of three bus stops”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "at each of three bus stops"
+      }
+    },
+    {
+      "key": "g7-u03-r-07",
+      "type": "sentence_completion",
+      "prompt": "A ___ gave them some new umbrellas.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "shop"
+      ],
+      "explanationVi": "Đoạn D: “A shop gave the group some new umbrellas”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "A shop gave the group some new umbrellas"
+      }
+    }
+  ]
+}

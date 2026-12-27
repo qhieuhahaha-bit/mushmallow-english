@@ -1,0 +1,264 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 10,
+  "slug": "g10-u10-reading",
+  "title": "Đọc hiểu: If the village says no",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "If the village says no",
+    "introVi": "Một bản làng chọn cách đón ít khách hơn.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "If you want to stay in Na Ke, you will have to wait. The village, which lies in a valley in the north-west of Viet Nam, welcomes only thirty visitors a night. If it accepted everyone who asked, it would have three hundred."
+      },
+      {
+        "label": "B",
+        "text": "The villagers learned this rule from their neighbours. A decade ago, a village on the other side of the mountain opened its doors to everyone. Hotels replaced stilt houses, karaoke replaced folk songs, and the stream turned brown. “They earned money quickly,” says Mrs Chuyen, who runs one of the ten homestays in Na Ke. “Then the tourists said it wasn't beautiful any more, and they came to us.”"
+      },
+      {
+        "label": "C",
+        "text": "In Na Ke, guests eat what the family eats. They can join the farmers in the rice fields, learn to weave or walk in the forest with a local guide. They can't buy orchids or anything else taken from the forest. A tenth of the money goes into a village fund, which has already paid for a kindergarten and a system for treating waste water."
+      },
+      {
+        "label": "D",
+        "text": "Some young people think the rule is too strict. “If we had fifty more beds, I would be able to buy a car,” one of them says. The question is discussed at every village meeting, and so far the answer has always been the same. Mrs Chuyen explains it to her guests over dinner. “A field gives you rice every year,” she says, “if you don't eat the seeds.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "homestay",
+        "pos": "n",
+        "ipa": "/ˈhəʊmsteɪ/",
+        "meaningVi": "nhà dân đón khách ở",
+        "example": {
+          "ref": "B",
+          "quote": "the ten homestays"
+        }
+      },
+      {
+        "term": "stream",
+        "pos": "n",
+        "ipa": "/striːm/",
+        "meaningVi": "con suối",
+        "example": {
+          "ref": "B",
+          "quote": "the stream turned brown"
+        }
+      },
+      {
+        "term": "weave",
+        "pos": "v",
+        "ipa": "/wiːv/",
+        "meaningVi": "dệt",
+        "example": {
+          "ref": "C",
+          "quote": "learn to weave"
+        }
+      },
+      {
+        "term": "fund",
+        "pos": "n",
+        "ipa": "/fʌnd/",
+        "meaningVi": "quỹ",
+        "example": {
+          "ref": "C",
+          "quote": "a village fund"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "If + S + V (hiện tại), S + will + V · If + S + V2, S + would + V",
+        "explanationVi": "Loại 1: có thể xảy ra. Loại 2: trái với hiện tại hoặc khó xảy ra.",
+        "example": {
+          "ref": "D",
+          "quote": "If we had fifty more beds, I would be able to buy a car"
+        },
+        "moreEn": "If I were you, I would book early."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 10: Ecotourism, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u10-r-01",
+      "type": "mcq",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+        "The food of north-west Viet Nam",
+        "How to build cheap hotels",
+        "A village that limits the number of tourists",
+        "A competition between two villages"
+      ],
+      "answer": "A village that limits the number of tourists",
+      "explanationVi": "Bài nói về quy định 30 khách mỗi đêm ở Nà Kè và lí do của nó.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g10-u10-r-02",
+      "type": "mcq",
+      "prompt": "What happened to the village on the other side of the mountain?",
+      "options": [
+        "It built a kindergarten.",
+        "It lost its beauty.",
+        "It became a forest park.",
+        "It refused all visitors."
+      ],
+      "answer": "It lost its beauty.",
+      "explanationVi": "Đoạn B: “the tourists said it wasn't beautiful any more”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "the tourists said it wasn't beautiful any more"
+      }
+    },
+    {
+      "key": "g10-u10-r-03",
+      "type": "mcq",
+      "prompt": "Which activity is NOT allowed in Na Ke?",
+      "options": [
+        "Walking with a guide",
+        "Working in the rice fields",
+        "Learning to weave with a local family",
+        "Buying orchids from the forest"
+      ],
+      "answer": "Buying orchids from the forest",
+      "explanationVi": "Đoạn C: “They can't buy orchids or anything else taken from the forest”. Các việc còn lại đều là hoạt động khách được tham gia.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "They can't buy orchids or anything else taken from the forest"
+      }
+    },
+    {
+      "key": "g10-u10-r-04",
+      "type": "mcq",
+      "prompt": "The word “strict” in paragraph D is OPPOSITE in meaning to ___.",
+      "options": [
+        "relaxed",
+        "old",
+        "serious",
+        "clear"
+      ],
+      "answer": "relaxed",
+      "explanationVi": "Đoạn D: “Some young people think the rule is too strict”. strict (nghiêm ngặt) trái nghĩa với relaxed (thoải mái, dễ dãi).",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Some young people think the rule is too strict"
+      }
+    },
+    {
+      "key": "g10-u10-r-05",
+      "type": "mcq",
+      "prompt": "The word “They” in “They earned money quickly” refers to ___.",
+      "options": [
+        "the tourists",
+        "the people of the other village",
+        "Mrs Chuyen's children",
+        "the guests of Na Ke"
+      ],
+      "answer": "the people of the other village",
+      "explanationVi": "Đoạn B: “They earned money quickly”. “They” là dân làng bên kia núi, vừa được nhắc ở câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "They earned money quickly"
+      }
+    },
+    {
+      "key": "g10-u10-r-06",
+      "type": "mcq",
+      "prompt": "What does Mrs Chuyen mean by “if you don't eat the seeds”?",
+      "options": [
+        "Farmers should buy new seeds every year to grow rice.",
+        "Farmers should buy new seeds.",
+        "Don't destroy what brings your future income.",
+        "Guests must not eat too much."
+      ],
+      "answer": "Don't destroy what brings your future income.",
+      "explanationVi": "Đoạn D: “if you don't eat the seeds”. Hạt giống giống như cảnh đẹp của làng: dùng hết hôm nay thì mai không còn gì.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "if you don't eat the seeds"
+      }
+    },
+    {
+      "key": "g10-u10-r-07",
+      "type": "sentence_completion",
+      "prompt": "Na Ke accepts only ___ visitors a night.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "thirty",
+        "30"
+      ],
+      "explanationVi": "Đoạn A: “welcomes only thirty visitors a night”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "welcomes only thirty visitors a night"
+      }
+    },
+    {
+      "key": "g10-u10-r-08",
+      "type": "sentence_completion",
+      "prompt": "A tenth of the money goes into a village ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fund"
+      ],
+      "explanationVi": "Đoạn C: “A tenth of the money goes into a village fund”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "A tenth of the money goes into a village fund"
+      }
+    }
+  ]
+}

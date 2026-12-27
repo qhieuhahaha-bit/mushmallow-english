@@ -1,0 +1,236 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 8,
+  "slug": "g6-u08-reading",
+  "title": "Đọc hiểu: The slowest runner",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The slowest runner",
+    "introVi": "Câu chuyện về cậu bé chạy cuối cùng trong ngày hội thể thao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Last Friday was Sports Day at my school. I didn't run because my foot hurt, so I sat with the fans and watched. The last race was four times around the school yard."
+      },
+      {
+        "label": "B",
+        "text": "Seven boys started. Six of them were fast. The seventh was Bao, a small boy from Class 6A. After two minutes, he was far behind the others. Some students laughed."
+      },
+      {
+        "label": "C",
+        "text": "The first six boys finished, but Bao didn't stop. He still had one more time to go. Then something great happened. His PE teacher stood up and shouted, “Go, Bao!” Soon all of us shouted his name. When Bao finished, everyone clapped louder than for the winner."
+      },
+      {
+        "label": "D",
+        "text": "I talked to him after the race. “Why didn't you stop?” I asked. He drank some water and smiled. “Last year I stopped after one minute,” he said. “This year I finished. So I won!”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "fan",
+        "pos": "n",
+        "ipa": "/fæn/",
+        "meaningVi": "người hâm mộ, cổ động viên",
+        "example": {
+          "ref": "A",
+          "quote": "I sat with the fans"
+        }
+      },
+      {
+        "term": "race",
+        "pos": "n",
+        "ipa": "/reɪs/",
+        "meaningVi": "cuộc đua",
+        "example": {
+          "ref": "A",
+          "quote": "The last race"
+        }
+      },
+      {
+        "term": "shout",
+        "pos": "v",
+        "ipa": "/ʃaʊt/",
+        "meaningVi": "hét, hô to",
+        "example": {
+          "ref": "C",
+          "quote": "shouted, “Go, Bao!”"
+        }
+      },
+      {
+        "term": "clap",
+        "pos": "v",
+        "ipa": "/klæp/",
+        "meaningVi": "vỗ tay",
+        "example": {
+          "ref": "C",
+          "quote": "everyone clapped"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + V2/-ed · S + didn't + V",
+        "explanationVi": "Quá khứ đơn: việc đã xong trong quá khứ. Sau didn't, động từ ở nguyên thể.",
+        "example": {
+          "ref": "C",
+          "quote": "Bao didn't stop"
+        },
+        "moreEn": "We played badminton yesterday."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u08-r-01",
+      "type": "mcq",
+      "prompt": "The writer ran in the race.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “I didn't run because my foot hurt”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "I didn't run because my foot hurt"
+      }
+    },
+    {
+      "key": "g6-u08-r-02",
+      "type": "mcq",
+      "prompt": "Bao finished after all the other boys.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “The first six boys finished, but Bao didn't stop”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "The first six boys finished, but Bao didn't stop"
+      }
+    },
+    {
+      "key": "g6-u08-r-03",
+      "type": "mcq",
+      "prompt": "How many boys started the race?",
+      "options": [
+        "Seven",
+        "Six",
+        "Four"
+      ],
+      "answer": "Seven",
+      "explanationVi": "Đoạn B: “Seven boys started”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Seven boys started"
+      }
+    },
+    {
+      "key": "g6-u08-r-04",
+      "type": "mcq",
+      "prompt": "Why did Bao think he won?",
+      "options": [
+        "The others stopped.",
+        "He did better than last year.",
+        "He ran much faster than the other boys."
+      ],
+      "answer": "He did better than last year.",
+      "explanationVi": "Đoạn D: “This year I finished. So I won!” Năm ngoái Bao bỏ cuộc, năm nay chạy hết, nên Bao thấy mình đã thắng.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "This year I finished. So I won!"
+      }
+    },
+    {
+      "key": "g6-u08-r-05",
+      "type": "mcq",
+      "prompt": "What does the story teach us?",
+      "options": [
+        "Don't run when it's hot.",
+        "Winning is everything.",
+        "Don't give up."
+      ],
+      "answer": "Don't give up.",
+      "explanationVi": "Bao chạy chậm nhưng không bỏ cuộc và được mọi người cổ vũ.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-u08-r-06",
+      "type": "sentence_completion",
+      "prompt": "Bao's PE ___ was the first person to shout his name.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "teacher"
+      ],
+      "explanationVi": "Đoạn C: “His PE teacher stood up and shouted”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "His PE teacher stood up and shouted"
+      }
+    },
+    {
+      "key": "g6-u08-r-07",
+      "type": "sentence_completion",
+      "prompt": "Last year, Bao stopped after one ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "minute"
+      ],
+      "explanationVi": "Đoạn D: “Last year I stopped after one minute”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Last year I stopped after one minute"
+      }
+    }
+  ]
+}

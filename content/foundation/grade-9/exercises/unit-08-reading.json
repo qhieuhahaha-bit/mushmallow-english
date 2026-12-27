@@ -1,0 +1,241 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 8,
+  "slug": "g9-u08-reading",
+  "title": "Đọc hiểu: A tour for the nose",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "A tour for the nose",
+    "introVi": "Một công ty du lịch cho khách khám phá thành phố bằng mùi hương.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Most guided tours are for the eyes. Minh Anh's tour is for the nose. The 29-year-old guide, who grew up in the Old Quarter of Ha Noi, takes small groups on a two-hour “smell walk”."
+      },
+      {
+        "label": "B",
+        "text": "Visitors get a small map which has no pictures, only smells: coffee, fresh bread, herbal medicine, incense. At each stop, they close their eyes. “People who travel a lot often look at everything through a phone,” she says. “When you close your eyes, you can't take a photo. You have to be there.”"
+      },
+      {
+        "label": "C",
+        "text": "The idea came from a tourist who was blind. He joined one of her ordinary tours three years ago. At the end, he described Hang Buom Street better than anyone else, although he had never seen it. Minh Anh went home and began to plan."
+      },
+      {
+        "label": "D",
+        "text": "The tour isn't expensive, and it isn't for everyone. One visitor asked for his money back because he had a cold! But most people love it. Weeks after they go home, many write to her. They don't remember all the names or dates, they say, but when they smell cinnamon in their own kitchen, they are back in Ha Noi."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "guided tour",
+        "pos": "n",
+        "meaningVi": "chuyến tham quan có hướng dẫn viên",
+        "example": {
+          "ref": "A",
+          "quote": "Most guided tours"
+        }
+      },
+      {
+        "term": "herbal medicine",
+        "pos": "n",
+        "meaningVi": "thuốc nam, thuốc bắc",
+        "example": {
+          "ref": "B",
+          "quote": "herbal medicine, incense"
+        }
+      },
+      {
+        "term": "incense",
+        "pos": "n",
+        "ipa": "/ˈɪnsens/",
+        "meaningVi": "nhang, hương",
+        "example": {
+          "ref": "B",
+          "quote": "incense"
+        }
+      },
+      {
+        "term": "ordinary",
+        "pos": "adj",
+        "ipa": "/ˈɔːdnri/",
+        "meaningVi": "bình thường",
+        "example": {
+          "ref": "C",
+          "quote": "one of her ordinary tours"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "danh từ + who / which + V",
+        "explanationVi": "who thay cho người, which thay cho vật; động từ chia theo danh từ đứng trước.",
+        "example": {
+          "ref": "C",
+          "quote": "The idea came from a tourist who was blind"
+        },
+        "moreEn": "We stayed in a hotel which had a pool."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 8: Tourism, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u08-r-01",
+      "type": "mcq",
+      "prompt": "The map shows photos of the streets.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “a small map which has no pictures”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "a small map which has no pictures"
+      }
+    },
+    {
+      "key": "g9-u08-r-02",
+      "type": "mcq",
+      "prompt": "The tour lasts two hours.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “a two-hour ‘smell walk’”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "A",
+        "quote": "a two-hour “smell walk”"
+      }
+    },
+    {
+      "key": "g9-u08-r-03",
+      "type": "mcq",
+      "prompt": "Where did the idea for the tour come from?",
+      "options": [
+        "A visitor with a cold",
+        "A guidebook",
+        "A blind tourist",
+        "A herbal medicine shop"
+      ],
+      "answer": "A blind tourist",
+      "explanationVi": "Đoạn C: “The idea came from a tourist who was blind”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "The idea came from a tourist who was blind"
+      }
+    },
+    {
+      "key": "g9-u08-r-04",
+      "type": "mcq",
+      "prompt": "Why does Minh Anh want visitors to close their eyes?",
+      "options": [
+        "To make them really feel the place",
+        "To stop them from seeing the dirty streets",
+        "To hide the dirty streets",
+        "To help them sleep"
+      ],
+      "answer": "To make them really feel the place",
+      "explanationVi": "Đoạn B: “You have to be there”. Không nhìn qua điện thoại nữa thì khách mới thật sự cảm nhận nơi mình đến.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "You have to be there"
+      }
+    },
+    {
+      "key": "g9-u08-r-05",
+      "type": "mcq",
+      "prompt": "What helps visitors remember Ha Noi later?",
+      "options": [
+        "A name",
+        "A photo",
+        "A date",
+        "A smell"
+      ],
+      "answer": "A smell",
+      "explanationVi": "Đoạn D: “when they smell cinnamon in their own kitchen, they are back in Ha Noi”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "when they smell cinnamon in their own kitchen, they are back in Ha Noi"
+      }
+    },
+    {
+      "key": "g9-u08-r-06",
+      "type": "sentence_completion",
+      "prompt": "At each stop, visitors close their ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "eyes"
+      ],
+      "explanationVi": "Đoạn B: “At each stop, they close their eyes”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "At each stop, they close their eyes"
+      }
+    },
+    {
+      "key": "g9-u08-r-07",
+      "type": "sentence_completion",
+      "prompt": "One visitor wanted his money back because he had a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "cold"
+      ],
+      "explanationVi": "Đoạn D: “because he had a cold”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "because he had a cold"
+      }
+    }
+  ]
+}

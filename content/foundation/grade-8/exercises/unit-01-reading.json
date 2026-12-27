@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 1,
+  "slug": "g8-u01-reading",
+  "title": "Đọc hiểu: The knitting boys",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The knitting boys",
+    "introVi": "Một câu lạc bộ đan len khiến cả trường bất ngờ.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When Mr Long opened a knitting club at Tran Phu School last winter, he expected ten girls. On the first day, six girls and nine boys were waiting at the door."
+      },
+      {
+        "label": "B",
+        "text": "“My friends laughed at me at first,” says Kien, 14, the captain of the school football team. “They think boys only enjoy playing computer games. But I love making things. After a match, my head is full of noise. When I'm knitting, it becomes quiet.”"
+      },
+      {
+        "label": "C",
+        "text": "The club meets every Thursday. Beginners make simple scarves, and the others make hats and toys. They don't mind making mistakes. “You just pull the wool and start again,” Kien explains. Some members prefer working alone, but most of them like chatting while they knit."
+      },
+      {
+        "label": "D",
+        "text": "In December, the club sold sixty scarves at the school fair. With the money, they bought more wool and made blankets for a children's hospital. This year, forty students want to join. Mr Long has a new problem now: he doesn't have enough chairs."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "knit",
+        "pos": "v",
+        "ipa": "/nɪt/",
+        "meaningVi": "đan len",
+        "example": {
+          "ref": "B",
+          "quote": "When I'm knitting"
+        }
+      },
+      {
+        "term": "scarf (scarves)",
+        "pos": "n",
+        "ipa": "/skɑːf/",
+        "meaningVi": "khăn quàng cổ",
+        "example": {
+          "ref": "C",
+          "quote": "make simple scarves"
+        }
+      },
+      {
+        "term": "beginner",
+        "pos": "n",
+        "ipa": "/bɪˈɡɪnə(r)/",
+        "meaningVi": "người mới bắt đầu",
+        "example": {
+          "ref": "C",
+          "quote": "Beginners make simple scarves"
+        }
+      },
+      {
+        "term": "blanket",
+        "pos": "n",
+        "ipa": "/ˈblæŋkɪt/",
+        "meaningVi": "cái chăn",
+        "example": {
+          "ref": "D",
+          "quote": "made blankets"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "enjoy / love / don't mind / prefer + V-ing",
+        "explanationVi": "Động từ chỉ sự thích, ghét thường đi với V-ing. Riêng enjoy, dislike, don't mind chỉ dùng V-ing.",
+        "example": {
+          "ref": "C",
+          "quote": "They don't mind making mistakes"
+        },
+        "moreEn": "I enjoy reading comics."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 1: Leisure Time, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u01-r-01",
+      "type": "mcq",
+      "prompt": "More boys than girls came to the club on the first day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “six girls and nine boys were waiting at the door”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "six girls and nine boys were waiting at the door"
+      }
+    },
+    {
+      "key": "g8-u01-r-02",
+      "type": "mcq",
+      "prompt": "The club members always work in silence.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “most of them like chatting while they knit”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "most of them like chatting while they knit"
+      }
+    },
+    {
+      "key": "g8-u01-r-03",
+      "type": "mcq",
+      "prompt": "Why does Kien like knitting?",
+      "options": [
+        "It makes him famous.",
+        "It makes him feel calm.",
+        "It is easier than football."
+      ],
+      "answer": "It makes him feel calm.",
+      "explanationVi": "Đoạn B: “When I'm knitting, it becomes quiet”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "When I'm knitting, it becomes quiet"
+      }
+    },
+    {
+      "key": "g8-u01-r-04",
+      "type": "mcq",
+      "prompt": "What does the last paragraph show about the club?",
+      "options": [
+        "It is becoming popular.",
+        "It doesn't have any new members.",
+        "It will close soon."
+      ],
+      "answer": "It is becoming popular.",
+      "explanationVi": "Đoạn D: “This year, forty students want to join”. Bốn mươi bạn muốn vào, không đủ ghế ngồi, nghĩa là câu lạc bộ ngày càng đông.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "This year, forty students want to join"
+      }
+    },
+    {
+      "key": "g8-u01-r-05",
+      "type": "mcq",
+      "prompt": "The word “expected” in paragraph A is closest in meaning to ___.",
+      "options": [
+        "counted",
+        "invited",
+        "thought there would be"
+      ],
+      "answer": "thought there would be",
+      "explanationVi": "Đoạn A: “he expected ten girls”. expect = nghĩ rằng sẽ có, trông đợi.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "he expected ten girls"
+      }
+    },
+    {
+      "key": "g8-u01-r-06",
+      "type": "sentence_completion",
+      "prompt": "Beginners in the club make simple ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "scarves"
+      ],
+      "explanationVi": "Đoạn C: “Beginners make simple scarves”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "Beginners make simple scarves"
+      }
+    },
+    {
+      "key": "g8-u01-r-07",
+      "type": "sentence_completion",
+      "prompt": "The club made blankets for a children's ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "hospital"
+      ],
+      "explanationVi": "Đoạn D: “made blankets for a children's hospital”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "made blankets for a children's hospital"
+      }
+    }
+  ]
+}

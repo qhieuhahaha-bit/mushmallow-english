@@ -1,0 +1,247 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 5,
+  "slug": "g8-u05-reading",
+  "title": "Đọc hiểu: Letters to the kitchen god",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Letters to the kitchen god",
+    "introVi": "Bạn Emma hỏi bạn Việt Nam về một phong tục trước Tết.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Emma: Hi Linh! I saw something strange this morning. A man was putting three fish into the lake near my flat. Was he crazy?"
+      },
+      {
+        "label": "B",
+        "text": "Linh: Not at all! Today is the twenty-third day of the last lunar month. According to tradition, the Kitchen Gods live in every home and watch the family all year. On this day, they ride carp to heaven and tell the Jade Emperor about us."
+      },
+      {
+        "label": "C",
+        "text": "Emma: What a lovely story! So do people cook something special?"
+      },
+      {
+        "label": "D",
+        "text": "Linh: Yes. We clean the kitchen first. Then we make offerings: sticky rice, chicken, fruit and paper clothes. My mother always says, “Be good today!” to my little brother. It's too late, of course. The Kitchen Gods already know everything about him!"
+      },
+      {
+        "label": "E",
+        "text": "Emma: And the fish go into the lake after that?"
+      },
+      {
+        "label": "F",
+        "text": "Linh: That's right. But please don't throw plastic bags into the water with them! Some people do that, and it breaks my heart. We should keep customs alive, but we should keep lakes clean as well. My family uses paper carp now."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "according to",
+        "pos": "prep",
+        "meaningVi": "theo (như)",
+        "example": {
+          "ref": "B",
+          "quote": "According to tradition"
+        }
+      },
+      {
+        "term": "lunar month",
+        "pos": "n",
+        "meaningVi": "tháng âm lịch",
+        "example": {
+          "ref": "B",
+          "quote": "the last lunar month"
+        }
+      },
+      {
+        "term": "offering",
+        "pos": "n",
+        "ipa": "/ˈɒfərɪŋ/",
+        "meaningVi": "đồ cúng, lễ vật",
+        "example": {
+          "ref": "D",
+          "quote": "we make offerings"
+        }
+      },
+      {
+        "term": "carp",
+        "pos": "n",
+        "ipa": "/kɑːp/",
+        "meaningVi": "cá chép",
+        "example": {
+          "ref": "B",
+          "quote": "they ride carp to heaven"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Ø + danh từ không đếm được / danh từ số nhiều",
+        "explanationVi": "Không dùng mạo từ khi nói chung, với bữa ăn, món ăn: make offerings, keep customs alive.",
+        "example": {
+          "ref": "F",
+          "quote": "We should keep customs alive"
+        },
+        "moreEn": "I love traditional music."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 5: Our Customs and Traditions, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u05-r-01",
+      "type": "mcq",
+      "prompt": "The custom happens on the first day of the lunar year.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “the twenty-third day of the last lunar month”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "the twenty-third day of the last lunar month"
+      }
+    },
+    {
+      "key": "g8-u05-r-02",
+      "type": "mcq",
+      "prompt": "Linh's family no longer uses real fish.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn F: “My family uses paper carp now”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "F",
+        "quote": "My family uses paper carp now"
+      }
+    },
+    {
+      "key": "g8-u05-r-03",
+      "type": "mcq",
+      "prompt": "What do the Kitchen Gods do on this day?",
+      "options": [
+        "They report to the Jade Emperor.",
+        "They clean the kitchen for the family.",
+        "They cook for the family."
+      ],
+      "answer": "They report to the Jade Emperor.",
+      "explanationVi": "Đoạn B: “tell the Jade Emperor about us”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "tell the Jade Emperor about us"
+      }
+    },
+    {
+      "key": "g8-u05-r-04",
+      "type": "mcq",
+      "prompt": "What is Linh saying about her little brother?",
+      "options": [
+        "He is afraid of fish.",
+        "He knows a lot about the Kitchen Gods.",
+        "He was naughty during the year."
+      ],
+      "answer": "He was naughty during the year.",
+      "explanationVi": "Đoạn D: “The Kitchen Gods already know everything about him!” Mẹ dặn “hôm nay ngoan nhé” nhưng đã muộn, nghĩa là cả năm em không ngoan lắm.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "The Kitchen Gods already know everything about him!"
+      }
+    },
+    {
+      "key": "g8-u05-r-05",
+      "type": "mcq",
+      "prompt": "What makes Linh sad?",
+      "options": [
+        "People forget the custom.",
+        "People throw plastic bags into the lake.",
+        "People forget to make offerings to the gods."
+      ],
+      "answer": "People throw plastic bags into the lake.",
+      "explanationVi": "Đoạn F: “please don't throw plastic bags into the water”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "F",
+        "quote": "please don't throw plastic bags into the water"
+      }
+    },
+    {
+      "key": "g8-u05-r-06",
+      "type": "sentence_completion",
+      "prompt": "Before they make offerings, Linh's family cleans the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "kitchen"
+      ],
+      "explanationVi": "Đoạn D: “We clean the kitchen first”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "D",
+        "quote": "We clean the kitchen first"
+      }
+    },
+    {
+      "key": "g8-u05-r-07",
+      "type": "sentence_completion",
+      "prompt": "Some people put real ___ into the lake after the offerings.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "carp",
+        "fish"
+      ],
+      "explanationVi": "Đoạn A: “A man was putting three fish into the lake”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "A man was putting three fish into the lake"
+      }
+    }
+  ]
+}

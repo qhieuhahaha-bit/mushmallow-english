@@ -1,0 +1,242 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 6,
+  "slug": "g9-u06-reading",
+  "title": "Đọc hiểu: One day without electricity",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "One day without electricity",
+    "introVi": "Ba thế hệ và một ngày mất điện.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The electricity went off at 8 a.m. on a hot Saturday, and the message on Dad's phone said, “Back at 8 p.m.” My sister and I looked at each other. Twelve hours!"
+      },
+      {
+        "label": "B",
+        "text": "“When I was your age, this was called a normal day,” Grandma said. She decided to show us how her family used to live. We drew water from the old well, which I had never used. Grandma taught us to play o an quan with stones on the ground. For lunch, we cooked over a wood fire. It took two hours, and I burnt the rice, but nobody minded."
+      },
+      {
+        "label": "C",
+        "text": "In the afternoon, it was too hot to stay inside, so the whole street sat under the big tree. I met a boy who has lived next door for three years. I had never spoken to him before. When it got dark, Grandma promised to tell us a ghost story, and all the children came to listen."
+      },
+      {
+        "label": "D",
+        "text": "At eight, the lights came on. Everyone cheered, and then everyone went home. Suddenly the street was empty. I love my fan and my computer, and I don't want to live in the past. But I suggested turning everything off on the first Saturday of every month, and my family agreed."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "electricity",
+        "pos": "n",
+        "ipa": "/ɪˌlekˈtrɪsəti/",
+        "meaningVi": "điện",
+        "example": {
+          "ref": "A",
+          "quote": "The electricity went off"
+        }
+      },
+      {
+        "term": "well",
+        "pos": "n",
+        "meaningVi": "giếng",
+        "example": {
+          "ref": "B",
+          "quote": "the old well"
+        }
+      },
+      {
+        "term": "burn (burnt)",
+        "pos": "v",
+        "ipa": "/bɜːn/",
+        "meaningVi": "làm cháy",
+        "example": {
+          "ref": "B",
+          "quote": "I burnt the rice"
+        }
+      },
+      {
+        "term": "cheer",
+        "pos": "v",
+        "ipa": "/tʃɪə(r)/",
+        "meaningVi": "reo hò",
+        "example": {
+          "ref": "D",
+          "quote": "Everyone cheered"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "decide / promise / agree + to V · suggest / enjoy + V-ing",
+        "explanationVi": "Có động từ theo sau bởi to V, có động từ theo sau bởi V-ing.",
+        "example": {
+          "ref": "C",
+          "quote": "Grandma promised to tell us a ghost story"
+        },
+        "moreEn": "She suggested going for a walk."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 6: Vietnamese Lifestyle: Then and Now, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u06-r-01",
+      "type": "mcq",
+      "prompt": "The electricity was off for twelve hours.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “Twelve hours!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "Twelve hours!"
+      }
+    },
+    {
+      "key": "g9-u06-r-02",
+      "type": "mcq",
+      "prompt": "The writer cooked a perfect lunch.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “I burnt the rice”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "I burnt the rice"
+      }
+    },
+    {
+      "key": "g9-u06-r-03",
+      "type": "mcq",
+      "prompt": "Why did people sit under the tree?",
+      "options": [
+        "They were waiting for lunch.",
+        "They wanted to play chess.",
+        "It was too hot indoors.",
+        "It was raining."
+      ],
+      "answer": "It was too hot indoors.",
+      "explanationVi": "Đoạn C: “it was too hot to stay inside”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "it was too hot to stay inside"
+      }
+    },
+    {
+      "key": "g9-u06-r-04",
+      "type": "mcq",
+      "prompt": "What does the writer think when the lights come on?",
+      "options": [
+        "Something nice has ended.",
+        "The fan is broken.",
+        "His grandma is tired.",
+        "The street is dangerous."
+      ],
+      "answer": "Something nice has ended.",
+      "explanationVi": "Đoạn D: “Suddenly the street was empty”. Có điện thì ai về nhà nấy, phố bỗng vắng, nên bạn muốn lặp lại ngày như vậy.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Suddenly the street was empty"
+      }
+    },
+    {
+      "key": "g9-u06-r-05",
+      "type": "mcq",
+      "prompt": "What will the family do every month?",
+      "options": [
+        "Cook lunch for the whole street",
+        "Turn off everything for a day",
+        "Cook for the neighbours",
+        "Visit an old village"
+      ],
+      "answer": "Turn off everything for a day",
+      "explanationVi": "Đoạn D: “turning everything off on the first Saturday of every month”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "turning everything off on the first Saturday of every month"
+      }
+    },
+    {
+      "key": "g9-u06-r-06",
+      "type": "sentence_completion",
+      "prompt": "They got water from the old ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "well"
+      ],
+      "explanationVi": "Đoạn B: “We drew water from the old well”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "We drew water from the old well"
+      }
+    },
+    {
+      "key": "g9-u06-r-07",
+      "type": "sentence_completion",
+      "prompt": "In the evening, Grandma told a ___ story.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "ghost"
+      ],
+      "explanationVi": "Đoạn C: “promised to tell us a ghost story”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "promised to tell us a ghost story"
+      }
+    }
+  ]
+}

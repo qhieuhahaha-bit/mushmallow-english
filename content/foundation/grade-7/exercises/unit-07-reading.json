@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 7,
+  "slug": "g7-u07-reading",
+  "title": "Đọc hiểu: The crossing guard",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The crossing guard",
+    "introVi": "Bác Tám giúp học sinh qua đường mỗi ngày.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "It is a quarter to seven in the morning. The road in front of Le Loi School is full of cars and motorbikes. In the middle of the road stands a man with a red flag. The traffic stops, and thirty children walk across."
+      },
+      {
+        "label": "B",
+        "text": "Everybody calls him Uncle Tam. He is sixty-eight, and he was a bus driver for thirty years. Five years ago, a student had an accident here. She broke her leg. The next morning, Uncle Tam came with his flag, and he has a simple rule: no child crosses alone."
+      },
+      {
+        "label": "C",
+        "text": "He also teaches the children about road safety. “You should use the zebra crossing,” he tells them. “You should look left, then right, then left again. And you shouldn't look at your phone!” When a parent rides without a helmet, he stops them and points to his own head."
+      },
+      {
+        "label": "D",
+        "text": "It is about two kilometres from his house to the school, and he walks there in all kinds of weather. Does he get any money? “No,” he laughs. “I get three hundred good mornings. That's enough.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "accident",
+        "pos": "n",
+        "ipa": "/ˈæksɪdənt/",
+        "meaningVi": "tai nạn",
+        "example": {
+          "ref": "B",
+          "quote": "a student had an accident here"
+        }
+      },
+      {
+        "term": "cross",
+        "pos": "v",
+        "ipa": "/krɒs/",
+        "meaningVi": "băng qua",
+        "example": {
+          "ref": "B",
+          "quote": "no child crosses alone"
+        }
+      },
+      {
+        "term": "zebra crossing",
+        "pos": "n",
+        "meaningVi": "vạch sang đường cho người đi bộ",
+        "example": {
+          "ref": "C",
+          "quote": "You should use the zebra crossing"
+        }
+      },
+      {
+        "term": "helmet",
+        "pos": "n",
+        "ipa": "/ˈhelmɪt/",
+        "meaningVi": "mũ bảo hiểm",
+        "example": {
+          "ref": "C",
+          "quote": "rides without a helmet"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "It is (about) + khoảng cách + from A to B",
+        "explanationVi": "Dùng it để nói khoảng cách.",
+        "example": {
+          "ref": "D",
+          "quote": "It is about two kilometres from his house to the school"
+        },
+        "moreEn": "It is about 500 metres from here to the bank."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 7: Traffic, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u07-r-01",
+      "type": "mcq",
+      "prompt": "Uncle Tam was a bus driver.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “he was a bus driver for thirty years”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "he was a bus driver for thirty years"
+      }
+    },
+    {
+      "key": "g7-u07-r-02",
+      "type": "mcq",
+      "prompt": "Uncle Tam drives to the school every day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn D: “he walks there in all kinds of weather”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "D",
+        "quote": "he walks there in all kinds of weather"
+      }
+    },
+    {
+      "key": "g7-u07-r-03",
+      "type": "mcq",
+      "prompt": "Why did Uncle Tam start this work?",
+      "options": [
+        "The school paid him.",
+        "A student was hurt.",
+        "He lost his job."
+      ],
+      "answer": "A student was hurt.",
+      "explanationVi": "Đoạn B: “Five years ago, a student had an accident here”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Five years ago, a student had an accident here"
+      }
+    },
+    {
+      "key": "g7-u07-r-04",
+      "type": "mcq",
+      "prompt": "What shouldn't children do when they cross the road?",
+      "options": [
+        "Look at their phones",
+        "Use the zebra crossing",
+        "Look left first"
+      ],
+      "answer": "Look at their phones",
+      "explanationVi": "Đoạn C: “you shouldn't look at your phone!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "you shouldn't look at your phone!"
+      }
+    },
+    {
+      "key": "g7-u07-r-05",
+      "type": "mcq",
+      "prompt": "What does Uncle Tam mean by “That's enough”?",
+      "options": [
+        "He is too tired to work.",
+        "He is too tired to work any more.",
+        "The children's thanks make him happy."
+      ],
+      "answer": "The children's thanks make him happy.",
+      "explanationVi": "Đoạn D: “I get three hundred good mornings”. Lời chào của ba trăm học sinh đã đủ làm bác vui, bác không cần tiền.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I get three hundred good mornings"
+      }
+    },
+    {
+      "key": "g7-u07-r-06",
+      "type": "sentence_completion",
+      "prompt": "He stops the traffic with a red ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "flag"
+      ],
+      "explanationVi": "Đoạn A: “a man with a red flag”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "a man with a red flag"
+      }
+    },
+    {
+      "key": "g7-u07-r-07",
+      "type": "sentence_completion",
+      "prompt": "He points to his head when a parent has no ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "helmet"
+      ],
+      "explanationVi": "Đoạn C: “When a parent rides without a helmet, he stops them and points to his own head”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "When a parent rides without a helmet, he stops them and points to his own head"
+      }
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 6,
+  "slug": "g6-u06-reading",
+  "title": "Đọc hiểu: Two New Years",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Two New Years",
+    "introVi": "Anna, bạn từ Anh, kể về cái Tết đầu tiên ở Việt Nam.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Anna is from England, but she lives in Ha Noi now. In England, her family celebrates New Year on the first of January. They stay up until midnight and watch fireworks on TV. There are no lucky envelopes, and the next day is quiet."
+      },
+      {
+        "label": "B",
+        "text": "This year, Anna's friend Vy invited her to celebrate Tet. “You should come in the afternoon,” Vy said, “and you should wear something red. Red is a lucky colour. You shouldn't wear black.”"
+      },
+      {
+        "label": "C",
+        "text": "Anna helped Vy's family cook spring rolls. There were some peach flowers in the living room and a lot of fruit on the table. Vy's grandparents gave Anna some lucky money in a red envelope. She said, “Happy New Year!” in Vietnamese, and everybody smiled."
+      },
+      {
+        "label": "D",
+        "text": "“In my country, New Year is one night,” Anna says. “Here, it's a big family holiday. I like both, but the food at Tet is better!”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "celebrate",
+        "pos": "v",
+        "ipa": "/ˈselɪbreɪt/",
+        "meaningVi": "ăn mừng, tổ chức lễ",
+        "example": {
+          "ref": "A",
+          "quote": "celebrates New Year"
+        }
+      },
+      {
+        "term": "fireworks",
+        "pos": "n",
+        "meaningVi": "pháo hoa",
+        "example": {
+          "ref": "A",
+          "quote": "watch fireworks on TV"
+        }
+      },
+      {
+        "term": "envelope",
+        "pos": "n",
+        "ipa": "/ˈenvələʊp/",
+        "meaningVi": "phong bì",
+        "example": {
+          "ref": "C",
+          "quote": "in a red envelope"
+        }
+      },
+      {
+        "term": "peach flower",
+        "pos": "n",
+        "meaningVi": "hoa đào",
+        "example": {
+          "ref": "C",
+          "quote": "some peach flowers"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "should / shouldn't + V",
+        "explanationVi": "Khuyên ai nên hoặc không nên làm gì.",
+        "example": {
+          "ref": "B",
+          "quote": "You shouldn't wear black"
+        },
+        "moreEn": "You should visit your grandparents at Tet."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 6: Our Tet Holiday, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u06-r-01",
+      "type": "mcq",
+      "prompt": "In England, Anna's family goes to bed early on New Year's Eve.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “They stay up until midnight”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "They stay up until midnight"
+      }
+    },
+    {
+      "key": "g6-u06-r-02",
+      "type": "mcq",
+      "prompt": "Vy told Anna not to wear black.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “You shouldn't wear black”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "You shouldn't wear black"
+      }
+    },
+    {
+      "key": "g6-u06-r-03",
+      "type": "mcq",
+      "prompt": "What did Anna help Vy's family do?",
+      "options": [
+        "Cook",
+        "Clean the house",
+        "Buy flowers"
+      ],
+      "answer": "Cook",
+      "explanationVi": "Đoạn C: “Anna helped Vy's family cook spring rolls”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "Anna helped Vy's family cook spring rolls"
+      }
+    },
+    {
+      "key": "g6-u06-r-04",
+      "type": "mcq",
+      "prompt": "What does Anna think about Tet?",
+      "options": [
+        "The food in England is better.",
+        "It is too quiet.",
+        "The food is better."
+      ],
+      "answer": "The food is better.",
+      "explanationVi": "Đoạn D: “the food at Tet is better”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "the food at Tet is better"
+      }
+    },
+    {
+      "key": "g6-u06-r-05",
+      "type": "mcq",
+      "prompt": "The phrase “stay up” in paragraph A means ___.",
+      "options": [
+        "go outside",
+        "not go to bed",
+        "stand up"
+      ],
+      "answer": "not go to bed",
+      "explanationVi": "Đoạn A: “They stay up until midnight”. stay up = thức khuya, không đi ngủ.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "They stay up until midnight"
+      }
+    },
+    {
+      "key": "g6-u06-r-06",
+      "type": "sentence_completion",
+      "prompt": "Vy's grandparents gave Anna lucky ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "money"
+      ],
+      "explanationVi": "Đoạn C: “gave Anna some lucky money”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "gave Anna some lucky money"
+      }
+    },
+    {
+      "key": "g6-u06-r-07",
+      "type": "sentence_completion",
+      "prompt": "Vy says red is a ___ colour.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "lucky"
+      ],
+      "explanationVi": "Đoạn B: “Red is a lucky colour”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Red is a lucky colour"
+      }
+    }
+  ]
+}

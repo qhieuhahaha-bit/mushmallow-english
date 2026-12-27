@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 2,
+  "slug": "g9-u02-reading",
+  "title": "Đọc hiểu: The quietest hour",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The quietest hour",
+    "introVi": "Một thành phố thử nghiệm “giờ yên tĩnh”.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The more a city grows, the noisier it gets. In Lindton, a city of two million people, doctors noticed that more and more patients couldn't sleep. The council decided to try something unusual: the Quiet Hour."
+      },
+      {
+        "label": "B",
+        "text": "Every Sunday from 7 to 8 a.m., no cars or motorbikes can enter the city centre. Building work stops, and shops turn off their music. At first, many people were angry. “We are open for business, not for silence,” one shop owner complained. Taxi drivers said they would lose money."
+      },
+      {
+        "label": "C",
+        "text": "After three months, however, the results surprised everybody. People came out to walk, cycle and drink coffee on the pavement. The longer they stayed, the more they spent. The angry shop owner now opens an hour earlier on Sundays. An old man told a newspaper, “I heard birds in Station Street. I have lived here for forty years, and I didn't know there were any.”"
+      },
+      {
+        "label": "D",
+        "text": "Not everything is perfect. Traffic is heavier just before seven and just after eight, and people who live outside the centre get no benefit. Next year, the council plans to have quiet hours in five more areas. Some people are even asking for a Quiet Day."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "council",
+        "pos": "n",
+        "ipa": "/ˈkaʊnsl/",
+        "meaningVi": "hội đồng (thành phố)",
+        "example": {
+          "ref": "A",
+          "quote": "The council decided"
+        }
+      },
+      {
+        "term": "complain",
+        "pos": "v",
+        "ipa": "/kəmˈpleɪn/",
+        "meaningVi": "phàn nàn",
+        "example": {
+          "ref": "B",
+          "quote": "one shop owner complained"
+        }
+      },
+      {
+        "term": "pavement",
+        "pos": "n",
+        "ipa": "/ˈpeɪvmənt/",
+        "meaningVi": "vỉa hè",
+        "example": {
+          "ref": "C",
+          "quote": "drink coffee on the pavement"
+        }
+      },
+      {
+        "term": "benefit",
+        "pos": "n",
+        "ipa": "/ˈbenɪfɪt/",
+        "meaningVi": "lợi ích",
+        "example": {
+          "ref": "D",
+          "quote": "get no benefit"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "The + so sánh hơn + S + V, the + so sánh hơn + S + V",
+        "explanationVi": "So sánh kép: càng… thì càng…",
+        "example": {
+          "ref": "C",
+          "quote": "The longer they stayed, the more they spent"
+        },
+        "moreEn": "The bigger the city is, the busier it becomes."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 2: City Life, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u02-r-01",
+      "type": "mcq",
+      "prompt": "The Quiet Hour takes place every morning.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “Every Sunday from 7 to 8 a.m.”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "Every Sunday from 7 to 8 a.m."
+      }
+    },
+    {
+      "key": "g9-u02-r-02",
+      "type": "mcq",
+      "prompt": "The shop owner changed his mind about the Quiet Hour.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “The angry shop owner now opens an hour earlier on Sundays”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "The angry shop owner now opens an hour earlier on Sundays"
+      }
+    },
+    {
+      "key": "g9-u02-r-03",
+      "type": "mcq",
+      "prompt": "Why did the city start the Quiet Hour?",
+      "options": [
+        "Shops in the centre were losing a lot of money.",
+        "There were too many birds.",
+        "Shops were losing money.",
+        "Many people had problems with sleep."
+      ],
+      "answer": "Many people had problems with sleep.",
+      "explanationVi": "Đoạn A: “more and more patients couldn't sleep”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "more and more patients couldn't sleep"
+      }
+    },
+    {
+      "key": "g9-u02-r-04",
+      "type": "mcq",
+      "prompt": "What is one problem with the Quiet Hour?",
+      "options": [
+        "Most shops have to stay closed all day on Sunday.",
+        "There is more traffic before and after it.",
+        "Coffee is expensive.",
+        "Nobody comes to the centre."
+      ],
+      "answer": "There is more traffic before and after it.",
+      "explanationVi": "Đoạn D: “Traffic is heavier just before seven and just after eight”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Traffic is heavier just before seven and just after eight"
+      }
+    },
+    {
+      "key": "g9-u02-r-05",
+      "type": "mcq",
+      "prompt": "What is the text mainly about?",
+      "options": [
+        "Why more and more people are moving to the city",
+        "The history of Station Street",
+        "An idea to make a noisy city better",
+        "Why old people like birds"
+      ],
+      "answer": "An idea to make a noisy city better",
+      "explanationVi": "Cả bài nói về “Giờ yên tĩnh”: lí do, phản ứng và kết quả.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g9-u02-r-06",
+      "type": "sentence_completion",
+      "prompt": "Taxi drivers thought they would lose ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "money"
+      ],
+      "explanationVi": "Đoạn B: “Taxi drivers said they would lose money”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Taxi drivers said they would lose money"
+      }
+    },
+    {
+      "key": "g9-u02-r-07",
+      "type": "sentence_completion",
+      "prompt": "An old man was surprised to hear ___ in Station Street.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "birds"
+      ],
+      "explanationVi": "Đoạn C: “I heard birds in Station Street”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "I heard birds in Station Street"
+      }
+    }
+  ]
+}

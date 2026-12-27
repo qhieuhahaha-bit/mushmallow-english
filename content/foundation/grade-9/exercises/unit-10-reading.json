@@ -1,0 +1,243 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 10,
+  "slug": "g9-u10-reading",
+  "title": "Đọc hiểu: The seed library",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The seed library",
+    "introVi": "Ngân hàng hạt giống, nơi cất giữ tương lai của cây trồng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Inside a mountain on the Norwegian island of Spitsbergen, there is a very cold room. It keeps no money and no gold, but some people say it is one of the most important rooms on Earth. It is the Svalbard Global Seed Vault, which opened in 2008."
+      },
+      {
+        "label": "B",
+        "text": "More than a million seed samples are kept there at -18°C. They come from almost every country. Rice, wheat, beans and maize, which feed billions of people, are all in the collection. If a country loses its plants because of war, floods or disease, it can ask for its seeds back."
+      },
+      {
+        "label": "C",
+        "text": "This has already happened. A seed centre in Syria, which had sent boxes to the vault, could no longer work because of the war. In 2015, its scientists took some seeds back, planted them in other countries and later returned new ones."
+      },
+      {
+        "label": "D",
+        "text": "Why do we need so many kinds of rice? The climate is changing. A kind that nobody grows today may be the only one that can live in salty water or hot weather tomorrow. “We don't know what the future will ask us,” one scientist said. “So we keep all the answers.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "seed",
+        "pos": "n",
+        "ipa": "/siːd/",
+        "meaningVi": "hạt giống",
+        "example": {
+          "ref": "B",
+          "quote": "seed samples"
+        }
+      },
+      {
+        "term": "vault",
+        "pos": "n",
+        "ipa": "/vɔːlt/",
+        "meaningVi": "hầm, kho kiên cố",
+        "example": {
+          "ref": "A",
+          "quote": "the Svalbard Global Seed Vault"
+        }
+      },
+      {
+        "term": "disease",
+        "pos": "n",
+        "ipa": "/dɪˈziːz/",
+        "meaningVi": "bệnh, dịch bệnh",
+        "example": {
+          "ref": "B",
+          "quote": "war, floods or disease"
+        }
+      },
+      {
+        "term": "climate",
+        "pos": "n",
+        "ipa": "/ˈklaɪmət/",
+        "meaningVi": "khí hậu",
+        "example": {
+          "ref": "D",
+          "quote": "The climate is changing"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "danh từ riêng, which / who + V, …",
+        "explanationVi": "Mệnh đề quan hệ không xác định: chỉ thêm thông tin, có dấu phẩy, không dùng that.",
+        "example": {
+          "ref": "B",
+          "quote": "Rice, wheat, beans and maize, which feed billions of people"
+        },
+        "moreEn": "Mars, which is called the Red Planet, has two moons."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 10: Planet Earth, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Svalbard Global Seed Vault – ICARDA seeds safe back in Lebanon and Morocco",
+        "url": "https://www.seedvault.no/2017/10/27/icarda-seeds-safe-back-in-lebanon-and-morocco/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u10-r-01",
+      "type": "mcq",
+      "prompt": "The seed vault keeps gold.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “It keeps no money and no gold”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "It keeps no money and no gold"
+      }
+    },
+    {
+      "key": "g9-u10-r-02",
+      "type": "mcq",
+      "prompt": "A country can take back its seeds.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “it can ask for its seeds back”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "it can ask for its seeds back"
+      }
+    },
+    {
+      "key": "g9-u10-r-03",
+      "type": "mcq",
+      "prompt": "Why did the scientists from Syria need their seeds in 2015?",
+      "options": [
+        "They wanted to sell them.",
+        "The seeds were too old.",
+        "They wanted to sell them to other countries.",
+        "War stopped the work of their centre."
+      ],
+      "answer": "War stopped the work of their centre.",
+      "explanationVi": "Đoạn C: “could no longer work because of the war”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "could no longer work because of the war"
+      }
+    },
+    {
+      "key": "g9-u10-r-04",
+      "type": "mcq",
+      "prompt": "What does the scientist mean by “we keep all the answers”?",
+      "options": [
+        "People ask too many questions.",
+        "Scientists already know what will happen in the future.",
+        "Different seeds may solve future problems.",
+        "Scientists know the future."
+      ],
+      "answer": "Different seeds may solve future problems.",
+      "explanationVi": "Đoạn D: “We don't know what the future will ask us”. Mỗi loại hạt có thể là lời giải cho một vấn đề chưa biết trước.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "We don't know what the future will ask us"
+      }
+    },
+    {
+      "key": "g9-u10-r-05",
+      "type": "mcq",
+      "prompt": "What is the text mainly about?",
+      "options": [
+        "Life on an island in Norway",
+        "A place that protects the world's plants",
+        "How farmers in Norway grow rice in cold weather",
+        "How to grow rice in cold weather"
+      ],
+      "answer": "A place that protects the world's plants",
+      "explanationVi": "Cả bài nói về kho hạt giống và lí do cần có nó.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g9-u10-r-06",
+      "type": "sentence_completion",
+      "prompt": "The vault opened in ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "2008"
+      ],
+      "explanationVi": "Đoạn A: “which opened in 2008”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "which opened in 2008"
+      }
+    },
+    {
+      "key": "g9-u10-r-07",
+      "type": "sentence_completion",
+      "prompt": "Some kinds of rice may be able to live in ___ water.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "salty"
+      ],
+      "explanationVi": "Đoạn D: “live in salty water or hot weather”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "live in salty water or hot weather"
+      }
+    }
+  ]
+}

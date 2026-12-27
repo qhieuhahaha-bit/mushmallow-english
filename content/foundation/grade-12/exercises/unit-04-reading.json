@@ -1,0 +1,271 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 4,
+  "slug": "g12-u04-reading",
+  "title": "Đọc hiểu: The last buffalo in the district",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The last buffalo in the district",
+    "introVi": "Đô thị hoá nhìn từ mắt một người chăn trâu.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Mr Bay's buffalo has become famous. Office workers photograph it on their way to lunch, because it is the last one in a district that had more than three hundred when he was young. It eats grass between a shopping centre and an eight-lane road."
+      },
+      {
+        "label": "B",
+        "text": "The changes have come faster and faster. In 1995, the district was all rice fields, and the tallest thing in it was a church. Since then, its population has grown from nine thousand to nearly two hundred thousand. Factories brought jobs, and the jobs brought young people from poorer provinces. Mr Bay's three children have all had an education that he could never have imagined. None of them knows how to plant rice."
+      },
+      {
+        "label": "C",
+        "text": "He is not against the city. The new hospital saved his wife's life. What worries him is the water. The canals that once carried away the rain have been filled in, and the more concrete there is, the deeper the floods become. Rents have risen as well. Many of the workers who built the towers live eight to a room behind them."
+      },
+      {
+        "label": "D",
+        "text": "Last year, city planners invited old residents to a meeting about a new park. Most of the experts talked about paths and lighting. Mr Bay drew the old canals on the map from memory, and the engineers fell silent. Two of them are going to be opened again. He was offered a payment for his advice, but he asked for something else. In the plan, near the north gate, there is now a small field marked “grass”. It is just big enough for one buffalo."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "population",
+        "pos": "n",
+        "ipa": "/ˌpɒpjuˈleɪʃn/",
+        "meaningVi": "dân số",
+        "example": {
+          "ref": "B",
+          "quote": "its population has grown"
+        }
+      },
+      {
+        "term": "canal",
+        "pos": "n",
+        "ipa": "/kəˈnæl/",
+        "meaningVi": "con kênh",
+        "example": {
+          "ref": "C",
+          "quote": "The canals that once carried away the rain"
+        }
+      },
+      {
+        "term": "rent",
+        "pos": "n",
+        "ipa": "/rent/",
+        "meaningVi": "tiền thuê nhà",
+        "example": {
+          "ref": "C",
+          "quote": "Rents have risen"
+        }
+      },
+      {
+        "term": "resident",
+        "pos": "n",
+        "ipa": "/ˈrezɪdənt/",
+        "meaningVi": "cư dân",
+        "example": {
+          "ref": "D",
+          "quote": "old residents"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "so sánh hơn + and + so sánh hơn · the + so sánh hơn …, the + so sánh hơn …",
+        "explanationVi": "So sánh kép: ngày càng…; càng… thì càng….",
+        "example": {
+          "ref": "C",
+          "quote": "the more concrete there is, the deeper the floods become"
+        },
+        "moreEn": "Cities are getting bigger and bigger."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 4: Urbanisation, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u04-r-01",
+      "type": "mcq",
+      "prompt": "Why do people take photos of the buffalo?",
+      "options": [
+        "It is the only one left in the area.",
+        "It belongs to a shopping centre.",
+        "It has won several prizes in the district.",
+        "It blocks the road."
+      ],
+      "answer": "It is the only one left in the area.",
+      "explanationVi": "Đoạn A: “it is the last one in a district”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "it is the last one in a district"
+      }
+    },
+    {
+      "key": "g12-u04-r-02",
+      "type": "mcq",
+      "prompt": "What brought young people to the district?",
+      "options": [
+        "Cheap rooms",
+        "The church",
+        "The new park",
+        "Work in factories"
+      ],
+      "answer": "Work in factories",
+      "explanationVi": "Đoạn B: “Factories brought jobs, and the jobs brought young people”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Factories brought jobs, and the jobs brought young people"
+      }
+    },
+    {
+      "key": "g12-u04-r-03",
+      "type": "mcq",
+      "prompt": "What is Mr Bay's attitude to the city?",
+      "options": [
+        "He believes that the city has brought no benefits.",
+        "He hates everything about it.",
+        "He sees both good and bad sides.",
+        "He thinks it is perfect."
+      ],
+      "answer": "He sees both good and bad sides.",
+      "explanationVi": "Đoạn C: “He is not against the city”. Ông biết ơn bệnh viện mới nhưng lo chuyện ngập nước, tức là thấy cả hai mặt.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "He is not against the city"
+      }
+    },
+    {
+      "key": "g12-u04-r-04",
+      "type": "mcq",
+      "prompt": "Why were the engineers silent?",
+      "options": [
+        "They wanted to go home.",
+        "They were impressed by his knowledge.",
+        "They were angry that he had drawn on their map.",
+        "They couldn't see the map."
+      ],
+      "answer": "They were impressed by his knowledge.",
+      "explanationVi": "Đoạn D: “Mr Bay drew the old canals on the map from memory”. Ông vẽ lại các con kênh cũ bằng trí nhớ khiến các kĩ sư nể phục.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Mr Bay drew the old canals on the map from memory"
+      }
+    },
+    {
+      "key": "g12-u04-r-05",
+      "type": "mcq",
+      "prompt": "The phrase “filled in” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "cleaned",
+        "covered with earth",
+        "written on a form",
+        "made deeper"
+      ],
+      "answer": "covered with earth",
+      "explanationVi": "Đoạn C: “have been filled in”. fill in (kênh, hố) = lấp lại.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "have been filled in"
+      }
+    },
+    {
+      "key": "g12-u04-r-06",
+      "type": "mcq",
+      "prompt": "The phrase “Two of them” in paragraph D refers to ___.",
+      "options": [
+        "the canals",
+        "the residents",
+        "the engineers",
+        "the paths"
+      ],
+      "answer": "the canals",
+      "explanationVi": "Đoạn D: “Two of them are going to be opened again”. “them” là các con kênh cũ (the old canals) ông vừa vẽ.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Two of them are going to be opened again"
+      }
+    },
+    {
+      "key": "g12-u04-r-07",
+      "type": "mcq",
+      "prompt": "What did Mr Bay ask for instead of money?",
+      "options": [
+        "A job as a planner",
+        "A free ticket to the park",
+        "A new house",
+        "A place for his buffalo"
+      ],
+      "answer": "A place for his buffalo",
+      "explanationVi": "Đoạn D: “a small field marked ‘grass’” Bãi cỏ nhỏ vừa đủ cho một con trâu.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "a small field marked “grass”"
+      }
+    },
+    {
+      "key": "g12-u04-r-08",
+      "type": "sentence_completion",
+      "prompt": "According to the passage, some workers live ___ to a room.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "eight",
+        "8"
+      ],
+      "explanationVi": "Đoạn C: “live eight to a room behind them”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "live eight to a room behind them"
+      }
+    }
+  ]
+}

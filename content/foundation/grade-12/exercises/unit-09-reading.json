@@ -1,0 +1,268 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 9,
+  "slug": "g12-u09-reading",
+  "title": "Đọc hiểu: The map with no straight lines",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The map with no straight lines",
+    "introVi": "Một cựu học sinh kể về con đường sự nghiệp vòng vèo.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When Tuong Vi was invited back to her old school to talk about her career, she drew a line on the board. It went up, turned left, fell, disappeared and came back in a different place. “This,” she told the students, “is what mine looks like. Anyone who shows you a straight one has rubbed something out.”"
+      },
+      {
+        "label": "B",
+        "text": "She wanted to be a pilot, but she failed the eye test. She studied tourism because she couldn't think of anything better, and dropped out after a year. She then worked in a call centre, where she learnt to stay calm with angry people. She put up with it for eighteen months. In the evenings, she volunteered with a mountain rescue team, simply because a friend needed company."
+      },
+      {
+        "label": "C",
+        "text": "One night, a group of climbers got lost in thick fog. The team leader was ill, and Vi had to guide them down by phone. She spoke to them for five hours. “I wasn't the strongest or the most experienced,” she says, “but I had been shouted at by strangers for a year and a half. I knew how to talk to frightened people.” All seven came down safely. The next week, the emergency service rang her up. It had been looking for someone exactly like that."
+      },
+      {
+        "label": "D",
+        "text": "Today Vi trains the people who answer emergency calls. She doesn't tell students that failure is good, because it isn't. What she tells them is to look back on each job and ask what they are carrying away from it. Employers call these transferable skills. Vi has another name for them. She calls them “the things that are still in your bag when the plan is gone”."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "drop out",
+        "pos": "v",
+        "meaningVi": "bỏ học giữa chừng",
+        "example": {
+          "ref": "B",
+          "quote": "dropped out after a year"
+        }
+      },
+      {
+        "term": "put up with",
+        "pos": "v",
+        "meaningVi": "chịu đựng",
+        "example": {
+          "ref": "B",
+          "quote": "She put up with it for eighteen months"
+        }
+      },
+      {
+        "term": "volunteer",
+        "pos": "v",
+        "ipa": "/ˌvɒlənˈtɪə(r)/",
+        "meaningVi": "làm tình nguyện",
+        "example": {
+          "ref": "B",
+          "quote": "she volunteered with a mountain rescue team"
+        }
+      },
+      {
+        "term": "transferable skill",
+        "pos": "n",
+        "meaningVi": "kĩ năng dùng được cho nhiều nghề",
+        "example": {
+          "ref": "D",
+          "quote": "transferable skills"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "put up with / look back on / get on with / cut down on + N",
+        "explanationVi": "Cụm động từ ba thành phần: động từ + trạng từ + giới từ, tân ngữ luôn đứng cuối.",
+        "example": {
+          "ref": "D",
+          "quote": "look back on each job"
+        },
+        "moreEn": "I can't put up with the noise."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 9: Career Paths, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u09-r-01",
+      "type": "mcq",
+      "prompt": "What does the line on the board represent?",
+      "options": [
+        "A mountain path",
+        "A flight plan",
+        "Vi's career",
+        "The school's history"
+      ],
+      "answer": "Vi's career",
+      "explanationVi": "Đoạn A: “is what mine looks like”. “mine” là my career, sự nghiệp của Vi.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "is what mine looks like"
+      }
+    },
+    {
+      "key": "g12-u09-r-02",
+      "type": "mcq",
+      "prompt": "Why didn't Vi become a pilot?",
+      "options": [
+        "Her eyes weren't good enough.",
+        "She was afraid of flying.",
+        "She didn't have enough money.",
+        "She preferred tourism."
+      ],
+      "answer": "Her eyes weren't good enough.",
+      "explanationVi": "Đoạn B: “she failed the eye test”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "she failed the eye test"
+      }
+    },
+    {
+      "key": "g12-u09-r-03",
+      "type": "mcq",
+      "prompt": "The phrase “put up with” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "built",
+        "left",
+        "enjoyed",
+        "tolerated"
+      ],
+      "answer": "tolerated",
+      "explanationVi": "Đoạn B: “She put up with it for eighteen months”. put up with = chịu đựng.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "She put up with it for eighteen months"
+      }
+    },
+    {
+      "key": "g12-u09-r-04",
+      "type": "mcq",
+      "prompt": "How did Vi help the climbers?",
+      "options": [
+        "She called their parents.",
+        "She talked to them on the phone.",
+        "She climbed up the mountain to meet them.",
+        "She climbed up to them."
+      ],
+      "answer": "She talked to them on the phone.",
+      "explanationVi": "Đoạn C: “Vi had to guide them down by phone”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Vi had to guide them down by phone"
+      }
+    },
+    {
+      "key": "g12-u09-r-05",
+      "type": "mcq",
+      "prompt": "Which experience helped Vi most that night?",
+      "options": [
+        "Her year at university as a tourism student",
+        "Her year at university",
+        "Her talk at school",
+        "Her work in the call centre"
+      ],
+      "answer": "Her work in the call centre",
+      "explanationVi": "Đoạn C: “I had been shouted at by strangers for a year and a half”. Một năm rưỡi nghe khách quát mắng ở tổng đài giúp cô bình tĩnh nói chuyện với người đang hoảng sợ.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "I had been shouted at by strangers for a year and a half"
+      }
+    },
+    {
+      "key": "g12-u09-r-06",
+      "type": "mcq",
+      "prompt": "What is Vi's view of failure?",
+      "options": [
+        "It only happens to lazy people.",
+        "It isn't good, but you can learn from it.",
+        "It is good, so people should try to fail more often.",
+        "It is the best thing in life."
+      ],
+      "answer": "It isn't good, but you can learn from it.",
+      "explanationVi": "Đoạn D: “She doesn't tell students that failure is good, because it isn't”. Cô không ca ngợi thất bại, nhưng khuyên nhìn lại xem mình học được gì.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "She doesn't tell students that failure is good, because it isn't"
+      }
+    },
+    {
+      "key": "g12-u09-r-07",
+      "type": "mcq",
+      "prompt": "The word “It” in “It had been looking for someone exactly like that” refers to ___.",
+      "options": [
+        "the emergency service",
+        "the group of climbers",
+        "the call centre",
+        "the school"
+      ],
+      "answer": "the emergency service",
+      "explanationVi": "Đoạn C: “the emergency service rang her up”. “It” thay cho the emergency service ở câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "the emergency service rang her up"
+      }
+    },
+    {
+      "key": "g12-u09-r-08",
+      "type": "sentence_completion",
+      "prompt": "All ___ climbers came down safely.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "seven",
+        "7"
+      ],
+      "explanationVi": "Đoạn C: “All seven came down safely”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "All seven came down safely"
+      }
+    }
+  ]
+}

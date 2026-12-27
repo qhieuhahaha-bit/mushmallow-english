@@ -1,0 +1,236 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 1,
+  "slug": "g7-u01-reading",
+  "title": "Đọc hiểu: The boy who collects sounds",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The boy who collects sounds",
+    "introVi": "Một sở thích lạ: sưu tập âm thanh.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Some people collect stamps, and others collect coins. Thirteen-year-old Viet collects sounds. He has more than three hundred of them on his computer: rain on a roof, a train at night, his grandmother's laugh."
+      },
+      {
+        "label": "B",
+        "text": "Viet started his hobby two years ago when his uncle gave him an old recorder. Every weekend, he cycles around his town and listens. When he hears something interesting, he stops and records it. “You have to be patient,” he says. “I waited three hours to record one frog!”"
+      },
+      {
+        "label": "C",
+        "text": "Viet believes that his hobby is valuable. It makes him calm, and it teaches him to notice small things. It is also cheap because he doesn't have to buy anything. Last month, his school used his sounds in a play. The audience closed their eyes and thought it was really raining. “That was the best day of my hobby,” Viet says."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "collect",
+        "pos": "v",
+        "ipa": "/kəˈlekt/",
+        "meaningVi": "sưu tập",
+        "example": {
+          "ref": "A",
+          "quote": "Some people collect stamps"
+        }
+      },
+      {
+        "term": "patient",
+        "pos": "adj",
+        "ipa": "/ˈpeɪʃnt/",
+        "meaningVi": "kiên nhẫn",
+        "example": {
+          "ref": "B",
+          "quote": "You have to be patient"
+        }
+      },
+      {
+        "term": "valuable",
+        "pos": "adj",
+        "ipa": "/ˈvæljuəbl/",
+        "meaningVi": "có giá trị",
+        "example": {
+          "ref": "C",
+          "quote": "his hobby is valuable"
+        }
+      },
+      {
+        "term": "notice",
+        "pos": "v",
+        "ipa": "/ˈnəʊtɪs/",
+        "meaningVi": "để ý, nhận thấy",
+        "example": {
+          "ref": "C",
+          "quote": "it teaches him to notice small things"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + V(s/es)",
+        "explanationVi": "Hiện tại đơn: thói quen, sự thật. Ngôi thứ ba số ít thêm -s / -es.",
+        "example": {
+          "ref": "A",
+          "quote": "Thirteen-year-old Viet collects sounds"
+        },
+        "moreEn": "She makes models every weekend."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 1: My Hobbies, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u01-r-01",
+      "type": "mcq",
+      "prompt": "Viet started his hobby with a new phone.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “his uncle gave him an old recorder”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "his uncle gave him an old recorder"
+      }
+    },
+    {
+      "key": "g7-u01-r-02",
+      "type": "mcq",
+      "prompt": "Viet's hobby does not cost much money.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “It is also cheap because he doesn't have to buy anything”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "It is also cheap because he doesn't have to buy anything"
+      }
+    },
+    {
+      "key": "g7-u01-r-03",
+      "type": "mcq",
+      "prompt": "How does Viet look for sounds?",
+      "options": [
+        "He rides his bike around the town.",
+        "He buys them on the Internet.",
+        "He listens to the radio."
+      ],
+      "answer": "He rides his bike around the town.",
+      "explanationVi": "Đoạn B: “he cycles around his town and listens”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "he cycles around his town and listens"
+      }
+    },
+    {
+      "key": "g7-u01-r-04",
+      "type": "mcq",
+      "prompt": "The word “calm” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "clever",
+        "relaxed",
+        "excited"
+      ],
+      "answer": "relaxed",
+      "explanationVi": "Đoạn C: “It makes him calm”. calm = bình tĩnh, thư thái, gần nghĩa với relaxed.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "It makes him calm"
+      }
+    },
+    {
+      "key": "g7-u01-r-05",
+      "type": "mcq",
+      "prompt": "Why did the audience think it was raining?",
+      "options": [
+        "It was really raining outside the school.",
+        "It was raining outside.",
+        "The recording sounded real."
+      ],
+      "answer": "The recording sounded real.",
+      "explanationVi": "Đoạn C: “The audience closed their eyes and thought it was really raining”. Âm thanh mưa Việt thu rất giống thật.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "The audience closed their eyes and thought it was really raining"
+      }
+    },
+    {
+      "key": "g7-u01-r-06",
+      "type": "sentence_completion",
+      "prompt": "Viet waited three hours to record a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "frog"
+      ],
+      "explanationVi": "Đoạn B: “I waited three hours to record one frog!”",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "I waited three hours to record one frog!"
+      }
+    },
+    {
+      "key": "g7-u01-r-07",
+      "type": "sentence_completion",
+      "prompt": "His school used his sounds in a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "play"
+      ],
+      "explanationVi": "Đoạn C: “his school used his sounds in a play”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "his school used his sounds in a play"
+      }
+    }
+  ]
+}

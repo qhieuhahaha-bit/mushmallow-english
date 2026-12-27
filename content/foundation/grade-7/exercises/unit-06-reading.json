@@ -1,0 +1,238 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 6,
+  "slug": "g7-u06-reading",
+  "title": "Đọc hiểu: A day at Green Mountain School",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "A day at Green Mountain School",
+    "introVi": "Nhóm học sinh thành phố thăm một ngôi trường vùng cao.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On the tenth of May, twenty students from our city school visited Green Mountain School. We left at five in the morning and arrived at half past nine. The school is at the top of a hill, and the road was very bad."
+      },
+      {
+        "label": "B",
+        "text": "The school is small. It has one hundred and twenty students and nine teachers. There is no computer room, but there is a lovely library in an old bus! The students painted it themselves. Some of them walk for an hour to get to school."
+      },
+      {
+        "label": "C",
+        "text": "In the morning, we joined a lesson in English. The students were shy at first, but they knew a lot of songs. In the afternoon, we planted trees behind the school and played tug of war. They won easily because they are much stronger than us!"
+      },
+      {
+        "label": "D",
+        "text": "Before we left, we gave them two boxes of books for the bus library. They gave each of us a small bag of tea from their gardens. We are going to write to them every month."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "at the top of",
+        "pos": "prep",
+        "meaningVi": "ở trên đỉnh",
+        "example": {
+          "ref": "A",
+          "quote": "at the top of a hill"
+        }
+      },
+      {
+        "term": "shy",
+        "pos": "adj",
+        "ipa": "/ʃaɪ/",
+        "meaningVi": "nhút nhát",
+        "example": {
+          "ref": "C",
+          "quote": "The students were shy at first"
+        }
+      },
+      {
+        "term": "join",
+        "pos": "v",
+        "ipa": "/dʒɔɪn/",
+        "meaningVi": "tham gia",
+        "example": {
+          "ref": "C",
+          "quote": "we joined a lesson"
+        }
+      },
+      {
+        "term": "tug of war",
+        "pos": "n",
+        "meaningVi": "trò kéo co",
+        "example": {
+          "ref": "C",
+          "quote": "played tug of war"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "on + ngày · at + giờ · in + buổi, tháng, năm",
+        "explanationVi": "Giới từ chỉ thời gian: on ngày cụ thể, at giờ, in buổi, tháng hoặc năm.",
+        "example": {
+          "ref": "A",
+          "quote": "On the tenth of May"
+        },
+        "moreEn": "The lesson starts at eight in the morning."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 6: A Visit to a School, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u06-r-01",
+      "type": "mcq",
+      "prompt": "The road to the school was good.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “the road was very bad”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "the road was very bad"
+      }
+    },
+    {
+      "key": "g7-u06-r-02",
+      "type": "mcq",
+      "prompt": "The school library is in an old bus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “there is a lovely library in an old bus!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "there is a lovely library in an old bus!"
+      }
+    },
+    {
+      "key": "g7-u06-r-03",
+      "type": "mcq",
+      "prompt": "When did they arrive at the school?",
+      "options": [
+        "At 10.00",
+        "At 9.30",
+        "At 5.00"
+      ],
+      "answer": "At 9.30",
+      "explanationVi": "Đoạn A: “arrived at half past nine”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "arrived at half past nine"
+      }
+    },
+    {
+      "key": "g7-u06-r-04",
+      "type": "mcq",
+      "prompt": "What present did the city students get?",
+      "options": [
+        "Songs",
+        "Paintings",
+        "Tea"
+      ],
+      "answer": "Tea",
+      "explanationVi": "Đoạn D: “They gave each of us a small bag of tea”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "They gave each of us a small bag of tea"
+      }
+    },
+    {
+      "key": "g7-u06-r-05",
+      "type": "mcq",
+      "prompt": "What will probably happen next?",
+      "options": [
+        "The two groups will keep in touch.",
+        "The school will close.",
+        "The city students will move there."
+      ],
+      "answer": "The two groups will keep in touch.",
+      "explanationVi": "Đoạn D: “We are going to write to them every month”. Hai bên sẽ viết thư cho nhau mỗi tháng, tức là giữ liên lạc.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "We are going to write to them every month"
+      }
+    },
+    {
+      "key": "g7-u06-r-06",
+      "type": "sentence_completion",
+      "prompt": "In the afternoon, they planted ___ behind the school.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "trees"
+      ],
+      "explanationVi": "Đoạn C: “we planted trees behind the school”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "we planted trees behind the school"
+      }
+    },
+    {
+      "key": "g7-u06-r-07",
+      "type": "sentence_completion",
+      "prompt": "The city students gave the school some ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "books"
+      ],
+      "explanationVi": "Đoạn D: “we gave them two boxes of books”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "we gave them two boxes of books"
+      }
+    }
+  ]
+}

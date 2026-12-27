@@ -1,0 +1,241 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 7,
+  "slug": "g6-u07-reading",
+  "title": "Đọc hiểu: The girl behind the voice",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The girl behind the voice",
+    "introVi": "Bài phỏng vấn ngắn với một bạn lồng tiếng cho phim hoạt hình.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Millions of children know Rabbit Ro, the clever rabbit in a popular cartoon. But who speaks for Rabbit Ro? It is Thu Ha, a twelve-year-old girl from Da Nang."
+      },
+      {
+        "label": "B",
+        "text": "“How often do you work?” we asked her. “Only on Saturday mornings,” she said. “I go to school like everybody else.” In a small room, Thu Ha watches the cartoon on a big screen and says Ro's words at the right time. It is not easy. She must sound happy, sad or afraid, but nobody can see her face."
+      },
+      {
+        "label": "C",
+        "text": "“What's your favourite programme?” we asked. “I like animal programmes because they are educational,” she answered. “I love cartoons too, but I don't watch much TV. My mum says forty minutes a day is enough.”"
+      },
+      {
+        "label": "D",
+        "text": "Thu Ha doesn't want to be a famous actress. She wants to make cartoons in the future. “I can draw,” she says, “and I already have a good voice!”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "popular",
+        "pos": "adj",
+        "ipa": "/ˈpɒpjələ(r)/",
+        "meaningVi": "được nhiều người thích",
+        "example": {
+          "ref": "A",
+          "quote": "a popular cartoon"
+        }
+      },
+      {
+        "term": "screen",
+        "pos": "n",
+        "ipa": "/skriːn/",
+        "meaningVi": "màn hình",
+        "example": {
+          "ref": "B",
+          "quote": "on a big screen"
+        }
+      },
+      {
+        "term": "educational",
+        "pos": "adj",
+        "ipa": "/ˌedʒuˈkeɪʃənl/",
+        "meaningVi": "mang tính giáo dục",
+        "example": {
+          "ref": "C",
+          "quote": "because they are educational"
+        }
+      },
+      {
+        "term": "voice",
+        "pos": "n",
+        "ipa": "/vɔɪs/",
+        "meaningVi": "giọng nói",
+        "example": {
+          "ref": "D",
+          "quote": "a good voice"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Wh-word + do / does + S + V?",
+        "explanationVi": "Câu hỏi có từ để hỏi ở hiện tại đơn: What, When, Where, How often…",
+        "example": {
+          "ref": "B",
+          "quote": "How often do you work?"
+        },
+        "moreEn": "Where does she live?"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u07-r-01",
+      "type": "mcq",
+      "prompt": "Thu Ha works every day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “Only on Saturday mornings”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "Only on Saturday mornings"
+      }
+    },
+    {
+      "key": "g6-u07-r-02",
+      "type": "mcq",
+      "prompt": "Thu Ha must sound happy or sad at her work.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “She must sound happy, sad or afraid”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "She must sound happy, sad or afraid"
+      }
+    },
+    {
+      "key": "g6-u07-r-03",
+      "type": "mcq",
+      "prompt": "Who is Rabbit Ro?",
+      "options": [
+        "A TV programme for parents",
+        "An animal in a cartoon",
+        "Thu Ha's pet"
+      ],
+      "answer": "An animal in a cartoon",
+      "explanationVi": "Đoạn A: “Rabbit Ro, the clever rabbit in a popular cartoon”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "Rabbit Ro, the clever rabbit in a popular cartoon"
+      }
+    },
+    {
+      "key": "g6-u07-r-04",
+      "type": "mcq",
+      "prompt": "What does Thu Ha want to do in the future?",
+      "options": [
+        "Work with animals",
+        "Be an actress",
+        "Make cartoons"
+      ],
+      "answer": "Make cartoons",
+      "explanationVi": "Đoạn D: “She wants to make cartoons in the future”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "She wants to make cartoons in the future"
+      }
+    },
+    {
+      "key": "g6-u07-r-05",
+      "type": "mcq",
+      "prompt": "The word “they” in paragraph C refers to ___.",
+      "options": [
+        "animal programmes",
+        "children",
+        "cartoons"
+      ],
+      "answer": "animal programmes",
+      "explanationVi": "Đoạn C: “because they are educational”. “they” thay cho animal programmes ngay phía trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "because they are educational"
+      }
+    },
+    {
+      "key": "g6-u07-r-06",
+      "type": "sentence_completion",
+      "prompt": "She likes animal programmes because they are ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "educational"
+      ],
+      "explanationVi": "Đoạn C: “because they are educational”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "because they are educational"
+      }
+    },
+    {
+      "key": "g6-u07-r-07",
+      "type": "sentence_completion",
+      "prompt": "She watches TV for ___ minutes a day.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "forty",
+        "40"
+      ],
+      "explanationVi": "Đoạn C: “forty minutes a day is enough”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "forty minutes a day is enough"
+      }
+    }
+  ]
+}
