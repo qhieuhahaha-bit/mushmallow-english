@@ -1,0 +1,199 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-comprehensive-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bạn Linda kể về khu phố nơi bạn ấy sống.",
+    "speakers": [
+      {
+        "id": "linda",
+        "name": "Linda",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "linda",
+        "text": "Hello. I'm Linda. Two years ago, my family moved from a big city to a small town by the sea. At first I was sad, because I missed my old friends."
+      },
+      {
+        "id": "s2",
+        "speaker": "linda",
+        "text": "Now I love it here. The town is quieter than the city, and the air is cleaner. There isn't a cinema, but we have a beautiful beach."
+      },
+      {
+        "id": "s3",
+        "speaker": "linda",
+        "text": "My best friend here is Kim. She's very creative. She draws pictures of fish and birds, and she makes bags from old clothes."
+      },
+      {
+        "id": "s4",
+        "speaker": "linda",
+        "text": "Every Sunday, Kim and I ride our bikes to the beach and pick up rubbish. Last week, we filled six big bags! Some of our classmates want to help us next time."
+      },
+      {
+        "id": "s5",
+        "speaker": "linda",
+        "text": "Next month, a TV programme for children will come to our town. They will make a film about our beach. I'm so excited! If you turn on your TV on the first of June, you will see us."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 3: My Friends"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 4: My Neighbourhood"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 5: Natural Wonders of Viet Nam"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 6: Our Tet Holiday"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 9: Cities of the World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 10: Our Houses in the Future"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 11: Our Greener World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 12: Robots"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-comprehensive-n06",
+      "type": "mcq",
+      "prompt": "Why was Linda sad at first?",
+      "options": [
+        "She missed her friends.",
+        "She didn't like the sea.",
+        "The town was noisy."
+      ],
+      "answer": "She missed her friends.",
+      "explanationVi": "Bài nghe: “because I missed my old friends”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "because I missed my old friends"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n07",
+      "type": "mcq",
+      "prompt": "What doesn't the town have?",
+      "options": [
+        "A beach",
+        "A cinema",
+        "Clean air"
+      ],
+      "answer": "A cinema",
+      "explanationVi": "Bài nghe: “There isn't a cinema”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "There isn't a cinema"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n08",
+      "type": "mcq",
+      "prompt": "What is Kim like?",
+      "options": [
+        "She is shy.",
+        "She is sporty.",
+        "She is creative."
+      ],
+      "answer": "She is creative.",
+      "explanationVi": "Bài nghe: “She's very creative”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "She's very creative"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n09",
+      "type": "mcq",
+      "prompt": "What do Linda and Kim do every Sunday?",
+      "options": [
+        "They clean the beach.",
+        "They go swimming.",
+        "They draw pictures."
+      ],
+      "answer": "They clean the beach.",
+      "explanationVi": "Bài nghe: “pick up rubbish”. Nhặt rác ở bãi biển = dọn sạch bãi biển.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "pick up rubbish"
+      }
+    },
+    {
+      "key": "g6-comprehensive-n10",
+      "type": "mcq",
+      "prompt": "What will happen next month?",
+      "options": [
+        "Linda will move to a city.",
+        "A TV programme will film the beach.",
+        "Kim will sell her bags."
+      ],
+      "answer": "A TV programme will film the beach.",
+      "explanationVi": "Bài nghe: “They will make a film about our beach”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "They will make a film about our beach"
+      }
+    }
+  ]
+}

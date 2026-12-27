@@ -1,0 +1,208 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-midterm-2-listening-1",
+  "title": "Nghe điền từ",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi điền một từ hoặc một số vào mỗi chỗ trống.",
+  "position": 0,
+  "listening": {
+    "section": 1,
+    "contextVi": "Hai anh em bàn xem chương trình tivi nào tối nay.",
+    "speakers": [
+      {
+        "id": "ben",
+        "name": "Ben",
+        "gender": "male",
+        "accent": "en-GB"
+      },
+      {
+        "id": "lucy",
+        "name": "Lucy",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "ben",
+        "text": "Lucy, what's on TV tonight?"
+      },
+      {
+        "id": "s2",
+        "speaker": "lucy",
+        "text": "Let me look at the TV guide. There's a cartoon at seven, and an animal programme at half past seven."
+      },
+      {
+        "id": "s3",
+        "speaker": "ben",
+        "text": "What's the animal programme about?"
+      },
+      {
+        "id": "s4",
+        "speaker": "lucy",
+        "text": "It's about dolphins. They're very clever."
+      },
+      {
+        "id": "s5",
+        "speaker": "ben",
+        "text": "That sounds interesting, but I want to watch the football match. It's on Channel Three."
+      },
+      {
+        "id": "s6",
+        "speaker": "lucy",
+        "text": "What time does it start?"
+      },
+      {
+        "id": "s7",
+        "speaker": "ben",
+        "text": "At eight o'clock."
+      },
+      {
+        "id": "s8",
+        "speaker": "lucy",
+        "text": "OK. We can watch the animal programme first, and then the football. Who's playing?"
+      },
+      {
+        "id": "s9",
+        "speaker": "ben",
+        "text": "Our city team. They won their last match, three goals to one!"
+      },
+      {
+        "id": "s10",
+        "speaker": "lucy",
+        "text": "But don't forget, Ben. You have a karate class tomorrow morning, so go to bed early."
+      },
+      {
+        "id": "s11",
+        "speaker": "ben",
+        "text": "I know, I know. Now, where's the remote control?"
+      },
+      {
+        "id": "s12",
+        "speaker": "lucy",
+        "text": "It's on the sofa, under your schoolbag!"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 9: Cities of the World"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-midterm-2-n01",
+      "type": "form_completion",
+      "prompt": "The animal programme is about ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "dolphins",
+        "dolphin"
+      ],
+      "explanationVi": "Bài nghe: “It's about dolphins”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s4",
+        "quote": "It's about dolphins"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n02",
+      "type": "form_completion",
+      "prompt": "The football match is on Channel ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Three",
+        "3"
+      ],
+      "explanationVi": "Bài nghe: “It's on Channel Three”.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "s5",
+        "quote": "It's on Channel Three"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n03",
+      "type": "form_completion",
+      "prompt": "The football match starts at ___ o'clock.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "eight",
+        "8"
+      ],
+      "explanationVi": "Bài nghe: “At eight o'clock”. Bảy giờ là phim hoạt hình, bảy rưỡi là chương trình về động vật.",
+      "skillTags": [
+        "listening.numbers"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s7",
+        "quote": "At eight o'clock"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n04",
+      "type": "form_completion",
+      "prompt": "Ben has a ___ class tomorrow morning.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "karate"
+      ],
+      "explanationVi": "Bài nghe: “You have a karate class tomorrow morning”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s10",
+        "quote": "You have a karate class tomorrow morning"
+      }
+    },
+    {
+      "key": "g6-midterm-2-n05",
+      "type": "form_completion",
+      "prompt": "The remote control is under Ben's ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "schoolbag",
+        "bag",
+        "school bag"
+      ],
+      "explanationVi": "Bài nghe: “under your schoolbag”.",
+      "skillTags": [
+        "listening.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s12",
+        "quote": "under your schoolbag"
+      }
+    }
+  ]
+}

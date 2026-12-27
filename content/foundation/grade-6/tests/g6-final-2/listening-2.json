@@ -1,0 +1,181 @@
+{
+  "kind": "exercise",
+  "level": "g6",
+  "slug": "g6-final-2-listening-2",
+  "title": "Nghe hiểu",
+  "focus": "listening",
+  "instructions": "Đọc câu hỏi trước, nghe hai lần rồi chọn A, B hoặc C.",
+  "position": 1,
+  "listening": {
+    "section": 2,
+    "contextVi": "Bạn David nói về ngôi nhà tương lai mơ ước của mình.",
+    "speakers": [
+      {
+        "id": "david",
+        "name": "David",
+        "gender": "male",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "david",
+        "text": "Good morning. My name is David, and today I'm going to talk about my future house. It won't be in the city. It will be on an island, and it will have a view of the sea."
+      },
+      {
+        "id": "s2",
+        "speaker": "david",
+        "text": "My house will look like a big shell. The roof will be made of glass, so I can look at the stars at night."
+      },
+      {
+        "id": "s3",
+        "speaker": "david",
+        "text": "The house won't use electricity from the city. It will get energy from the sun. If there is no sun, the house will use energy from the wind."
+      },
+      {
+        "id": "s4",
+        "speaker": "david",
+        "text": "I'll have a robot called Bibo. Bibo won't cook, because I love cooking! It will water the plants and guard the house. It might also play chess with me."
+      },
+      {
+        "id": "s5",
+        "speaker": "david",
+        "text": "Some people say robots can do everything. I don't agree. Robots can work faster than us, but they can't be real friends. So on Sundays, I'll invite my friends to my house for lunch."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 7: Television"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 8: Sports and Games"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 9: Cities of the World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 10: Our Houses in the Future"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 11: Our Greener World"
+      },
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 12: Robots"
+      },
+      {
+        "title": "Chương trình GDPT 2018 môn Tiếng Anh, phạm vi ngữ pháp lớp 6"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-final-2-n06",
+      "type": "mcq",
+      "prompt": "Where will David's house be?",
+      "options": [
+        "In the city",
+        "In the mountains",
+        "On an island"
+      ],
+      "answer": "On an island",
+      "explanationVi": "Bài nghe: “It will be on an island”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s1",
+        "quote": "It will be on an island"
+      }
+    },
+    {
+      "key": "g6-final-2-n07",
+      "type": "mcq",
+      "prompt": "What will the house look like?",
+      "options": [
+        "A shell",
+        "A boat",
+        "A star"
+      ],
+      "answer": "A shell",
+      "explanationVi": "Bài nghe: “My house will look like a big shell”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s2",
+        "quote": "My house will look like a big shell"
+      }
+    },
+    {
+      "key": "g6-final-2-n08",
+      "type": "mcq",
+      "prompt": "What will give the house energy when there is no sun?",
+      "options": [
+        "The sea",
+        "The wind",
+        "The city"
+      ],
+      "answer": "The wind",
+      "explanationVi": "Bài nghe: “the house will use energy from the wind”.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s3",
+        "quote": "the house will use energy from the wind"
+      }
+    },
+    {
+      "key": "g6-final-2-n09",
+      "type": "mcq",
+      "prompt": "What WON'T the robot do?",
+      "options": [
+        "Water the plants",
+        "Guard the house",
+        "Cook the meals"
+      ],
+      "answer": "Cook the meals",
+      "explanationVi": "Bài nghe: “Bibo won't cook”. David thích tự nấu ăn.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s4",
+        "quote": "Bibo won't cook"
+      }
+    },
+    {
+      "key": "g6-final-2-n10",
+      "type": "mcq",
+      "prompt": "What does David think about robots?",
+      "options": [
+        "They can't be real friends.",
+        "They can do everything.",
+        "They work slowly."
+      ],
+      "answer": "They can't be real friends.",
+      "explanationVi": "Bài nghe: “they can't be real friends”. “Làm được mọi thứ” là ý của người khác; David không đồng ý.",
+      "skillTags": [
+        "listening.mcq"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "s5",
+        "quote": "they can't be real friends"
+      }
+    }
+  ]
+}
