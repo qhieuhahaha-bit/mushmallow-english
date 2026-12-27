@@ -6,7 +6,7 @@ Bạn chỉ cần điền **nghĩa** và **câu ví dụ**. Pinyin, loại từ,
 
 Chạy trong thư mục `mushmallow-chinese`.
 
-1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 5. Hiện HSK 1–5 đã đủ từ, nên các bước dưới đây chỉ cần khi đề cương thay đổi hoặc khi mở cấp mới:
+1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 5. Hiện HSK 1–6 đã đủ từ, nên các bước dưới đây chỉ cần khi đề cương thay đổi hoặc khi mở cấp mới:
 
    ```bash
    npm run words:todo -- 5

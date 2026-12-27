@@ -7,8 +7,8 @@ import { SYLLABUS } from "./lib/syllabus.mjs";
 import { readUnits } from "./lib/units.mjs";
 
 const level = process.argv[2] ?? "";
-if (!["1", "2", "3", "4", "5"].includes(level)) {
-  console.error("Cách dùng: npm run words:todo -- <1|2|3|4|5>");
+if (!["1", "2", "3", "4", "5", "6"].includes(level)) {
+  console.error("Cách dùng: npm run words:todo -- <1|2|3|4|5|6>");
   process.exit(1);
 }
 const units = readUnits();

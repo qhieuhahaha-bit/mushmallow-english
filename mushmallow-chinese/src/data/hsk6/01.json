@@ -1,0 +1,306 @@
+{
+  "id": "hsk6-01",
+  "level": 6,
+  "order": 1,
+  "title": "Gia vị và đồ ăn quê",
+  "titleZh": "家乡的味道",
+  "mark": "酱",
+  "description": "Gọi tên gia vị, món ăn vặt và nói về hương vị.",
+  "words": [
+    {
+      "id": "hsk6-lajiao",
+      "hanzi": "辣椒",
+      "pinyin": "làjiāo",
+      "meaning": "ớt",
+      "hanViet": "lạt tiêu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "四川人做菜离不开辣椒。",
+        "pinyin": "Sì chuān rén zuò cài lí bu kāi làjiāo.",
+        "vi": "Người Tứ Xuyên nấu ăn không thể thiếu ớt."
+      }
+    },
+    {
+      "id": "hsk6-jiang",
+      "hanzi": "酱",
+      "pinyin": "jiàng",
+      "meaning": "tương, nước xốt",
+      "hanViet": "tương",
+      "pos": ["noun", "verb"],
+      "example": {
+        "hanzi": "面条里加一点儿酱更香。",
+        "pinyin": "Miàn tiáo li jiā yìdiǎnr jiàng gèng xiāng.",
+        "vi": "Mì thêm một chút tương thì thơm hơn."
+      }
+    },
+    {
+      "id": "hsk6-jiangyou",
+      "hanzi": "酱油",
+      "pinyin": "jiàngyóu",
+      "meaning": "nước tương",
+      "hanViet": "tương du",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "鱼里少放点儿酱油。",
+        "pinyin": "Yú li shǎo fàng diǎnr jiàngyóu.",
+        "vi": "Cá thì cho ít xì dầu thôi."
+      }
+    },
+    {
+      "id": "hsk6-cu",
+      "hanzi": "醋",
+      "pinyin": "cù",
+      "meaning": "giấm",
+      "hanViet": "thố",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "吃饺子的时候，他喜欢加醋。",
+        "pinyin": "Chī jiǎozi de shíhou, tā xǐhuan jiā cù.",
+        "vi": "Khi ăn sủi cảo, anh ấy thích thêm giấm."
+      }
+    },
+    {
+      "id": "hsk6-shupian",
+      "hanzi": "薯片",
+      "pinyin": "shǔpiàn",
+      "meaning": "khoai tây lát chiên",
+      "hanViet": "thự phiến",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "孩子一边看电视一边吃薯片。",
+        "pinyin": "Háizi yìbiān kàn diànshì yìbiān chī shǔpiàn.",
+        "vi": "Đứa trẻ vừa xem tivi vừa ăn khoai tây lát chiên."
+      }
+    },
+    {
+      "id": "hsk6-tangguo",
+      "hanzi": "糖果",
+      "pinyin": "tángguǒ",
+      "meaning": "kẹo",
+      "hanViet": "đường quả",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "奶奶的口袋里总有糖果。",
+        "pinyin": "Nǎinai de kǒudai li zǒng yǒu tángguǒ.",
+        "vi": "Trong túi bà lúc nào cũng có kẹo."
+      }
+    },
+    {
+      "id": "hsk6-xiangchang",
+      "hanzi": "香肠",
+      "pinyin": "xiāngcháng",
+      "meaning": "xúc xích, lạp xưởng",
+      "hanViet": "hương trường",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "早上我吃了两根香肠。",
+        "pinyin": "Zǎoshang wǒ chī le liǎng gēn xiāngcháng.",
+        "vi": "Buổi sáng tôi ăn hai cây xúc xích."
+      }
+    },
+    {
+      "id": "hsk6-zhou",
+      "hanzi": "粥",
+      "pinyin": "zhōu",
+      "meaning": "cháo",
+      "hanViet": "chúc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "生病的时候喝粥比较好。",
+        "pinyin": "Shēngbìng de shíhou hē zhōu bǐjiào hǎo.",
+        "vi": "Lúc ốm thì ăn cháo là tốt hơn cả."
+      }
+    },
+    {
+      "id": "hsk6-tangyuan",
+      "hanzi": "汤圆",
+      "pinyin": "tāngyuán",
+      "meaning": "bánh trôi nước (chè trôi)",
+      "hanViet": "thang viên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这家的汤圆又甜又软。",
+        "pinyin": "Zhè jiā de tāngyuán yòu tián yòu ruǎn.",
+        "vi": "Bánh trôi ở quán này vừa ngọt vừa mềm."
+      }
+    },
+    {
+      "id": "hsk6-zongzi",
+      "hanzi": "粽子",
+      "pinyin": "zòngzi",
+      "meaning": "bánh ú, bánh chưng",
+      "hanViet": "tống tử",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "端午节那天，家家都包粽子。",
+        "pinyin": "Duān wǔ jié nà tiān, jiājiā dōu bāo zòngzi.",
+        "vi": "Ngày Tết Đoan ngọ, nhà nào cũng gói bánh ú."
+      }
+    },
+    {
+      "id": "hsk6-huasheng",
+      "hanzi": "花生",
+      "pinyin": "huāshēng",
+      "meaning": "lạc, đậu phộng",
+      "hanViet": "hoa sinh",
+      "pos": ["noun"],
+      "example": { "hanzi": "爷爷喜欢吃花生。", "pinyin": "Yéye xǐhuan chī huāshēng.", "vi": "Ông thích ăn lạc." }
+    },
+    {
+      "id": "hsk6-mianfen",
+      "hanzi": "面粉",
+      "pinyin": "miànfěn",
+      "meaning": "bột mì",
+      "hanViet": "diện phấn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "做蛋糕需要鸡蛋和面粉。",
+        "pinyin": "Zuò dàngāo xūyào jīdàn hé miànfěn.",
+        "vi": "Làm bánh ngọt cần trứng và bột mì."
+      }
+    },
+    {
+      "id": "hsk6-naifen",
+      "hanzi": "奶粉",
+      "pinyin": "nǎifěn",
+      "meaning": "sữa bột",
+      "hanViet": "nãi phấn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他给孩子买了两桶奶粉。",
+        "pinyin": "Tā gěi háizi mǎi le liǎng tǒng nǎifěn.",
+        "vi": "Anh ấy mua cho con hai hộp sữa bột."
+      }
+    },
+    {
+      "id": "hsk6-weikou",
+      "hanzi": "胃口",
+      "pinyin": "wèikǒu",
+      "meaning": "sự thèm ăn",
+      "hanViet": "vị khẩu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "天气太热，我没什么胃口。",
+        "pinyin": "Tiānqì tài rè, wǒ méi shénme wèikǒu.",
+        "vi": "Trời nóng quá, tôi chẳng muốn ăn gì."
+      }
+    },
+    {
+      "id": "hsk6-weijue",
+      "hanzi": "味觉",
+      "pinyin": "wèijué",
+      "meaning": "vị giác",
+      "hanViet": "vị giác",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "感冒会影响人的味觉。",
+        "pinyin": "Gǎnmào huì yǐngxiǎng rén de wèijué.",
+        "vi": "Cảm cúm có thể ảnh hưởng đến vị giác."
+      }
+    },
+    {
+      "id": "hsk6-kougan",
+      "hanzi": "口感",
+      "pinyin": "kǒugǎn",
+      "meaning": "cảm giác khi ăn, độ ngon miệng",
+      "hanViet": "khẩu cảm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这种面包口感很好。",
+        "pinyin": "Zhè zhǒng miànbāo kǒugǎn hěn hǎo.",
+        "vi": "Loại bánh mì này ăn rất đã miệng."
+      }
+    },
+    {
+      "id": "hsk6-qingdan",
+      "hanzi": "清淡",
+      "pinyin": "qīngdàn",
+      "meaning": "thanh đạm",
+      "hanViet": "thanh đạm",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "医生让他吃清淡一点儿。",
+        "pinyin": "Yīshēng ràng tā chī qīngdàn yìdiǎnr.",
+        "vi": "Bác sĩ bảo anh ấy ăn nhạt một chút."
+      }
+    },
+    {
+      "id": "hsk6-fen",
+      "hanzi": "粉",
+      "pinyin": "fěn",
+      "meaning": "bột; bún, miến; màu hồng",
+      "hanViet": "phấn",
+      "pos": ["noun", "adjective"],
+      "example": {
+        "hanzi": "这家店的米粉很有名。",
+        "pinyin": "Zhè jiā diàn de mǐ fěn hěn yǒumíng.",
+        "vi": "Bún gạo của quán này rất nổi tiếng."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk6-01-g1",
+      "title": "Thiếu thì không được: 离不开",
+      "structure": "A 离不开 B",
+      "explanation": "Nghĩa đen là “không rời khỏi được”. Dùng để nói thứ rất cần thiết.",
+      "pitfall": "Khẳng định là 离得开, thường chỉ gặp trong câu hỏi.",
+      "examples": [
+        {
+          "hanzi": "现代人离不开手机。",
+          "pinyin": "Xiàndài rén lí bu kāi shǒujī.",
+          "vi": "Người hiện đại không thể thiếu điện thoại."
+        },
+        {
+          "hanzi": "孩子还小，离不开妈妈。",
+          "pinyin": "Háizi hái xiǎo, lí bu kāi māma.",
+          "vi": "Đứa bé còn nhỏ, chưa rời mẹ được."
+        }
+      ]
+    },
+    {
+      "id": "hsk6-01-g2",
+      "title": "Chẳng … gì mấy: 没什么 + danh từ",
+      "structure": "没什么 + danh từ",
+      "explanation": "Nhẹ hơn 没有: có nhưng không đáng kể.",
+      "examples": [
+        { "hanzi": "今天没什么客人。", "pinyin": "Jīntiān méi shénme kèrén.", "vi": "Hôm nay chẳng có mấy khách." },
+        {
+          "hanzi": "他说话没什么意思。",
+          "pinyin": "Tā shuōhuà méi shénme yìsi.",
+          "vi": "Anh ấy nói chuyện chẳng có gì thú vị."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk6-01-o1",
+      "tokens": ["四川人", "做菜", "离不开", "辣椒"],
+      "sentence": {
+        "hanzi": "四川人做菜离不开辣椒。",
+        "pinyin": "Sì chuān rén zuò cài lí bu kāi làjiāo.",
+        "vi": "Người Tứ Xuyên nấu ăn không thể thiếu ớt."
+      }
+    },
+    {
+      "id": "hsk6-01-o2",
+      "tokens": ["医生", "让", "他", "吃", "清淡", "一点儿"],
+      "sentence": {
+        "hanzi": "医生让他吃清淡一点儿。",
+        "pinyin": "Yīshēng ràng tā chī qīngdàn yìdiǎnr.",
+        "vi": "Bác sĩ bảo anh ấy ăn nhạt một chút."
+      }
+    },
+    {
+      "id": "hsk6-01-o3",
+      "tokens": ["天气", "太", "热", "我", "没什么", "胃口"],
+      "sentence": {
+        "hanzi": "天气太热，我没什么胃口。",
+        "pinyin": "Tiānqì tài rè, wǒ méi shénme wèikǒu.",
+        "vi": "Trời nóng quá, tôi chẳng muốn ăn gì."
+      }
+    }
+  ]
+}

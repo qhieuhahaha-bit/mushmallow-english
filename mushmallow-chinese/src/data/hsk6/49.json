@@ -1,0 +1,335 @@
+{
+  "id": "hsk6-49",
+  "level": 6,
+  "order": 49,
+  "title": "Đo và đếm",
+  "titleZh": "测量",
+  "mark": "寸",
+  "description": "Đơn vị đo, tỉ lệ và độ chính xác.",
+  "words": [
+    {
+      "id": "hsk6-jingzhun",
+      "hanzi": "精准",
+      "pinyin": "jīngzhǔn",
+      "meaning": "chuẩn xác",
+      "hanViet": "tinh chuẩn",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "他的投篮非常精准。",
+        "pinyin": "Tā de tóu lán fēicháng jīngzhǔn.",
+        "vi": "Cú ném rổ của anh ấy vô cùng chuẩn xác."
+      }
+    },
+    {
+      "id": "hsk6-jingque",
+      "hanzi": "精确",
+      "pinyin": "jīngquè",
+      "meaning": "chính xác (cao)",
+      "hanViet": "tinh xác",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个数字不太精确。",
+        "pinyin": "Zhège shùzì bú tài jīngquè.",
+        "vi": "Con số này không chính xác lắm."
+      }
+    },
+    {
+      "id": "hsk6-celiang",
+      "hanzi": "测量",
+      "pinyin": "cèliáng",
+      "meaning": "đo đạc",
+      "hanViet": "trắc lượng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "护士给我测量了体温。",
+        "pinyin": "Hùshi gěi wǒ cèliáng le tǐwēn.",
+        "vi": "Y tá đo nhiệt độ cho tôi."
+      }
+    },
+    {
+      "id": "hsk6-hengliang",
+      "hanzi": "衡量",
+      "pinyin": "héngliáng",
+      "meaning": "đánh giá, đong đếm",
+      "hanViet": "hành lượng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "不能只用成绩衡量学生。",
+        "pinyin": "Bù néng zhǐ yòng chéngjì héngliáng xuésheng.",
+        "vi": "Không thể chỉ dùng điểm số để đánh giá học sinh."
+      }
+    },
+    {
+      "id": "hsk6-chicun",
+      "hanzi": "尺寸",
+      "pinyin": "chǐcùn",
+      "meaning": "kích thước",
+      "hanViet": "xích thốn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请告诉我桌子的尺寸。",
+        "pinyin": "Qǐng gàosu wǒ zhuōzi de chǐcùn.",
+        "vi": "Hãy cho tôi biết kích thước cái bàn."
+      }
+    },
+    {
+      "id": "hsk6-cun",
+      "hanzi": "寸",
+      "pinyin": "cùn",
+      "meaning": "tấc (khoảng 3,3 cm); inch",
+      "hanViet": "thốn",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "我买了一台五十五寸的电视。",
+        "pinyin": "Wǒ mǎi le yì tái wǔshíwǔ cùn de diànshì.",
+        "vi": "Tôi mua một chiếc tivi 55 inch."
+      }
+    },
+    {
+      "id": "hsk6-haomi",
+      "hanzi": "毫米",
+      "pinyin": "háomǐ",
+      "meaning": "mi-li-mét",
+      "hanViet": "hào mễ",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这张纸只有一毫米厚。",
+        "pinyin": "Zhè zhāng zhǐ zhǐyǒu yì háomǐ hòu.",
+        "vi": "Tờ giấy này chỉ dày một mi-li-mét."
+      }
+    },
+    {
+      "id": "hsk6-haosheng",
+      "hanzi": "毫升",
+      "pinyin": "háoshēng",
+      "meaning": "mi-li-lít",
+      "hanViet": "hào thăng",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这瓶水是五百毫升的。",
+        "pinyin": "Zhè píng shuǐ shì wǔ bǎi háoshēng de.",
+        "vi": "Chai nước này năm trăm mi-li-lít."
+      }
+    },
+    {
+      "id": "hsk6-pingfang",
+      "hanzi": "平方",
+      "pinyin": "píngfāng",
+      "meaning": "bình phương; mét vuông",
+      "hanViet": "bình phương",
+      "pos": ["noun", "measure"],
+      "example": { "hanzi": "三的平方是九。", "pinyin": "Sān de píngfāng shì jiǔ.", "vi": "Ba bình phương bằng chín." }
+    },
+    {
+      "id": "hsk6-pingfangmi",
+      "hanzi": "平方米",
+      "pinyin": "píngfāngmǐ",
+      "meaning": "mét vuông",
+      "hanViet": "bình phương mễ",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这个房间有二十平方米。",
+        "pinyin": "Zhège fángjiān yǒu èrshí píngfāngmǐ.",
+        "vi": "Căn phòng này rộng hai mươi mét vuông."
+      }
+    },
+    {
+      "id": "hsk6-midu",
+      "hanzi": "密度",
+      "pinyin": "mìdù",
+      "meaning": "mật độ",
+      "hanViet": "mật độ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "大城市的人口密度很高。",
+        "pinyin": "Dà chéngshì de rénkǒu mìdù hěn gāo.",
+        "vi": "Mật độ dân số các thành phố lớn rất cao."
+      }
+    },
+    {
+      "id": "hsk6-pinlv",
+      "hanzi": "频率",
+      "pinyin": "pínlǜ",
+      "meaning": "tần suất, tần số",
+      "hanViet": "tần suất",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "你运动的频率是多少？",
+        "pinyin": "Nǐ yùndòng de pínlǜ shì duōshao?",
+        "vi": "Tần suất vận động của bạn là bao nhiêu?"
+      }
+    },
+    {
+      "id": "hsk6-lv",
+      "hanzi": "率",
+      "pinyin": "lǜ",
+      "meaning": "tỉ lệ (hậu tố)",
+      "hanViet": "suất",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "今年的就业率比去年高。",
+        "pinyin": "Jīnnián de jiùyè lǜ bǐ qùnián gāo.",
+        "vi": "Tỉ lệ có việc làm năm nay cao hơn năm ngoái."
+      }
+    },
+    {
+      "id": "hsk6-gailv",
+      "hanzi": "概率",
+      "pinyin": "gàilǜ",
+      "meaning": "xác suất",
+      "hanViet": "khái suất",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "明天下雨的概率很大。",
+        "pinyin": "Míngtiān xià yǔ de gàilǜ hěn dà.",
+        "vi": "Xác suất mai mưa rất cao."
+      }
+    },
+    {
+      "id": "hsk6-baifendian",
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "meaning": "điểm phần trăm",
+      "hanViet": "bách phân điểm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "收入增加了两个百分点。",
+        "pinyin": "Shōurù zēngjiā le liǎng gè bǎifēndiǎn.",
+        "vi": "Thu nhập tăng hai điểm phần trăm."
+      }
+    },
+    {
+      "id": "hsk6-cishu",
+      "hanzi": "次数",
+      "pinyin": "cìshù",
+      "meaning": "số lần",
+      "hanViet": "thứ số",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他迟到的次数太多了。",
+        "pinyin": "Tā chídào de cìshù tài duō le.",
+        "vi": "Số lần anh ấy đi muộn quá nhiều."
+      }
+    },
+    {
+      "id": "hsk6-shumu",
+      "hanzi": "数目",
+      "pinyin": "shùmù",
+      "meaning": "con số, số lượng",
+      "hanViet": "số mục",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请看一下钱的数目对不对。",
+        "pinyin": "Qǐng kàn yíxià qián de shùmù duì bu duì.",
+        "vi": "Xin xem lại số tiền có đúng không."
+      }
+    },
+    {
+      "id": "hsk6-tiji",
+      "hanzi": "体积",
+      "pinyin": "tǐjī",
+      "meaning": "thể tích",
+      "hanViet": "thể tích",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这个箱子体积大，但是不重。",
+        "pinyin": "Zhège xiāngzi tǐjī dà, dànshì bú zhòng.",
+        "vi": "Cái thùng này thể tích lớn nhưng không nặng."
+      }
+    },
+    {
+      "id": "hsk6-zhongxin",
+      "hanzi": "重心",
+      "pinyin": "zhòngxīn",
+      "meaning": "trọng tâm",
+      "hanViet": "trọng tâm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他把生活的重心放在家庭上。",
+        "pinyin": "Tā bǎ shēnghuó de zhòngxīn fàng zài jiātíng shang.",
+        "vi": "Anh ấy đặt trọng tâm cuộc sống vào gia đình."
+      }
+    },
+    {
+      "id": "hsk6-zhanbi",
+      "hanzi": "占比",
+      "pinyin": "zhànbǐ",
+      "meaning": "tỉ trọng chiếm",
+      "hanViet": "chiêm tỷ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "女学生占比超过一半。",
+        "pinyin": "Nǚ xuésheng zhànbǐ chāoguò yíbàn.",
+        "vi": "Nữ sinh chiếm hơn một nửa."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk6-49-g1",
+      "title": "Rộng bao nhiêu, cao bao nhiêu",
+      "structure": "A + 有 + số + đơn vị + (高 / 长 / 厚)",
+      "explanation": "有 ở đây nghĩa là “đạt tới mức”.",
+      "examples": [
+        {
+          "hanzi": "这座楼有五十米高。",
+          "pinyin": "Zhè zuò lóu yǒu wǔshí mǐ gāo.",
+          "vi": "Tòa nhà này cao năm mươi mét."
+        },
+        {
+          "hanzi": "这条河有一百公里长。",
+          "pinyin": "Zhè tiáo hé yǒu yì bǎi gōnglǐ cháng.",
+          "vi": "Con sông này dài một trăm cây số."
+        }
+      ]
+    },
+    {
+      "id": "hsk6-49-g2",
+      "title": "Đặt … vào …: 把 A 放在 B 上",
+      "structure": "把 + 重心 / 时间 / 精力 + 放在 + B + 上",
+      "explanation": "Nghĩa bóng: dồn sức, dồn thời gian vào việc gì.",
+      "examples": [
+        {
+          "hanzi": "他把时间都放在工作上。",
+          "pinyin": "Tā bǎ shíjiān dōu fàng zài gōngzuò shang.",
+          "vi": "Anh ấy dồn hết thời gian cho công việc."
+        },
+        {
+          "hanzi": "你应该把学习放在第一位。",
+          "pinyin": "Nǐ yīnggāi bǎ xuéxí fàng zài dì yī wèi.",
+          "vi": "Bạn nên đặt việc học lên hàng đầu."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk6-49-o1",
+      "tokens": ["护士", "给", "我", "测量", "了", "体温"],
+      "sentence": {
+        "hanzi": "护士给我测量了体温。",
+        "pinyin": "Hùshi gěi wǒ cèliáng le tǐwēn.",
+        "vi": "Y tá đo nhiệt độ cho tôi."
+      }
+    },
+    {
+      "id": "hsk6-49-o2",
+      "tokens": ["这个", "房间", "有", "二十", "平方米"],
+      "sentence": {
+        "hanzi": "这个房间有二十平方米。",
+        "pinyin": "Zhège fángjiān yǒu èrshí píngfāngmǐ.",
+        "vi": "Căn phòng này rộng hai mươi mét vuông."
+      }
+    },
+    {
+      "id": "hsk6-49-o3",
+      "tokens": ["明天", "下雨", "的", "概率", "很", "大"],
+      "sentence": {
+        "hanzi": "明天下雨的概率很大。",
+        "pinyin": "Míngtiān xià yǔ de gàilǜ hěn dà.",
+        "vi": "Xác suất mai mưa rất cao."
+      }
+    }
+  ]
+}

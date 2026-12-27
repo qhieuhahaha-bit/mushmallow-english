@@ -1,10 +1,10 @@
 /** Learning content. Everything here is authored in `src/data/`, never in components. */
 
-export type HskLevel = 1 | 2 | 3 | 4 | 5;
+export type HskLevel = 1 | 2 | 3 | 4 | 5 | 6;
 
-export type StageId = "foundation" | "hsk1" | "hsk2" | "hsk3" | "hsk4" | "hsk5";
+export type StageId = "foundation" | "hsk1" | "hsk2" | "hsk3" | "hsk4" | "hsk5" | "hsk6";
 
-/** One stop on the path from zero to HSK 5. */
+/** One stop on the path from zero to HSK 6. */
 export interface Stage {
   id: StageId;
   title: string;
@@ -104,7 +104,7 @@ export interface Unit {
   words: Word[];
   /**
    * Words on the same topic from outside the HSK 1–5 list. Optional for the learner; ids start with "plus".
-   * Some of those at levels 1 to 4 come back as HSK words at level 5.
+   * Some of those at levels 1 to 4 come back as HSK words at level 5 or 6. None are written for level 6 yet.
    */
   extra: Word[];
   grammar: GrammarPoint[];

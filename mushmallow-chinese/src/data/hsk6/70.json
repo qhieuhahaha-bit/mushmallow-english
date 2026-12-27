@@ -1,0 +1,336 @@
+{
+  "id": "hsk6-70",
+  "level": 6,
+  "order": 70,
+  "title": "Lịch và kỳ hạn",
+  "titleZh": "日历上的时间",
+  "mark": "期",
+  "description": "Đầu tháng, cuối năm, hạn chót và gia hạn.",
+  "words": [
+    {
+      "id": "hsk6-niandu",
+      "hanzi": "年度",
+      "pinyin": "niándù",
+      "meaning": "năm (tài chính, công tác)",
+      "hanViet": "niên độ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这是我们公司的年度报告。",
+        "pinyin": "Zhè shì wǒmen gōngsī de niándù bàogào.",
+        "vi": "Đây là báo cáo thường niên của công ty chúng tôi."
+      }
+    },
+    {
+      "id": "hsk6-nianzhong",
+      "hanzi": "年终",
+      "pinyin": "niánzhōng",
+      "meaning": "cuối năm",
+      "hanViet": "niên chung",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "公司年终会发奖金。",
+        "pinyin": "Gōngsī niánzhōng huì fā jiǎngjīn.",
+        "vi": "Cuối năm công ty phát thưởng."
+      }
+    },
+    {
+      "id": "hsk6-shangxun",
+      "hanzi": "上旬",
+      "pinyin": "shàngxún",
+      "meaning": "mười ngày đầu tháng",
+      "hanViet": "thượng tuần",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "会议在三月上旬举行。",
+        "pinyin": "Huìyì zài sān yuè shàngxún jǔxíng.",
+        "vi": "Cuộc họp tổ chức vào thượng tuần tháng ba."
+      }
+    },
+    {
+      "id": "hsk6-zhongxun",
+      "hanzi": "中旬",
+      "pinyin": "zhōngxún",
+      "meaning": "trung tuần",
+      "hanViet": "trung tuần",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他九月中旬开学。",
+        "pinyin": "Tā jiǔ yuè zhōngxún kāixué.",
+        "vi": "Trung tuần tháng chín cậu ấy khai giảng."
+      }
+    },
+    {
+      "id": "hsk6-xiaxun",
+      "hanzi": "下旬",
+      "pinyin": "xiàxún",
+      "meaning": "hạ tuần",
+      "hanViet": "hạ tuần",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "一月下旬，天气最冷。",
+        "pinyin": "Yī yuè xiàxún, tiānqì zuì lěng.",
+        "vi": "Hạ tuần tháng một trời lạnh nhất."
+      }
+    },
+    {
+      "id": "hsk6-linian-2",
+      "hanzi": "历年",
+      "pinyin": "lìnián",
+      "meaning": "các năm qua",
+      "hanViet": "lịch niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这本书收集了历年的考试题。",
+        "pinyin": "Zhè běn shū shōují le lìnián de kǎoshì tí.",
+        "vi": "Cuốn sách này tập hợp đề thi các năm."
+      }
+    },
+    {
+      "id": "hsk6-wangnian",
+      "hanzi": "往年",
+      "pinyin": "wǎngnián",
+      "meaning": "những năm trước",
+      "hanViet": "vãng niên",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今年的雪比往年大。",
+        "pinyin": "Jīnnián de xuě bǐ wǎngnián dà.",
+        "vi": "Tuyết năm nay lớn hơn mọi năm."
+      }
+    },
+    {
+      "id": "hsk6-riqian",
+      "hanzi": "日前",
+      "pinyin": "rìqián",
+      "meaning": "mấy hôm trước (văn viết)",
+      "hanViet": "nhật tiền",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "日前，这座新桥正式开通。",
+        "pinyin": "Rìqián, zhè zuò xīn qiáo zhèngshì kāitōng.",
+        "vi": "Mới đây, cây cầu mới này chính thức thông xe."
+      }
+    },
+    {
+      "id": "hsk6-rihou",
+      "hanzi": "日后",
+      "pinyin": "rìhòu",
+      "meaning": "sau này",
+      "hanViet": "nhật hậu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这些知识日后会有用的。",
+        "pinyin": "Zhèxiē zhīshi rìhòu huì yǒuyòng de.",
+        "vi": "Những kiến thức này sau này sẽ có ích."
+      }
+    },
+    {
+      "id": "hsk6-wanghou",
+      "hanzi": "往后",
+      "pinyin": "wǎnghòu",
+      "meaning": "từ nay về sau",
+      "hanViet": "vãng hậu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "往后的日子会越来越好。",
+        "pinyin": "Wǎnghòu de rìzi huì yuè lái yuè hǎo.",
+        "vi": "Những ngày sau này sẽ ngày càng tốt."
+      }
+    },
+    {
+      "id": "hsk6-qianqi",
+      "hanzi": "前期",
+      "pinyin": "qiánqī",
+      "meaning": "giai đoạn đầu",
+      "hanViet": "tiền kỳ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "前期的准备工作很重要。",
+        "pinyin": "Qiánqī de zhǔnbèi gōngzuò hěn zhòngyào.",
+        "vi": "Công tác chuẩn bị giai đoạn đầu rất quan trọng."
+      }
+    },
+    {
+      "id": "hsk6-houqi",
+      "hanzi": "后期",
+      "pinyin": "hòuqī",
+      "meaning": "giai đoạn cuối, hậu kỳ",
+      "hanViet": "hậu kỳ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "电影的后期制作花了一年。",
+        "pinyin": "Diànyǐng de hòuqī zhìzuò huā le yì nián.",
+        "vi": "Khâu hậu kỳ của phim mất một năm."
+      }
+    },
+    {
+      "id": "hsk6-weiqi",
+      "hanzi": "为期",
+      "pinyin": "wéiqī",
+      "meaning": "kéo dài (trong thời hạn)",
+      "hanViet": "vi kỳ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他参加了为期两周的培训。",
+        "pinyin": "Tā cānjiā le wéiqī liǎng zhōu de péixùn.",
+        "vi": "Anh ấy tham gia khóa đào tạo kéo dài hai tuần."
+      }
+    },
+    {
+      "id": "hsk6-qixian",
+      "hanzi": "期限",
+      "pinyin": "qīxiàn",
+      "meaning": "thời hạn",
+      "hanViet": "kỳ hạn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "合同的期限是三年。",
+        "pinyin": "Hétóng de qīxiàn shì sān nián.",
+        "vi": "Thời hạn hợp đồng là ba năm."
+      }
+    },
+    {
+      "id": "hsk6-jiezhi-2",
+      "hanzi": "截止",
+      "pinyin": "jiézhǐ",
+      "meaning": "hết hạn, chấm dứt",
+      "hanViet": "tiệt chỉ",
+      "pos": ["verb"],
+      "example": { "hanzi": "报名星期五截止。", "pinyin": "Bàomíng xīngqīwǔ jiézhǐ.", "vi": "Thứ sáu hết hạn đăng ký." }
+    },
+    {
+      "id": "hsk6-jiezhi-3",
+      "hanzi": "截至",
+      "pinyin": "jiézhì",
+      "meaning": "tính đến",
+      "hanViet": "tiệt chí",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "截至昨天，已经有三百人报名。",
+        "pinyin": "Jiézhì zuótiān, yǐjīng yǒu sān bǎi rén bàomíng.",
+        "vi": "Tính đến hôm qua, đã có ba trăm người đăng ký."
+      }
+    },
+    {
+      "id": "hsk6-yanqi",
+      "hanzi": "延期",
+      "pinyin": "yánqī",
+      "meaning": "dời ngày, hoãn",
+      "hanViet": "diên kỳ",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "因为下雨，运动会延期了。",
+        "pinyin": "Yīnwèi xià yǔ, yùndònghuì yánqī le.",
+        "vi": "Vì mưa, hội thao bị hoãn lại."
+      }
+    },
+    {
+      "id": "hsk6-yanshen",
+      "hanzi": "延伸",
+      "pinyin": "yánshēn",
+      "meaning": "kéo dài, vươn ra",
+      "hanViet": "diên thân",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这条路一直延伸到海边。",
+        "pinyin": "Zhè tiáo lù yìzhí yánshēn dào hǎibiān.",
+        "vi": "Con đường này kéo dài mãi ra biển."
+      }
+    },
+    {
+      "id": "hsk6-yanxu",
+      "hanzi": "延续",
+      "pinyin": "yánxù",
+      "meaning": "tiếp nối, kéo dài",
+      "hanViet": "diên tục",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这个传统延续了几百年。",
+        "pinyin": "Zhège chuántǒng yánxù le jǐ bǎi nián.",
+        "vi": "Truyền thống này tiếp nối mấy trăm năm."
+      }
+    },
+    {
+      "id": "hsk6-tuoyan",
+      "hanzi": "拖延",
+      "pinyin": "tuōyán",
+      "meaning": "trì hoãn",
+      "hanViet": "đà diên",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他有拖延的毛病。",
+        "pinyin": "Tā yǒu tuōyán de máobìng.",
+        "vi": "Anh ấy có tật hay trì hoãn."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk6-70-g1",
+      "title": "Tính đến: 截至 + thời điểm，…",
+      "structure": "截至 + thời điểm，已经 + động từ",
+      "explanation": "截至 cần thời điểm theo sau; 截止 thì không, thường đứng cuối.",
+      "pitfall": "Không nói 报名截至了.",
+      "examples": [
+        {
+          "hanzi": "截至今天，我学了两年汉语。",
+          "pinyin": "Jiézhì jīntiān, wǒ xué le liǎng nián Hànyǔ.",
+          "vi": "Tính đến hôm nay tôi học tiếng Hán được hai năm."
+        },
+        {
+          "hanzi": "报名时间明天截止。",
+          "pinyin": "Bàomíng shíjiān míngtiān jiézhǐ.",
+          "vi": "Ngày mai hết hạn đăng ký."
+        }
+      ]
+    },
+    {
+      "id": "hsk6-70-g2",
+      "title": "Hơn mọi khi: 比 + 往年 / 平时 / 以前 + tính từ",
+      "structure": "A 比 + mốc thời gian + tính từ",
+      "explanation": "So với thời điểm khác, không cần lặp lại chủ ngữ.",
+      "examples": [
+        {
+          "hanzi": "他今天比平时来得早。",
+          "pinyin": "Tā jīntiān bǐ píngshí lái de zǎo.",
+          "vi": "Hôm nay anh ấy đến sớm hơn mọi khi."
+        },
+        {
+          "hanzi": "现在的生活比以前好。",
+          "pinyin": "Xiànzài de shēnghuó bǐ yǐqián hǎo.",
+          "vi": "Cuộc sống bây giờ tốt hơn trước."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk6-70-o1",
+      "tokens": ["合同", "的", "期限", "是", "三年"],
+      "sentence": {
+        "hanzi": "合同的期限是三年。",
+        "pinyin": "Hétóng de qīxiàn shì sān nián.",
+        "vi": "Thời hạn hợp đồng là ba năm."
+      }
+    },
+    {
+      "id": "hsk6-70-o2",
+      "tokens": ["今年", "的", "雪", "比", "往年", "大"],
+      "sentence": {
+        "hanzi": "今年的雪比往年大。",
+        "pinyin": "Jīnnián de xuě bǐ wǎngnián dà.",
+        "vi": "Tuyết năm nay lớn hơn mọi năm."
+      }
+    },
+    {
+      "id": "hsk6-70-o3",
+      "tokens": ["这条路", "一直", "延伸到", "海边"],
+      "sentence": {
+        "hanzi": "这条路一直延伸到海边。",
+        "pinyin": "Zhè tiáo lù yìzhí yánshēn dào hǎibiān.",
+        "vi": "Con đường này kéo dài mãi ra biển."
+      }
+    }
+  ]
+}

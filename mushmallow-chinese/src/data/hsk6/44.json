@@ -1,0 +1,318 @@
+{
+  "id": "hsk6-44",
+  "level": 6,
+  "order": 44,
+  "title": "Mua bán hàng hóa",
+  "titleZh": "买卖",
+  "mark": "货",
+  "description": "Hàng tồn, giá cả, đặt đơn và khuyến mãi.",
+  "words": [
+    {
+      "id": "hsk6-caiwu",
+      "hanzi": "财务",
+      "pinyin": "cáiwù",
+      "meaning": "tài vụ, kế toán",
+      "hanViet": "tài vụ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "公司的财务由她管理。",
+        "pinyin": "Gōngsī de cáiwù yóu tā guǎnlǐ.",
+        "vi": "Tài chính của công ty do cô ấy quản lý."
+      }
+    },
+    {
+      "id": "hsk6-caiwu-2",
+      "hanzi": "财物",
+      "pinyin": "cáiwù",
+      "meaning": "tiền của, tài sản mang theo",
+      "hanViet": "tài vật",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "下车时请带好自己的财物。",
+        "pinyin": "Xià chē shí qǐng dài hǎo zìjǐ de cáiwù.",
+        "vi": "Khi xuống xe xin mang theo tài sản của mình."
+      }
+    },
+    {
+      "id": "hsk6-guizhong",
+      "hanzi": "贵重",
+      "pinyin": "guìzhòng",
+      "meaning": "quý giá",
+      "hanViet": "quý trọng",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "贵重的东西请自己带好。",
+        "pinyin": "Guìzhòng de dōngxi qǐng zìjǐ dài hǎo.",
+        "vi": "Đồ quý giá xin tự giữ cẩn thận."
+      }
+    },
+    {
+      "id": "hsk6-anggui",
+      "hanzi": "昂贵",
+      "pinyin": "ángguì",
+      "meaning": "đắt đỏ",
+      "hanViet": "ngang quý",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "她没买那件昂贵的大衣。",
+        "pinyin": "Tā méi mǎi nà jiàn ángguì de dàyī.",
+        "vi": "Cô ấy không mua chiếc áo khoác đắt tiền đó."
+      }
+    },
+    {
+      "id": "hsk6-baihuo",
+      "hanzi": "百货",
+      "pinyin": "bǎihuò",
+      "meaning": "bách hóa",
+      "hanViet": "bách hóa",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "百货商店今天打折。",
+        "pinyin": "Bǎihuò shāngdiàn jīntiān dǎzhé.",
+        "vi": "Cửa hàng bách hóa hôm nay giảm giá."
+      }
+    },
+    {
+      "id": "hsk6-dianpu",
+      "hanzi": "店铺",
+      "pinyin": "diànpù",
+      "meaning": "cửa hàng, cửa tiệm",
+      "hanViet": "điếm phô",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这条街上有很多小店铺。",
+        "pinyin": "Zhè tiáo jiē shang yǒu hěn duō xiǎo diànpù.",
+        "vi": "Trên phố này có nhiều cửa tiệm nhỏ."
+      }
+    },
+    {
+      "id": "hsk6-changxiao",
+      "hanzi": "畅销",
+      "pinyin": "chàngxiāo",
+      "meaning": "bán chạy",
+      "hanViet": "sướng tiêu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这本书去年非常畅销。",
+        "pinyin": "Zhè běn shū qùnián fēicháng chàngxiāo.",
+        "vi": "Quyển sách này năm ngoái bán rất chạy."
+      }
+    },
+    {
+      "id": "hsk6-tuixiao",
+      "hanzi": "推销",
+      "pinyin": "tuīxiāo",
+      "meaning": "chào hàng, tiếp thị",
+      "hanViet": "thôi tiêu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他向客人推销新产品。",
+        "pinyin": "Tā xiàng kèrén tuīxiāo xīn chǎnpǐn.",
+        "vi": "Anh ấy chào hàng sản phẩm mới với khách."
+      }
+    },
+    {
+      "id": "hsk6-caigou",
+      "hanzi": "采购",
+      "pinyin": "cǎigòu",
+      "meaning": "mua sắm, thu mua",
+      "hanViet": "thái cấu",
+      "pos": ["verb", "noun"],
+      "example": {
+        "hanzi": "妈妈去超市采购过年的东西。",
+        "pinyin": "Māma qù chāoshì cǎigòu guònián de dōngxi.",
+        "vi": "Mẹ đi siêu thị mua sắm đồ Tết."
+      }
+    },
+    {
+      "id": "hsk6-shougou",
+      "hanzi": "收购",
+      "pinyin": "shōugòu",
+      "meaning": "thu mua, mua lại",
+      "hanViet": "thu cấu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "大公司收购了这家小公司。",
+        "pinyin": "Dà gōngsī shōugòu le zhè jiā xiǎo gōngsī.",
+        "vi": "Công ty lớn đã mua lại công ty nhỏ này."
+      }
+    },
+    {
+      "id": "hsk6-shoucang",
+      "hanzi": "收藏",
+      "pinyin": "shōucáng",
+      "meaning": "lưu lại, sưu tầm",
+      "hanViet": "thu tàng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他收藏了很多旧邮票。",
+        "pinyin": "Tā shōucáng le hěn duō jiù yóupiào.",
+        "vi": "Anh ấy sưu tầm nhiều tem cũ."
+      }
+    },
+    {
+      "id": "hsk6-xianhuo",
+      "hanzi": "现货",
+      "pinyin": "xiànhuò",
+      "meaning": "hàng có sẵn",
+      "hanViet": "hiện hóa",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这款手机没有现货。",
+        "pinyin": "Zhè kuǎn shǒujī méiyǒu xiànhuò.",
+        "vi": "Mẫu điện thoại này không có hàng sẵn."
+      }
+    },
+    {
+      "id": "hsk6-xingjiabi",
+      "hanzi": "性价比",
+      "pinyin": "xìngjiàbǐ",
+      "meaning": "đáng tiền (hiệu năng/giá)",
+      "hanViet": "tính giá tỷ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这家酒店的性价比很高。",
+        "pinyin": "Zhè jiā jiǔdiàn de xìngjiàbǐ hěn gāo.",
+        "vi": "Khách sạn này rất đáng tiền."
+      }
+    },
+    {
+      "id": "hsk6-shihui",
+      "hanzi": "实惠",
+      "pinyin": "shíhuì",
+      "meaning": "lợi thực tế, phải chăng",
+      "hanViet": "thực huệ",
+      "pos": ["noun", "adjective"],
+      "example": {
+        "hanzi": "这家饭馆的菜又好吃又实惠。",
+        "pinyin": "Zhè jiā fànguǎn de cài yòu hǎochī yòu shíhuì.",
+        "vi": "Món ở quán này vừa ngon vừa phải chăng."
+      }
+    },
+    {
+      "id": "hsk6-taocan",
+      "hanzi": "套餐",
+      "pinyin": "tàocān",
+      "meaning": "suất ăn, gói",
+      "hanViet": "sáo xan",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我要一份二号套餐。",
+        "pinyin": "Wǒ yào yí fèn èr hào tàocān.",
+        "vi": "Cho tôi một suất số hai."
+      }
+    },
+    {
+      "id": "hsk6-xiadan",
+      "hanzi": "下单",
+      "pinyin": "xiàdān",
+      "meaning": "đặt đơn",
+      "hanViet": "hạ đơn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我昨天下单，今天就收到了。",
+        "pinyin": "Wǒ zuótiān xiàdān, jīntiān jiù shōudào le.",
+        "vi": "Hôm qua tôi đặt đơn, hôm nay đã nhận được."
+      }
+    },
+    {
+      "id": "hsk6-dingdan",
+      "hanzi": "订单",
+      "pinyin": "dìngdān",
+      "meaning": "đơn hàng",
+      "hanViet": "đính đơn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "双十一那天订单特别多。",
+        "pinyin": "Shuāng shíyī nà tiān dìngdān tèbié duō.",
+        "vi": "Ngày 11/11 đơn hàng đặc biệt nhiều."
+      }
+    },
+    {
+      "id": "hsk6-guochan",
+      "hanzi": "国产",
+      "pinyin": "guóchǎn",
+      "meaning": "sản xuất trong nước",
+      "hanViet": "quốc sản",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "他买了一辆国产汽车。",
+        "pinyin": "Tā mǎi le yí liàng guóchǎn qìchē.",
+        "vi": "Anh ấy mua một chiếc ô tô nội địa."
+      }
+    },
+    {
+      "id": "hsk6-leibie",
+      "hanzi": "类别",
+      "pinyin": "lèibié",
+      "meaning": "loại, thể loại",
+      "hanViet": "loại biệt",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请按类别把书放好。",
+        "pinyin": "Qǐng àn lèibié bǎ shū fàng hǎo.",
+        "vi": "Hãy xếp sách theo thể loại."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk6-44-g1",
+      "title": "Do ai phụ trách: 由 + ai + động từ",
+      "structure": "việc + 由 + người + 负责 / 管理 / 决定",
+      "explanation": "由 nhấn mạnh người chịu trách nhiệm, không có sắc thái “bị”.",
+      "examples": [
+        { "hanzi": "这件事由我负责。", "pinyin": "Zhè jiàn shì yóu wǒ fùzé.", "vi": "Việc này do tôi phụ trách." },
+        {
+          "hanzi": "比赛时间由学校决定。",
+          "pinyin": "Bǐsài shíjiān yóu xuéxiào juédìng.",
+          "vi": "Thời gian thi đấu do trường quyết định."
+        }
+      ]
+    },
+    {
+      "id": "hsk6-44-g2",
+      "title": "Theo, căn cứ vào: 按",
+      "structure": "按 + tiêu chuẩn + động từ",
+      "explanation": "按 / 按照 + thời gian, thứ tự, yêu cầu.",
+      "examples": [
+        { "hanzi": "请按要求填写。", "pinyin": "Qǐng àn yāoqiú tiánxiě.", "vi": "Hãy điền theo yêu cầu." },
+        {
+          "hanzi": "按号码坐，不要乱坐。",
+          "pinyin": "Àn hàomǎ zuò, búyào luàn zuò.",
+          "vi": "Ngồi theo số, đừng ngồi lung tung."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk6-44-o1",
+      "tokens": ["公司", "的", "财务", "由", "她", "管理"],
+      "sentence": {
+        "hanzi": "公司的财务由她管理。",
+        "pinyin": "Gōngsī de cáiwù yóu tā guǎnlǐ.",
+        "vi": "Tài chính của công ty do cô ấy quản lý."
+      }
+    },
+    {
+      "id": "hsk6-44-o2",
+      "tokens": ["他", "向", "客人", "推销", "新产品"],
+      "sentence": {
+        "hanzi": "他向客人推销新产品。",
+        "pinyin": "Tā xiàng kèrén tuīxiāo xīn chǎnpǐn.",
+        "vi": "Anh ấy chào hàng sản phẩm mới với khách."
+      }
+    },
+    {
+      "id": "hsk6-44-o3",
+      "tokens": ["请", "按", "类别", "把", "书", "放好"],
+      "sentence": {
+        "hanzi": "请按类别把书放好。",
+        "pinyin": "Qǐng àn lèibié bǎ shū fàng hǎo.",
+        "vi": "Hãy xếp sách theo thể loại."
+      }
+    }
+  ]
+}
