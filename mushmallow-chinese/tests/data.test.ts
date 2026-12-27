@@ -13,9 +13,6 @@ import type { ExamScene, ExamText } from "@/types/exam";
 
 import { pinyinMatches } from "../scripts/lib/pinyin.mjs";
 
-/** Levels with mock exams and extra words so far. */
-const FULL_LEVELS = HSK_LEVELS.filter((level) => level <= 4);
-
 describe("curriculum data", () => {
   it("has one stage per HSK level, adding up to 3,600 words", () => {
     expect(STAGES.flatMap((s) => s.level ?? [])).toEqual(HSK_LEVELS);
@@ -50,15 +47,15 @@ describe("curriculum data", () => {
     }
   });
 
-  it("adds extra words to every unit up to HSK 4, none of them from the HSK 1–4 list", () => {
-    const full = units.filter((u) => FULL_LEVELS.includes(u.level));
-    const core = new Set(full.flatMap((u) => u.words.map((w) => w.hanzi)));
+  it("adds extra words to every unit none of them from the list of its own level or an earlier one", () => {
+    const taughtAt = new Map(units.toReversed().flatMap((u) => u.words.map((w) => [w.hanzi, u.level] as const)));
     const extra = units.flatMap((u) => u.extra);
-    for (const unit of full) {
+    for (const unit of units) {
       expect(unit.extra.length, unit.id).toBeGreaterThanOrEqual(8);
       for (const word of unit.extra) expect(word.id.startsWith(`plus${unit.level}-`), word.id).toBe(true);
     }
-    expect(extra.filter((w) => core.has(w.hanzi)).map((w) => w.hanzi)).toEqual([]);
+    const repeated = units.flatMap((u) => u.extra.filter((w) => (taughtAt.get(w.hanzi) ?? Infinity) <= u.level));
+    expect(repeated.map((w) => w.hanzi)).toEqual([]);
     expect(new Set(extra.map((w) => w.hanzi)).size).toBe(extra.length);
     expect(extra.filter((w) => !w.example.hanzi.includes(w.hanzi.replace(/儿$/, ""))).map((w) => w.hanzi)).toEqual([]);
   });
@@ -102,7 +99,7 @@ describe("curriculum data", () => {
 
   it("has two mock exams per level with the parts of the official 2026 paper", () => {
     const counts = (paper: number) =>
-      FULL_LEVELS.map((level) =>
+      HSK_LEVELS.map((level) =>
         getExam(level, paper)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length)),
       );
     const official = [
@@ -125,15 +122,21 @@ describe("curriculum data", () => {
         [10, 15, 7],
         [5, 1],
       ],
+      [
+        [19, 16],
+        [10, 10, 15],
+        [1, 1],
+      ],
     ];
     expect(counts(1)).toEqual(official);
     expect(counts(2)).toEqual(official);
-    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(FULL_LEVELS.length * 2);
+    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(HSK_LEVELS.length * 2);
     const minutes = [
       [12, 20],
       [17, 25, 10],
       [23, 30, 20],
       [20, 30, 25],
+      [25, 35, 40],
     ];
     for (const exam of EXAMS) expect(exam.sections.map((section) => section.minutes)).toEqual(minutes[exam.level - 1]);
   });

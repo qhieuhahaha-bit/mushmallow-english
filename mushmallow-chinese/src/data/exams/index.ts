@@ -9,8 +9,21 @@ import hsk3 from "./hsk3.json";
 import hsk3Second from "./hsk3-2.json";
 import hsk4 from "./hsk4.json";
 import hsk4Second from "./hsk4-2.json";
+import hsk5 from "./hsk5.json";
+import hsk5Second from "./hsk5-2.json";
 
-export const EXAMS = [hsk1, hsk1Second, hsk2, hsk2Second, hsk3, hsk3Second, hsk4, hsk4Second] as unknown as MockExam[];
+export const EXAMS = [
+  hsk1,
+  hsk1Second,
+  hsk2,
+  hsk2Second,
+  hsk3,
+  hsk3Second,
+  hsk4,
+  hsk4Second,
+  hsk5,
+  hsk5Second,
+] as unknown as MockExam[];
 
 /** Papers of a level are numbered from 1; the number is the end of the id. */
 export const getExam = (level: HskLevel, paper = 1) => EXAMS.find((exam) => exam.id === `hsk${level}-chuan-${paper}`);

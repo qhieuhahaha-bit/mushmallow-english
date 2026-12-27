@@ -4,6 +4,7 @@ import hsk1 from "@/data/stories/hsk1.json";
 import hsk2 from "@/data/stories/hsk2.json";
 import hsk3 from "@/data/stories/hsk3.json";
 import hsk4 from "@/data/stories/hsk4.json";
+import hsk5 from "@/data/stories/hsk5.json";
 import { WORDS } from "@/data/words";
 import type { HskLevel } from "@/types/content";
 import type { StoryChapter, StoryOutline, StoryPart, StoryToken } from "@/types/story";
@@ -57,6 +58,13 @@ const SOURCES: Source[] = [
     title: "Một chiếc lá",
     summary: "Quyển sổ bị Nấm tha mất bỗng thành truyện mạng đông người đọc. Ai đang viết tiếp câu chuyện của Linh?",
     ...hsk4,
+  },
+  {
+    level: 5,
+    title: "Mười hai chiếc bát",
+    summary:
+      "Một cuốn sổ nấu ăn không tên, món cuối cùng để trống. Tìm người viết nó, cả nhóm giữ lại được một con phố.",
+    ...hsk5,
   },
 ];
 
