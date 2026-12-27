@@ -49,9 +49,9 @@ Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT
 - [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
 - [x] Nội dung HSK 5 (đủ 1.600 từ, 100 bài)
-- [ ] HSK 5: từ mở rộng, truyện và đề thi
+- [ ] HSK 5: truyện và đề thi
 - [ ] HSK 6 (1.800 từ) và HSK 7–9 (5.600 từ)
-- [x] 1.869 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
+- [x] 2.760 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
 - [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
 - [x] Truyện dài kỳ 159 chương đi cùng HSK 1–4

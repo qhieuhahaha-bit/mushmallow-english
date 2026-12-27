@@ -25,7 +25,7 @@ export function ExtraWords({ words }: { words: Word[] }) {
             Từ mở rộng ({words.length})
           </h2>
           <p className="mt-1 max-w-prose text-muted-foreground">
-            Từ hay gặp cùng chủ đề, nằm ngoài danh sách HSK 1–4. Học thêm để nói chuyện được nhiều hơn.
+            Từ hay gặp cùng chủ đề, nằm ngoài danh sách từ của cấp này. Học thêm để nói chuyện được nhiều hơn.
           </p>
         </div>
         {progress && missing.length === 0 ? (

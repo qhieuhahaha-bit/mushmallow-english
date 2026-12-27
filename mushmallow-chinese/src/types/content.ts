@@ -103,8 +103,8 @@ export interface Unit {
   description: string;
   words: Word[];
   /**
-   * Words on the same topic from outside the HSK 1–4 list. Optional for the learner; ids start with "plus".
-   * Some of them come back as HSK words at level 5. None are written for level 5 itself.
+   * Words on the same topic from outside the HSK 1–5 list. Optional for the learner; ids start with "plus".
+   * Some of those at levels 1 to 4 come back as HSK words at level 5.
    */
   extra: Word[];
   grammar: GrammarPoint[];
