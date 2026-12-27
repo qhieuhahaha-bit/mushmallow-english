@@ -1,0 +1,244 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 7,
+  "slug": "g8-u07-reading",
+  "title": "Đọc hiểu: The turtle night",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The turtle night",
+    "introVi": "Một đêm canh rùa biển đẻ trứng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "It was 11 p.m. on a beach in Con Dao. Nobody was talking. We were lying on the sand with our torches off, and we were waiting for a mother turtle."
+      },
+      {
+        "label": "B",
+        "text": "Before we went to the beach, the ranger told us the rules. No lights, no noise, and no touching. Sea turtles are easily frightened. When they see bright lights, they go back into the sea without laying their eggs."
+      },
+      {
+        "label": "C",
+        "text": "At last, a dark shape came slowly out of the water. She was more than a metre long. She dug a deep hole and laid about ninety eggs while we were watching behind a bush. As soon as she returned to the sea, the ranger carefully moved the eggs to a safer place. If they stayed there, high water or crabs might destroy them."
+      },
+      {
+        "label": "D",
+        "text": "Around fifty days later, the babies will come out and run to the sea. Only one in a thousand may live long enough to come back. Many turtles die because they eat plastic bags. They think the bags are jellyfish. Until I saw that turtle, plastic was only a word in my textbook. Now I carry a cloth bag everywhere."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "ranger",
+        "pos": "n",
+        "ipa": "/ˈreɪndʒə(r)/",
+        "meaningVi": "kiểm lâm",
+        "example": {
+          "ref": "B",
+          "quote": "the ranger told us the rules"
+        }
+      },
+      {
+        "term": "lay eggs",
+        "pos": "v",
+        "meaningVi": "đẻ trứng",
+        "example": {
+          "ref": "B",
+          "quote": "without laying their eggs"
+        }
+      },
+      {
+        "term": "destroy",
+        "pos": "v",
+        "ipa": "/dɪˈstrɔɪ/",
+        "meaningVi": "phá huỷ",
+        "example": {
+          "ref": "C",
+          "quote": "crabs might destroy them"
+        }
+      },
+      {
+        "term": "jellyfish",
+        "pos": "n",
+        "ipa": "/ˈdʒelifɪʃ/",
+        "meaningVi": "con sứa",
+        "example": {
+          "ref": "D",
+          "quote": "the bags are jellyfish"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "before / when / while / as soon as / until + S + V",
+        "explanationVi": "Mệnh đề trạng ngữ chỉ thời gian, trả lời câu hỏi “Khi nào?”.",
+        "example": {
+          "ref": "D",
+          "quote": "Until I saw that turtle, plastic was only a word in my textbook"
+        },
+        "moreEn": "As soon as the bell rang, we went home."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 7: Environmental Protection, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "VietnamNet – Con Dao: bảo vệ rùa biển",
+        "url": "https://vietnamnet.vn/en/con-dao-developing-sustainably-by-protecting-its-sea-turtles-2426212.html"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u07-r-01",
+      "type": "mcq",
+      "prompt": "The visitors used their torches while they were waiting.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “with our torches off”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "with our torches off"
+      }
+    },
+    {
+      "key": "g8-u07-r-02",
+      "type": "mcq",
+      "prompt": "The ranger moved the eggs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “the ranger carefully moved the eggs to a safer place”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "the ranger carefully moved the eggs to a safer place"
+      }
+    },
+    {
+      "key": "g8-u07-r-03",
+      "type": "mcq",
+      "prompt": "What do turtles do when they see bright lights?",
+      "options": [
+        "They attack people.",
+        "They lay more eggs.",
+        "They go back to the sea."
+      ],
+      "answer": "They go back to the sea.",
+      "explanationVi": "Đoạn B: “they go back into the sea without laying their eggs”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "they go back into the sea without laying their eggs"
+      }
+    },
+    {
+      "key": "g8-u07-r-04",
+      "type": "mcq",
+      "prompt": "Why do turtles eat plastic bags?",
+      "options": [
+        "They think the bags are jellyfish.",
+        "They can't find any crabs.",
+        "The bags smell the same as small crabs."
+      ],
+      "answer": "They think the bags are jellyfish.",
+      "explanationVi": "Đoạn D: “They think the bags are jellyfish”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "They think the bags are jellyfish"
+      }
+    },
+    {
+      "key": "g8-u07-r-05",
+      "type": "mcq",
+      "prompt": "How did the night change the writer?",
+      "options": [
+        "He decided to become a ranger in Con Dao.",
+        "He understood the problem of plastic better.",
+        "He was afraid of the sea."
+      ],
+      "answer": "He understood the problem of plastic better.",
+      "explanationVi": "Đoạn D: “plastic was only a word in my textbook”. Trước đó nhựa chỉ là chữ trong sách, giờ người viết luôn mang túi vải.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "plastic was only a word in my textbook"
+      }
+    },
+    {
+      "key": "g8-u07-r-06",
+      "type": "sentence_completion",
+      "prompt": "The mother turtle laid about ___ eggs.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "ninety",
+        "90"
+      ],
+      "explanationVi": "Đoạn C: “laid about ninety eggs”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "laid about ninety eggs"
+      }
+    },
+    {
+      "key": "g8-u07-r-07",
+      "type": "sentence_completion",
+      "prompt": "Many turtles die because they eat ___ bags.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "plastic"
+      ],
+      "explanationVi": "Đoạn D: “because they eat plastic bags”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "because they eat plastic bags"
+      }
+    }
+  ]
+}

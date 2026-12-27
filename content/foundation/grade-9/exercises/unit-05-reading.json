@@ -1,0 +1,242 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 5,
+  "slug": "g9-u05-reading",
+  "title": "Đọc hiểu: First time under water",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "First time under water",
+    "introVi": "Một học sinh sợ nước kể về chuyến lặn biển đầu tiên.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Have you ever done something that really frightened you? I have. I have been afraid of water since I was six, when I fell into a river. So when my class planned a trip to Nha Trang with a snorkelling tour, I nearly stayed at home."
+      },
+      {
+        "label": "B",
+        "text": "On the boat, everybody was excited except me. Our guide, Mr Son, sat down next to me. “I've taught hundreds of people,” he said, “and I've never lost anyone. You don't have to jump. Just put your face in the water.” I did it for three seconds. Then five. Then ten."
+      },
+      {
+        "label": "C",
+        "text": "Ten minutes later, I was floating above a coral reef. I have never seen anything so beautiful. There were hundreds of tiny blue fish, and one of them looked straight into my mask! When I came up, my friends were clapping, and I was laughing and coughing at the same time."
+      },
+      {
+        "label": "D",
+        "text": "I haven't become a great swimmer, but I've joined a swimming class. And I've learnt something about fear: it doesn't go away before you try. It goes away because you try."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "snorkelling",
+        "pos": "n",
+        "ipa": "/ˈsnɔːkəlɪŋ/",
+        "meaningVi": "lặn có ống thở",
+        "example": {
+          "ref": "A",
+          "quote": "a snorkelling tour"
+        }
+      },
+      {
+        "term": "guide",
+        "pos": "n",
+        "ipa": "/ɡaɪd/",
+        "meaningVi": "hướng dẫn viên",
+        "example": {
+          "ref": "B",
+          "quote": "Our guide, Mr Son"
+        }
+      },
+      {
+        "term": "coral reef",
+        "pos": "n",
+        "meaningVi": "rạn san hô",
+        "example": {
+          "ref": "C",
+          "quote": "floating above a coral reef"
+        }
+      },
+      {
+        "term": "fear",
+        "pos": "n",
+        "ipa": "/fɪə(r)/",
+        "meaningVi": "nỗi sợ",
+        "example": {
+          "ref": "D",
+          "quote": "something about fear"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + have / has + (never) + V3",
+        "explanationVi": "Hiện tại hoàn thành: trải nghiệm từ trước đến nay, không nói rõ thời điểm.",
+        "example": {
+          "ref": "C",
+          "quote": "I have never seen anything so beautiful"
+        },
+        "moreEn": "Have you ever ridden a horse?"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 5: Our Experiences, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u05-r-01",
+      "type": "mcq",
+      "prompt": "The writer became afraid of water after an accident.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “since I was six, when I fell into a river”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "since I was six, when I fell into a river"
+      }
+    },
+    {
+      "key": "g9-u05-r-02",
+      "type": "mcq",
+      "prompt": "Mr Son asked the writer to jump into the water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “You don't have to jump”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "You don't have to jump"
+      }
+    },
+    {
+      "key": "g9-u05-r-03",
+      "type": "mcq",
+      "prompt": "What did the writer do first?",
+      "options": [
+        "Swam to the reef",
+        "Jumped from the boat",
+        "Put his face in the water",
+        "Jumped into the water from the boat"
+      ],
+      "answer": "Put his face in the water",
+      "explanationVi": "Đoạn B: “Just put your face in the water”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Just put your face in the water"
+      }
+    },
+    {
+      "key": "g9-u05-r-04",
+      "type": "mcq",
+      "prompt": "The word “floating” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "staying on the water",
+        "sitting in a boat",
+        "walking on sand",
+        "swimming quickly to the boat"
+      ],
+      "answer": "staying on the water",
+      "explanationVi": "Đoạn C: “I was floating above a coral reef”. float = nổi trên mặt nước.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "I was floating above a coral reef"
+      }
+    },
+    {
+      "key": "g9-u05-r-05",
+      "type": "mcq",
+      "prompt": "What has the writer learnt?",
+      "options": [
+        "It's better to stay at home.",
+        "Trying helps you beat your fear.",
+        "Only good swimmers should snorkel.",
+        "Fear never goes away."
+      ],
+      "answer": "Trying helps you beat your fear.",
+      "explanationVi": "Đoạn D: “It goes away because you try”. Nỗi sợ mất đi nhờ ta dám thử.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "It goes away because you try"
+      }
+    },
+    {
+      "key": "g9-u05-r-06",
+      "type": "sentence_completion",
+      "prompt": "The writer saw hundreds of blue ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fish"
+      ],
+      "explanationVi": "Đoạn C: “hundreds of tiny blue fish”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "hundreds of tiny blue fish"
+      }
+    },
+    {
+      "key": "g9-u05-r-07",
+      "type": "sentence_completion",
+      "prompt": "The writer has joined a swimming ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "class"
+      ],
+      "explanationVi": "Đoạn D: “I've joined a swimming class”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "I've joined a swimming class"
+      }
+    }
+  ]
+}

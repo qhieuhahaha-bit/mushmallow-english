@@ -1,0 +1,242 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 12,
+  "slug": "g8-u12-reading",
+  "title": "Đọc hiểu: The planet with the longest day",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The planet with the longest day",
+    "introVi": "Sao Kim, “người chị em” rất khác Trái Đất.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "After the Moon, Venus is the brightest thing in our night sky. It is almost the same size as Earth, so people sometimes call the two planets sisters. For many years, writers imagined forests and animals under its thick clouds. Then scientists sent spacecraft there, and the truth was very different."
+      },
+      {
+        "label": "B",
+        "text": "Venus is the hottest planet in the solar system. The temperature is about 465°C, day and night. That is hot enough to melt some metals! Mercury is closer to the Sun, but it is not as hot, because it has almost no air to keep the heat. The clouds of Venus are full of acid, and there is no water on the ground."
+      },
+      {
+        "label": "C",
+        "text": "Time is strange there too. Venus turns very slowly, so it takes longer to turn around once than to travel around the Sun. In other words, a day on Venus is longer than a year!"
+      },
+      {
+        "label": "D",
+        "text": "A student asked a scientist whether people could live on Venus one day. The scientist said that it was almost impossible on the ground. “But Venus teaches us something,” she added. “It shows what too much carbon dioxide can do to a planet. We should look at our sister and take care of ourselves.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "spacecraft",
+        "pos": "n",
+        "ipa": "/ˈspeɪskrɑːft/",
+        "meaningVi": "tàu vũ trụ",
+        "example": {
+          "ref": "A",
+          "quote": "scientists sent spacecraft there"
+        }
+      },
+      {
+        "term": "solar system",
+        "pos": "n",
+        "meaningVi": "hệ mặt trời",
+        "example": {
+          "ref": "B",
+          "quote": "the hottest planet in the solar system"
+        }
+      },
+      {
+        "term": "melt",
+        "pos": "v",
+        "ipa": "/melt/",
+        "meaningVi": "làm tan chảy",
+        "example": {
+          "ref": "B",
+          "quote": "hot enough to melt some metals"
+        }
+      },
+      {
+        "term": "carbon dioxide",
+        "pos": "n",
+        "meaningVi": "khí CO₂",
+        "example": {
+          "ref": "D",
+          "quote": "too much carbon dioxide"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + asked + O + if / whether / wh-word + S + V",
+        "explanationVi": "Câu hỏi tường thuật: trật tự như câu kể, không đảo trợ động từ, không dấu hỏi.",
+        "example": {
+          "ref": "D",
+          "quote": "A student asked a scientist whether people could live on Venus one day"
+        },
+        "moreEn": "He asked me what planet I liked."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 12: Life on Other Planets, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "NASA Science – Venus facts",
+        "url": "https://science.nasa.gov/venus/venus-facts/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u12-r-01",
+      "type": "mcq",
+      "prompt": "Venus and Earth are nearly the same size.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “It is almost the same size as Earth”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "It is almost the same size as Earth"
+      }
+    },
+    {
+      "key": "g8-u12-r-02",
+      "type": "mcq",
+      "prompt": "Mercury is hotter than Venus.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “Venus is the hottest planet in the solar system”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "Venus is the hottest planet in the solar system"
+      }
+    },
+    {
+      "key": "g8-u12-r-03",
+      "type": "mcq",
+      "prompt": "Why is Mercury not as hot as Venus?",
+      "options": [
+        "It has almost no air.",
+        "It has a lot of water.",
+        "It is farther from the Sun."
+      ],
+      "answer": "It has almost no air.",
+      "explanationVi": "Đoạn B: “because it has almost no air to keep the heat”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "because it has almost no air to keep the heat"
+      }
+    },
+    {
+      "key": "g8-u12-r-04",
+      "type": "mcq",
+      "prompt": "What did writers imagine about Venus in the past?",
+      "options": [
+        "It was full of metal.",
+        "There were forests and animals.",
+        "It was much hotter than the Earth."
+      ],
+      "answer": "There were forests and animals.",
+      "explanationVi": "Đoạn A: “writers imagined forests and animals under its thick clouds”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "writers imagined forests and animals under its thick clouds"
+      }
+    },
+    {
+      "key": "g8-u12-r-05",
+      "type": "mcq",
+      "prompt": "What does the scientist want people to do?",
+      "options": [
+        "Study Mercury",
+        "Move to Venus",
+        "Look after the Earth"
+      ],
+      "answer": "Look after the Earth",
+      "explanationVi": "Đoạn D: “take care of ourselves”. Nhìn hậu quả của quá nhiều CO₂ trên Sao Kim để biết giữ gìn Trái Đất.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "take care of ourselves"
+      }
+    },
+    {
+      "key": "g8-u12-r-06",
+      "type": "sentence_completion",
+      "prompt": "The clouds of Venus are full of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "acid"
+      ],
+      "explanationVi": "Đoạn B: “The clouds of Venus are full of acid”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The clouds of Venus are full of acid"
+      }
+    },
+    {
+      "key": "g8-u12-r-07",
+      "type": "sentence_completion",
+      "prompt": "On Venus, a day is longer than a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "year"
+      ],
+      "explanationVi": "Đoạn C: “a day on Venus is longer than a year!”",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "a day on Venus is longer than a year!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 10,
+  "slug": "g6-u10-reading",
+  "title": "Đọc hiểu: My house in 2050",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "My house in 2050",
+    "introVi": "Bài viết dự thi “Ngôi nhà tương lai” của bạn Quân.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In 2050, I will be thirty-six years old. I think I will live in a round house on top of a hill. It will have two floors and a lot of windows."
+      },
+      {
+        "label": "B",
+        "text": "My house will be “smart”. When I come home, the door will open, and the lights will turn on. The fridge might order food for me when it is empty. In the kitchen, a small machine will wash and dry the dishes in two minutes."
+      },
+      {
+        "label": "C",
+        "text": "There will be no gas in my house. It will get energy from the sun and the wind. On the roof, there will be a garden with vegetables, so I won't need to buy many things at the supermarket."
+      },
+      {
+        "label": "D",
+        "text": "I might have a flying car, but I won't use it every day. I will still walk with my dog in the morning. A smart house can do many things, but it can't walk my dog for me!"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "hill",
+        "pos": "n",
+        "ipa": "/hɪl/",
+        "meaningVi": "ngọn đồi",
+        "example": {
+          "ref": "A",
+          "quote": "on top of a hill"
+        }
+      },
+      {
+        "term": "fridge",
+        "pos": "n",
+        "ipa": "/frɪdʒ/",
+        "meaningVi": "tủ lạnh",
+        "example": {
+          "ref": "B",
+          "quote": "The fridge might order food"
+        }
+      },
+      {
+        "term": "empty",
+        "pos": "adj",
+        "ipa": "/ˈempti/",
+        "meaningVi": "trống, hết",
+        "example": {
+          "ref": "B",
+          "quote": "when it is empty"
+        }
+      },
+      {
+        "term": "energy",
+        "pos": "n",
+        "ipa": "/ˈenədʒi/",
+        "meaningVi": "năng lượng",
+        "example": {
+          "ref": "C",
+          "quote": "energy from the sun and the wind"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "will + V · might + V",
+        "explanationVi": "will: dự đoán khá chắc chắn; might: có thể xảy ra, chưa chắc.",
+        "example": {
+          "ref": "D",
+          "quote": "I might have a flying car"
+        },
+        "moreEn": "Robots will clean our houses."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 10: Our Houses in the Future, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u10-r-01",
+      "type": "mcq",
+      "prompt": "Quan's house will have two floors.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “It will have two floors”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "It will have two floors"
+      }
+    },
+    {
+      "key": "g6-u10-r-02",
+      "type": "mcq",
+      "prompt": "Quan's house will use gas.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “There will be no gas in my house”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "There will be no gas in my house"
+      }
+    },
+    {
+      "key": "g6-u10-r-03",
+      "type": "mcq",
+      "prompt": "What will happen when Quan comes home?",
+      "options": [
+        "The dog will turn on the lights.",
+        "The door will open.",
+        "A robot will cook dinner."
+      ],
+      "answer": "The door will open.",
+      "explanationVi": "Đoạn B: “the door will open, and the lights will turn on”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "the door will open, and the lights will turn on"
+      }
+    },
+    {
+      "key": "g6-u10-r-04",
+      "type": "mcq",
+      "prompt": "Is Quan sure about the flying car?",
+      "options": [
+        "He already has one.",
+        "Yes, he is.",
+        "No, he isn't."
+      ],
+      "answer": "No, he isn't.",
+      "explanationVi": "Đoạn D: “I might have a flying car”. might = có thể, chưa chắc chắn.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I might have a flying car"
+      }
+    },
+    {
+      "key": "g6-u10-r-05",
+      "type": "mcq",
+      "prompt": "What will Quan still do in 2050?",
+      "options": [
+        "Walk his dog",
+        "Go to the supermarket every day",
+        "Wash the dishes"
+      ],
+      "answer": "Walk his dog",
+      "explanationVi": "Đoạn D: “I will still walk with my dog in the morning”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "I will still walk with my dog in the morning"
+      }
+    },
+    {
+      "key": "g6-u10-r-06",
+      "type": "sentence_completion",
+      "prompt": "The ___ might order food.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fridge"
+      ],
+      "explanationVi": "Đoạn B: “The fridge might order food for me”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The fridge might order food for me"
+      }
+    },
+    {
+      "key": "g6-u10-r-07",
+      "type": "sentence_completion",
+      "prompt": "There will be a ___ on the roof.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "garden"
+      ],
+      "explanationVi": "Đoạn C: “On the roof, there will be a garden”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "On the roof, there will be a garden"
+      }
+    }
+  ]
+}

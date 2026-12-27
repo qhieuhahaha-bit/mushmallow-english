@@ -1,0 +1,265 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 6,
+  "slug": "g10-u06-reading",
+  "title": "Đọc hiểu: The crane driver",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The crane driver",
+    "introVi": "Người phụ nữ duy nhất điều khiển cần cẩu ở một cảng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Forty metres above the port of Hai Phong, in a glass cabin no bigger than a bathroom, Thu Trang moves containers from ships to trucks. Each one can weigh thirty tonnes. She is the only woman among fifty-two crane operators."
+      },
+      {
+        "label": "B",
+        "text": "When she applied for the training course six years ago, the man at the desk told her that the office jobs were on the second floor. She stayed where she was. During the course, some classmates said that women should not be allowed to do such dangerous work. The test, however, didn't ask whether she was a man or a woman. It asked her to put a container on four small marks in less than two minutes. She did it in seventy seconds."
+      },
+      {
+        "label": "C",
+        "text": "Trang believes strength is not the point. “The crane is strong. I must be calm,” she says. She has never had an accident. Still, some things had to be changed. There was no women's changing room, and the smallest uniform was two sizes too big. These problems may seem small, but they can be solved only when somebody says them aloud."
+      },
+      {
+        "label": "D",
+        "text": "Last year, the company began visiting high schools to talk about its jobs, and Trang was asked to go. After one talk, a girl told her, “I didn't know we could do that.” This spring, three young women started the course. The man at the desk is still there. He now gives them the right form at once."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "crane",
+        "pos": "n",
+        "ipa": "/kreɪn/",
+        "meaningVi": "cần cẩu",
+        "example": {
+          "ref": "A",
+          "quote": "fifty-two crane operators"
+        }
+      },
+      {
+        "term": "apply for",
+        "pos": "v",
+        "meaningVi": "nộp đơn xin",
+        "example": {
+          "ref": "B",
+          "quote": "she applied for the training course"
+        }
+      },
+      {
+        "term": "be allowed to",
+        "pos": "v",
+        "meaningVi": "được phép",
+        "example": {
+          "ref": "B",
+          "quote": "should not be allowed to do such dangerous work"
+        }
+      },
+      {
+        "term": "uniform",
+        "pos": "n",
+        "ipa": "/ˈjuːnɪfɔːm/",
+        "meaningVi": "đồng phục",
+        "example": {
+          "ref": "C",
+          "quote": "the smallest uniform"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "can / must / should / may + be + V3",
+        "explanationVi": "Bị động với động từ khuyết thiếu.",
+        "example": {
+          "ref": "C",
+          "quote": "they can be solved only when somebody says them aloud"
+        },
+        "moreEn": "Girls should be given the same chances."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 6: Gender Equality, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u06-r-01",
+      "type": "mcq",
+      "prompt": "What did the man at the desk think when Trang applied?",
+      "options": [
+        "She was already a crane driver.",
+        "She wanted an office job.",
+        "She was too young.",
+        "She had lost her way home."
+      ],
+      "answer": "She wanted an office job.",
+      "explanationVi": "Đoạn B: “the office jobs were on the second floor”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "the office jobs were on the second floor"
+      }
+    },
+    {
+      "key": "g10-u06-r-02",
+      "type": "mcq",
+      "prompt": "What does the writer want to show by describing the test?",
+      "options": [
+        "Ability is more important than gender.",
+        "Women can finish dangerous work faster than men can.",
+        "Men are faster than women.",
+        "The course was too easy."
+      ],
+      "answer": "Ability is more important than gender.",
+      "explanationVi": "Đoạn B: “didn't ask whether she was a man or a woman”. Bài thi chỉ đo kĩ năng, không quan tâm giới tính.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "didn't ask whether she was a man or a woman"
+      }
+    },
+    {
+      "key": "g10-u06-r-03",
+      "type": "mcq",
+      "prompt": "What quality does Trang think is most important in her job?",
+      "options": [
+        "Being tall",
+        "Being friendly",
+        "Being calm",
+        "Being strong"
+      ],
+      "answer": "Being calm",
+      "explanationVi": "Đoạn C: “The crane is strong. I must be calm”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "The crane is strong. I must be calm"
+      }
+    },
+    {
+      "key": "g10-u06-r-04",
+      "type": "mcq",
+      "prompt": "Which of the following was a problem for Trang at work?",
+      "options": [
+        "She had several accidents.",
+        "She earned less than the men.",
+        "Her cabin had no windows.",
+        "Her clothes didn't fit."
+      ],
+      "answer": "Her clothes didn't fit.",
+      "explanationVi": "Đoạn C: “the smallest uniform was two sizes too big”. Đồng phục rộng hơn hai cỡ, tức là không vừa.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the smallest uniform was two sizes too big"
+      }
+    },
+    {
+      "key": "g10-u06-r-05",
+      "type": "mcq",
+      "prompt": "The word “aloud” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "very angrily",
+        "in a low voice",
+        "without permission",
+        "so that others can hear"
+      ],
+      "answer": "so that others can hear",
+      "explanationVi": "Đoạn C: “when somebody says them aloud”. say aloud = nói ra thành lời cho người khác nghe.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "when somebody says them aloud"
+      }
+    },
+    {
+      "key": "g10-u06-r-06",
+      "type": "mcq",
+      "prompt": "What has changed at the end of the passage?",
+      "options": [
+        "More women are welcome on the course.",
+        "High schools teach crane driving.",
+        "Trang has left the port.",
+        "The man at the desk has lost his job."
+      ],
+      "answer": "More women are welcome on the course.",
+      "explanationVi": "Đoạn D: “He now gives them the right form at once”. Trước kia ông chỉ sang phòng khác, nay đưa đúng mẫu đơn ngay.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "He now gives them the right form at once"
+      }
+    },
+    {
+      "key": "g10-u06-r-07",
+      "type": "sentence_completion",
+      "prompt": "Each container can weigh thirty ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "tonnes"
+      ],
+      "explanationVi": "Đoạn A: “Each one can weigh thirty tonnes”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "Each one can weigh thirty tonnes"
+      }
+    },
+    {
+      "key": "g10-u06-r-08",
+      "type": "sentence_completion",
+      "prompt": "Trang finished the test in seventy ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "seconds"
+      ],
+      "explanationVi": "Đoạn B: “She did it in seventy seconds”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "She did it in seventy seconds"
+      }
+    }
+  ]
+}

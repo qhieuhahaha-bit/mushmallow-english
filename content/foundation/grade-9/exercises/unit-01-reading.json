@@ -1,0 +1,241 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 1,
+  "slug": "g9-u01-reading",
+  "title": "Đọc hiểu: The last hat maker",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The last hat maker",
+    "introVi": "Một làng nón và người thợ trẻ quay về.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Twenty years ago, almost every family in Chuong Dong village made conical hats. Now there are only seven. One of the hat makers is Ngoc Han, who is 26. She is the youngest by thirty years."
+      },
+      {
+        "label": "B",
+        "text": "Han left the village after school and worked in an office in Ha Noi. One evening, she found out that her grandmother was closing her workshop. “I didn't know what to do,” Han remembers. “My grandmother can turn sixteen rings of bamboo and a pile of palm leaves into a hat in one day. Nobody was going to take over from her.” A month later, Han went home."
+      },
+      {
+        "label": "C",
+        "text": "The first year was hard. Her grandmother showed her how to choose the leaves, and her fingers hurt every night. Then Han had a new idea. She asked artists in the community to paint the hats, and she set up a website. She also opens the workshop to tourists, who learn how to sew a hat and hear stories about the village."
+      },
+      {
+        "label": "D",
+        "text": "Business is not great, but it is growing. Last month, two teenagers asked Han whether they could learn the craft. She still doesn't know where to find more customers, but she isn't worried. “Seven families,” she says. “Next year, maybe eight.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "conical hat",
+        "pos": "n",
+        "meaningVi": "nón lá",
+        "example": {
+          "ref": "A",
+          "quote": "made conical hats"
+        }
+      },
+      {
+        "term": "workshop",
+        "pos": "n",
+        "ipa": "/ˈwɜːkʃɒp/",
+        "meaningVi": "xưởng",
+        "example": {
+          "ref": "B",
+          "quote": "closing her workshop"
+        }
+      },
+      {
+        "term": "take over",
+        "pos": "v",
+        "meaningVi": "tiếp quản",
+        "example": {
+          "ref": "B",
+          "quote": "Nobody was going to take over from her"
+        }
+      },
+      {
+        "term": "craft",
+        "pos": "n",
+        "ipa": "/krɑːft/",
+        "meaningVi": "nghề thủ công",
+        "example": {
+          "ref": "D",
+          "quote": "learn the craft"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "wh-word + to V",
+        "explanationVi": "Từ để hỏi + động từ nguyên thể có to, dùng sau know, show, ask, tell…",
+        "example": {
+          "ref": "C",
+          "quote": "Her grandmother showed her how to choose the leaves"
+        },
+        "moreEn": "I don't know what to say."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 1: Local Community, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u01-r-01",
+      "type": "mcq",
+      "prompt": "Han has always lived in the village.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “worked in an office in Ha Noi”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "worked in an office in Ha Noi"
+      }
+    },
+    {
+      "key": "g9-u01-r-02",
+      "type": "mcq",
+      "prompt": "Most hat makers in the village are much older than Han.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “She is the youngest by thirty years”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "A",
+        "quote": "She is the youngest by thirty years"
+      }
+    },
+    {
+      "key": "g9-u01-r-03",
+      "type": "mcq",
+      "prompt": "Why did Han go back to the village?",
+      "options": [
+        "She wanted to paint.",
+        "Tourists invited her.",
+        "Her grandmother was closing the workshop.",
+        "Some tourists asked her to be their guide."
+      ],
+      "answer": "Her grandmother was closing the workshop.",
+      "explanationVi": "Đoạn B: “she found out that her grandmother was closing her workshop”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "she found out that her grandmother was closing her workshop"
+      }
+    },
+    {
+      "key": "g9-u01-r-04",
+      "type": "mcq",
+      "prompt": "The phrase “set up” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "started",
+        "closed",
+        "visited",
+        "sold"
+      ],
+      "answer": "started",
+      "explanationVi": "Đoạn C: “she set up a website”. set up = lập, tạo ra, gần nghĩa với started.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "she set up a website"
+      }
+    },
+    {
+      "key": "g9-u01-r-05",
+      "type": "mcq",
+      "prompt": "How does Han feel about the future?",
+      "options": [
+        "Angry",
+        "Hopeful",
+        "Bored",
+        "Afraid"
+      ],
+      "answer": "Hopeful",
+      "explanationVi": "Đoạn D: “Next year, maybe eight”. Cô tin sang năm sẽ có thêm một gia đình làm nón.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Next year, maybe eight"
+      }
+    },
+    {
+      "key": "g9-u01-r-06",
+      "type": "sentence_completion",
+      "prompt": "Han's grandmother makes a hat with palm leaves and rings of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bamboo"
+      ],
+      "explanationVi": "Đoạn B: “sixteen rings of bamboo”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "sixteen rings of bamboo"
+      }
+    },
+    {
+      "key": "g9-u01-r-07",
+      "type": "sentence_completion",
+      "prompt": "Han asked local ___ to paint the hats.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "artists"
+      ],
+      "explanationVi": "Đoạn C: “She asked artists in the community to paint the hats”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "She asked artists in the community to paint the hats"
+      }
+    }
+  ]
+}

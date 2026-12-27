@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 5,
+  "slug": "g7-u05-reading",
+  "title": "Đọc hiểu: Grandma's soup",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Grandma's soup",
+    "introVi": "Bạn My học nấu canh chua cùng bà.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "My grandmother makes the best sour fish soup in our street. Last Sunday, I asked her for the recipe. “There isn't a recipe,” she said. “Watch and learn.”"
+      },
+      {
+        "label": "B",
+        "text": "First, we went to the market. We bought a fish, some tomatoes, a pineapple and a lot of herbs. “How much salt do we need?” I asked. “A little,” she answered. “How many tomatoes?” “Enough,” she said. It was not very helpful!"
+      },
+      {
+        "label": "C",
+        "text": "At home, she fried the garlic, added some water and boiled it. Then she put in the fish, the pineapple and the tomatoes. After ten minutes, she tasted the soup and added some sugar. The last thing was the herbs. The kitchen smelled wonderful."
+      },
+      {
+        "label": "D",
+        "text": "I wrote everything in my notebook. Yesterday, I cooked the soup alone. It was good, but it was too salty. Grandma ate two bowls and smiled. “My first soup was saltier than that,” she said. “Cook it a hundred times, and you won't need the notebook.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "recipe",
+        "pos": "n",
+        "ipa": "/ˈresəpi/",
+        "meaningVi": "công thức nấu ăn",
+        "example": {
+          "ref": "A",
+          "quote": "There isn't a recipe"
+        }
+      },
+      {
+        "term": "herb",
+        "pos": "n",
+        "ipa": "/hɜːb/",
+        "meaningVi": "rau thơm",
+        "example": {
+          "ref": "B",
+          "quote": "a lot of herbs"
+        }
+      },
+      {
+        "term": "taste",
+        "pos": "v",
+        "ipa": "/teɪst/",
+        "meaningVi": "nếm",
+        "example": {
+          "ref": "C",
+          "quote": "she tasted the soup"
+        }
+      },
+      {
+        "term": "salty",
+        "pos": "adj",
+        "ipa": "/ˈsɔːlti/",
+        "meaningVi": "mặn",
+        "example": {
+          "ref": "D",
+          "quote": "it was too salty"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "How much + N không đếm được · How many + N đếm được số nhiều",
+        "explanationVi": "Hỏi số lượng: much với danh từ không đếm được, many với danh từ đếm được.",
+        "example": {
+          "ref": "B",
+          "quote": "How much salt do we need?"
+        },
+        "moreEn": "How many eggs do you want?"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 5: Food and Drink, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u05-r-01",
+      "type": "mcq",
+      "prompt": "My's grandmother has a written recipe.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “There isn't a recipe”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "There isn't a recipe"
+      }
+    },
+    {
+      "key": "g7-u05-r-02",
+      "type": "mcq",
+      "prompt": "They added the herbs last.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “The last thing was the herbs”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "The last thing was the herbs"
+      }
+    },
+    {
+      "key": "g7-u05-r-03",
+      "type": "mcq",
+      "prompt": "What did they buy at the market?",
+      "options": [
+        "Some garlic",
+        "Some sugar",
+        "A pineapple"
+      ],
+      "answer": "A pineapple",
+      "explanationVi": "Đoạn B: “some tomatoes, a pineapple and a lot of herbs”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "some tomatoes, a pineapple and a lot of herbs"
+      }
+    },
+    {
+      "key": "g7-u05-r-04",
+      "type": "mcq",
+      "prompt": "Why were her grandmother's answers “not very helpful”?",
+      "options": [
+        "They were not exact.",
+        "She didn't answer.",
+        "They were too long."
+      ],
+      "answer": "They were not exact.",
+      "explanationVi": "Đoạn B: “It was not very helpful!” “A little”, “Enough” không cho biết số lượng chính xác.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "It was not very helpful!"
+      }
+    },
+    {
+      "key": "g7-u05-r-05",
+      "type": "mcq",
+      "prompt": "What does her grandmother mean at the end?",
+      "options": [
+        "My should stop cooking.",
+        "Practice makes you better.",
+        "Notebooks are expensive."
+      ],
+      "answer": "Practice makes you better.",
+      "explanationVi": "Đoạn D: “Cook it a hundred times, and you won't need the notebook”. Nấu nhiều lần sẽ quen tay, không cần nhìn ghi chép.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Cook it a hundred times, and you won't need the notebook"
+      }
+    },
+    {
+      "key": "g7-u05-r-06",
+      "type": "sentence_completion",
+      "prompt": "Her grandmother added some ___ after she tasted the soup.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "sugar"
+      ],
+      "explanationVi": "Đoạn C: “she tasted the soup and added some sugar”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "she tasted the soup and added some sugar"
+      }
+    },
+    {
+      "key": "g7-u05-r-07",
+      "type": "sentence_completion",
+      "prompt": "When My cooked the soup alone, it was too ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "salty"
+      ],
+      "explanationVi": "Đoạn D: “it was too salty”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "it was too salty"
+      }
+    }
+  ]
+}

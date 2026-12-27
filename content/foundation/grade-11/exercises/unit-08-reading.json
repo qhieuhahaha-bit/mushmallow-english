@@ -1,0 +1,268 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 8,
+  "slug": "g11-u08-reading",
+  "title": "Đọc hiểu: Seven days alone",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Seven days alone",
+    "introVi": "Một học sinh 16 tuổi tự lo mọi việc trong một tuần.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "It was my mother who suggested the experiment. My parents were going to visit my aunt for a week, and I was sixteen. “We'll leave you the house and this envelope,” she said. The envelope contained seven hundred thousand dong. It had to cover food, transport and anything else I needed."
+      },
+      {
+        "label": "B",
+        "text": "Day one was freedom. I ordered pizza and fried chicken, went to bed at two and felt like a king. It was on day two that I counted the money. More than a third was gone. The kitchen smelled, I had no clean socks, and I missed the first lesson because nobody had woken me up."
+      },
+      {
+        "label": "C",
+        "text": "On day three, I made a plan. I wrote down what I spent and cooked rice for two meals at a time. I discovered that vegetables are cheap in the evening and that a white shirt should never be washed with a red one. When the lights suddenly went out in the kitchen, I didn't call my father at once. I looked for the problem first. It was only a fuse, but I was as proud as if I had built the house."
+      },
+      {
+        "label": "D",
+        "text": "My parents came home on Sunday. There were forty thousand dong left in the envelope and one pink shirt in my wardrobe. “So, are you independent now?” my father asked. I thought about it. It isn't money that makes you independent, and it isn't being alone. It is noticing what has to be done before anybody tells you. I got up and washed the dishes."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "experiment",
+        "pos": "n",
+        "ipa": "/ɪkˈsperɪmənt/",
+        "meaningVi": "thử nghiệm",
+        "example": {
+          "ref": "A",
+          "quote": "suggested the experiment"
+        }
+      },
+      {
+        "term": "contain",
+        "pos": "v",
+        "ipa": "/kənˈteɪn/",
+        "meaningVi": "chứa, đựng",
+        "example": {
+          "ref": "A",
+          "quote": "The envelope contained"
+        }
+      },
+      {
+        "term": "fuse",
+        "pos": "n",
+        "ipa": "/fjuːz/",
+        "meaningVi": "cầu chì",
+        "example": {
+          "ref": "C",
+          "quote": "It was only a fuse"
+        }
+      },
+      {
+        "term": "independent",
+        "pos": "adj",
+        "ipa": "/ˌɪndɪˈpendənt/",
+        "meaningVi": "tự lập",
+        "example": {
+          "ref": "D",
+          "quote": "are you independent now?"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "It is / was + thành phần nhấn mạnh + who / that + …",
+        "explanationVi": "Câu chẻ dùng để nhấn mạnh một phần của câu.",
+        "example": {
+          "ref": "A",
+          "quote": "It was my mother who suggested the experiment"
+        },
+        "moreEn": "It was in 2020 that we moved here."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 8: Becoming Independent, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u08-r-01",
+      "type": "mcq",
+      "prompt": "Whose idea was the experiment?",
+      "options": [
+        "The writer's",
+        "The writer's mother's",
+        "His aunt's",
+        "His father's"
+      ],
+      "answer": "The writer's mother's",
+      "explanationVi": "Đoạn A: “It was my mother who suggested the experiment”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "It was my mother who suggested the experiment"
+      }
+    },
+    {
+      "key": "g11-u08-r-02",
+      "type": "mcq",
+      "prompt": "What did the writer find out on day two?",
+      "options": [
+        "He had spent too much.",
+        "He had lost the envelope.",
+        "His parents were coming home.",
+        "The lights didn't work."
+      ],
+      "answer": "He had spent too much.",
+      "explanationVi": "Đoạn B: “More than a third was gone”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "More than a third was gone"
+      }
+    },
+    {
+      "key": "g11-u08-r-03",
+      "type": "mcq",
+      "prompt": "Why did the writer's shirt become pink?",
+      "options": [
+        "He bought a new one in the wrong colour.",
+        "His mother changed it.",
+        "He washed it with a red one.",
+        "He bought it by mistake."
+      ],
+      "answer": "He washed it with a red one.",
+      "explanationVi": "Đoạn C: “a white shirt should never be washed with a red one”. Giặt áo trắng chung với áo đỏ nên áo bị phai màu.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "a white shirt should never be washed with a red one"
+      }
+    },
+    {
+      "key": "g11-u08-r-04",
+      "type": "mcq",
+      "prompt": "How did the writer feel after he fixed the lights?",
+      "options": [
+        "Frightened",
+        "Bored",
+        "Disappointed",
+        "Very proud"
+      ],
+      "answer": "Very proud",
+      "explanationVi": "Đoạn C: “I was as proud as if I had built the house”. as proud as if…: tự hào như thể chính mình xây cả ngôi nhà.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "I was as proud as if I had built the house"
+      }
+    },
+    {
+      "key": "g11-u08-r-05",
+      "type": "mcq",
+      "prompt": "The word “It” in “It had to cover food” refers to ___.",
+      "options": [
+        "the house",
+        "the experiment",
+        "the money in the envelope",
+        "the week"
+      ],
+      "answer": "the money in the envelope",
+      "explanationVi": "Đoạn A: “It had to cover food, transport and anything else I needed”. “It” là số tiền bảy trăm nghìn đồng trong phong bì, vừa nhắc ở câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "It had to cover food, transport and anything else I needed"
+      }
+    },
+    {
+      "key": "g11-u08-r-06",
+      "type": "mcq",
+      "prompt": "What does independence mean to the writer at the end?",
+      "options": [
+        "Seeing and doing what is necessary",
+        "Having enough money to live without parents",
+        "Not talking to parents",
+        "Having enough money"
+      ],
+      "answer": "Seeing and doing what is necessary",
+      "explanationVi": "Đoạn D: “noticing what has to be done before anybody tells you”. Tự lập là tự thấy việc cần làm, không đợi ai nhắc.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "noticing what has to be done before anybody tells you"
+      }
+    },
+    {
+      "key": "g11-u08-r-07",
+      "type": "sentence_completion",
+      "prompt": "At the end of the week, there were ___ thousand dong left.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "forty",
+        "40"
+      ],
+      "explanationVi": "Đoạn D: “There were forty thousand dong left in the envelope”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "D",
+        "quote": "There were forty thousand dong left in the envelope"
+      }
+    },
+    {
+      "key": "g11-u08-r-08",
+      "type": "sentence_completion",
+      "prompt": "On day three, he cooked ___ for two meals at a time.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "rice"
+      ],
+      "explanationVi": "Đoạn C: “cooked rice for two meals at a time”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "cooked rice for two meals at a time"
+      }
+    }
+  ]
+}

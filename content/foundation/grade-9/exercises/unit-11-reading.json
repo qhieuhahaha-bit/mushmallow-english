@@ -1,0 +1,238 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 11,
+  "slug": "g9-u11-reading",
+  "title": "Đọc hiểu: Grandpa's first smartphone",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Grandpa's first smartphone",
+    "introVi": "Ông ngoại học dùng điện thoại thông minh.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For his seventieth birthday, we gave Grandpa a smartphone. He looked at it and said, “Where are the buttons?”"
+      },
+      {
+        "label": "B",
+        "text": "My mother suggested teaching him one thing a day. On Monday, he learnt to make a call. On Tuesday, he learnt to take a photo and took sixty-three pictures of his own thumb. I advised him to write the steps in a notebook. My sister recommended that he should make the letters bigger. By the end of the week, he could send voice messages to all his friends."
+      },
+      {
+        "label": "C",
+        "text": "Then we had a new problem. Grandpa was using the phone at dinner, in bed and even in the garden. He joined a chess group with players from nine countries. One night at 1 a.m., we heard him shout, “Checkmate!”"
+      },
+      {
+        "label": "D",
+        "text": "“Grandpa,” I said the next morning, “I suggest that you should put your phone away after ten.” He looked at me over his glasses. “Interesting,” he said. “I told you the same thing last year.” So we made an agreement. Now there is a basket near the door, and at ten o'clock both our phones go to sleep in it. After that, we play chess on a real board. He still wins."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "button",
+        "pos": "n",
+        "ipa": "/ˈbʌtn/",
+        "meaningVi": "nút bấm",
+        "example": {
+          "ref": "A",
+          "quote": "Where are the buttons?"
+        }
+      },
+      {
+        "term": "thumb",
+        "pos": "n",
+        "ipa": "/θʌm/",
+        "meaningVi": "ngón tay cái",
+        "example": {
+          "ref": "B",
+          "quote": "his own thumb"
+        }
+      },
+      {
+        "term": "voice message",
+        "pos": "n",
+        "meaningVi": "tin nhắn thoại",
+        "example": {
+          "ref": "B",
+          "quote": "send voice messages"
+        }
+      },
+      {
+        "term": "agreement",
+        "pos": "n",
+        "ipa": "/əˈɡriːmənt/",
+        "meaningVi": "thoả thuận",
+        "example": {
+          "ref": "D",
+          "quote": "we made an agreement"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "suggest + V-ing · suggest / recommend that + S + should + V · advise + O + to V",
+        "explanationVi": "Ba cách đưa ra gợi ý, lời khuyên. Không dùng suggest + to V.",
+        "example": {
+          "ref": "B",
+          "quote": "My mother suggested teaching him one thing a day"
+        },
+        "moreEn": "She advised me to buy a cheaper tablet."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 11: Electronic Devices, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u11-r-01",
+      "type": "mcq",
+      "prompt": "Grandpa took photos of his thumb.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “took sixty-three pictures of his own thumb”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "took sixty-three pictures of his own thumb"
+      }
+    },
+    {
+      "key": "g9-u11-r-02",
+      "type": "mcq",
+      "prompt": "Grandpa only plays chess with people in his town.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “players from nine countries”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "players from nine countries"
+      }
+    },
+    {
+      "key": "g9-u11-r-03",
+      "type": "mcq",
+      "prompt": "What did the writer's sister recommend?",
+      "options": [
+        "Writing in a notebook",
+        "Joining a chess group",
+        "Making the letters bigger",
+        "Buying a cheaper phone"
+      ],
+      "answer": "Making the letters bigger",
+      "explanationVi": "Đoạn B: “he should make the letters bigger”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "he should make the letters bigger"
+      }
+    },
+    {
+      "key": "g9-u11-r-04",
+      "type": "mcq",
+      "prompt": "What does Grandpa mean by “I told you the same thing last year”?",
+      "options": [
+        "He doesn't like chess.",
+        "The writer always forgets what Grandpa tells him.",
+        "He forgot the writer's advice.",
+        "The writer used his phone too much too."
+      ],
+      "answer": "The writer used his phone too much too.",
+      "explanationVi": "Đoạn D: “I told you the same thing last year”. Năm ngoái chính ông khuyên cháu cất điện thoại sau mười giờ.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I told you the same thing last year"
+      }
+    },
+    {
+      "key": "g9-u11-r-05",
+      "type": "mcq",
+      "prompt": "Which word best describes the story?",
+      "options": [
+        "Scientific",
+        "Funny",
+        "Frightening",
+        "Sad"
+      ],
+      "answer": "Funny",
+      "explanationVi": "Các chi tiết như chụp ngón tay cái, hét “Checkmate!” lúc 1 giờ sáng đều hài hước.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g9-u11-r-06",
+      "type": "sentence_completion",
+      "prompt": "The two phones stay in a ___ at night.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "basket"
+      ],
+      "explanationVi": "Đoạn D: “there is a basket near the door”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "D",
+        "quote": "there is a basket near the door"
+      }
+    },
+    {
+      "key": "g9-u11-r-07",
+      "type": "sentence_completion",
+      "prompt": "After ten, they play chess on a real ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "board"
+      ],
+      "explanationVi": "Đoạn D: “we play chess on a real board”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "we play chess on a real board"
+      }
+    }
+  ]
+}

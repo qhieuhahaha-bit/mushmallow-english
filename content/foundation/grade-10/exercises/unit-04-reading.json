@@ -1,0 +1,267 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 4,
+  "slug": "g10-u04-reading",
+  "title": "Đọc hiểu: The night bus",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The night bus",
+    "introVi": "Một nhóm tình nguyện phát hiện điều người vô gia cư cần nhất.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Phuc was walking home from an evening class when he saw a man sleeping in front of a bank. It was the coldest night of the year. Phuc gave the man his scarf and went home, but he couldn't sleep."
+      },
+      {
+        "label": "B",
+        "text": "The following week, he and five friends started collecting warm clothes. They were giving them out near the station one night when an elderly woman said something unexpected. “Thank you, dear, but what I really need is a shower.” The volunteers asked other people the same question. They wanted to wash, to charge their phones and to have somewhere safe for their documents. Nobody had asked them before."
+      },
+      {
+        "label": "C",
+        "text": "The group contacted a bus company, which was about to throw away an old bus. A local mechanic repaired it for free, and students from a technical college put in two showers, a washing machine and twelve small lockers. The Night Bus made its first trip in March. It parks in a different place every evening, from eight until midnight."
+      },
+      {
+        "label": "D",
+        "text": "While people are waiting for their turn, they drink tea and talk to the volunteers. One visitor, who used to be a hairdresser, now cuts hair on the bus. Another has found a job because he could finally arrive at an interview in a clean shirt. Phuc is often praised for his kindness, but he shakes his head. “Kindness was the scarf,” he says. “The bus started when we listened.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "volunteer",
+        "pos": "n",
+        "ipa": "/ˌvɒlənˈtɪə(r)/",
+        "meaningVi": "tình nguyện viên",
+        "example": {
+          "ref": "D",
+          "quote": "talk to the volunteers"
+        }
+      },
+      {
+        "term": "document",
+        "pos": "n",
+        "ipa": "/ˈdɒkjumənt/",
+        "meaningVi": "giấy tờ",
+        "example": {
+          "ref": "B",
+          "quote": "somewhere safe for their documents"
+        }
+      },
+      {
+        "term": "locker",
+        "pos": "n",
+        "ipa": "/ˈlɒkə(r)/",
+        "meaningVi": "tủ khoá",
+        "example": {
+          "ref": "C",
+          "quote": "twelve small lockers"
+        }
+      },
+      {
+        "term": "elderly",
+        "pos": "adj",
+        "ipa": "/ˈeldəli/",
+        "meaningVi": "cao tuổi",
+        "example": {
+          "ref": "B",
+          "quote": "an elderly woman"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "was / were + V-ing + when + quá khứ đơn",
+        "explanationVi": "Việc đang diễn ra (quá khứ tiếp diễn) thì việc khác xen vào (quá khứ đơn).",
+        "example": {
+          "ref": "A",
+          "quote": "Phuc was walking home from an evening class when he saw a man"
+        },
+        "moreEn": "We were cleaning the park when it started to rain."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 4: For a Better Community, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u04-r-01",
+      "type": "mcq",
+      "prompt": "What did Phuc do first to help?",
+      "options": [
+        "He found a man a job.",
+        "He repaired a bus.",
+        "He opened a shower room.",
+        "He gave a man his scarf."
+      ],
+      "answer": "He gave a man his scarf.",
+      "explanationVi": "Đoạn A: “Phuc gave the man his scarf”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "Phuc gave the man his scarf"
+      }
+    },
+    {
+      "key": "g10-u04-r-02",
+      "type": "mcq",
+      "prompt": "The word “unexpected” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "useless",
+        "surprising",
+        "funny",
+        "rude"
+      ],
+      "answer": "surprising",
+      "explanationVi": "Đoạn B: “said something unexpected”. unexpected = bất ngờ.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "said something unexpected"
+      }
+    },
+    {
+      "key": "g10-u04-r-03",
+      "type": "mcq",
+      "prompt": "Which of the following is NOT on the Night Bus?",
+      "options": [
+        "A washing machine",
+        "Showers",
+        "Beds",
+        "Lockers"
+      ],
+      "answer": "Beds",
+      "explanationVi": "Đoạn C: “two showers, a washing machine and twelve small lockers”. Xe không có giường ngủ.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "two showers, a washing machine and twelve small lockers"
+      }
+    },
+    {
+      "key": "g10-u04-r-04",
+      "type": "mcq",
+      "prompt": "Who repaired the old bus?",
+      "options": [
+        "A mechanic",
+        "Phuc's friends",
+        "The bus company",
+        "A hairdresser"
+      ],
+      "answer": "A mechanic",
+      "explanationVi": "Đoạn C: “A local mechanic repaired it for free”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "A local mechanic repaired it for free"
+      }
+    },
+    {
+      "key": "g10-u04-r-05",
+      "type": "mcq",
+      "prompt": "How did the bus help one man to get a job?",
+      "options": [
+        "He met the owner of a bank.",
+        "He looked clean at his interview.",
+        "The volunteers wrote a letter to his new boss.",
+        "He was paid to drive it."
+      ],
+      "answer": "He looked clean at his interview.",
+      "explanationVi": "Đoạn D: “he could finally arrive at an interview in a clean shirt”. Nhờ xe buýt có chỗ tắm và giặt, anh đi phỏng vấn với áo sạch.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "he could finally arrive at an interview in a clean shirt"
+      }
+    },
+    {
+      "key": "g10-u04-r-06",
+      "type": "mcq",
+      "prompt": "What does Phuc mean by “The bus started when we listened”?",
+      "options": [
+        "They had to wait a long time for the engine to start.",
+        "They followed the teacher's plan.",
+        "They listened to music on the bus.",
+        "They learned what people really needed."
+      ],
+      "answer": "They learned what people really needed.",
+      "explanationVi": "Đoạn D: “The bus started when we listened”. Chỉ khi hỏi và lắng nghe, nhóm mới biết mọi người cần chỗ tắm hơn là quần áo.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "The bus started when we listened"
+      }
+    },
+    {
+      "key": "g10-u04-r-07",
+      "type": "sentence_completion",
+      "prompt": "The bus works from eight until ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "midnight"
+      ],
+      "explanationVi": "Đoạn C: “from eight until midnight”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "from eight until midnight"
+      }
+    },
+    {
+      "key": "g10-u04-r-08",
+      "type": "sentence_completion",
+      "prompt": "While they wait, visitors drink ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "tea"
+      ],
+      "explanationVi": "Đoạn D: “they drink tea and talk to the volunteers”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "they drink tea and talk to the volunteers"
+      }
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 11,
+  "slug": "g7-u11-reading",
+  "title": "Đọc hiểu: A ticket for 2060",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "A ticket for 2060",
+    "introVi": "Quảng cáo tưởng tượng về phương tiện của tương lai.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Welcome to SkyLine! It is 2060, and nobody will wait in a traffic jam again. Which of our vehicles will you choose?"
+      },
+      {
+        "label": "B",
+        "text": "The SkyBus will take fifty passengers over the city. It won't need a driver. It will use solar power, so it will be quiet and clean. The Tube Train will be faster. It will travel at 900 kilometres an hour, and you will get from Ha Noi to Ho Chi Minh City in about two hours!"
+      },
+      {
+        "label": "C",
+        "text": "Is your family large? You will love the Bubble Car. It can go on the road and on water, and it can even park itself. Your neighbours will want one too. “Is this Bubble Car yours?” they will ask. “Yes,” you will answer, “it's ours!”"
+      },
+      {
+        "label": "D",
+        "text": "Our vehicles will be safe, but they won't be cheap. Will people stop walking? We hope not! That is why every ticket will have a small message on the back: “Please walk the last kilometre. Your legs are still the greenest vehicle.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "traffic jam",
+        "pos": "n",
+        "meaningVi": "tắc đường",
+        "example": {
+          "ref": "A",
+          "quote": "wait in a traffic jam"
+        }
+      },
+      {
+        "term": "vehicle",
+        "pos": "n",
+        "ipa": "/ˈviːəkl/",
+        "meaningVi": "phương tiện giao thông",
+        "example": {
+          "ref": "A",
+          "quote": "Which of our vehicles"
+        }
+      },
+      {
+        "term": "passenger",
+        "pos": "n",
+        "ipa": "/ˈpæsɪndʒə(r)/",
+        "meaningVi": "hành khách",
+        "example": {
+          "ref": "B",
+          "quote": "fifty passengers"
+        }
+      },
+      {
+        "term": "park",
+        "pos": "v",
+        "ipa": "/pɑːk/",
+        "meaningVi": "đỗ xe",
+        "example": {
+          "ref": "C",
+          "quote": "it can even park itself"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "mine / yours / his / hers / ours / theirs",
+        "explanationVi": "Đại từ sở hữu đứng một mình, thay cho tính từ sở hữu + danh từ.",
+        "example": {
+          "ref": "C",
+          "quote": "it's ours!"
+        },
+        "moreEn": "That bike is mine, not yours."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 11: Travelling in the Future, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u11-r-01",
+      "type": "mcq",
+      "prompt": "The SkyBus will need a driver.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “It won't need a driver”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "It won't need a driver"
+      }
+    },
+    {
+      "key": "g7-u11-r-02",
+      "type": "mcq",
+      "prompt": "The Bubble Car can travel on water.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “It can go on the road and on water”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "It can go on the road and on water"
+      }
+    },
+    {
+      "key": "g7-u11-r-03",
+      "type": "mcq",
+      "prompt": "Which vehicle will be the best for a trip from Ha Noi to Ho Chi Minh City?",
+      "options": [
+        "The Tube Train",
+        "The SkyBus",
+        "The Bubble Car"
+      ],
+      "answer": "The Tube Train",
+      "explanationVi": "Đoạn B: “you will get from Ha Noi to Ho Chi Minh City in about two hours!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "you will get from Ha Noi to Ho Chi Minh City in about two hours!"
+      }
+    },
+    {
+      "key": "g7-u11-r-04",
+      "type": "mcq",
+      "prompt": "What does the message on the ticket tell people to do?",
+      "options": [
+        "Travel faster",
+        "Buy a new car",
+        "Walk more"
+      ],
+      "answer": "Walk more",
+      "explanationVi": "Đoạn D: “Please walk the last kilometre”. Lời nhắn mời hành khách đi bộ cây số cuối.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Please walk the last kilometre"
+      }
+    },
+    {
+      "key": "g7-u11-r-05",
+      "type": "mcq",
+      "prompt": "What kind of text is this?",
+      "options": [
+        "A news report",
+        "An advertisement",
+        "A diary"
+      ],
+      "answer": "An advertisement",
+      "explanationVi": "“Welcome to SkyLine! Which of our vehicles will you choose?” là giọng quảng cáo.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g7-u11-r-06",
+      "type": "sentence_completion",
+      "prompt": "The SkyBus will use ___ power.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "solar"
+      ],
+      "explanationVi": "Đoạn B: “It will use solar power”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "It will use solar power"
+      }
+    },
+    {
+      "key": "g7-u11-r-07",
+      "type": "sentence_completion",
+      "prompt": "The vehicles will be safe, but they won't be ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "cheap"
+      ],
+      "explanationVi": "Đoạn D: “they won't be cheap”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "they won't be cheap"
+      }
+    }
+  ]
+}

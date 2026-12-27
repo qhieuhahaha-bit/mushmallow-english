@@ -1,0 +1,271 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 6,
+  "slug": "g11-u06-reading",
+  "title": "Đọc hiểu: The school that sings",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The school that sings",
+    "introVi": "Ca trù trong một trường làng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The song is slow, and the words are four hundred years old. The singer sits on a mat, beating a small piece of bamboo. She is eleven. Behind her, a boy with football boots in his bag plays a long-necked lute that is nearly as tall as he is."
+      },
+      {
+        "label": "B",
+        "text": "This is ca tru, a kind of sung poetry from northern Viet Nam. In 2009, UNESCO recognised it as heritage in need of urgent safeguarding. By then, only a small number of old artists could still perform it properly. One of them, Mrs Mui, lived next door to a village school. She was the last person in the village to know the songs."
+      },
+      {
+        "label": "C",
+        "text": "The head teacher visited her to ask for help. At first, Mrs Mui refused. Her own teacher had made her practise for two years before letting her sing in public, and she thought modern children were too busy to learn. “Give me one term,” the head teacher said. Mrs Mui came to the school with a drum, expecting three or four pupils. Twenty-two were waiting."
+      },
+      {
+        "label": "D",
+        "text": "They didn't become experts, of course. But they discovered that old songs could be about things they knew: missing a friend, being angry, watching the moon. Some of them wrote new words to old tunes. When one critic complained that this was not real ca tru, Mrs Mui had an answer. “A song that nobody changes is in a museum,” she said. “A song that children change is alive.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "heritage",
+        "pos": "n",
+        "ipa": "/ˈherɪtɪdʒ/",
+        "meaningVi": "di sản",
+        "example": {
+          "ref": "B",
+          "quote": "recognised it as heritage"
+        }
+      },
+      {
+        "term": "perform",
+        "pos": "v",
+        "ipa": "/pəˈfɔːm/",
+        "meaningVi": "biểu diễn",
+        "example": {
+          "ref": "B",
+          "quote": "could still perform it properly"
+        }
+      },
+      {
+        "term": "urgent",
+        "pos": "adj",
+        "ipa": "/ˈɜːdʒənt/",
+        "meaningVi": "khẩn cấp",
+        "example": {
+          "ref": "B",
+          "quote": "urgent safeguarding"
+        }
+      },
+      {
+        "term": "tune",
+        "pos": "n",
+        "ipa": "/tjuːn/",
+        "meaningVi": "giai điệu",
+        "example": {
+          "ref": "D",
+          "quote": "new words to old tunes"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "the first / the last + N + to V · to V chỉ mục đích",
+        "explanationVi": "Rút gọn mệnh đề quan hệ bằng to V sau the first, the last…; to V cũng nói mục đích.",
+        "example": {
+          "ref": "B",
+          "quote": "She was the last person in the village to know the songs"
+        },
+        "moreEn": "He was the first student to join the club."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 6: Preserving Our Heritage, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "UNESCO – Ca trù singing (2009)",
+        "url": "https://ich.unesco.org/en/RL/ca-tru-singing-00309"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u06-r-01",
+      "type": "mcq",
+      "prompt": "What did UNESCO say about ca tru in 2009?",
+      "options": [
+        "It was the oldest song in Asia.",
+        "It needed protection quickly.",
+        "It should be taught in every school.",
+        "It was too difficult to learn."
+      ],
+      "answer": "It needed protection quickly.",
+      "explanationVi": "Đoạn B: “heritage in need of urgent safeguarding”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "heritage in need of urgent safeguarding"
+      }
+    },
+    {
+      "key": "g11-u06-r-02",
+      "type": "mcq",
+      "prompt": "Why did Mrs Mui refuse at first?",
+      "options": [
+        "She had forgotten the songs.",
+        "She didn't want to work with the head teacher.",
+        "She didn't like the head teacher.",
+        "She thought children had no time to learn."
+      ],
+      "answer": "She thought children had no time to learn.",
+      "explanationVi": "Đoạn C: “she thought modern children were too busy to learn”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "she thought modern children were too busy to learn"
+      }
+    },
+    {
+      "key": "g11-u06-r-03",
+      "type": "mcq",
+      "prompt": "How did Mrs Mui probably feel when she arrived at the school?",
+      "options": [
+        "Surprised",
+        "Angry",
+        "Disappointed",
+        "Lonely"
+      ],
+      "answer": "Surprised",
+      "explanationVi": "Đoạn C: “Twenty-two were waiting”. Bà chỉ nghĩ có ba bốn em, vậy mà có tới hai mươi hai em chờ.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "Twenty-two were waiting"
+      }
+    },
+    {
+      "key": "g11-u06-r-04",
+      "type": "mcq",
+      "prompt": "What did the pupils discover?",
+      "options": [
+        "The songs were written by children.",
+        "The old songs were too difficult for them to sing.",
+        "The songs were about feelings they knew.",
+        "The drum was broken."
+      ],
+      "answer": "The songs were about feelings they knew.",
+      "explanationVi": "Đoạn D: “old songs could be about things they knew”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "old songs could be about things they knew"
+      }
+    },
+    {
+      "key": "g11-u06-r-05",
+      "type": "mcq",
+      "prompt": "The word “critic” in paragraph D refers to a person who ___.",
+      "options": [
+        "gives opinions about art",
+        "works in a museum",
+        "writes songs",
+        "teaches children"
+      ],
+      "answer": "gives opinions about art",
+      "explanationVi": "Đoạn D: “one critic complained that this was not real ca tru”. critic = nhà phê bình.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "one critic complained that this was not real ca tru"
+      }
+    },
+    {
+      "key": "g11-u06-r-06",
+      "type": "mcq",
+      "prompt": "What is Mrs Mui's opinion in the last paragraph?",
+      "options": [
+        "Children should write their own music only.",
+        "Old songs must never be changed.",
+        "Heritage lives when young people use it.",
+        "Museums should be free."
+      ],
+      "answer": "Heritage lives when young people use it.",
+      "explanationVi": "Đoạn D: “A song that children change is alive”. Với bà, bài hát được trẻ em hát và đổi mới thì mới còn sống.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "A song that children change is alive"
+      }
+    },
+    {
+      "key": "g11-u06-r-07",
+      "type": "sentence_completion",
+      "prompt": "The girl beats a small piece of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bamboo"
+      ],
+      "explanationVi": "Đoạn A: “beating a small piece of bamboo”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "beating a small piece of bamboo"
+      }
+    },
+    {
+      "key": "g11-u06-r-08",
+      "type": "sentence_completion",
+      "prompt": "Mrs Mui came to the school with a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "drum"
+      ],
+      "explanationVi": "Đoạn C: “came to the school with a drum”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "came to the school with a drum"
+      }
+    }
+  ]
+}

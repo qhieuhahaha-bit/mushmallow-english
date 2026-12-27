@@ -46,6 +46,11 @@ begin
   ) then raise exception 'IELTS GRADING TEST FAILED'; end if;
   if (select (public.grade_exercise('ib-present-simple-continuous-quiz', '{}') ->> 'band')) is not null
     then raise exception 'IELTS GRADING TEST FAILED: band on a grammar quiz'; end if;
+  -- A school reading text: evidence, but no IELTS band.
+  if (select r ->> 'band' is not null or r ->> 'skill' is not null or (r ->> 'max')::numeric <> 7
+        or r -> 'results' -> 0 -> 'evidence' ->> 'ref' <> 'A'
+      from (select public.grade_exercise('g6-u01-reading', '{}') as r) x)
+    then raise exception 'GRADING TEST FAILED: band on a school reading text'; end if;
   raise notice 'ok - IELTS practice grading returns evidence and band';
   -- Test Center: whole tests graded as one attempt.
   if (select count(*) from public.tests) < 7 or (select scoring from public.tests where slug = 'g6-midterm-1') <> 'scale_10'

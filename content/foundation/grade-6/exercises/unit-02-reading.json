@@ -1,0 +1,231 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 2,
+  "slug": "g6-u02-reading",
+  "title": "Đọc hiểu: The house on the river",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The house on the river",
+    "introVi": "Bạn Sen giới thiệu ngôi nhà nổi của gia đình.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Hi! I'm Sen. I live with my parents and my grandmother in a very different house. It's a floating house on a river in An Giang. When a big boat goes past, our house moves up and down!"
+      },
+      {
+        "label": "B",
+        "text": "There are three rooms: a living room, a bedroom and a small kitchen. In the living room, there is a table and an old wooden cupboard, but there isn't a sofa. We sit on the floor when we watch TV. My grandmother's bed is next to the window because she likes to look at the water."
+      },
+      {
+        "label": "C",
+        "text": "My favourite place is the front of the house. There are flower pots there, and my cat's basket is between them. Under the house, my father keeps fish in a big net. Every morning, I feed them before I go to school by boat."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "floating house",
+        "pos": "n",
+        "meaningVi": "nhà nổi",
+        "example": {
+          "ref": "A",
+          "quote": "It's a floating house on a river"
+        }
+      },
+      {
+        "term": "cupboard",
+        "pos": "n",
+        "ipa": "/ˈkʌbəd/",
+        "meaningVi": "tủ (có cánh, để đồ)",
+        "example": {
+          "ref": "B",
+          "quote": "an old wooden cupboard"
+        }
+      },
+      {
+        "term": "net",
+        "pos": "n",
+        "ipa": "/net/",
+        "meaningVi": "cái lưới",
+        "example": {
+          "ref": "C",
+          "quote": "in a big net"
+        }
+      },
+      {
+        "term": "feed",
+        "pos": "v",
+        "ipa": "/fiːd/",
+        "meaningVi": "cho ăn",
+        "example": {
+          "ref": "C",
+          "quote": "I feed them"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "danh từ + 's + danh từ",
+        "explanationVi": "Sở hữu cách: thêm 's sau danh từ chỉ người hoặc con vật để nói vật đó của ai.",
+        "example": {
+          "ref": "B",
+          "quote": "My grandmother's bed"
+        },
+        "moreEn": "This is Minh's room."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 2: My House, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u02-r-01",
+      "type": "mcq",
+      "prompt": "There is a sofa in Sen's living room.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “but there isn't a sofa”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "but there isn't a sofa"
+      }
+    },
+    {
+      "key": "g6-u02-r-02",
+      "type": "mcq",
+      "prompt": "Sen goes to school by boat.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “before I go to school by boat”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "before I go to school by boat"
+      }
+    },
+    {
+      "key": "g6-u02-r-03",
+      "type": "mcq",
+      "prompt": "Where is her grandmother's bed?",
+      "options": [
+        "In the living room",
+        "Between the flower pots",
+        "Next to the window"
+      ],
+      "answer": "Next to the window",
+      "explanationVi": "Đoạn B: “My grandmother's bed is next to the window”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "My grandmother's bed is next to the window"
+      }
+    },
+    {
+      "key": "g6-u02-r-04",
+      "type": "mcq",
+      "prompt": "What happens when a big boat goes past?",
+      "options": [
+        "The house moves.",
+        "The cat runs away.",
+        "The family goes outside."
+      ],
+      "answer": "The house moves.",
+      "explanationVi": "Đoạn A: “our house moves up and down”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "our house moves up and down"
+      }
+    },
+    {
+      "key": "g6-u02-r-05",
+      "type": "mcq",
+      "prompt": "What is the best title for the text?",
+      "options": [
+        "How to catch fish",
+        "My home on the water",
+        "A holiday in An Giang"
+      ],
+      "answer": "My home on the water",
+      "explanationVi": "Bài tả ngôi nhà nổi của Sen, không phải chuyến đi chơi hay cách bắt cá.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-u02-r-06",
+      "type": "sentence_completion",
+      "prompt": "Sen's ___ has a basket at the front of the house.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "cat"
+      ],
+      "explanationVi": "Đoạn C: “my cat's basket is between them”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "my cat's basket is between them"
+      }
+    },
+    {
+      "key": "g6-u02-r-07",
+      "type": "sentence_completion",
+      "prompt": "Every morning, Sen feeds the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fish"
+      ],
+      "explanationVi": "Đoạn C: “my father keeps fish in a big net”. “I feed them”: them = fish.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "my father keeps fish in a big net"
+      }
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 5,
+  "slug": "g11-u05-reading",
+  "title": "Đọc hiểu: Reading the ice",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Reading the ice",
+    "introVi": "Các nhà khoa học đọc lịch sử khí hậu trong băng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Standing in a tent in Antarctica, a scientist holds a piece of ice against the light. It is full of tiny bubbles. Each bubble contains air that was trapped when snow fell there, long before cars, factories or cities existed."
+      },
+      {
+        "label": "B",
+        "text": "Drilling deep into the ice, researchers bring up long cylinders called ice cores. The deeper the ice is, the older it is. Some of the cores hold a record of about 800,000 years. By studying the bubbles, scientists can measure how much carbon dioxide was in the air at different times and compare it with the temperature."
+      },
+      {
+        "label": "C",
+        "text": "The results are clear. For hundreds of thousands of years, the amount of carbon dioxide went up and down, but it never rose above about 300 parts per million. Today it is more than 420. The change has happened in less than two centuries, mostly because of coal, oil and gas burnt by humans. Trapped by these gases, more of the sun's heat stays near the ground."
+      },
+      {
+        "label": "D",
+        "text": "There is a sad side to this work. Worried by the speed at which mountain glaciers are melting, some researchers are now collecting ice from the Alps and other places and sending it to Antarctica, where it can be kept safely in a cold store. They know that some of these glaciers may be gone by the time the next generation of scientists begins work. “We are saving the books,” one of them said, “while the library is on fire.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "bubble",
+        "pos": "n",
+        "ipa": "/ˈbʌbl/",
+        "meaningVi": "bọt khí",
+        "example": {
+          "ref": "A",
+          "quote": "full of tiny bubbles"
+        }
+      },
+      {
+        "term": "trap",
+        "pos": "v",
+        "ipa": "/træp/",
+        "meaningVi": "giữ lại, nhốt lại",
+        "example": {
+          "ref": "A",
+          "quote": "air that was trapped"
+        }
+      },
+      {
+        "term": "glacier",
+        "pos": "n",
+        "ipa": "/ˈɡlæsiə(r)/",
+        "meaningVi": "sông băng",
+        "example": {
+          "ref": "D",
+          "quote": "mountain glaciers are melting"
+        }
+      },
+      {
+        "term": "measure",
+        "pos": "v",
+        "ipa": "/ˈmeʒə(r)/",
+        "meaningVi": "đo",
+        "example": {
+          "ref": "B",
+          "quote": "measure how much carbon dioxide"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "V-ing …, S + V · V3/-ed …, S + V",
+        "explanationVi": "Mệnh đề phân từ rút gọn khi cùng chủ ngữ: V-ing mang nghĩa chủ động, V3 mang nghĩa bị động.",
+        "example": {
+          "ref": "B",
+          "quote": "Drilling deep into the ice, researchers bring up long cylinders"
+        },
+        "moreEn": "Built in 1990, the factory still uses coal."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 5: Global Warming, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "NOAA – Antarctic ice cores 800,000-year CO2 data",
+        "url": "https://catalog.data.gov/dataset/noaa-wds-paleoclimatology-antarctic-ice-cores-revised-800kyr-co2-data"
+      },
+      {
+        "title": "CNRS – Ice Memory sanctuary in Antarctica",
+        "url": "https://www.cnrs.fr/en/press/ice-memory-foundation-opens-first-ever-sanctuary-mountain-ice-cores-antarctica-storing-these"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u05-r-01",
+      "type": "mcq",
+      "prompt": "What do the bubbles in the ice contain?",
+      "options": [
+        "Pieces of rock",
+        "Fresh water",
+        "Very old air",
+        "Small animals"
+      ],
+      "answer": "Very old air",
+      "explanationVi": "Đoạn A: “Each bubble contains air that was trapped when snow fell there”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "Each bubble contains air that was trapped when snow fell there"
+      }
+    },
+    {
+      "key": "g11-u05-r-02",
+      "type": "mcq",
+      "prompt": "Which ice is the oldest?",
+      "options": [
+        "The ice from the Alps",
+        "The deepest ice",
+        "The ice with most light",
+        "The ice near the top"
+      ],
+      "answer": "The deepest ice",
+      "explanationVi": "Đoạn B: “The deeper the ice is, the older it is”. So sánh kép: băng càng sâu thì càng cổ.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The deeper the ice is, the older it is"
+      }
+    },
+    {
+      "key": "g11-u05-r-03",
+      "type": "mcq",
+      "prompt": "What does the passage say about carbon dioxide?",
+      "options": [
+        "It has fallen for two centuries.",
+        "It was highest 800,000 years ago.",
+        "It was at its highest level about 800,000 years ago.",
+        "It is higher today than in the ice record."
+      ],
+      "answer": "It is higher today than in the ice record.",
+      "explanationVi": "Đoạn C: “Today it is more than 420”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Today it is more than 420"
+      }
+    },
+    {
+      "key": "g11-u05-r-04",
+      "type": "mcq",
+      "prompt": "The word “it” in “it never rose above” refers to ___.",
+      "options": [
+        "the amount of carbon dioxide",
+        "the temperature",
+        "the ice core",
+        "the sun's heat"
+      ],
+      "answer": "the amount of carbon dioxide",
+      "explanationVi": "Đoạn C: “the amount of carbon dioxide went up and down”. “it” thay cho chủ ngữ ở vế trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "the amount of carbon dioxide went up and down"
+      }
+    },
+    {
+      "key": "g11-u05-r-05",
+      "type": "mcq",
+      "prompt": "Why are researchers sending ice to Antarctica?",
+      "options": [
+        "To sell it to scientists",
+        "To compare it with the ice found there",
+        "To keep it from disappearing",
+        "To make more glaciers"
+      ],
+      "answer": "To keep it from disappearing",
+      "explanationVi": "Đoạn D: “where it can be kept safely in a cold store”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "where it can be kept safely in a cold store"
+      }
+    },
+    {
+      "key": "g11-u05-r-06",
+      "type": "mcq",
+      "prompt": "What does “the library” stand for in the last sentence?",
+      "options": [
+        "The world's glaciers",
+        "The cold store in Antarctica",
+        "A collection of old books",
+        "A building in the Alps"
+      ],
+      "answer": "The world's glaciers",
+      "explanationVi": "Đoạn D: “while the library is on fire”. Băng chứa thông tin như sách; sông băng đang tan giống như thư viện bốc cháy.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "while the library is on fire"
+      }
+    },
+    {
+      "key": "g11-u05-r-07",
+      "type": "sentence_completion",
+      "prompt": "The ice cores can hold a record of about ___ years.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "800000",
+        "800.000",
+        "800 000",
+        "800,000"
+      ],
+      "explanationVi": "Đoạn B: “a record of about 800,000 years”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "a record of about 800,000 years"
+      }
+    },
+    {
+      "key": "g11-u05-r-08",
+      "type": "sentence_completion",
+      "prompt": "Most of the change comes from burning coal, oil and ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "gas"
+      ],
+      "explanationVi": "Đoạn C: “coal, oil and gas burnt by humans”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "coal, oil and gas burnt by humans"
+      }
+    }
+  ]
+}

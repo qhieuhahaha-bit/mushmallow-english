@@ -1,0 +1,267 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 2,
+  "slug": "g12-u02-reading",
+  "title": "Đọc hiểu: The shared kitchen",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The shared kitchen",
+    "introVi": "Một căn bếp chung ở thành phố đa văn hoá.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On the ground floor of an old factory in Melbourne, there is a kitchen with eight stoves and no owner. Anyone from the neighbourhood can book a stove for two dollars an hour. On a normal evening, an Ethiopian coffee ceremony takes place beside a Greek pie, and someone is always looking for the salt."
+      },
+      {
+        "label": "B",
+        "text": "The project was started by a social worker, Dina Haddad, who noticed that newcomers often lived for years in the same street without speaking to one another. She had tried language classes and an information evening with free leaflets. Few people came. “An information evening says, ‘You need help,’” she explains. “A kitchen says, ‘You have something to give.’”"
+      },
+      {
+        "label": "C",
+        "text": "It has not been free of problems. In the first month, there was a quarrel about pork, and another about a very loud radio. The members met and wrote their own rules. Two stoves are kept for people who don't eat certain foods, and music is chosen by a different person each night. Some cultural misunderstandings turned out to be funny. A Vietnamese grandmother was offended when a Danish student didn't finish his soup. He, in turn, had been afraid that an empty bowl would look greedy."
+      },
+      {
+        "label": "D",
+        "text": "Researchers who studied the kitchen found that its members were twice as likely to help a neighbour as other people in the area. They also learned more English than those who only attended classes. But the most popular evening of the month is one when nobody cooks what they know. Each person has to make a dish from another culture, following the instructions of someone who grew up with it. The food, everyone agrees, is usually terrible."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "ceremony",
+        "pos": "n",
+        "ipa": "/ˈserəməni/",
+        "meaningVi": "nghi lễ, nghi thức",
+        "example": {
+          "ref": "A",
+          "quote": "an Ethiopian coffee ceremony"
+        }
+      },
+      {
+        "term": "newcomer",
+        "pos": "n",
+        "ipa": "/ˈnjuːkʌmə(r)/",
+        "meaningVi": "người mới đến",
+        "example": {
+          "ref": "B",
+          "quote": "newcomers often lived for years"
+        }
+      },
+      {
+        "term": "offended",
+        "pos": "adj",
+        "ipa": "/əˈfendɪd/",
+        "meaningVi": "phật ý",
+        "example": {
+          "ref": "C",
+          "quote": "was offended when"
+        }
+      },
+      {
+        "term": "misunderstanding",
+        "pos": "n",
+        "ipa": "/ˌmɪsʌndəˈstændɪŋ/",
+        "meaningVi": "sự hiểu lầm",
+        "example": {
+          "ref": "C",
+          "quote": "Some cultural misunderstandings"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "a / an · the · không mạo từ",
+        "explanationVi": "a/an khi nhắc lần đầu; the khi đã xác định; không mạo từ trước tên thành phố, bữa ăn, danh từ nói chung.",
+        "example": {
+          "ref": "A",
+          "quote": "there is a kitchen with eight stoves"
+        },
+        "moreEn": "The kitchen is in Melbourne."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 2: A Multicultural World, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u02-r-01",
+      "type": "mcq",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+        "How to become a social worker",
+        "The best restaurants in Melbourne",
+        "How people in Melbourne learn to become good chefs",
+        "A place where cooking brings cultures together"
+      ],
+      "answer": "A place where cooking brings cultures together",
+      "explanationVi": "Cả bài nói về căn bếp chung giúp cư dân nhiều nền văn hoá gần nhau.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g12-u02-r-02",
+      "type": "mcq",
+      "prompt": "Why did few people come to the information evening, according to Dina?",
+      "options": [
+        "It made them feel helpless.",
+        "The leaflets were in Greek.",
+        "It took place in a factory.",
+        "It was too expensive."
+      ],
+      "answer": "It made them feel helpless.",
+      "explanationVi": "Đoạn B: “An information evening says, ‘You need help,’” Buổi thông tin khiến họ thấy mình là người phải được giúp, còn căn bếp cho họ thấy mình có thứ để cho đi.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "An information evening says, ‘You need help,’"
+      }
+    },
+    {
+      "key": "g12-u02-r-03",
+      "type": "mcq",
+      "prompt": "How were the problems in the kitchen solved?",
+      "options": [
+        "Dina closed two stoves.",
+        "The city sent an inspector.",
+        "The members made rules together.",
+        "Loud people were asked to leave."
+      ],
+      "answer": "The members made rules together.",
+      "explanationVi": "Đoạn C: “The members met and wrote their own rules”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "The members met and wrote their own rules"
+      }
+    },
+    {
+      "key": "g12-u02-r-04",
+      "type": "mcq",
+      "prompt": "Why did the Danish student leave some soup?",
+      "options": [
+        "He thought the soup was too hot and spicy.",
+        "He wanted to be polite.",
+        "He was in a hurry.",
+        "He didn't like it."
+      ],
+      "answer": "He wanted to be polite.",
+      "explanationVi": "Đoạn C: “had been afraid that an empty bowl would look greedy”. Cậu sợ ăn hết sạch sẽ bị cho là tham ăn, nên để lại vì lịch sự.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "had been afraid that an empty bowl would look greedy"
+      }
+    },
+    {
+      "key": "g12-u02-r-05",
+      "type": "mcq",
+      "prompt": "The phrase “turned out” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "refused",
+        "went away",
+        "switched off",
+        "proved"
+      ],
+      "answer": "proved",
+      "explanationVi": "Đoạn C: “Some cultural misunderstandings turned out to be funny”. turn out = hoá ra là.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Some cultural misunderstandings turned out to be funny"
+      }
+    },
+    {
+      "key": "g12-u02-r-06",
+      "type": "mcq",
+      "prompt": "The word “They” in “They also learned more English” refers to ___.",
+      "options": [
+        "the neighbours",
+        "the kitchen's members",
+        "the classes",
+        "the researchers"
+      ],
+      "answer": "the kitchen's members",
+      "explanationVi": "Đoạn D: “They also learned more English”. “They” là các thành viên của căn bếp, được so sánh với những người chỉ đi học lớp tiếng Anh.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "They also learned more English"
+      }
+    },
+    {
+      "key": "g12-u02-r-07",
+      "type": "mcq",
+      "prompt": "What is the tone of the last sentence?",
+      "options": [
+        "Angry",
+        "Worried",
+        "Humorous",
+        "Formal"
+      ],
+      "answer": "Humorous",
+      "explanationVi": "Đoạn D: “The food, everyone agrees, is usually terrible”. Đồ ăn dở nhưng vẫn là buổi được yêu thích nhất: câu kết mang giọng hài hước.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "The food, everyone agrees, is usually terrible"
+      }
+    },
+    {
+      "key": "g12-u02-r-08",
+      "type": "sentence_completion",
+      "prompt": "Booking a stove costs ___ dollars an hour.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "two",
+        "2"
+      ],
+      "explanationVi": "Đoạn A: “for two dollars an hour”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "for two dollars an hour"
+      }
+    }
+  ]
+}

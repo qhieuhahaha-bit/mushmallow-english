@@ -1,0 +1,241 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 9,
+  "slug": "g9-u09-reading",
+  "title": "Đọc hiểu: Lost in English",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Lost in English",
+    "introVi": "Một du học sinh gặp rắc rối vui vì các kiểu tiếng Anh khác nhau.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When Khanh arrived in Scotland to study, he was sure about his English. He had learnt it for eight years, and he could understand American films without subtitles. Then a taxi driver asked him a question, and he didn't understand a single word."
+      },
+      {
+        "label": "B",
+        "text": "“Was that English?” he asked his roommate, Ravi, who comes from India. Ravi laughed. “That was the English that people speak in Glasgow,” he said. “Wait until you hear mine!” In Ravi's English, “prepone” means to move a meeting to an earlier time. It is useful, but most British people don't know it."
+      },
+      {
+        "label": "C",
+        "text": "Khanh began to write down the words that surprised him. A “wee” cup of tea is a small one. In Australia, an “arvo” is an afternoon. An American “cookie” is a British “biscuit”. After six months, he had a notebook which was full of Englishes, not English."
+      },
+      {
+        "label": "D",
+        "text": "His own accent worried him at first. Then his teacher told him something he has never forgotten. “An accent only shows that you can speak another language,” she said. “Try to be clear, not perfect.” Last week, a new student from Peru asked Khanh for directions. “Turn left at the wee shop,” he answered, and then he laughed at himself."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "subtitle",
+        "pos": "n",
+        "ipa": "/ˈsʌbtaɪtl/",
+        "meaningVi": "phụ đề",
+        "example": {
+          "ref": "A",
+          "quote": "without subtitles"
+        }
+      },
+      {
+        "term": "accent",
+        "pos": "n",
+        "ipa": "/ˈæksent/",
+        "meaningVi": "giọng (vùng miền)",
+        "example": {
+          "ref": "D",
+          "quote": "His own accent"
+        }
+      },
+      {
+        "term": "roommate",
+        "pos": "n",
+        "meaningVi": "bạn cùng phòng",
+        "example": {
+          "ref": "B",
+          "quote": "his roommate, Ravi"
+        }
+      },
+      {
+        "term": "directions",
+        "pos": "n",
+        "meaningVi": "lời chỉ đường",
+        "example": {
+          "ref": "D",
+          "quote": "asked Khanh for directions"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "danh từ + that / which / who + (S) + V",
+        "explanationVi": "Mệnh đề quan hệ xác định: cho biết đang nói về người, vật nào; không có dấu phẩy.",
+        "example": {
+          "ref": "C",
+          "quote": "Khanh began to write down the words that surprised him"
+        },
+        "moreEn": "This is the book that I told you about."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 9: World Englishes, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u09-r-01",
+      "type": "mcq",
+      "prompt": "Khanh understood the taxi driver easily.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “he didn't understand a single word”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "he didn't understand a single word"
+      }
+    },
+    {
+      "key": "g9-u09-r-02",
+      "type": "mcq",
+      "prompt": "Ravi comes from India.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “Ravi, who comes from India”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "Ravi, who comes from India"
+      }
+    },
+    {
+      "key": "g9-u09-r-03",
+      "type": "mcq",
+      "prompt": "What does “prepone” mean?",
+      "options": [
+        "Invite more people to a meeting",
+        "Move something to an earlier time",
+        "Cancel a meeting",
+        "Invite more people"
+      ],
+      "answer": "Move something to an earlier time",
+      "explanationVi": "Đoạn B: “to move a meeting to an earlier time”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "to move a meeting to an earlier time"
+      }
+    },
+    {
+      "key": "g9-u09-r-04",
+      "type": "mcq",
+      "prompt": "What did the teacher tell Khanh?",
+      "options": [
+        "Speak clearly; an accent is not a problem.",
+        "Learn from American films.",
+        "Change your accent quickly.",
+        "Watch more American films to improve your accent."
+      ],
+      "answer": "Speak clearly; an accent is not a problem.",
+      "explanationVi": "Đoạn D: “Try to be clear, not perfect”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Try to be clear, not perfect"
+      }
+    },
+    {
+      "key": "g9-u09-r-05",
+      "type": "mcq",
+      "prompt": "Why did Khanh laugh at himself at the end?",
+      "options": [
+        "He didn't know the way to the shop in the street.",
+        "He didn't know the shop.",
+        "He used a Scottish word without thinking.",
+        "He forgot his notebook."
+      ],
+      "answer": "He used a Scottish word without thinking.",
+      "explanationVi": "Đoạn D: “Turn left at the wee shop”. “wee” là từ Scotland Khánh từng thấy lạ, giờ tự nhiên dùng luôn.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Turn left at the wee shop"
+      }
+    },
+    {
+      "key": "g9-u09-r-06",
+      "type": "sentence_completion",
+      "prompt": "A “wee” cup of tea is a ___ one.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "small"
+      ],
+      "explanationVi": "Đoạn C: “A ‘wee’ cup of tea is a small one”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "A “wee” cup of tea is a small one"
+      }
+    },
+    {
+      "key": "g9-u09-r-07",
+      "type": "sentence_completion",
+      "prompt": "An American “cookie” is called a “___” in Britain.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "biscuit"
+      ],
+      "explanationVi": "Đoạn C: “An American ‘cookie’ is a British ‘biscuit’”",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "An American “cookie” is a British “biscuit”"
+      }
+    }
+  ]
+}

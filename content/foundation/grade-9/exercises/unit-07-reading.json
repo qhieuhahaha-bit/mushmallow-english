@@ -1,0 +1,250 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 7,
+  "slug": "g9-u07-reading",
+  "title": "Đọc hiểu: The city built by tiny animals",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The city built by tiny animals",
+    "introVi": "Rạn san hô Great Barrier và những người bảo vệ nó.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Great Barrier Reef, which lies off the north-east coast of Australia, is so big that astronauts can see it from space. It is more than 2,300 kilometres long. But the animals that built it are often smaller than your fingernail."
+      },
+      {
+        "label": "B",
+        "text": "Those animals are corals. Many people think they are plants or stones. In fact, each one is a tiny animal with a soft body. It makes a hard skeleton to protect itself. When it dies, the skeleton stays, and new corals grow on top. After thousands of years, they become a “city” that is home to more than 1,500 kinds of fish."
+      },
+      {
+        "label": "C",
+        "text": "The reef is in danger. When the sea gets too warm, corals lose their colour and may die. This is called bleaching. Dirty water from farms and careless boats cause problems too."
+      },
+      {
+        "label": "D",
+        "text": "Scientists who study the reef are trying to help. They collect coral eggs, grow baby corals in tanks and return them to the sea. Visitors can help as well. Nurses, students and grandparents have joined projects in which they take photos of the reef while they are swimming. Their photos show scientists which parts are healthy. “You don't need to be an expert,” one volunteer said. “You need a camera, and you need to care.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "coral",
+        "pos": "n",
+        "ipa": "/ˈkɒrəl/",
+        "meaningVi": "san hô",
+        "example": {
+          "ref": "B",
+          "quote": "Those animals are corals"
+        }
+      },
+      {
+        "term": "skeleton",
+        "pos": "n",
+        "ipa": "/ˈskelɪtn/",
+        "meaningVi": "bộ xương",
+        "example": {
+          "ref": "B",
+          "quote": "a hard skeleton"
+        }
+      },
+      {
+        "term": "protect",
+        "pos": "v",
+        "ipa": "/prəˈtekt/",
+        "meaningVi": "bảo vệ",
+        "example": {
+          "ref": "B",
+          "quote": "to protect itself"
+        }
+      },
+      {
+        "term": "expert",
+        "pos": "n",
+        "ipa": "/ˈekspɜːt/",
+        "meaningVi": "chuyên gia",
+        "example": {
+          "ref": "D",
+          "quote": "You don't need to be an expert"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "who (người) / which (vật) / that",
+        "explanationVi": "Đại từ quan hệ thay cho người hoặc vật đứng trước và nối hai câu lại.",
+        "example": {
+          "ref": "D",
+          "quote": "Scientists who study the reef are trying to help"
+        },
+        "moreEn": "The cave which we visited was huge."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 7: Natural Wonders of the World, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "ESA – Earth from Space: Great Barrier Reef",
+        "url": "https://www.esa.int/ESA_Multimedia/Images/2025/04/Earth_from_Space_Great_Barrier_Reef_Australia"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u07-r-01",
+      "type": "mcq",
+      "prompt": "Corals are plants.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “each one is a tiny animal with a soft body”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "each one is a tiny animal with a soft body"
+      }
+    },
+    {
+      "key": "g9-u07-r-02",
+      "type": "mcq",
+      "prompt": "The reef is home to more than 1,500 kinds of fish.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “home to more than 1,500 kinds of fish”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "home to more than 1,500 kinds of fish"
+      }
+    },
+    {
+      "key": "g9-u07-r-03",
+      "type": "mcq",
+      "prompt": "What happens when the sea gets too warm?",
+      "options": [
+        "More fish come.",
+        "Corals grow faster.",
+        "The water becomes dirty.",
+        "Corals lose their colour."
+      ],
+      "answer": "Corals lose their colour.",
+      "explanationVi": "Đoạn C: “corals lose their colour and may die”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "corals lose their colour and may die"
+      }
+    },
+    {
+      "key": "g9-u07-r-04",
+      "type": "mcq",
+      "prompt": "The word “It” in “It makes a hard skeleton” refers to ___.",
+      "options": [
+        "a stone",
+        "a fish",
+        "a coral",
+        "the reef"
+      ],
+      "answer": "a coral",
+      "explanationVi": "Đoạn B: “It makes a hard skeleton to protect itself”. “It” là each one, tức mỗi con san hô.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "It makes a hard skeleton to protect itself"
+      }
+    },
+    {
+      "key": "g9-u07-r-05",
+      "type": "mcq",
+      "prompt": "How do the visitors help scientists?",
+      "options": [
+        "They take photos.",
+        "They clean the boats.",
+        "They feed the fish.",
+        "They collect eggs."
+      ],
+      "answer": "They take photos.",
+      "explanationVi": "Đoạn D: “they take photos of the reef while they are swimming”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "they take photos of the reef while they are swimming"
+      }
+    },
+    {
+      "key": "g9-u07-r-06",
+      "type": "sentence_completion",
+      "prompt": "The reef is more than ___ kilometres long.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "2300",
+        "2.300",
+        "2 300",
+        "2,300"
+      ],
+      "explanationVi": "Đoạn A: “It is more than 2,300 kilometres long”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "It is more than 2,300 kilometres long"
+      }
+    },
+    {
+      "key": "g9-u07-r-07",
+      "type": "sentence_completion",
+      "prompt": "Scientists grow baby corals in ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "tanks"
+      ],
+      "explanationVi": "Đoạn D: “grow baby corals in tanks”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "grow baby corals in tanks"
+      }
+    }
+  ]
+}

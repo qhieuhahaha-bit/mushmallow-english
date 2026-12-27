@@ -1,0 +1,266 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 8,
+  "slug": "g10-u08-reading",
+  "title": "Đọc hiểu: Homework at school, lessons at home",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Homework at school, lessons at home",
+    "introVi": "Mô hình lớp học đảo ngược qua lời một giáo viên và học sinh.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Mr Khoi, who teaches physics in Can Tho, used to talk for forty minutes in every lesson. Then he recorded himself. “I almost fell asleep,” he admits. That was the day he decided to turn his classroom upside down."
+      },
+      {
+        "label": "B",
+        "text": "In a flipped classroom, students watch a short video at home and do their “homework” in class. The video, which is never longer than eight minutes, explains the main idea. Students can stop it, repeat it or watch it while they are eating breakfast. In class, they work in groups on problems, and Mr Khoi walks from table to table. He now speaks to every student in every lesson, which he could never do before."
+      },
+      {
+        "label": "C",
+        "text": "Not everyone was happy at the beginning. Students whose Internet connection was slow couldn't watch the videos, so Mr Khoi put them on memory sticks. Several parents complained that he wasn't teaching. And some students came without watching anything. He solved this in a simple way: the first five minutes of each lesson are a quiz made by the students themselves."
+      },
+      {
+        "label": "D",
+        "text": "The class's marks have improved, but not by a great deal. The bigger change is in the noise. “Before, the only voice was mine,” he says. My Duyen, a quiet girl who had never asked a question in class, now explains problems to her group. “When I don't understand the video, I can watch it five times,” she says. “I would never ask a teacher to repeat something five times.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "flipped classroom",
+        "pos": "n",
+        "meaningVi": "lớp học đảo ngược",
+        "example": {
+          "ref": "B",
+          "quote": "In a flipped classroom"
+        }
+      },
+      {
+        "term": "record",
+        "pos": "v",
+        "ipa": "/rɪˈkɔːd/",
+        "meaningVi": "ghi âm, ghi hình",
+        "example": {
+          "ref": "A",
+          "quote": "he recorded himself"
+        }
+      },
+      {
+        "term": "memory stick",
+        "pos": "n",
+        "meaningVi": "USB",
+        "example": {
+          "ref": "C",
+          "quote": "on memory sticks"
+        }
+      },
+      {
+        "term": "improve",
+        "pos": "v",
+        "ipa": "/ɪmˈpruːv/",
+        "meaningVi": "cải thiện",
+        "example": {
+          "ref": "D",
+          "quote": "marks have improved"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "whose + danh từ · , which + V",
+        "explanationVi": "whose chỉ sở hữu; which sau dấu phẩy thêm thông tin về vật.",
+        "example": {
+          "ref": "C",
+          "quote": "Students whose Internet connection was slow couldn't watch the videos"
+        },
+        "moreEn": "I met a boy whose sister studies online."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 8: New Ways to Learn, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u08-r-01",
+      "type": "mcq",
+      "prompt": "Why did Mr Khoi change his way of teaching?",
+      "options": [
+        "His students complained that his lessons were too long.",
+        "He wanted to work less.",
+        "His students were too noisy.",
+        "He found his own lessons boring."
+      ],
+      "answer": "He found his own lessons boring.",
+      "explanationVi": "Đoạn A: “I almost fell asleep”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "I almost fell asleep"
+      }
+    },
+    {
+      "key": "g10-u08-r-02",
+      "type": "mcq",
+      "prompt": "What do students do in class in a flipped classroom?",
+      "options": [
+        "Eat breakfast",
+        "Solve problems in groups",
+        "Watch videos alone",
+        "Listen to a long talk"
+      ],
+      "answer": "Solve problems in groups",
+      "explanationVi": "Đoạn B: “they work in groups on problems”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "they work in groups on problems"
+      }
+    },
+    {
+      "key": "g10-u08-r-03",
+      "type": "mcq",
+      "prompt": "How did Mr Khoi help students with slow Internet?",
+      "options": [
+        "He taught them after school.",
+        "He let them use the computers in his own house.",
+        "He gave them the videos on memory sticks.",
+        "He bought them computers."
+      ],
+      "answer": "He gave them the videos on memory sticks.",
+      "explanationVi": "Đoạn C: “so Mr Khoi put them on memory sticks”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "so Mr Khoi put them on memory sticks"
+      }
+    },
+    {
+      "key": "g10-u08-r-04",
+      "type": "mcq",
+      "prompt": "The phrase “by a great deal” in paragraph D is closest in meaning to ___.",
+      "options": [
+        "very much",
+        "for a long time",
+        "at a good price",
+        "with great care"
+      ],
+      "answer": "very much",
+      "explanationVi": "Đoạn D: “but not by a great deal”. a great deal = nhiều.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "but not by a great deal"
+      }
+    },
+    {
+      "key": "g10-u08-r-05",
+      "type": "mcq",
+      "prompt": "Why does My Duyen like the videos?",
+      "options": [
+        "She can repeat them without feeling shy.",
+        "She doesn't have to work with the other students.",
+        "They are longer than lessons.",
+        "She doesn't have to go to school."
+      ],
+      "answer": "She can repeat them without feeling shy.",
+      "explanationVi": "Đoạn D: “I would never ask a teacher to repeat something five times”. Bạn ngại nhờ thầy nhắc lại, còn video thì xem lại bao nhiêu lần cũng được.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I would never ask a teacher to repeat something five times"
+      }
+    },
+    {
+      "key": "g10-u08-r-06",
+      "type": "mcq",
+      "prompt": "What can be inferred from “Before, the only voice was mine”?",
+      "options": [
+        "The students were rude.",
+        "The classroom was empty.",
+        "The students were not allowed to come to class.",
+        "Students rarely spoke in class."
+      ],
+      "answer": "Students rarely spoke in class.",
+      "explanationVi": "Đoạn D: “Before, the only voice was mine”. Trước đây chỉ có tiếng thầy, nghĩa là học sinh hầu như không nói.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Before, the only voice was mine"
+      }
+    },
+    {
+      "key": "g10-u08-r-07",
+      "type": "sentence_completion",
+      "prompt": "The videos are never longer than ___ minutes.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "eight",
+        "8"
+      ],
+      "explanationVi": "Đoạn B: “which is never longer than eight minutes”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "which is never longer than eight minutes"
+      }
+    },
+    {
+      "key": "g10-u08-r-08",
+      "type": "sentence_completion",
+      "prompt": "Each lesson starts with a ___ that the students make.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "quiz"
+      ],
+      "explanationVi": "Đoạn C: “a quiz made by the students themselves”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "a quiz made by the students themselves"
+      }
+    }
+  ]
+}

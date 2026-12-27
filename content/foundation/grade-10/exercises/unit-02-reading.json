@@ -1,0 +1,261 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 2,
+  "slug": "g10-u02-reading",
+  "title": "Đọc hiểu: How big is your footprint?",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "How big is your footprint?",
+    "introVi": "Lớp 10A2 đo dấu chân carbon của mình trong một tháng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When the students of Class 10A2 decided to measure their carbon footprint, they expected to be proud of the result. They recycled paper, after all. For four weeks, they wrote down what they ate, how they travelled and how long their air conditioners were on. A teacher from the university helped them with the numbers."
+      },
+      {
+        "label": "B",
+        "text": "The result was a shock. Paper was a tiny part of the total. The three biggest problems were electricity, motorbike trips and food that was thrown away. “We were worrying about the wrong things,” says Hai Dang, the class president. One student found that he left his computer on for eleven hours every night. Nobody had ever told him that a sleeping computer still uses power."
+      },
+      {
+        "label": "C",
+        "text": "The class made three promises. Air conditioners will be set at 26 degrees. Students who live within two kilometres will walk or cycle to school. And lunch will be ordered one day earlier, so the kitchen knows exactly how much to cook. A chart on the wall is updated every Friday."
+      },
+      {
+        "label": "D",
+        "text": "Two months later, the class had cut its footprint by almost a fifth. Is that enough to save the planet? Of course not. But the chart was noticed by other classes, and next term the whole school is going to take part. “Small numbers become big numbers,” Dang says, “when a thousand people do them.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "carbon footprint",
+        "pos": "n",
+        "meaningVi": "dấu chân carbon (lượng khí thải do hoạt động của ta)",
+        "example": {
+          "ref": "A",
+          "quote": "measure their carbon footprint"
+        }
+      },
+      {
+        "term": "air conditioner",
+        "pos": "n",
+        "meaningVi": "máy điều hoà",
+        "example": {
+          "ref": "A",
+          "quote": "how long their air conditioners were on"
+        }
+      },
+      {
+        "term": "throw away",
+        "pos": "v",
+        "meaningVi": "vứt bỏ",
+        "example": {
+          "ref": "B",
+          "quote": "food that was thrown away"
+        }
+      },
+      {
+        "term": "update",
+        "pos": "v",
+        "ipa": "/ˌʌpˈdeɪt/",
+        "meaningVi": "cập nhật",
+        "example": {
+          "ref": "C",
+          "quote": "updated every Friday"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + be + V3 (by + O)",
+        "explanationVi": "Câu bị động: nhấn mạnh việc được làm hơn là người làm.",
+        "example": {
+          "ref": "D",
+          "quote": "the chart was noticed by other classes"
+        },
+        "moreEn": "The bins are emptied every day."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 2: Humans and the Environment, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u02-r-01",
+      "type": "mcq",
+      "prompt": "Why were the students shocked?",
+      "options": [
+        "They walked more than they thought.",
+        "Recycling paper made little difference.",
+        "They had thrown away more paper than they expected.",
+        "The university refused to help."
+      ],
+      "answer": "Recycling paper made little difference.",
+      "explanationVi": "Đoạn B: “Paper was a tiny part of the total”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "Paper was a tiny part of the total"
+      }
+    },
+    {
+      "key": "g10-u02-r-02",
+      "type": "mcq",
+      "prompt": "Which of the following was NOT one of the three biggest problems?",
+      "options": [
+        "Wasted food",
+        "Electricity",
+        "Plastic bottles",
+        "Motorbike trips"
+      ],
+      "answer": "Plastic bottles",
+      "explanationVi": "Đoạn B: “The three biggest problems were electricity, motorbike trips and food that was thrown away”. Chai nhựa không được nhắc đến.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "The three biggest problems were electricity, motorbike trips and food that was thrown away"
+      }
+    },
+    {
+      "key": "g10-u02-r-03",
+      "type": "mcq",
+      "prompt": "What happens at school every Friday?",
+      "options": [
+        "The chart is changed.",
+        "Lunch is ordered.",
+        "The computers are turned off.",
+        "Students cycle to school."
+      ],
+      "answer": "The chart is changed.",
+      "explanationVi": "Đoạn C: “A chart on the wall is updated every Friday”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "A chart on the wall is updated every Friday"
+      }
+    },
+    {
+      "key": "g10-u02-r-04",
+      "type": "mcq",
+      "prompt": "The word “cut” in paragraph D is closest in meaning to ___.",
+      "options": [
+        "measured",
+        "divided",
+        "hidden",
+        "reduced"
+      ],
+      "answer": "reduced",
+      "explanationVi": "Đoạn D: “the class had cut its footprint”. cut ở đây là cắt giảm, bằng reduce.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "the class had cut its footprint"
+      }
+    },
+    {
+      "key": "g10-u02-r-05",
+      "type": "mcq",
+      "prompt": "What does Dang mean in the last sentence?",
+      "options": [
+        "Mathematics is important for the environment.",
+        "A thousand trees are needed.",
+        "Small actions matter when many people do them.",
+        "His class is bigger than others."
+      ],
+      "answer": "Small actions matter when many people do them.",
+      "explanationVi": "Đoạn D: “Small numbers become big numbers”. Việc nhỏ nhân với nhiều người sẽ thành kết quả lớn.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Small numbers become big numbers"
+      }
+    },
+    {
+      "key": "g10-u02-r-06",
+      "type": "mcq",
+      "prompt": "What is the best title for the passage?",
+      "options": [
+        "How to become class president",
+        "What one class learned from measuring",
+        "Why paper should be recycled",
+        "The history of air conditioning"
+      ],
+      "answer": "What one class learned from measuring",
+      "explanationVi": "Bài kể lớp 10A2 đo, bất ngờ và thay đổi thói quen.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g10-u02-r-07",
+      "type": "sentence_completion",
+      "prompt": "One student's computer was on for ___ hours every night.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "eleven",
+        "11"
+      ],
+      "explanationVi": "Đoạn B: “he left his computer on for eleven hours every night”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "he left his computer on for eleven hours every night"
+      }
+    },
+    {
+      "key": "g10-u02-r-08",
+      "type": "sentence_completion",
+      "prompt": "The air conditioners will be set at 26 ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "degrees"
+      ],
+      "explanationVi": "Đoạn C: “Air conditioners will be set at 26 degrees”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Air conditioners will be set at 26 degrees"
+      }
+    }
+  ]
+}

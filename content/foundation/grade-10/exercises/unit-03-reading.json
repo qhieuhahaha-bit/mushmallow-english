@@ -1,0 +1,267 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 3,
+  "slug": "g10-u03-reading",
+  "title": "Đọc hiểu: The judge who couldn't hear",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The judge who couldn't hear",
+    "introVi": "Một nữ nghệ sĩ trống mất thính lực và chiếc ghế giám khảo.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When the television talent show New Notes announced its third judge last year, some viewers thought it was a mistake. Marta Lind is a well-known drummer, but she lost almost all her hearing at the age of twenty. How could she judge music?"
+      },
+      {
+        "label": "B",
+        "text": "Marta takes off her shoes. During every performance, she puts her feet on the wooden floor and one hand on a loudspeaker. “Sound is movement,” she explains. “You let it enter your ears. I let it enter my bones.” She also watches the singers carefully, and she often notices things the other judges miss, such as a tight shoulder or a breath in the wrong place."
+      },
+      {
+        "label": "C",
+        "text": "It has not always been easy. After her illness, two music schools refused to let her continue. Friends advised her to teach painting instead. She practised alone for four years, and she learnt to feel the difference between notes through her skin. Then a small orchestra invited her to play for one night, and she stayed for eleven years."
+      },
+      {
+        "label": "D",
+        "text": "In the final of the show, a nervous sixteen-year-old forgot the words of his song in the middle. The audience was silent. Marta stood up and began to beat the rhythm softly on the table. The boy closed his eyes, found his place and finished. He didn't win, but his performance has been watched more than any other. “She couldn't hear that I was lost,” he said, “but she knew.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "judge",
+        "pos": "n",
+        "ipa": "/dʒʌdʒ/",
+        "meaningVi": "giám khảo",
+        "example": {
+          "ref": "A",
+          "quote": "its third judge"
+        }
+      },
+      {
+        "term": "performance",
+        "pos": "n",
+        "ipa": "/pəˈfɔːməns/",
+        "meaningVi": "phần trình diễn",
+        "example": {
+          "ref": "B",
+          "quote": "During every performance"
+        }
+      },
+      {
+        "term": "loudspeaker",
+        "pos": "n",
+        "ipa": "/ˌlaʊdˈspiːkə(r)/",
+        "meaningVi": "loa",
+        "example": {
+          "ref": "B",
+          "quote": "one hand on a loudspeaker"
+        }
+      },
+      {
+        "term": "refuse",
+        "pos": "v",
+        "ipa": "/rɪˈfjuːz/",
+        "meaningVi": "từ chối",
+        "example": {
+          "ref": "C",
+          "quote": "refused to let her continue"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "let / make + O + V · advise / refuse / learn + to V",
+        "explanationVi": "Sau let và make dùng động từ nguyên thể không to; nhiều động từ khác cần to V.",
+        "example": {
+          "ref": "B",
+          "quote": "You let it enter your ears"
+        },
+        "moreEn": "My parents let me join the band."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 3: Music, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u03-r-01",
+      "type": "mcq",
+      "prompt": "Why were some viewers surprised?",
+      "options": [
+        "The drummer was unknown.",
+        "A judge could hardly hear.",
+        "A judge was only twenty.",
+        "The show had three judges."
+      ],
+      "answer": "A judge could hardly hear.",
+      "explanationVi": "Đoạn A: “she lost almost all her hearing at the age of twenty”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "she lost almost all her hearing at the age of twenty"
+      }
+    },
+    {
+      "key": "g10-u03-r-02",
+      "type": "mcq",
+      "prompt": "How does Marta “listen” to music?",
+      "options": [
+        "She asks the other judges.",
+        "She reads the notes on a screen.",
+        "She feels it through her body.",
+        "She wears a special hat."
+      ],
+      "answer": "She feels it through her body.",
+      "explanationVi": "Đoạn B: “I let it enter my bones”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "I let it enter my bones"
+      }
+    },
+    {
+      "key": "g10-u03-r-03",
+      "type": "mcq",
+      "prompt": "The word “miss” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "don't notice",
+        "arrive late for",
+        "don't like",
+        "feel sad about"
+      ],
+      "answer": "don't notice",
+      "explanationVi": "Đoạn B: “things the other judges miss”. miss ở đây là bỏ sót, không nhận ra.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "things the other judges miss"
+      }
+    },
+    {
+      "key": "g10-u03-r-04",
+      "type": "mcq",
+      "prompt": "What happened after Marta became ill?",
+      "options": [
+        "An orchestra dismissed her.",
+        "She stopped playing for eleven years.",
+        "She spent eleven years learning to paint pictures.",
+        "Two schools didn't want her as a student."
+      ],
+      "answer": "Two schools didn't want her as a student.",
+      "explanationVi": "Đoạn C: “two music schools refused to let her continue”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "two music schools refused to let her continue"
+      }
+    },
+    {
+      "key": "g10-u03-r-05",
+      "type": "mcq",
+      "prompt": "How did Marta help the boy in the final?",
+      "options": [
+        "She gave him the beat of the song.",
+        "She asked the singer to start the song again.",
+        "She gave him the highest mark.",
+        "She sang the words for him."
+      ],
+      "answer": "She gave him the beat of the song.",
+      "explanationVi": "Đoạn D: “began to beat the rhythm softly on the table”. Gõ nhịp bài hát giúp cậu tìm lại được chỗ đang hát dở.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "began to beat the rhythm softly on the table"
+      }
+    },
+    {
+      "key": "g10-u03-r-06",
+      "type": "mcq",
+      "prompt": "The word “it” in “You let it enter your ears” refers to ___.",
+      "options": [
+        "the floor",
+        "the show",
+        "the loudspeaker",
+        "sound"
+      ],
+      "answer": "sound",
+      "explanationVi": "Đoạn B: “Sound is movement”. “it” thay cho sound ở câu nói ngay trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "Sound is movement"
+      }
+    },
+    {
+      "key": "g10-u03-r-07",
+      "type": "sentence_completion",
+      "prompt": "Marta puts one hand on a ___ during the performances.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "loudspeaker"
+      ],
+      "explanationVi": "Đoạn B: “one hand on a loudspeaker”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "one hand on a loudspeaker"
+      }
+    },
+    {
+      "key": "g10-u03-r-08",
+      "type": "sentence_completion",
+      "prompt": "The orchestra invited her for one night, but she stayed for eleven ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "years"
+      ],
+      "explanationVi": "Đoạn C: “she stayed for eleven years”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "she stayed for eleven years"
+      }
+    }
+  ]
+}

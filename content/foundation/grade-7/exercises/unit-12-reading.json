@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 12,
+  "slug": "g7-u12-reading",
+  "title": "Đọc hiểu: My cousin in New Zealand",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "My cousin in New Zealand",
+    "introVi": "Thư của Minh từ New Zealand, nơi bạn đang ở cùng cô chú.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Dear Phuong, I'm writing to you from the South Island of New Zealand. I'm staying with my aunt, my uncle and my cousin Leo for six weeks."
+      },
+      {
+        "label": "B",
+        "text": "New Zealand is an island country in the Pacific Ocean. It has two main islands, and the capital is Wellington. The landscape is amazing. In one day, you can see a beach, a forest and a mountain with snow on top! There are also more sheep than people here."
+      },
+      {
+        "label": "C",
+        "text": "People speak English, but Leo is also learning Maori. The Maori were the first people in New Zealand, and you can see their language on signs everywhere. At Leo's school, students say “Kia ora”, which means “hello”. Last week, the boys taught me the haka, a traditional dance. It was loud and a bit frightening!"
+      },
+      {
+        "label": "D",
+        "text": "The strange thing is the weather. It's July, but it's winter, because New Zealand is in the south of the world. I'm wearing two sweaters! I'll be home in August with a lot of photos. Minh"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "capital",
+        "pos": "n",
+        "ipa": "/ˈkæpɪtl/",
+        "meaningVi": "thủ đô",
+        "example": {
+          "ref": "B",
+          "quote": "the capital is Wellington"
+        }
+      },
+      {
+        "term": "landscape",
+        "pos": "n",
+        "ipa": "/ˈlændskeɪp/",
+        "meaningVi": "phong cảnh",
+        "example": {
+          "ref": "B",
+          "quote": "The landscape is amazing"
+        }
+      },
+      {
+        "term": "sign",
+        "pos": "n",
+        "ipa": "/saɪn/",
+        "meaningVi": "biển báo",
+        "example": {
+          "ref": "C",
+          "quote": "on signs everywhere"
+        }
+      },
+      {
+        "term": "traditional",
+        "pos": "adj",
+        "ipa": "/trəˈdɪʃənl/",
+        "meaningVi": "truyền thống",
+        "example": {
+          "ref": "C",
+          "quote": "a traditional dance"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "the + tên đại dương, tên quần đảo… · không dùng the với tên nước số ít",
+        "explanationVi": "Mạo từ với tên riêng địa lí: the Pacific Ocean, nhưng New Zealand, Viet Nam.",
+        "example": {
+          "ref": "B",
+          "quote": "an island country in the Pacific Ocean"
+        },
+        "moreEn": "The Red River is in Viet Nam."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 12: English-Speaking Countries, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u12-r-01",
+      "type": "mcq",
+      "prompt": "Minh is staying in New Zealand for a year.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “for six weeks”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "for six weeks"
+      }
+    },
+    {
+      "key": "g7-u12-r-02",
+      "type": "mcq",
+      "prompt": "There are more sheep than people in New Zealand.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “more sheep than people here”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "more sheep than people here"
+      }
+    },
+    {
+      "key": "g7-u12-r-03",
+      "type": "mcq",
+      "prompt": "What is the capital of New Zealand?",
+      "options": [
+        "Wellington",
+        "Maori",
+        "The South Island"
+      ],
+      "answer": "Wellington",
+      "explanationVi": "Đoạn B: “the capital is Wellington”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "the capital is Wellington"
+      }
+    },
+    {
+      "key": "g7-u12-r-04",
+      "type": "mcq",
+      "prompt": "Why is it winter in July there?",
+      "options": [
+        "New Zealand has many high mountains with snow.",
+        "New Zealand is in the south of the world.",
+        "New Zealand has high mountains."
+      ],
+      "answer": "New Zealand is in the south of the world.",
+      "explanationVi": "Đoạn D: “because New Zealand is in the south of the world”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "because New Zealand is in the south of the world"
+      }
+    },
+    {
+      "key": "g7-u12-r-05",
+      "type": "mcq",
+      "prompt": "What does Minh think of the landscape?",
+      "options": [
+        "It's frightening.",
+        "It's boring.",
+        "It's wonderful."
+      ],
+      "answer": "It's wonderful.",
+      "explanationVi": "Đoạn B: “The landscape is amazing”. amazing = tuyệt vời.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "The landscape is amazing"
+      }
+    },
+    {
+      "key": "g7-u12-r-06",
+      "type": "sentence_completion",
+      "prompt": "“Kia ora” means “___”.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "hello"
+      ],
+      "explanationVi": "Đoạn C: “‘Kia ora’, which means ‘hello’”",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "“Kia ora”, which means “hello”"
+      }
+    },
+    {
+      "key": "g7-u12-r-07",
+      "type": "sentence_completion",
+      "prompt": "The haka is a traditional ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "dance"
+      ],
+      "explanationVi": "Đoạn C: “the haka, a traditional dance”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the haka, a traditional dance"
+      }
+    }
+  ]
+}

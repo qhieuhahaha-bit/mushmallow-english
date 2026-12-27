@@ -1,0 +1,266 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 6,
+  "slug": "g12-u06-reading",
+  "title": "Đọc hiểu: The second reader",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The second reader",
+    "introVi": "AI đọc phim X-quang cùng bác sĩ.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "At seven every morning, Dr Lam Thuy has about eighty chest X-rays waiting for her. Two years ago, her hospital had a second reader installed: a computer program that has been trained on several hundred thousand images. It reads all eighty in the time she needs to pour a cup of tea."
+      },
+      {
+        "label": "B",
+        "text": "The program does not make decisions. It marks areas that look unusual and puts the most urgent cases at the top of the list. Last winter, it moved a young man with a tiny shadow on his lung from number sixty-one to number two. He had his treatment started the same day. On a busy morning, Dr Thuy admits, she might not have reached him until the afternoon."
+      },
+      {
+        "label": "C",
+        "text": "It also makes mistakes that no human would make. It once marked a shirt button as a tumour. More worryingly, it was less accurate with elderly patients at first, because most of the images in its training came from younger people. The hospital got the developers to add more examples, and doctors are asked to record every error. A machine learns from data, and if the data are unfair, the machine will be unfair too."
+      },
+      {
+        "label": "D",
+        "text": "Will it replace her one day? Dr Thuy is asked this at every family dinner. She usually answers with a story. An old farmer once came in with a perfectly normal X-ray. The program found nothing. She noticed that he kept touching his wedding ring and asked about his wife, who had died a month before. “The computer read his lungs,” she says. “Somebody had to read him.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "install",
+        "pos": "v",
+        "ipa": "/ɪnˈstɔːl/",
+        "meaningVi": "lắp đặt, cài đặt",
+        "example": {
+          "ref": "A",
+          "quote": "had a second reader installed"
+        }
+      },
+      {
+        "term": "accurate",
+        "pos": "adj",
+        "ipa": "/ˈækjərət/",
+        "meaningVi": "chính xác",
+        "example": {
+          "ref": "C",
+          "quote": "less accurate with elderly patients"
+        }
+      },
+      {
+        "term": "tumour",
+        "pos": "n",
+        "ipa": "/ˈtjuːmə(r)/",
+        "meaningVi": "khối u",
+        "example": {
+          "ref": "C",
+          "quote": "a shirt button as a tumour"
+        }
+      },
+      {
+        "term": "treatment",
+        "pos": "n",
+        "ipa": "/ˈtriːtmənt/",
+        "meaningVi": "việc điều trị",
+        "example": {
+          "ref": "B",
+          "quote": "He had his treatment started"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "have + O + V3 · get + O + to V / have + O + V",
+        "explanationVi": "Thể sai khiến: nhờ, thuê hoặc yêu cầu người khác làm việc gì.",
+        "example": {
+          "ref": "A",
+          "quote": "her hospital had a second reader installed"
+        },
+        "moreEn": "I had my laptop repaired yesterday."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 6: Artificial Intelligence, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u06-r-01",
+      "type": "mcq",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+        "How AI supports a doctor's work",
+        "The life of an old farmer",
+        "How to train to be a doctor",
+        "Why doctors should stop using computers"
+      ],
+      "answer": "How AI supports a doctor's work",
+      "explanationVi": "Bài nói về lợi ích, sai sót và giới hạn của chương trình đọc phim.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g12-u06-r-02",
+      "type": "mcq",
+      "prompt": "What does the program do?",
+      "options": [
+        "It decides on the treatment.",
+        "It talks to families.",
+        "It puts urgent cases first.",
+        "It gives patients medicine."
+      ],
+      "answer": "It puts urgent cases first.",
+      "explanationVi": "Đoạn B: “puts the most urgent cases at the top of the list”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "puts the most urgent cases at the top of the list"
+      }
+    },
+    {
+      "key": "g12-u06-r-03",
+      "type": "mcq",
+      "prompt": "What does the story of the young man show?",
+      "options": [
+        "The program is always right.",
+        "Young people are often ill.",
+        "The program should replace doctors in the morning.",
+        "The program can save valuable time."
+      ],
+      "answer": "The program can save valuable time.",
+      "explanationVi": "Đoạn B: “she might not have reached him until the afternoon”. Nhờ được đưa lên đầu danh sách, anh được điều trị ngay trong ngày.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "she might not have reached him until the afternoon"
+      }
+    },
+    {
+      "key": "g12-u06-r-04",
+      "type": "mcq",
+      "prompt": "Why was the program less accurate with elderly patients at first?",
+      "options": [
+        "The hospital had very few elderly patients.",
+        "It had seen fewer images of them.",
+        "Their X-rays were old.",
+        "Doctors gave wrong names."
+      ],
+      "answer": "It had seen fewer images of them.",
+      "explanationVi": "Đoạn C: “most of the images in its training came from younger people”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "most of the images in its training came from younger people"
+      }
+    },
+    {
+      "key": "g12-u06-r-05",
+      "type": "mcq",
+      "prompt": "The word “unfair” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "very slow",
+        "unhappy",
+        "not clear",
+        "not balanced"
+      ],
+      "answer": "not balanced",
+      "explanationVi": "Đoạn C: “if the data are unfair, the machine will be unfair too”. Ở đây unfair là lệch, thiên về một nhóm người.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "if the data are unfair, the machine will be unfair too"
+      }
+    },
+    {
+      "key": "g12-u06-r-06",
+      "type": "mcq",
+      "prompt": "The word “it” in “Will it replace her one day?” refers to ___.",
+      "options": [
+        "the training",
+        "the program",
+        "the hospital",
+        "the X-ray"
+      ],
+      "answer": "the program",
+      "explanationVi": "Đoạn D: “Will it replace her one day?” “it” là chương trình đọc phim, chủ đề của cả bài.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Will it replace her one day?"
+      }
+    },
+    {
+      "key": "g12-u06-r-07",
+      "type": "mcq",
+      "prompt": "What does Dr Thuy mean by “Somebody had to read him”?",
+      "options": [
+        "Patients need human understanding.",
+        "The program had made a serious mistake with his X-ray.",
+        "He needed another X-ray.",
+        "The farmer couldn't read."
+      ],
+      "answer": "Patients need human understanding.",
+      "explanationVi": "Đoạn D: “Somebody had to read him”. Máy đọc phổi, còn nỗi buồn của người bệnh thì cần con người nhận ra.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Somebody had to read him"
+      }
+    },
+    {
+      "key": "g12-u06-r-08",
+      "type": "sentence_completion",
+      "prompt": "The program once marked a shirt ___ as a tumour.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "button"
+      ],
+      "explanationVi": "Đoạn C: “It once marked a shirt button as a tumour”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "It once marked a shirt button as a tumour"
+      }
+    }
+  ]
+}

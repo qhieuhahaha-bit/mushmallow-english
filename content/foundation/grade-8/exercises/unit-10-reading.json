@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 10,
+  "slug": "g8-u10-reading",
+  "title": "Đọc hiểu: Hello from 2055",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Hello from 2055",
+    "introVi": "Một học sinh tưởng tượng cách mọi người trò chuyện trong tương lai.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "It is Monday morning in 2055. Fourteen-year-old An is sitting in her room in Hue. On her left is Pedro from Brazil, and on her right is Aiko from Japan. They are having a group meeting about a science project. In fact, only their holograms are in An's room."
+      },
+      {
+        "label": "B",
+        "text": "An speaks Vietnamese, but Pedro hears Portuguese. A tiny translation machine in his ear does the work in less than a second. There are no language barriers, and nobody needs a keyboard. An moves her hand in the air, and a 3D picture of a volcano appears between the three friends."
+      },
+      {
+        "label": "C",
+        "text": "At ten o'clock, the meeting ends. The holograms disappear, and the room is silent. An looks out of the window. Her grandmother is talking to a neighbour across the fence. They are laughing and sharing a mango."
+      },
+      {
+        "label": "D",
+        "text": "An goes downstairs, walks across the garden and joins them. “Did you finish your meeting?” her grandmother asks. “Yes,” says An. “It was perfect. But I couldn't share a mango with Pedro.” Her grandmother cuts another piece and smiles. “Some things,” she says, “don't need an upgrade.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "hologram",
+        "pos": "n",
+        "ipa": "/ˈhɒləɡræm/",
+        "meaningVi": "ảnh ba chiều",
+        "example": {
+          "ref": "A",
+          "quote": "only their holograms"
+        }
+      },
+      {
+        "term": "language barrier",
+        "pos": "n",
+        "meaningVi": "rào cản ngôn ngữ",
+        "example": {
+          "ref": "B",
+          "quote": "There are no language barriers"
+        }
+      },
+      {
+        "term": "appear",
+        "pos": "v",
+        "ipa": "/əˈpɪə(r)/",
+        "meaningVi": "xuất hiện",
+        "example": {
+          "ref": "B",
+          "quote": "a 3D picture of a volcano appears"
+        }
+      },
+      {
+        "term": "fence",
+        "pos": "n",
+        "ipa": "/fens/",
+        "meaningVi": "hàng rào",
+        "example": {
+          "ref": "C",
+          "quote": "across the fence"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "in / on / at + thời gian, nơi chốn",
+        "explanationVi": "Giới từ: in + năm, tháng, căn phòng; on + thứ, bên trái, phải; at + giờ.",
+        "example": {
+          "ref": "A",
+          "quote": "On her left is Pedro from Brazil"
+        },
+        "moreEn": "We will meet online on Friday at eight."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 10: Communication in the Future, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u10-r-01",
+      "type": "mcq",
+      "prompt": "Pedro and Aiko travelled to Hue.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “only their holograms are in An's room”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "only their holograms are in An's room"
+      }
+    },
+    {
+      "key": "g8-u10-r-02",
+      "type": "mcq",
+      "prompt": "The three students are working on a science project.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “They are having a group meeting about a science project”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "A",
+        "quote": "They are having a group meeting about a science project"
+      }
+    },
+    {
+      "key": "g8-u10-r-03",
+      "type": "mcq",
+      "prompt": "How can Pedro understand An?",
+      "options": [
+        "He studied Vietnamese.",
+        "He studied Vietnamese at school in Brazil.",
+        "A small machine translates for him."
+      ],
+      "answer": "A small machine translates for him.",
+      "explanationVi": "Đoạn B: “A tiny translation machine in his ear does the work”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "A tiny translation machine in his ear does the work"
+      }
+    },
+    {
+      "key": "g8-u10-r-04",
+      "type": "mcq",
+      "prompt": "What does An think about the online meeting?",
+      "options": [
+        "It was good, but something was missing.",
+        "It was too slow because of the translation machine.",
+        "It was a waste of time."
+      ],
+      "answer": "It was good, but something was missing.",
+      "explanationVi": "Đoạn D: “But I couldn't share a mango with Pedro”. Cuộc họp hoàn hảo, nhưng không thể chia sẻ như khi gặp mặt.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "But I couldn't share a mango with Pedro"
+      }
+    },
+    {
+      "key": "g8-u10-r-05",
+      "type": "mcq",
+      "prompt": "What does the grandmother mean by “Some things don't need an upgrade”?",
+      "options": [
+        "An should buy a better machine for her meetings.",
+        "Meeting face to face is already good.",
+        "An should buy a new machine."
+      ],
+      "answer": "Meeting face to face is already good.",
+      "explanationVi": "Đoạn D: “don't need an upgrade”. Có những điều, như trò chuyện trực tiếp, vốn đã tốt rồi.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "don't need an upgrade"
+      }
+    },
+    {
+      "key": "g8-u10-r-06",
+      "type": "sentence_completion",
+      "prompt": "A 3D picture of a ___ appears in An's room.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "volcano"
+      ],
+      "explanationVi": "Đoạn B: “a 3D picture of a volcano appears”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "a 3D picture of a volcano appears"
+      }
+    },
+    {
+      "key": "g8-u10-r-07",
+      "type": "sentence_completion",
+      "prompt": "An's grandmother is sharing a ___ with a neighbour.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "mango"
+      ],
+      "explanationVi": "Đoạn C: “They are laughing and sharing a mango”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "They are laughing and sharing a mango"
+      }
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 8,
+  "slug": "g7-u08-reading",
+  "title": "Đọc hiểu: Film review: The Last Lighthouse",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Film review: The Last Lighthouse",
+    "introVi": "Bài phê bình một bộ phim (tưởng tượng) trên báo trường.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Last Lighthouse is a new fantasy film. It is about Mira, a girl who lives alone with her father in a lighthouse on a small island. One night, her father disappears, and strange blue lights come out of the sea."
+      },
+      {
+        "label": "B",
+        "text": "Although the story is simple, the film is never boring. Mira is not a superhero. She is afraid of the dark, and she can't swim. However, she decides to go out in a small boat to find her father. The scene in the storm is really frightening. My brother hid behind his popcorn!"
+      },
+      {
+        "label": "C",
+        "text": "The acting is good. Young actress Sara Bell is moving in the role of Mira. The music is beautiful too. However, the film is more than two and a half hours long, and the ending is confusing. I watched it twice, and I still don't understand the blue lights."
+      },
+      {
+        "label": "D",
+        "text": "Although it isn't perfect, I think you should see it on a big screen. It may be too scary for children under ten. I give it four stars out of five."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "boring",
+        "pos": "adj",
+        "ipa": "/ˈbɔːrɪŋ/",
+        "meaningVi": "nhàm chán",
+        "example": {
+          "ref": "B",
+          "quote": "the film is never boring"
+        }
+      },
+      {
+        "term": "scene",
+        "pos": "n",
+        "ipa": "/siːn/",
+        "meaningVi": "cảnh phim",
+        "example": {
+          "ref": "B",
+          "quote": "The scene in the storm"
+        }
+      },
+      {
+        "term": "frightening",
+        "pos": "adj",
+        "ipa": "/ˈfraɪtnɪŋ/",
+        "meaningVi": "đáng sợ",
+        "example": {
+          "ref": "B",
+          "quote": "really frightening"
+        }
+      },
+      {
+        "term": "confusing",
+        "pos": "adj",
+        "ipa": "/kənˈfjuːzɪŋ/",
+        "meaningVi": "khó hiểu, gây rối",
+        "example": {
+          "ref": "C",
+          "quote": "the ending is confusing"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Although + S + V, S + V · However, S + V",
+        "explanationVi": "Hai cách nối ý trái ngược. although nối hai vế trong một câu; however mở đầu câu mới và có dấu phẩy.",
+        "example": {
+          "ref": "B",
+          "quote": "Although the story is simple, the film is never boring"
+        },
+        "moreEn": "Although it rained, we went out."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 8: Films, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u08-r-01",
+      "type": "mcq",
+      "prompt": "Mira is a good swimmer.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “she can't swim”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "she can't swim"
+      }
+    },
+    {
+      "key": "g7-u08-r-02",
+      "type": "mcq",
+      "prompt": "The writer likes the music in the film.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “The music is beautiful too”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "The music is beautiful too"
+      }
+    },
+    {
+      "key": "g7-u08-r-03",
+      "type": "mcq",
+      "prompt": "What happens to Mira's father?",
+      "options": [
+        "He finds a boat.",
+        "He has an accident.",
+        "He disappears."
+      ],
+      "answer": "He disappears.",
+      "explanationVi": "Đoạn A: “her father disappears”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "her father disappears"
+      }
+    },
+    {
+      "key": "g7-u08-r-04",
+      "type": "mcq",
+      "prompt": "What does the writer say about the ending?",
+      "options": [
+        "It is the best part of the film.",
+        "It is hard to understand.",
+        "It is the best part."
+      ],
+      "answer": "It is hard to understand.",
+      "explanationVi": "Đoạn C: “the ending is confusing”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the ending is confusing"
+      }
+    },
+    {
+      "key": "g7-u08-r-05",
+      "type": "mcq",
+      "prompt": "What did the writer's brother feel in the storm scene?",
+      "options": [
+        "Afraid",
+        "Bored",
+        "Hungry"
+      ],
+      "answer": "Afraid",
+      "explanationVi": "Đoạn B: “My brother hid behind his popcorn!” Cậu trốn sau hộp bỏng ngô vì sợ.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "My brother hid behind his popcorn!"
+      }
+    },
+    {
+      "key": "g7-u08-r-06",
+      "type": "sentence_completion",
+      "prompt": "The scene in the ___ is frightening.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "storm"
+      ],
+      "explanationVi": "Đoạn B: “The scene in the storm is really frightening”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The scene in the storm is really frightening"
+      }
+    },
+    {
+      "key": "g7-u08-r-07",
+      "type": "sentence_completion",
+      "prompt": "The writer gives the film ___ stars.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "four",
+        "4"
+      ],
+      "explanationVi": "Đoạn D: “I give it four stars out of five”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "I give it four stars out of five"
+      }
+    }
+  ]
+}

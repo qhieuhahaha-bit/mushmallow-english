@@ -1,0 +1,233 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 10,
+  "slug": "g7-u10-reading",
+  "title": "Đọc hiểu: The windmill boy",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The windmill boy",
+    "introVi": "Một học sinh làm cối xay gió từ đồ cũ.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On the roof of a small house in Ninh Thuan, something strange is turning. It has three wings from an old fan, the wheel of a bicycle and a lot of wires. It is a wind turbine, and Phat, 14, made it."
+      },
+      {
+        "label": "B",
+        "text": "Ninh Thuan, now part of Khanh Hoa Province, is one of the windiest places in Viet Nam, and it has a lot of sunshine too. Many people there are using wind and solar power now. Phat saw the big turbines near his village and asked himself, “Can I make a small one?”"
+      },
+      {
+        "label": "C",
+        "text": "His first turbine fell down in one day. The second one worked, but it was too noisy. The third is producing electricity now. It can light four lamps and charge a phone. It can't run a fridge or a TV."
+      },
+      {
+        "label": "D",
+        "text": "Phat's family is saving a little money every month. But for Phat, that isn't the most important thing. “Coal and oil will run out one day,” he says. “The wind won't. I'm learning how to use it.” At the moment, he is building a bigger turbine for his school."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "wind turbine",
+        "pos": "n",
+        "meaningVi": "tua-bin gió",
+        "example": {
+          "ref": "A",
+          "quote": "It is a wind turbine"
+        }
+      },
+      {
+        "term": "solar power",
+        "pos": "n",
+        "meaningVi": "năng lượng mặt trời",
+        "example": {
+          "ref": "B",
+          "quote": "wind and solar power"
+        }
+      },
+      {
+        "term": "produce",
+        "pos": "v",
+        "ipa": "/prəˈdjuːs/",
+        "meaningVi": "tạo ra, sản xuất",
+        "example": {
+          "ref": "C",
+          "quote": "producing electricity"
+        }
+      },
+      {
+        "term": "run out",
+        "pos": "v",
+        "meaningVi": "cạn kiệt",
+        "example": {
+          "ref": "D",
+          "quote": "Coal and oil will run out"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + am / is / are + V-ing",
+        "explanationVi": "Hiện tại tiếp diễn: việc đang diễn ra lúc nói hoặc trong thời gian này.",
+        "example": {
+          "ref": "D",
+          "quote": "he is building a bigger turbine for his school"
+        },
+        "moreEn": "They are using solar power now."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 10: Energy Sources, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u10-r-01",
+      "type": "mcq",
+      "prompt": "Phat bought the wings of his turbine in a shop.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “It has three wings from an old fan”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "It has three wings from an old fan"
+      }
+    },
+    {
+      "key": "g7-u10-r-02",
+      "type": "mcq",
+      "prompt": "Ninh Thuan has a lot of wind and sun.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “one of the windiest places in Viet Nam, and it has a lot of sunshine too”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "one of the windiest places in Viet Nam, and it has a lot of sunshine too"
+      }
+    },
+    {
+      "key": "g7-u10-r-03",
+      "type": "mcq",
+      "prompt": "What was the problem with the second turbine?",
+      "options": [
+        "It was too big.",
+        "It made too much noise.",
+        "It fell down after only one day."
+      ],
+      "answer": "It made too much noise.",
+      "explanationVi": "Đoạn C: “it was too noisy”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "it was too noisy"
+      }
+    },
+    {
+      "key": "g7-u10-r-04",
+      "type": "mcq",
+      "prompt": "Why does Phat like wind energy?",
+      "options": [
+        "It won't run out.",
+        "It can run a TV.",
+        "It is easy to make."
+      ],
+      "answer": "It won't run out.",
+      "explanationVi": "Đoạn D: “The wind won't”. “The wind won't (run out)”: gió không cạn kiệt như than và dầu.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "The wind won't"
+      }
+    },
+    {
+      "key": "g7-u10-r-05",
+      "type": "mcq",
+      "prompt": "What is the text mainly about?",
+      "options": [
+        "A trip to the big wind turbines of Ninh Thuan",
+        "How coal and oil are used",
+        "A student who makes electricity from the wind"
+      ],
+      "answer": "A student who makes electricity from the wind",
+      "explanationVi": "Cả bài kể về Phát và chiếc tua-bin gió tự làm.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g7-u10-r-06",
+      "type": "sentence_completion",
+      "prompt": "The third turbine can light four ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "lamps"
+      ],
+      "explanationVi": "Đoạn C: “It can light four lamps”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "It can light four lamps"
+      }
+    },
+    {
+      "key": "g7-u10-r-07",
+      "type": "sentence_completion",
+      "prompt": "Phat is building a turbine for his ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "school"
+      ],
+      "explanationVi": "Đoạn D: “he is building a bigger turbine for his school”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "he is building a bigger turbine for his school"
+      }
+    }
+  ]
+}

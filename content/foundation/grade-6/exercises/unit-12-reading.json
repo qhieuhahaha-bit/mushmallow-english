@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 12,
+  "slug": "g6-u12-reading",
+  "title": "Đọc hiểu: The robot show",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The robot show",
+    "introVi": "Ba con robot ở một buổi triển lãm robot dành cho học sinh.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Last weekend, there was a robot show at the Science Centre. Students from ten schools brought their robots. Here are three of them."
+      },
+      {
+        "label": "B",
+        "text": "Dot is the smallest robot in the show. It is as big as an orange. It can move under beds and sofas and find lost things. “My grandfather always loses his glasses,” says Dot's maker, Nhi."
+      },
+      {
+        "label": "C",
+        "text": "Max is the strongest. It can lift forty kilos and carry heavy boxes. It can also climb stairs, but it is very slow. It needs five minutes to go up to the first floor!"
+      },
+      {
+        "label": "D",
+        "text": "Coco is the most useful robot for children, and it was the winner. It can read stories in English and Vietnamese, and it can answer simple questions. But Coco can't do your homework. “I taught it to say, ‘Try again!’” laughs its maker, Duy. “My little sister was not very happy.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "lift",
+        "pos": "v",
+        "ipa": "/lɪft/",
+        "meaningVi": "nâng lên",
+        "example": {
+          "ref": "C",
+          "quote": "It can lift forty kilos"
+        }
+      },
+      {
+        "term": "carry",
+        "pos": "v",
+        "ipa": "/ˈkæri/",
+        "meaningVi": "mang, vác",
+        "example": {
+          "ref": "C",
+          "quote": "carry heavy boxes"
+        }
+      },
+      {
+        "term": "climb stairs",
+        "pos": "v",
+        "meaningVi": "leo cầu thang",
+        "example": {
+          "ref": "C",
+          "quote": "It can also climb stairs"
+        }
+      },
+      {
+        "term": "useful",
+        "pos": "adj",
+        "ipa": "/ˈjuːsfl/",
+        "meaningVi": "hữu ích",
+        "example": {
+          "ref": "D",
+          "quote": "the most useful robot"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "the + tính từ ngắn + -est / the most + tính từ dài",
+        "explanationVi": "So sánh nhất: hơn tất cả những người, vật khác trong nhóm.",
+        "example": {
+          "ref": "B",
+          "quote": "Dot is the smallest robot in the show"
+        },
+        "moreEn": "This is the most expensive robot."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 12: Robots, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u12-r-01",
+      "type": "mcq",
+      "prompt": "Dot can find lost things.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “find lost things”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "find lost things"
+      }
+    },
+    {
+      "key": "g6-u12-r-02",
+      "type": "mcq",
+      "prompt": "Max can climb stairs quickly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “It can also climb stairs, but it is very slow”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "It can also climb stairs, but it is very slow"
+      }
+    },
+    {
+      "key": "g6-u12-r-03",
+      "type": "mcq",
+      "prompt": "Which robot won?",
+      "options": [
+        "Dot",
+        "Max",
+        "Coco"
+      ],
+      "answer": "Coco",
+      "explanationVi": "Đoạn D: “Coco is the most useful robot for children, and it was the winner”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "D",
+        "quote": "Coco is the most useful robot for children, and it was the winner"
+      }
+    },
+    {
+      "key": "g6-u12-r-04",
+      "type": "mcq",
+      "prompt": "Why did Nhi make Dot?",
+      "options": [
+        "To help her grandfather",
+        "To clean the house",
+        "To make cleaning the house easier"
+      ],
+      "answer": "To help her grandfather",
+      "explanationVi": "Đoạn B: “My grandfather always loses his glasses”. Dot tìm đồ thất lạc, mà ông của Nhi hay mất kính.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "My grandfather always loses his glasses"
+      }
+    },
+    {
+      "key": "g6-u12-r-05",
+      "type": "mcq",
+      "prompt": "What does Coco say when a child asks it to do homework?",
+      "options": [
+        "I'm tired.",
+        "Try again!",
+        "Yes, of course."
+      ],
+      "answer": "Try again!",
+      "explanationVi": "Đoạn D: “I taught it to say, ‘Try again!’” Coco không làm bài tập hộ mà chỉ bảo “Try again!”.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I taught it to say, ‘Try again!’"
+      }
+    },
+    {
+      "key": "g6-u12-r-06",
+      "type": "sentence_completion",
+      "prompt": "Max can lift ___ kilos.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "forty",
+        "40"
+      ],
+      "explanationVi": "Đoạn C: “It can lift forty kilos”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "It can lift forty kilos"
+      }
+    },
+    {
+      "key": "g6-u12-r-07",
+      "type": "sentence_completion",
+      "prompt": "Dot is as big as an ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "orange"
+      ],
+      "explanationVi": "Đoạn B: “It is as big as an orange”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "It is as big as an orange"
+      }
+    }
+  ]
+}

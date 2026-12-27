@@ -1,0 +1,264 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 3,
+  "slug": "g12-u03-reading",
+  "title": "Đọc hiểu: The jeans that came back",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The jeans that came back",
+    "introVi": "Một hãng thời trang bán ít hơn để bền hơn.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "It takes thousands of litres of water to grow the cotton for a single pair of jeans. Most of us own several pairs, and many end up in a landfill long before they are worn out. A small company in the Netherlands decided to deal with this in an unusual way. It stopped selling jeans and began lending them."
+      },
+      {
+        "label": "B",
+        "text": "Customers pay a small amount every month. If the jeans tear, the company repairs them for free. After a year, people can keep them, exchange them for another pair or send them back, which gives the company something most fashion brands don't have: its own old products. These are washed and lent again, or cut up and turned into new cloth."
+      },
+      {
+        "label": "C",
+        "text": "Critics have raised fair questions. Sending parcels back and forth uses fuel, and people who borrow clothes may simply change them more often, which would reduce the benefit. The company doesn't deny it. It now asks customers to wait before washing their jeans and to choose slow delivery, and it publishes its results every year, including the bad ones."
+      },
+      {
+        "label": "D",
+        "text": "Whether this model will work on a large scale is hard to say. But it depends on a simple idea that your grandparents would recognise. When a company sells you something, it earns more if the thing breaks. When it lends you something, it earns more if the thing lasts. Suddenly the customer, the company and the river are all on the same side, which doesn't happen very often in business."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "landfill",
+        "pos": "n",
+        "ipa": "/ˈlændfɪl/",
+        "meaningVi": "bãi chôn rác",
+        "example": {
+          "ref": "A",
+          "quote": "end up in a landfill"
+        }
+      },
+      {
+        "term": "tear",
+        "pos": "v",
+        "ipa": "/teə(r)/",
+        "meaningVi": "rách",
+        "example": {
+          "ref": "B",
+          "quote": "If the jeans tear"
+        }
+      },
+      {
+        "term": "on a large scale",
+        "pos": "adv",
+        "meaningVi": "trên quy mô lớn",
+        "example": {
+          "ref": "D",
+          "quote": "work on a large scale"
+        }
+      },
+      {
+        "term": "deal with",
+        "pos": "v",
+        "meaningVi": "giải quyết",
+        "example": {
+          "ref": "A",
+          "quote": "deal with this in an unusual way"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "mệnh đề, which + V (số ít)",
+        "explanationVi": "which thay cho cả mệnh đề phía trước, luôn có dấu phẩy và động từ chia số ít.",
+        "example": {
+          "ref": "C",
+          "quote": "people who borrow clothes may simply change them more often, which would reduce the benefit"
+        },
+        "moreEn": "She cycles to work, which saves a lot of fuel."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 3: Green Living, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u03-r-01",
+      "type": "mcq",
+      "prompt": "What is the best title for the passage?",
+      "options": [
+        "Fashion in the Netherlands",
+        "Borrowing clothes instead of buying them",
+        "Growing cotton in the Netherlands with less water",
+        "Growing cotton with less water"
+      ],
+      "answer": "Borrowing clothes instead of buying them",
+      "explanationVi": "Bài nói về một công ty cho thuê quần jeans thay vì bán.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g12-u03-r-02",
+      "type": "mcq",
+      "prompt": "What happens if the jeans tear?",
+      "options": [
+        "The customer must buy them.",
+        "The customer pays more.",
+        "The company mends them.",
+        "They are thrown away."
+      ],
+      "answer": "The company mends them.",
+      "explanationVi": "Đoạn B: “the company repairs them for free”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "the company repairs them for free"
+      }
+    },
+    {
+      "key": "g12-u03-r-03",
+      "type": "mcq",
+      "prompt": "The phrase “worn out” in paragraph A is closest in meaning to ___.",
+      "options": [
+        "sold",
+        "very fashionable",
+        "washed",
+        "too old to use"
+      ],
+      "answer": "too old to use",
+      "explanationVi": "Đoạn A: “long before they are worn out”. worn out = mòn, cũ tới mức không dùng được nữa.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "long before they are worn out"
+      }
+    },
+    {
+      "key": "g12-u03-r-04",
+      "type": "mcq",
+      "prompt": "Which criticism of the idea is mentioned?",
+      "options": [
+        "Delivering parcels uses fuel.",
+        "The jeans are ugly.",
+        "Workers are paid badly.",
+        "The company hides its results."
+      ],
+      "answer": "Delivering parcels uses fuel.",
+      "explanationVi": "Đoạn C: “Sending parcels back and forth uses fuel”. Gửi đi gửi lại tốn nhiên liệu là một trong hai điều bị phê bình.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Sending parcels back and forth uses fuel"
+      }
+    },
+    {
+      "key": "g12-u03-r-05",
+      "type": "mcq",
+      "prompt": "What does the company do that shows it is honest?",
+      "options": [
+        "It refuses new customers.",
+        "It never answers critics.",
+        "It reports its failures too.",
+        "It gives its customers a free pair of jeans."
+      ],
+      "answer": "It reports its failures too.",
+      "explanationVi": "Đoạn C: “it publishes its results every year, including the bad ones”. Công ty công bố cả những kết quả không tốt.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "it publishes its results every year, including the bad ones"
+      }
+    },
+    {
+      "key": "g12-u03-r-06",
+      "type": "mcq",
+      "prompt": "Why does a lending company want its jeans to last?",
+      "options": [
+        "It makes more money that way.",
+        "Cotton is easy to grow.",
+        "Customers dislike new clothes.",
+        "The law requires it."
+      ],
+      "answer": "It makes more money that way.",
+      "explanationVi": "Đoạn D: “When it lends you something, it earns more if the thing lasts”. Cho thuê thì đồ càng bền, công ty càng thu được nhiều tiền.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "When it lends you something, it earns more if the thing lasts"
+      }
+    },
+    {
+      "key": "g12-u03-r-07",
+      "type": "mcq",
+      "prompt": "The word “These” in paragraph B refers to ___.",
+      "options": [
+        "monthly payments",
+        "customers",
+        "fashion brands",
+        "old products sent back"
+      ],
+      "answer": "old products sent back",
+      "explanationVi": "Đoạn B: “These are washed and lent again”. “These” là những sản phẩm cũ được khách gửi trả (its own old products).",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "These are washed and lent again"
+      }
+    },
+    {
+      "key": "g12-u03-r-08",
+      "type": "sentence_completion",
+      "prompt": "The company comes from the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Netherlands"
+      ],
+      "explanationVi": "Đoạn A: “A small company in the Netherlands”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "A small company in the Netherlands"
+      }
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 7,
+  "slug": "g10-u07-reading",
+  "title": "Đọc hiểu: A blue flag in the village",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "A blue flag in the village",
+    "introVi": "UNICEF và một ngôi trường vùng lũ.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Many people recognise the light blue colour of UNICEF, the United Nations Children's Fund. It was created in 1946 to help children after the Second World War. Today, it works in more than 190 countries and territories, which makes it one of the largest organisations of its kind."
+      },
+      {
+        "label": "B",
+        "text": "Viet Nam joined the United Nations in 1977. In 1990, it became the first country in Asia, and the second in the world, to ratify the Convention on the Rights of the Child. By signing this agreement, a country promises that every child has the right to health, education and protection."
+      },
+      {
+        "label": "C",
+        "text": "What does this look like in real life? In Ms Luyen's primary school, in a village that is flooded nearly every autumn, it looks like a water filter and a box of storybooks. After the worst flood in ten years, clean water was more important than anything else. The filter came first. Then came training for teachers, who learned to help frightened children through games and drawing."
+      },
+      {
+        "label": "D",
+        "text": "“The filter is the most expensive thing they gave us,” Ms Luyen says, “but the training was more useful.” One boy hadn't spoken since the flood. After two weeks of drawing, he handed her a picture of his house with a boat next to it. “This is me,” he said, and pointed at the smallest figure. International organisations often talk about millions of children. Ms Luyen prefers to talk about one."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "organisation",
+        "pos": "n",
+        "ipa": "/ˌɔːɡənaɪˈzeɪʃn/",
+        "meaningVi": "tổ chức",
+        "example": {
+          "ref": "A",
+          "quote": "one of the largest organisations"
+        }
+      },
+      {
+        "term": "right",
+        "pos": "n",
+        "ipa": "/raɪt/",
+        "meaningVi": "quyền",
+        "example": {
+          "ref": "B",
+          "quote": "the right to health, education and protection"
+        }
+      },
+      {
+        "term": "water filter",
+        "pos": "n",
+        "meaningVi": "máy lọc nước",
+        "example": {
+          "ref": "C",
+          "quote": "a water filter"
+        }
+      },
+      {
+        "term": "frightened",
+        "pos": "adj",
+        "ipa": "/ˈfraɪtnd/",
+        "meaningVi": "sợ hãi",
+        "example": {
+          "ref": "C",
+          "quote": "help frightened children"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "more + adj + than · the most + adj · one of the + so sánh nhất + N số nhiều",
+        "explanationVi": "So sánh hơn và so sánh nhất của tính từ dài; sau one of the là danh từ số nhiều.",
+        "example": {
+          "ref": "D",
+          "quote": "the training was more useful"
+        },
+        "moreEn": "It is one of the biggest organisations in the world."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 7: Viet Nam and International Organisations, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "UNICEF Viet Nam – 35 năm phê chuẩn Công ước về Quyền trẻ em",
+        "url": "https://www.unicef.org/vietnam/press-releases/celebrating-50-years-viet-namunicef-partnership-and-35-years-viet-nams-ratification"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u07-r-01",
+      "type": "mcq",
+      "prompt": "Why was UNICEF created?",
+      "options": [
+        "To help children after a war",
+        "To give water filters",
+        "To build new schools in poor Asian countries",
+        "To build schools in Asia"
+      ],
+      "answer": "To help children after a war",
+      "explanationVi": "Đoạn A: “to help children after the Second World War”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "to help children after the Second World War"
+      }
+    },
+    {
+      "key": "g10-u07-r-02",
+      "type": "mcq",
+      "prompt": "What is true about Viet Nam, according to the passage?",
+      "options": [
+        "It joined the United Nations in 1990.",
+        "It was the first Asian country to ratify the Convention.",
+        "It was the first country in the world to ratify the Convention.",
+        "It created UNICEF."
+      ],
+      "answer": "It was the first Asian country to ratify the Convention.",
+      "explanationVi": "Đoạn B: “it became the first country in Asia, and the second in the world”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "it became the first country in Asia, and the second in the world"
+      }
+    },
+    {
+      "key": "g10-u07-r-03",
+      "type": "mcq",
+      "prompt": "The word “it” in “it looks like a water filter” (paragraph C) refers to ___.",
+      "options": [
+        "the flood",
+        "the village",
+        "the United Nations",
+        "the right of every child in real life"
+      ],
+      "answer": "the right of every child in real life",
+      "explanationVi": "Đoạn C: “What does this look like in real life?” “it” nhắc lại “this”: quyền trẻ em được thực hiện trong đời thực.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "What does this look like in real life?"
+      }
+    },
+    {
+      "key": "g10-u07-r-04",
+      "type": "mcq",
+      "prompt": "What did the teachers learn to do?",
+      "options": [
+        "Write storybooks",
+        "Repair the water filter",
+        "Use games and drawing to help children",
+        "Repair the water filter after a flood"
+      ],
+      "answer": "Use games and drawing to help children",
+      "explanationVi": "Đoạn C: “learned to help frightened children through games and drawing”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "learned to help frightened children through games and drawing"
+      }
+    },
+    {
+      "key": "g10-u07-r-05",
+      "type": "mcq",
+      "prompt": "What does the picture tell us about the boy?",
+      "options": [
+        "He had never been to school.",
+        "He wanted to become an artist when he grew up.",
+        "He was the best artist in class.",
+        "He was beginning to share his feelings."
+      ],
+      "answer": "He was beginning to share his feelings.",
+      "explanationVi": "Đoạn D: “One boy hadn't spoken since the flood”. Từ chỗ im lặng, em đã vẽ và nói về mình.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "One boy hadn't spoken since the flood"
+      }
+    },
+    {
+      "key": "g10-u07-r-06",
+      "type": "mcq",
+      "prompt": "What does the last sentence suggest?",
+      "options": [
+        "Ms Luyen dislikes international work.",
+        "Each child matters to Ms Luyen.",
+        "Ms Luyen has only one student.",
+        "UNICEF helps too many children."
+      ],
+      "answer": "Each child matters to Ms Luyen.",
+      "explanationVi": "Đoạn D: “Ms Luyen prefers to talk about one”. Cô quan tâm từng em cụ thể hơn là các con số lớn.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Ms Luyen prefers to talk about one"
+      }
+    },
+    {
+      "key": "g10-u07-r-07",
+      "type": "sentence_completion",
+      "prompt": "UNICEF was created in ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "1946"
+      ],
+      "explanationVi": "Đoạn A: “It was created in 1946”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "It was created in 1946"
+      }
+    },
+    {
+      "key": "g10-u07-r-08",
+      "type": "sentence_completion",
+      "prompt": "Ms Luyen thinks the ___ was more useful than the filter.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "training"
+      ],
+      "explanationVi": "Đoạn D: “the training was more useful”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "the training was more useful"
+      }
+    }
+  ]
+}

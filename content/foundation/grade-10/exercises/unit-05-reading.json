@@ -1,0 +1,267 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g10",
+  "unit": 5,
+  "slug": "g10-u05-reading",
+  "title": "Đọc hiểu: The hook in the dog's fur",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The hook in the dog's fur",
+    "introVi": "Từ một buổi dạo chơi đến chiếc khoá dán quen thuộc.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "You have probably used it today, on your shoes, your bag or your jacket. Hook-and-loop tape, which most people know as Velcro, has been with us for more than half a century. It exists because a man went for a walk with his dog."
+      },
+      {
+        "label": "B",
+        "text": "In 1941, a Swiss engineer named George de Mestral came home from a walk in the mountains and spent a long time cleaning his dog. Small round seeds, called burrs, had stuck to its fur and to his trousers. Most people would throw them away. De Mestral put one under a microscope. He saw hundreds of tiny hooks which caught anything with loops, such as fur or cloth."
+      },
+      {
+        "label": "C",
+        "text": "Having the idea was easy. Making it work took years. Cotton was too weak, and many experts refused to take him seriously. He finally succeeded by using nylon, and his invention was patented in the 1950s. Clothing companies weren't interested at first because it looked cheap. Then astronauts began to use it to stop things from floating away in space, and suddenly everybody wanted it."
+      },
+      {
+        "label": "D",
+        "text": "Engineers call this way of working “biomimicry”: learning from nature to solve human problems. Since then, scientists have studied the feet of lizards to make better glue and the shape of birds' beaks to design quieter trains. The next great invention may already be on your trousers. You just have to look at it before you wash it off."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "hook",
+        "pos": "n",
+        "ipa": "/hʊk/",
+        "meaningVi": "cái móc",
+        "example": {
+          "ref": "B",
+          "quote": "hundreds of tiny hooks"
+        }
+      },
+      {
+        "term": "microscope",
+        "pos": "n",
+        "ipa": "/ˈmaɪkrəskəʊp/",
+        "meaningVi": "kính hiển vi",
+        "example": {
+          "ref": "B",
+          "quote": "under a microscope"
+        }
+      },
+      {
+        "term": "patent",
+        "pos": "v",
+        "ipa": "/ˈpætnt/",
+        "meaningVi": "cấp bằng sáng chế",
+        "example": {
+          "ref": "C",
+          "quote": "his invention was patented"
+        }
+      },
+      {
+        "term": "succeed",
+        "pos": "v",
+        "ipa": "/səkˈsiːd/",
+        "meaningVi": "thành công",
+        "example": {
+          "ref": "C",
+          "quote": "He finally succeeded"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + have / has + V3 · V-ing làm chủ ngữ",
+        "explanationVi": "Hiện tại hoàn thành nói việc kéo dài tới nay; danh động từ có thể làm chủ ngữ, động từ chia số ít.",
+        "example": {
+          "ref": "C",
+          "quote": "Making it work took years"
+        },
+        "moreEn": "Using robots saves time."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 10 (NXB Giáo dục Việt Nam), Unit 5: Inventions, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Lemelson-MIT – George de Mestral",
+        "url": "https://lemelson.mit.edu/resources/george-de-mestral"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g10-u05-r-01",
+      "type": "mcq",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+        "The history of space travel",
+        "The life of a clothing company",
+        "How to train a dog",
+        "An invention inspired by nature"
+      ],
+      "answer": "An invention inspired by nature",
+      "explanationVi": "Bài kể khoá dán ra đời từ việc quan sát hạt cây dính lông chó.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g10-u05-r-02",
+      "type": "mcq",
+      "prompt": "What did de Mestral see under the microscope?",
+      "options": [
+        "Small loops of nylon",
+        "Tiny hooks",
+        "Pieces of cotton",
+        "A kind of insect"
+      ],
+      "answer": "Tiny hooks",
+      "explanationVi": "Đoạn B: “He saw hundreds of tiny hooks”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "He saw hundreds of tiny hooks"
+      }
+    },
+    {
+      "key": "g10-u05-r-03",
+      "type": "mcq",
+      "prompt": "The word “weak” in paragraph C is OPPOSITE in meaning to ___.",
+      "options": [
+        "cheap",
+        "soft",
+        "strong",
+        "expensive"
+      ],
+      "answer": "strong",
+      "explanationVi": "Đoạn C: “Cotton was too weak”. weak (yếu) trái nghĩa với strong (bền, khoẻ).",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Cotton was too weak"
+      }
+    },
+    {
+      "key": "g10-u05-r-04",
+      "type": "mcq",
+      "prompt": "Why did clothing companies not want the invention at first?",
+      "options": [
+        "It looked cheap.",
+        "It was only for dogs.",
+        "It was dangerous.",
+        "It was too heavy."
+      ],
+      "answer": "It looked cheap.",
+      "explanationVi": "Đoạn C: “because it looked cheap”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "because it looked cheap"
+      }
+    },
+    {
+      "key": "g10-u05-r-05",
+      "type": "mcq",
+      "prompt": "The word “it” in “began to use it” (paragraph C) refers to ___.",
+      "options": [
+        "the hook-and-loop tape",
+        "the microscope",
+        "space",
+        "cotton"
+      ],
+      "answer": "the hook-and-loop tape",
+      "explanationVi": "Đoạn C: “astronauts began to use it to stop things from floating away”. “it” là phát minh (his invention) đang được nói đến.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "astronauts began to use it to stop things from floating away"
+      }
+    },
+    {
+      "key": "g10-u05-r-06",
+      "type": "mcq",
+      "prompt": "Why does the writer mention lizards and birds?",
+      "options": [
+        "To show that animals can be cleverer than engineers",
+        "To show that animals are clever",
+        "To give more examples of learning from nature",
+        "To explain how nylon is made"
+      ],
+      "answer": "To give more examples of learning from nature",
+      "explanationVi": "Đoạn D: “learning from nature to solve human problems”. Chân thằn lằn và mỏ chim là thêm hai ví dụ về việc học từ tự nhiên.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "learning from nature to solve human problems"
+      }
+    },
+    {
+      "key": "g10-u05-r-07",
+      "type": "sentence_completion",
+      "prompt": "De Mestral came from ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "Switzerland"
+      ],
+      "explanationVi": "Đoạn B: “a Swiss engineer named George de Mestral”. Swiss = người Thuỵ Sĩ; tên nước là Switzerland.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "a Swiss engineer named George de Mestral"
+      }
+    },
+    {
+      "key": "g10-u05-r-08",
+      "type": "sentence_completion",
+      "prompt": "The shape of birds' ___ helped engineers to design quieter trains.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "beaks"
+      ],
+      "explanationVi": "Đoạn D: “the shape of birds' beaks to design quieter trains”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "the shape of birds' beaks to design quieter trains"
+      }
+    }
+  ]
+}

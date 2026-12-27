@@ -1,0 +1,236 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 5,
+  "slug": "g6-u05-reading",
+  "title": "Đọc hiểu: A weekend on Cat Ba Island",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "A weekend on Cat Ba Island",
+    "introVi": "Cô hướng dẫn viên dặn dò học sinh trước chuyến đi đảo Cát Bà.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Dear students, on Friday we are going to Cat Ba Island. It's a beautiful place with green mountains, forests, caves and long beaches. Please read this letter with your parents."
+      },
+      {
+        "label": "B",
+        "text": "On the first day, we are walking in the national park. The path is long, so you must wear strong shoes. You must bring a bottle of water and some food. Don't bring too much! A heavy backpack is not fun on a mountain. You mustn't walk alone, and you mustn't take any plants or stones home."
+      },
+      {
+        "label": "C",
+        "text": "On the second day, we are visiting a cave. It's dark inside, so you need a torch. In the afternoon, we are swimming at the beach. Remember your sun cream and a hat."
+      },
+      {
+        "label": "D",
+        "text": "Many animals live on the island. You can take photos of them, but you mustn't give them any food. It can make them ill. See you at the school gate at 6 a.m.!"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "cave",
+        "pos": "n",
+        "ipa": "/keɪv/",
+        "meaningVi": "hang động",
+        "example": {
+          "ref": "C",
+          "quote": "we are visiting a cave"
+        }
+      },
+      {
+        "term": "path",
+        "pos": "n",
+        "ipa": "/pɑːθ/",
+        "meaningVi": "lối đi, đường mòn",
+        "example": {
+          "ref": "B",
+          "quote": "The path is long"
+        }
+      },
+      {
+        "term": "backpack",
+        "pos": "n",
+        "ipa": "/ˈbækpæk/",
+        "meaningVi": "ba lô",
+        "example": {
+          "ref": "B",
+          "quote": "A heavy backpack"
+        }
+      },
+      {
+        "term": "torch",
+        "pos": "n",
+        "ipa": "/tɔːtʃ/",
+        "meaningVi": "đèn pin",
+        "example": {
+          "ref": "C",
+          "quote": "you need a torch"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "must / mustn't + V",
+        "explanationVi": "must: bắt buộc phải làm; mustn't: không được làm.",
+        "example": {
+          "ref": "B",
+          "quote": "You mustn't walk alone"
+        },
+        "moreEn": "You must wear a hat."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 5: Natural Wonders of Viet Nam, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u05-r-01",
+      "type": "mcq",
+      "prompt": "Students can take stones from the park.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “you mustn't take any plants or stones home”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "you mustn't take any plants or stones home"
+      }
+    },
+    {
+      "key": "g6-u05-r-02",
+      "type": "mcq",
+      "prompt": "It is dark in the cave.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “It's dark inside”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "It's dark inside"
+      }
+    },
+    {
+      "key": "g6-u05-r-03",
+      "type": "mcq",
+      "prompt": "Why do students need strong shoes?",
+      "options": [
+        "The path is long.",
+        "The cave is wet.",
+        "The beach is hot."
+      ],
+      "answer": "The path is long.",
+      "explanationVi": "Đoạn B: “The path is long, so you must wear strong shoes”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The path is long, so you must wear strong shoes"
+      }
+    },
+    {
+      "key": "g6-u05-r-04",
+      "type": "mcq",
+      "prompt": "What are they doing on the second afternoon?",
+      "options": [
+        "Visiting a cave",
+        "Swimming",
+        "Walking in the park"
+      ],
+      "answer": "Swimming",
+      "explanationVi": "Đoạn C: “In the afternoon, we are swimming at the beach”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "In the afternoon, we are swimming at the beach"
+      }
+    },
+    {
+      "key": "g6-u05-r-05",
+      "type": "mcq",
+      "prompt": "Why did the teacher write this letter?",
+      "options": [
+        "To ask parents for money",
+        "To tell a story about an island",
+        "To tell students how to prepare for a trip"
+      ],
+      "answer": "To tell students how to prepare for a trip",
+      "explanationVi": "Cả thư nói về việc cần mang, cần làm và không được làm trong chuyến đi.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-u05-r-06",
+      "type": "sentence_completion",
+      "prompt": "In the cave, each student needs a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "torch"
+      ],
+      "explanationVi": "Đoạn C: “you need a torch”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "you need a torch"
+      }
+    },
+    {
+      "key": "g6-u05-r-07",
+      "type": "sentence_completion",
+      "prompt": "Food from people can make the animals ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "ill"
+      ],
+      "explanationVi": "Đoạn D: “It can make them ill”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "It can make them ill"
+      }
+    }
+  ]
+}

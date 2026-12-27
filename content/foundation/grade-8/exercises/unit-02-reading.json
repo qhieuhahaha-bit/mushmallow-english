@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 2,
+  "slug": "g8-u02-reading",
+  "title": "Đọc hiểu: Harvest holiday",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Harvest holiday",
+    "introVi": "Bạn Duong ở thành phố về quê đúng mùa gặt.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "My cousin Tam lives in a village in Hung Yen. Last June, I stayed with his family for a week. It was harvest time, and I thought it would be a relaxing holiday. I was wrong!"
+      },
+      {
+        "label": "B",
+        "text": "In the city, I get up at half past six. In the village, everybody gets up much earlier. At half past four, my uncle was already driving the combine harvester. “It cuts rice twenty times faster than I did when I was young,” he told me. Tam and I helped to dry the rice in the yard. We had to turn it over again and again, and when dark clouds came, we ran more quickly than in any PE lesson."
+      },
+      {
+        "label": "C",
+        "text": "In the late afternoon, we rode a buffalo to the river. The other children swam better than me, but they were very kind and taught me to catch small fish with my hands. People there talk to each other more often than in my building. Every evening, a neighbour came with some fruit or a story."
+      },
+      {
+        "label": "D",
+        "text": "I went home with brown arms and a bag of new rice. Now, when I leave rice in my bowl, I remember how heavy those bags were."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "harvest",
+        "pos": "n",
+        "ipa": "/ˈhɑːvɪst/",
+        "meaningVi": "vụ gặt, vụ thu hoạch",
+        "example": {
+          "ref": "A",
+          "quote": "It was harvest time"
+        }
+      },
+      {
+        "term": "combine harvester",
+        "pos": "n",
+        "meaningVi": "máy gặt đập liên hợp",
+        "example": {
+          "ref": "B",
+          "quote": "driving the combine harvester"
+        }
+      },
+      {
+        "term": "buffalo",
+        "pos": "n",
+        "ipa": "/ˈbʌfələʊ/",
+        "meaningVi": "con trâu",
+        "example": {
+          "ref": "C",
+          "quote": "we rode a buffalo"
+        }
+      },
+      {
+        "term": "yard",
+        "pos": "n",
+        "ipa": "/jɑːd/",
+        "meaningVi": "sân",
+        "example": {
+          "ref": "B",
+          "quote": "dry the rice in the yard"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "V + trạng từ-er / more + trạng từ + than",
+        "explanationVi": "So sánh hơn của trạng từ: faster, earlier; more quickly, more often. Đặc biệt: well – better.",
+        "example": {
+          "ref": "B",
+          "quote": "we ran more quickly than in any PE lesson"
+        },
+        "moreEn": "She works harder than her brother."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 2: Life in the Countryside, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u02-r-01",
+      "type": "mcq",
+      "prompt": "The writer had a relaxing week.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “I thought it would be a relaxing holiday. I was wrong!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "I thought it would be a relaxing holiday. I was wrong!"
+      }
+    },
+    {
+      "key": "g8-u02-r-02",
+      "type": "mcq",
+      "prompt": "The village children were good at swimming.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “The other children swam better than me”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "The other children swam better than me"
+      }
+    },
+    {
+      "key": "g8-u02-r-03",
+      "type": "mcq",
+      "prompt": "Why did the boys run when dark clouds came?",
+      "options": [
+        "They were in a PE lesson.",
+        "They had to save the rice.",
+        "They were afraid of the buffalo."
+      ],
+      "answer": "They had to save the rice.",
+      "explanationVi": "Đoạn B: “when dark clouds came, we ran more quickly”. Trời sắp mưa nên phải chạy thóc đang phơi.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "when dark clouds came, we ran more quickly"
+      }
+    },
+    {
+      "key": "g8-u02-r-04",
+      "type": "mcq",
+      "prompt": "What does the last sentence tell us about the writer?",
+      "options": [
+        "He can't carry heavy bags.",
+        "He doesn't like rice.",
+        "He now values rice more."
+      ],
+      "answer": "He now values rice more.",
+      "explanationVi": "Đoạn D: “I remember how heavy those bags were”. Nhớ nỗi vất vả nên không còn muốn bỏ phí cơm.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I remember how heavy those bags were"
+      }
+    },
+    {
+      "key": "g8-u02-r-05",
+      "type": "mcq",
+      "prompt": "The word “it” in “We had to turn it over” refers to ___.",
+      "options": [
+        "the rice",
+        "the yard",
+        "the harvester"
+      ],
+      "answer": "the rice",
+      "explanationVi": "Đoạn B: “We had to turn it over again and again”. “it” thay cho the rice ở câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "We had to turn it over again and again"
+      }
+    },
+    {
+      "key": "g8-u02-r-06",
+      "type": "sentence_completion",
+      "prompt": "The writer's uncle drives a combine ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "harvester"
+      ],
+      "explanationVi": "Đoạn B: “driving the combine harvester”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "driving the combine harvester"
+      }
+    },
+    {
+      "key": "g8-u02-r-07",
+      "type": "sentence_completion",
+      "prompt": "The writer learned to catch small ___ with his hands.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "fish"
+      ],
+      "explanationVi": "Đoạn C: “taught me to catch small fish with my hands”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "taught me to catch small fish with my hands"
+      }
+    }
+  ]
+}

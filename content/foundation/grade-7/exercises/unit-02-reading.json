@@ -1,0 +1,234 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 2,
+  "slug": "g7-u02-reading",
+  "title": "Đọc hiểu: Ask Dr Thao",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Ask Dr Thao",
+    "introVi": "Ba học sinh hỏi bác sĩ về sức khoẻ trên báo trường.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "“I get spots on my face. What can I do?” Hung, 7B. Dr Thao: Many teenagers have this problem. Wash your face twice a day with warm water, but don't wash it more than that. Don't touch the spots, and eat less fried food."
+      },
+      {
+        "label": "B",
+        "text": "“My eyes are always tired and red after school.” Mai, 7A. Dr Thao: You probably look at screens for too long. After every twenty minutes, look at something far away for twenty seconds. Read in good light, and use eye drops if your eyes feel dry."
+      },
+      {
+        "label": "C",
+        "text": "“I play basketball, but I'm tired after ten minutes. My friends aren't.” Tuan, 7D. Dr Thao: What did you eat for breakfast? Many students eat nothing. Your body needs energy, so have some rice, bread or eggs before school. Drink enough water too. If you still feel tired after two weeks, you should see a doctor."
+      },
+      {
+        "label": "D",
+        "text": "Do you have a question? Put it in the green box near the library. You don't have to write your full name."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "spot",
+        "pos": "n",
+        "ipa": "/spɒt/",
+        "meaningVi": "mụn",
+        "example": {
+          "ref": "A",
+          "quote": "I get spots on my face"
+        }
+      },
+      {
+        "term": "fried food",
+        "pos": "n",
+        "meaningVi": "đồ chiên rán",
+        "example": {
+          "ref": "A",
+          "quote": "eat less fried food"
+        }
+      },
+      {
+        "term": "eye drops",
+        "pos": "n",
+        "meaningVi": "thuốc nhỏ mắt",
+        "example": {
+          "ref": "B",
+          "quote": "use eye drops"
+        }
+      },
+      {
+        "term": "dry",
+        "pos": "adj",
+        "ipa": "/draɪ/",
+        "meaningVi": "khô",
+        "example": {
+          "ref": "B",
+          "quote": "if your eyes feel dry"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "V (nguyên thể) … / Don't + V …",
+        "explanationVi": "Câu mệnh lệnh để khuyên hoặc hướng dẫn, không cần chủ ngữ.",
+        "example": {
+          "ref": "A",
+          "quote": "Don't touch the spots"
+        },
+        "moreEn": "Drink more water."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 2: Healthy Living, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u02-r-01",
+      "type": "mcq",
+      "prompt": "Hung should wash his face five times a day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “Wash your face twice a day with warm water, but don't wash it more than that”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "Wash your face twice a day with warm water, but don't wash it more than that"
+      }
+    },
+    {
+      "key": "g7-u02-r-02",
+      "type": "mcq",
+      "prompt": "Mai should sometimes look at things far away.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “look at something far away for twenty seconds”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "look at something far away for twenty seconds"
+      }
+    },
+    {
+      "key": "g7-u02-r-03",
+      "type": "mcq",
+      "prompt": "What does Dr Thao think is Tuan's problem?",
+      "options": [
+        "He plays too long.",
+        "He sleeps too much.",
+        "He has no breakfast."
+      ],
+      "answer": "He has no breakfast.",
+      "explanationVi": "Đoạn C: “Many students eat nothing”. Bác sĩ hỏi Tuấn ăn sáng gì, rồi khuyên ăn trước khi đi học.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "C",
+        "quote": "Many students eat nothing"
+      }
+    },
+    {
+      "key": "g7-u02-r-04",
+      "type": "mcq",
+      "prompt": "Where can students put their questions?",
+      "options": [
+        "On the school website",
+        "In a box near the library",
+        "In Dr Thao's room"
+      ],
+      "answer": "In a box near the library",
+      "explanationVi": "Đoạn D: “Put it in the green box near the library”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "Put it in the green box near the library"
+      }
+    },
+    {
+      "key": "g7-u02-r-05",
+      "type": "mcq",
+      "prompt": "Where does this text come from?",
+      "options": [
+        "A school newspaper",
+        "A book of recipes for students",
+        "A cookery book"
+      ],
+      "answer": "A school newspaper",
+      "explanationVi": "Các câu hỏi đều của học sinh lớp 7, bác sĩ trả lời và mời gửi thêm câu hỏi.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g7-u02-r-06",
+      "type": "sentence_completion",
+      "prompt": "Mai can use eye ___ if her eyes are dry.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "drops"
+      ],
+      "explanationVi": "Đoạn B: “use eye drops if your eyes feel dry”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "use eye drops if your eyes feel dry"
+      }
+    },
+    {
+      "key": "g7-u02-r-07",
+      "type": "sentence_completion",
+      "prompt": "Tuan should see a doctor if he is still tired after two ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "weeks"
+      ],
+      "explanationVi": "Đoạn C: “If you still feel tired after two weeks”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "If you still feel tired after two weeks"
+      }
+    }
+  ]
+}

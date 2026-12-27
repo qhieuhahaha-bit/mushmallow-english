@@ -1,0 +1,270 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 7,
+  "slug": "g12-u07-reading",
+  "title": "Đọc hiểu: The photo from 2011",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The photo from 2011",
+    "introVi": "Lớp học kiểm chứng tin tức trên mạng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The photo was so shocking that it was shared forty thousand times in one night. It showed a shark swimming along a flooded street, and the caption said that it had been taken in the city that morning. In Ms Bich Van's media class, it lasted four minutes."
+      },
+      {
+        "label": "B",
+        "text": "“Before you feel anything, ask three questions,” she tells her students. “Who made this? When? How do they know?” A girl in the second row did a reverse image search and found the same shark, in the same position, in a photo of the sea from many years earlier. Somebody had cut it out and put it in the street. A boy noticed that the shop signs were in a foreign language. Another found out that it had not rained in the city that week."
+      },
+      {
+        "label": "C",
+        "text": "Ms Van used to work for a newspaper. In those days, she says, a story passed through several pairs of eyes before it reached the public. Now anybody can publish, which is a wonderful thing, and nobody has to check, which is not. False stories travel fast because they are designed as though they were fireworks: bright, loud and made to surprise. The truth is often as plain as a bus timetable."
+      },
+      {
+        "label": "D",
+        "text": "She doesn't want her students to believe nothing. People who trust nobody, she warns, are as easy to fool as people who trust everybody. So she ends each term with a different task. The class has to find a surprising story that turns out to be true, and prove it. Last term's winner was about a cat that had travelled three hundred kilometres to get home. It took six witnesses, two train tickets and a vet to convince them."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "caption",
+        "pos": "n",
+        "ipa": "/ˈkæpʃn/",
+        "meaningVi": "chú thích ảnh",
+        "example": {
+          "ref": "A",
+          "quote": "the caption said"
+        }
+      },
+      {
+        "term": "publish",
+        "pos": "v",
+        "ipa": "/ˈpʌblɪʃ/",
+        "meaningVi": "xuất bản, đăng",
+        "example": {
+          "ref": "C",
+          "quote": "Now anybody can publish"
+        }
+      },
+      {
+        "term": "witness",
+        "pos": "n",
+        "ipa": "/ˈwɪtnəs/",
+        "meaningVi": "nhân chứng",
+        "example": {
+          "ref": "D",
+          "quote": "It took six witnesses"
+        }
+      },
+      {
+        "term": "convince",
+        "pos": "v",
+        "ipa": "/kənˈvɪns/",
+        "meaningVi": "thuyết phục, làm cho tin",
+        "example": {
+          "ref": "D",
+          "quote": "to convince them"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "so + adj + that · as if / as though + S + V2/were",
+        "explanationVi": "Mệnh đề chỉ kết quả (quá… đến nỗi) và mệnh đề chỉ cách thức (như thể là).",
+        "example": {
+          "ref": "A",
+          "quote": "The photo was so shocking that it was shared forty thousand times"
+        },
+        "moreEn": "He talks as if he knew everything."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 7: The Mass Media, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u07-r-01",
+      "type": "mcq",
+      "prompt": "What does “it lasted four minutes” in paragraph A mean?",
+      "options": [
+        "The students lost interest in the photo very quickly.",
+        "The students lost interest.",
+        "The class quickly proved it was false.",
+        "The lesson was cancelled."
+      ],
+      "answer": "The class quickly proved it was false.",
+      "explanationVi": "Đoạn A: “it lasted four minutes”. Chỉ sau bốn phút, lớp đã chứng minh tấm ảnh là giả.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "it lasted four minutes"
+      }
+    },
+    {
+      "key": "g12-u07-r-02",
+      "type": "mcq",
+      "prompt": "Which clue is NOT mentioned?",
+      "options": [
+        "The shark appeared in an older photo.",
+        "The shop signs were foreign.",
+        "It hadn't rained that week.",
+        "The shark was too big."
+      ],
+      "answer": "The shark was too big.",
+      "explanationVi": "Đoạn B: “the shop signs were in a foreign language”. Không ai nói gì về kích thước con cá mập.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "the shop signs were in a foreign language"
+      }
+    },
+    {
+      "key": "g12-u07-r-03",
+      "type": "mcq",
+      "prompt": "What was Ms Van's job before teaching?",
+      "options": [
+        "She worked for a newspaper.",
+        "She was a photographer.",
+        "She took photographs for a living.",
+        "She sold fireworks."
+      ],
+      "answer": "She worked for a newspaper.",
+      "explanationVi": "Đoạn C: “Ms Van used to work for a newspaper”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Ms Van used to work for a newspaper"
+      }
+    },
+    {
+      "key": "g12-u07-r-04",
+      "type": "mcq",
+      "prompt": "Why are false stories compared to fireworks?",
+      "options": [
+        "They are dangerous to touch.",
+        "They are made to attract attention.",
+        "They are usually published at festivals and holidays.",
+        "They are used at festivals."
+      ],
+      "answer": "They are made to attract attention.",
+      "explanationVi": "Đoạn C: “bright, loud and made to surprise”. Tin giả được làm ra để gây chú ý, sáng và ồn như pháo hoa.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "bright, loud and made to surprise"
+      }
+    },
+    {
+      "key": "g12-u07-r-05",
+      "type": "mcq",
+      "prompt": "The word “plain” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "beautiful",
+        "simple and not exciting",
+        "flat land",
+        "difficult"
+      ],
+      "answer": "simple and not exciting",
+      "explanationVi": "Đoạn C: “as plain as a bus timetable”. plain = giản dị, không hấp dẫn.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "as plain as a bus timetable"
+      }
+    },
+    {
+      "key": "g12-u07-r-06",
+      "type": "mcq",
+      "prompt": "What does Ms Van think about people who trust nobody?",
+      "options": [
+        "They never use the Internet.",
+        "They are the best students.",
+        "They should be journalists.",
+        "They can be fooled too."
+      ],
+      "answer": "They can be fooled too.",
+      "explanationVi": "Đoạn D: “are as easy to fool as people who trust everybody”. Không tin ai cũng dễ bị lừa như tin tất cả mọi người.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "are as easy to fool as people who trust everybody"
+      }
+    },
+    {
+      "key": "g12-u07-r-07",
+      "type": "mcq",
+      "prompt": "What do students have to do at the end of the term?",
+      "options": [
+        "Create a false photo",
+        "Write a bus timetable",
+        "Prove a surprising true story",
+        "Find a lost cat"
+      ],
+      "answer": "Prove a surprising true story",
+      "explanationVi": "Đoạn D: “find a surprising story that turns out to be true, and prove it”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "find a surprising story that turns out to be true, and prove it"
+      }
+    },
+    {
+      "key": "g12-u07-r-08",
+      "type": "sentence_completion",
+      "prompt": "The photo showed a ___ in a flooded street.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "shark"
+      ],
+      "explanationVi": "Đoạn A: “It showed a shark swimming along a flooded street”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "It showed a shark swimming along a flooded street"
+      }
+    }
+  ]
+}

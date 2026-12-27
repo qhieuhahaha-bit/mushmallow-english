@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 8,
+  "slug": "g8-u08-reading",
+  "title": "Đọc hiểu: The shop with no shopkeeper",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The shop with no shopkeeper",
+    "introVi": "Quầy hàng tự giác bên một con đường quê.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "On a quiet road near Da Lat, there is a small wooden stall. It sells tomatoes, avocados and flowers. There is a price list, a set of scales and a tin box. But there is no shopkeeper."
+      },
+      {
+        "label": "B",
+        "text": "The stall belongs to Mr and Mrs Vinh, who have a farm nearby. They used to sell their vegetables at the open-air market. “We always spent half the day there,” Mrs Vinh says. “We were never at home when the children came back from school.” So three years ago, they built the stall. Every morning, they put fresh vegetables on it at six o'clock and then go back to work."
+      },
+      {
+        "label": "C",
+        "text": "Customers choose what they want, weigh it themselves and put the money in the box. Do people ever cheat? “Rarely,” Mr Vinh says. “Once or twice a month, some money is missing. But we often find more money than we expect. Tourists sometimes leave us little notes too.”"
+      },
+      {
+        "label": "D",
+        "text": "You can't bargain here, of course, because there's nobody to bargain with! The stall opens at six tomorrow morning, as usual. If you go there, bring some small notes. The box can't give you change."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "stall",
+        "pos": "n",
+        "ipa": "/stɔːl/",
+        "meaningVi": "quầy hàng",
+        "example": {
+          "ref": "A",
+          "quote": "a small wooden stall"
+        }
+      },
+      {
+        "term": "scales",
+        "pos": "n",
+        "meaningVi": "cái cân",
+        "example": {
+          "ref": "A",
+          "quote": "a set of scales"
+        }
+      },
+      {
+        "term": "bargain",
+        "pos": "v",
+        "ipa": "/ˈbɑːɡən/",
+        "meaningVi": "mặc cả",
+        "example": {
+          "ref": "D",
+          "quote": "You can't bargain here"
+        }
+      },
+      {
+        "term": "change",
+        "pos": "n",
+        "ipa": "/tʃeɪndʒ/",
+        "meaningVi": "tiền thối, tiền lẻ",
+        "example": {
+          "ref": "D",
+          "quote": "The box can't give you change"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + always / often / sometimes / rarely / never + V",
+        "explanationVi": "Trạng từ chỉ tần suất, xếp từ nhiều đến ít: always > often > sometimes > rarely > never.",
+        "example": {
+          "ref": "C",
+          "quote": "we often find more money than we expect"
+        },
+        "moreEn": "I rarely buy things online."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 8: Shopping, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u08-r-01",
+      "type": "mcq",
+      "prompt": "Mr and Mrs Vinh stay at the stall all day.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “then go back to work”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "then go back to work"
+      }
+    },
+    {
+      "key": "g8-u08-r-02",
+      "type": "mcq",
+      "prompt": "Some customers pay too much.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “we often find more money than we expect”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "we often find more money than we expect"
+      }
+    },
+    {
+      "key": "g8-u08-r-03",
+      "type": "mcq",
+      "prompt": "Why did they open the stall?",
+      "options": [
+        "To meet tourists",
+        "To have more time at home",
+        "To sell things at higher prices"
+      ],
+      "answer": "To have more time at home",
+      "explanationVi": "Đoạn B: “We were never at home when the children came back from school”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "We were never at home when the children came back from school"
+      }
+    },
+    {
+      "key": "g8-u08-r-04",
+      "type": "mcq",
+      "prompt": "Why can't customers bargain at the stall?",
+      "options": [
+        "There is no seller.",
+        "There is no price list.",
+        "The prices are low."
+      ],
+      "answer": "There is no seller.",
+      "explanationVi": "Đoạn D: “because there's nobody to bargain with!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "because there's nobody to bargain with!"
+      }
+    },
+    {
+      "key": "g8-u08-r-05",
+      "type": "mcq",
+      "prompt": "The word “cheat” in paragraph C means ___.",
+      "options": [
+        "come late",
+        "buy too much",
+        "not pay honestly"
+      ],
+      "answer": "not pay honestly",
+      "explanationVi": "Đoạn C: “Do people ever cheat?” cheat = gian lận; ở đây là lấy hàng mà không trả đủ tiền.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Do people ever cheat?"
+      }
+    },
+    {
+      "key": "g8-u08-r-06",
+      "type": "sentence_completion",
+      "prompt": "Customers put the money in a tin ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "box"
+      ],
+      "explanationVi": "Đoạn C: “put the money in the box”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "put the money in the box"
+      }
+    },
+    {
+      "key": "g8-u08-r-07",
+      "type": "sentence_completion",
+      "prompt": "The stall opens at ___ o'clock in the morning.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "six",
+        "6"
+      ],
+      "explanationVi": "Đoạn D: “The stall opens at six tomorrow morning”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "The stall opens at six tomorrow morning"
+      }
+    }
+  ]
+}

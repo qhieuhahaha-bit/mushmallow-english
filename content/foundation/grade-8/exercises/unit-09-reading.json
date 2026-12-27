@@ -1,0 +1,238 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 9,
+  "slug": "g8-u09-reading",
+  "title": "Đọc hiểu: The night of the flood",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The night of the flood",
+    "introVi": "Một cậu bé kể lại đêm nước lũ lên.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "At nine o'clock that night, I was doing my homework, and my mother was listening to the weather forecast. It was raining heavily, as it was the day before. Suddenly, the lights went out."
+      },
+      {
+        "label": "B",
+        "text": "My grandfather opened the front door. Water was coming into the yard. “We must go upstairs now,” he said quietly. While my parents were carrying rice and blankets, I put my schoolbooks, some water and a torch into my backpack. Our emergency kit was already there. My grandfather always prepares it before the storm season. We used to laugh at him for that."
+      },
+      {
+        "label": "C",
+        "text": "By midnight, the water was one metre deep in our living room. We sat on the roof and waited. My little sister was crying, so my grandfather told her stories about the big flood of his childhood. At five in the morning, we heard an engine. A rescue boat was moving slowly along our street. It wasn't a street any more. It was a river."
+      },
+      {
+        "label": "D",
+        "text": "Nobody in my family was hurt. We lost our TV and our chairs, but we still have the photos my mother put in a plastic bag. This year, I'm preparing the emergency kit with my grandfather. I don't laugh any more."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "weather forecast",
+        "pos": "n",
+        "meaningVi": "dự báo thời tiết",
+        "example": {
+          "ref": "A",
+          "quote": "listening to the weather forecast"
+        }
+      },
+      {
+        "term": "emergency kit",
+        "pos": "n",
+        "meaningVi": "bộ đồ dùng khẩn cấp",
+        "example": {
+          "ref": "B",
+          "quote": "Our emergency kit"
+        }
+      },
+      {
+        "term": "rescue",
+        "pos": "n",
+        "ipa": "/ˈreskjuː/",
+        "meaningVi": "cứu hộ",
+        "example": {
+          "ref": "C",
+          "quote": "A rescue boat"
+        }
+      },
+      {
+        "term": "prepare",
+        "pos": "v",
+        "ipa": "/prɪˈpeə(r)/",
+        "meaningVi": "chuẩn bị",
+        "example": {
+          "ref": "B",
+          "quote": "My grandfather always prepares it"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + was / were + V-ing (while / when)",
+        "explanationVi": "Quá khứ tiếp diễn: việc đang diễn ra tại một thời điểm trong quá khứ.",
+        "example": {
+          "ref": "B",
+          "quote": "While my parents were carrying rice and blankets"
+        },
+        "moreEn": "I was sleeping when the storm came."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 9: Natural Disasters, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u09-r-01",
+      "type": "mcq",
+      "prompt": "The family had an emergency kit before the flood.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “My grandfather always prepares it before the storm season”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "My grandfather always prepares it before the storm season"
+      }
+    },
+    {
+      "key": "g8-u09-r-02",
+      "type": "mcq",
+      "prompt": "The boy's sister was hurt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn D: “Nobody in my family was hurt”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "D",
+        "quote": "Nobody in my family was hurt"
+      }
+    },
+    {
+      "key": "g8-u09-r-03",
+      "type": "mcq",
+      "prompt": "What was the boy doing when the lights went out?",
+      "options": [
+        "Listening to the forecast",
+        "Carrying blankets",
+        "His homework"
+      ],
+      "answer": "His homework",
+      "explanationVi": "Đoạn A: “I was doing my homework”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "I was doing my homework"
+      }
+    },
+    {
+      "key": "g8-u09-r-04",
+      "type": "mcq",
+      "prompt": "Why did the grandfather tell stories?",
+      "options": [
+        "It was his birthday.",
+        "The little girl was crying.",
+        "The boy asked him to tell a story about the flood."
+      ],
+      "answer": "The little girl was crying.",
+      "explanationVi": "Đoạn C: “My little sister was crying, so my grandfather told her stories”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "My little sister was crying, so my grandfather told her stories"
+      }
+    },
+    {
+      "key": "g8-u09-r-05",
+      "type": "mcq",
+      "prompt": "Why doesn't the boy laugh any more?",
+      "options": [
+        "He knows the kit is important.",
+        "He lost his photos.",
+        "He is angry with his grandfather."
+      ],
+      "answer": "He knows the kit is important.",
+      "explanationVi": "Đoạn D: “I don't laugh any more”. Sau trận lũ, cậu hiểu việc ông chuẩn bị sẵn đồ khẩn cấp là rất cần.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I don't laugh any more"
+      }
+    },
+    {
+      "key": "g8-u09-r-06",
+      "type": "sentence_completion",
+      "prompt": "The family waited on the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "roof"
+      ],
+      "explanationVi": "Đoạn C: “We sat on the roof and waited”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "We sat on the roof and waited"
+      }
+    },
+    {
+      "key": "g8-u09-r-07",
+      "type": "sentence_completion",
+      "prompt": "A rescue ___ came at five in the morning.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "boat"
+      ],
+      "explanationVi": "Đoạn C: “A rescue boat was moving slowly along our street”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "A rescue boat was moving slowly along our street"
+      }
+    }
+  ]
+}

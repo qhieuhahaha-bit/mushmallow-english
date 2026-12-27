@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 4,
+  "slug": "g6-u04-reading",
+  "title": "Đọc hiểu: Old street, new street",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Old street, new street",
+    "introVi": "Bạn Tú so sánh hai khu phố mình từng sống.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Last month, my family moved from Lantern Street to a new neighbourhood. The two places are very different."
+      },
+      {
+        "label": "B",
+        "text": "Lantern Street is in the old part of the town. It's narrow and noisy, and the houses are small. But there are great food stalls there, and everybody knows everybody. The market is only two minutes from our old house."
+      },
+      {
+        "label": "C",
+        "text": "Our new neighbourhood is more modern. The streets are wider and quieter, and the air is cleaner. There is a big park with a lake, and I can ride my bike there. My new school is closer too. However, the shops are more expensive, and I don't know many people yet."
+      },
+      {
+        "label": "D",
+        "text": "Which place is better? My parents like the new one. I like the park, but every Saturday I take the bus to Lantern Street. I eat noodles at Mrs Ba's stall and play football with my old friends."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "narrow",
+        "pos": "adj",
+        "ipa": "/ˈnærəʊ/",
+        "meaningVi": "hẹp",
+        "example": {
+          "ref": "B",
+          "quote": "It's narrow and noisy"
+        }
+      },
+      {
+        "term": "food stall",
+        "pos": "n",
+        "meaningVi": "quầy bán đồ ăn",
+        "example": {
+          "ref": "B",
+          "quote": "great food stalls"
+        }
+      },
+      {
+        "term": "modern",
+        "pos": "adj",
+        "ipa": "/ˈmɒdn/",
+        "meaningVi": "hiện đại",
+        "example": {
+          "ref": "C",
+          "quote": "more modern"
+        }
+      },
+      {
+        "term": "expensive",
+        "pos": "adj",
+        "ipa": "/ɪkˈspensɪv/",
+        "meaningVi": "đắt",
+        "example": {
+          "ref": "C",
+          "quote": "the shops are more expensive"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "tính từ ngắn + -er / more + tính từ dài",
+        "explanationVi": "So sánh hơn. Tính từ ngắn thêm -er, tính từ dài dùng more.",
+        "example": {
+          "ref": "C",
+          "quote": "The streets are wider and quieter"
+        },
+        "moreEn": "This park is bigger than that one."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 4: My Neighbourhood, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u04-r-01",
+      "type": "mcq",
+      "prompt": "The streets in the new neighbourhood are wide.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “The streets are wider and quieter”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "C",
+        "quote": "The streets are wider and quieter"
+      }
+    },
+    {
+      "key": "g6-u04-r-02",
+      "type": "mcq",
+      "prompt": "Tu knows a lot of people in his new neighbourhood.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “I don't know many people yet”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "I don't know many people yet"
+      }
+    },
+    {
+      "key": "g6-u04-r-03",
+      "type": "mcq",
+      "prompt": "What is good about Lantern Street?",
+      "options": [
+        "The food",
+        "The clean air",
+        "The big houses"
+      ],
+      "answer": "The food",
+      "explanationVi": "Đoạn B: “there are great food stalls there”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "there are great food stalls there"
+      }
+    },
+    {
+      "key": "g6-u04-r-04",
+      "type": "mcq",
+      "prompt": "How does Tu go to Lantern Street on Saturdays?",
+      "options": [
+        "On foot",
+        "By bike",
+        "By bus"
+      ],
+      "answer": "By bus",
+      "explanationVi": "Đoạn D: “every Saturday I take the bus to Lantern Street”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "every Saturday I take the bus to Lantern Street"
+      }
+    },
+    {
+      "key": "g6-u04-r-05",
+      "type": "mcq",
+      "prompt": "The word “modern” in paragraph C is opposite in meaning to ___.",
+      "options": [
+        "quiet",
+        "old",
+        "clean"
+      ],
+      "answer": "old",
+      "explanationVi": "Đoạn C: “Our new neighbourhood is more modern”. modern (hiện đại) trái nghĩa với old (cũ).",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Our new neighbourhood is more modern"
+      }
+    },
+    {
+      "key": "g6-u04-r-06",
+      "type": "sentence_completion",
+      "prompt": "In the new neighbourhood, Tu can ride his bike in the ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "park"
+      ],
+      "explanationVi": "Đoạn C: “There is a big park with a lake, and I can ride my bike there”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "There is a big park with a lake, and I can ride my bike there"
+      }
+    },
+    {
+      "key": "g6-u04-r-07",
+      "type": "sentence_completion",
+      "prompt": "Things in the new shops are more ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "expensive"
+      ],
+      "explanationVi": "Đoạn C: “the shops are more expensive”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the shops are more expensive"
+      }
+    }
+  ]
+}

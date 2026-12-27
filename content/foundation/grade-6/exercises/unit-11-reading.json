@@ -1,0 +1,235 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 11,
+  "slug": "g6-u11-reading",
+  "title": "Đọc hiểu: The lunch box class",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The lunch box class",
+    "introVi": "Lớp 6C giảm rác ở căng tin như thế nào.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Every day, the students of Class 6C bought lunch in plastic boxes. After lunch, the rubbish bin was always full. One day, their teacher counted the boxes: thirty-five in one day!"
+      },
+      {
+        "label": "B",
+        "text": "“If we do this every day, we will throw away more than seven hundred boxes in a month,” she said. The class was surprised. They talked about it and had an idea."
+      },
+      {
+        "label": "C",
+        "text": "Now every student has a reusable lunch box and a bottle. They wash them at school after lunch. The class also has three boxes in the corner: one for paper, one for cans and one for glass. Once a month, they sell the paper and the cans, and they buy plants for the school yard."
+      },
+      {
+        "label": "D",
+        "text": "Other classes are interested too. “If every class does the same, our school will be much greener,” says Linh, the class monitor. “It's easy. You only need a box and five minutes to wash it.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "rubbish",
+        "pos": "n",
+        "ipa": "/ˈrʌbɪʃ/",
+        "meaningVi": "rác",
+        "example": {
+          "ref": "A",
+          "quote": "the rubbish bin"
+        }
+      },
+      {
+        "term": "throw away",
+        "pos": "v",
+        "meaningVi": "vứt đi",
+        "example": {
+          "ref": "B",
+          "quote": "we will throw away"
+        }
+      },
+      {
+        "term": "reusable",
+        "pos": "adj",
+        "ipa": "/ˌriːˈjuːzəbl/",
+        "meaningVi": "có thể dùng lại",
+        "example": {
+          "ref": "C",
+          "quote": "a reusable lunch box"
+        }
+      },
+      {
+        "term": "can",
+        "pos": "n",
+        "ipa": "/kæn/",
+        "meaningVi": "lon",
+        "example": {
+          "ref": "C",
+          "quote": "one for cans"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "If + S + V (hiện tại đơn), S + will + V",
+        "explanationVi": "Câu điều kiện loại 1: việc có thể xảy ra trong tương lai.",
+        "example": {
+          "ref": "D",
+          "quote": "If every class does the same, our school will be much greener"
+        },
+        "moreEn": "If we plant trees, the air will be cleaner."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 11: Our Greener World, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u11-r-01",
+      "type": "mcq",
+      "prompt": "Class 6C still buys lunch in plastic boxes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “Now every student has a reusable lunch box”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "C",
+        "quote": "Now every student has a reusable lunch box"
+      }
+    },
+    {
+      "key": "g6-u11-r-02",
+      "type": "mcq",
+      "prompt": "The students wash their lunch boxes at school.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “They wash them at school after lunch”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "They wash them at school after lunch"
+      }
+    },
+    {
+      "key": "g6-u11-r-03",
+      "type": "mcq",
+      "prompt": "What did the teacher count?",
+      "options": [
+        "Students",
+        "Bottles",
+        "Plastic boxes"
+      ],
+      "answer": "Plastic boxes",
+      "explanationVi": "Đoạn A: “their teacher counted the boxes”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "their teacher counted the boxes"
+      }
+    },
+    {
+      "key": "g6-u11-r-04",
+      "type": "mcq",
+      "prompt": "The word “reusable” in paragraph C means ___.",
+      "options": [
+        "we use it once and throw it away",
+        "we can use it many times",
+        "we must throw it away"
+      ],
+      "answer": "we can use it many times",
+      "explanationVi": "Đoạn C: “a reusable lunch box and a bottle”. re- (lại) + use (dùng) + -able (có thể): có thể dùng lại nhiều lần.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "a reusable lunch box and a bottle"
+      }
+    },
+    {
+      "key": "g6-u11-r-05",
+      "type": "mcq",
+      "prompt": "What is the best title for the text?",
+      "options": [
+        "Less rubbish at lunchtime",
+        "The best food for students",
+        "How to grow plants"
+      ],
+      "answer": "Less rubbish at lunchtime",
+      "explanationVi": "Bài kể cách lớp 6C giảm rác sau bữa trưa.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-u11-r-06",
+      "type": "sentence_completion",
+      "prompt": "The class sells paper and ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "cans"
+      ],
+      "explanationVi": "Đoạn C: “they sell the paper and the cans”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "they sell the paper and the cans"
+      }
+    },
+    {
+      "key": "g6-u11-r-07",
+      "type": "sentence_completion",
+      "prompt": "They use the money to buy ___ for the school yard.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "plants"
+      ],
+      "explanationVi": "Đoạn C: “they buy plants for the school yard”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "they buy plants for the school yard"
+      }
+    }
+  ]
+}

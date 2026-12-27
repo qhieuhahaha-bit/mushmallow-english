@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 9,
+  "slug": "g6-u09-reading",
+  "title": "Đọc hiểu: Postcards from Tom",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Postcards from Tom",
+    "introVi": "Tom đi vòng quanh thế giới và gửi bưu thiếp cho em gái.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Paris, 3 July. Dear Lily, we are in France! Yesterday we went up the Eiffel Tower. The view was fantastic, but there were too many people. We waited for two hours! Today it's raining, so we're drinking hot chocolate in a café."
+      },
+      {
+        "label": "B",
+        "text": "Tokyo, 9 July. Dear Lily, Tokyo is very big and very clean. The trains are always on time. The people are polite, and the food is delicious. I bought you a small cat. Don't worry, it isn't a real one! Its left hand moves up and down."
+      },
+      {
+        "label": "C",
+        "text": "Sydney, 15 July. Dear Lily, it's winter here, but it's sunny. This morning we saw the famous Opera House and took a boat trip. Dad lost his hat in the water! Our hotel is near the beach, but it's too cold to swim."
+      },
+      {
+        "label": "D",
+        "text": "Our holiday is nearly over. I love these cities, but I miss my own bed, and I miss you too, little sister. See you on Sunday! Tom"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "view",
+        "pos": "n",
+        "ipa": "/vjuː/",
+        "meaningVi": "quang cảnh nhìn từ một nơi",
+        "example": {
+          "ref": "A",
+          "quote": "The view was fantastic"
+        }
+      },
+      {
+        "term": "on time",
+        "pos": "adv",
+        "meaningVi": "đúng giờ",
+        "example": {
+          "ref": "B",
+          "quote": "The trains are always on time"
+        }
+      },
+      {
+        "term": "polite",
+        "pos": "adj",
+        "ipa": "/pəˈlaɪt/",
+        "meaningVi": "lịch sự",
+        "example": {
+          "ref": "B",
+          "quote": "The people are polite"
+        }
+      },
+      {
+        "term": "delicious",
+        "pos": "adj",
+        "ipa": "/dɪˈlɪʃəs/",
+        "meaningVi": "rất ngon",
+        "example": {
+          "ref": "B",
+          "quote": "the food is delicious"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "my / your / its / our / their + danh từ",
+        "explanationVi": "Tính từ sở hữu đứng trước danh từ. Its (của nó) khác it's (= it is).",
+        "example": {
+          "ref": "B",
+          "quote": "Its left hand moves up and down"
+        },
+        "moreEn": "Our hotel is small."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 9: Cities of the World, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u09-r-01",
+      "type": "mcq",
+      "prompt": "Tom waited for a long time at the Eiffel Tower.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “We waited for two hours!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "We waited for two hours!"
+      }
+    },
+    {
+      "key": "g6-u09-r-02",
+      "type": "mcq",
+      "prompt": "Tom bought a real cat in Tokyo.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “it isn't a real one!”",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "it isn't a real one!"
+      }
+    },
+    {
+      "key": "g6-u09-r-03",
+      "type": "mcq",
+      "prompt": "What was the weather like in Paris on 3 July?",
+      "options": [
+        "Rainy",
+        "Snowy",
+        "Sunny"
+      ],
+      "answer": "Rainy",
+      "explanationVi": "Đoạn A: “Today it's raining”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "Today it's raining"
+      }
+    },
+    {
+      "key": "g6-u09-r-04",
+      "type": "mcq",
+      "prompt": "Why didn't they swim in Sydney?",
+      "options": [
+        "There were too many people.",
+        "It was cold.",
+        "The beach was far."
+      ],
+      "answer": "It was cold.",
+      "explanationVi": "Đoạn C: “it's too cold to swim”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "it's too cold to swim"
+      }
+    },
+    {
+      "key": "g6-u09-r-05",
+      "type": "mcq",
+      "prompt": "Who is Lily?",
+      "options": [
+        "A friend in Sydney",
+        "Tom's mother",
+        "Tom's sister"
+      ],
+      "answer": "Tom's sister",
+      "explanationVi": "Đoạn D: “I miss you too, little sister”. Tom gọi Lily là little sister (em gái).",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I miss you too, little sister"
+      }
+    },
+    {
+      "key": "g6-u09-r-06",
+      "type": "sentence_completion",
+      "prompt": "In Tokyo, the ___ are always on time.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "trains"
+      ],
+      "explanationVi": "Đoạn B: “The trains are always on time”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The trains are always on time"
+      }
+    },
+    {
+      "key": "g6-u09-r-07",
+      "type": "sentence_completion",
+      "prompt": "In Sydney, Tom's dad lost his ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "hat"
+      ],
+      "explanationVi": "Đoạn C: “Dad lost his hat in the water”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Dad lost his hat in the water"
+      }
+    }
+  ]
+}

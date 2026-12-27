@@ -1,0 +1,231 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g6",
+  "unit": 1,
+  "slug": "g6-u01-reading",
+  "title": "Đọc hiểu: A school in the forest",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "A school in the forest",
+    "introVi": "Bạn Lam kể về ngôi trường nội trú nhỏ gần rừng.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "My name is Lam, and I'm eleven years old. My new school is in a small valley near a forest. It's a boarding school, so I live there from Monday to Friday and go home at the weekend."
+      },
+      {
+        "label": "B",
+        "text": "Our school has only eight classrooms, but it has a big garden. We grow vegetables there and eat them for lunch. My favourite subject is science because we often have lessons outside. We look at trees and insects, and we draw them in our notebooks."
+      },
+      {
+        "label": "C",
+        "text": "In the evening, I usually do my homework in the library. Then I play chess with Nam, my roommate. He is quiet and very clever, so he always wins! I sometimes miss my family, but I'm happy here."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "boarding school",
+        "pos": "n",
+        "meaningVi": "trường nội trú",
+        "example": {
+          "ref": "A",
+          "quote": "a boarding school"
+        }
+      },
+      {
+        "term": "grow",
+        "pos": "v",
+        "ipa": "/ɡrəʊ/",
+        "meaningVi": "trồng",
+        "example": {
+          "ref": "B",
+          "quote": "We grow vegetables there"
+        }
+      },
+      {
+        "term": "insect",
+        "pos": "n",
+        "ipa": "/ˈɪnsekt/",
+        "meaningVi": "côn trùng",
+        "example": {
+          "ref": "B",
+          "quote": "trees and insects"
+        }
+      },
+      {
+        "term": "miss",
+        "pos": "v",
+        "ipa": "/mɪs/",
+        "meaningVi": "nhớ (ai đó)",
+        "example": {
+          "ref": "C",
+          "quote": "I sometimes miss my family"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "S + always / usually / sometimes + V",
+        "explanationVi": "Trạng từ chỉ tần suất đứng trước động từ thường, sau động từ be.",
+        "example": {
+          "ref": "C",
+          "quote": "I usually do my homework in the library"
+        },
+        "moreEn": "She sometimes walks to school."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 6 (NXB Giáo dục Việt Nam), Unit 1: My New School, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g6-u01-r-01",
+      "type": "mcq",
+      "prompt": "Lam sleeps at home every night.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn A: “I live there from Monday to Friday”. Lam chỉ về nhà cuối tuần.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "I live there from Monday to Friday"
+      }
+    },
+    {
+      "key": "g6-u01-r-02",
+      "type": "mcq",
+      "prompt": "The students eat vegetables from the school garden.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “We grow vegetables there and eat them for lunch”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "We grow vegetables there and eat them for lunch"
+      }
+    },
+    {
+      "key": "g6-u01-r-03",
+      "type": "mcq",
+      "prompt": "Why does Lam like science?",
+      "options": [
+        "They often study outside.",
+        "The teacher tells them funny stories.",
+        "There is no homework."
+      ],
+      "answer": "They often study outside.",
+      "explanationVi": "Đoạn B: “because we often have lessons outside”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "because we often have lessons outside"
+      }
+    },
+    {
+      "key": "g6-u01-r-04",
+      "type": "mcq",
+      "prompt": "The word “He” in paragraph C refers to ___.",
+      "options": [
+        "the teacher",
+        "Lam",
+        "Nam"
+      ],
+      "answer": "Nam",
+      "explanationVi": "Đoạn C: “He is quiet and very clever”. “He” thay cho Nam, bạn cùng phòng vừa được nhắc ở câu trước.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "He is quiet and very clever"
+      }
+    },
+    {
+      "key": "g6-u01-r-05",
+      "type": "mcq",
+      "prompt": "What is the text mainly about?",
+      "options": [
+        "The animals in the forest",
+        "Lam's life at his new school",
+        "How Lam learned to play chess with Nam"
+      ],
+      "answer": "Lam's life at his new school",
+      "explanationVi": "Cả ba đoạn đều nói về trường mới và một ngày của Lam ở đó.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3
+    },
+    {
+      "key": "g6-u01-r-06",
+      "type": "sentence_completion",
+      "prompt": "In the evening, Lam plays ___ with his roommate.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "chess"
+      ],
+      "explanationVi": "Đoạn C: “I play chess with Nam”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "I play chess with Nam"
+      }
+    },
+    {
+      "key": "g6-u01-r-07",
+      "type": "sentence_completion",
+      "prompt": "The school is near a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "forest"
+      ],
+      "explanationVi": "Đoạn A: “in a small valley near a forest”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "in a small valley near a forest"
+      }
+    }
+  ]
+}

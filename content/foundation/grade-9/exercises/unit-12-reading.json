@@ -1,0 +1,242 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g9",
+  "unit": 12,
+  "slug": "g9-u12-reading",
+  "title": "Đọc hiểu: Two doors",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Two doors",
+    "introVi": "Hai chị em sinh đôi chọn hai con đường khác nhau.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Hai Yen and Hai Au are twins, and people often can't tell them apart. But when they finished Grade 9, they walked through two different doors."
+      },
+      {
+        "label": "B",
+        "text": "Yen went to a grammar school because she wanted to become a surgeon. The work is hard, and she will study for at least ten more years. Although she sometimes feels tired, she never doubts her choice. “When I was eight, a doctor saved our father's hand,” she says. “I still remember her face.”"
+      },
+      {
+        "label": "C",
+        "text": "Au chose a vocational school. She enjoys working with her hands, so she is training to be a mechanic. There are only two girls in her class. Some relatives thought it was a bad idea, but Au didn't listen. She already earns some money because the school sends students to work in a real garage twice a week. Last month, she repaired an old motorbike so well that the owner offered her a job."
+      },
+      {
+        "label": "D",
+        "text": "Their father keeps two pictures in his wallet. One shows Yen in a white coat, and the other shows Au in blue overalls. “People ask me which daughter is more successful,” he says. “I tell them that one will fix people and the other will fix everything else.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "surgeon",
+        "pos": "n",
+        "ipa": "/ˈsɜːdʒən/",
+        "meaningVi": "bác sĩ phẫu thuật",
+        "example": {
+          "ref": "B",
+          "quote": "become a surgeon"
+        }
+      },
+      {
+        "term": "vocational school",
+        "pos": "n",
+        "meaningVi": "trường nghề",
+        "example": {
+          "ref": "C",
+          "quote": "Au chose a vocational school"
+        }
+      },
+      {
+        "term": "mechanic",
+        "pos": "n",
+        "ipa": "/məˈkænɪk/",
+        "meaningVi": "thợ máy",
+        "example": {
+          "ref": "C",
+          "quote": "training to be a mechanic"
+        }
+      },
+      {
+        "term": "wallet",
+        "pos": "n",
+        "ipa": "/ˈwɒlɪt/",
+        "meaningVi": "cái ví",
+        "example": {
+          "ref": "D",
+          "quote": "two pictures in his wallet"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "so + tính từ / trạng từ + that + S + V",
+        "explanationVi": "Mệnh đề chỉ kết quả: quá… đến nỗi…",
+        "example": {
+          "ref": "C",
+          "quote": "she repaired an old motorbike so well that the owner offered her a job"
+        },
+        "moreEn": "He was so tired that he fell asleep."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 9 (NXB Giáo dục Việt Nam), Unit 12: Career Choices, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g9-u12-r-01",
+      "type": "mcq",
+      "prompt": "The twins look very similar.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn A: “people often can't tell them apart”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "A",
+        "quote": "people often can't tell them apart"
+      }
+    },
+    {
+      "key": "g9-u12-r-02",
+      "type": "mcq",
+      "prompt": "Many girls study in Au's class.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn C: “There are only two girls in her class”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "There are only two girls in her class"
+      }
+    },
+    {
+      "key": "g9-u12-r-03",
+      "type": "mcq",
+      "prompt": "Why does Yen want to be a surgeon?",
+      "options": [
+        "It is an easy job.",
+        "Her relatives told her to.",
+        "She wants to work with her sister.",
+        "A doctor once helped her father."
+      ],
+      "answer": "A doctor once helped her father.",
+      "explanationVi": "Đoạn B: “a doctor saved our father's hand”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "a doctor saved our father's hand"
+      }
+    },
+    {
+      "key": "g9-u12-r-04",
+      "type": "mcq",
+      "prompt": "What does the father think about his daughters?",
+      "options": [
+        "Yen is more successful.",
+        "They should work together.",
+        "He is proud of both.",
+        "Au made a bad choice."
+      ],
+      "answer": "He is proud of both.",
+      "explanationVi": "Đoạn D: “one will fix people and the other will fix everything else”. Ông không so sánh hơn kém, mà thấy cả hai đều giỏi theo cách riêng.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "one will fix people and the other will fix everything else"
+      }
+    },
+    {
+      "key": "g9-u12-r-05",
+      "type": "mcq",
+      "prompt": "The word “doubts” in paragraph B is closest in meaning to ___.",
+      "options": [
+        "feels unsure about",
+        "is proud of",
+        "remembers",
+        "talks about"
+      ],
+      "answer": "feels unsure about",
+      "explanationVi": "Đoạn B: “she never doubts her choice”. doubt = nghi ngờ, không chắc chắn.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "she never doubts her choice"
+      }
+    },
+    {
+      "key": "g9-u12-r-06",
+      "type": "sentence_completion",
+      "prompt": "Au works in a real ___ twice a week.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "garage"
+      ],
+      "explanationVi": "Đoạn C: “work in a real garage twice a week”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "work in a real garage twice a week"
+      }
+    },
+    {
+      "key": "g9-u12-r-07",
+      "type": "sentence_completion",
+      "prompt": "The owner of the motorbike offered Au a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "job"
+      ],
+      "explanationVi": "Đoạn C: “the owner offered her a job”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "the owner offered her a job"
+      }
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 3,
+  "slug": "g11-u03-reading",
+  "title": "Đọc hiểu: The street that drinks water",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The street that drinks water",
+    "introVi": "Thành phố “bọt biển”: để nước mưa thấm xuống đất.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When heavy rain falls on a forest, most of the water sinks into the soil. When it falls on a city, it has nowhere to go. Concrete and asphalt cannot drink. The result looks familiar to anyone who has pushed a motorbike through a flooded street."
+      },
+      {
+        "label": "B",
+        "text": "For a century, engineers tried to solve the problem with bigger pipes. Now some of them are thinking in the opposite direction. In a “sponge city”, the idea is to slow the water down and keep it. Pavements are made of materials with tiny holes. Roofs become gardens. Parks are designed lower than the streets around them, so that they can turn into small lakes after a storm and become parks again two days later."
+      },
+      {
+        "label": "C",
+        "text": "The Chinese landscape architect Yu Kongjian, who grew up in a farming village, helped to make the idea popular. Farmers, he said, had always known how to live with water. The approach seems simple, but it isn't cheap, and it doesn't stop every flood. Extremely heavy storms can still be too much for it. It works best together with good pipes and good planning."
+      },
+      {
+        "label": "D",
+        "text": "There are other benefits, however. Streets with trees and wet soil feel cooler in summer, and the stored rainwater can be used for plants. In one neighbourhood, residents complained about losing twenty parking spaces to a rain garden. A year later, they were asked if they wanted the parking spaces back. Most of them said no. The garden, they explained, sounded better than cars: it was full of frogs."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "sink",
+        "pos": "v",
+        "ipa": "/sɪŋk/",
+        "meaningVi": "thấm xuống, chìm",
+        "example": {
+          "ref": "A",
+          "quote": "sinks into the soil"
+        }
+      },
+      {
+        "term": "concrete",
+        "pos": "n",
+        "ipa": "/ˈkɒŋkriːt/",
+        "meaningVi": "bê tông",
+        "example": {
+          "ref": "A",
+          "quote": "Concrete and asphalt cannot drink"
+        }
+      },
+      {
+        "term": "resident",
+        "pos": "n",
+        "ipa": "/ˈrezɪdənt/",
+        "meaningVi": "cư dân",
+        "example": {
+          "ref": "D",
+          "quote": "residents complained"
+        }
+      },
+      {
+        "term": "material",
+        "pos": "n",
+        "ipa": "/məˈtɪəriəl/",
+        "meaningVi": "vật liệu",
+        "example": {
+          "ref": "B",
+          "quote": "materials with tiny holes"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "look / feel / seem / sound + tính từ",
+        "explanationVi": "Động từ nối (linking verbs) đi với tính từ, không đi với trạng từ, và thường không dùng ở thì tiếp diễn.",
+        "example": {
+          "ref": "D",
+          "quote": "Streets with trees and wet soil feel cooler in summer"
+        },
+        "moreEn": "The plan sounds interesting."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 3: Cities of the Future, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      },
+      {
+        "title": "Scientific American – Sponge cities",
+        "url": "https://www.scientificamerican.com/article/sponge-cities-can-limit-urban-floods-and-droughts/"
+      },
+      {
+        "title": "TCLF – About Kongjian Yu",
+        "url": "https://tclf.org/about-kongjian-yu"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u03-r-01",
+      "type": "mcq",
+      "prompt": "What is the passage mainly about?",
+      "options": [
+        "Why frogs live in cities",
+        "A way for cities to manage rainwater",
+        "How to build bigger pipes",
+        "The life of a Chinese architect"
+      ],
+      "answer": "A way for cities to manage rainwater",
+      "explanationVi": "Cả bài giải thích ý tưởng thành phố bọt biển, hạn chế và lợi ích.",
+      "skillTags": [
+        "reading.main_idea"
+      ],
+      "difficulty": 3,
+      "group": "Choose the correct answer."
+    },
+    {
+      "key": "g11-u03-r-02",
+      "type": "mcq",
+      "prompt": "Why do cities flood easily?",
+      "options": [
+        "Water can't go into the ground.",
+        "It rains more there than in forests.",
+        "People use too much water.",
+        "There are too many parks."
+      ],
+      "answer": "Water can't go into the ground.",
+      "explanationVi": "Đoạn A: “Concrete and asphalt cannot drink”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "A",
+        "quote": "Concrete and asphalt cannot drink"
+      }
+    },
+    {
+      "key": "g11-u03-r-03",
+      "type": "mcq",
+      "prompt": "What happens to parks in a sponge city after a storm?",
+      "options": [
+        "They are closed until the next rainy season.",
+        "They are closed for a year.",
+        "They hold water for a short time.",
+        "They become parking spaces."
+      ],
+      "answer": "They hold water for a short time.",
+      "explanationVi": "Đoạn B: “they can turn into small lakes after a storm”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "they can turn into small lakes after a storm"
+      }
+    },
+    {
+      "key": "g11-u03-r-04",
+      "type": "mcq",
+      "prompt": "The word “approach” in paragraph C is closest in meaning to ___.",
+      "options": [
+        "road",
+        "price",
+        "arrival",
+        "method"
+      ],
+      "answer": "method",
+      "explanationVi": "Đoạn C: “The approach seems simple”. approach = cách tiếp cận, phương pháp.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "The approach seems simple"
+      }
+    },
+    {
+      "key": "g11-u03-r-05",
+      "type": "mcq",
+      "prompt": "Which is NOT mentioned as a benefit of sponge cities?",
+      "options": [
+        "They can reduce flooding.",
+        "They create more parking spaces.",
+        "They make streets cooler.",
+        "They store water for plants."
+      ],
+      "answer": "They create more parking spaces.",
+      "explanationVi": "Đoạn D: “losing twenty parking spaces to a rain garden”. Người dân mất chỗ đỗ xe chứ không được thêm.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "losing twenty parking spaces to a rain garden"
+      }
+    },
+    {
+      "key": "g11-u03-r-06",
+      "type": "mcq",
+      "prompt": "How did the residents' opinion change?",
+      "options": [
+        "They decided to move away.",
+        "They asked for more roads.",
+        "They came to like the garden.",
+        "They wanted a larger car park in the street."
+      ],
+      "answer": "They came to like the garden.",
+      "explanationVi": "Đoạn D: “Most of them said no”. Ban đầu họ phàn nàn, một năm sau lại không muốn đổi khu vườn lấy chỗ đỗ xe.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "Most of them said no"
+      }
+    },
+    {
+      "key": "g11-u03-r-07",
+      "type": "sentence_completion",
+      "prompt": "Yu Kongjian grew up in a farming ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "village"
+      ],
+      "explanationVi": "Đoạn C: “who grew up in a farming village”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "who grew up in a farming village"
+      }
+    },
+    {
+      "key": "g11-u03-r-08",
+      "type": "sentence_completion",
+      "prompt": "In a sponge city, roofs become ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "gardens"
+      ],
+      "explanationVi": "Đoạn B: “Roofs become gardens”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Roofs become gardens"
+      }
+    }
+  ]
+}

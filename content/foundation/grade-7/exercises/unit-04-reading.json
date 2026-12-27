@@ -1,0 +1,240 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g7",
+  "unit": 4,
+  "slug": "g7-u04-reading",
+  "title": "Đọc hiểu: Two kinds of puppets",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Two kinds of puppets",
+    "introVi": "So sánh múa rối nước và múa rối tay.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Mr Phuc and Ms Emma are both puppet artists, but their work is very different. Last week, they performed together at our school."
+      },
+      {
+        "label": "B",
+        "text": "Mr Phuc comes from Thai Binh. His stage is a pond! The puppeteers stand in the water behind a bamboo screen and move wooden puppets with long poles. The audience can't see them. The stories are about village life: farmers, buffaloes and dragons. Traditional music is an important part of the show."
+      },
+      {
+        "label": "C",
+        "text": "Ms Emma comes from England. Her puppets are not as heavy as Mr Phuc's. They are made of cloth, and she puts her hand inside them. Her stage is like a big box, and she can carry it in her car. Her shows are more modern, and the puppets often talk to the children."
+      },
+      {
+        "label": "D",
+        "text": "“My art is different from Emma's,” Mr Phuc said, “but the children's faces are the same.” Ms Emma agreed. “When they laugh, we know that we did a good job.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "puppet",
+        "pos": "n",
+        "ipa": "/ˈpʌpɪt/",
+        "meaningVi": "con rối",
+        "example": {
+          "ref": "A",
+          "quote": "puppet artists"
+        }
+      },
+      {
+        "term": "perform",
+        "pos": "v",
+        "ipa": "/pəˈfɔːm/",
+        "meaningVi": "biểu diễn",
+        "example": {
+          "ref": "A",
+          "quote": "they performed together"
+        }
+      },
+      {
+        "term": "stage",
+        "pos": "n",
+        "ipa": "/steɪdʒ/",
+        "meaningVi": "sân khấu",
+        "example": {
+          "ref": "B",
+          "quote": "His stage is a pond!"
+        }
+      },
+      {
+        "term": "audience",
+        "pos": "n",
+        "ipa": "/ˈɔːdiəns/",
+        "meaningVi": "khán giả",
+        "example": {
+          "ref": "B",
+          "quote": "The audience can't see them"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "(not) as + tính từ + as · different from · like",
+        "explanationVi": "Ba cách so sánh: (không) bằng; khác với; giống như.",
+        "example": {
+          "ref": "C",
+          "quote": "Her puppets are not as heavy as Mr Phuc's"
+        },
+        "moreEn": "This song is different from that one."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 7 (NXB Giáo dục Việt Nam), Unit 4: Music and Arts, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g7-u04-r-01",
+      "type": "mcq",
+      "prompt": "The audience can see Mr Phuc during the show.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “The audience can't see them”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "The audience can't see them"
+      }
+    },
+    {
+      "key": "g7-u04-r-02",
+      "type": "mcq",
+      "prompt": "Ms Emma's puppets are lighter than Mr Phuc's.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn C: “Her puppets are not as heavy as Mr Phuc's”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "C",
+        "quote": "Her puppets are not as heavy as Mr Phuc's"
+      }
+    },
+    {
+      "key": "g7-u04-r-03",
+      "type": "mcq",
+      "prompt": "What are Mr Phuc's stories about?",
+      "options": [
+        "Children at school",
+        "Travelling by car",
+        "Life in a village"
+      ],
+      "answer": "Life in a village",
+      "explanationVi": "Đoạn B: “The stories are about village life”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "The stories are about village life"
+      }
+    },
+    {
+      "key": "g7-u04-r-04",
+      "type": "mcq",
+      "prompt": "The word “it” in paragraph C refers to ___.",
+      "options": [
+        "the stage",
+        "the puppet",
+        "the car"
+      ],
+      "answer": "the stage",
+      "explanationVi": "Đoạn C: “she can carry it in her car”. “it” thay cho her stage ở đầu câu.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "C",
+        "quote": "she can carry it in her car"
+      }
+    },
+    {
+      "key": "g7-u04-r-05",
+      "type": "mcq",
+      "prompt": "How do the two artists know they did well?",
+      "options": [
+        "The show is long.",
+        "The children laugh.",
+        "The children buy puppets."
+      ],
+      "answer": "The children laugh.",
+      "explanationVi": "Đoạn D: “When they laugh, we know that we did a good job”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "When they laugh, we know that we did a good job"
+      }
+    },
+    {
+      "key": "g7-u04-r-06",
+      "type": "sentence_completion",
+      "prompt": "Mr Phuc's puppets are made of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "wood"
+      ],
+      "explanationVi": "Đoạn B: “move wooden puppets with long poles”. wooden (adj) = bằng gỗ; danh từ là wood.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "B",
+        "quote": "move wooden puppets with long poles"
+      }
+    },
+    {
+      "key": "g7-u04-r-07",
+      "type": "sentence_completion",
+      "prompt": "Ms Emma's puppets are made of ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "cloth"
+      ],
+      "explanationVi": "Đoạn C: “They are made of cloth”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "They are made of cloth"
+      }
+    }
+  ]
+}

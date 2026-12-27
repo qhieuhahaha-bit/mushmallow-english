@@ -1,0 +1,269 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g12",
+  "unit": 5,
+  "slug": "g12-u05-reading",
+  "title": "Đọc hiểu: The interview question",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The interview question",
+    "introVi": "Người tuyển dụng hỏi một câu khác thường.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "“Tell me about a time when you were wrong.” Ms Khanh Chi, who hires staff for a chain of hotels, has asked this question in more than two thousand interviews. Most candidates look at the floor. Some say that they work too hard, which isn't an answer. Only about one in ten tells a real story, and those are usually the people she remembers."
+      },
+      {
+        "label": "B",
+        "text": "Her company employs many people without experience, so a CV tells her little. Although qualifications matter for some positions, she believes that skills such as folding a sheet or using a booking system can be taught in a week. Being honest about a mistake can't. “When a guest finds a dirty glass,” she says, “I need someone who says ‘I'm sorry, I'll fix it’, and not ‘It wasn't my shift.’”"
+      },
+      {
+        "label": "C",
+        "text": "She remembers one applicant very clearly. He was 19, and he had been dismissed from a restaurant because he had dropped a wedding cake. He described everything, including how he had gone to the couple's home the next day with a smaller cake which he had paid for himself. She offered him the job before he finished his coffee. He is now the manager of one of the hotels."
+      },
+      {
+        "label": "D",
+        "text": "Career advisers warn that candidates should choose their example with care. It should be a real mistake but not a disaster, and the longer part of the answer should be about what happened next. They also suggest practising it aloud. And what would Ms Chi say if someone asked her the same question? “That's easy,” she laughs. “I once turned down a young woman because she was too quiet. She now runs our biggest competitor.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "candidate",
+        "pos": "n",
+        "ipa": "/ˈkændɪdət/",
+        "meaningVi": "ứng viên",
+        "example": {
+          "ref": "A",
+          "quote": "Most candidates look at the floor"
+        }
+      },
+      {
+        "term": "qualification",
+        "pos": "n",
+        "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+        "meaningVi": "bằng cấp, trình độ",
+        "example": {
+          "ref": "B",
+          "quote": "Although qualifications matter"
+        }
+      },
+      {
+        "term": "dismiss",
+        "pos": "v",
+        "ipa": "/dɪsˈmɪs/",
+        "meaningVi": "sa thải",
+        "example": {
+          "ref": "C",
+          "quote": "he had been dismissed from a restaurant"
+        }
+      },
+      {
+        "term": "turn down",
+        "pos": "v",
+        "meaningVi": "từ chối",
+        "example": {
+          "ref": "D",
+          "quote": "I once turned down a young woman"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "câu đơn · câu ghép (and, but, so) · câu phức (although, because, when, who)",
+        "explanationVi": "Câu ghép nối hai mệnh đề độc lập; câu phức có một mệnh đề chính và ít nhất một mệnh đề phụ.",
+        "example": {
+          "ref": "C",
+          "quote": "She offered him the job before he finished his coffee"
+        },
+        "moreEn": "Although he had no experience, he got the job."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 12 (NXB Giáo dục Việt Nam), Unit 5: The World of Work, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g12-u05-r-01",
+      "type": "mcq",
+      "prompt": "What does Ms Chi think of the answer “I work too hard”?",
+      "options": [
+        "It avoids the question.",
+        "It is very funny.",
+        "It is the best answer.",
+        "It shows experience."
+      ],
+      "answer": "It avoids the question.",
+      "explanationVi": "Đoạn A: “which isn't an answer”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "which isn't an answer"
+      }
+    },
+    {
+      "key": "g12-u05-r-02",
+      "type": "mcq",
+      "prompt": "What quality is Ms Chi looking for?",
+      "options": [
+        "Having many certificates",
+        "Folding sheets quickly",
+        "Taking responsibility",
+        "Speaking loudly"
+      ],
+      "answer": "Taking responsibility",
+      "explanationVi": "Đoạn B: “I'm sorry, I'll fix it”. Cô cần người dám nhận lỗi và sửa lỗi.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "I'm sorry, I'll fix it"
+      }
+    },
+    {
+      "key": "g12-u05-r-03",
+      "type": "mcq",
+      "prompt": "The word “those” in paragraph A refers to ___.",
+      "options": [
+        "people who work too hard",
+        "candidates who tell a real story",
+        "interview questions",
+        "hotels"
+      ],
+      "answer": "candidates who tell a real story",
+      "explanationVi": "Đoạn A: “those are usually the people she remembers”. “those” là số ít người dám kể một câu chuyện thật.",
+      "skillTags": [
+        "reading.reference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "A",
+        "quote": "those are usually the people she remembers"
+      }
+    },
+    {
+      "key": "g12-u05-r-04",
+      "type": "mcq",
+      "prompt": "What did the young man do after dropping the cake?",
+      "options": [
+        "He blamed a colleague.",
+        "He asked the restaurant to take him back.",
+        "He asked for his job back.",
+        "He took another cake to the couple."
+      ],
+      "answer": "He took another cake to the couple.",
+      "explanationVi": "Đoạn C: “with a smaller cake which he had paid for himself”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "with a smaller cake which he had paid for himself"
+      }
+    },
+    {
+      "key": "g12-u05-r-05",
+      "type": "mcq",
+      "prompt": "What do career advisers recommend?",
+      "options": [
+        "Saying more about what you did after the mistake",
+        "Reading from a paper",
+        "Describing a disaster",
+        "Choosing a mistake which ended in a real disaster"
+      ],
+      "answer": "Saying more about what you did after the mistake",
+      "explanationVi": "Đoạn D: “the longer part of the answer should be about what happened next”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "the longer part of the answer should be about what happened next"
+      }
+    },
+    {
+      "key": "g12-u05-r-06",
+      "type": "mcq",
+      "prompt": "The word “competitor” in paragraph D is closest in meaning to ___.",
+      "options": [
+        "customer",
+        "rival company",
+        "partner",
+        "sports player"
+      ],
+      "answer": "rival company",
+      "explanationVi": "Đoạn D: “She now runs our biggest competitor”. competitor = đối thủ cạnh tranh.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "She now runs our biggest competitor"
+      }
+    },
+    {
+      "key": "g12-u05-r-07",
+      "type": "mcq",
+      "prompt": "What was Ms Chi's own mistake?",
+      "options": [
+        "She dismissed a manager.",
+        "She gave the job to someone who was too quiet.",
+        "She talked too much.",
+        "She didn't hire a talented person."
+      ],
+      "answer": "She didn't hire a talented person.",
+      "explanationVi": "Đoạn D: “I once turned down a young woman because she was too quiet”. Cô từ chối một người giỏi, nay người đó điều hành đối thủ lớn nhất.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I once turned down a young woman because she was too quiet"
+      }
+    },
+    {
+      "key": "g12-u05-r-08",
+      "type": "sentence_completion",
+      "prompt": "The young man had been dismissed from a ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "restaurant"
+      ],
+      "explanationVi": "Đoạn C: “he had been dismissed from a restaurant”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "he had been dismissed from a restaurant"
+      }
+    }
+  ]
+}

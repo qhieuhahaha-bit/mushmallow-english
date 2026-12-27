@@ -1,0 +1,239 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g8",
+  "unit": 4,
+  "slug": "g8-u04-reading",
+  "title": "Đọc hiểu: Inside a longhouse",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "Inside a longhouse",
+    "introVi": "Ngôi nhà dài của người Ê Đê ở Tây Nguyên.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Ede people live mainly in the Central Highlands of Viet Nam. If you visit one of their villages, you will probably notice the longhouses first. A traditional longhouse is made of wood and bamboo, and it stands on stilts."
+      },
+      {
+        "label": "B",
+        "text": "Why is it so long? In Ede culture, children take their mother's family name, and a husband usually moves to his wife's home. When a daughter got married in the past, the family made the house longer. So people could look at a house and guess how many daughters lived there!"
+      },
+      {
+        "label": "C",
+        "text": "Inside, there are two parts. The front part is for guests and family meetings. There you can see gongs, big jars and a very long wooden bench. The back part has the kitchen and small rooms for each couple."
+      },
+      {
+        "label": "D",
+        "text": "Today, many young families prefer separate houses because they are more convenient. However, people still gather in the longhouse for festivals. When the gongs begin to play, three or four generations sit around the fire and listen to old stories."
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "longhouse",
+        "pos": "n",
+        "ipa": "/ˈlɒŋhaʊs/",
+        "meaningVi": "nhà dài",
+        "example": {
+          "ref": "A",
+          "quote": "A traditional longhouse"
+        }
+      },
+      {
+        "term": "stilts",
+        "pos": "n",
+        "meaningVi": "cột nhà sàn",
+        "example": {
+          "ref": "A",
+          "quote": "it stands on stilts"
+        }
+      },
+      {
+        "term": "gong",
+        "pos": "n",
+        "ipa": "/ɡɒŋ/",
+        "meaningVi": "cồng, chiêng",
+        "example": {
+          "ref": "D",
+          "quote": "When the gongs begin to play"
+        }
+      },
+      {
+        "term": "gather",
+        "pos": "v",
+        "ipa": "/ˈɡæðə(r)/",
+        "meaningVi": "tụ họp",
+        "example": {
+          "ref": "D",
+          "quote": "people still gather in the longhouse"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Why / How many / What + trợ động từ + S + V?",
+        "explanationVi": "Câu hỏi có từ để hỏi. How many đi với danh từ đếm được số nhiều.",
+        "example": {
+          "ref": "B",
+          "quote": "Why is it so long?"
+        },
+        "moreEn": "How many gongs are there?"
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 8 (NXB Giáo dục Việt Nam), Unit 4: Ethnic Groups of Viet Nam, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g8-u04-r-01",
+      "type": "mcq",
+      "prompt": "Ede children take their father's family name.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False",
+      "explanationVi": "Đoạn B: “children take their mother's family name”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "group": "True or False?",
+      "evidence": {
+        "ref": "B",
+        "quote": "children take their mother's family name"
+      }
+    },
+    {
+      "key": "g8-u04-r-02",
+      "type": "mcq",
+      "prompt": "A husband usually lives with his wife's family.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanationVi": "Đoạn B: “a husband usually moves to his wife's home”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 1,
+      "evidence": {
+        "ref": "B",
+        "quote": "a husband usually moves to his wife's home"
+      }
+    },
+    {
+      "key": "g8-u04-r-03",
+      "type": "mcq",
+      "prompt": "When did a family make their house longer?",
+      "options": [
+        "When their guests came to stay",
+        "When a baby was born",
+        "When a daughter married"
+      ],
+      "answer": "When a daughter married",
+      "explanationVi": "Đoạn B: “When a daughter got married in the past, the family made the house longer”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "B",
+        "quote": "When a daughter got married in the past, the family made the house longer"
+      }
+    },
+    {
+      "key": "g8-u04-r-04",
+      "type": "mcq",
+      "prompt": "Why do many young families live in separate houses?",
+      "options": [
+        "They are closer to the village.",
+        "They are more convenient.",
+        "They are cheaper."
+      ],
+      "answer": "They are more convenient.",
+      "explanationVi": "Đoạn D: “because they are more convenient”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "because they are more convenient"
+      }
+    },
+    {
+      "key": "g8-u04-r-05",
+      "type": "mcq",
+      "prompt": "The word “gather” in paragraph D is closest in meaning to ___.",
+      "options": [
+        "meet",
+        "sleep",
+        "cook"
+      ],
+      "answer": "meet",
+      "explanationVi": "Đoạn D: “people still gather in the longhouse for festivals”. gather = tụ họp, gần nghĩa với meet.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "people still gather in the longhouse for festivals"
+      }
+    },
+    {
+      "key": "g8-u04-r-06",
+      "type": "sentence_completion",
+      "prompt": "A traditional longhouse is made of wood and ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "bamboo"
+      ],
+      "explanationVi": "Đoạn A: “made of wood and bamboo”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "A",
+        "quote": "made of wood and bamboo"
+      }
+    },
+    {
+      "key": "g8-u04-r-07",
+      "type": "sentence_completion",
+      "prompt": "The ___ part of the house is for guests.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "front"
+      ],
+      "explanationVi": "Đoạn C: “The front part is for guests and family meetings”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "The front part is for guests and family meetings"
+      }
+    }
+  ]
+}

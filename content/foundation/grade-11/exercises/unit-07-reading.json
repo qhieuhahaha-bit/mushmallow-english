@@ -1,0 +1,267 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "g11",
+  "unit": 7,
+  "slug": "g11-u07-reading",
+  "title": "Đọc hiểu: The baker with a degree",
+  "focus": "reading",
+  "position": 6,
+  "instructions": "Đọc bài rồi trả lời câu hỏi. Sau khi nộp, bấm “Xem trong bài” để thấy câu chứa đáp án.",
+  "passage": {
+    "title": "The baker with a degree",
+    "introVi": "Một cử nhân quay lại học nghề làm bánh.",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Having graduated with a good degree in finance, Nam Anh had three job offers. He accepted the best one. Two years later, he was getting up at three in the morning, but not to go to the bank. He was learning to make bread."
+      },
+      {
+        "label": "B",
+        "text": "His parents were shocked. His mother regretted having told all her friends about his job. “We thought he had thrown away four years,” she says. Nam Anh saw it differently. He had chosen finance because his marks were good and because everyone else was applying for it. Nobody had asked him what he wanted to do every day, and he hadn't asked himself."
+      },
+      {
+        "label": "C",
+        "text": "He found an eighteen-month course at a vocational college. Half of the time is spent in the classroom, and the other half in a bakery. He was the oldest student in his year. “The teenagers were faster than me,” he admits, “but I understood the business side.” Having finished the course last summer, he opened a small shop with two classmates. It made a profit after seven months."
+      },
+      {
+        "label": "D",
+        "text": "Career advisers say that stories like his are becoming common. They don't tell students to avoid university. They tell them to ask better questions before choosing: What will I actually do in this job? Can I try it for a week? Nam Anh doesn't regret having studied finance. “I use it every day,” he says. “But if I had spent a week in a bakery at eighteen, I would have saved some time, and my mother some tears.”"
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "degree",
+        "pos": "n",
+        "ipa": "/dɪˈɡriː/",
+        "meaningVi": "bằng đại học",
+        "example": {
+          "ref": "A",
+          "quote": "a good degree in finance"
+        }
+      },
+      {
+        "term": "vocational college",
+        "pos": "n",
+        "meaningVi": "trường cao đẳng nghề",
+        "example": {
+          "ref": "C",
+          "quote": "course at a vocational college"
+        }
+      },
+      {
+        "term": "profit",
+        "pos": "n",
+        "ipa": "/ˈprɒfɪt/",
+        "meaningVi": "lợi nhuận",
+        "example": {
+          "ref": "C",
+          "quote": "It made a profit"
+        }
+      },
+      {
+        "term": "regret",
+        "pos": "v",
+        "ipa": "/rɪˈɡret/",
+        "meaningVi": "hối tiếc",
+        "example": {
+          "ref": "D",
+          "quote": "doesn't regret having studied finance"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "Having + V3, S + V · regret / deny + having + V3",
+        "explanationVi": "Phân từ hoàn thành và danh động từ hoàn thành: việc xảy ra trước một việc khác.",
+        "example": {
+          "ref": "C",
+          "quote": "Having finished the course last summer, he opened a small shop"
+        },
+        "moreEn": "She denied having copied the essay."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Global Success 11 (NXB Giáo dục Việt Nam), Unit 7: Education Options for School-leavers, chủ đề và ngữ pháp của unit (bài đọc và câu hỏi soạn mới)"
+      },
+      {
+        "title": "Oxford Learner's Dictionaries – phiên âm Anh – Anh và định nghĩa",
+        "url": "https://www.oxfordlearnersdictionaries.com/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "g11-u07-r-01",
+      "type": "mcq",
+      "prompt": "What did Nam Anh do right after university?",
+      "options": [
+        "He trained as a baker.",
+        "He travelled for two years.",
+        "He opened a bakery.",
+        "He took a job in finance."
+      ],
+      "answer": "He took a job in finance.",
+      "explanationVi": "Đoạn A: “He accepted the best one”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "group": "Choose the correct answer.",
+      "evidence": {
+        "ref": "A",
+        "quote": "He accepted the best one"
+      }
+    },
+    {
+      "key": "g11-u07-r-02",
+      "type": "mcq",
+      "prompt": "Why did Nam Anh choose to study finance?",
+      "options": [
+        "He followed his marks and other people.",
+        "His parents wanted him to work in their bank.",
+        "His parents owned a bank.",
+        "He wanted to open a shop."
+      ],
+      "answer": "He followed his marks and other people.",
+      "explanationVi": "Đoạn B: “because everyone else was applying for it”. Anh chọn vì điểm cao và vì ai cũng nộp vào, chứ không phải vì thích.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "B",
+        "quote": "because everyone else was applying for it"
+      }
+    },
+    {
+      "key": "g11-u07-r-03",
+      "type": "mcq",
+      "prompt": "How is the vocational course organised?",
+      "options": [
+        "Online for eighteen months",
+        "Half in class, half at work",
+        "Only in the evening",
+        "All in a bakery"
+      ],
+      "answer": "Half in class, half at work",
+      "explanationVi": "Đoạn C: “Half of the time is spent in the classroom, and the other half in a bakery”.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Half of the time is spent in the classroom, and the other half in a bakery"
+      }
+    },
+    {
+      "key": "g11-u07-r-04",
+      "type": "mcq",
+      "prompt": "The word “avoid” in paragraph D is closest in meaning to ___.",
+      "options": [
+        "think about",
+        "apply to",
+        "keep away from",
+        "pay for"
+      ],
+      "answer": "keep away from",
+      "explanationVi": "Đoạn D: “They don't tell students to avoid university”. avoid = tránh.",
+      "skillTags": [
+        "reading.vocabulary"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "They don't tell students to avoid university"
+      }
+    },
+    {
+      "key": "g11-u07-r-05",
+      "type": "mcq",
+      "prompt": "What do career advisers tell students to do?",
+      "options": [
+        "Find out what a job is really like",
+        "Avoid going to university",
+        "Choose the subject with their highest marks",
+        "Follow the advice of their parents"
+      ],
+      "answer": "Find out what a job is really like",
+      "explanationVi": "Đoạn D: “They tell them to ask better questions before choosing”. Hai câu hỏi gợi ý: mình sẽ thực sự làm gì trong nghề đó, có thử được một tuần không.",
+      "skillTags": [
+        "reading.detail"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "They tell them to ask better questions before choosing"
+      }
+    },
+    {
+      "key": "g11-u07-r-06",
+      "type": "mcq",
+      "prompt": "How does Nam Anh feel about his degree now?",
+      "options": [
+        "It was too expensive.",
+        "It is useful for his business.",
+        "It was a waste of time.",
+        "It was a waste of four years and a lot of money."
+      ],
+      "answer": "It is useful for his business.",
+      "explanationVi": "Đoạn D: “I use it every day”. Anh dùng kiến thức tài chính hằng ngày khi mở tiệm bánh.",
+      "skillTags": [
+        "reading.inference"
+      ],
+      "difficulty": 3,
+      "evidence": {
+        "ref": "D",
+        "quote": "I use it every day"
+      }
+    },
+    {
+      "key": "g11-u07-r-07",
+      "type": "sentence_completion",
+      "prompt": "Nam Anh opened a shop with two ___.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "classmates"
+      ],
+      "explanationVi": "Đoạn C: “he opened a small shop with two classmates”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "group": "Complete each sentence with ONE WORD or A NUMBER.",
+      "evidence": {
+        "ref": "C",
+        "quote": "he opened a small shop with two classmates"
+      }
+    },
+    {
+      "key": "g11-u07-r-08",
+      "type": "sentence_completion",
+      "prompt": "The shop made a profit after ___ months.",
+      "wordLimit": "ONE WORD OR A NUMBER",
+      "answer": [
+        "seven",
+        "7"
+      ],
+      "explanationVi": "Đoạn C: “It made a profit after seven months”.",
+      "skillTags": [
+        "reading.completion"
+      ],
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "It made a profit after seven months"
+      }
+    }
+  ]
+}
