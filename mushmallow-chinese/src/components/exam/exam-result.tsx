@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Check, PencilLine, RotateCcw, X } from "lucide-react";
 
 import { SpeakButton } from "@/components/chinese/speak-button";
-import { Glyph, Hanzi, isScene, optionLetter, PrintedText, Scene } from "@/components/exam/exam-text";
+import { Glyph, Hanzi, isScene, optionLetter, PrintedText, Scene, SceneStrip } from "@/components/exam/exam-text";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import {
@@ -100,6 +100,7 @@ function WritingReview({ exam, run, question }: { exam: MockExam; run: ExamRun; 
   const passed = run.marks[question.id];
   return (
     <div className="grid grid-cols-1 gap-4">
+      {question.scenes && <SceneStrip scenes={question.scenes} />}
       {question.scene && (
         <div className="flex items-center gap-4">
           <Scene scene={question.scene} className="h-20 min-w-0" />
@@ -291,7 +292,8 @@ export function ExamResult({ exam, run }: { exam: MockExam; run: ExamRun }) {
                       <ReadText
                         lines={group.lines}
                         fills={group.questions.flatMap((q) => {
-                          const option = typeof q.answer === "number" ? group.bank?.[q.answer] : undefined;
+                          const option =
+                            typeof q.answer === "number" ? (q.options ?? group.bank)?.[q.answer] : undefined;
                           return option && !isScene(option) ? [option] : [];
                         })}
                       />

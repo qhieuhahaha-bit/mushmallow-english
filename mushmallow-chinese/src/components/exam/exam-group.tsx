@@ -1,6 +1,14 @@
 "use client";
 
-import { Glyph, isScene, optionLetter, PrintedLines, PrintedText, Scene } from "@/components/exam/exam-text";
+import {
+  Glyph,
+  isScene,
+  optionLetter,
+  PrintedLines,
+  PrintedText,
+  Scene,
+  SceneStrip,
+} from "@/components/exam/exam-text";
 import { CharacterInput, TextInput } from "@/components/exam/writing-inputs";
 import { questionNumber, type Answers } from "@/lib/exam";
 import { cn } from "@/lib/utils";
@@ -25,6 +33,10 @@ export function instruction(section: ExamSection["id"], part: ExamPart): string 
         : "Chọn câu đáp phù hợp với từng câu.";
     case "insert":
       return "Chọn câu thích hợp điền vào từng chỗ trống trong đoạn văn.";
+    case "cloze":
+      return "Chọn đáp án thích hợp cho từng chỗ trống trong đoạn văn.";
+    case "order":
+      return "Sắp xếp các đoạn thành một bài: chọn đoạn đứng ở từng vị trí.";
     case "component":
       return "Chọn bộ phận còn thiếu để hoàn thành chữ Hán.";
     case "character":
@@ -160,7 +172,8 @@ export function ExamGroup({
   // What is heard must not be readable.
   const printed = section !== "listening";
   const { bank, example } = group;
-  const passageBlanks = part.kind === "insert" ? group.questions.map(questionNumber) : undefined;
+  const passageBlanks =
+    part.kind === "insert" || part.kind === "cloze" ? group.questions.map(questionNumber) : undefined;
 
   return (
     <div className="grid gap-6">
@@ -174,7 +187,7 @@ export function ExamGroup({
           <span className="font-semibold text-foreground">Đáp án: {optionLetter(example.answer)}</span>
         </div>
       )}
-      {group.questions.map((question) => {
+      {group.questions.map((question, i) => {
         const value = answers[question.id];
         const choose = (answer: number | string) => onAnswer(question.id, answer);
         const text = typeof value === "string" ? value : "";
@@ -188,7 +201,10 @@ export function ExamGroup({
               playing === question.id && group.questions.length > 1 && "bg-accent p-3",
             )}
           >
-            <p className="mb-2 font-semibold tabular-nums">Câu {questionNumber(question)}</p>
+            <p className="mb-2 font-semibold tabular-nums">
+              Câu {questionNumber(question)}
+              {part.kind === "order" && `: đoạn thứ ${i + 1}`}
+            </p>
             <div className="grid grid-cols-1 gap-4">
               {question.glyph && (
                 <div className="flex items-center gap-4">
@@ -207,6 +223,7 @@ export function ExamGroup({
                   {question.word && <PrintedText text={question.word} className="text-2xl" />}
                 </div>
               )}
+              {question.scenes && <SceneStrip scenes={question.scenes} />}
               {question.options && <Options question={question} chosen={value} onChoose={choose} />}
               {bank && (
                 <LetterPicker

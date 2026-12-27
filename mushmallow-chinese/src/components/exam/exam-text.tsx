@@ -28,6 +28,20 @@ export function Scene({ scene, className }: { scene: ExamScene; className?: stri
   );
 }
 
+/** Pictures of a story, numbered in order. */
+export function SceneStrip({ scenes }: { scenes: ExamScene[] }) {
+  return (
+    <ol className="grid max-w-xl grid-cols-2 gap-2 sm:gap-3">
+      {scenes.map((scene, i) => (
+        <li key={i} className="grid grid-cols-1 gap-1 rounded-lg border bg-background p-3">
+          <span className="font-semibold tabular-nums">{i + 1}</span>
+          <Scene scene={scene} className="h-16 w-full sm:h-24" />
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 function Blank({ children }: { children?: React.ReactNode }) {
   return (
     <span className="mx-1 inline-block min-w-14 border-b-2 border-primary px-1 text-center text-base text-primary">

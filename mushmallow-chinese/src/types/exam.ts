@@ -29,10 +29,12 @@ export interface ExamGlyph {
 
 /**
  * pick: choose among the question's own options; bank: match with options shared by the group;
- * insert: the same, for blanks inside one passage; component: find the missing part of a character;
+ * insert: the same, for blanks inside one passage; cloze: blanks inside one passage, each with its own options;
+ * order: put the paragraphs of the bank in order, one question per place; component: find the missing part of a character;
  * character: write one character; sentence, essay: free writing, marked by the learner.
  */
-export type ExamPartKind = "pick" | "bank" | "insert" | "component" | "character" | "sentence" | "essay";
+export type ExamPartKind =
+  "pick" | "bank" | "insert" | "cloze" | "order" | "component" | "character" | "sentence" | "essay";
 
 export interface ExamQuestion {
   id: string;
@@ -46,6 +48,8 @@ export interface ExamQuestion {
   /** Pinyin of the character to write. */
   hint?: string;
   scene?: ExamScene;
+  /** Pictures that tell a story, in order. */
+  scenes?: ExamScene[];
   /** The word a sentence has to contain. */
   word?: ExamText;
   minChars?: number;

@@ -49,7 +49,7 @@ Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT
 - [x] Nội dung HSK 1 (300/300 từ, 26 bài), HSK 2 (200/200 từ, 18 bài) và HSK 3 (500/500 từ, 41 bài)
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
 - [x] Nội dung HSK 5 (đủ 1.600 từ, 100 bài)
-- [ ] HSK 5: truyện và đề thi
+- [ ] HSK 5: truyện
 - [ ] HSK 6 (1.800 từ) và HSK 7–9 (5.600 từ)
 - [x] 2.760 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
@@ -66,7 +66,7 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 ## Ôn tập và thi thử
 
 - Lịch ôn nằm ở `src/lib/srs.ts` (SM-2 rút gọn, tính theo ngày). Thẻ bấm "Quên" quay lại ngay trong lượt đó.
-- Mỗi cấp có hai đề: `src/data/exams/hskN.json` và `hskN-2.json`, kiểu dữ liệu ở `src/types/exam.ts`. Số câu, dạng câu và số phút từng phần theo tài liệu [cấu trúc HSK mới cấp 1–6](https://confucio.unimc.it/it/certificazioni/HSK16.pdf) của đơn vị tổ chức thi, áp dụng từ 2026, và khớp với đề mẫu HSK 3.0 cấp 1–4 do đơn vị này công bố.
+- Mỗi cấp có hai đề: `src/data/exams/hskN.json` và `hskN-2.json`, kiểu dữ liệu ở `src/types/exam.ts`. Số câu, dạng câu và số phút từng phần theo tài liệu [cấu trúc HSK mới cấp 1–6](https://confucio.unimc.it/it/certificazioni/HSK16.pdf) của đơn vị tổ chức thi, áp dụng từ 2026, và khớp với đề mẫu HSK 3.0 cấp 1–4 và câu mẫu HSK 5 do đơn vị này công bố.
 - Câu hỏi được soạn riêng cho ứng dụng, không phải đề HSK chính thức. Số lần phát phần nghe và mốc 60% là lựa chọn của ứng dụng, tài liệu trên không nêu.
 - `{}` là chỗ trống. Pinyin chỉ in ở HSK 1–2. Câu viết tự do (`answer: null`) do người học tự chấm theo bài mẫu.
 - Hình minh họa nằm trong `src/data/exams/icons.json`, lấy từ Fluent Emoji (giấy phép MIT, xem `public/fluent-emoji-license.txt`).
