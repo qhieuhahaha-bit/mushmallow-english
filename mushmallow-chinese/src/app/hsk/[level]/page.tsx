@@ -30,7 +30,7 @@ export default async function LevelPage({ params }: PageProps<"/hsk/[level]">) {
     <>
       <PageHeader
         title={stage.title}
-        description={`${stage.summary} Hiện có ${words.toLocaleString("vi-VN")}/${stage.newWords?.toLocaleString("vi-VN")} từ của cấp này, thêm ${extra.toLocaleString("vi-VN")} từ mở rộng ngoài đề cương.`}
+        description={`${stage.summary} Hiện có ${words.toLocaleString("vi-VN")}/${stage.newWords?.toLocaleString("vi-VN")} từ của cấp này${extra > 0 ? `, thêm ${extra.toLocaleString("vi-VN")} từ mở rộng ngoài đề cương` : ", các bài tiếp theo đang được soạn"}.`}
       />
       <UnitList units={units} />
     </>

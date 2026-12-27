@@ -1,0 +1,288 @@
+{
+  "id": "hsk5-07",
+  "level": 5,
+  "order": 7,
+  "title": "Vào viện khám bệnh",
+  "titleZh": "去医院",
+  "mark": "诊",
+  "description": "Lấy số khám, nghe chẩn đoán và cách điều trị.",
+  "words": [
+    {
+      "id": "hsk5-menzhen",
+      "hanzi": "门诊",
+      "pinyin": "ménzhěn",
+      "meaning": "khám ngoại trú",
+      "hanViet": "môn chẩn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "门诊上午八点开始看病。",
+        "pinyin": "Ménzhěn shàngwǔ bā diǎn kāishǐ kànbìng.",
+        "vi": "Phòng khám ngoại trú bắt đầu khám từ tám giờ sáng."
+      }
+    },
+    {
+      "id": "hsk5-jizhen",
+      "hanzi": "急诊",
+      "pinyin": "jízhěn",
+      "meaning": "cấp cứu",
+      "hanViet": "cấp chẩn",
+      "pos": ["verb", "noun"],
+      "example": {
+        "hanzi": "他半夜肚子疼，去看了急诊。",
+        "pinyin": "Tā bànyè dùzi téng, qù kàn le jízhěn.",
+        "vi": "Nửa đêm anh ấy đau bụng, phải đi cấp cứu."
+      }
+    },
+    {
+      "id": "hsk5-guahao",
+      "hanzi": "挂号",
+      "pinyin": "guàhào",
+      "meaning": "lấy số khám",
+      "hanViet": "quải hiệu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "在手机上就可以挂号。",
+        "pinyin": "Zài shǒujī shang jiù kěyǐ guàhào.",
+        "vi": "Lấy số khám ngay trên điện thoại được."
+      }
+    },
+    {
+      "id": "hsk5-bingfang",
+      "hanzi": "病房",
+      "pinyin": "bìngfáng",
+      "meaning": "phòng bệnh",
+      "hanViet": "bệnh phòng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "病房里不能大声说话。",
+        "pinyin": "Bìngfáng li bù néng dàshēng shuōhuà.",
+        "vi": "Trong phòng bệnh không được nói to."
+      }
+    },
+    {
+      "id": "hsk5-bingqing",
+      "hanzi": "病情",
+      "pinyin": "bìngqíng",
+      "meaning": "bệnh tình",
+      "hanViet": "bệnh tình",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "医生向家人介绍了他的病情。",
+        "pinyin": "Yīshēng xiàng jiārén jièshào le tā de bìngqíng.",
+        "vi": "Bác sĩ nói với gia đình về bệnh tình của ông ấy."
+      }
+    },
+    {
+      "id": "hsk5-zhenduan",
+      "hanzi": "诊断",
+      "pinyin": "zhěnduàn",
+      "meaning": "chẩn đoán",
+      "hanViet": "chẩn đoán",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "医生的诊断是普通感冒。",
+        "pinyin": "Yīshēng de zhěnduàn shì pǔtōng gǎnmào.",
+        "vi": "Chẩn đoán của bác sĩ là cảm thường."
+      }
+    },
+    {
+      "id": "hsk5-yiliao",
+      "hanzi": "医疗",
+      "pinyin": "yīliáo",
+      "meaning": "y tế",
+      "hanViet": "y liệu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "农村的医疗条件越来越好。",
+        "pinyin": "Nóngcūn de yīliáo tiáojiàn yuè lái yuè hǎo.",
+        "vi": "Điều kiện y tế ở nông thôn ngày càng tốt."
+      }
+    },
+    {
+      "id": "hsk5-zhiliao",
+      "hanzi": "治疗",
+      "pinyin": "zhìliáo",
+      "meaning": "điều trị",
+      "hanViet": "trị liệu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "经过治疗，她的病好了。",
+        "pinyin": "Jīngguò zhìliáo, tā de bìng hǎo le.",
+        "vi": "Qua điều trị, bệnh của cô ấy đã khỏi."
+      }
+    },
+    {
+      "id": "hsk5-shoushu",
+      "hanzi": "手术",
+      "pinyin": "shǒushù",
+      "meaning": "phẫu thuật",
+      "hanViet": "thủ thuật",
+      "pos": ["noun", "verb"],
+      "example": {
+        "hanzi": "爷爷的手术很成功。",
+        "pinyin": "Yéye de shǒushù hěn chénggōng.",
+        "vi": "Ca phẫu thuật của ông rất thành công."
+      }
+    },
+    {
+      "id": "hsk5-yaopin",
+      "hanzi": "药品",
+      "pinyin": "yàopǐn",
+      "meaning": "thuốc, dược phẩm",
+      "hanViet": "dược phẩm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "药品要放在孩子拿不到的地方。",
+        "pinyin": "Yàopǐn yào fàng zài háizi ná bu dào de dìfang.",
+        "vi": "Thuốc phải để ở chỗ trẻ không lấy được."
+      }
+    },
+    {
+      "id": "hsk5-yaowu",
+      "hanzi": "药物",
+      "pinyin": "yàowù",
+      "meaning": "thuốc",
+      "hanViet": "dược vật",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这种药物饭后吃比较好。",
+        "pinyin": "Zhè zhǒng yàowù fànhòu chī bǐjiào hǎo.",
+        "vi": "Loại thuốc này uống sau bữa ăn thì tốt hơn."
+      }
+    },
+    {
+      "id": "hsk5-zhongyao",
+      "hanzi": "中药",
+      "pinyin": "zhōngyào",
+      "meaning": "thuốc Bắc",
+      "hanViet": "trung dược",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "中药很苦，但是对他有用。",
+        "pinyin": "Zhōngyào hěn kǔ, dànshì duì tā yǒuyòng.",
+        "vi": "Thuốc Bắc rất đắng, nhưng có tác dụng với anh ấy."
+      }
+    },
+    {
+      "id": "hsk5-zhongyi",
+      "hanzi": "中医",
+      "pinyin": "zhōngyī",
+      "meaning": "Đông y",
+      "hanViet": "trung y",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "奶奶生病的时候喜欢看中医。",
+        "pinyin": "Nǎinai shēngbìng de shíhou xǐhuan kàn zhōngyī.",
+        "vi": "Lúc ốm bà thích đi khám Đông y."
+      }
+    },
+    {
+      "id": "hsk5-liugan",
+      "hanzi": "流感",
+      "pinyin": "liúgǎn",
+      "meaning": "bệnh cúm",
+      "hanViet": "lưu cảm",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "冬天很多人得流感。",
+        "pinyin": "Dōngtiān hěn duō rén dé liúgǎn.",
+        "vi": "Mùa đông nhiều người bị cúm."
+      }
+    },
+    {
+      "id": "hsk5-zhaoliang",
+      "hanzi": "着凉",
+      "pinyin": "zháoliáng",
+      "meaning": "nhiễm lạnh",
+      "hanViet": "trước lương",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "晚上盖好被子，别着凉。",
+        "pinyin": "Wǎnshang gài hǎo bèizi, bié zháoliáng.",
+        "vi": "Buổi tối đắp chăn cẩn thận, đừng để nhiễm lạnh."
+      }
+    },
+    {
+      "id": "hsk5-tengtong",
+      "hanzi": "疼痛",
+      "pinyin": "téngtòng",
+      "meaning": "đau đớn",
+      "hanViet": "đông thống",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这种药可以减轻疼痛。",
+        "pinyin": "Zhè zhǒng yào kěyǐ jiǎnqīng téngtòng.",
+        "vi": "Thuốc này có thể giảm đau."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk5-07-g1",
+      "title": "Trải qua: 经过",
+      "structure": "经过 + quá trình，+ kết quả",
+      "explanation": "Nêu quá trình rồi đến kết quả. Đi với danh từ như 治疗, 努力, 讨论.",
+      "pitfall": "经过 còn có nghĩa “đi ngang qua” một nơi: 经过学校.",
+      "examples": [
+        {
+          "hanzi": "经过休息，他的身体好多了。",
+          "pinyin": "Jīngguò xiūxi, tā de shēntǐ hǎo duō le.",
+          "vi": "Qua nghỉ ngơi, người anh ấy đã khá hơn nhiều."
+        },
+        {
+          "hanzi": "经过讨论，大家同意了这个办法。",
+          "pinyin": "Jīngguò tǎolùn, dàjiā tóngyì le zhège bànfǎ.",
+          "vi": "Qua thảo luận, mọi người đã đồng ý cách này."
+        }
+      ]
+    },
+    {
+      "id": "hsk5-07-g2",
+      "title": "Nói với ai: 向",
+      "structure": "向 + người + động từ",
+      "explanation": "向 trang trọng hơn 跟. Hay đi với 介绍, 学习, 道歉, 说明.",
+      "examples": [
+        {
+          "hanzi": "我想向您请教一个问题。",
+          "pinyin": "Wǒ xiǎng xiàng nín qǐngjiào yí gè wèntí.",
+          "vi": "Tôi muốn thỉnh giáo ông một câu hỏi."
+        },
+        {
+          "hanzi": "他向医生说明了情况。",
+          "pinyin": "Tā xiàng yīshēng shuōmíng le qíngkuàng.",
+          "vi": "Anh ấy trình bày tình hình với bác sĩ."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk5-07-o1",
+      "tokens": ["在", "手机", "上", "就", "可以", "挂号"],
+      "sentence": {
+        "hanzi": "在手机上就可以挂号。",
+        "pinyin": "Zài shǒujī shang jiù kěyǐ guàhào.",
+        "vi": "Lấy số khám ngay trên điện thoại được."
+      }
+    },
+    {
+      "id": "hsk5-07-o2",
+      "tokens": ["爷爷", "的", "手术", "很", "成功"],
+      "sentence": {
+        "hanzi": "爷爷的手术很成功。",
+        "pinyin": "Yéye de shǒushù hěn chénggōng.",
+        "vi": "Ca phẫu thuật của ông rất thành công."
+      }
+    },
+    {
+      "id": "hsk5-07-o3",
+      "tokens": ["他", "向", "医生", "说明了", "情况"],
+      "sentence": {
+        "hanzi": "他向医生说明了情况。",
+        "pinyin": "Tā xiàng yīshēng shuōmíng le qíngkuàng.",
+        "vi": "Anh ấy trình bày tình hình với bác sĩ."
+      }
+    }
+  ]
+}

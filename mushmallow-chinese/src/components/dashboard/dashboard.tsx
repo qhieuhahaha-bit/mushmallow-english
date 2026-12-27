@@ -69,8 +69,8 @@ function Stats({ progress }: { progress: ProgressState | null }) {
 function Path({ progress }: { progress: ProgressState | null }) {
   return (
     <section>
-      <h2 className="mb-4 text-xl font-semibold">Lộ trình đến HSK 4</h2>
-      <ol className="grid grid-cols-5 gap-1.5 sm:gap-3">
+      <h2 className="mb-4 text-xl font-semibold">Lộ trình đến HSK 5</h2>
+      <ol className="grid grid-cols-3 gap-x-3 gap-y-5 sm:grid-cols-6">
         {STAGES.map((stage) => {
           const state = progress && stageProgress(progress, stage);
           const percent = state && state.total > 0 ? Math.min(100, (state.done / state.total) * 100) : 0;

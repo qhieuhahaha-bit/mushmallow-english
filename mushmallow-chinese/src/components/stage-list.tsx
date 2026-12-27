@@ -20,7 +20,7 @@ export function StageList({ stages }: { stages: Stage[] }) {
               <span className="flex flex-wrap items-baseline gap-x-3">
                 <span className="text-lg font-semibold">{stage.title}</span>
                 {stage.newWords !== null && (
-                  <span className="text-sm text-muted-foreground">{stage.newWords} từ mới</span>
+                  <span className="text-sm text-muted-foreground">{stage.newWords.toLocaleString("vi-VN")} từ mới</span>
                 )}
               </span>
               <span className="block text-muted-foreground">{stage.summary}</span>

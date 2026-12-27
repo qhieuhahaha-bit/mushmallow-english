@@ -49,7 +49,7 @@ export function importWords(existing, rows) {
     if (missing.length > 0) return errors.push(`${at}: thiếu ${missing.join(", ")}`);
     const level = Number(row.level);
     const order = Number(row.unit);
-    if (![1, 2, 3, 4].includes(level)) return errors.push(`${at}: level phải từ 1 đến 4`);
+    if (![1, 2, 3, 4, 5].includes(level)) return errors.push(`${at}: level phải từ 1 đến 5`);
     if (!Number.isInteger(order) || order < 1) return errors.push(`${at}: unit phải là số nguyên từ 1`);
 
     const entries = lookup(row.hanzi);
@@ -112,7 +112,7 @@ export function importWords(existing, rows) {
   });
 
   units.sort((a, b) => a.level - b.level || a.order - b.order);
-  for (const level of [1, 2, 3, 4]) {
+  for (const level of [1, 2, 3, 4, 5]) {
     units
       .filter((u) => u.level === level)
       .forEach((unit, i) => {
