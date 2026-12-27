@@ -6,25 +6,25 @@ Bạn chỉ cần điền **nghĩa** và **câu ví dụ**. Pinyin, loại từ,
 
 Chạy trong thư mục `mushmallow-chinese`.
 
-1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 4. HSK 1–4 hiện đã đủ từ, nên bước này chỉ cần khi đề cương thay đổi:
+1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 5. HSK 1–4 đã đủ từ, HSK 5 còn thiếu:
 
    ```bash
-   npm run words:todo -- 4
+   npm run words:todo -- 5
    ```
 
-   File `data-import/hsk4-con-thieu.csv` được tạo, mở bằng Excel hoặc Google Sheets. Chạy lại lệnh này sẽ ghi đè file, nên hãy nạp phần đã điền trước.
+   File `data-import/hsk5-con-thieu.csv` được tạo, mở bằng Excel hoặc Google Sheets. Chạy lại lệnh này sẽ ghi đè file, nên hãy nạp phần đã điền trước.
 
 2. **Điền các cột** `meaning`, `example_hanzi`, `example_vi`. Sửa cột `unit` nếu muốn xếp từ theo chủ đề. Dòng nào chưa có `meaning` sẽ được bỏ qua, nên bạn có thể điền dần.
 
 3. **Nạp vào app:**
 
    ```bash
-   npm run words:import -- data-import/hsk4-con-thieu.csv
+   npm run words:import -- data-import/hsk5-con-thieu.csv
    ```
 
    Có lỗi thì công cụ báo đúng dòng và **không ghi gì cả**. Sửa rồi chạy lại.
 
-4. **Đặt tên bài mới** trong `src/data/hsk4/75.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
+4. **Đặt tên bài mới** trong `src/data/hsk5/21.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
 
 5. **Kiểm tra:** `npm run check`
 
@@ -32,7 +32,7 @@ Chạy trong thư mục `mushmallow-chinese`.
 
 | Cột              | Bắt buộc | Ghi chú                                                                                     |
 | ---------------- | -------- | ------------------------------------------------------------------------------------------- |
-| `level`          | có       | 1 đến 4                                                                                     |
+| `level`          | có       | 1 đến 5                                                                                     |
 | `unit`           | có       | Số bài, liên tục từ 1. Mỗi bài nên có 8 đến 12 từ, ít nhất 4 từ để làm được bài trắc nghiệm |
 | `hanzi`          | có       | Chữ giản thể                                                                                |
 | `pinyin`         |          | Để trống thì tự điền                                                                        |

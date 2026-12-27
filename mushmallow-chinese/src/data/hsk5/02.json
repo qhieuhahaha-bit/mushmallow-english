@@ -1,0 +1,280 @@
+{
+  "id": "hsk5-02",
+  "level": 5,
+  "order": 2,
+  "title": "Vào bếp",
+  "titleZh": "厨房里",
+  "mark": "煮",
+  "description": "Nói cách nấu, mùi vị và ăn uống lành mạnh.",
+  "words": [
+    {
+      "id": "hsk5-guo",
+      "hanzi": "锅",
+      "pinyin": "guō",
+      "meaning": "nồi, chảo",
+      "hanViet": "oa",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "锅里的水已经开了。",
+        "pinyin": "Guō li de shuǐ yǐjīng kāi le.",
+        "vi": "Nước trong nồi đã sôi rồi."
+      }
+    },
+    {
+      "id": "hsk5-pen",
+      "hanzi": "盆",
+      "pinyin": "pén",
+      "meaning": "chậu, thau",
+      "hanViet": "bồn",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "把洗好的菜放在盆里。",
+        "pinyin": "Bǎ xǐ hǎo de cài fàng zài pén li.",
+        "vi": "Cho rau đã rửa vào chậu."
+      }
+    },
+    {
+      "id": "hsk5-gai",
+      "hanzi": "盖",
+      "pinyin": "gài",
+      "meaning": "đậy; cái nắp",
+      "hanViet": "cái",
+      "pos": ["noun", "verb"],
+      "example": {
+        "hanzi": "水开以后，把锅盖上。",
+        "pinyin": "Shuǐ kāi yǐhòu, bǎ guō gài shàng.",
+        "vi": "Nước sôi xong thì đậy nồi lại."
+      }
+    },
+    {
+      "id": "hsk5-zhu",
+      "hanzi": "煮",
+      "pinyin": "zhǔ",
+      "meaning": "nấu, luộc",
+      "hanViet": "chử",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "饺子要煮十分钟左右。",
+        "pinyin": "Jiǎozi yào zhǔ shí fēnzhōng zuǒyòu.",
+        "vi": "Sủi cảo phải luộc khoảng mười phút."
+      }
+    },
+    {
+      "id": "hsk5-chao",
+      "hanzi": "炒",
+      "pinyin": "chǎo",
+      "meaning": "xào, rang",
+      "hanViet": "sao",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "爸爸最会炒鸡蛋。",
+        "pinyin": "Bàba zuì huì chǎo jīdàn.",
+        "vi": "Bố giỏi nhất là món trứng xào."
+      }
+    },
+    {
+      "id": "hsk5-jiare",
+      "hanzi": "加热",
+      "pinyin": "jiārè",
+      "meaning": "hâm nóng",
+      "hanViet": "gia nhiệt",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "牛奶加热以后更好喝。",
+        "pinyin": "Niúnǎi jiārè yǐhòu gèng hǎo hē.",
+        "vi": "Sữa hâm nóng lên uống ngon hơn."
+      }
+    },
+    {
+      "id": "hsk5-qie",
+      "hanzi": "切",
+      "pinyin": "qiē",
+      "meaning": "cắt, thái",
+      "hanViet": "thiết",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请把土豆切成小块。",
+        "pinyin": "Qǐng bǎ tǔdòu qiè chéng xiǎo kuài.",
+        "vi": "Hãy cắt khoai tây thành miếng nhỏ."
+      }
+    },
+    {
+      "id": "hsk5-dan",
+      "hanzi": "淡",
+      "pinyin": "dàn",
+      "meaning": "nhạt",
+      "hanViet": "đạm",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这个汤有点儿淡，再放点儿盐。",
+        "pinyin": "Zhège tāng yǒudiǎnr dàn, zài fàng diǎnr yán.",
+        "vi": "Canh này hơi nhạt, cho thêm chút muối."
+      }
+    },
+    {
+      "id": "hsk5-nong",
+      "hanzi": "浓",
+      "pinyin": "nóng",
+      "meaning": "đậm, đặc",
+      "hanViet": "nồng",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "这杯咖啡太浓了，我喝不下去。",
+        "pinyin": "Zhè bēi kāfēi tài nóng le, wǒ hē bu xiàqù.",
+        "vi": "Cốc cà phê này đặc quá, tôi uống không nổi."
+      }
+    },
+    {
+      "id": "hsk5-suan-tian-ku-la",
+      "hanzi": "酸甜苦辣",
+      "pinyin": "suān-tián-kǔ-là",
+      "meaning": "chua ngọt đắng cay; đủ mùi vị cuộc đời",
+      "hanViet": "toan điềm khổ lạt",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "他尝过生活的酸甜苦辣。",
+        "pinyin": "Tā cháng guò shēnghuó de suān-tián-kǔ-là.",
+        "vi": "Anh ấy đã nếm đủ chua ngọt đắng cay của cuộc đời."
+      }
+    },
+    {
+      "id": "hsk5-zhushi",
+      "hanzi": "主食",
+      "pinyin": "zhǔshí",
+      "meaning": "món chính (cơm, mì)",
+      "hanViet": "chủ thực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "南方人的主食是米饭。",
+        "pinyin": "Nánfāngrén de zhǔshí shì mǐfàn.",
+        "vi": "Món chính của người miền Nam là cơm."
+      }
+    },
+    {
+      "id": "hsk5-dami",
+      "hanzi": "大米",
+      "pinyin": "dàmǐ",
+      "meaning": "gạo",
+      "hanViet": "đại mễ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这种大米煮出来特别香。",
+        "pinyin": "Zhè zhǒng dàmǐ zhǔ chūlái tèbié xiāng.",
+        "vi": "Loại gạo này nấu lên đặc biệt thơm."
+      }
+    },
+    {
+      "id": "hsk5-liangshi",
+      "hanzi": "粮食",
+      "pinyin": "liángshi",
+      "meaning": "lương thực",
+      "hanViet": "lương thực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我们应该节约粮食。",
+        "pinyin": "Wǒmen yīnggāi jiéyuē liángshi.",
+        "vi": "Chúng ta nên tiết kiệm lương thực."
+      }
+    },
+    {
+      "id": "hsk5-yinshi",
+      "hanzi": "饮食",
+      "pinyin": "yǐnshí",
+      "meaning": "việc ăn uống",
+      "hanViet": "ẩm thực",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "健康的饮食比吃药更重要。",
+        "pinyin": "Jiànkāng de yǐnshí bǐ chī yào gèng zhòngyào.",
+        "vi": "Ăn uống lành mạnh quan trọng hơn uống thuốc."
+      }
+    },
+    {
+      "id": "hsk5-jiangjiu",
+      "hanzi": "讲究",
+      "pinyin": "jiǎngjiu",
+      "meaning": "chú trọng, cầu kỳ",
+      "hanViet": "giảng cứu",
+      "pos": ["verb", "adjective"],
+      "example": {
+        "hanzi": "广东人喝茶很讲究。",
+        "pinyin": "Guǎngdōng rén hē chá hěn jiǎngjiu.",
+        "vi": "Người Quảng Đông uống trà rất cầu kỳ."
+      }
+    },
+    {
+      "id": "hsk5-yingyang",
+      "hanzi": "营养",
+      "pinyin": "yíngyǎng",
+      "meaning": "dinh dưỡng",
+      "hanViet": "dinh dưỡng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "鸡蛋的营养很丰富。",
+        "pinyin": "Jīdàn de yíngyǎng hěn fēngfù.",
+        "vi": "Trứng gà rất giàu dinh dưỡng."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk5-02-g1",
+      "title": "Chia nhỏ, đổi hình: 切成",
+      "structure": "把 + vật + 切成 + hình dạng",
+      "explanation": "成 sau động từ nói vật trở thành cái gì.",
+      "examples": [
+        { "hanzi": "把黄瓜切成片。", "pinyin": "Bǎ huángguā qiè chéng piàn.", "vi": "Cắt dưa chuột thành lát." },
+        {
+          "hanzi": "她把蛋糕切成八块。",
+          "pinyin": "Tā bǎ dàngāo qiè chéng bā kuài.",
+          "vi": "Cô ấy cắt bánh thành tám miếng."
+        }
+      ]
+    },
+    {
+      "id": "hsk5-02-g2",
+      "title": "Ăn nổi, uống nổi: 得下 / 不下",
+      "structure": "động từ + 得下 / 不下",
+      "explanation": "Nói còn đủ chỗ hay không. 吃不下 là no quá hoặc không muốn ăn.",
+      "pitfall": "吃不下 khác 吃不了: 吃不了 còn có nghĩa là nhiều quá, ăn không hết.",
+      "examples": [
+        {
+          "hanzi": "我太饱了，什么都吃不下。",
+          "pinyin": "Wǒ tài bǎo le, shénme dōu chī bu xià.",
+          "vi": "Tôi no quá, không ăn nổi gì nữa."
+        },
+        { "hanzi": "你还喝得下吗？", "pinyin": "Nǐ hái hē de xià ma?", "vi": "Bạn còn uống được nữa không?" }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk5-02-o1",
+      "tokens": ["请", "把", "土豆", "切成", "小块"],
+      "sentence": {
+        "hanzi": "请把土豆切成小块。",
+        "pinyin": "Qǐng bǎ tǔdòu qiè chéng xiǎo kuài.",
+        "vi": "Hãy cắt khoai tây thành miếng nhỏ."
+      }
+    },
+    {
+      "id": "hsk5-02-o2",
+      "tokens": ["我们", "应该", "节约", "粮食"],
+      "sentence": {
+        "hanzi": "我们应该节约粮食。",
+        "pinyin": "Wǒmen yīnggāi jiéyuē liángshi.",
+        "vi": "Chúng ta nên tiết kiệm lương thực."
+      }
+    },
+    {
+      "id": "hsk5-02-o3",
+      "tokens": ["南方人", "的", "主食", "是", "米饭"],
+      "sentence": {
+        "hanzi": "南方人的主食是米饭。",
+        "pinyin": "Nánfāngrén de zhǔshí shì mǐfàn.",
+        "vi": "Món chính của người miền Nam là cơm."
+      }
+    }
+  ]
+}

@@ -637,7 +637,7 @@ test("Mushmallow Chinese is part of the site", async ({ page, request }) => {
   await page.goto("/foundation");
   const menu = page.getByRole("button", { name: "Mở menu điều hướng" });
   if (await menu.isVisible()) await menu.click();
-  await page.getByRole("link", { name: "Tiếng Trung HSK 1–4" }).click();
+  await page.getByRole("link", { name: "Tiếng Trung HSK 1–5" }).click();
   await expect(page).toHaveURL(/\/chinese$/);
   await expect(page).toHaveTitle(/Mushmallow Chinese/);
   for (const [path, status] of [

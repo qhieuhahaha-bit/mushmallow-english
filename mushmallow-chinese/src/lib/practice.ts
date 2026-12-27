@@ -33,9 +33,13 @@ export function shuffle<T>(items: readonly T[], random: () => number): T[] {
 }
 
 /** Characters with several readings: a speech engine cannot know which one is meant when they stand alone. */
-export const AMBIGUOUS_ALONE = new Set("得地还长只过着了教为干种分重空倒弹落数转背当量咳血待场降假片啊");
+export const AMBIGUOUS_ALONE = new Set("得地还长只过着了教为干种分重空倒弹落数转背当量咳血待场降假片啊炸挑切");
 
 const sound = (word: Word) => word.pinyin.toLowerCase().replace(/[\s']/g, "");
+
+/** "bà ngoại (miền Bắc)" and "bà ngoại" would both be right answers. */
+const glosses = (word: Word) => word.meaning.replace(/\s*\(.*?\)/g, "").split(/[,;] */);
+const sharesMeaning = (a: Word, b: Word) => glosses(a).some((gloss) => glosses(b).includes(gloss));
 
 /** No two options share a meaning, a sound or a character, so only one is right and none looks like a repeat. */
 export function pickOptions(word: Word, pool: readonly Word[], random: () => number): Word[] {
@@ -43,7 +47,7 @@ export function pickOptions(word: Word, pool: readonly Word[], random: () => num
   for (const other of shuffle(pool, random)) {
     if (options.length === OPTION_COUNT) break;
     const isDistinct = options.every(
-      (o) => o.meaning !== other.meaning && sound(o) !== sound(other) && o.hanzi !== other.hanzi,
+      (o) => !sharesMeaning(o, other) && sound(o) !== sound(other) && o.hanzi !== other.hanzi,
     );
     if (isDistinct) options.push(other);
   }
