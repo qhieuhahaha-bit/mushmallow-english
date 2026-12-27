@@ -247,7 +247,186 @@
       }
     }
   ],
-  "extra": [],
+  "extra": [
+    {
+      "id": "plus6-churukou",
+      "hanzi": "出入口",
+      "pinyin": "chūrùkǒu",
+      "meaning": "lối ra vào",
+      "hanViet": "xuất nhập khẩu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请不要站在出入口。",
+        "pinyin": "Qǐng búyào zhàn zài chūrùkǒu.",
+        "vi": "Xin đừng đứng ở lối ra vào."
+      }
+    },
+    {
+      "id": "plus6-guaiwanchu",
+      "hanzi": "拐弯处",
+      "pinyin": "guǎiwānchù",
+      "meaning": "chỗ rẽ",
+      "hanViet": "quải loan xứ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "商店就在拐弯处。",
+        "pinyin": "Shāngdiàn jiù zài guǎiwānchù.",
+        "vi": "Cửa hàng ngay chỗ rẽ."
+      }
+    },
+    {
+      "id": "plus6-zuoce",
+      "hanzi": "左侧",
+      "pinyin": "zuǒcè",
+      "meaning": "phía bên trái",
+      "hanViet": "tả trắc",
+      "pos": ["noun"],
+      "example": { "hanzi": "洗手间在左侧。", "pinyin": "Xǐshǒujiān zài zuǒcè.", "vi": "Nhà vệ sinh ở phía bên trái." }
+    },
+    {
+      "id": "plus6-xieduimian",
+      "hanzi": "斜对面",
+      "pinyin": "xiéduìmiàn",
+      "meaning": "chếch đối diện",
+      "hanViet": "tà đối diện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "银行在学校斜对面。",
+        "pinyin": "Yínháng zài xuéxiào xiéduìmiàn.",
+        "vi": "Ngân hàng ở chếch đối diện trường học."
+      }
+    },
+    {
+      "id": "plus6-houyuan",
+      "hanzi": "后院",
+      "pinyin": "hòuyuàn",
+      "meaning": "sân sau",
+      "hanViet": "hậu viện",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "后院种了几棵树。",
+        "pinyin": "Hòuyuàn zhòng le jǐ kē shù.",
+        "vi": "Sân sau trồng mấy cây."
+      }
+    },
+    {
+      "id": "plus6-dixia-tongdao",
+      "hanzi": "地下通道",
+      "pinyin": "dìxià tōngdào",
+      "meaning": "hầm đi bộ",
+      "hanViet": "địa hạ thông đạo",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "过马路请走地下通道。",
+        "pinyin": "Guò mǎlù qǐng zǒu dìxià tōngdào.",
+        "vi": "Sang đường xin đi hầm đi bộ."
+      }
+    },
+    {
+      "id": "plus6-sihutong",
+      "hanzi": "死胡同",
+      "pinyin": "sǐhútòng",
+      "meaning": "ngõ cụt",
+      "hanViet": "tử hồ đồng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "前面是死胡同，走不过去。",
+        "pinyin": "Qiánmiàn shì sǐhútòng, zǒu bú guòqù.",
+        "vi": "Phía trước là ngõ cụt, không qua được."
+      }
+    },
+    {
+      "id": "plus6-kongxi",
+      "hanzi": "空隙",
+      "pinyin": "kòngxì",
+      "meaning": "khe hở",
+      "hanViet": "không khích",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "两个柜子中间有一个空隙。",
+        "pinyin": "Liǎng gè guìzi zhōngjiān yǒu yí gè kòngxì.",
+        "vi": "Giữa hai cái tủ có một khe hở."
+      }
+    },
+    {
+      "id": "plus6-zhongxin-didai",
+      "hanzi": "中心地带",
+      "pinyin": "zhōngxīn dìdài",
+      "meaning": "khu trung tâm",
+      "hanViet": "trung tâm địa đới",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "酒店在城市的中心地带。",
+        "pinyin": "Jiǔdiàn zài chéngshì de zhōngxīn dìdài.",
+        "vi": "Khách sạn nằm ở khu trung tâm thành phố."
+      }
+    },
+    {
+      "id": "plus6-waidiren",
+      "hanzi": "外地人",
+      "pinyin": "wàidìrén",
+      "meaning": "người nơi khác đến",
+      "hanViet": "ngoại địa nhân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这条街上外地人很多。",
+        "pinyin": "Zhè tiáo jiē shang wàidìrén hěn duō.",
+        "vi": "Phố này có nhiều người nơi khác đến."
+      }
+    },
+    {
+      "id": "plus6-tujing",
+      "hanzi": "途经",
+      "pinyin": "tújīng",
+      "meaning": "đi ngang qua",
+      "hanViet": "đồ kinh",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这趟火车途经南京。",
+        "pinyin": "Zhè tàng huǒchē tújīng Nánjīng.",
+        "vi": "Chuyến tàu này đi qua Nam Kinh."
+      }
+    },
+    {
+      "id": "plus6-cheli",
+      "hanzi": "撤离",
+      "pinyin": "chèlí",
+      "meaning": "sơ tán, rút khỏi",
+      "hanViet": "triệt ly",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "大家很快撤离了大楼。",
+        "pinyin": "Dàjiā hěnkuài chèlí le dàlóu.",
+        "vi": "Mọi người nhanh chóng rời khỏi tòa nhà."
+      }
+    },
+    {
+      "id": "plus6-zhefan",
+      "hanzi": "折返",
+      "pinyin": "zhéfǎn",
+      "meaning": "quay ngược lại",
+      "hanViet": "chiết phản",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "飞机起飞后又折返了。",
+        "pinyin": "Fēijī qǐfēi hòu yòu zhéfǎn le.",
+        "vi": "Máy bay cất cánh rồi lại quay về."
+      }
+    },
+    {
+      "id": "plus6-dongnan-xibei",
+      "hanzi": "东南西北",
+      "pinyin": "dōngnán-xīběi",
+      "meaning": "bốn phương; phương hướng",
+      "hanViet": "đông nam tây bắc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我分不清东南西北。",
+        "pinyin": "Wǒ fēn bù qīng dōngnán-xīběi.",
+        "vi": "Tôi không phân biệt được phương hướng."
+      }
+    }
+  ],
   "grammar": [
     {
       "id": "hsk6-84-g1",

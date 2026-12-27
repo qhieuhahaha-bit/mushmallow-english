@@ -18,11 +18,16 @@ const CHOICE =
   "cursor-pointer rounded-lg border bg-card transition-colors hover:border-primary has-focus-visible:ring-[3px] has-focus-visible:ring-ring/60";
 const CHOSEN = "border-primary bg-accent text-accent-foreground ring-1 ring-primary";
 
+const isStatementGroup = ({ lines, questions: [first] }: Group) =>
+  !lines && first?.options?.length === 4 && !first.lines.some((line) => line.who === "问");
+
 export function instruction(section: ExamSection["id"], part: ExamPart): string {
   const group = part.groups[0];
   const pictures = [...(group?.bank ?? []), ...(group?.questions[0]?.options ?? [])].some(isScene);
   switch (part.kind) {
     case "pick":
+      // The first part of HSK 6 plays passages without a question, each with four statements.
+      if (section === "listening" && part.groups.every(isStatementGroup)) return "Nghe rồi chọn câu khớp với nội dung.";
       if (section === "listening") return pictures ? "Nghe rồi chọn hình đúng." : "Nghe rồi chọn đáp án đúng.";
       return "Đọc rồi chọn đáp án đúng.";
     case "bank":
