@@ -11,7 +11,7 @@ export function readUnits() {
   return [1, 2, 3, 4, 5].flatMap((level) =>
     readdirSync(folder(level))
       .filter((file) => file.endsWith(".json"))
-      .sort()
+      .sort((a, b) => parseInt(a) - parseInt(b))
       .map((file) => JSON.parse(readFileSync(path.join(folder(level), file), "utf8"))),
   );
 }

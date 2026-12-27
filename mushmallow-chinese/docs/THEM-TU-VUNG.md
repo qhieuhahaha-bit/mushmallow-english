@@ -6,7 +6,7 @@ Bạn chỉ cần điền **nghĩa** và **câu ví dụ**. Pinyin, loại từ,
 
 Chạy trong thư mục `mushmallow-chinese`.
 
-1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 5. HSK 1–4 đã đủ từ, HSK 5 còn thiếu:
+1. **Xuất những từ còn thiếu** của một cấp, ví dụ HSK 5. Hiện HSK 1–5 đã đủ từ, nên các bước dưới đây chỉ cần khi đề cương thay đổi hoặc khi mở cấp mới:
 
    ```bash
    npm run words:todo -- 5
@@ -24,7 +24,7 @@ Chạy trong thư mục `mushmallow-chinese`.
 
    Có lỗi thì công cụ báo đúng dòng và **không ghi gì cả**. Sửa rồi chạy lại.
 
-4. **Đặt tên bài mới** trong `src/data/hsk5/21.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
+4. **Đặt tên bài mới** trong `src/data/hsk5/101.json`: `title`, `titleZh`, `mark` (một chữ Hán làm biểu tượng), `description`. Thêm `grammar` và `ordering` theo mẫu ở các bài có sẵn.
 
 5. **Kiểm tra:** `npm run check`
 
