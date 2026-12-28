@@ -78,27 +78,31 @@ export function TextInput({
   label,
   value,
   minChars,
+  maxChars,
   onChange,
 }: {
   label: string;
   value: string;
   /** Also makes the field tall and shows the length so far. */
   minChars?: number;
+  /** A short answer; also shows the length so far. */
+  maxChars?: number;
   onChange: (value: string) => void;
 }) {
+  const limit = minChars ?? maxChars;
   return (
     <div>
       <textarea
         aria-label={label}
         lang="zh-CN"
-        rows={minChars ? 8 : 2}
+        rows={minChars ? 8 : maxChars ? 1 : 2}
         value={value}
         onChange={(event) => onChange(event.target.value)}
         className={`${FIELD} w-full leading-relaxed`}
       />
-      {minChars && (
+      {limit && (
         <p className="mt-1 text-sm text-muted-foreground tabular-nums">
-          {countChars(value)}/{minChars} chữ
+          {countChars(value)}/{limit} chữ
         </p>
       )}
     </div>

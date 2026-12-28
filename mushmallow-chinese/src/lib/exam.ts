@@ -8,6 +8,8 @@ export const SECTION_TITLES: Record<ExamSection["id"], string> = {
   listening: "Nghe hiểu",
   reading: "Đọc hiểu",
   writing: "Viết",
+  translation: "Dịch",
+  speaking: "Nói",
 };
 
 /** By question id: the chosen option index, or the text that was written. */
@@ -37,11 +39,16 @@ export const questionNumber = (question: ExamQuestion) => Number(question.id.sli
 export const isAnswered = (question: ExamQuestion, answers: Answers) =>
   String(answers[question.id] ?? "").trim() !== "";
 
+const bare = (text: string) => text.replace(/[\s\p{P}]/gu, "");
+
 /** null: free writing that still has to be marked by the learner. */
 export function isCorrect(question: ExamQuestion, answers: Answers, marks: Marks): boolean | null {
   if (!isAnswered(question, answers)) return false;
-  if (question.answer === null) return marks[question.id] ?? null;
   const given = answers[question.id];
+  if (question.answer === null) {
+    const known = question.maxChars ? [question.sample?.hanzi ?? "", ...(question.accept ?? [])] : [];
+    return known.map(bare).includes(bare(String(given))) || (marks[question.id] ?? null);
+  }
   return (typeof given === "string" ? given.trim() : given) === question.answer;
 }
 

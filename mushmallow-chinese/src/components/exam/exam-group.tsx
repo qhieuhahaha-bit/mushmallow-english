@@ -1,5 +1,7 @@
 "use client";
 
+import { ListenButton } from "@/components/chinese/listen-button";
+import { ExamChart } from "@/components/exam/exam-chart";
 import {
   Glyph,
   isScene,
@@ -9,10 +11,12 @@ import {
   Scene,
   SceneStrip,
 } from "@/components/exam/exam-text";
+import { SpeakAnswer } from "@/components/exam/speak-answer";
 import { CharacterInput, TextInput } from "@/components/exam/writing-inputs";
 import { questionNumber, type Answers } from "@/lib/exam";
+import { useVoiceStatus } from "@/lib/speech";
 import { cn } from "@/lib/utils";
-import type { ExamGroup as Group, ExamOption, ExamPart, ExamQuestion, ExamSection } from "@/types/exam";
+import type { ExamGroup as Group, ExamLine, ExamOption, ExamPart, ExamQuestion, ExamSection } from "@/types/exam";
 
 const CHOICE =
   "cursor-pointer rounded-lg border bg-card transition-colors hover:border-primary has-focus-visible:ring-[3px] has-focus-visible:ring-ring/60";
@@ -28,6 +32,8 @@ export function instruction(section: ExamSection["id"], part: ExamPart): string 
     case "pick":
       // The first part of HSK 6 plays passages without a question, each with four statements.
       if (section === "listening" && part.groups.every(isStatementGroup)) return "Nghe rồi chọn câu khớp với nội dung.";
+      if (section === "listening" && part.groups.some((g) => g.questions.some((q) => q.maxChars)))
+        return "Nghe rồi chọn hoặc điền đáp án đúng.";
       if (section === "listening") return pictures ? "Nghe rồi chọn hình đúng." : "Nghe rồi chọn đáp án đúng.";
       return "Đọc rồi chọn đáp án đúng.";
     case "bank":
@@ -41,7 +47,7 @@ export function instruction(section: ExamSection["id"], part: ExamPart): string 
     case "cloze":
       return "Chọn đáp án thích hợp cho từng chỗ trống trong đoạn văn.";
     case "order":
-      return "Sắp xếp các đoạn thành một bài: chọn đoạn đứng ở từng vị trí.";
+      return `Sắp xếp các đoạn thành một bài: chọn đoạn đứng ở từng vị trí.${group?.fixed ? " Có một đoạn thừa." : ""}`;
     case "component":
       return "Chọn bộ phận còn thiếu để hoàn thành chữ Hán.";
     case "character":
@@ -49,7 +55,21 @@ export function instruction(section: ExamSection["id"], part: ExamPart): string 
     case "sentence":
       return "Nhìn hình và dùng từ cho sẵn để viết một câu.";
     case "essay":
-      return "Viết đoạn văn theo đề bài.";
+      return part.groups.some((g) => g.questions.some((q) => q.chart))
+        ? "Tả và phân tích biểu đồ. Nên viết trong 15 phút."
+        : "Viết đoạn văn theo đề bài.";
+    case "judge":
+      return "Nghe rồi xét từng câu có khớp với nội dung không.";
+    case "short":
+      return "Đọc rồi trả lời ngắn, mỗi câu không quá 10 chữ.";
+    case "translate":
+      return "Dịch đoạn văn sang tiếng Trung.";
+    case "speak":
+      return section === "translation"
+        ? "Đọc đoạn văn rồi dịch nói sang tiếng Trung."
+        : group?.heard
+          ? "Nghe rồi trả lời bằng lời nói."
+          : "Đọc tài liệu rồi nói theo yêu cầu.";
   }
 }
 
@@ -157,6 +177,17 @@ function LetterPicker({
   );
 }
 
+/** Lines to listen to, or printed when this device cannot read them aloud. */
+function HeardLines({ lines, label }: { lines: ExamLine[]; label: string }) {
+  const voice = useVoiceStatus();
+  if (voice === "missing" || voice === "unsupported") return <PrintedLines lines={lines} />;
+  return (
+    <div>
+      <ListenButton lines={lines.map(({ hanzi, who }) => ({ text: hanzi, speaker: who }))} label={label} />
+    </div>
+  );
+}
+
 /** One screen of the paper: a question, or several that share a text or a set of options. */
 export function ExamGroup({
   section,
@@ -176,14 +207,20 @@ export function ExamGroup({
 }) {
   // What is heard must not be readable.
   const printed = section !== "listening";
-  const { bank, example } = group;
-  const passageBlanks =
-    part.kind === "insert" || part.kind === "cloze" ? group.questions.map(questionNumber) : undefined;
+  const { bank, example, fixed, heard } = group;
+  const used = example?.answer ?? fixed?.option;
+  const passageBlanks = group.questions.map(questionNumber);
 
   return (
     <div className="grid gap-6">
-      {printed && group.lines && <PrintedLines lines={group.lines} blanks={passageBlanks} />}
-      {bank && <Bank options={bank} used={example?.answer} />}
+      {heard && group.lines && <HeardLines lines={group.lines} label="Nghe tài liệu" />}
+      {printed && !heard && group.lines && <PrintedLines lines={group.lines} blanks={passageBlanks} />}
+      {bank && <Bank options={bank} used={used} />}
+      {fixed && (
+        <p className="rounded-lg bg-muted px-4 py-3 font-medium">
+          Đoạn {optionLetter(fixed.option)} đứng sẵn ở vị trí thứ {fixed.place}.
+        </p>
+      )}
       {example && (
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-lg bg-muted px-4 py-3 text-muted-foreground">
           <span className="font-semibold">Ví dụ</span>
@@ -208,7 +245,7 @@ export function ExamGroup({
           >
             <p className="mb-2 font-semibold tabular-nums">
               Câu {questionNumber(question)}
-              {part.kind === "order" && `: đoạn thứ ${i + 1}`}
+              {part.kind === "order" && `: đoạn thứ ${fixed && i + 1 >= fixed.place ? i + 2 : i + 1}`}
             </p>
             <div className="grid grid-cols-1 gap-4">
               {question.glyph && (
@@ -219,7 +256,11 @@ export function ExamGroup({
                   />
                 </div>
               )}
-              {printed && !question.glyph && question.lines.length > 0 && (
+              {heard && question.lines.length > 0 && <HeardLines lines={question.lines} label="Nghe câu hỏi" />}
+              {question.prompt && <PrintedText text={question.prompt} />}
+              {question.source && <p className="max-w-prose text-lg leading-relaxed">{question.source}</p>}
+              {question.chart && <ExamChart chart={question.chart} />}
+              {printed && !heard && !question.glyph && question.lines.length > 0 && (
                 <PrintedLines lines={question.lines} blanks={question.hint ? [question.hint] : undefined} />
               )}
               {question.scene && (
@@ -231,13 +272,7 @@ export function ExamGroup({
               {question.scenes && <SceneStrip scenes={question.scenes} />}
               {question.options && <Options question={question} chosen={value} onChoose={choose} />}
               {bank && (
-                <LetterPicker
-                  question={question}
-                  count={bank.length}
-                  used={example?.answer}
-                  chosen={value}
-                  onChoose={choose}
-                />
+                <LetterPicker question={question} count={bank.length} used={used} chosen={value} onChoose={choose} />
               )}
               {part.kind === "character" && (
                 <CharacterInput
@@ -247,11 +282,20 @@ export function ExamGroup({
                   onChange={choose}
                 />
               )}
-              {(part.kind === "sentence" || part.kind === "essay") && (
+              {part.kind === "speak" && (
+                <SpeakAnswer
+                  questionId={question.id}
+                  seconds={question.seconds ?? 60}
+                  answered={text !== ""}
+                  onChange={choose}
+                />
+              )}
+              {(question.maxChars || ["sentence", "essay", "translate"].includes(part.kind)) && (
                 <TextInput
                   label={`Bài viết câu ${questionNumber(question)}`}
                   value={text}
                   minChars={question.minChars}
+                  maxChars={question.maxChars}
                   onChange={choose}
                 />
               )}

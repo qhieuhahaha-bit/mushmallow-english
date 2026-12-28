@@ -15,7 +15,7 @@ const notoSansSC = Noto_Sans_SC({ variable: "--font-noto-sc", display: "swap", p
 export const metadata: Metadata = {
   title: { default: "Mushmallow Chinese: học tiếng Trung từ số 0 đến HSK 9", template: "%s · Mushmallow Chinese" },
   description:
-    "Lộ trình học tiếng Trung cho người Việt: Pinyin, tập viết chữ Hán, từ vựng, ngữ pháp và thi thử HSK 1–6.",
+    "Lộ trình học tiếng Trung cho người Việt: Pinyin, tập viết chữ Hán, từ vựng, ngữ pháp và thi thử HSK 1–9.",
 };
 
 export const viewport: Viewport = {

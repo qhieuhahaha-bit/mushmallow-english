@@ -31,10 +31,33 @@ export interface ExamGlyph {
  * pick: choose among the question's own options; bank: match with options shared by the group;
  * insert: the same, for blanks inside one passage; cloze: blanks inside one passage, each with its own options;
  * order: put the paragraphs of the bank in order, one question per place; component: find the missing part of a character;
- * character: write one character; sentence, essay: free writing, marked by the learner.
+ * character: write one character; sentence, essay: free writing, marked by the learner;
+ * judge: does a statement match the recording; short: answer in a few words;
+ * translate: from Vietnamese, in writing; speak: said aloud, marked by the learner.
  */
 export type ExamPartKind =
-  "pick" | "bank" | "insert" | "cloze" | "order" | "component" | "character" | "sentence" | "essay";
+  | "pick"
+  | "bank"
+  | "insert"
+  | "cloze"
+  | "order"
+  | "component"
+  | "character"
+  | "sentence"
+  | "essay"
+  | "judge"
+  | "short"
+  | "translate"
+  | "speak";
+
+export interface ExamChart {
+  title: ExamText;
+  /** Printed after every value. */
+  unit: string;
+  /** What the values of a row stand for, in order. */
+  series: string[];
+  rows: { label: ExamText; values: number[] }[];
+}
 
 export interface ExamQuestion {
   id: string;
@@ -53,6 +76,16 @@ export interface ExamQuestion {
   /** The word a sentence has to contain. */
   word?: ExamText;
   minChars?: number;
+  /** An answer in a few words. One equal to the sample or to `accept` is right; the learner marks any other. */
+  maxChars?: number;
+  accept?: string[];
+  /** Printed even when the lines are only heard. */
+  prompt?: ExamText;
+  /** Vietnamese text to translate. */
+  source?: string;
+  chart?: ExamChart;
+  /** Time to speak. */
+  seconds?: number;
   sample?: ExamText;
 }
 
@@ -60,6 +93,10 @@ export interface ExamQuestion {
 export interface ExamGroup {
   lines?: ExamLine[];
   bank?: ExamOption[];
+  /** The lines are played, not printed. Always so in the listening section. */
+  heard?: boolean;
+  /** A paragraph whose place, counted from 1, is given. Its option is used up. */
+  fixed?: { place: number; option: number };
   /** Solved for the learner, as on the real paper; its option is used up. */
   example?: { lines: ExamLine[]; answer: number; glyph?: ExamGlyph };
   questions: ExamQuestion[];
@@ -71,7 +108,7 @@ export interface ExamPart {
 }
 
 export interface ExamSection {
-  id: "listening" | "reading" | "writing";
+  id: "listening" | "reading" | "writing" | "translation" | "speaking";
   minutes: number;
   parts: ExamPart[];
 }
