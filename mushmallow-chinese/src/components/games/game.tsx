@@ -12,7 +12,7 @@ import { ToneGame } from "@/components/games/tone-game";
 import { useWords } from "@/components/srs/use-words";
 import { Button } from "@/components/ui/button";
 import type { GameInfo } from "@/data/games";
-import { HSK_LEVELS } from "@/data/hsk-levels";
+import { HSK_LEVELS, levelName } from "@/data/hsk-levels";
 import { useToday } from "@/lib/day";
 import { DAILY_GOALS, GAME_POINTS, goalsReached } from "@/lib/goals";
 import { MIN_WORDS } from "@/lib/games";
@@ -124,7 +124,7 @@ export function Game({ game }: { game: GameInfo }) {
 
   const sources: { value: Source; label: string }[] = [
     { value: "learned", label: "Từ đã học" },
-    ...HSK_LEVELS.map((level) => ({ value: level, label: `HSK ${level}` })),
+    ...HSK_LEVELS.map((level) => ({ value: level, label: levelName(level) })),
   ];
   return (
     <section className="rounded-xl border bg-card p-6">

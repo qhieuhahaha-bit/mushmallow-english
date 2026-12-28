@@ -1,0 +1,309 @@
+{
+  "id": "hsk7-07",
+  "level": 7,
+  "order": 7,
+  "title": "Ở phòng khám",
+  "titleZh": "看医生",
+  "mark": "诊",
+  "description": "Khám bệnh, xét nghiệm và làm theo lời bác sĩ.",
+  "words": [
+    {
+      "id": "hsk7-zhensuo",
+      "hanzi": "诊所",
+      "pinyin": "zhěnsuǒ",
+      "meaning": "phòng khám",
+      "hanViet": "chẩn sở",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "小区里新开了一家诊所。",
+        "pinyin": "Xiǎoqū li xīn kāi le yì jiā zhěnsuǒ.",
+        "vi": "Trong khu nhà mới mở một phòng khám."
+      }
+    },
+    {
+      "id": "hsk7-bingli",
+      "hanzi": "病历",
+      "pinyin": "bìnglì",
+      "meaning": "bệnh án",
+      "hanViet": "bệnh lịch",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "看病时别忘了带病历。",
+        "pinyin": "Kànbìng shí bié wàng le dài bìnglì.",
+        "vi": "Đi khám đừng quên mang bệnh án."
+      }
+    },
+    {
+      "id": "hsk7-chufang",
+      "hanzi": "处方",
+      "pinyin": "chǔfāng",
+      "meaning": "đơn thuốc",
+      "hanViet": "xử phương",
+      "pos": ["verb", "noun"],
+      "example": {
+        "hanzi": "这种药没有处方买不到。",
+        "pinyin": "Zhè zhǒng yào méiyǒu chǔfāng mǎi bu dào.",
+        "vi": "Loại thuốc này không có đơn thì không mua được."
+      }
+    },
+    {
+      "id": "hsk7-huayan",
+      "hanzi": "化验",
+      "pinyin": "huàyàn",
+      "meaning": "xét nghiệm",
+      "hanViet": "hóa nghiệm",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "护士抽了血，拿去化验了。",
+        "pinyin": "Hùshi chōu le xuè, ná qù huàyàn le.",
+        "vi": "Y tá lấy máu đem đi xét nghiệm."
+      }
+    },
+    {
+      "id": "hsk7-shuye",
+      "hanzi": "输液",
+      "pinyin": "shūyè",
+      "meaning": "truyền dịch",
+      "hanViet": "thâu dịch",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他发高烧，需要输液。",
+        "pinyin": "Tā fā gāo shāo, xūyào shūyè.",
+        "vi": "Anh ấy sốt cao, cần truyền dịch."
+      }
+    },
+    {
+      "id": "hsk7-bengdai",
+      "hanzi": "绷带",
+      "pinyin": "bēngdài",
+      "meaning": "băng vải",
+      "hanViet": "banh đới",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "伤口上缠着白色的绷带。",
+        "pinyin": "Shāngkǒu shang chán zhe báisè de bēngdài.",
+        "vi": "Vết thương quấn băng trắng."
+      }
+    },
+    {
+      "id": "hsk7-baoza",
+      "hanzi": "包扎",
+      "pinyin": "bāozā",
+      "meaning": "băng bó",
+      "hanViet": "bao trát",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "医生很快就把伤口包扎好了。",
+        "pinyin": "Yīshēng hěn kuài jiù bǎ shāngkǒu bāozā hǎo le.",
+        "vi": "Bác sĩ nhanh chóng băng bó xong vết thương."
+      }
+    },
+    {
+      "id": "hsk7-yaofang",
+      "hanzi": "药方",
+      "pinyin": "yàofāng",
+      "meaning": "đơn thuốc",
+      "hanViet": "dược phương",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "老中医给我开了一张药方。",
+        "pinyin": "Lǎo zhōngyī gěi wǒ kāi le yì zhāng yàofāng.",
+        "vi": "Ông thầy thuốc đông y kê cho tôi một đơn thuốc."
+      }
+    },
+    {
+      "id": "hsk7-jiliang-2",
+      "hanzi": "剂量",
+      "pinyin": "jìliàng",
+      "meaning": "liều lượng",
+      "hanViet": "tễ lượng",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "孩子吃药要注意剂量。",
+        "pinyin": "Háizi chī yào yào zhùyì jìliàng.",
+        "vi": "Trẻ con uống thuốc phải chú ý liều lượng."
+      }
+    },
+    {
+      "id": "hsk7-liaoxiao",
+      "hanzi": "疗效",
+      "pinyin": "liáoxiào",
+      "meaning": "hiệu quả điều trị",
+      "hanViet": "liệu hiệu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这种新药的疗效很明显。",
+        "pinyin": "Zhè zhǒng xīn yào de liáoxiào hěn míngxiǎn.",
+        "vi": "Hiệu quả của loại thuốc mới này rất rõ."
+      }
+    },
+    {
+      "id": "hsk7-liaoyang",
+      "hanzi": "疗养",
+      "pinyin": "liáoyǎng",
+      "meaning": "an dưỡng, điều dưỡng",
+      "hanViet": "liệu dưỡng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "手术以后，他去海边疗养了一个月。",
+        "pinyin": "Shǒushù yǐhòu, tā qù hǎibiān liáoyǎng le yí gè yuè.",
+        "vi": "Sau phẫu thuật, ông ấy ra biển an dưỡng một tháng."
+      }
+    },
+    {
+      "id": "hsk7-jiuzhen",
+      "hanzi": "就诊",
+      "pinyin": "jiùzhěn",
+      "meaning": "đến khám bệnh",
+      "hanViet": "tựu chẩn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "请按照号码顺序就诊。",
+        "pinyin": "Qǐng ànzhào hàomǎ shùnxù jiùzhěn.",
+        "vi": "Xin vào khám theo số thứ tự."
+      }
+    },
+    {
+      "id": "hsk7-jiuyi",
+      "hanzi": "就医",
+      "pinyin": "jiùyī",
+      "meaning": "đi khám chữa bệnh",
+      "hanViet": "tựu y",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "如果三天不退烧，应该马上就医。",
+        "pinyin": "Rúguǒ sān tiān bú tuì shāo, yīnggāi mǎshàng jiùyī.",
+        "vi": "Nếu ba ngày không hạ sốt thì nên đi khám ngay."
+      }
+    },
+    {
+      "id": "hsk7-huizhen",
+      "hanzi": "会诊",
+      "pinyin": "huìzhěn",
+      "meaning": "hội chẩn",
+      "hanViet": "hội chẩn",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "几位专家正在为病人会诊。",
+        "pinyin": "Jǐ wèi zhuānjiā zhèngzài wèi bìngrén huìzhěn.",
+        "vi": "Mấy chuyên gia đang hội chẩn cho bệnh nhân."
+      }
+    },
+    {
+      "id": "hsk7-huli",
+      "hanzi": "护理",
+      "pinyin": "hùlǐ",
+      "meaning": "chăm sóc (bệnh nhân)",
+      "hanViet": "hộ lý",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "她在大学学的是护理专业。",
+        "pinyin": "Tā zài dàxué xué de shì hùlǐ zhuānyè.",
+        "vi": "Ở đại học cô ấy học ngành điều dưỡng."
+      }
+    },
+    {
+      "id": "hsk7-jiepou",
+      "hanzi": "解剖",
+      "pinyin": "jiěpōu",
+      "meaning": "giải phẫu, mổ xẻ",
+      "hanViet": "giải phẫu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "学医的人都要上解剖课。",
+        "pinyin": "Xué yī de rén dōu yào shàng jiěpōu kè.",
+        "vi": "Người học y đều phải học môn giải phẫu."
+      }
+    },
+    {
+      "id": "hsk7-mazui",
+      "hanzi": "麻醉",
+      "pinyin": "mázuì",
+      "meaning": "gây mê, gây tê",
+      "hanViet": "ma túy",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "麻醉以后，病人什么也感觉不到。",
+        "pinyin": "Mázuì yǐhòu, bìngrén shénme yě gǎnjué bu dào.",
+        "vi": "Sau khi gây mê, bệnh nhân không cảm thấy gì."
+      }
+    },
+    {
+      "id": "hsk7-kangshengsu",
+      "hanzi": "抗生素",
+      "pinyin": "kàngshēngsù",
+      "meaning": "thuốc kháng sinh",
+      "hanViet": "kháng sinh tố",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "感冒不一定要吃抗生素。",
+        "pinyin": "Gǎnmào bù yídìng yào chī kàngshēngsù.",
+        "vi": "Cảm cúm không nhất thiết phải uống kháng sinh."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk7-07-g1",
+      "title": "Không có thì không được: 没有 A ， 不 …",
+      "structure": "没有 + A + 不 / 就不 + 动词",
+      "explanation": "Điều kiện bắt buộc, không cần nói 如果.",
+      "examples": [
+        {
+          "hanzi": "没有票不能进去。",
+          "pinyin": "Méiyǒu piào bù néng jìnqù.",
+          "vi": "Không có vé thì không được vào."
+        },
+        {
+          "hanzi": "没有大家的帮助，我就不会成功。",
+          "pinyin": "Méiyǒu dàjiā de bāngzhù, wǒ jiù bú huì chénggōng.",
+          "vi": "Không có mọi người giúp thì tôi không thành công được."
+        }
+      ]
+    },
+    {
+      "id": "hsk7-07-g2",
+      "title": "Không nhất thiết: 不一定 / 未必",
+      "structure": "不一定 / 未必 + 动词",
+      "explanation": "Bác bỏ nhẹ một điều tưởng là chắc. 未必 trang trọng hơn.",
+      "examples": [
+        { "hanzi": "贵的东西未必好。", "pinyin": "Guì de dōngxi wèibì hǎo.", "vi": "Đồ đắt chưa chắc đã tốt." },
+        {
+          "hanzi": "他不一定知道这件事。",
+          "pinyin": "Tā bù yídìng zhīdào zhè jiàn shì.",
+          "vi": "Anh ấy chưa chắc biết chuyện này."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk7-07-o1",
+      "tokens": ["请", "按照", "号码顺序", "就诊"],
+      "sentence": {
+        "hanzi": "请按照号码顺序就诊。",
+        "pinyin": "Qǐng ànzhào hàomǎ shùnxù jiùzhěn.",
+        "vi": "Xin vào khám theo số thứ tự."
+      }
+    },
+    {
+      "id": "hsk7-07-o2",
+      "tokens": ["老中医", "给我", "开了", "一张药方"],
+      "sentence": {
+        "hanzi": "老中医给我开了一张药方。",
+        "pinyin": "Lǎo zhōngyī gěi wǒ kāi le yì zhāng yàofāng.",
+        "vi": "Ông thầy thuốc đông y kê cho tôi một đơn thuốc."
+      }
+    },
+    {
+      "id": "hsk7-07-o3",
+      "tokens": ["几位专家", "正在", "为病人", "会诊"],
+      "sentence": {
+        "hanzi": "几位专家正在为病人会诊。",
+        "pinyin": "Jǐ wèi zhuānjiā zhèngzài wèi bìngrén huìzhěn.",
+        "vi": "Mấy chuyên gia đang hội chẩn cho bệnh nhân."
+      }
+    }
+  ]
+}

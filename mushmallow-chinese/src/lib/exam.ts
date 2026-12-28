@@ -1,3 +1,4 @@
+import { levelName } from "@/data/hsk-levels";
 import type { ExamPart, ExamQuestion, ExamSection, MockExam } from "@/types/exam";
 
 /** Our own yardstick: 60% was enough on the previous HSK. */
@@ -25,7 +26,7 @@ export const paperNumber = (exam: Pick<MockExam, "id">) => Number(exam.id.split(
 export const examSlug = (exam: Pick<MockExam, "id" | "level">) =>
   paperNumber(exam) === 1 ? String(exam.level) : `${exam.level}-${paperNumber(exam)}`;
 
-export const examTitle = (exam: Pick<MockExam, "id" | "level">) => `HSK ${exam.level}, đề ${paperNumber(exam)}`;
+export const examTitle = (exam: Pick<MockExam, "id" | "level">) => `${levelName(exam.level)}, đề ${paperNumber(exam)}`;
 
 export const partQuestions = (part: ExamPart) => part.groups.flatMap((group) => group.questions);
 export const sectionQuestions = (section: ExamSection) => section.parts.flatMap(partQuestions);

@@ -14,13 +14,13 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import { HSK_LEVELS } from "@/data/hsk-levels";
+import { HSK_LEVELS, levelName } from "@/data/hsk-levels";
 import { cn } from "@/lib/utils";
 
 const NAV: { href: string; label: string; icon: LucideIcon; wideOnly?: boolean }[] = [
   { href: "/", label: "Tổng quan", icon: House },
   { href: "/nhap-mon", label: "Nhập môn", icon: SpellCheck2 },
-  { href: "/hsk", label: "HSK 1–6", icon: BookOpen },
+  { href: "/hsk", label: "HSK 1–9", icon: BookOpen },
   // Six entries fill the bottom bar on phones; there the wide-only ones are reached from the home page.
   { href: "/truyen", label: "Truyện", icon: BookHeart, wideOnly: true },
   { href: "/cam-nang", label: "Cẩm nang", icon: BookMarked, wideOnly: true },
@@ -64,7 +64,7 @@ export function SidebarNav() {
                       active && "font-semibold text-primary",
                     )}
                   >
-                    HSK {level}
+                    {levelName(level)}
                   </Link>
                 );
               })}

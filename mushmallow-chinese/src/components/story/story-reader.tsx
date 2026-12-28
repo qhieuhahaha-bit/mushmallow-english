@@ -9,6 +9,7 @@ import { ListenButton } from "@/components/chinese/listen-button";
 import { SpeakButton } from "@/components/chinese/speak-button";
 import { StoryQuiz } from "@/components/story/story-quiz";
 import { Button } from "@/components/ui/button";
+import { levelName } from "@/data/hsk-levels";
 import { recordStory, useProgress } from "@/lib/progress";
 import { chapterHref, unitHref } from "@/lib/routes";
 import { useSettings } from "@/lib/settings";
@@ -148,7 +149,7 @@ export function StoryReader({ chapter, next }: { chapter: StoryChapter; next: St
         </Button>
         <Button asChild size="lg" variant="outline">
           <Link href={unitHref(chapter.lesson)}>
-            Học bài {chapter.lesson.order}, HSK {chapter.lesson.level}
+            Học bài {chapter.lesson.order}, {levelName(chapter.lesson.level)}
           </Link>
         </Button>
       </footer>

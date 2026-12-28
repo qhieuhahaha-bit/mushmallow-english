@@ -25,6 +25,9 @@ export const SYLLABUS = raw.map((entry) => {
   return { level, hanzi, pinyin: pinyin.split("/")[0], pos: pos.map((p) => POS[p]).filter(Boolean) };
 });
 
+/** The app's level 7 is the syllabus's "7-9". */
+export const syllabusLevel = (level) => (Number(level) === 7 ? "7-9" : String(level));
+
 const byHanzi = new Map();
 for (const word of SYLLABUS) byHanzi.set(word.hanzi, [...(byHanzi.get(word.hanzi) ?? []), word]);
 

@@ -1,10 +1,11 @@
 /** Learning content. Everything here is authored in `src/data/`, never in components. */
 
-export type HskLevel = 1 | 2 | 3 | 4 | 5 | 6;
+/** 7 stands for HSK 7–9, which the syllabus treats as one level; show it with `levelName`. */
+export type HskLevel = 1 | 2 | 3 | 4 | 5 | 6 | 7;
 
-export type StageId = "foundation" | "hsk1" | "hsk2" | "hsk3" | "hsk4" | "hsk5" | "hsk6";
+export type StageId = "foundation" | "hsk1" | "hsk2" | "hsk3" | "hsk4" | "hsk5" | "hsk6" | "hsk7";
 
-/** One stop on the path from zero to HSK 6. */
+/** One stop on the path from zero to HSK 9. */
 export interface Stage {
   id: StageId;
   title: string;
