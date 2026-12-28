@@ -35,6 +35,17 @@ describe("exam scoring", () => {
     expect(scoreQuestions([sentence!], answers, { [sentence!.id]: true })).toEqual({ correct: 1, total: 1 });
   });
 
+  it("recognises short answers and leaves other wordings to the learner", () => {
+    const question = sectionQuestions(getExam(7)!.sections[0]!).find((q) => q.accept)!;
+    const answer = (text: string, marks = {}) => isCorrect(question, { [question.id]: text }, marks);
+    expect(answer(` ${question.sample!.hanzi}。`)).toBe(true);
+    expect(answer(question.accept![0]!)).toBe(true);
+    expect(answer("别的")).toBeNull();
+    expect(answer("别的", { [question.id]: true })).toBe(true);
+    expect(answer("。")).toBeNull();
+    expect(answer("")).toBe(false);
+  });
+
   it("fills blanks and counts characters", () => {
     expect(fillBlanks("我{}茶", ["喝"])).toBe("我喝茶");
     expect(fillBlanks("{0}，{1}。", ["一", "二"])).toBe("一，二。");

@@ -16,6 +16,7 @@ function Intro({ exam }: { exam: MockExam }) {
   const silent = voice === "missing" || voice === "unsupported";
   const sections = exam.sections.filter((section) => !silent || section.id !== "listening");
   const writing = sections.some((section) => section.id === "writing");
+  const speaking = sections.some((section) => section.id === "speaking");
   return (
     <section className="rounded-xl border bg-card p-6">
       <h2 className="text-xl font-semibold">Trước khi bắt đầu</h2>
@@ -37,7 +38,10 @@ function Intro({ exam }: { exam: MockExam }) {
         )}
         {sections.length > 1 && <li>Đã sang phần sau thì không quay lại phần trước.</li>}
         <li>Hết giờ thì bài tự nộp. Tải lại trang không mất bài, nhưng đồng hồ vẫn chạy.</li>
-        {writing && exam.level > 2 && <li>Câu viết tự do do bạn tự chấm theo bài tham khảo sau khi nộp.</li>}
+        {writing && exam.level > 2 && (
+          <li>Câu {speaking ? "viết, dịch và nói" : "viết tự do"} do bạn tự chấm theo bài tham khảo sau khi nộp.</li>
+        )}
+        {speaking && <li>Phần dịch nói và phần nói cần micro để ghi âm. Bản ghi chỉ nằm trên máy bạn.</li>}
         <li>Mốc tham khảo để đạt là {PASS_PERCENT}%.</li>
       </ul>
       {silent && (

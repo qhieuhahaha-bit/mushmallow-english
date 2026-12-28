@@ -3,8 +3,11 @@
 import { useState } from "react";
 import { Check, PencilLine, RotateCcw, X } from "lucide-react";
 
+import { ListenButton } from "@/components/chinese/listen-button";
 import { SpeakButton } from "@/components/chinese/speak-button";
+import { ExamChart } from "@/components/exam/exam-chart";
 import { Glyph, Hanzi, isScene, optionLetter, PrintedText, Scene, SceneStrip } from "@/components/exam/exam-text";
+import { Playback } from "@/components/exam/speak-answer";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import {
@@ -23,6 +26,9 @@ import { closeExam, markWriting, runSections, scoreRun, type ExamRun } from "@/l
 import { cn } from "@/lib/utils";
 import type { ExamGroup, ExamLine, ExamOption, ExamQuestion, ExamText, MockExam } from "@/types/exam";
 
+/** Chrome cuts a single reading off after about 15 seconds, so longer texts are read sentence by sentence. */
+const LONG_TEXT = 60;
+
 /** Text with translation and audio, its blanks filled in. */
 function ReadText({ lines, fills }: { lines: ExamLine[]; fills: ExamText[] }) {
   const hanzi = (line: ExamText) =>
@@ -30,9 +36,15 @@ function ReadText({ lines, fills }: { lines: ExamLine[]; fills: ExamText[] }) {
       line.hanzi,
       fills.map((f) => f.hanzi),
     );
+  const text = lines.map(hanzi).join("");
+  const long = text.length > LONG_TEXT;
   return (
-    <div className="flex items-start gap-3">
-      <SpeakButton text={lines.map(hanzi).join("")} label="Nghe lại" />
+    <div className={long ? "grid justify-items-start gap-3" : "flex items-start gap-3"}>
+      {long ? (
+        <ListenButton lines={lines.map((line) => ({ text: hanzi(line), speaker: line.who }))} label="Nghe lại" />
+      ) : (
+        <SpeakButton text={text} label="Nghe lại" />
+      )}
       <div className="grid min-w-0 gap-2">
         {lines.map((line, i) => (
           <div key={i} className={cn(line.who === "问" && "font-medium")}>
@@ -48,12 +60,14 @@ function ReadText({ lines, fills }: { lines: ExamLine[]; fills: ExamText[] }) {
                 )}
               </p>
             )}
-            <p className="font-normal text-muted-foreground">
-              {fillBlanks(
-                line.vi,
-                fills.map((f) => f.vi),
-              )}
-            </p>
+            {line.vi && (
+              <p className="font-normal text-muted-foreground">
+                {fillBlanks(
+                  line.vi,
+                  fills.map((f) => f.vi),
+                )}
+              </p>
+            )}
           </div>
         ))}
       </div>
@@ -98,6 +112,7 @@ function OptionChip({
 function WritingReview({ exam, run, question }: { exam: MockExam; run: ExamRun; question: ExamQuestion }) {
   const text = String(run.answers[question.id] ?? "").trim();
   const passed = run.marks[question.id];
+  const recognised = question.maxChars !== undefined && passed === undefined && isCorrect(question, run.answers, {});
   return (
     <div className="grid grid-cols-1 gap-4">
       {question.scenes && <SceneStrip scenes={question.scenes} />}
@@ -109,9 +124,13 @@ function WritingReview({ exam, run, question }: { exam: MockExam; run: ExamRun; 
       )}
       <div>
         <h4 className="font-semibold">Bài của bạn</h4>
-        <p lang="zh-CN" className="text-lg leading-relaxed whitespace-pre-wrap">
-          {text || "–"}
-        </p>
+        {text && question.seconds ? (
+          <Playback questionId={question.id} />
+        ) : (
+          <p lang="zh-CN" className="text-lg leading-relaxed whitespace-pre-wrap">
+            {text || "–"}
+          </p>
+        )}
         {text && question.word && !text.includes(question.word.hanzi) && (
           <p className="text-seal">
             Câu chưa có từ <span lang="zh-CN">{question.word.hanzi}</span>.
@@ -129,7 +148,7 @@ function WritingReview({ exam, run, question }: { exam: MockExam; run: ExamRun; 
           <ReadText lines={[question.sample]} fills={[]} />
         </div>
       )}
-      {text && (
+      {text && !recognised && (
         <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Tự chấm">
           <span>So với bài tham khảo, bài của bạn:</span>
           <Button
@@ -188,6 +207,9 @@ function QuestionReview({
       <div className="grid grid-cols-1 gap-3">
         {question.glyph && <Glyph glyph={question.glyph} solved />}
         {question.lines.length > 0 && <ReadText lines={question.lines} fills={fills} />}
+        {question.prompt && <ReadText lines={[question.prompt]} fills={question.sample ? [question.sample] : []} />}
+        {question.source && <p className="max-w-prose">{question.source}</p>}
+        {question.chart && <ExamChart chart={question.chart} />}
         {options.length > 0 && (
           <ul className="flex flex-wrap gap-2">
             {options.map((option, i) =>
@@ -227,7 +249,12 @@ export function ExamResult({ exam, run }: { exam: MockExam; run: ExamRun }) {
   const pending = questions.length - score.total;
   // Decided once, so a card does not vanish while the learner is marking it.
   const [toReview] = useState(
-    () => new Set(questions.filter((q) => q.answer === null || !isCorrect(q, run.answers, run.marks)).map((q) => q.id)),
+    () =>
+      new Set(
+        questions
+          .filter((q) => (q.answer === null && !q.maxChars) || !isCorrect(q, run.answers, run.marks))
+          .map((q) => q.id),
+      ),
   );
   const [onlyMissed, setOnlyMissed] = useState(toReview.size > 0);
 
@@ -241,7 +268,7 @@ export function ExamResult({ exam, run }: { exam: MockExam; run: ExamRun }) {
           {percent >= PASS_PERCENT ? "Bạn vượt mốc tham khảo." : `Mốc tham khảo để đạt là ${PASS_PERCENT}%.`}
         </p>
         {pending > 0 && (
-          <p className="mt-1 font-medium">Còn {pending} câu viết cần bạn tự chấm ở dưới, điểm sẽ cập nhật theo.</p>
+          <p className="mt-1 font-medium">Còn {pending} câu cần bạn tự chấm ở dưới, điểm sẽ cập nhật theo.</p>
         )}
         <dl className="mt-5 grid max-w-md gap-3">
           {sections.map((section) => {
@@ -294,7 +321,8 @@ export function ExamResult({ exam, run }: { exam: MockExam; run: ExamRun }) {
                         fills={group.questions.flatMap((q) => {
                           const option =
                             typeof q.answer === "number" ? (q.options ?? group.bank)?.[q.answer] : undefined;
-                          return option && !isScene(option) ? [option] : [];
+                          if (option && !isScene(option)) return [option];
+                          return q.maxChars && q.sample ? [q.sample] : [];
                         })}
                       />
                     )}

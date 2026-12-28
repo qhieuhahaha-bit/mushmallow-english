@@ -9,7 +9,7 @@ import { useSettings } from "@/lib/settings";
 import { speakLines, useVoiceStatus } from "@/lib/speech";
 
 const PITCHES = [1, 1.25, 0.8, 1.1];
-const PITCH_OF: Record<string, number> = { Nam: 0.8, Nữ: 1.25 };
+const PITCH_OF: Record<string, number> = { Nam: 0.8, Nữ: 1.25, 男: 0.8, 女: 1.25, 问: 1 };
 
 /** Reads a story or a dialogue aloud, with a pitch for each speaker. */
 export function ListenButton({ lines, label }: { lines: { text: string; speaker?: string }[]; label: string }) {
