@@ -655,7 +655,7 @@ test("Mushmallow Chinese is part of the site", async ({ page, request }) => {
   for (const [path, status] of [
     ["/chinese/hsk/4/74", 200],
     ["/chinese/hsk/6/96", 200],
-    ["/chinese/hsk/7/144", 200],
+    ["/chinese/hsk/7/216", 200],
     ["/chinese/tai-khoan", 200],
     ["/chinese/strokes/4f60.json", 200],
     ["/chinese/khong-co", 404],
