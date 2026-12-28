@@ -217,6 +217,101 @@ import unit213 from "./213.json";
 import unit214 from "./214.json";
 import unit215 from "./215.json";
 import unit216 from "./216.json";
+import unit217 from "./217.json";
+import unit218 from "./218.json";
+import unit219 from "./219.json";
+import unit220 from "./220.json";
+import unit221 from "./221.json";
+import unit222 from "./222.json";
+import unit223 from "./223.json";
+import unit224 from "./224.json";
+import unit225 from "./225.json";
+import unit226 from "./226.json";
+import unit227 from "./227.json";
+import unit228 from "./228.json";
+import unit229 from "./229.json";
+import unit230 from "./230.json";
+import unit231 from "./231.json";
+import unit232 from "./232.json";
+import unit233 from "./233.json";
+import unit234 from "./234.json";
+import unit235 from "./235.json";
+import unit236 from "./236.json";
+import unit237 from "./237.json";
+import unit238 from "./238.json";
+import unit239 from "./239.json";
+import unit240 from "./240.json";
+import unit241 from "./241.json";
+import unit242 from "./242.json";
+import unit243 from "./243.json";
+import unit244 from "./244.json";
+import unit245 from "./245.json";
+import unit246 from "./246.json";
+import unit247 from "./247.json";
+import unit248 from "./248.json";
+import unit249 from "./249.json";
+import unit250 from "./250.json";
+import unit251 from "./251.json";
+import unit252 from "./252.json";
+import unit253 from "./253.json";
+import unit254 from "./254.json";
+import unit255 from "./255.json";
+import unit256 from "./256.json";
+import unit257 from "./257.json";
+import unit258 from "./258.json";
+import unit259 from "./259.json";
+import unit260 from "./260.json";
+import unit261 from "./261.json";
+import unit262 from "./262.json";
+import unit263 from "./263.json";
+import unit264 from "./264.json";
+import unit265 from "./265.json";
+import unit266 from "./266.json";
+import unit267 from "./267.json";
+import unit268 from "./268.json";
+import unit269 from "./269.json";
+import unit270 from "./270.json";
+import unit271 from "./271.json";
+import unit272 from "./272.json";
+import unit273 from "./273.json";
+import unit274 from "./274.json";
+import unit275 from "./275.json";
+import unit276 from "./276.json";
+import unit277 from "./277.json";
+import unit278 from "./278.json";
+import unit279 from "./279.json";
+import unit280 from "./280.json";
+import unit281 from "./281.json";
+import unit282 from "./282.json";
+import unit283 from "./283.json";
+import unit284 from "./284.json";
+import unit285 from "./285.json";
+import unit286 from "./286.json";
+import unit287 from "./287.json";
+import unit288 from "./288.json";
+import unit289 from "./289.json";
+import unit290 from "./290.json";
+import unit291 from "./291.json";
+import unit292 from "./292.json";
+import unit293 from "./293.json";
+import unit294 from "./294.json";
+import unit295 from "./295.json";
+import unit296 from "./296.json";
+import unit297 from "./297.json";
+import unit298 from "./298.json";
+import unit299 from "./299.json";
+import unit300 from "./300.json";
+import unit301 from "./301.json";
+import unit302 from "./302.json";
+import unit303 from "./303.json";
+import unit304 from "./304.json";
+import unit305 from "./305.json";
+import unit306 from "./306.json";
+import unit307 from "./307.json";
+import unit308 from "./308.json";
+import unit309 from "./309.json";
+import unit310 from "./310.json";
+import unit311 from "./311.json";
 
 export const hsk7Units = [
   unit01,
@@ -435,4 +530,99 @@ export const hsk7Units = [
   unit214,
   unit215,
   unit216,
+  unit217,
+  unit218,
+  unit219,
+  unit220,
+  unit221,
+  unit222,
+  unit223,
+  unit224,
+  unit225,
+  unit226,
+  unit227,
+  unit228,
+  unit229,
+  unit230,
+  unit231,
+  unit232,
+  unit233,
+  unit234,
+  unit235,
+  unit236,
+  unit237,
+  unit238,
+  unit239,
+  unit240,
+  unit241,
+  unit242,
+  unit243,
+  unit244,
+  unit245,
+  unit246,
+  unit247,
+  unit248,
+  unit249,
+  unit250,
+  unit251,
+  unit252,
+  unit253,
+  unit254,
+  unit255,
+  unit256,
+  unit257,
+  unit258,
+  unit259,
+  unit260,
+  unit261,
+  unit262,
+  unit263,
+  unit264,
+  unit265,
+  unit266,
+  unit267,
+  unit268,
+  unit269,
+  unit270,
+  unit271,
+  unit272,
+  unit273,
+  unit274,
+  unit275,
+  unit276,
+  unit277,
+  unit278,
+  unit279,
+  unit280,
+  unit281,
+  unit282,
+  unit283,
+  unit284,
+  unit285,
+  unit286,
+  unit287,
+  unit288,
+  unit289,
+  unit290,
+  unit291,
+  unit292,
+  unit293,
+  unit294,
+  unit295,
+  unit296,
+  unit297,
+  unit298,
+  unit299,
+  unit300,
+  unit301,
+  unit302,
+  unit303,
+  unit304,
+  unit305,
+  unit306,
+  unit307,
+  unit308,
+  unit309,
+  unit310,
+  unit311,
 ] as Unit[];

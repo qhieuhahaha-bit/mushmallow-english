@@ -50,7 +50,7 @@ Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT
 - [x] Nội dung HSK 4 (74 bài, đủ 1000 từ)
 - [x] Nội dung HSK 5 (đủ 1.600 từ, 100 bài)
 - [x] Nội dung HSK 6 (đủ 1.800 từ, 96 bài)
-- [ ] Nội dung HSK 7–9 (3.888/5.600 từ, 216 bài; trong mã nguồn là cấp 7)
+- [x] Nội dung HSK 7–9: đủ 5.600/5.600 từ, 311 bài (trong mã nguồn là cấp 7)
 - [x] 3.741 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
 - [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
