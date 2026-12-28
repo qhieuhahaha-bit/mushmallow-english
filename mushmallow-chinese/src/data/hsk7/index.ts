@@ -73,6 +73,78 @@ import unit69 from "./69.json";
 import unit70 from "./70.json";
 import unit71 from "./71.json";
 import unit72 from "./72.json";
+import unit73 from "./73.json";
+import unit74 from "./74.json";
+import unit75 from "./75.json";
+import unit76 from "./76.json";
+import unit77 from "./77.json";
+import unit78 from "./78.json";
+import unit79 from "./79.json";
+import unit80 from "./80.json";
+import unit81 from "./81.json";
+import unit82 from "./82.json";
+import unit83 from "./83.json";
+import unit84 from "./84.json";
+import unit85 from "./85.json";
+import unit86 from "./86.json";
+import unit87 from "./87.json";
+import unit88 from "./88.json";
+import unit89 from "./89.json";
+import unit90 from "./90.json";
+import unit91 from "./91.json";
+import unit92 from "./92.json";
+import unit93 from "./93.json";
+import unit94 from "./94.json";
+import unit95 from "./95.json";
+import unit96 from "./96.json";
+import unit97 from "./97.json";
+import unit98 from "./98.json";
+import unit99 from "./99.json";
+import unit100 from "./100.json";
+import unit101 from "./101.json";
+import unit102 from "./102.json";
+import unit103 from "./103.json";
+import unit104 from "./104.json";
+import unit105 from "./105.json";
+import unit106 from "./106.json";
+import unit107 from "./107.json";
+import unit108 from "./108.json";
+import unit109 from "./109.json";
+import unit110 from "./110.json";
+import unit111 from "./111.json";
+import unit112 from "./112.json";
+import unit113 from "./113.json";
+import unit114 from "./114.json";
+import unit115 from "./115.json";
+import unit116 from "./116.json";
+import unit117 from "./117.json";
+import unit118 from "./118.json";
+import unit119 from "./119.json";
+import unit120 from "./120.json";
+import unit121 from "./121.json";
+import unit122 from "./122.json";
+import unit123 from "./123.json";
+import unit124 from "./124.json";
+import unit125 from "./125.json";
+import unit126 from "./126.json";
+import unit127 from "./127.json";
+import unit128 from "./128.json";
+import unit129 from "./129.json";
+import unit130 from "./130.json";
+import unit131 from "./131.json";
+import unit132 from "./132.json";
+import unit133 from "./133.json";
+import unit134 from "./134.json";
+import unit135 from "./135.json";
+import unit136 from "./136.json";
+import unit137 from "./137.json";
+import unit138 from "./138.json";
+import unit139 from "./139.json";
+import unit140 from "./140.json";
+import unit141 from "./141.json";
+import unit142 from "./142.json";
+import unit143 from "./143.json";
+import unit144 from "./144.json";
 
 export const hsk7Units = [
   unit01,
@@ -147,4 +219,76 @@ export const hsk7Units = [
   unit70,
   unit71,
   unit72,
+  unit73,
+  unit74,
+  unit75,
+  unit76,
+  unit77,
+  unit78,
+  unit79,
+  unit80,
+  unit81,
+  unit82,
+  unit83,
+  unit84,
+  unit85,
+  unit86,
+  unit87,
+  unit88,
+  unit89,
+  unit90,
+  unit91,
+  unit92,
+  unit93,
+  unit94,
+  unit95,
+  unit96,
+  unit97,
+  unit98,
+  unit99,
+  unit100,
+  unit101,
+  unit102,
+  unit103,
+  unit104,
+  unit105,
+  unit106,
+  unit107,
+  unit108,
+  unit109,
+  unit110,
+  unit111,
+  unit112,
+  unit113,
+  unit114,
+  unit115,
+  unit116,
+  unit117,
+  unit118,
+  unit119,
+  unit120,
+  unit121,
+  unit122,
+  unit123,
+  unit124,
+  unit125,
+  unit126,
+  unit127,
+  unit128,
+  unit129,
+  unit130,
+  unit131,
+  unit132,
+  unit133,
+  unit134,
+  unit135,
+  unit136,
+  unit137,
+  unit138,
+  unit139,
+  unit140,
+  unit141,
+  unit142,
+  unit143,
+  unit144,
 ] as Unit[];
