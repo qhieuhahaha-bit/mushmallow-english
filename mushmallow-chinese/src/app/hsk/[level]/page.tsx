@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 
 import { PageHeader } from "@/components/layout/page-header";
 import { UnitList } from "@/components/lesson/unit-list";
-import { HSK_LEVELS, parseLevel } from "@/data/hsk-levels";
+import { HSK_LEVELS, levelName, parseLevel } from "@/data/hsk-levels";
 import { STAGES } from "@/data/levels";
 import { UNIT_OUTLINE } from "@/data/outline";
 
@@ -14,7 +14,8 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps<"/hsk/[level]">): Promise<Metadata> {
-  return { title: `HSK ${(await params).level}` };
+  const level = parseLevel((await params).level);
+  return { title: level === null ? undefined : levelName(level) };
 }
 
 export default async function LevelPage({ params }: PageProps<"/hsk/[level]">) {

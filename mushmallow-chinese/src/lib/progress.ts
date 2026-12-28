@@ -1,4 +1,5 @@
 import { FOUNDATION_SECTIONS, sectionHref } from "@/data/foundation/sections";
+import { levelName } from "@/data/hsk-levels";
 import { addDays, todayKey } from "@/lib/day";
 import { toPercent } from "@/lib/exam";
 import { unitHref } from "@/lib/routes";
@@ -261,7 +262,7 @@ export function nextStep(state: ProgressState, units: readonly UnitOutline[]): N
     })),
     ...units.map((unit) => ({
       href: unitHref(unit),
-      title: `HSK ${unit.level}, bài ${unit.order}: ${unit.title}`,
+      title: `${levelName(unit.level)}, bài ${unit.order}: ${unit.title}`,
       summary: unit.description,
       mark: unit.mark,
       done: isUnitDone(state.units[unit.id]),

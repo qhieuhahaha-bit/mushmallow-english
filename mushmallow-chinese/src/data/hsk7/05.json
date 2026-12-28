@@ -1,0 +1,306 @@
+{
+  "id": "hsk7-05",
+  "level": 7,
+  "order": 5,
+  "title": "Họ hàng bên nội bên ngoại",
+  "titleZh": "家族里的人",
+  "mark": "祖",
+  "description": "Xưng hô trong gia đình lớn và chuyện con cái.",
+  "words": [
+    {
+      "id": "hsk7-zufu",
+      "hanzi": "祖父",
+      "pinyin": "zǔfù",
+      "meaning": "ông nội (trang trọng)",
+      "hanViet": "tổ phụ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "祖父年轻的时候当过兵。",
+        "pinyin": "Zǔfù niánqīng de shíhou dāngguo bīng.",
+        "vi": "Ông nội hồi trẻ từng đi lính."
+      }
+    },
+    {
+      "id": "hsk7-zumu",
+      "hanzi": "祖母",
+      "pinyin": "zǔmǔ",
+      "meaning": "bà nội (trang trọng)",
+      "hanViet": "tổ mẫu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "祖母给我们讲了很多故事。",
+        "pinyin": "Zǔmǔ gěi wǒmen jiǎng le hěn duō gùshi.",
+        "vi": "Bà nội kể cho chúng tôi nhiều câu chuyện."
+      }
+    },
+    {
+      "id": "hsk7-bofu",
+      "hanzi": "伯父",
+      "pinyin": "bófù",
+      "meaning": "bác (anh của bố); bác trai",
+      "hanViet": "bá phụ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "伯父在城里开了一家药店。",
+        "pinyin": "Bófù zài chéng li kāi le yì jiā yàodiàn.",
+        "vi": "Bác tôi mở một hiệu thuốc trong thành phố."
+      }
+    },
+    {
+      "id": "hsk7-bomu",
+      "hanzi": "伯母",
+      "pinyin": "bómǔ",
+      "meaning": "bác gái (vợ của bác)",
+      "hanViet": "bá mẫu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "伯母做的点心特别好吃。",
+        "pinyin": "Bómǔ zuò de diǎnxin tèbié hǎochī.",
+        "vi": "Bánh bác gái làm đặc biệt ngon."
+      }
+    },
+    {
+      "id": "hsk7-yuefu",
+      "hanzi": "岳父",
+      "pinyin": "yuèfù",
+      "meaning": "bố vợ",
+      "hanViet": "nhạc phụ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "第一次见岳父，他紧张得说不出话。",
+        "pinyin": "Dì yī cì jiàn yuèfù, tā jǐnzhāng de shuō bu chū huà.",
+        "vi": "Lần đầu gặp bố vợ, anh ấy hồi hộp không nói nên lời."
+      }
+    },
+    {
+      "id": "hsk7-yuemu",
+      "hanzi": "岳母",
+      "pinyin": "yuèmǔ",
+      "meaning": "mẹ vợ",
+      "hanViet": "nhạc mẫu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "岳母把我当成自己的儿子。",
+        "pinyin": "Yuèmǔ bǎ wǒ dàngchéng zìjǐ de érzi.",
+        "vi": "Mẹ vợ coi tôi như con ruột."
+      }
+    },
+    {
+      "id": "hsk7-saozi",
+      "hanzi": "嫂子",
+      "pinyin": "sǎozi",
+      "meaning": "chị dâu",
+      "hanViet": "tẩu tử",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "嫂子和哥哥是大学同学。",
+        "pinyin": "Sǎozi hé gēge shì dàxué tóngxué.",
+        "vi": "Chị dâu và anh trai tôi là bạn đại học."
+      }
+    },
+    {
+      "id": "hsk7-nvxu",
+      "hanzi": "女婿",
+      "pinyin": "nǚxu",
+      "meaning": "con rể",
+      "hanViet": "nữ tế",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "老两口对女婿非常满意。",
+        "pinyin": "Lǎo liǎng kǒu duì nǚxu fēicháng mǎnyì.",
+        "vi": "Hai ông bà rất hài lòng về con rể."
+      }
+    },
+    {
+      "id": "hsk7-jifu",
+      "hanzi": "继父",
+      "pinyin": "jìfù",
+      "meaning": "bố dượng",
+      "hanViet": "kế phụ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "继父虽然话少，却很关心我。",
+        "pinyin": "Jìfù suīrán huà shǎo, què hěn guānxīn wǒ.",
+        "vi": "Cha dượng tuy ít nói nhưng rất quan tâm tôi."
+      }
+    },
+    {
+      "id": "hsk7-jimu",
+      "hanzi": "继母",
+      "pinyin": "jìmǔ",
+      "meaning": "mẹ kế",
+      "hanViet": "kế mẫu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她和继母的关系像朋友一样。",
+        "pinyin": "Tā hé jìmǔ de guānxì xiàng péngyou yíyàng.",
+        "vi": "Quan hệ của cô ấy với mẹ kế giống như bạn bè."
+      }
+    },
+    {
+      "id": "hsk7-shuangbaotai",
+      "hanzi": "双胞胎",
+      "pinyin": "shuāngbāotāi",
+      "meaning": "cặp sinh đôi",
+      "hanViet": "song bào thai",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这对双胞胎连老师都分不清。",
+        "pinyin": "Zhè duì shuāngbāotāi lián lǎoshī dōu fēn bu qīng.",
+        "vi": "Cặp sinh đôi này đến giáo viên cũng không phân biệt nổi."
+      }
+    },
+    {
+      "id": "hsk7-yunfu",
+      "hanzi": "孕妇",
+      "pinyin": "yùnfù",
+      "meaning": "bà bầu",
+      "hanViet": "dựng phụ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请把座位让给孕妇。",
+        "pinyin": "Qǐng bǎ zuòwèi ràng gěi yùnfù.",
+        "vi": "Xin nhường ghế cho phụ nữ mang thai."
+      }
+    },
+    {
+      "id": "hsk7-zhousui",
+      "hanzi": "周岁",
+      "pinyin": "zhōusuì",
+      "meaning": "tuổi tròn",
+      "hanViet": "chu tuế",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "儿子刚满一周岁，已经会走路了。",
+        "pinyin": "Érzi gāng mǎn yì zhōusuì, yǐjīng huì zǒulù le.",
+        "vi": "Con trai vừa tròn một tuổi đã biết đi."
+      }
+    },
+    {
+      "id": "hsk7-jiazu",
+      "hanzi": "家族",
+      "pinyin": "jiāzú",
+      "meaning": "dòng họ",
+      "hanViet": "gia tộc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这是一家有百年历史的家族企业。",
+        "pinyin": "Zhè shì yì jiā yǒu bǎi nián lìshǐ de jiāzú qǐyè.",
+        "vi": "Đây là doanh nghiệp gia tộc có lịch sử trăm năm."
+      }
+    },
+    {
+      "id": "hsk7-jiajing",
+      "hanzi": "家境",
+      "pinyin": "jiājìng",
+      "meaning": "hoàn cảnh gia đình",
+      "hanViet": "gia cảnh",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他家境不好，从小就很独立。",
+        "pinyin": "Tā jiājìng bù hǎo, cóngxiǎo jiù hěn dúlì.",
+        "vi": "Hoàn cảnh gia đình anh ấy khó khăn nên từ nhỏ đã tự lập."
+      }
+    },
+    {
+      "id": "hsk7-niang",
+      "hanzi": "娘",
+      "pinyin": "niáng",
+      "meaning": "mẹ, u, má",
+      "hanViet": "nương",
+      "pos": ["noun"],
+      "example": { "hanzi": "娘，我回来了！", "pinyin": "Niáng, wǒ huílái le!", "vi": "Mẹ ơi, con về rồi!" }
+    },
+    {
+      "id": "hsk7-fuyang",
+      "hanzi": "抚养",
+      "pinyin": "fǔyǎng",
+      "meaning": "nuôi dưỡng",
+      "hanViet": "phủ dưỡng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "奶奶一个人把他抚养长大。",
+        "pinyin": "Nǎinai yí gè rén bǎ tā fǔyǎng zhǎng dà.",
+        "vi": "Một mình bà nuôi anh ấy khôn lớn."
+      }
+    },
+    {
+      "id": "hsk7-xiaoshun",
+      "hanzi": "孝顺",
+      "pinyin": "xiàoshùn",
+      "meaning": "hiếu thảo",
+      "hanViet": "hiếu thuận",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他每个周末都去看父母，很孝顺。",
+        "pinyin": "Tā měi gè zhōumò dōu qù kàn fùmǔ, hěn xiàoshùn.",
+        "vi": "Cuối tuần nào anh ấy cũng về thăm bố mẹ, rất hiếu thảo."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk7-05-g1",
+      "title": "Coi như: 把 A 当成 B",
+      "structure": "把 + A + 当成 / 当作 + B",
+      "explanation": "Xem người hoặc vật như một thứ khác.",
+      "pitfall": "当 ở đây đọc dàng, không phải dāng.",
+      "examples": [
+        { "hanzi": "别把我当成客人。", "pinyin": "Bié bǎ wǒ dàngchéng kèrén.", "vi": "Đừng coi tôi là khách." },
+        {
+          "hanzi": "他把每次失败都当成学习的机会。",
+          "pinyin": "Tā bǎ měi cì shībài dōu dàngchéng xuéxí de jīhuì.",
+          "vi": "Anh ấy coi mỗi lần thất bại là cơ hội học hỏi."
+        }
+      ]
+    },
+    {
+      "id": "hsk7-05-g2",
+      "title": "Đến cả … cũng: 连 … 都 …",
+      "structure": "连 + ví dụ cực đoan + 都 / 也 + vế sau",
+      "explanation": "Nêu trường hợp khó tin nhất để nhấn mạnh.",
+      "examples": [
+        {
+          "hanzi": "他忙得连午饭都没吃。",
+          "pinyin": "Tā máng de lián wǔfàn dōu méi chī.",
+          "vi": "Anh ấy bận đến mức bữa trưa cũng chưa ăn."
+        },
+        {
+          "hanzi": "这个字连老师也不认识。",
+          "pinyin": "Zhège zì lián lǎoshī yě bú rènshi.",
+          "vi": "Chữ này đến giáo viên cũng không biết."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk7-05-o1",
+      "tokens": ["请", "把", "座位", "让给", "孕妇"],
+      "sentence": {
+        "hanzi": "请把座位让给孕妇。",
+        "pinyin": "Qǐng bǎ zuòwèi ràng gěi yùnfù.",
+        "vi": "Xin nhường ghế cho phụ nữ mang thai."
+      }
+    },
+    {
+      "id": "hsk7-05-o2",
+      "tokens": ["奶奶", "一个人", "把他", "抚养长大"],
+      "sentence": {
+        "hanzi": "奶奶一个人把他抚养长大。",
+        "pinyin": "Nǎinai yí gè rén bǎ tā fǔyǎng zhǎng dà.",
+        "vi": "Một mình bà nuôi anh ấy khôn lớn."
+      }
+    },
+    {
+      "id": "hsk7-05-o3",
+      "tokens": ["伯父", "在城里", "开了", "一家药店"],
+      "sentence": {
+        "hanzi": "伯父在城里开了一家药店。",
+        "pinyin": "Bófù zài chéng li kāi le yì jiā yàodiàn.",
+        "vi": "Bác tôi mở một hiệu thuốc trong thành phố."
+      }
+    }
+  ]
+}

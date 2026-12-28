@@ -4,12 +4,12 @@ import { PageHeader } from "@/components/layout/page-header";
 import { StageList } from "@/components/stage-list";
 import { STAGES } from "@/data/levels";
 
-export const metadata: Metadata = { title: "HSK 1–6" };
+export const metadata: Metadata = { title: "HSK 1–9" };
 
 export default function HskPage() {
   return (
     <>
-      <PageHeader title="HSK 1–6" description="Chọn cấp độ để xem danh sách bài học." />
+      <PageHeader title="HSK 1–9" description="Chọn cấp độ để xem danh sách bài học." />
       <StageList stages={STAGES.filter((stage) => stage.level !== null)} />
     </>
   );

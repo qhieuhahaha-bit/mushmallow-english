@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { PageHeader } from "@/components/layout/page-header";
 import { ChapterList } from "@/components/story/chapter-list";
+import { levelName } from "@/data/hsk-levels";
 import { STORY_PARTS, STORY_TITLE } from "@/data/stories";
 
 export const metadata: Metadata = { title: "Truyện" };
@@ -20,7 +21,7 @@ export default function Page() {
               Phần {i + 1}: {part.title}
             </h2>
             <p className="mt-1 mb-4 max-w-prose text-muted-foreground">
-              {part.summary} Đi cùng HSK {part.level}.
+              {part.summary} Đi cùng {levelName(part.level)}.
             </p>
             <ChapterList chapters={part.chapters} />
           </section>

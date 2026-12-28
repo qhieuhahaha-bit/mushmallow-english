@@ -1,5 +1,5 @@
 import { draftPinyin, pinyinMatches, slug } from "./pinyin.mjs";
-import { lookup } from "./syllabus.mjs";
+import { lookup, syllabusLevel } from "./syllabus.mjs";
 
 export const COLUMNS = [
   "level",
@@ -49,11 +49,11 @@ export function importWords(existing, rows) {
     if (missing.length > 0) return errors.push(`${at}: thiếu ${missing.join(", ")}`);
     const level = Number(row.level);
     const order = Number(row.unit);
-    if (![1, 2, 3, 4, 5, 6].includes(level)) return errors.push(`${at}: level phải từ 1 đến 6`);
+    if (![1, 2, 3, 4, 5, 6, 7].includes(level)) return errors.push(`${at}: level phải từ 1 đến 7 (7 là HSK 7–9)`);
     if (!Number.isInteger(order) || order < 1) return errors.push(`${at}: unit phải là số nguyên từ 1`);
 
     const entries = lookup(row.hanzi);
-    const entry = entries.find((e) => e.level === String(level)) ?? entries[0];
+    const entry = entries.find((e) => e.level === syllabusLevel(level)) ?? entries[0];
     const pinyin = row.pinyin || entry?.pinyin || draftPinyin(row.hanzi);
     if (!pinyinMatches(row.hanzi, pinyin)) return errors.push(`${at}: pinyin "${pinyin}" không khớp chữ Hán`);
     const examplePinyin = row.example_pinyin || draftPinyin(row.example_hanzi);
@@ -66,7 +66,7 @@ export function importWords(existing, rows) {
 
     if (!row.example_hanzi.includes(row.hanzi)) warnings.push(`${at}: câu ví dụ không chứa từ này`);
     if (!entry) warnings.push(`${at}: không có trong đề cương HSK 3.0`);
-    else if (entry.level !== String(level)) warnings.push(`${at}: đề cương xếp ở HSK ${entry.level}`);
+    else if (entry.level !== syllabusLevel(level)) warnings.push(`${at}: đề cương xếp ở HSK ${entry.level}`);
 
     const id = `hsk${level}-${String(order).padStart(2, "0")}`;
     let unit = units.find((u) => u.id === id);
@@ -112,7 +112,7 @@ export function importWords(existing, rows) {
   });
 
   units.sort((a, b) => a.level - b.level || a.order - b.order);
-  for (const level of [1, 2, 3, 4, 5, 6]) {
+  for (const level of [1, 2, 3, 4, 5, 6, 7]) {
     units
       .filter((u) => u.level === level)
       .forEach((unit, i) => {

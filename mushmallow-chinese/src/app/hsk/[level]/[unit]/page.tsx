@@ -7,7 +7,7 @@ import { VoiceNotice } from "@/components/chinese/speak-button";
 import { Lesson } from "@/components/lesson/lesson";
 import { ChapterLink } from "@/components/story/chapter-link";
 import { getUnits } from "@/data";
-import { parseLevel } from "@/data/hsk-levels";
+import { levelName, parseLevel } from "@/data/hsk-levels";
 import { UNIT_OUTLINE } from "@/data/outline";
 import { STORY_OUTLINE } from "@/data/stories";
 import { getUnitNotes } from "@/data/word-notes";
@@ -26,7 +26,7 @@ async function findUnit(params: PageProps<"/hsk/[level]/[unit]">["params"]) {
 
 export async function generateMetadata({ params }: PageProps<"/hsk/[level]/[unit]">): Promise<Metadata> {
   const unit = await findUnit(params);
-  return { title: unit && `${unit.title}, HSK ${unit.level}` };
+  return { title: unit && `${unit.title}, ${levelName(unit.level)}` };
 }
 
 export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit]">) {
@@ -41,7 +41,7 @@ export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit
         href={`/hsk/${unit.level}`}
         className="mb-3 inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
       >
-        <ArrowLeft className="size-4" aria-hidden /> HSK {unit.level}
+        <ArrowLeft className="size-4" aria-hidden /> {levelName(unit.level)}
       </Link>
       <h1 className="mb-6 text-3xl font-bold tracking-tight text-balance">
         Bài {unit.order}. {unit.title}{" "}

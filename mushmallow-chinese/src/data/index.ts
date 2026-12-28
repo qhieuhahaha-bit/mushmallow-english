@@ -6,6 +6,7 @@ import { hsk3Units } from "./hsk3";
 import { hsk4Units } from "./hsk4";
 import { hsk5Units } from "./hsk5";
 import { hsk6Units } from "./hsk6";
+import { hsk7Units } from "./hsk7";
 
 const UNITS: Record<HskLevel, Unit[]> = {
   1: hsk1Units,
@@ -14,6 +15,7 @@ const UNITS: Record<HskLevel, Unit[]> = {
   4: hsk4Units,
   5: hsk5Units,
   6: hsk6Units,
+  7: hsk7Units,
 };
 
 export function getUnits(level: HskLevel): Unit[] {
