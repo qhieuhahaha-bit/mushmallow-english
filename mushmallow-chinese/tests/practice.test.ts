@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { getUnits } from "@/data";
 import { HSK_LEVELS } from "@/data/hsk-levels";
-import { buildSession, isOrderCorrect } from "@/lib/practice";
+import { buildSession, isOrderCorrect, type Question } from "@/lib/practice";
 
 /** Repeatable pseudo-random numbers. */
 function seeded(seed: number) {
@@ -13,22 +13,28 @@ function seeded(seed: number) {
 }
 
 describe("buildSession", () => {
-  it("always offers four distinct options with exactly one right answer", () => {
-    for (const unit of HSK_LEVELS.flatMap(getUnits)) {
-      for (let seed = 1; seed <= 20; seed++) {
-        for (const q of buildSession(unit, { audio: true, random: seeded(seed) })) {
-          if (q.type === "ordering") {
-            expect([...q.tokens].sort()).toEqual([...q.exercise.tokens].sort());
-            expect(isOrderCorrect(q.exercise, q.tokens)).toBe(false);
-          } else {
-            expect(new Set(q.options.map((o) => o.meaning)).size).toBe(4);
-            expect(new Set(q.options.map((o) => o.hanzi)).size).toBe(4);
-            if (q.type === "listening") expect(q.word.hanzi).not.toMatch(/^[得还长只地]$/);
-            expect(q.options.filter((o) => o.id === q.word.id)).toHaveLength(1);
-          }
-        }
+  // One `expect` per level: a separate one for each of the 100,000 or so questions takes seconds by itself.
+  it.each(HSK_LEVELS)("always offers four distinct options with exactly one right answer at level %i", (level) => {
+    const isFair = (q: Question) => {
+      if (q.type === "ordering") {
+        const sameTokens = [...q.tokens].sort().join("|") === [...q.exercise.tokens].sort().join("|");
+        return sameTokens && !isOrderCorrect(q.exercise, q.tokens);
       }
-    }
+      return (
+        q.options.length === 4 &&
+        new Set(q.options.map((o) => o.meaning)).size === 4 &&
+        new Set(q.options.map((o) => o.hanzi)).size === 4 &&
+        q.options.filter((o) => o.id === q.word.id).length === 1 &&
+        !(q.type === "listening" && /^[得还长只地]$/.test(q.word.hanzi))
+      );
+    };
+    const unfair = getUnits(level).flatMap((unit) =>
+      Array.from({ length: 20 }, (_, i) => buildSession(unit, { audio: true, random: seeded(i + 1) }))
+        .flat()
+        .filter((q) => !isFair(q))
+        .map((q) => q.id),
+    );
+    expect(unfair).toEqual([]);
   });
 
   it("skips listening when there is no voice", () => {
