@@ -25,6 +25,30 @@ import unit21 from "./21.json";
 import unit22 from "./22.json";
 import unit23 from "./23.json";
 import unit24 from "./24.json";
+import unit25 from "./25.json";
+import unit26 from "./26.json";
+import unit27 from "./27.json";
+import unit28 from "./28.json";
+import unit29 from "./29.json";
+import unit30 from "./30.json";
+import unit31 from "./31.json";
+import unit32 from "./32.json";
+import unit33 from "./33.json";
+import unit34 from "./34.json";
+import unit35 from "./35.json";
+import unit36 from "./36.json";
+import unit37 from "./37.json";
+import unit38 from "./38.json";
+import unit39 from "./39.json";
+import unit40 from "./40.json";
+import unit41 from "./41.json";
+import unit42 from "./42.json";
+import unit43 from "./43.json";
+import unit44 from "./44.json";
+import unit45 from "./45.json";
+import unit46 from "./46.json";
+import unit47 from "./47.json";
+import unit48 from "./48.json";
 
 export const hsk7Units = [
   unit01,
@@ -51,4 +75,28 @@ export const hsk7Units = [
   unit22,
   unit23,
   unit24,
+  unit25,
+  unit26,
+  unit27,
+  unit28,
+  unit29,
+  unit30,
+  unit31,
+  unit32,
+  unit33,
+  unit34,
+  unit35,
+  unit36,
+  unit37,
+  unit38,
+  unit39,
+  unit40,
+  unit41,
+  unit42,
+  unit43,
+  unit44,
+  unit45,
+  unit46,
+  unit47,
+  unit48,
 ] as Unit[];
