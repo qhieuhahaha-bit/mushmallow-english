@@ -1,0 +1,297 @@
+{
+  "id": "hsk7-130",
+  "level": 7,
+  "order": 130,
+  "title": "Đo, đếm và ước lượng",
+  "titleZh": "尺度与数量",
+  "mark": "量",
+  "description": "Đơn vị, tỉ lệ, mức tăng giảm và chuẩn mực.",
+  "words": [
+    {
+      "id": "hsk7-baifenbi",
+      "hanzi": "百分比",
+      "pinyin": "bǎifēnbǐ",
+      "meaning": "tỷ lệ phần trăm",
+      "hanViet": "bách phân tỷ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "请用百分比表示结果。",
+        "pinyin": "Qǐng yòng bǎifēnbǐ biǎoshì jiéguǒ.",
+        "vi": "Hãy biểu thị kết quả bằng phần trăm."
+      }
+    },
+    {
+      "id": "hsk7-gongqing",
+      "hanzi": "公顷",
+      "pinyin": "gōngqǐng",
+      "meaning": "héc-ta",
+      "hanViet": "công khoảnh",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这个公园有一百公顷。",
+        "pinyin": "Zhège gōngyuán yǒu yì bǎi gōngqǐng.",
+        "vi": "Công viên này rộng một trăm héc-ta."
+      }
+    },
+    {
+      "id": "hsk7-dabiao",
+      "hanzi": "达标",
+      "pinyin": "dábiāo",
+      "meaning": "đạt chuẩn",
+      "hanViet": "đạt tiêu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "这里的水质还没达标。",
+        "pinyin": "Zhèlǐ de shuǐzhì hái méi dábiāo.",
+        "vi": "Chất lượng nước ở đây chưa đạt chuẩn."
+      }
+    },
+    {
+      "id": "hsk7-guoban",
+      "hanzi": "过半",
+      "pinyin": "guòbàn",
+      "meaning": "quá nửa",
+      "hanViet": "quá bán",
+      "pos": ["verb"],
+      "example": { "hanzi": "任务已经过半。", "pinyin": "Rènwu yǐjīng guòbàn.", "vi": "Nhiệm vụ đã xong quá nửa." }
+    },
+    {
+      "id": "hsk7-guoliang",
+      "hanzi": "过量",
+      "pinyin": "guòliàng",
+      "meaning": "quá liều, quá mức",
+      "hanViet": "quá lượng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "喝酒过量会伤身体。",
+        "pinyin": "Hē jiǔ guòliàng huì shāng shēntǐ.",
+        "vi": "Uống rượu quá mức sẽ hại sức khỏe."
+      }
+    },
+    {
+      "id": "hsk7-mu",
+      "hanzi": "亩",
+      "pinyin": "mǔ",
+      "meaning": "mẫu (đất)",
+      "hanViet": "mẫu",
+      "pos": ["measure"],
+      "example": { "hanzi": "他家有五亩地。", "pinyin": "Tā jiā yǒu wǔ mǔ dì.", "vi": "Nhà anh ấy có năm mẫu đất." }
+    },
+    {
+      "id": "hsk7-lifangmi",
+      "hanzi": "立方米",
+      "pinyin": "lìfāngmǐ",
+      "meaning": "mét khối",
+      "hanViet": "lập phương mễ",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这个水箱能装两立方米水。",
+        "pinyin": "Zhège shuǐxiāng néng zhuāng liǎng lìfāngmǐ shuǐ.",
+        "vi": "Bể này chứa được hai mét khối nước."
+      }
+    },
+    {
+      "id": "hsk7-mali",
+      "hanzi": "马力",
+      "pinyin": "mǎlì",
+      "meaning": "mã lực",
+      "hanViet": "mã lực",
+      "pos": ["measure"],
+      "example": {
+        "hanzi": "这辆车有二百马力。",
+        "pinyin": "Zhè liàng chē yǒu èr bǎi mǎlì.",
+        "vi": "Xe này có hai trăm mã lực."
+      }
+    },
+    {
+      "id": "hsk7-chidu",
+      "hanzi": "尺度",
+      "pinyin": "chǐdù",
+      "meaning": "thước đo, chừng mực",
+      "hanViet": "xích độ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "开玩笑要把握好尺度。",
+        "pinyin": "Kāi wánxiào yào bǎwò hǎo chǐdù.",
+        "vi": "Đùa cũng phải có chừng mực."
+      }
+    },
+    {
+      "id": "hsk7-zhengshu",
+      "hanzi": "整数",
+      "pinyin": "zhěngshù",
+      "meaning": "số nguyên, số chẵn",
+      "hanViet": "chỉnh số",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "给个整数吧，一百块。",
+        "pinyin": "Gěi gè zhěngshù ba, yì bǎi kuài.",
+        "vi": "Lấy số chẵn đi, một trăm tệ."
+      }
+    },
+    {
+      "id": "hsk7-daoshu",
+      "hanzi": "倒数",
+      "pinyin": "dàoshǔ",
+      "meaning": "đếm ngược; từ dưới lên",
+      "hanViet": "đảo số",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "他这次考试倒数第二。",
+        "pinyin": "Tā zhè cì kǎoshì dàoshǔ dì èr.",
+        "vi": "Lần này cậu ấy thi đứng thứ hai từ dưới lên."
+      }
+    },
+    {
+      "id": "hsk7-shu-e",
+      "hanzi": "数额",
+      "pinyin": "shù'é",
+      "meaning": "số lượng, khoản",
+      "hanViet": "số ngạch",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这笔钱的数额很大。",
+        "pinyin": "Zhè bǐ qián de shù'é hěn dà.",
+        "vi": "Số tiền này rất lớn."
+      }
+    },
+    {
+      "id": "hsk7-ewai",
+      "hanzi": "额外",
+      "pinyin": "éwài",
+      "meaning": "thêm, ngoài định mức",
+      "hanViet": "ngạch ngoại",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "我们没有收额外的费用。",
+        "pinyin": "Wǒmen méiyǒu shōu éwài de fèiyong.",
+        "vi": "Chúng tôi không thu thêm phí nào."
+      }
+    },
+    {
+      "id": "hsk7-zhishu",
+      "hanzi": "指数",
+      "pinyin": "zhǐshù",
+      "meaning": "chỉ số",
+      "hanViet": "chỉ số",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今天的空气指数很好。",
+        "pinyin": "Jīntiān de kōngqì zhǐshù hěn hǎo.",
+        "vi": "Chỉ số không khí hôm nay rất tốt."
+      }
+    },
+    {
+      "id": "hsk7-cesuan",
+      "hanzi": "测算",
+      "pinyin": "cèsuàn",
+      "meaning": "đo lường tính toán",
+      "hanViet": "trắc toán",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "专家测算了修桥的费用。",
+        "pinyin": "Zhuānjiā cèsuàn le xiū qiáo de fèiyong.",
+        "vi": "Chuyên gia đã tính toán chi phí xây cầu."
+      }
+    },
+    {
+      "id": "hsk7-gusuan",
+      "hanzi": "估算",
+      "pinyin": "gūsuàn",
+      "meaning": "ước tính",
+      "hanViet": "cổ toán",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "我估算了一下，大概要三天。",
+        "pinyin": "Wǒ gūsuàn le yíxià, dàgài yào sān tiān.",
+        "vi": "Tôi ước tính khoảng ba ngày."
+      }
+    },
+    {
+      "id": "hsk7-zhangfu",
+      "hanzi": "涨幅",
+      "pinyin": "zhǎngfú",
+      "meaning": "mức tăng",
+      "hanViet": "trướng phúc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今年房价涨幅不大。",
+        "pinyin": "Jīnnián fángjià zhǎngfú bú dà.",
+        "vi": "Năm nay giá nhà tăng không nhiều."
+      }
+    },
+    {
+      "id": "hsk7-diefu",
+      "hanzi": "跌幅",
+      "pinyin": "diēfú",
+      "meaning": "mức giảm",
+      "hanViet": "điệt phúc",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "股票的跌幅超过了百分之十。",
+        "pinyin": "Gǔpiào de diēfú chāoguò le bǎi fēn zhī shí.",
+        "vi": "Cổ phiếu giảm hơn mười phần trăm."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk7-130-g1",
+      "title": "Tương đương với: 相当于 …",
+      "structure": "A + 相当于 + B",
+      "explanation": "B thường là con số hoặc vật dễ hình dung.",
+      "examples": [
+        {
+          "hanzi": "这笔钱相当于我一年的工资。",
+          "pinyin": "Zhè bǐ qián xiāngdāng yú wǒ yì nián de gōngzī.",
+          "vi": "Khoản tiền này bằng một năm lương của tôi."
+        },
+        {
+          "hanzi": "一公里相当于两里。",
+          "pinyin": "Yì gōnglǐ xiāngdāng yú liǎng lǐ.",
+          "vi": "Một ki-lô-mét bằng hai dặm Trung Quốc."
+        }
+      ]
+    },
+    {
+      "id": "hsk7-130-g2",
+      "title": "Đếm từ dưới lên, tính từ …: 倒数 / 从 … 数",
+      "structure": "倒数 + 第 + số ； 从 + 左 / 前 + 数 + 第 + số",
+      "explanation": "Xác định vị trí.",
+      "examples": [
+        {
+          "hanzi": "从左边数第三个人是我。",
+          "pinyin": "Cóng zuǒbian shù dì sān gè rén shì wǒ.",
+          "vi": "Người thứ ba tính từ trái là tôi."
+        },
+        {
+          "hanzi": "他坐在倒数第一排。",
+          "pinyin": "Tā zuò zài dàoshǔ dì yī pái.",
+          "vi": "Cậu ấy ngồi ở hàng cuối cùng."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk7-130-o1",
+      "tokens": ["他家", "有", "五亩", "地"],
+      "sentence": { "hanzi": "他家有五亩地。", "pinyin": "Tā jiā yǒu wǔ mǔ dì.", "vi": "Nhà anh ấy có năm mẫu đất." }
+    },
+    {
+      "id": "hsk7-130-o2",
+      "tokens": ["任务", "已经", "过半"],
+      "sentence": { "hanzi": "任务已经过半。", "pinyin": "Rènwu yǐjīng guòbàn.", "vi": "Nhiệm vụ đã xong quá nửa." }
+    },
+    {
+      "id": "hsk7-130-o3",
+      "tokens": ["今年", "房价", "涨幅", "不大"],
+      "sentence": {
+        "hanzi": "今年房价涨幅不大。",
+        "pinyin": "Jīnnián fángjià zhǎngfú bú dà.",
+        "vi": "Năm nay giá nhà tăng không nhiều."
+      }
+    }
+  ]
+}
