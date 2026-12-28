@@ -1,0 +1,301 @@
+{
+  "id": "hsk7-65",
+  "level": 7,
+  "order": 65,
+  "title": "Con số kinh tế",
+  "titleZh": "经济的数字",
+  "mark": "币",
+  "description": "Lạm phát, chứng khoán, thuế và lợi nhuận.",
+  "words": [
+    {
+      "id": "hsk7-tonghuo-pengzhang",
+      "hanzi": "通货膨胀",
+      "pinyin": "tōnghuò péngzhàng",
+      "meaning": "lạm phát",
+      "hanViet": "thông hóa bành trướng",
+      "pos": ["phrase"],
+      "example": {
+        "hanzi": "通货膨胀让钱越来越不值钱。",
+        "pinyin": "Tōnghuò péngzhàng ràng qián yuè lái yuè bù zhíqián.",
+        "vi": "Lạm phát khiến tiền ngày càng mất giá."
+      }
+    },
+    {
+      "id": "hsk7-zhaiquan",
+      "hanzi": "债券",
+      "pinyin": "zhàiquàn",
+      "meaning": "trái phiếu",
+      "hanViet": "trái khoán",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "买债券比买股票安全。",
+        "pinyin": "Mǎi zhàiquàn bǐ mǎi gǔpiào ānquán.",
+        "vi": "Mua trái phiếu an toàn hơn mua cổ phiếu."
+      }
+    },
+    {
+      "id": "hsk7-zhengquan-2",
+      "hanzi": "证券",
+      "pinyin": "zhèngquàn",
+      "meaning": "chứng khoán",
+      "hanViet": "chứng khoán",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他在证券公司工作了十年。",
+        "pinyin": "Tā zài zhèngquàn gōngsī gōngzuò le shí nián.",
+        "vi": "Anh ấy làm ở công ty chứng khoán mười năm."
+      }
+    },
+    {
+      "id": "hsk7-caizheng",
+      "hanzi": "财政",
+      "pinyin": "cáizhèng",
+      "meaning": "tài chính (nhà nước)",
+      "hanViet": "tài chính",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "今年的财政收入增加了。",
+        "pinyin": "Jīnnián de cáizhèng shōurù zēngjiā le.",
+        "vi": "Thu ngân sách năm nay đã tăng."
+      }
+    },
+    {
+      "id": "hsk7-shuishou",
+      "hanzi": "税收",
+      "pinyin": "shuìshōu",
+      "meaning": "thu thuế, tiền thuế",
+      "hanViet": "thuế thu",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "学校和医院要靠税收支持。",
+        "pinyin": "Xuéxiào hé yīyuàn yào kào shuìshōu zhīchí.",
+        "vi": "Trường học và bệnh viện phải nhờ tiền thuế."
+      }
+    },
+    {
+      "id": "hsk7-chizi",
+      "hanzi": "赤字",
+      "pinyin": "chìzì",
+      "meaning": "thâm hụt",
+      "hanViet": "xích tự",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "公司连续三年出现赤字。",
+        "pinyin": "Gōngsī liánxù sān nián chūxiàn chìzì.",
+        "vi": "Công ty ba năm liên tiếp thâm hụt."
+      }
+    },
+    {
+      "id": "hsk7-biaosheng",
+      "hanzi": "飙升",
+      "pinyin": "biāoshēng",
+      "meaning": "tăng vọt",
+      "hanViet": "tiêu thăng",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "油价在一夜之间飙升。",
+        "pinyin": "Yóujià zài yí yè zhījiān biāoshēng.",
+        "vi": "Giá dầu tăng vọt chỉ sau một đêm."
+      }
+    },
+    {
+      "id": "hsk7-xiadie",
+      "hanzi": "下跌",
+      "pinyin": "xiàdiē",
+      "meaning": "sụt, giảm",
+      "hanViet": "hạ điệt",
+      "pos": ["verb"],
+      "example": { "hanzi": "股票又下跌了。", "pinyin": "Gǔpiào yòu xiàdiē le.", "vi": "Cổ phiếu lại rớt giá." }
+    },
+    {
+      "id": "hsk7-dimi",
+      "hanzi": "低迷",
+      "pinyin": "dīmí",
+      "meaning": "ảm đạm, trì trệ",
+      "hanViet": "đê mê",
+      "pos": ["adjective"],
+      "example": {
+        "hanzi": "房地产市场一直很低迷。",
+        "pinyin": "Fángdìchǎn shìchǎng yìzhí hěn dīmí.",
+        "vi": "Thị trường bất động sản cứ ảm đạm mãi."
+      }
+    },
+    {
+      "id": "hsk7-gufen",
+      "hanzi": "股份",
+      "pinyin": "gǔfèn",
+      "meaning": "cổ phần",
+      "hanViet": "cổ phần",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "他拥有公司三成的股份。",
+        "pinyin": "Tā yōngyǒu gōngsī sān chéng de gǔfèn.",
+        "vi": "Ông ấy nắm ba mươi phần trăm cổ phần công ty."
+      }
+    },
+    {
+      "id": "hsk7-gumin",
+      "hanzi": "股民",
+      "pinyin": "gǔmín",
+      "meaning": "người chơi cổ phiếu",
+      "hanViet": "cổ dân",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "股民们每天盯着数字看。",
+        "pinyin": "Gǔmínmen měi tiān dīng zhe shùzì kàn.",
+        "vi": "Dân chơi cổ phiếu ngày nào cũng dán mắt vào con số."
+      }
+    },
+    {
+      "id": "hsk7-shouzhi",
+      "hanzi": "收支",
+      "pinyin": "shōuzhī",
+      "meaning": "thu chi",
+      "hanViet": "thu chi",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "她每个月都记录收支。",
+        "pinyin": "Tā měi gè yuè dōu jìlù shōuzhī.",
+        "vi": "Tháng nào cô ấy cũng ghi chép thu chi."
+      }
+    },
+    {
+      "id": "hsk7-waihui",
+      "hanzi": "外汇",
+      "pinyin": "wàihuì",
+      "meaning": "ngoại hối, ngoại tệ",
+      "hanViet": "ngoại hối",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "旅游业给国家带来了外汇。",
+        "pinyin": "Lǚyóuyè gěi guójiā dàilái le wàihuì.",
+        "vi": "Du lịch mang lại ngoại tệ cho đất nước."
+      }
+    },
+    {
+      "id": "hsk7-lilv",
+      "hanzi": "利率",
+      "pinyin": "lìlǜ",
+      "meaning": "lãi suất",
+      "hanViet": "lợi suất",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "银行的利率又降低了。",
+        "pinyin": "Yínháng de lìlǜ yòu jiàngdī le.",
+        "vi": "Lãi suất ngân hàng lại giảm."
+      }
+    },
+    {
+      "id": "hsk7-yingli",
+      "hanzi": "盈利",
+      "pinyin": "yínglì",
+      "meaning": "có lãi, lợi nhuận",
+      "hanViet": "doanh lợi",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "这家店开了一年才盈利。",
+        "pinyin": "Zhè jiā diàn kāi le yì nián cái yínglì.",
+        "vi": "Cửa hàng này mở một năm mới có lãi."
+      }
+    },
+    {
+      "id": "hsk7-shizhi",
+      "hanzi": "市值",
+      "pinyin": "shìzhí",
+      "meaning": "giá trị thị trường",
+      "hanViet": "thị trị",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "公司的市值超过了百亿。",
+        "pinyin": "Gōngsī de shìzhí chāoguò le bǎi yì.",
+        "vi": "Giá trị thị trường của công ty vượt chục tỷ."
+      }
+    },
+    {
+      "id": "hsk7-edu",
+      "hanzi": "额度",
+      "pinyin": "édù",
+      "meaning": "hạn mức",
+      "hanViet": "ngạch độ",
+      "pos": ["noun"],
+      "example": {
+        "hanzi": "我的信用卡额度是两万元。",
+        "pinyin": "Wǒ de xìnyòngkǎ édù shì liǎng wàn yuán.",
+        "vi": "Hạn mức thẻ tín dụng của tôi là hai vạn tệ."
+      }
+    },
+    {
+      "id": "hsk7-zengshou",
+      "hanzi": "增收",
+      "pinyin": "zēngshōu",
+      "meaning": "tăng thu nhập",
+      "hanViet": "tăng thu",
+      "pos": ["verb"],
+      "example": {
+        "hanzi": "种水果帮助农民增收。",
+        "pinyin": "Zhòng shuǐguǒ bāngzhù nóngmín zēngshōu.",
+        "vi": "Trồng cây ăn quả giúp nông dân tăng thu nhập."
+      }
+    }
+  ],
+  "extra": [],
+  "grammar": [
+    {
+      "id": "hsk7-65-g1",
+      "title": "Trong vòng: 在 … 之间 / 之内",
+      "structure": "在 + khoảng thời gian + 之内 / 之间",
+      "explanation": "之内 là không quá mốc; 一夜之间 là chỉ sau một đêm.",
+      "examples": [
+        {
+          "hanzi": "请在三天之内回答我。",
+          "pinyin": "Qǐng zài sān tiān zhīnèi huídá wǒ.",
+          "vi": "Hãy trả lời tôi trong vòng ba ngày."
+        },
+        {
+          "hanzi": "他的头发一夜之间全白了。",
+          "pinyin": "Tā de tóufa yí yè zhījiān quán bái le.",
+          "vi": "Tóc ông ấy bạc trắng chỉ sau một đêm."
+        }
+      ]
+    },
+    {
+      "id": "hsk7-65-g2",
+      "title": "Dựa vào, nhờ vào: 靠 … (来) …",
+      "structure": "靠 + nguồn + (来) + động từ",
+      "explanation": "Nói phương tiện sinh sống hoặc duy trì.",
+      "examples": [
+        { "hanzi": "他靠写作生活。", "pinyin": "Tā kào xiězuò shēnghuó.", "vi": "Anh ấy sống bằng nghề viết." },
+        {
+          "hanzi": "这个城市靠旅游发展经济。",
+          "pinyin": "Zhège chéngshì kào lǚyóu fāzhǎn jīngjì.",
+          "vi": "Thành phố này phát triển kinh tế nhờ du lịch."
+        }
+      ]
+    }
+  ],
+  "ordering": [
+    {
+      "id": "hsk7-65-o1",
+      "tokens": ["股票", "又", "下跌了"],
+      "sentence": { "hanzi": "股票又下跌了。", "pinyin": "Gǔpiào yòu xiàdiē le.", "vi": "Cổ phiếu lại rớt giá." }
+    },
+    {
+      "id": "hsk7-65-o2",
+      "tokens": ["她", "每个月", "都", "记录", "收支"],
+      "sentence": {
+        "hanzi": "她每个月都记录收支。",
+        "pinyin": "Tā měi gè yuè dōu jìlù shōuzhī.",
+        "vi": "Tháng nào cô ấy cũng ghi chép thu chi."
+      }
+    },
+    {
+      "id": "hsk7-65-o3",
+      "tokens": ["他", "在证券公司", "工作了", "十年"],
+      "sentence": {
+        "hanzi": "他在证券公司工作了十年。",
+        "pinyin": "Tā zài zhèngquàn gōngsī gōngzuò le shí nián.",
+        "vi": "Anh ấy làm ở công ty chứng khoán mười năm."
+      }
+    }
+  ]
+}
