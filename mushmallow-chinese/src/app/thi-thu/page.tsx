@@ -20,7 +20,7 @@ export default function Page() {
     <>
       <PageHeader
         title="Thi thử"
-        description="Mỗi cấp HSK 1–6 có hai đề, HSK 7–9 có một đề, đủ số câu, dạng câu và thời gian như đề HSK mới. Nộp bài xong có điểm và giải thích từng câu."
+        description="Mỗi cấp có hai đề, đủ số câu, dạng câu và thời gian như đề HSK mới. Nộp bài xong có điểm và giải thích từng câu."
       />
       <ExamList exams={exams} />
     </>

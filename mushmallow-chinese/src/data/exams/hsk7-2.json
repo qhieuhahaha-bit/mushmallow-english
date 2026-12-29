@@ -1,0 +1,1977 @@
+{
+  "id": "hsk7-chuan-2",
+  "level": 7,
+  "audio": { "plays": 1, "gapSeconds": 12, "rate": 1 },
+  "sections": [
+    {
+      "id": "listening",
+      "minutes": 30,
+      "parts": [
+        {
+          "kind": "judge",
+          "groups": [
+            {
+              "lines": [
+                {
+                  "hanzi": "本市从上个月开始，在三百多个居民小区设置了智能旧衣回收箱。居民只要用手机扫一下箱子上的二维码，投入旧衣物，系统便会自动称重，并把积分存入个人账户。积分可以用来兑换牛奶、洗衣液等日用品，也可以捐给山区的学校。",
+                  "vi": "Từ tháng trước, thành phố đặt thùng thu gom quần áo cũ thông minh ở hơn ba trăm khu dân cư. Người dân chỉ cần dùng điện thoại quét mã QR trên thùng, bỏ quần áo cũ vào, hệ thống sẽ tự cân và cộng điểm vào tài khoản cá nhân. Điểm có thể đổi lấy đồ dùng hằng ngày như sữa, nước giặt, cũng có thể tặng cho trường học vùng núi."
+                },
+                {
+                  "hanzi": "过去，很多人对旧衣回收心存疑虑，不知道衣服最终去了哪里。为了打消大家的顾虑，新的回收箱增加了查询功能，每一袋衣物的去向都可以在网上看到。据项目负责人介绍，回收来的衣物当中，只有不到两成适合再次穿着，这部分经过清洗、消毒后送往有需要的地区；其余的则被加工成隔音棉、拖把等产品。",
+                  "vi": "Trước đây nhiều người nghi ngại chuyện thu gom quần áo cũ, không biết cuối cùng quần áo đi đâu. Để xua tan lo ngại, thùng mới có thêm chức năng tra cứu, đường đi của từng túi quần áo đều xem được trên mạng. Theo người phụ trách dự án, trong số quần áo thu về, chỉ chưa đến hai phần mười còn mặc lại được, phần này sau khi giặt, khử trùng sẽ gửi tới nơi cần; số còn lại được gia công thành bông cách âm, cây lau nhà, v.v."
+                },
+                {
+                  "hanzi": "短短一个月，全市已经回收旧衣物一百二十吨。不过，工作人员也发现，有人把垃圾、破鞋甚至剩饭扔进箱内，污染了整箱衣物。对此，负责人呼吁居民自觉遵守投放规定，并表示暂时不会采取罚款的办法，而是先以宣传为主。",
+                  "vi": "Chỉ trong một tháng, toàn thành phố đã thu được một trăm hai mươi tấn quần áo cũ. Tuy nhiên nhân viên cũng phát hiện có người vứt rác, giày rách, thậm chí cơm thừa vào thùng, làm bẩn cả thùng quần áo. Về việc này, người phụ trách kêu gọi người dân tự giác tuân thủ quy định, và cho biết tạm thời chưa phạt tiền mà trước hết lấy tuyên truyền làm chính."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-01",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "居民投放旧衣物后可以获得积分。",
+                    "vi": "Người dân bỏ quần áo cũ vào thì được cộng điểm."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Hệ thống tự cân rồi “把积分存入个人账户”."
+                },
+                {
+                  "id": "hsk7-c2-02",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "新的回收箱可以查到衣物的去向。",
+                    "vi": "Với thùng mới có thể tra được quần áo đi đâu."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 0,
+                  "explanation": "“每一袋衣物的去向都可以在网上看到”."
+                },
+                {
+                  "id": "hsk7-c2-03",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "大部分回收的衣物经消毒后会再次被人穿上。",
+                    "vi": "Phần lớn quần áo thu về sau khi khử trùng sẽ lại có người mặc."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Chỉ “不到两成适合再次穿着”; phần còn lại được gia công thành sản phẩm khác."
+                },
+                {
+                  "id": "hsk7-c2-04",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "有些居民把不该投放的东西扔进了回收箱。",
+                    "vi": "Một số người dân vứt những thứ không được phép vào thùng."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Có người vứt “垃圾、破鞋甚至剩饭”."
+                },
+                {
+                  "id": "hsk7-c2-05",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "对违反投放规定的居民，社区已经开始罚款。",
+                    "vi": "Khu dân cư đã bắt đầu phạt tiền người vi phạm quy định."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 1,
+                  "explanation": "“暂时不会采取罚款的办法，而是先以宣传为主”."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "青少年的视力问题一直备受关注。一项覆盖全国二十个城市的调查显示，初中生的近视率超过了七成，而高中生则在八成以上。调查还指出，近视的发生呈现出明显的低龄化趋势，不少孩子在小学一年级就戴上了眼镜。",
+                  "vi": "Vấn đề thị lực của thanh thiếu niên luôn được quan tâm. Một khảo sát ở hai mươi thành phố trên cả nước cho thấy tỷ lệ cận thị ở học sinh cấp hai vượt quá bảy phần mười, còn học sinh cấp ba thì trên tám phần mười. Khảo sát còn chỉ ra cận thị có xu hướng trẻ hóa rõ rệt, không ít em đeo kính ngay từ lớp một."
+                },
+                {
+                  "hanzi": "很多家长把责任归咎于手机和电脑。然而眼科专家认为，电子产品固然有影响，但更关键的原因是孩子在户外的时间太少。研究证实，明亮的自然光能够延缓眼球的增长，每天在户外活动两小时以上，近视的风险可以明显降低。即使是阴天，户外的光线也比教室里强好几倍。",
+                  "vi": "Nhiều phụ huynh đổ lỗi cho điện thoại và máy tính. Nhưng chuyên gia nhãn khoa cho rằng thiết bị điện tử cố nhiên có ảnh hưởng, song nguyên nhân mấu chốt hơn là trẻ ở ngoài trời quá ít. Nghiên cứu xác nhận ánh sáng tự nhiên rực rỡ có thể làm chậm sự dài ra của nhãn cầu, mỗi ngày hoạt động ngoài trời trên hai tiếng thì nguy cơ cận thị giảm rõ rệt. Dù trời âm u, ánh sáng ngoài trời vẫn mạnh gấp mấy lần trong lớp học."
+                },
+                {
+                  "hanzi": "为此，部分学校把课间休息从十分钟延长到了十五分钟，并要求学生走出教室。试行一个学期之后，这些学校新增的近视人数有所下降，学生上课时也更加专注。专家同时提醒，近视一旦形成便无法逆转，市场上那些声称能够“治愈近视”的产品并不可信。",
+                  "vi": "Vì vậy một số trường kéo dài giờ ra chơi từ mười lên mười lăm phút và yêu cầu học sinh ra khỏi lớp. Sau một học kỳ thử nghiệm, số ca cận thị mới ở các trường này giảm, học sinh cũng tập trung hơn trong giờ học. Chuyên gia đồng thời nhắc rằng cận thị một khi đã hình thành thì không thể đảo ngược, những sản phẩm trên thị trường tuyên bố “chữa khỏi cận thị” không đáng tin."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-06",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "调查显示，高中生的近视率高于初中生。",
+                    "vi": "Khảo sát cho thấy tỷ lệ cận thị của học sinh cấp ba cao hơn cấp hai."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Cấp hai “超过了七成”, cấp ba “在八成以上”."
+                },
+                {
+                  "id": "hsk7-c2-07",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "专家认为，电子产品是导致近视的最主要原因。",
+                    "vi": "Chuyên gia cho rằng thiết bị điện tử là nguyên nhân chính nhất gây cận thị."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Đó là ý của phụ huynh; chuyên gia nói “更关键的原因是孩子在户外的时间太少”."
+                },
+                {
+                  "id": "hsk7-c2-08",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "阴天时，户外的光线仍然比教室里强。",
+                    "vi": "Ngày âm u, ánh sáng ngoài trời vẫn mạnh hơn trong lớp."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 0,
+                  "explanation": "“即使是阴天，户外的光线也比教室里强好几倍”."
+                },
+                {
+                  "id": "hsk7-c2-09",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "延长课间休息对学生听课产生了不良影响。",
+                    "vi": "Kéo dài giờ ra chơi ảnh hưởng xấu đến việc nghe giảng."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Ngược lại, “学生上课时也更加专注”."
+                },
+                {
+                  "id": "hsk7-c2-10",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "目前已经有产品能够把近视完全治好。",
+                    "vi": "Hiện đã có sản phẩm chữa khỏi hoàn toàn cận thị."
+                  },
+                  "options": [
+                    { "hanzi": "符合原文", "vi": "đúng với bài" },
+                    { "hanzi": "不符合原文", "vi": "không đúng với bài" }
+                  ],
+                  "answer": 1,
+                  "explanation": "“近视一旦形成便无法逆转”, các sản phẩm đó “并不可信”."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "pick",
+          "groups": [
+            {
+              "lines": [
+                {
+                  "who": "女",
+                  "hanzi": "欢迎收听本期节目。今天的嘉宾是野生动物摄影师顾远。顾老师，听说您为了拍到一只雪豹，在高原上等了整整四十七天？",
+                  "vi": "Mời quý vị nghe chương trình kỳ này. Khách mời hôm nay là nhiếp ảnh gia động vật hoang dã Cố Viễn. Thưa thầy, nghe nói để chụp được một con báo tuyết, thầy đã đợi trên cao nguyên tròn bốn mươi bảy ngày?"
+                },
+                {
+                  "who": "男",
+                  "hanzi": "对，而且前四十六天连个影子都没见着。雪豹的毛色跟岩石几乎一模一样，有时候它就趴在你对面的山坡上，你却浑然不觉。当地的牧民跟我开玩笑说：“你找不到它，可它每天都在看你。”",
+                  "vi": "Đúng, mà bốn mươi sáu ngày đầu đến cái bóng cũng chẳng thấy. Màu lông báo tuyết gần như y hệt đá, có lúc nó nằm ngay sườn núi đối diện mà mình không hề hay biết. Dân chăn nuôi địa phương đùa tôi: “Anh không tìm thấy nó, nhưng ngày nào nó cũng nhìn anh.”"
+                },
+                {
+                  "who": "女",
+                  "hanzi": "那么长时间，您就没想过放弃吗？",
+                  "vi": "Lâu như vậy, thầy không nghĩ đến bỏ cuộc sao?"
+                },
+                {
+                  "who": "男",
+                  "hanzi": "当然想过。最难熬的不是寒冷，也不是缺氧，而是怀疑自己。后来我改变了心态，不再把等待当作任务，开始观察周围的一切：云怎么移动，鹰什么时候出现。心一静，反倒看懂了很多东西。第四十七天早上，我注意到一群岩羊突然都朝同一个方向看，我就把镜头对准了那里。",
+                  "vi": "Dĩ nhiên là có. Khó chịu đựng nhất không phải cái lạnh, cũng không phải thiếu ôxy, mà là nghi ngờ chính mình. Về sau tôi đổi tâm thế, không coi chờ đợi là nhiệm vụ nữa mà bắt đầu quan sát mọi thứ xung quanh: mây di chuyển ra sao, đại bàng xuất hiện lúc nào. Lòng tĩnh rồi lại hiểu ra được nhiều điều. Sáng ngày thứ bốn mươi bảy, tôi để ý một đàn cừu núi bỗng cùng nhìn về một hướng, tôi liền chĩa ống kính về đó."
+                },
+                {
+                  "who": "女",
+                  "hanzi": "这张照片后来得了大奖，也引起了一些争议，有人质疑是用食物引诱的。",
+                  "vi": "Bức ảnh này về sau đoạt giải lớn, cũng gây một số tranh cãi, có người nghi là dùng thức ăn để dụ."
+                },
+                {
+                  "who": "男",
+                  "hanzi": "我把全部的原始照片都公开了。我一向反对投放食物，因为动物一旦习惯了人类喂食，就会失去警惕，最后受害的还是它们。我给自己定的规矩是：宁可拍不到，也绝不打扰。",
+                  "vi": "Tôi đã công khai toàn bộ ảnh gốc. Tôi trước nay phản đối việc thả thức ăn, vì động vật một khi quen được người cho ăn sẽ mất cảnh giác, cuối cùng chịu hại vẫn là chúng. Quy tắc tôi đặt cho mình là: thà không chụp được chứ quyết không quấy rầy."
+                },
+                { "who": "女", "hanzi": "您接下来有什么计划？", "vi": "Sắp tới thầy có kế hoạch gì?" },
+                {
+                  "who": "男",
+                  "hanzi": "我正在教当地的牧民使用相机。他们比我更熟悉那片土地。我希望有一天，讲述雪豹故事的人不再是我，而是他们自己。",
+                  "vi": "Tôi đang dạy dân chăn nuôi địa phương dùng máy ảnh. Họ thông thuộc vùng đất ấy hơn tôi. Tôi mong một ngày nào đó người kể câu chuyện báo tuyết không còn là tôi nữa mà là chính họ."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-11",
+                  "lines": [
+                    { "who": "问", "hanzi": "雪豹为什么很难被发现？", "vi": "Vì sao báo tuyết khó bị phát hiện?" }
+                  ],
+                  "options": [
+                    { "hanzi": "常年躲在洞穴里面", "vi": "quanh năm trốn trong hang" },
+                    { "hanzi": "只在深夜出来活动", "vi": "chỉ hoạt động lúc đêm khuya" },
+                    { "hanzi": "毛色与岩石十分接近", "vi": "màu lông rất giống đá" },
+                    { "hanzi": "奔跑的速度非常快", "vi": "chạy cực nhanh" }
+                  ],
+                  "answer": 2,
+                  "explanation": "“雪豹的毛色跟岩石几乎一模一样”."
+                },
+                {
+                  "id": "hsk7-c2-12",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "等待期间，男的觉得最难忍受的是什么？",
+                      "vi": "Trong lúc chờ, người nam thấy điều gì khó chịu đựng nhất?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "高原上氧气不足", "vi": "cao nguyên thiếu ôxy" },
+                    { "hanzi": "对自己产生怀疑", "vi": "sinh nghi ngờ bản thân" },
+                    { "hanzi": "没有人跟他说话", "vi": "không ai nói chuyện cùng" },
+                    { "hanzi": "夜里气温非常低", "vi": "đêm rất lạnh" }
+                  ],
+                  "answer": 1,
+                  "explanation": "“最难熬的不是寒冷，也不是缺氧，而是怀疑自己”."
+                },
+                {
+                  "id": "hsk7-c2-13",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "第四十七天，男的是通过观察一群{}发现雪豹的。",
+                    "vi": "Ngày thứ bốn mươi bảy, người nam phát hiện báo tuyết nhờ quan sát một đàn {}."
+                  },
+                  "answer": null,
+                  "explanation": "“一群岩羊突然都朝同一个方向看”.",
+                  "maxChars": 10,
+                  "accept": ["羊"],
+                  "sample": { "hanzi": "岩羊", "vi": "cừu núi" }
+                },
+                {
+                  "id": "hsk7-c2-14",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "面对质疑，男的是怎么做的？",
+                      "vi": "Trước sự nghi ngờ, người nam đã làm gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "再也不参加比赛", "vi": "không dự thi nữa" },
+                    { "hanzi": "请牧民出来作证", "vi": "nhờ dân chăn nuôi làm chứng" },
+                    { "hanzi": "主动退回了奖金", "vi": "chủ động trả lại tiền thưởng" },
+                    { "hanzi": "公开了所有原始照片", "vi": "công khai mọi ảnh gốc" }
+                  ],
+                  "answer": 3,
+                  "explanation": "“我把全部的原始照片都公开了”."
+                },
+                {
+                  "id": "hsk7-c2-15",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "男的为什么反对给野生动物喂食？",
+                      "vi": "Vì sao người nam phản đối cho động vật hoang dã ăn?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "会使它们不再警惕人类", "vi": "khiến chúng không còn cảnh giác với người" },
+                    { "hanzi": "会破坏高原上的植物", "vi": "phá hoại cây cỏ trên cao nguyên" },
+                    { "hanzi": "会吸引其他危险动物", "vi": "thu hút thú nguy hiểm khác" },
+                    { "hanzi": "会让照片显得不自然", "vi": "làm ảnh trông không tự nhiên" }
+                  ],
+                  "answer": 0,
+                  "explanation": "“动物一旦习惯了人类喂食，就会失去警惕”."
+                },
+                {
+                  "id": "hsk7-c2-16",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "男的现在正在教牧民使用{}。",
+                    "vi": "Hiện người nam đang dạy dân chăn nuôi dùng {}."
+                  },
+                  "answer": null,
+                  "explanation": "“我正在教当地的牧民使用相机”.",
+                  "maxChars": 10,
+                  "accept": ["照相机"],
+                  "sample": { "hanzi": "相机", "vi": "máy ảnh" }
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "who": "男",
+                  "hanzi": "苏老师，您花了八年时间走访了两百多个村子，就为了录下当地的方言，最初是怎么想到要做这件事的？",
+                  "vi": "Cô Tô, cô mất tám năm đi hơn hai trăm ngôi làng chỉ để ghi lại phương ngữ địa phương, ban đầu sao cô nghĩ đến việc này?"
+                },
+                {
+                  "who": "女",
+                  "hanzi": "起因很小。有一年春节，我五岁的侄女听不懂她曾祖母说的话，一家人坐在一张桌子上，居然需要我来翻译。那一刻我突然觉得，有些东西正在我们眼皮底下消失。",
+                  "vi": "Khởi đầu rất nhỏ. Có một năm Tết, đứa cháu gái năm tuổi của tôi không hiểu lời cụ cố nó nói, cả nhà ngồi cùng một bàn mà lại cần tôi phiên dịch. Khoảnh khắc đó tôi bỗng thấy có những thứ đang biến mất ngay trước mắt mình."
+                },
+                {
+                  "who": "男",
+                  "hanzi": "可是也有人认为，推广普通话以后，大家交流更方便了，方言消失是很自然的事。",
+                  "vi": "Nhưng cũng có người cho rằng sau khi phổ biến tiếng phổ thông, mọi người giao tiếp tiện hơn, phương ngữ mất đi là chuyện tự nhiên."
+                },
+                {
+                  "who": "女",
+                  "hanzi": "我从来不反对普通话，两者并不冲突。普通话让我们走得更远，方言让我们记得从哪里出发。而且方言里保存着很多书上没有的知识。比如海边的渔民，光是形容“浪”就有十几个词，每个词对应一种天气。词没有了，经验也就跟着丢了。",
+                  "vi": "Tôi chưa bao giờ phản đối tiếng phổ thông, hai thứ không xung đột. Tiếng phổ thông giúp ta đi xa hơn, phương ngữ giúp ta nhớ mình xuất phát từ đâu. Hơn nữa phương ngữ lưu giữ nhiều tri thức không có trong sách. Ví dụ ngư dân ven biển, chỉ riêng tả “sóng” đã có mười mấy từ, mỗi từ ứng với một kiểu thời tiết. Mất từ thì kinh nghiệm cũng mất theo."
+                },
+                {
+                  "who": "男",
+                  "hanzi": "录音的过程中，遇到过什么困难？",
+                  "vi": "Trong quá trình ghi âm, cô gặp khó khăn gì?"
+                },
+                {
+                  "who": "女",
+                  "hanzi": "老人们一开始总说：“土话有什么好录的？”一看到话筒，就紧张得改说普通话。后来我干脆不提录音的事，先帮他们剥豆子、晒粮食，聊着聊着，话就出来了，歌也出来了。",
+                  "vi": "Các cụ ban đầu cứ bảo: “Tiếng quê thì có gì mà ghi?” Vừa thấy micro là căng thẳng chuyển sang nói tiếng phổ thông. Sau tôi dứt khoát không nhắc chuyện ghi âm, cứ giúp các cụ bóc đậu, phơi thóc đã, chuyện trò một lúc thì lời ra, bài hát cũng ra."
+                },
+                { "who": "男", "hanzi": "这些录音现在有什么用处？", "vi": "Những bản ghi ấy giờ dùng làm gì?" },
+                {
+                  "who": "女",
+                  "hanzi": "一部分交给大学做研究，另一部分做成了免费的手机应用。最让我意外的是，下载最多的不是学者，而是在外地打工的年轻人。有个小伙子留言说，加班到半夜，听一段家乡话，就像有人给他留了一盏灯。",
+                  "vi": "Một phần giao cho đại học nghiên cứu, phần khác làm thành ứng dụng điện thoại miễn phí. Bất ngờ nhất với tôi là người tải nhiều nhất không phải học giả mà là người trẻ đi làm xa. Có cậu thanh niên để lại lời nhắn rằng tăng ca đến nửa đêm, nghe một đoạn tiếng quê thì như có ai để cho mình một ngọn đèn."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-17",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "女的为什么开始录制方言？",
+                      "vi": "Vì sao người nữ bắt đầu ghi lại phương ngữ?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "在外地打工时想家了", "vi": "nhớ nhà khi đi làm xa" },
+                    { "hanzi": "想开发一款手机软件", "vi": "muốn làm một ứng dụng điện thoại" },
+                    { "hanzi": "接受了大学的研究任务", "vi": "nhận nhiệm vụ nghiên cứu của đại học" },
+                    { "hanzi": "发现家人之间无法沟通", "vi": "thấy người nhà không hiểu lời nhau" }
+                  ],
+                  "answer": 3,
+                  "explanation": "Cháu gái “听不懂她曾祖母说的话”, phải nhờ cô phiên dịch."
+                },
+                {
+                  "id": "hsk7-c2-18",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "女的怎样看待普通话和方言的关系？",
+                      "vi": "Người nữ nhìn quan hệ giữa tiếng phổ thông và phương ngữ thế nào?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "方言比普通话重要", "vi": "phương ngữ quan trọng hơn" },
+                    { "hanzi": "二者可以共同存在", "vi": "hai thứ có thể cùng tồn tại" },
+                    { "hanzi": "方言迟早会被取代", "vi": "phương ngữ sớm muộn cũng bị thay thế" },
+                    { "hanzi": "应该停止推广普通话", "vi": "nên ngừng phổ biến tiếng phổ thông" }
+                  ],
+                  "answer": 1,
+                  "explanation": "“我从来不反对普通话，两者并不冲突”."
+                },
+                {
+                  "id": "hsk7-c2-19",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "渔民用十几个不同的词来形容{}。",
+                    "vi": "Ngư dân dùng mười mấy từ khác nhau để tả {}."
+                  },
+                  "answer": null,
+                  "explanation": "“光是形容‘浪’就有十几个词”.",
+                  "maxChars": 10,
+                  "accept": ["海浪", "波浪"],
+                  "sample": { "hanzi": "浪", "vi": "sóng" }
+                },
+                {
+                  "id": "hsk7-c2-20",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "女的用什么办法让老人放松下来？",
+                      "vi": "Người nữ làm cách nào để các cụ thoải mái?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "一边干活儿一边聊天儿", "vi": "vừa làm việc vừa trò chuyện" },
+                    { "hanzi": "事先付给他们一笔钱", "vi": "trả trước cho các cụ một khoản" },
+                    { "hanzi": "请他们的孩子来帮忙", "vi": "nhờ con cái các cụ giúp" },
+                    { "hanzi": "给他们播放以前的歌", "vi": "mở bài hát xưa cho các cụ nghe" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Cô giúp “剥豆子、晒粮食，聊着聊着，话就出来了”."
+                },
+                {
+                  "id": "hsk7-c2-21",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "下载手机应用最多的是在外地打工的{}。",
+                    "vi": "Người tải ứng dụng nhiều nhất là {} đi làm xa."
+                  },
+                  "answer": null,
+                  "explanation": "“下载最多的不是学者，而是在外地打工的年轻人”.",
+                  "maxChars": 10,
+                  "accept": ["青年", "青年人", "小伙子"],
+                  "sample": { "hanzi": "年轻人", "vi": "người trẻ" }
+                },
+                {
+                  "id": "hsk7-c2-22",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "小伙子说“像有人给他留了一盏灯”，是什么意思？",
+                      "vi": "Cậu thanh niên nói “như có ai để cho mình một ngọn đèn” nghĩa là gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "他希望公司改善条件", "vi": "cậu mong công ty cải thiện điều kiện" },
+                    { "hanzi": "手机的光线有些刺眼", "vi": "ánh sáng điện thoại hơi chói" },
+                    { "hanzi": "家乡话让他感到温暖", "vi": "tiếng quê làm cậu thấy ấm lòng" },
+                    { "hanzi": "他每天都要工作到深夜", "vi": "ngày nào cậu cũng làm đến khuya" }
+                  ],
+                  "answer": 2,
+                  "explanation": "Ngọn đèn để dành cho người về muộn là hình ảnh của sự quan tâm, ấm áp."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "pick",
+          "groups": [
+            {
+              "lines": [
+                {
+                  "hanzi": "小时候，一个暑假漫长得仿佛没有尽头；长大以后，一年却好像眨眼就过去了。时间明明以同样的速度流动，为什么我们的感觉会如此不同呢？",
+                  "vi": "Hồi nhỏ, một kỳ nghỉ hè dài như không có điểm cuối; lớn lên, một năm lại như chớp mắt đã qua. Thời gian rõ ràng trôi với cùng tốc độ, sao cảm giác của ta lại khác nhau đến thế?"
+                },
+                {
+                  "hanzi": "一种解释与比例有关。对五岁的孩子来说，一年相当于生命的五分之一；而对五十岁的人来说，它仅仅是五十分之一，自然显得短暂。不过，这种说法听上去很有道理，却很难用实验来证明。",
+                  "vi": "Một cách giải thích liên quan đến tỷ lệ. Với đứa trẻ năm tuổi, một năm bằng một phần năm cuộc đời; còn với người năm mươi tuổi, nó chỉ là một phần năm mươi, tất nhiên thấy ngắn. Nhưng thuyết này nghe rất có lý mà lại khó chứng minh bằng thí nghiệm."
+                },
+                {
+                  "hanzi": "更多的心理学家认为，关键在于记忆。大脑喜欢记录新鲜的事情，对于重复的内容则往往一带而过。童年充满了第一次：第一次骑车，第一次看海，第一次离开父母。这些丰富的记忆让时间显得格外饱满。成年以后，每天走同样的路，做同样的工作，大脑几乎没有什么可记的，回过头来看，日子便像被压缩了一样。",
+                  "vi": "Nhiều nhà tâm lý học hơn cho rằng mấu chốt nằm ở ký ức. Não thích ghi lại những điều mới mẻ, còn nội dung lặp lại thì thường lướt qua. Tuổi thơ đầy những lần đầu: lần đầu đạp xe, lần đầu ngắm biển, lần đầu rời cha mẹ. Những ký ức phong phú ấy khiến thời gian đặc biệt đầy đặn. Trưởng thành rồi, ngày nào cũng đi cùng con đường, làm cùng công việc, não hầu như chẳng có gì để ghi, ngoảnh lại thì ngày tháng như bị nén lại."
+                },
+                {
+                  "hanzi": "这也解释了一个有趣的现象：旅行的时候，头几天总是过得很慢，等到熟悉了环境，后面几天便飞快地溜走了。",
+                  "vi": "Điều này cũng lý giải một hiện tượng thú vị: khi đi du lịch, mấy ngày đầu luôn trôi rất chậm, đến khi quen môi trường thì mấy ngày sau vụt trôi."
+                },
+                {
+                  "hanzi": "所以，想让时间慢下来，并不需要什么神奇的办法。换一条路回家，学一样从没接触过的东西，认识一个新朋友。你给大脑的惊喜越多，它还给你的时间就越长。",
+                  "vi": "Vì vậy muốn thời gian chậm lại không cần cách gì thần kỳ. Đổi một con đường về nhà, học một thứ chưa từng tiếp xúc, quen một người bạn mới. Bạn cho não càng nhiều bất ngờ, nó trả lại bạn càng nhiều thời gian."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-23",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "对五岁的孩子来说，一年相当于生命的{}。",
+                    "vi": "Với đứa trẻ năm tuổi, một năm bằng {} cuộc đời."
+                  },
+                  "answer": null,
+                  "explanation": "“一年相当于生命的五分之一”.",
+                  "maxChars": 10,
+                  "accept": ["1/5", "百分之二十", "20%", "两成"],
+                  "sample": { "hanzi": "五分之一", "vi": "một phần năm" }
+                },
+                {
+                  "id": "hsk7-c2-24",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "关于“比例”的解释，说话人有什么看法？",
+                      "vi": "Người nói nghĩ gì về cách giải thích theo “tỷ lệ”?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "完全没有道理", "vi": "hoàn toàn vô lý" },
+                    { "hanzi": "已经被实验证明", "vi": "đã được thí nghiệm chứng minh" },
+                    { "hanzi": "只适用于老年人", "vi": "chỉ đúng với người già" },
+                    { "hanzi": "不容易得到证实", "vi": "không dễ chứng thực" }
+                  ],
+                  "answer": 3,
+                  "explanation": "“听上去很有道理，却很难用实验来证明”."
+                },
+                {
+                  "id": "hsk7-c2-25",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "成年人为什么觉得日子过得快？",
+                      "vi": "Vì sao người lớn thấy ngày tháng trôi nhanh?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "新鲜的记忆太少", "vi": "quá ít ký ức mới mẻ" },
+                    { "hanzi": "需要做的事太多", "vi": "quá nhiều việc phải làm" },
+                    { "hanzi": "睡眠的时间不够", "vi": "ngủ không đủ" },
+                    { "hanzi": "记忆力明显下降", "vi": "trí nhớ giảm rõ" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Ngày nào cũng lặp lại, “大脑几乎没有什么可记的”."
+                },
+                {
+                  "id": "hsk7-c2-26",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "旅行的头几天有什么特点？",
+                      "vi": "Mấy ngày đầu của chuyến du lịch có đặc điểm gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "最容易让人疲劳", "vi": "dễ mệt nhất" },
+                    { "hanzi": "不会留下什么印象", "vi": "không để lại ấn tượng gì" },
+                    { "hanzi": "让人觉得过得很慢", "vi": "khiến người ta thấy trôi chậm" },
+                    { "hanzi": "总是飞快地过去", "vi": "luôn trôi vèo" }
+                  ],
+                  "answer": 2,
+                  "explanation": "“头几天总是过得很慢”; mấy ngày sau mới trôi nhanh."
+                },
+                {
+                  "id": "hsk7-c2-27",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "要想让时间慢下来，就要多给大脑一些{}。",
+                    "vi": "Muốn thời gian chậm lại thì cho não thêm {}."
+                  },
+                  "answer": null,
+                  "explanation": "“你给大脑的惊喜越多，它还给你的时间就越长”.",
+                  "maxChars": 10,
+                  "accept": ["新鲜的事情", "新鲜事", "新鲜感", "新鲜的东西"],
+                  "sample": { "hanzi": "惊喜", "vi": "bất ngờ" }
+                },
+                {
+                  "id": "hsk7-c2-28",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "下列哪种做法符合说话人的建议？",
+                      "vi": "Cách làm nào hợp với lời khuyên của người nói?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "减少外出旅行的次数", "vi": "bớt đi du lịch" },
+                    { "hanzi": "学习一种没学过的乐器", "vi": "học một nhạc cụ chưa từng học" },
+                    { "hanzi": "按照计划完成工作", "vi": "hoàn thành công việc theo kế hoạch" },
+                    { "hanzi": "每天在同一时间起床", "vi": "mỗi ngày dậy cùng một giờ" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Người nói khuyên “学一样从没接触过的东西”."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "同学们，下午好。开学典礼上，大家通常会听到成功的故事，但今天我想给你们看一份特别的简历，我自己的“失败简历”。",
+                  "vi": "Chào buổi chiều các em. Ở lễ khai giảng, các em thường được nghe chuyện thành công, nhưng hôm nay thầy muốn cho các em xem một bản lý lịch đặc biệt, “lý lịch thất bại” của chính thầy."
+                },
+                {
+                  "hanzi": "第一行：高考失利，复读一年。第二行：读博士期间，论文被七家刊物退稿。第三行：三十五岁那年，我负责的实验因为一个小小的计算错误，全部推倒重来，两年的心血白费了。这份简历很长，我一共写了四页，而我的正式简历只有一页。",
+                  "vi": "Dòng một: trượt đại học, ôn lại một năm. Dòng hai: khi học tiến sĩ, bài báo bị bảy tạp chí trả lại. Dòng ba: năm ba mươi lăm tuổi, thí nghiệm thầy phụ trách vì một lỗi tính toán nhỏ mà phải làm lại từ đầu, tâm huyết hai năm đổ sông đổ biển. Bản lý lịch này rất dài, thầy viết cả thảy bốn trang, trong khi lý lịch chính thức chỉ có một trang."
+                },
+                {
+                  "hanzi": "为什么要公开这些呢？因为我发现，很多学生一遇到挫折，就以为自己不适合这条路。他们看到的都是别人的结果，却看不到过程，于是误以为只有自己在跌倒。这种误解，比失败本身更伤人。",
+                  "vi": "Vì sao thầy công khai những điều này? Vì thầy nhận ra nhiều sinh viên hễ gặp trắc trở là nghĩ mình không hợp con đường này. Các em chỉ thấy kết quả của người khác mà không thấy quá trình, nên tưởng nhầm rằng chỉ riêng mình vấp ngã. Sự hiểu lầm ấy còn gây tổn thương hơn chính thất bại."
+                },
+                {
+                  "hanzi": "当然，我并不是在歌颂失败。失败本身没有价值，有价值的是你怎样对待它。那次实验出错以后，我养成了一个习惯：每一个数据都请另一个人重新核对。后来我们最重要的发现，恰恰是在核对时偶然看到的。",
+                  "vi": "Tất nhiên thầy không ca ngợi thất bại. Bản thân thất bại không có giá trị, có giá trị là cách em đối xử với nó. Sau lần thí nghiệm sai ấy, thầy tạo được thói quen: mỗi số liệu đều nhờ người khác kiểm lại. Về sau phát hiện quan trọng nhất của nhóm thầy lại chính là tình cờ thấy trong lúc kiểm lại."
+                },
+                {
+                  "hanzi": "所以，请大家从今天起，也准备一份自己的失败简历。四年以后，当你重新翻开它，你会明白，那些让你睡不着觉的夜晚，并没有白白度过。谢谢大家！",
+                  "vi": "Vì vậy, từ hôm nay các em cũng hãy chuẩn bị một bản lý lịch thất bại của mình. Bốn năm sau, khi mở lại nó, các em sẽ hiểu rằng những đêm mất ngủ ấy không hề trôi qua vô ích. Cảm ơn các em!"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-29",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "这段话最可能是在什么场合说的？",
+                      "vi": "Đoạn này nhiều khả năng được nói ở dịp nào?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "老同学的聚会", "vi": "họp mặt bạn cũ" },
+                    { "hanzi": "公司招聘面试", "vi": "phỏng vấn tuyển dụng" },
+                    { "hanzi": "学术研究会议", "vi": "hội nghị nghiên cứu" },
+                    { "hanzi": "大学开学典礼", "vi": "lễ khai giảng đại học" }
+                  ],
+                  "answer": 3,
+                  "explanation": "“开学典礼上……今天我想给你们看……”; cuối bài nói “四年以后”."
+                },
+                {
+                  "id": "hsk7-c2-30",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "读博士期间，说话人的论文被{}家刊物退稿。",
+                    "vi": "Khi học tiến sĩ, bài báo của người nói bị {} tạp chí trả lại."
+                  },
+                  "answer": null,
+                  "explanation": "“论文被七家刊物退稿”.",
+                  "maxChars": 10,
+                  "accept": ["7"],
+                  "sample": { "hanzi": "七", "vi": "bảy" }
+                },
+                {
+                  "id": "hsk7-c2-31",
+                  "lines": [
+                    { "who": "问", "hanzi": "那次实验为什么要重新做？", "vi": "Vì sao thí nghiệm lần đó phải làm lại?" }
+                  ],
+                  "options": [
+                    { "hanzi": "实验设备坏了", "vi": "thiết bị hỏng" },
+                    { "hanzi": "计算时出了错误", "vi": "tính toán sai" },
+                    { "hanzi": "助手中途离开了", "vi": "trợ lý bỏ giữa chừng" },
+                    { "hanzi": "研究经费用完了", "vi": "hết kinh phí" }
+                  ],
+                  "answer": 1,
+                  "explanation": "“因为一个小小的计算错误，全部推倒重来”."
+                },
+                {
+                  "id": "hsk7-c2-32",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "说话人认为，什么比失败更伤人？",
+                      "vi": "Theo người nói, điều gì gây tổn thương hơn thất bại?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "以为只有自己会失败", "vi": "tưởng chỉ mình thất bại" },
+                    { "hanzi": "得不到老师的帮助", "vi": "không được thầy cô giúp" },
+                    { "hanzi": "选错了自己的专业", "vi": "chọn nhầm ngành" },
+                    { "hanzi": "听到别人的批评", "vi": "nghe người khác phê bình" }
+                  ],
+                  "answer": 0,
+                  "explanation": "“误以为只有自己在跌倒。这种误解，比失败本身更伤人”."
+                },
+                {
+                  "id": "hsk7-c2-33",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "实验出错后，说话人养成了请人重新{}数据的习惯。",
+                    "vi": "Sau lần thí nghiệm sai, người nói có thói quen nhờ người {} lại số liệu."
+                  },
+                  "answer": null,
+                  "explanation": "“每一个数据都请另一个人重新核对”.",
+                  "maxChars": 10,
+                  "accept": ["检查", "核实", "核查"],
+                  "sample": { "hanzi": "核对", "vi": "đối chiếu, kiểm" }
+                },
+                {
+                  "id": "hsk7-c2-34",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "说话人公开自己的失败简历，是为了什么？",
+                      "vi": "Người nói công khai lý lịch thất bại để làm gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "提醒学生要重视简历", "vi": "nhắc sinh viên coi trọng lý lịch" },
+                    { "hanzi": "证明自己的经验丰富", "vi": "chứng tỏ mình nhiều kinh nghiệm" },
+                    { "hanzi": "鼓励学生正确看待挫折", "vi": "khích lệ sinh viên nhìn trắc trở đúng cách" },
+                    { "hanzi": "说明失败有很高的价值", "vi": "nói rằng thất bại rất có giá trị" }
+                  ],
+                  "answer": 2,
+                  "explanation": "Thầy nói rõ “失败本身没有价值，有价值的是你怎样对待它”."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "一头几十吨重的鲸死去以后，会发生什么？它的身体会慢慢沉入漆黑的海底，而一场持续数十年的盛宴，才刚刚开始。科学家给这个过程起了一个诗意的名字：鲸落。",
+                  "vi": "Khi một con cá voi nặng mấy chục tấn chết đi, chuyện gì sẽ xảy ra? Thân thể nó từ từ chìm xuống đáy biển tối đen, và một bữa tiệc kéo dài mấy chục năm mới chỉ bắt đầu. Các nhà khoa học đặt cho quá trình này một cái tên đầy chất thơ: kình lạc (xác cá voi rơi)."
+                },
+                {
+                  "hanzi": "深海没有阳光，植物无法生长，食物极其匮乏，生物主要依靠从上层落下的碎屑维持生命。因此，一头鲸的到来，就像沙漠里突然出现了一片绿洲。最先赶到的是鲨鱼和螃蟹等，它们吃掉柔软的部分，这个阶段可以持续几个月到两年。接着，一些小型动物住进剩下的骨头和周围的泥沙里。最后，细菌分解骨头里的脂肪，产生能量，养活大量的贝类，这一阶段最长，可达五十年甚至更久。",
+                  "vi": "Biển sâu không có ánh mặt trời, thực vật không mọc được, thức ăn cực kỳ khan hiếm, sinh vật chủ yếu sống nhờ mảnh vụn rơi từ tầng trên. Vì vậy một con cá voi đến chẳng khác gì sa mạc bỗng hiện ra ốc đảo. Đến trước tiên là cá mập, cua, v.v., chúng ăn hết phần mềm, giai đoạn này kéo dài mấy tháng đến hai năm. Tiếp đó một số động vật nhỏ vào ở trong phần xương còn lại và lớp bùn cát xung quanh. Cuối cùng vi khuẩn phân giải mỡ trong xương, sinh ra năng lượng, nuôi sống lượng lớn loài thân mềm có vỏ; giai đoạn này dài nhất, có thể tới năm mươi năm hoặc lâu hơn."
+                },
+                {
+                  "hanzi": "研究人员在鲸落中发现了许多从未见过的物种，有些似乎只能在这里生存。更有学者推测，散布在海底的鲸落很可能像一块块踏脚石，帮助深海生物从一个地方迁移到另一个地方。",
+                  "vi": "Các nhà nghiên cứu phát hiện ở xác cá voi nhiều loài chưa từng thấy, có loài dường như chỉ sống được ở đây. Có học giả còn suy đoán rằng những xác cá voi rải rác dưới đáy biển rất có thể như từng phiến đá đặt chân, giúp sinh vật biển sâu di chuyển từ nơi này sang nơi khác."
+                },
+                {
+                  "hanzi": "然而，由于过去大规模的捕杀，鲸的数量急剧减少，海底的鲸落自然也越来越少。我们失去的不仅是海面上的歌声，还有海底无数看不见的生命。",
+                  "vi": "Thế nhưng do săn bắt quy mô lớn trước đây, số cá voi giảm mạnh, xác cá voi dưới đáy biển tất nhiên cũng ngày càng ít. Thứ ta mất không chỉ là tiếng hát trên mặt biển mà còn là vô số sinh mệnh không nhìn thấy dưới đáy sâu."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-35",
+                  "lines": [{ "who": "问", "hanzi": "深海为什么缺乏食物？", "vi": "Vì sao biển sâu thiếu thức ăn?" }],
+                  "options": [
+                    { "hanzi": "泥沙太厚，盖住了贝类", "vi": "bùn cát quá dày, phủ kín loài có vỏ" },
+                    { "hanzi": "鲨鱼太多，吃光了小鱼", "vi": "cá mập quá nhiều, ăn hết cá nhỏ" },
+                    { "hanzi": "水温太低，动物不能活动", "vi": "nước quá lạnh, động vật không hoạt động được" },
+                    { "hanzi": "没有阳光，植物不能生长", "vi": "không có ánh nắng, thực vật không mọc được" }
+                  ],
+                  "answer": 3,
+                  "explanation": "“深海没有阳光，植物无法生长，食物极其匮乏”."
+                },
+                {
+                  "id": "hsk7-c2-36",
+                  "lines": [
+                    { "who": "问", "hanzi": "最先来到鲸身边的是什么？", "vi": "Đến bên xác cá voi đầu tiên là gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "鲨鱼和螃蟹", "vi": "cá mập và cua" },
+                    { "hanzi": "细菌和贝类", "vi": "vi khuẩn và loài có vỏ" },
+                    { "hanzi": "各种小型动物", "vi": "các động vật nhỏ" },
+                    { "hanzi": "其他的鲸", "vi": "những con cá voi khác" }
+                  ],
+                  "answer": 0,
+                  "explanation": "“最先赶到的是鲨鱼和螃蟹等”."
+                },
+                {
+                  "id": "hsk7-c2-37",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "最后一个阶段，细菌分解骨头里的{}。",
+                    "vi": "Ở giai đoạn cuối, vi khuẩn phân giải {} trong xương."
+                  },
+                  "answer": null,
+                  "explanation": "“细菌分解骨头里的脂肪，产生能量”.",
+                  "maxChars": 10,
+                  "sample": { "hanzi": "脂肪", "vi": "mỡ" }
+                },
+                {
+                  "id": "hsk7-c2-38",
+                  "lines": [
+                    {
+                      "who": "问",
+                      "hanzi": "学者把鲸落比作“踏脚石”，是想说明什么？",
+                      "vi": "Học giả ví xác cá voi như “đá đặt chân” để nói điều gì?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "它经常会改变位置", "vi": "nó hay đổi vị trí" },
+                    { "hanzi": "它的骨头十分坚硬", "vi": "xương nó rất cứng" },
+                    { "hanzi": "它有助于生物的迁移", "vi": "giúp sinh vật di chuyển" },
+                    { "hanzi": "它能够保护海底的泥沙", "vi": "nó giữ được bùn cát đáy biển" }
+                  ],
+                  "answer": 2,
+                  "explanation": "“帮助深海生物从一个地方迁移到另一个地方”."
+                },
+                {
+                  "id": "hsk7-c2-39",
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "鲸落越来越少，是因为过去人类大规模{}鲸。",
+                    "vi": "Xác cá voi ngày càng ít vì trước đây con người {} cá voi quy mô lớn."
+                  },
+                  "answer": null,
+                  "explanation": "“由于过去大规模的捕杀，鲸的数量急剧减少”.",
+                  "maxChars": 10,
+                  "accept": ["捕捉", "捕猎", "猎杀", "杀害", "捕"],
+                  "sample": { "hanzi": "捕杀", "vi": "săn giết" }
+                },
+                {
+                  "id": "hsk7-c2-40",
+                  "lines": [
+                    { "who": "问", "hanzi": "这段话主要介绍的是什么？", "vi": "Bài này chủ yếu giới thiệu điều gì?" }
+                  ],
+                  "options": [
+                    { "hanzi": "深海动物怎样寻找食物", "vi": "động vật biển sâu tìm thức ăn thế nào" },
+                    { "hanzi": "鲸死后给深海带来的生命", "vi": "sự sống mà cá voi chết mang lại cho biển sâu" },
+                    { "hanzi": "人类探索海底世界的历史", "vi": "lịch sử con người khám phá đáy biển" },
+                    { "hanzi": "科学家保护鲸的各种方法", "vi": "các cách khoa học bảo vệ cá voi" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Cả bài xoay quanh “鲸落”: xác cá voi nuôi sống sinh vật biển sâu."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "minutes": 60,
+      "parts": [
+        {
+          "kind": "pick",
+          "groups": [
+            {
+              "lines": [
+                {
+                  "hanzi": "2006年7月1日，一列火车从青海格尔木出发，穿过昆仑山和唐古拉山，缓缓驶向拉萨。至此，全长一千九百多公里的青藏铁路全线通车。它的最高点海拔五千零七十二米，是世界上海拔最高的铁路，被人们形象地称为“天路”。",
+                  "vi": "Ngày 1/7/2006, một đoàn tàu rời Golmud, Thanh Hải, băng qua dãy Côn Lôn và Đường Cổ Lạp, chầm chậm tiến về Lhasa. Đến đây tuyến đường sắt Thanh Tạng dài hơn một nghìn chín trăm cây số thông xe toàn tuyến. Điểm cao nhất 5.072 mét so với mực nước biển, là đường sắt cao nhất thế giới, được gọi hình ảnh là “đường trời”."
+                },
+                {
+                  "hanzi": "修建这条铁路面临着三大难题：缺氧、生态脆弱，以及最令工程师头疼的冻土。所谓冻土，是指温度在零度以下、含有冰的土层。青藏铁路有五百多公里要从多年冻土区穿过。冬天，土里的水结成冰，体积膨胀，把路面顶起；夏天，冰融化成水，路面又随之下沉。如此反复，再坚固的铁轨也会变形。国外一些冻土铁路，列车时速长期只能维持在几十公里。",
+                  "vi": "Xây tuyến đường sắt này phải đối mặt ba nan đề: thiếu ôxy, sinh thái mong manh, và thứ khiến kỹ sư đau đầu nhất là đất đóng băng. Đất đóng băng là lớp đất dưới không độ, có chứa băng. Đường sắt Thanh Tạng có hơn năm trăm cây số phải xuyên qua vùng đất đóng băng lâu năm. Mùa đông nước trong đất kết băng, thể tích nở ra, đội mặt đường lên; mùa hè băng tan thành nước, mặt đường lại lún xuống. Cứ lặp lại như thế, đường ray vững mấy cũng biến dạng. Một số tuyến đường sắt trên đất đóng băng ở nước ngoài, tốc độ tàu lâu nay chỉ giữ được ở mức vài chục cây số giờ."
+                },
+                {
+                  "hanzi": "传统的思路是“保温”，也就是在路基上铺设隔热材料，阻止热量进入。但在全球气候变暖的背景下，这种消极的办法只能{2}融化的速度，无法从根本上解决问题。中国的科研人员换了一个角度：与其被动地保温，不如主动地给冻土“降温”。",
+                  "vi": "Lối nghĩ truyền thống là “giữ nhiệt”, tức trải vật liệu cách nhiệt trên nền đường, ngăn nhiệt đi vào. Nhưng trong bối cảnh khí hậu toàn cầu ấm lên, cách tiêu cực này chỉ có thể {2} tốc độ tan chảy, không giải quyết được vấn đề từ gốc. Các nhà khoa học Trung Quốc đổi góc nhìn: thay vì thụ động giữ nhiệt, chi bằng chủ động “hạ nhiệt” cho đất đóng băng."
+                },
+                {
+                  "hanzi": "于是，人们在铁路沿线看到了许多奇特的景象。有的路段，路基下面铺着一层大小不一的石块，石块之间的空隙让冷空气在冬天自由进出，把土里的热量带走。有的路段两旁，整齐地竖立着一根根铁棒。这些“热棒”里装有液态的氨，土层温度升高时，氨吸收热量变成气体，上升到顶部遇冷后又变回液体流下来，如此循环，不需要任何动力，就像一台台天然的冰箱。",
+                  "vi": "Thế là dọc tuyến đường người ta thấy nhiều cảnh kỳ lạ. Có đoạn dưới nền đường trải một lớp đá to nhỏ không đều, khe giữa các viên đá cho không khí lạnh ra vào tự do trong mùa đông, mang nhiệt trong đất đi. Có đoạn hai bên đường dựng ngay ngắn từng thanh sắt. Trong những “thanh nhiệt” này chứa amoniac lỏng; khi nhiệt độ lớp đất tăng, amoniac hút nhiệt thành khí, bay lên đỉnh gặp lạnh lại thành chất lỏng chảy xuống, cứ thế tuần hoàn, không cần bất cứ động lực nào, chẳng khác gì những chiếc tủ lạnh thiên nhiên."
+                },
+                {
+                  "hanzi": "在冻土最不稳定的地段，工程师则采用了“以桥代路”的方案，把铁轨架在桥上，桥墩深深扎入地下稳定的土层。这一设计还带来了意外的好处：每年夏天，成群的藏羚羊要迁往北方产崽，桥下宽阔的空间正好成了它们的通道。起初，羊群站在桥前徘徊不前，几年之后，它们已经能够从容地穿行，对头顶隆隆驶过的列车视而不见。",
+                  "vi": "Ở những đoạn đất đóng băng bất ổn nhất, kỹ sư dùng phương án “lấy cầu thay đường”, gác đường ray lên cầu, trụ cầu cắm sâu vào lớp đất ổn định bên dưới. Thiết kế này còn đem lại cái lợi bất ngờ: mỗi mùa hè từng đàn linh dương Tây Tạng phải di cư lên phía bắc sinh con, khoảng trống rộng dưới cầu vừa khéo thành lối đi của chúng. Ban đầu đàn linh dương đứng trước cầu chần chừ không tiến, vài năm sau chúng đã ung dung đi qua, coi như không thấy đoàn tàu ầm ầm chạy trên đầu."
+                },
+                {
+                  "hanzi": "如今，列车在冻土区的时速可达一百公里，路基变形始终控制在安全范围之内。不过，专家并未因此高枕无忧。随着气温持续上升，铁路沿线安装了大量的监测设备，日夜关注着地下的细微变化。与自然相处，从来不是一劳永逸的事。",
+                  "vi": "Nay tàu chạy qua vùng đất đóng băng đạt tới một trăm cây số giờ, biến dạng nền đường luôn trong phạm vi an toàn. Nhưng chuyên gia không vì thế mà kê cao gối ngủ. Nhiệt độ tiếp tục tăng, dọc tuyến lắp rất nhiều thiết bị giám sát, ngày đêm theo dõi những thay đổi li ti dưới đất. Chung sống với tự nhiên chưa bao giờ là việc làm một lần mà yên mãi."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-41",
+                  "lines": [
+                    { "hanzi": "冻土为什么会使铁轨变形？", "vi": "Vì sao đất đóng băng khiến đường ray biến dạng?" }
+                  ],
+                  "options": [
+                    { "hanzi": "冬天的列车过于沉重", "vi": "tàu mùa đông quá nặng" },
+                    { "hanzi": "高原上经常发生地震", "vi": "cao nguyên hay động đất" },
+                    { "hanzi": "土壤中含有大量盐分", "vi": "trong đất nhiều muối" },
+                    { "hanzi": "土层反复膨胀和下沉", "vi": "lớp đất nở ra rồi lún xuống lặp đi lặp lại" }
+                  ],
+                  "answer": 3,
+                  "explanation": "Mùa đông nước đóng băng “把路面顶起”, mùa hè băng tan “路面又随之下沉”."
+                },
+                {
+                  "id": "hsk7-c2-42",
+                  "lines": [
+                    {
+                      "hanzi": "根据第二段，国外的一些冻土铁路：",
+                      "vi": "Theo đoạn 2, một số đường sắt trên đất đóng băng ở nước ngoài:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "海拔比青藏铁路高", "vi": "cao hơn đường sắt Thanh Tạng" },
+                    { "hanzi": "列车行驶速度较慢", "vi": "tàu chạy khá chậm" },
+                    { "hanzi": "采用了热棒技术", "vi": "dùng công nghệ thanh nhiệt" },
+                    { "hanzi": "早已停止了使用", "vi": "đã ngừng dùng từ lâu" }
+                  ],
+                  "answer": 1,
+                  "explanation": "“列车时速长期只能维持在几十公里”."
+                },
+                {
+                  "id": "hsk7-c2-43",
+                  "lines": [
+                    {
+                      "hanzi": "根据上下文，第三段的空白处最适合填入的词语是：",
+                      "vi": "Theo ngữ cảnh, từ thích hợp nhất điền vào chỗ trống ở đoạn 3 là:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "恢复", "vi": "khôi phục" },
+                    { "hanzi": "促进", "vi": "thúc đẩy" },
+                    { "hanzi": "延缓", "vi": "làm chậm" },
+                    { "hanzi": "测量", "vi": "đo đạc" }
+                  ],
+                  "answer": 2,
+                  "explanation": "Cách “tiêu cực” chỉ làm băng tan chậm lại, “无法从根本上解决问题”: 延缓……速度."
+                },
+                {
+                  "id": "hsk7-c2-44",
+                  "lines": [{ "hanzi": "关于“热棒”，下列哪项正确？", "vi": "Về “thanh nhiệt”, điều nào đúng?" }],
+                  "options": [
+                    { "hanzi": "工作时不需要动力", "vi": "hoạt động không cần động lực" },
+                    { "hanzi": "里面装满了石块", "vi": "bên trong chứa đầy đá" },
+                    { "hanzi": "只在夏天才安装", "vi": "chỉ lắp vào mùa hè" },
+                    { "hanzi": "能给土层增加热量", "vi": "tăng nhiệt cho lớp đất" }
+                  ],
+                  "answer": 0,
+                  "explanation": "“如此循环，不需要任何动力”. Nó lấy nhiệt ra khỏi đất."
+                },
+                {
+                  "id": "hsk7-c2-45",
+                  "lines": [
+                    { "hanzi": "“以桥代路”带来的意外好处是：", "vi": "Cái lợi bất ngờ của “lấy cầu thay đường” là:" }
+                  ],
+                  "options": [
+                    { "hanzi": "降低了修建的费用", "vi": "giảm chi phí xây dựng" },
+                    { "hanzi": "吸引了大批的游客", "vi": "thu hút đông du khách" },
+                    { "hanzi": "方便了藏羚羊迁徙", "vi": "tiện cho linh dương Tây Tạng di cư" },
+                    { "hanzi": "缩短了铁路的长度", "vi": "rút ngắn tuyến đường" }
+                  ],
+                  "answer": 2,
+                  "explanation": "“桥下宽阔的空间正好成了它们的通道”."
+                },
+                {
+                  "id": "hsk7-c2-46",
+                  "lines": [
+                    { "hanzi": "最后一段中，“高枕无忧”的意思是：", "vi": "Trong đoạn cuối, “高枕无忧” nghĩa là:" }
+                  ],
+                  "options": [
+                    { "hanzi": "感到疲劳，需要休息", "vi": "thấy mệt, cần nghỉ" },
+                    { "hanzi": "放松警惕，不再担心", "vi": "lơi cảnh giác, không lo nữa" },
+                    { "hanzi": "失去信心，不愿继续", "vi": "mất niềm tin, không muốn tiếp tục" },
+                    { "hanzi": "十分骄傲，看不起人", "vi": "rất kiêu ngạo, coi thường người khác" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Nghĩa đen “kê cao gối, không lo nghĩ”. Chuyên gia vẫn “日夜关注着地下的细微变化”."
+                },
+                {
+                  "id": "hsk7-c2-47",
+                  "lines": [{ "hanzi": "上文主要谈的是：", "vi": "Bài chủ yếu nói về:" }],
+                  "options": [
+                    { "hanzi": "青藏高原的气候为什么变暖", "vi": "vì sao khí hậu cao nguyên Thanh Tạng ấm lên" },
+                    { "hanzi": "藏羚羊每年迁徙的路线", "vi": "lộ trình di cư hằng năm của linh dương" },
+                    { "hanzi": "拉萨旅游业的发展过程", "vi": "quá trình phát triển du lịch Lhasa" },
+                    {
+                      "hanzi": "青藏铁路怎样解决冻土难题",
+                      "vi": "đường sắt Thanh Tạng giải bài toán đất đóng băng thế nào"
+                    }
+                  ],
+                  "answer": 3,
+                  "explanation": "Phần lớn bài nói về khó khăn của đất đóng băng và các cách “hạ nhiệt”, “lấy cầu thay đường”."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "江西景德镇，一座与瓷器同名天下的小城。它原名昌南，北宋景德年间，因为烧制的瓷器洁白如玉，深得皇帝喜爱，皇帝便把自己的年号赐给了它，“景德镇”这个名字一直沿用到今天。",
+                  "vi": "Cảnh Đức Trấn ở Giang Tây, một thành phố nhỏ nổi danh thiên hạ cùng đồ sứ. Nơi này vốn tên Xương Nam; vào niên hiệu Cảnh Đức thời Bắc Tống, vì đồ sứ nung ra trắng như ngọc, rất được hoàng đế yêu thích, vua bèn ban niên hiệu của mình cho nó, cái tên “Cảnh Đức Trấn” dùng mãi đến nay."
+                },
+                {
+                  "hanzi": "景德镇的成功，首先得益于一种特殊的泥土。在城东北有一个叫高岭的村子，那里出产的白土质地细腻，耐得住高温。单用普通的瓷石，烧制时温度稍高就容易变形；掺入高岭土以后，窑温可以提高到一千三百度左右，瓷器因此更白、更薄、更坚硬。十八世纪，一位法国传教士把这种泥土介绍到了欧洲，“高岭”也随之成为国际通用的矿物名称。",
+                  "vi": "Thành công của Cảnh Đức Trấn trước hết nhờ một loại đất đặc biệt. Phía đông bắc thành phố có ngôi làng tên Cao Lĩnh, đất trắng ở đó mịn, chịu được nhiệt độ cao. Chỉ dùng đá sứ thông thường thì khi nung nhiệt hơi cao đã dễ biến dạng; trộn thêm đất Cao Lĩnh, nhiệt độ lò có thể lên khoảng một nghìn ba trăm độ, đồ sứ nhờ đó trắng hơn, mỏng hơn, cứng hơn. Thế kỷ mười tám, một giáo sĩ người Pháp giới thiệu loại đất này sang châu Âu, “cao lanh” cũng theo đó trở thành tên khoáng vật dùng chung quốc tế."
+                },
+                {
+                  "hanzi": "其次是{1}的分工。明代的《天工开物》记载，一件瓷器从泥土到成品，要经过七十二道工序。有人只负责揉泥，有人只负责拉坯，画花的不会上釉，上釉的不管烧窑；甚至同一只碗上，画线条的和填颜色的也不是同一个人。每个工匠一辈子只做一件事，自然把它做到了极致。",
+                  "vi": "Thứ đến là sự phân công {1}. Sách “Thiên công khai vật” thời Minh chép rằng một món đồ sứ từ đất đến thành phẩm phải qua bảy mươi hai công đoạn. Có người chỉ lo nhào đất, có người chỉ lo vuốt phôi, người vẽ hoa không biết tráng men, người tráng men không quản việc nung lò; thậm chí trên cùng một cái bát, người vẽ nét và người tô màu cũng không phải một. Mỗi người thợ cả đời chỉ làm một việc, tự nhiên làm nó đến độ tuyệt đỉnh."
+                },
+                {
+                  "hanzi": "然而，再高明的工匠也无法完全掌控结果。瓷器送进窑里以后，火焰的走向、空气的湿度，都会影响最后的颜色。因此，过去开窑之前，工匠们总要举行仪式，祈求平安。正是这种不确定性，赋予了每一件瓷器独一无二的生命。",
+                  "vi": "Thế nhưng thợ giỏi mấy cũng không làm chủ hoàn toàn được kết quả. Đồ sứ vào lò rồi, hướng đi của ngọn lửa, độ ẩm không khí đều ảnh hưởng đến màu sắc cuối cùng. Vì thế trước kia khi mở lò, thợ luôn làm lễ cầu bình an. Chính sự bất định ấy ban cho mỗi món đồ sứ một sinh mệnh độc nhất."
+                },
+                {
+                  "hanzi": "最能代表景德镇的，莫过于青花瓷。人们往往以为它是地地道道的中国产物，其实它是东西方交流的结晶。元代的青花所用的蓝色颜料，有相当一部分来自遥远的波斯；而许多大盘子的尺寸和花纹，也是按照西亚客商的喜好设计的。它们沿着海上丝绸之路运往世界各地，成了当时最抢手的“中国名片”。",
+                  "vi": "Tiêu biểu nhất cho Cảnh Đức Trấn không gì hơn sứ men lam. Người ta thường tưởng nó là sản vật thuần Trung Quốc, thật ra nó là kết tinh của giao lưu Đông Tây. Màu lam dùng cho sứ men lam thời Nguyên có một phần đáng kể đến từ Ba Tư xa xôi; kích thước và hoa văn của nhiều chiếc đĩa lớn cũng thiết kế theo sở thích của khách buôn Tây Á. Chúng theo con đường tơ lụa trên biển đi khắp thế giới, trở thành “danh thiếp Trung Quốc” đắt khách nhất thời ấy."
+                },
+                {
+                  "hanzi": "今天的景德镇，又迎来了一批特殊的居民。来自世界各地的年轻艺术家在这里租下旧厂房，白天做陶，周末摆摊。他们自称“景漂”。有人问一位来自荷兰的姑娘为什么不走，她指着手上的泥说：“在别的地方，我得解释我为什么喜欢泥巴；在这里，不用。”",
+                  "vi": "Cảnh Đức Trấn ngày nay lại đón một lớp cư dân đặc biệt. Các nghệ sĩ trẻ từ khắp thế giới thuê nhà xưởng cũ ở đây, ngày làm gốm, cuối tuần bày sạp bán. Họ tự gọi mình là “dân trôi dạt Cảnh Đức”. Có người hỏi một cô gái Hà Lan sao không rời đi, cô chỉ lớp đất trên tay nói: “Ở nơi khác tôi phải giải thích vì sao mình thích bùn đất; ở đây thì không cần.”"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-48",
+                  "lines": [{ "hanzi": "“景德镇”这个名字的来历是：", "vi": "Tên “Cảnh Đức Trấn” có nguồn gốc là:" }],
+                  "options": [
+                    { "hanzi": "皇帝赐予的年号", "vi": "niên hiệu vua ban" },
+                    { "hanzi": "附近一座山的名字", "vi": "tên một ngọn núi gần đó" },
+                    { "hanzi": "当地泥土的名称", "vi": "tên loại đất địa phương" },
+                    { "hanzi": "一位工匠的姓名", "vi": "tên một người thợ" }
+                  ],
+                  "answer": 0,
+                  "explanation": "“皇帝便把自己的年号赐给了它”."
+                },
+                {
+                  "id": "hsk7-c2-49",
+                  "lines": [
+                    {
+                      "hanzi": "根据上下文，第三段的空白处最适合填入的词语是：",
+                      "vi": "Theo ngữ cảnh, từ thích hợp nhất điền vào chỗ trống ở đoạn 3 là:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "精细", "vi": "tỉ mỉ" },
+                    { "hanzi": "混乱", "vi": "lộn xộn" },
+                    { "hanzi": "公平", "vi": "công bằng" },
+                    { "hanzi": "偶然", "vi": "ngẫu nhiên" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Bảy mươi hai công đoạn, mỗi người chỉ làm một việc: phân công rất tỉ mỉ."
+                },
+                {
+                  "id": "hsk7-c2-50",
+                  "lines": [
+                    {
+                      "hanzi": "加入高岭土以后，瓷器有什么变化？",
+                      "vi": "Trộn thêm đất Cao Lĩnh, đồ sứ thay đổi thế nào?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "烧制的时间更短", "vi": "thời gian nung ngắn hơn" },
+                    { "hanzi": "能承受更高的窑温", "vi": "chịu được nhiệt độ lò cao hơn" },
+                    { "hanzi": "重量增加了许多", "vi": "nặng thêm nhiều" },
+                    { "hanzi": "颜色变得更丰富", "vi": "màu sắc phong phú hơn" }
+                  ],
+                  "answer": 1,
+                  "explanation": "“窑温可以提高到一千三百度左右”, trước đó nhiệt hơi cao là biến dạng."
+                },
+                {
+                  "id": "hsk7-c2-51",
+                  "lines": [{ "hanzi": "每件瓷器都独一无二，是因为：", "vi": "Mỗi món đồ sứ đều độc nhất vì:" }],
+                  "options": [
+                    { "hanzi": "工匠每次都换新图案", "vi": "thợ mỗi lần đổi họa tiết mới" },
+                    { "hanzi": "皇帝不允许重复制作", "vi": "vua cấm làm lặp lại" },
+                    { "hanzi": "所用的泥土各不相同", "vi": "đất dùng khác nhau" },
+                    { "hanzi": "烧制的结果难以控制", "vi": "kết quả nung khó kiểm soát" }
+                  ],
+                  "answer": 3,
+                  "explanation": "“正是这种不确定性，赋予了每一件瓷器独一无二的生命”."
+                },
+                {
+                  "id": "hsk7-c2-52",
+                  "lines": [
+                    { "hanzi": "关于元代的青花瓷，下列哪项正确？", "vi": "Về sứ men lam thời Nguyên, điều nào đúng?" }
+                  ],
+                  "options": [
+                    { "hanzi": "由法国传教士设计", "vi": "do giáo sĩ Pháp thiết kế" },
+                    { "hanzi": "只供皇帝一人使用", "vi": "chỉ dành cho vua dùng" },
+                    { "hanzi": "部分颜料来自国外", "vi": "một phần màu đến từ nước ngoài" },
+                    { "hanzi": "在波斯烧制完成", "vi": "nung ở Ba Tư" }
+                  ],
+                  "answer": 2,
+                  "explanation": "Màu lam “有相当一部分来自遥远的波斯”."
+                },
+                {
+                  "id": "hsk7-c2-53",
+                  "lines": [{ "hanzi": "荷兰姑娘的话说明景德镇：", "vi": "Lời cô gái Hà Lan cho thấy Cảnh Đức Trấn:" }],
+                  "options": [
+                    { "hanzi": "生活费用比较便宜", "vi": "chi phí sinh hoạt khá rẻ" },
+                    { "hanzi": "外语水平普遍很高", "vi": "trình độ ngoại ngữ cao" },
+                    { "hanzi": "泥土的质量最好", "vi": "đất tốt nhất" },
+                    { "hanzi": "能理解热爱陶瓷的人", "vi": "hiểu những người yêu gốm sứ" }
+                  ],
+                  "answer": 3,
+                  "explanation": "Ở đây không cần “解释我为什么喜欢泥巴”: mọi người vốn đã hiểu."
+                },
+                {
+                  "id": "hsk7-c2-54",
+                  "lines": [{ "hanzi": "作者写这篇文章，主要是为了：", "vi": "Tác giả viết bài này chủ yếu để:" }],
+                  "options": [
+                    { "hanzi": "教读者如何制作青花瓷", "vi": "dạy người đọc làm sứ men lam" },
+                    {
+                      "hanzi": "介绍景德镇瓷器的成就和活力",
+                      "vi": "giới thiệu thành tựu và sức sống của sứ Cảnh Đức Trấn"
+                    },
+                    { "hanzi": "比较中国和欧洲的瓷器", "vi": "so sánh đồ sứ Trung Quốc và châu Âu" },
+                    { "hanzi": "批评现代工业破坏了传统", "vi": "phê phán công nghiệp hiện đại phá truyền thống" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Bài đi từ tên gọi, đất, tay nghề, sứ men lam đến lớp nghệ sĩ trẻ hôm nay."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "你站在超市的货架前，想买一瓶果酱。眼前有二十四种口味，你看了又看，比了又比，最后两手空空地离开了。如果架子上只有六种，结果会不会不一样？",
+                  "vi": "Bạn đứng trước kệ siêu thị, muốn mua một lọ mứt. Trước mắt có hai mươi bốn vị, bạn xem đi xem lại, so tới so lui, cuối cùng ra về tay không. Nếu trên kệ chỉ có sáu loại, kết quả liệu có khác?"
+                },
+                {
+                  "hanzi": "2000年，两位美国学者真的做了这个实验。他们在一家高档超市里摆出试吃台，有时放二十四种果酱，有时只放六种。种类多的时候，停下来的顾客更多，约占六成；种类少的时候，只有四成。但真正掏钱购买的比例却完全相反：面对六种果酱的人，三成买了；面对二十四种的，只有百分之三。这一发现轰动一时，被称为“选择过载”。",
+                  "vi": "Năm 2000, hai học giả Mỹ đã thật sự làm thí nghiệm này. Họ bày bàn nếm thử trong một siêu thị cao cấp, lúc để hai mươi bốn loại mứt, lúc chỉ để sáu loại. Khi nhiều loại, khách dừng lại nhiều hơn, chiếm khoảng sáu phần mười; khi ít loại chỉ có bốn phần mười. Nhưng tỷ lệ thật sự móc tiền ra mua thì ngược hẳn: người đứng trước sáu loại, ba phần mười đã mua; trước hai mươi bốn loại, chỉ ba phần trăm. Phát hiện này gây chấn động một thời, được gọi là “quá tải lựa chọn”."
+                },
+                {
+                  "hanzi": "为什么选择多了，人反而犹豫不决？首先，比较需要耗费精力，选项越多，大脑越疲惫。其次，每选择一样，就意味着放弃其他所有的可能。{3}，放弃的也就越多，我们越容易设想“要是选了另一个会不会更好”，于是还没开始享受，便已经在后悔了。",
+                  "vi": "Vì sao nhiều lựa chọn thì người ta lại do dự? Trước hết, so sánh tốn tinh lực, càng nhiều phương án não càng mệt. Thứ hai, chọn một thứ nghĩa là từ bỏ mọi khả năng khác. {3}, thứ phải từ bỏ cũng càng nhiều, ta càng dễ tưởng tượng “nếu chọn cái kia có khi tốt hơn chăng”, thế là chưa kịp tận hưởng đã hối tiếc."
+                },
+                {
+                  "hanzi": "不过，科学的结论很少一锤定音。十年之后，有研究者把五十项类似的实验放在一起分析，发现平均下来，选项的多少几乎没有影响：有的实验里多了不好，有的实验里多了反而更好。后续的研究进一步指出，关键在于具体的条件。如果顾客清楚自己想要什么，或者商品分类清晰，再多的选择也不成问题；反之，如果毫无头绪，时间又紧，选择便会成为负担。",
+                  "vi": "Nhưng kết luận khoa học hiếm khi một lời là chốt. Mười năm sau, có nhà nghiên cứu gộp năm mươi thí nghiệm tương tự lại phân tích, thấy tính trung bình số phương án nhiều hay ít hầu như không ảnh hưởng: có thí nghiệm nhiều thì không tốt, có thí nghiệm nhiều lại tốt hơn. Các nghiên cứu tiếp theo chỉ rõ hơn rằng mấu chốt ở điều kiện cụ thể. Nếu khách biết rõ mình muốn gì, hoặc hàng hóa phân loại rành mạch, thì nhiều lựa chọn mấy cũng không thành vấn đề; ngược lại, nếu chẳng có manh mối gì, thời gian lại gấp, lựa chọn sẽ thành gánh nặng."
+                },
+                {
+                  "hanzi": "性格同样起着作用。心理学家把人分成两类：一类是“最大化者”，事事追求最好，买一双袜子也要货比三家；另一类是“满足者”，只要达到自己的标准，就果断下手，绝不回头。有意思的是，最大化者找到的工作，薪水往往更高，可他们对工作的满意度却更低。",
+                  "vi": "Tính cách cũng có vai trò. Các nhà tâm lý chia người ra hai loại: một loại là “người tối đa hóa”, việc gì cũng theo đuổi cái tốt nhất, mua đôi tất cũng phải so ba cửa hàng; loại kia là “người biết đủ”, chỉ cần đạt tiêu chuẩn của mình là dứt khoát xuống tay, tuyệt không ngoái lại. Thú vị là người tối đa hóa tìm được việc lương thường cao hơn, nhưng mức hài lòng với công việc lại thấp hơn."
+                },
+                {
+                  "hanzi": "在这个什么都可以选的时代，或许我们最需要学会的，恰恰是如何给自己设限。提前想好两三条最看重的标准，符合了就停下来。毕竟，人生的质量并不取决于我们比较过多少瓶果酱，而在于打开其中一瓶之后，有没有好好品尝它的味道。",
+                  "vi": "Trong thời đại cái gì cũng chọn được này, có lẽ điều ta cần học nhất lại chính là cách tự đặt giới hạn. Nghĩ trước hai ba tiêu chuẩn mình coi trọng nhất, hợp rồi thì dừng. Suy cho cùng, chất lượng cuộc đời không tùy vào ta đã so sánh bao nhiêu lọ mứt, mà ở chỗ sau khi mở một lọ, ta có thưởng thức kỹ hương vị của nó hay không."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-55",
+                  "lines": [{ "hanzi": "果酱实验的结果是：", "vi": "Kết quả thí nghiệm mứt là:" }],
+                  "options": [
+                    { "hanzi": "种类少时购买的比例更高", "vi": "ít loại thì tỷ lệ mua cao hơn" },
+                    { "hanzi": "大多数人都买了果酱", "vi": "đa số đều mua mứt" },
+                    { "hanzi": "种类多时没有人停下来", "vi": "nhiều loại thì không ai dừng lại" },
+                    { "hanzi": "种类的多少不影响购买", "vi": "số loại không ảnh hưởng việc mua" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Sáu loại: “三成买了”; hai mươi bốn loại: “只有百分之三”."
+                },
+                {
+                  "id": "hsk7-c2-56",
+                  "lines": [
+                    {
+                      "hanzi": "根据第三段，选择太多的时候，人们容易：",
+                      "vi": "Theo đoạn 3, khi quá nhiều lựa chọn, người ta dễ:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "购买价格最高的商品", "vi": "mua món đắt nhất" },
+                    { "hanzi": "听从售货员的意见", "vi": "nghe theo người bán" },
+                    { "hanzi": "为放弃的东西感到后悔", "vi": "hối tiếc thứ đã bỏ qua" },
+                    { "hanzi": "对商品失去新鲜感", "vi": "hết thấy món hàng mới lạ" }
+                  ],
+                  "answer": 2,
+                  "explanation": "“还没开始享受，便已经在后悔了”."
+                },
+                {
+                  "id": "hsk7-c2-57",
+                  "lines": [{ "hanzi": "“一锤定音”在文中的意思是：", "vi": "“一锤定音” trong bài nghĩa là:" }],
+                  "options": [
+                    { "hanzi": "做事情十分粗心", "vi": "làm việc rất cẩu thả" },
+                    { "hanzi": "由一个人单独完成", "vi": "do một người làm một mình" },
+                    { "hanzi": "一次就作出最终结论", "vi": "một lần đã ra kết luận cuối cùng" },
+                    { "hanzi": "声音大得让人害怕", "vi": "tiếng to đến đáng sợ" }
+                  ],
+                  "answer": 2,
+                  "explanation": "Ngay sau đó bài nêu nghiên cứu mười năm sau cho kết quả khác, nên kết luận khoa học hiếm khi chốt ngay một lần."
+                },
+                {
+                  "id": "hsk7-c2-58",
+                  "lines": [
+                    {
+                      "hanzi": "根据上下文，第三段的空白处最适合填入的句子是：",
+                      "vi": "Theo ngữ cảnh, câu thích hợp nhất điền vào chỗ trống ở đoạn 3 là:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "价格越便宜", "vi": "Giá càng rẻ" },
+                    { "hanzi": "选项越丰富", "vi": "Phương án càng phong phú" },
+                    { "hanzi": "只要有耐心", "vi": "Chỉ cần kiên nhẫn" },
+                    { "hanzi": "尽管很喜欢", "vi": "Dù rất thích" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Vế sau “放弃的也就越多” cần vế trước có “越”, và nhiều phương án thì mới phải bỏ nhiều."
+                },
+                {
+                  "id": "hsk7-c2-59",
+                  "lines": [{ "hanzi": "对五十项实验的分析说明：", "vi": "Phân tích năm mươi thí nghiệm cho thấy:" }],
+                  "options": [
+                    { "hanzi": "选项的影响要看具体条件", "vi": "ảnh hưởng của số lựa chọn tùy điều kiện cụ thể" },
+                    { "hanzi": "早期的实验是编造出来的", "vi": "thí nghiệm ban đầu là bịa" },
+                    { "hanzi": "商店应该减少商品种类", "vi": "cửa hàng nên giảm loại hàng" },
+                    { "hanzi": "选项越多顾客就越满意", "vi": "càng nhiều lựa chọn khách càng hài lòng" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Tính trung bình “几乎没有影响”, “关键在于具体的条件”."
+                },
+                {
+                  "id": "hsk7-c2-60",
+                  "lines": [{ "hanzi": "关于“最大化者”，可以知道：", "vi": "Về “người tối đa hóa”, có thể biết:" }],
+                  "options": [
+                    { "hanzi": "不在乎商品的质量", "vi": "không để ý chất lượng" },
+                    { "hanzi": "作决定时非常果断", "vi": "quyết định rất dứt khoát" },
+                    { "hanzi": "很少跟别人作比较", "vi": "hiếm khi so sánh" },
+                    { "hanzi": "收入较高但不太满意", "vi": "thu nhập khá cao nhưng không mấy hài lòng" }
+                  ],
+                  "answer": 3,
+                  "explanation": "“薪水往往更高，可他们对工作的满意度却更低”."
+                },
+                {
+                  "id": "hsk7-c2-61",
+                  "lines": [{ "hanzi": "作者在最后一段建议我们：", "vi": "Trong đoạn cuối, tác giả khuyên ta:" }],
+                  "options": [
+                    { "hanzi": "请别人帮忙作决定", "vi": "nhờ người khác quyết định giúp" },
+                    { "hanzi": "减少去超市的次数", "vi": "bớt đi siêu thị" },
+                    { "hanzi": "事先定好自己的标准", "vi": "định sẵn tiêu chuẩn của mình" },
+                    { "hanzi": "尽量多比较几种商品", "vi": "cố so sánh nhiều món hơn" }
+                  ],
+                  "answer": 2,
+                  "explanation": "“提前想好两三条最看重的标准，符合了就停下来”."
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "外婆去世后的第一个冬天，我在她的柜子里翻出了一个蓝皮本子。封面上没有写字，里面却密密麻麻，全是菜谱。",
+                  "vi": "Mùa đông đầu tiên sau khi bà ngoại mất, tôi lục trong tủ của bà ra một cuốn sổ bìa xanh. Bìa không viết chữ nào, bên trong lại chi chít toàn công thức nấu ăn."
+                },
+                {
+                  "hanzi": "我如获至宝。外婆做的红烧肉，是我走遍各地也没再吃到过的味道。我当天就买了肉，照着本子做起来。可是没过几分钟，我就傻了眼。上面写着：“酱油，照老样子。糖，比她爸爱吃的多一点儿。火候，等窗户上的雾有半扇高。”",
+                  "vi": "Tôi như bắt được báu vật. Món thịt kho của bà là hương vị tôi đi khắp nơi cũng không được ăn lại. Tôi mua thịt ngay hôm đó, làm theo sổ. Nhưng chưa được mấy phút tôi đã ngớ ra. Trong sổ viết: “Xì dầu, như mọi khi. Đường, nhiều hơn mức bố nó thích một chút. Độ lửa, đợi hơi nước trên cửa sổ cao nửa cánh.”"
+                },
+                {
+                  "hanzi": "我打电话问母亲，“老样子”是多少。母亲笑了：“你外婆做菜从来不量，全凭感觉。”她想了想，又说：“你爸爱吃的甜度，大概两勺吧。那就放两勺半。”至于窗户上的雾，母亲也说不清楚。外婆家的老厨房，早在十年前就{2}了。",
+                  "vi": "Tôi gọi điện hỏi mẹ “như mọi khi” là bao nhiêu. Mẹ cười: “Bà con nấu ăn có bao giờ đong đếm, toàn theo cảm giác.” Mẹ nghĩ một lát rồi nói: “Độ ngọt bố con thích chắc khoảng hai thìa. Vậy cho hai thìa rưỡi.” Còn hơi nước trên cửa sổ thì mẹ cũng không nói rõ được. Căn bếp cũ nhà bà đã {2} từ mười năm trước."
+                },
+                {
+                  "hanzi": "那一锅肉，自然是失败了。但我没有死心，把本子从头到尾又读了一遍。读着读着，我发现它根本不是一本菜谱。“鱼汤，小雨考试前喝，不放姜，她嫌辣。”“萝卜饼，腊月二十三，老头子的牙不行了，要煎得软。”小雨是我，老头子是外公。每一道菜的后面，都站着一个人。",
+                  "vi": "Nồi thịt ấy tất nhiên thất bại. Nhưng tôi chưa từ bỏ, đọc lại cuốn sổ từ đầu đến cuối. Đọc mãi, tôi nhận ra nó vốn chẳng phải sách nấu ăn. “Canh cá, Tiểu Vũ uống trước khi thi, không cho gừng, nó chê cay.” “Bánh củ cải, hai mươi ba tháng Chạp, răng ông lão kém rồi, phải rán cho mềm.” Tiểu Vũ là tôi, ông lão là ông ngoại. Sau mỗi món ăn đều có một con người đứng đó."
+                },
+                {
+                  "hanzi": "我忽然明白了，外婆不是不会写“两勺”“三克”，而是在她心里，菜从来就不是按分量做的，是按人做的。",
+                  "vi": "Tôi chợt hiểu, không phải bà không biết viết “hai thìa”, “ba gam”, mà trong lòng bà, món ăn chưa bao giờ nấu theo phân lượng, mà nấu theo người."
+                },
+                {
+                  "hanzi": "除夕那天，我又做了一次红烧肉。父亲血糖高，我只放了一勺糖；母亲胃不好，我多炖了半个小时。端上桌来，颜色不够红，味道也跟外婆做的相差很远。母亲尝了一口，却半天没有说话，最后她轻轻地说了一句：“像。”",
+                  "vi": "Đêm giao thừa, tôi làm lại món thịt kho. Bố đường huyết cao, tôi chỉ cho một thìa đường; mẹ dạ dày yếu, tôi hầm thêm nửa tiếng. Bưng lên bàn, màu không đủ đỏ, vị cũng khác xa bà nấu. Mẹ nếm một miếng, hồi lâu không nói gì, cuối cùng khẽ nói một tiếng: “Giống.”"
+                },
+                {
+                  "hanzi": "夜里，我翻开本子的最后一页空白，写下：“红烧肉。糖，一勺，爸爸的。时间，久一点儿，妈妈的。火候，等他们都回家。”",
+                  "vi": "Đêm ấy tôi mở trang trống cuối cùng của cuốn sổ, viết: “Thịt kho. Đường, một thìa, của bố. Thời gian, lâu hơn một chút, của mẹ. Độ lửa, đợi mọi người về đủ.”"
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-62",
+                  "lines": [
+                    {
+                      "hanzi": "“我”第一次照着本子做菜时，为什么“傻了眼”？",
+                      "vi": "Lần đầu làm theo sổ, vì sao “tôi” “ngớ ra”?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "本子上没写具体的用量", "vi": "sổ không ghi lượng cụ thể" },
+                    { "hanzi": "本子里没有红烧肉", "vi": "trong sổ không có món thịt kho" },
+                    { "hanzi": "家里没有需要的材料", "vi": "nhà không có nguyên liệu cần" },
+                    { "hanzi": "本子上的字迹看不清", "vi": "chữ trong sổ không rõ" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Sổ chỉ ghi “照老样子” và “比她爸爱吃的多一点儿”."
+                },
+                {
+                  "id": "hsk7-c2-63",
+                  "lines": [{ "hanzi": "母亲怎样解释“老样子”？", "vi": "Mẹ giải thích “như mọi khi” thế nào?" }],
+                  "options": [
+                    { "hanzi": "外婆不愿告诉别人", "vi": "bà không muốn nói cho ai" },
+                    { "hanzi": "外婆喜欢甜的味道", "vi": "bà thích vị ngọt" },
+                    { "hanzi": "外婆每次放两勺糖", "vi": "bà lần nào cũng cho hai thìa đường" },
+                    { "hanzi": "外婆做菜全靠感觉", "vi": "bà nấu ăn toàn theo cảm giác" }
+                  ],
+                  "answer": 3,
+                  "explanation": "“你外婆做菜从来不量，全凭感觉”."
+                },
+                {
+                  "id": "hsk7-c2-64",
+                  "lines": [
+                    {
+                      "hanzi": "根据上下文，第三段的空白处最适合填入的词语是：",
+                      "vi": "Theo ngữ cảnh, từ thích hợp nhất điền vào chỗ trống ở đoạn 3 là:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "买到", "vi": "mua được" },
+                    { "hanzi": "拆掉", "vi": "dỡ bỏ" },
+                    { "hanzi": "盖好", "vi": "xây xong" },
+                    { "hanzi": "忘记", "vi": "quên" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Mẹ không tả được hơi nước trên cửa sổ vì bếp cũ không còn nữa."
+                },
+                {
+                  "id": "hsk7-c2-65",
+                  "lines": [
+                    {
+                      "hanzi": "“每一道菜的后面，都站着一个人”，意思是：",
+                      "vi": "“Sau mỗi món ăn đều có một con người đứng đó” nghĩa là:"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "吃饭时家里人很多", "vi": "bữa cơm nhà đông người" },
+                    { "hanzi": "每道菜都是别人教的", "vi": "mỗi món đều do người khác dạy" },
+                    { "hanzi": "做菜时需要有人帮忙", "vi": "nấu ăn cần có người giúp" },
+                    { "hanzi": "每道菜都是为某个人做的", "vi": "mỗi món đều nấu cho một ai đó" }
+                  ],
+                  "answer": 3,
+                  "explanation": "Canh cá cho Tiểu Vũ, bánh củ cải cho ông ngoại: bà “按人做的”."
+                },
+                {
+                  "id": "hsk7-c2-66",
+                  "lines": [
+                    {
+                      "hanzi": "除夕那天的红烧肉，“我”是怎么做的？",
+                      "vi": "Món thịt kho đêm giao thừa, “tôi” làm thế nào?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "严格按照本子上的方法", "vi": "theo đúng cách trong sổ" },
+                    { "hanzi": "请母亲在旁边指导", "vi": "nhờ mẹ chỉ dẫn bên cạnh" },
+                    { "hanzi": "照顾了父母的身体情况", "vi": "để ý tình trạng sức khỏe của bố mẹ" },
+                    { "hanzi": "放了比平时更多的糖", "vi": "cho nhiều đường hơn thường ngày" }
+                  ],
+                  "answer": 2,
+                  "explanation": "Bố “血糖高” nên bớt đường, mẹ “胃不好” nên hầm lâu hơn."
+                },
+                {
+                  "id": "hsk7-c2-67",
+                  "lines": [{ "hanzi": "母亲说“像”，指的是：", "vi": "Mẹ nói “giống” là chỉ:" }],
+                  "options": [
+                    { "hanzi": "红烧肉的颜色和外婆做的一样", "vi": "màu thịt kho y như bà nấu" },
+                    { "hanzi": "做菜时为家人着想的心意", "vi": "tấm lòng nghĩ cho người nhà khi nấu" },
+                    { "hanzi": "味道和饭店里的差不多", "vi": "vị gần giống nhà hàng" },
+                    { "hanzi": "“我”的长相越来越像外婆", "vi": "“tôi” ngày càng giống bà" }
+                  ],
+                  "answer": 1,
+                  "explanation": "Màu và vị đều khác bà nấu, vậy điều giống là cách nấu cho từng người."
+                },
+                {
+                  "id": "hsk7-c2-68",
+                  "lines": [
+                    {
+                      "hanzi": "关于“我”最后写下的话，下列哪项正确？",
+                      "vi": "Về những lời cuối cùng “tôi” viết, điều nào đúng?"
+                    }
+                  ],
+                  "options": [
+                    { "hanzi": "延续了外婆记菜谱的方式", "vi": "tiếp nối cách ghi công thức của bà" },
+                    { "hanzi": "详细记录了每种材料的重量", "vi": "ghi kỹ trọng lượng từng nguyên liệu" },
+                    { "hanzi": "是抄写外婆留下的内容", "vi": "chép lại nội dung bà để lại" },
+                    { "hanzi": "说明“我”打算开一家饭馆", "vi": "cho thấy “tôi” định mở quán ăn" }
+                  ],
+                  "answer": 0,
+                  "explanation": "Cũng như bà, “tôi” ghi theo người: “爸爸的”, “妈妈的”."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "groups": [
+            {
+              "bank": [
+                {
+                  "hanzi": "李时珍，字东璧，明代湖北蕲州人，出生于一个医生世家。祖父和父亲都行医，父亲在当地还颇有名望。然而在那个时代，医生的社会地位不高，父亲不愿儿子重走自己的老路，一心盼望他读书做官。",
+                  "vi": "Lý Thời Trân, tự Đông Bích, người Kỳ Châu, Hồ Bắc thời Minh, sinh trong một gia đình nhiều đời làm thầy thuốc. Ông nội và cha đều hành nghề y, cha còn khá có tiếng trong vùng. Thế nhưng thời đó địa vị xã hội của thầy thuốc không cao, người cha không muốn con đi lại con đường cũ của mình, một lòng mong con học hành làm quan."
+                },
+                {
+                  "hanzi": "要实现这个目标，光靠书本显然是不够的。于是他背起药筐，带着徒弟走遍了大江南北，向农民、渔夫、猎人虚心请教。为了弄清楚一种药的作用，他甚至不惜亲口尝试，好几次险些中毒。",
+                  "vi": "Muốn đạt mục tiêu này, chỉ dựa vào sách vở rõ ràng là không đủ. Thế là ông đeo gùi thuốc, dẫn học trò đi khắp nam bắc, khiêm tốn hỏi nông dân, ngư dân, thợ săn. Để làm rõ tác dụng của một vị thuốc, ông thậm chí không ngại tự nếm thử, mấy lần suýt trúng độc."
+                },
+                {
+                  "hanzi": "书虽然写成了，出版却困难重重。因为篇幅太长、花费太大，多年没有书商愿意刊印。直到李时珍去世三年之后，这部巨著才在南京正式问世。此后它被译成多种文字，传遍世界，至今仍是研究中药的重要参考。",
+                  "vi": "Sách tuy viết xong nhưng xuất bản lại muôn vàn khó khăn. Vì quá dài, quá tốn kém, nhiều năm không nhà sách nào chịu khắc in. Mãi đến ba năm sau khi Lý Thời Trân qua đời, bộ sách đồ sộ này mới chính thức ra mắt ở Nam Kinh. Về sau nó được dịch ra nhiều thứ tiếng, truyền khắp thế giới, đến nay vẫn là tài liệu tham khảo quan trọng khi nghiên cứu thuốc Đông y."
+                },
+                {
+                  "hanzi": "就这样，他一边考察，一边写作，前后花费了二十七年时间，三次修改书稿，终于在六十岁那年完成了《本草纲目》。全书约一百九十万字，收录药物一千八百多种，药方一万多个，还配有一千多幅插图。",
+                  "vi": "Cứ thế, vừa khảo sát vừa viết, ông mất trước sau hai mươi bảy năm, ba lần sửa bản thảo, cuối cùng hoàn thành “Bản thảo cương mục” năm sáu mươi tuổi. Cả bộ khoảng một triệu chín trăm nghìn chữ, thu thập hơn một nghìn tám trăm vị thuốc, hơn một vạn bài thuốc, còn kèm hơn một nghìn hình vẽ."
+                },
+                {
+                  "hanzi": "中药的煎煮方法很有讲究。一般来说，药材应先用冷水浸泡半个小时左右，再用大火烧开，然后转为小火慢慢熬。盛药的容器最好选用陶制的，不宜使用铁锅，以免影响药的效果。",
+                  "vi": "Cách sắc thuốc Đông y rất cầu kỳ. Thông thường dược liệu nên ngâm nước lạnh chừng nửa tiếng, rồi đun lửa to cho sôi, sau đó hạ lửa nhỏ sắc từ từ. Đồ đựng tốt nhất nên dùng đồ gốm, không nên dùng nồi sắt kẻo ảnh hưởng hiệu quả của thuốc."
+                },
+                {
+                  "hanzi": "从那以后，他白天跟随父亲看病，晚上在灯下研读医书。随着经验的积累，他发现前人留下的药物书籍存在着不少错误：有的把两种药混为一谈，有的甚至把有毒的植物说成是补药。人命关天，他暗下决心，要重新编写一部可靠的药物书。",
+                  "vi": "Từ đó, ban ngày ông theo cha khám bệnh, ban đêm đọc sách y dưới đèn. Kinh nghiệm tích lũy dần, ông nhận ra sách thuốc người xưa để lại có không ít sai sót: có chỗ lẫn hai vị thuốc làm một, có chỗ thậm chí bảo cây độc là thuốc bổ. Mạng người hệ trọng, ông thầm quyết tâm biên soạn lại một bộ sách thuốc đáng tin."
+                },
+                {
+                  "hanzi": "为了不辜负父亲的期望，李时珍十四岁便考中了秀才，可是此后三次参加更高一级的考试，都以失败告终。二十三岁那年，他终于向父亲表明了心意，决定放弃科举，专心学医。父亲见他态度坚决，只好点头同意。",
+                  "vi": "Để không phụ kỳ vọng của cha, mười bốn tuổi Lý Thời Trân đã đỗ tú tài, nhưng sau đó ba lần thi cấp cao hơn đều thất bại. Năm hai mươi ba tuổi, cuối cùng ông bày tỏ tâm ý với cha, quyết định bỏ khoa cử, chuyên tâm học y. Thấy ông kiên quyết, cha đành gật đầu đồng ý."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-69",
+                  "lines": [],
+                  "answer": 0,
+                  "explanation": "Đoạn A giới thiệu tên, quê, gia đình nên mở đầu."
+                },
+                {
+                  "id": "hsk7-c2-70",
+                  "lines": [],
+                  "answer": 6,
+                  "explanation": "“为了不辜负父亲的期望” nối với mong muốn của cha ở đoạn A; quyết định học y dẫn sang “从那以后” ở đoạn F."
+                },
+                {
+                  "id": "hsk7-c2-71",
+                  "lines": [],
+                  "answer": 1,
+                  "explanation": "“这个目标” chính là việc viết lại sách thuốc vừa nêu ở đoạn F."
+                },
+                {
+                  "id": "hsk7-c2-72",
+                  "lines": [],
+                  "answer": 3,
+                  "explanation": "“就这样，他一边考察，一边写作” tổng kết các chuyến đi ở đoạn B."
+                },
+                {
+                  "id": "hsk7-c2-73",
+                  "lines": [],
+                  "answer": 2,
+                  "explanation": "“书虽然写成了” nối sau khi hoàn thành ở đoạn D và kết bài. Đoạn E nói cách sắc thuốc, lạc khỏi mạch tiểu sử, là đoạn thừa."
+                }
+              ],
+              "fixed": { "place": 3, "option": 5 }
+            }
+          ]
+        },
+        {
+          "kind": "short",
+          "groups": [
+            {
+              "lines": [
+                {
+                  "hanzi": "在距离北极点大约一千三百公里的一座岛上，有一扇嵌在雪山里的铁门。门后是一条长长的隧道，通向山体深处的三间仓库。这里没有黄金，也没有机密文件，存放的是来自世界各地的种子。人们把它称为“末日种子库”。",
+                  "vi": "Trên một hòn đảo cách cực Bắc chừng một nghìn ba trăm cây số có một cánh cửa sắt gắn vào núi tuyết. Sau cửa là đường hầm dài dẫn tới ba kho sâu trong lòng núi. Ở đây không có vàng, cũng không có tài liệu mật, thứ cất giữ là hạt giống từ khắp thế giới. Người ta gọi nó là “kho hạt giống ngày tận thế”."
+                },
+                {
+                  "hanzi": "这座种子库由挪威政府出资建造，2008年正式启用。之所以选在如此偏僻的地方，是因为这里地质稳定，很少发生地震，而且常年寒冷。仓库的温度保持在零下十八度，即使有一天停了电，周围的冻土也能使种子在很长时间内不至于变质。",
+                  "vi": "Kho do chính phủ Na Uy bỏ vốn xây, chính thức hoạt động năm 2008. Sở dĩ chọn nơi hẻo lánh như vậy là vì địa chất ổn định, hiếm động đất, lại quanh năm giá lạnh. Nhiệt độ kho giữ ở âm mười tám độ, dù một ngày nào đó mất điện, lớp đất đóng băng xung quanh cũng giữ hạt không hỏng trong thời gian dài."
+                },
+                {
+                  "hanzi": "有人不禁要问：超市里的粮食堆积如山，何必如此紧张？事实上，人类的餐桌远比看上去脆弱。如今全世界一半以上的热量来自小麦、水稻和玉米三种作物，而且种植的品种越来越单一。品种一旦单一，{3}，就可能大面积绝收。十九世纪爱尔兰的饥荒，正是因为人们几乎只种一种土豆，结果一场病害便夺去了约一百万人的生命。那些被淘汰的古老品种，说不定就藏着抵抗下一场灾难的本领。",
+                  "vi": "Có người không khỏi hỏi: lương thực trong siêu thị chất như núi, cần gì phải căng thẳng thế? Thật ra bàn ăn của loài người mong manh hơn vẻ ngoài nhiều. Nay hơn một nửa nhiệt lượng cả thế giới đến từ ba cây lúa mì, lúa nước và ngô, giống trồng lại ngày càng đơn nhất. Giống một khi đơn nhất, {3}, là có thể mất trắng trên diện rộng. Nạn đói ở Ireland thế kỷ mười chín chính là vì người ta hầu như chỉ trồng một loại khoai tây, kết quả một trận dịch bệnh cướp đi khoảng một triệu sinh mạng. Những giống cổ bị đào thải biết đâu lại giấu bản lĩnh chống chọi tai họa kế tiếp."
+                },
+                {
+                  "hanzi": "种子库的运作方式类似于银行的保险箱：挪威负责保管，但种子的所有权仍属于寄存的国家或机构，别人无权打开。截至目前，这里已经保存了一百多万份样本。",
+                  "vi": "Cách vận hành của kho giống két an toàn ngân hàng: Na Uy phụ trách bảo quản, nhưng quyền sở hữu hạt vẫn thuộc nước hoặc tổ chức gửi, người khác không có quyền mở. Đến nay nơi này đã lưu giữ hơn một triệu mẫu."
+                },
+                {
+                  "hanzi": "很多人以为，它要等到世界末日才派得上用场。没想到，2015年就有人来“取款”了。由于战争，叙利亚的一家研究机构被迫撤离，无法继续使用当地的种子库。他们从北极取回了自己寄存的小麦和豆类种子，在邻国重新种植，几年以后，又把新收获的种子送了回来。",
+                  "vi": "Nhiều người tưởng phải đến ngày tận thế nó mới có dịp dùng. Không ngờ năm 2015 đã có người đến “rút tiền”. Do chiến tranh, một cơ quan nghiên cứu ở Syria buộc phải rút đi, không thể tiếp tục dùng kho giống tại chỗ. Họ lấy lại hạt lúa mì và hạt họ đậu mình gửi ở Bắc Cực, trồng lại ở nước láng giềng, vài năm sau lại gửi hạt mới thu hoạch trở về."
+                },
+                {
+                  "hanzi": "一粒种子很轻，轻得一口气就能吹走；一粒种子也很重，因为它承载着祖先几千年的选择，以及后代的饭碗。",
+                  "vi": "Một hạt giống rất nhẹ, nhẹ đến mức thổi một hơi là bay; một hạt giống cũng rất nặng, vì nó mang theo sự chọn lọc mấy nghìn năm của tổ tiên và bát cơm của đời sau."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-74",
+                  "lines": [
+                    { "hanzi": "这座种子库是哪个国家出资建造的？", "vi": "Kho hạt giống này do nước nào bỏ vốn xây?" }
+                  ],
+                  "answer": null,
+                  "explanation": "“由挪威政府出资建造”.",
+                  "maxChars": 10,
+                  "accept": ["挪威政府", "是挪威"],
+                  "sample": { "hanzi": "挪威", "vi": "Na Uy" }
+                },
+                {
+                  "id": "hsk7-c2-75",
+                  "lines": [{ "hanzi": "仓库的温度保持在多少度？", "vi": "Nhiệt độ kho giữ ở bao nhiêu độ?" }],
+                  "answer": null,
+                  "explanation": "“仓库的温度保持在零下十八度”.",
+                  "maxChars": 10,
+                  "accept": ["零下18度", "-18度", "-18℃", "零下十八", "零下18℃", "负十八度"],
+                  "sample": { "hanzi": "零下十八度", "vi": "âm mười tám độ" }
+                },
+                {
+                  "id": "hsk7-c2-76",
+                  "lines": [
+                    {
+                      "hanzi": "哪三种作物提供了一半以上的热量？",
+                      "vi": "Ba cây trồng nào cung cấp hơn một nửa nhiệt lượng?"
+                    }
+                  ],
+                  "answer": null,
+                  "explanation": "“全世界一半以上的热量来自小麦、水稻和玉米三种作物”.",
+                  "maxChars": 10,
+                  "accept": ["小麦、水稻、玉米", "小麦水稻和玉米"],
+                  "sample": { "hanzi": "小麦、水稻和玉米", "vi": "lúa mì, lúa nước và ngô" }
+                },
+                {
+                  "id": "hsk7-c2-77",
+                  "lines": [
+                    {
+                      "hanzi": "根据上下文，请把第三段空白处的内容补充完整。",
+                      "vi": "Theo ngữ cảnh, hãy viết phần điền vào chỗ trống ở đoạn 3."
+                    }
+                  ],
+                  "answer": null,
+                  "explanation": "Ví dụ ngay sau là khoai tây Ireland: chỉ trồng một giống nên “一场病害便夺去了约一百万人的生命”.",
+                  "maxChars": 10,
+                  "accept": [
+                    "发生病害",
+                    "遇到病害",
+                    "遇上病害",
+                    "如果遇到病害",
+                    "一旦遇到病害",
+                    "一场病害",
+                    "遇到灾害",
+                    "遇到疾病",
+                    "发生一场病害"
+                  ],
+                  "sample": { "hanzi": "遇到一场病害", "vi": "gặp một trận dịch bệnh" }
+                },
+                {
+                  "id": "hsk7-c2-78",
+                  "lines": [{ "hanzi": "种子的所有权属于谁？", "vi": "Quyền sở hữu hạt giống thuộc về ai?" }],
+                  "answer": null,
+                  "explanation": "“种子的所有权仍属于寄存的国家或机构”.",
+                  "maxChars": 10,
+                  "accept": ["寄存者", "寄存的国家和机构", "寄存国家或机构", "寄存的国家", "寄存方"],
+                  "sample": { "hanzi": "寄存的国家或机构", "vi": "nước hoặc tổ chức gửi" }
+                },
+                {
+                  "id": "hsk7-c2-79",
+                  "lines": [
+                    {
+                      "hanzi": "叙利亚的研究机构为什么被迫撤离？",
+                      "vi": "Vì sao cơ quan nghiên cứu ở Syria buộc phải rút đi?"
+                    }
+                  ],
+                  "answer": null,
+                  "explanation": "“由于战争，叙利亚的一家研究机构被迫撤离”.",
+                  "maxChars": 10,
+                  "accept": ["战争", "由于战争", "发生战争", "因为发生战争", "发生了战争"],
+                  "sample": { "hanzi": "因为战争", "vi": "vì chiến tranh" }
+                },
+                {
+                  "id": "hsk7-c2-80",
+                  "lines": [{ "hanzi": "那家机构在哪里重新种植了种子？", "vi": "Cơ quan ấy trồng lại hạt ở đâu?" }],
+                  "answer": null,
+                  "explanation": "“在邻国重新种植”.",
+                  "maxChars": 10,
+                  "accept": ["在邻国", "叙利亚的邻国"],
+                  "sample": { "hanzi": "邻国", "vi": "nước láng giềng" }
+                }
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "hanzi": "河北赵县的洨河上，横卧着一座石桥。它没有华丽的外表，却已经在风雨中站立了一千四百多年。它就是赵州桥，世界上现存年代最早的敞肩石拱桥，由隋代工匠李春主持建造。",
+                  "vi": "Trên sông Hào ở huyện Triệu, Hà Bắc, có một cây cầu đá nằm vắt ngang. Nó không có vẻ ngoài lộng lẫy, nhưng đã đứng trong mưa gió hơn một nghìn bốn trăm năm. Đó là cầu Triệu Châu, cầu vòm đá vai hở cổ nhất còn lại trên thế giới, do người thợ thời Tùy là Lý Xuân chủ trì xây dựng."
+                },
+                {
+                  "hanzi": "在李春之前，石桥多采用半圆形的桥拱。这种桥拱虽然坚固，可桥面随之升高，车马上下十分吃力。李春大胆地把桥拱设计成扁平的弧形，跨度长达三十七米，高度却只有七米多。这样一来，桥面平缓，行人和车辆走起来如履平地；整座桥只用一个大拱，河中不立桥墩，船只也能畅通无阻。",
+                  "vi": "Trước Lý Xuân, cầu đá phần nhiều dùng vòm nửa hình tròn. Vòm này tuy vững nhưng mặt cầu cũng cao theo, xe ngựa lên xuống rất vất vả. Lý Xuân mạnh dạn thiết kế vòm cầu thành hình cung dẹt, nhịp dài tới ba mươi bảy mét mà chỉ cao hơn bảy mét. Như vậy mặt cầu thoai thoải, người và xe đi như trên đất bằng; cả cầu chỉ dùng một vòm lớn, giữa sông không dựng trụ, thuyền bè cũng qua lại thông suốt."
+                },
+                {
+                  "hanzi": "最巧妙的设计在大拱的两端：李春没有把那里填满，而是各开了两个小拱。平时，这四个小拱减轻了桥身的重量，节省了石料；每逢洪水到来，{3}，减少了水流对桥的冲击。这种“敞肩”的结构，欧洲直到十四世纪才出现。",
+                  "vi": "Thiết kế khéo nhất nằm ở hai đầu vòm lớn: Lý Xuân không lấp đầy chỗ đó mà mỗi bên mở hai vòm nhỏ. Ngày thường bốn vòm nhỏ này giảm trọng lượng thân cầu, tiết kiệm đá; mỗi khi lũ về, {3}, giảm sức nước xô vào cầu. Kết cấu “vai hở” này mãi đến thế kỷ mười bốn châu Âu mới có."
+                },
+                {
+                  "hanzi": "此外，大拱并不是一个整体，而是由二十八道独立的石拱并排组成的。万一其中一道损坏了，只需更换这一道，不会影响全桥，修理时甚至不必中断交通。",
+                  "vi": "Ngoài ra vòm lớn không phải một khối mà gồm hai mươi tám dải vòm đá độc lập xếp cạnh nhau. Lỡ một dải hỏng thì chỉ cần thay dải ấy, không ảnh hưởng cả cầu, khi sửa thậm chí không phải ngừng giao thông."
+                },
+                {
+                  "hanzi": "千百年来，赵州桥经受了多次洪水和地震的考验。1966年，附近发生强烈地震，周围的房屋倒塌了不少，它却安然无恙。更令现代工程师惊讶的是，这座两千多吨重的大桥，基础竟然十分简单，直接建在天然的土层上，一千多年来只下沉了几厘米。",
+                  "vi": "Nghìn trăm năm qua, cầu Triệu Châu chịu thử thách của nhiều trận lũ và động đất. Năm 1966 gần đó xảy ra động đất mạnh, nhà cửa xung quanh đổ không ít mà nó vẫn bình yên vô sự. Khiến kỹ sư hiện đại kinh ngạc hơn là cây cầu nặng hơn hai nghìn tấn này lại có móng rất đơn giản, xây thẳng trên lớp đất tự nhiên, hơn một nghìn năm chỉ lún vài xăng-ti-mét."
+                },
+                {
+                  "hanzi": "关于李春本人，史书上只留下了寥寥数字，连他的生卒年月都无人知晓。但每一个从桥上走过的人，都等于读过了他的传记。",
+                  "vi": "Về bản thân Lý Xuân, sử sách chỉ để lại vỏn vẹn vài chữ, đến năm sinh năm mất của ông cũng không ai hay. Nhưng mỗi người từng đi qua cầu đều coi như đã đọc tiểu sử của ông."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-81",
+                  "lines": [{ "hanzi": "赵州桥是由谁主持建造的？", "vi": "Cầu Triệu Châu do ai chủ trì xây dựng?" }],
+                  "answer": null,
+                  "explanation": "“由隋代工匠李春主持建造”.",
+                  "maxChars": 10,
+                  "accept": ["隋代工匠李春", "工匠李春", "隋代的李春"],
+                  "sample": { "hanzi": "李春", "vi": "Lý Xuân" }
+                },
+                {
+                  "id": "hsk7-c2-82",
+                  "lines": [
+                    {
+                      "hanzi": "以前的石桥多采用什么形状的桥拱？",
+                      "vi": "Cầu đá trước kia phần nhiều dùng vòm hình gì?"
+                    }
+                  ],
+                  "answer": null,
+                  "explanation": "“石桥多采用半圆形的桥拱”.",
+                  "maxChars": 10,
+                  "accept": ["半圆", "半圆形的", "半圆形桥拱"],
+                  "sample": { "hanzi": "半圆形", "vi": "nửa hình tròn" }
+                },
+                {
+                  "id": "hsk7-c2-83",
+                  "lines": [
+                    { "hanzi": "赵州桥大拱的跨度有多长？", "vi": "Nhịp vòm lớn của cầu Triệu Châu dài bao nhiêu?" }
+                  ],
+                  "answer": null,
+                  "explanation": "“跨度长达三十七米”.",
+                  "maxChars": 10,
+                  "accept": ["37米", "37", "三十七", "长达三十七米"],
+                  "sample": { "hanzi": "三十七米", "vi": "ba mươi bảy mét" }
+                },
+                {
+                  "id": "hsk7-c2-84",
+                  "lines": [
+                    {
+                      "hanzi": "根据上下文，请把第三段空白处的内容补充完整。",
+                      "vi": "Theo ngữ cảnh, hãy viết phần điền vào chỗ trống ở đoạn 3."
+                    }
+                  ],
+                  "answer": null,
+                  "explanation": "Vế sau “减少了水流对桥的冲击”: các vòm nhỏ giúp nước thoát qua.",
+                  "maxChars": 10,
+                  "accept": [
+                    "水能从小拱流过",
+                    "小拱可以排水",
+                    "洪水可以从小拱流过",
+                    "小拱可以让水通过",
+                    "水会从小拱流过",
+                    "小拱能让水流过",
+                    "小拱可以让水流过"
+                  ],
+                  "sample": { "hanzi": "水可以从小拱流过", "vi": "nước có thể chảy qua vòm nhỏ" }
+                },
+                {
+                  "id": "hsk7-c2-85",
+                  "lines": [
+                    { "hanzi": "大拱由多少道独立的石拱组成？", "vi": "Vòm lớn gồm bao nhiêu dải vòm đá độc lập?" }
+                  ],
+                  "answer": null,
+                  "explanation": "“由二十八道独立的石拱并排组成的”.",
+                  "maxChars": 10,
+                  "accept": ["28道", "28", "二十八", "二十八道石拱"],
+                  "sample": { "hanzi": "二十八道", "vi": "hai mươi tám dải" }
+                },
+                {
+                  "id": "hsk7-c2-86",
+                  "lines": [
+                    {
+                      "hanzi": "1966年，赵州桥附近发生了什么？",
+                      "vi": "Năm 1966, gần cầu Triệu Châu xảy ra chuyện gì?"
+                    }
+                  ],
+                  "answer": null,
+                  "explanation": "“1966年，附近发生强烈地震”.",
+                  "maxChars": 10,
+                  "accept": ["地震", "发生了地震", "发生了强烈地震", "发生强烈地震", "发生地震"],
+                  "sample": { "hanzi": "强烈地震", "vi": "động đất mạnh" }
+                },
+                {
+                  "id": "hsk7-c2-87",
+                  "lines": [
+                    { "hanzi": "史书上关于李春的记载多不多？", "vi": "Sử sách chép về Lý Xuân có nhiều không?" }
+                  ],
+                  "answer": null,
+                  "explanation": "“史书上只留下了寥寥数字”. 寥寥 = rất ít.",
+                  "maxChars": 10,
+                  "accept": ["不多", "非常少", "不多，很少", "很少，只有几个字", "只有寥寥数字", "少", "极少"],
+                  "sample": { "hanzi": "很少", "vi": "rất ít" }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "minutes": 55,
+      "parts": [
+        {
+          "kind": "essay",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk7-c2-88",
+                  "answer": null,
+                  "explanation": "",
+                  "lines": [
+                    {
+                      "hanzi": "请对下列图表进行描述与分析，写一篇200字左右的文章。",
+                      "vi": "Hãy mô tả và phân tích biểu đồ dưới đây, viết một bài khoảng 200 chữ."
+                    }
+                  ],
+                  "chart": {
+                    "title": {
+                      "hanzi": "某市居民上下班的主要交通方式",
+                      "vi": "Phương tiện đi làm chính của cư dân một thành phố"
+                    },
+                    "unit": "%",
+                    "series": ["2015年", "2025年"],
+                    "rows": [
+                      { "label": { "hanzi": "私家车", "vi": "Ô tô riêng" }, "values": [38, 24] },
+                      { "label": { "hanzi": "公共汽车", "vi": "Xe buýt" }, "values": [34, 18] },
+                      { "label": { "hanzi": "地铁", "vi": "Tàu điện ngầm" }, "values": [12, 41] },
+                      { "label": { "hanzi": "骑车", "vi": "Đi xe đạp, xe điện" }, "values": [16, 17] }
+                    ]
+                  },
+                  "minChars": 200,
+                  "sample": {
+                    "hanzi": "图表反映了某市居民在2015年和2025年上下班的主要交通方式。总的来看，十年间最显著的变化是地铁取代私家车，成了人们的首选。2015年，开私家车上班的人最多，占38%，其次是坐公共汽车的，占34%，而坐地铁的只有12%。到了2025年，坐地铁的比例上升到41%，增加了两倍多；私家车下降到24%，公共汽车减少得更多，仅占18%。相比之下，骑车的比例几乎没有变化，一直保持在16%到17%之间。我认为，出现这种变化主要有两方面的原因。一方面，城市修建了更多的地铁线路，地铁速度快，又不受堵车的影响；另一方面，停车难、油价高，让不少人放弃了开车。这一趋势有利于减少污染、缓解交通压力。不过，公共汽车乘客的流失也值得重视，如果能与地铁更好地衔接，它仍然可以发挥重要的作用。",
+                    "vi": "Biểu đồ phản ánh phương tiện đi làm chính của cư dân một thành phố vào năm 2015 và 2025. Nhìn chung, thay đổi rõ nhất trong mười năm là tàu điện ngầm thay ô tô riêng thành lựa chọn hàng đầu. Năm 2015, người đi làm bằng ô tô riêng nhiều nhất, chiếm 38%, tiếp đến là xe buýt 34%, còn tàu điện ngầm chỉ 12%. Đến 2025, tỷ lệ đi tàu điện ngầm tăng lên 41%, tăng thêm hơn hai lần; ô tô riêng giảm còn 24%, xe buýt giảm nhiều hơn, chỉ còn 18%. So ra, tỷ lệ đi xe đạp, xe điện hầu như không đổi, luôn ở mức 16% đến 17%. Tôi cho rằng thay đổi này có hai nguyên nhân chính. Một mặt, thành phố xây thêm nhiều tuyến tàu điện ngầm, vừa nhanh vừa không bị kẹt xe; mặt khác, khó đỗ xe, giá xăng cao khiến nhiều người bỏ lái xe. Xu hướng này có lợi cho việc giảm ô nhiễm và áp lực giao thông. Tuy vậy, việc xe buýt mất khách cũng đáng lưu tâm; nếu kết nối tốt hơn với tàu điện ngầm, nó vẫn có thể phát huy vai trò quan trọng."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "essay",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk7-c2-89",
+                  "answer": null,
+                  "explanation": "",
+                  "lines": [
+                    {
+                      "hanzi": "古人说：“兼听则明，偏信则暗。”意思是“听取多方面的意见，才能明白事情的真相；只相信一方面的话，就会糊涂。”请写一篇600字左右的文章，谈谈你对这句话的认识并论证你的观点。建议用时40分钟。",
+                      "vi": "Người xưa nói: “Nghe nhiều phía thì sáng, tin một phía thì tối.” Nghĩa là lắng nghe ý kiến nhiều mặt mới hiểu được sự thật; chỉ tin lời một phía thì sẽ mê muội. Hãy viết một bài khoảng 600 chữ trình bày nhận thức của bạn về câu này và lập luận cho quan điểm của mình. Nên viết trong 40 phút."
+                    }
+                  ],
+                  "minChars": 600,
+                  "sample": {
+                    "hanzi": "“兼听则明，偏信则暗”这句话已经流传了上千年。它提醒我们，要了解事情的真相，就不能只听一个人的话，而应该听取不同方面的意见。在信息爆炸的今天，我认为这句话比过去任何时候都更有现实意义。\n首先，任何人的视角都是有限的。同样一座山，从正面看和从侧面看，样子完全不同。两个同事发生了矛盾，如果我们只听其中一个人的说法，就很容易觉得另一个人不讲道理；可是听完双方的解释，往往会发现，这不过是一场误会。一个人看到的，只是事情的一部分。把几个人看到的合在一起，才更接近事情的全貌。\n其次，现代技术使“偏信”变得更加容易。我们每天打开手机，软件会根据我们的喜好推荐内容。喜欢什么，它就不断地送来什么。时间长了，我们看到的都是自己同意的观点，便以为全世界的人都这样想。我有一个朋友，曾经在网上看了许多关于某种保健品的好评，就花了不少钱购买，结果毫无效果。后来他才知道，批评的声音其实很多，只是他从来没有看到过。\n当然，“兼听”并不等于没有主见。如果别人说什么就信什么，今天往东，明天往西，最后只会一事无成。听取意见是为了更好地判断，而不是让别人代替我们判断。面对不同的声音，我们应该问一问：说话的人有什么根据？他和这件事有没有利益关系？经过比较和思考以后，再得出自己的结论。\n要做到这一点并不容易，因为反对的意见总是不太好听。不过，正是那些让我们不舒服的话，常常指出了我们没有注意到的问题。历史上许多有作为的领导者，身边都有敢于说真话的人。\n总之，多听一听，多问一问，多想一想，我们就能少犯一些错误。一扇窗户只能看到一处风景，多打开几扇窗户，屋子里才会更加明亮。",
+                    "vi": "Câu “Nghe nhiều phía thì sáng, tin một phía thì tối” đã lưu truyền cả nghìn năm. Nó nhắc ta rằng muốn hiểu sự thật thì không thể chỉ nghe lời một người mà phải nghe ý kiến các phía. Trong thời bùng nổ thông tin hôm nay, tôi cho rằng câu này có ý nghĩa thực tế hơn bất cứ lúc nào trước đây.\nTrước hết, góc nhìn của ai cũng có hạn. Cùng một ngọn núi, nhìn chính diện và nhìn từ bên cạnh khác hẳn nhau. Hai đồng nghiệp mâu thuẫn, nếu chỉ nghe lời một người, ta dễ thấy người kia vô lý; nhưng nghe xong cả hai giải thích, thường nhận ra đó chỉ là hiểu lầm. Điều một người thấy chỉ là một phần sự việc. Gộp điều mấy người thấy lại mới gần toàn cảnh hơn.\nThứ hai, công nghệ hiện đại khiến việc “tin một phía” càng dễ. Mỗi ngày ta mở điện thoại, phần mềm gợi ý nội dung theo sở thích. Thích gì, nó liên tục đưa tới thứ đó. Lâu dần, ta chỉ thấy quan điểm mình đồng ý rồi tưởng cả thế giới đều nghĩ vậy. Tôi có người bạn từng xem nhiều lời khen về một loại thực phẩm chức năng trên mạng, bỏ khá nhiều tiền mua mà chẳng có tác dụng. Sau này mới biết lời chê thật ra rất nhiều, chỉ là chưa từng thấy.\nTất nhiên, “nghe nhiều phía” không có nghĩa là không có chủ kiến. Người khác nói gì cũng tin, nay sang đông mai sang tây thì cuối cùng chẳng nên việc gì. Nghe ý kiến là để phán đoán tốt hơn, không phải để người khác phán đoán thay. Trước những tiếng nói khác nhau, ta nên hỏi: người nói có căn cứ gì? Họ có lợi ích gì trong việc này không? So sánh và suy nghĩ xong mới rút ra kết luận của mình.\nLàm được vậy không dễ, vì ý kiến phản đối luôn khó nghe. Nhưng chính những lời khiến ta khó chịu thường chỉ ra vấn đề ta không để ý. Trong lịch sử, nhiều nhà lãnh đạo làm nên việc lớn đều có bên mình người dám nói thật.\nTóm lại, nghe nhiều hơn, hỏi nhiều hơn, nghĩ nhiều hơn, ta sẽ bớt mắc sai lầm. Một cửa sổ chỉ thấy một cảnh, mở thêm vài cửa sổ thì căn phòng mới sáng hơn."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "minutes": 41,
+      "parts": [
+        {
+          "kind": "translate",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk7-c2-90",
+                  "answer": null,
+                  "explanation": "",
+                  "lines": [],
+                  "source": "Cây xanh trong thành phố không chỉ để làm đẹp. Vào mùa hè, nhiệt độ ở những con phố có nhiều cây có thể thấp hơn vài độ so với những nơi chỉ toàn bê tông. Lá cây còn giữ lại bụi trong không khí và làm giảm tiếng ồn. Nhiều nghiên cứu cho thấy người sống gần công viên ít bị căng thẳng hơn. Đáng tiếc là trong quá trình mở rộng đường sá, nhiều cây cổ thụ đã bị chặt bỏ. Trồng một cây mới chỉ mất vài phút, nhưng phải đợi mấy chục năm ta mới có được bóng mát như cũ.",
+                  "sample": {
+                    "hanzi": "城市里的树木不仅仅是为了美观。夏天，树木多的街道，气温可以比到处都是水泥的地方低好几度。树叶还能吸附空气中的灰尘，降低噪音。许多研究表明，住在公园附近的人压力较小。可惜的是，在道路扩建的过程中，许多古树被砍掉了。种一棵新树只需要几分钟，但要等上几十年，我们才能重新拥有从前那样的树荫。",
+                    "vi": ""
+                  }
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk7-c2-91",
+                  "answer": null,
+                  "explanation": "",
+                  "lines": [],
+                  "source": "Cà phê được người Pháp mang đến Việt Nam vào thế kỷ 19, và ngày nay Việt Nam đã trở thành một trong những nước xuất khẩu cà phê lớn nhất thế giới. Người Việt có cách uống cà phê rất riêng: dùng một chiếc phin nhỏ, để cà phê chảy xuống từng giọt, rồi pha với sữa đặc. Uống cà phê ở đây không cần vội vàng. Dù là quán sang trọng hay chỉ vài chiếc ghế nhựa trên vỉa hè, người ta đều có thể ngồi hàng giờ, vừa trò chuyện vừa ngắm dòng người qua lại. Với nhiều người, đó không chỉ là một thức uống mà còn là một lối sống.",
+                  "sample": {
+                    "hanzi": "咖啡是十九世纪由法国人带到越南的，如今越南已经成为世界上最大的咖啡出口国之一。越南人喝咖啡的方式十分独特：用一个小小的滴滤壶，让咖啡一滴一滴地流下来，再加入炼乳。在这里，喝咖啡用不着着急。无论是高档的咖啡馆，还是路边的几把塑料椅子，人们都可以一坐就是几个小时，一边聊天，一边看着来来往往的行人。对许多人来说，它不只是一种饮料，更是一种生活方式。",
+                    "vi": ""
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "speak",
+          "groups": [
+            {
+              "questions": [
+                {
+                  "id": "hsk7-c2-92",
+                  "answer": null,
+                  "explanation": "",
+                  "lines": [],
+                  "seconds": 120,
+                  "source": "Từ sau đại dịch, làm việc tại nhà đã trở nên quen thuộc với nhiều người. Cách làm này giúp nhân viên tiết kiệm thời gian đi lại và chủ động sắp xếp công việc. Tuy nhiên, không ít người cảm thấy cô đơn vì hiếm khi được gặp đồng nghiệp. Ranh giới giữa công việc và cuộc sống cũng ngày càng mờ nhạt. Vì vậy, một số công ty để nhân viên đến văn phòng ba ngày mỗi tuần, hai ngày còn lại làm ở nhà.",
+                  "sample": {
+                    "hanzi": "疫情以后，在家办公对很多人来说已经不再陌生。这种方式能帮助员工节省上下班的时间，自主安排工作。但是，不少人感到孤独，因为很少有机会见到同事。工作和生活之间的界限也越来越模糊。因此，一些公司让员工每周到办公室上三天班，剩下的两天在家工作。",
+                    "vi": ""
+                  }
+                }
+              ]
+            },
+            {
+              "questions": [
+                {
+                  "id": "hsk7-c2-93",
+                  "answer": null,
+                  "explanation": "",
+                  "lines": [],
+                  "seconds": 120,
+                  "source": "Kính thưa quý vị, thưa các bạn sinh viên. Hôm nay, tôi rất vinh dự được tuyên bố khai mạc Tuần lễ văn hóa Việt Nam - Trung Quốc lần thứ năm. Trong bảy ngày tới, chúng ta sẽ cùng xem phim, thưởng thức âm nhạc và tham gia cuộc thi nấu ăn. Tôi xin chân thành cảm ơn hơn một trăm tình nguyện viên đã chuẩn bị suốt ba tháng qua. Tôi tin rằng thông qua hoạt động này, sinh viên hai nước sẽ hiểu nhau hơn và tình hữu nghị sẽ ngày càng bền chặt.",
+                  "sample": {
+                    "hanzi": "尊敬的各位来宾，亲爱的同学们，今天，我非常荣幸地宣布，第五届越中文化周正式开幕。在接下来的七天里，我们将一起观看电影、欣赏音乐，还会参加烹饪比赛。我衷心感谢一百多名志愿者，他们为此准备了整整三个月。我相信，通过这次活动，两国的学生会更加了解彼此，我们的友谊也会越来越牢固。",
+                    "vi": ""
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "minutes": 24,
+      "parts": [
+        {
+          "kind": "speak",
+          "groups": [
+            {
+              "lines": [
+                {
+                  "hanzi": "市自然博物馆志愿讲解员招募通知",
+                  "vi": "Thông báo tuyển tình nguyện viên thuyết minh của Bảo tàng Tự nhiên thành phố"
+                },
+                {
+                  "hanzi": "一、报名条件：年满18岁，普通话流利；会外语者优先。每月至少服务两次，每次三小时，服务期不少于半年。",
+                  "vi": "1. Điều kiện: đủ 18 tuổi, nói lưu loát tiếng phổ thông; ưu tiên người biết ngoại ngữ. Mỗi tháng phục vụ ít nhất hai lần, mỗi lần ba tiếng, thời gian phục vụ không dưới nửa năm."
+                },
+                {
+                  "hanzi": "二、报名方式：3月10日前将报名表发送至博物馆邮箱，并附上一段两分钟以内的自我介绍视频。不接受现场报名。",
+                  "vi": "2. Cách đăng ký: trước ngày 10/3 gửi phiếu đăng ký đến hộp thư điện tử của bảo tàng, kèm một video tự giới thiệu không quá hai phút. Không nhận đăng ký trực tiếp."
+                },
+                {
+                  "hanzi": "三、选拔与培训：3月18日面试；通过者须参加3月22日、29日（均为星期日）的两次培训，缺席一次即取消资格。",
+                  "vi": "3. Tuyển chọn và đào tạo: phỏng vấn ngày 18/3; người đạt phải dự hai buổi đào tạo ngày 22 và 29/3 (đều là chủ nhật), vắng một buổi là mất tư cách."
+                },
+                {
+                  "hanzi": "四、志愿者待遇：无工资，提供午餐和交通补贴；可免费参观所有展览，并可带一名家人；服务满半年者颁发证书。",
+                  "vi": "4. Quyền lợi: không lương, có bữa trưa và phụ cấp đi lại; được xem miễn phí mọi triển lãm, có thể dẫn theo một người nhà; phục vụ đủ nửa năm được cấp chứng nhận."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-94",
+                  "answer": null,
+                  "explanation": "",
+                  "seconds": 180,
+                  "lines": [],
+                  "prompt": {
+                    "hanzi": "你的同学小林对自然科学很感兴趣，英语也说得很好，但是她周日上午要打工，而且担心没有收入。请你向她介绍这次招募，给她一些建议，并鼓励她报名。（3分钟）",
+                    "vi": "Bạn học của bạn là Tiểu Lâm rất thích khoa học tự nhiên, tiếng Anh cũng giỏi, nhưng sáng chủ nhật phải đi làm thêm, lại lo không có thu nhập. Hãy giới thiệu đợt tuyển này, cho bạn ấy vài lời khuyên và khích lệ bạn ấy đăng ký. (3 phút)"
+                  },
+                  "sample": {
+                    "hanzi": "小林，我看到一个通知，觉得特别适合你。自然博物馆正在招募志愿讲解员，你不是一直对自然科学感兴趣吗？条件也不高，满十八岁、普通话流利就可以，会外语的人还优先，你英语那么好，肯定有优势。每个月只要去两次，每次三个小时，不过至少要坚持半年。报名的话，得在3月10号以前把报名表发到博物馆的邮箱，还要附上一段自我介绍的视频，别超过两分钟。记住，直接去博物馆是报不了名的。18号面试，通过以后还有两次培训，分别是22号和29号，都是星期天。我知道你星期天上午要打工，所以建议你提前跟老板商量一下，看看能不能跟同事换个班，因为缺席一次就会被取消资格，那就太可惜了。至于收入，确实没有工资，但是他们提供午餐，还有交通补贴，不用你自己花钱。而且所有的展览你都可以免费看，还能带一个家人去。做满半年会发证书，将来找工作的时候也很有用。再说，给观众讲解能锻炼表达能力，这比挣一点儿零花钱值得多。别犹豫了，今天就开始准备视频吧，我可以帮你拍！",
+                    "vi": "Tiểu Lâm, tớ thấy một thông báo rất hợp với cậu. Bảo tàng Tự nhiên đang tuyển tình nguyện viên thuyết minh, chẳng phải cậu luôn thích khoa học tự nhiên sao? Điều kiện cũng không cao, đủ mười tám tuổi, nói lưu loát tiếng phổ thông là được, còn ưu tiên người biết ngoại ngữ, tiếng Anh cậu giỏi thế chắc chắn có lợi thế. Mỗi tháng chỉ cần đi hai lần, mỗi lần ba tiếng, nhưng phải theo ít nhất nửa năm. Muốn đăng ký thì trước ngày 10/3 phải gửi phiếu đến hộp thư điện tử của bảo tàng, kèm video tự giới thiệu, đừng quá hai phút. Nhớ nhé, đến thẳng bảo tàng thì không đăng ký được. Ngày 18 phỏng vấn, đạt rồi còn hai buổi đào tạo, là ngày 22 và 29, đều là chủ nhật. Tớ biết sáng chủ nhật cậu đi làm thêm, nên khuyên cậu bàn trước với chủ xem có đổi ca với đồng nghiệp được không, vì vắng một buổi là mất tư cách, tiếc lắm. Còn thu nhập thì đúng là không có lương, nhưng họ lo bữa trưa và phụ cấp đi lại, cậu không phải tự bỏ tiền. Hơn nữa mọi triển lãm cậu đều được xem miễn phí, còn dẫn theo được một người nhà. Làm đủ nửa năm được cấp chứng nhận, sau này xin việc cũng có ích. Vả lại thuyết minh cho khách rèn được khả năng diễn đạt, đáng hơn nhiều so với kiếm chút tiền tiêu vặt. Đừng do dự nữa, hôm nay bắt đầu chuẩn bị video đi, tớ quay giúp cho!"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "speak",
+          "groups": [
+            {
+              "heard": true,
+              "lines": [
+                {
+                  "hanzi": "最近，一家餐馆推出了一项特别的活动：客人进门时，如果愿意把手机放进一个木盒子里，吃完饭再取出来，就可以享受八折优惠。老板说，他想出这个主意，是因为有一天晚上，他看到一家四口坐在一起，从点菜到结账，谁都没有抬过头。活动刚开始时，很多人只是为了省钱，可是没过十分钟就坐不住了，总想把盒子打开。慢慢地，大家发现，没有手机的一顿饭好像变长了，菜也变香了。有位父亲说，那天晚上他才第一次知道，女儿已经换了座位，还交了一个新朋友。现在，将近一半的客人会主动要盒子，还有人专门打电话来问，能不能把盒子买回家。",
+                  "vi": "Gần đây, một quán ăn mở một hoạt động đặc biệt: khách vào cửa nếu chịu bỏ điện thoại vào một chiếc hộp gỗ, ăn xong mới lấy ra, thì được giảm giá hai mươi phần trăm. Ông chủ nói nghĩ ra ý này vì một buổi tối ông thấy một nhà bốn người ngồi với nhau, từ lúc gọi món đến lúc thanh toán không ai ngẩng đầu lên. Lúc mới bắt đầu, nhiều người chỉ để tiết kiệm tiền, nhưng chưa đầy mười phút đã ngồi không yên, cứ muốn mở hộp. Dần dần mọi người nhận ra bữa ăn không có điện thoại dường như dài ra, món ăn cũng thơm hơn. Có người cha nói tối hôm đó mới lần đầu biết con gái đã đổi chỗ ngồi, còn kết bạn mới. Nay gần một nửa số khách chủ động xin hộp, còn có người gọi điện hỏi riêng xem có mua hộp mang về nhà được không."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-95",
+                  "answer": null,
+                  "explanation": "",
+                  "seconds": 30,
+                  "lines": [
+                    {
+                      "hanzi": "客人怎样才能享受八折优惠？",
+                      "vi": "Khách làm thế nào để được giảm hai mươi phần trăm?"
+                    }
+                  ],
+                  "sample": {
+                    "hanzi": "客人进门的时候，要把手机放进一个木盒子里，等吃完饭以后再取出来。",
+                    "vi": "Khi vào cửa, khách phải bỏ điện thoại vào một chiếc hộp gỗ, ăn xong mới lấy ra."
+                  }
+                },
+                {
+                  "id": "hsk7-c2-96",
+                  "answer": null,
+                  "explanation": "",
+                  "seconds": 30,
+                  "lines": [{ "hanzi": "老板为什么会想出这个主意？", "vi": "Vì sao ông chủ nghĩ ra ý này?" }],
+                  "sample": {
+                    "hanzi": "因为有一天晚上，他看到一家四口一起吃饭，从点菜到结账都在看手机，谁也没有抬过头。",
+                    "vi": "Vì một buổi tối ông thấy một nhà bốn người ăn cùng nhau, từ lúc gọi món đến lúc thanh toán đều xem điện thoại, không ai ngẩng đầu lên."
+                  }
+                },
+                {
+                  "id": "hsk7-c2-97",
+                  "answer": null,
+                  "explanation": "",
+                  "seconds": 120,
+                  "lines": [
+                    {
+                      "hanzi": "你认为手机让人与人之间的关系更近了，还是更远了？为什么？",
+                      "vi": "Bạn cho rằng điện thoại làm quan hệ giữa người với người gần hơn hay xa hơn? Vì sao?"
+                    }
+                  ],
+                  "sample": {
+                    "hanzi": "我认为手机本身没有好坏，关键要看我们怎么用它。一方面，手机确实拉近了远方的人。比如我的姐姐在国外工作，我们每个周末都会视频聊天儿，虽然隔着几千公里，但是我知道她每天吃什么、忙什么。要是没有手机，我们的联系肯定会少很多。另一方面，手机也常常推远了身边的人。跟朋友一起吃饭的时候，如果每个人都低头看手机，那么人虽然坐在一起，心却不在一起。就像材料里的那位父亲，天天和女儿见面，却不知道她换了座位。所以我觉得，我们应该给手机定一些规矩，比如吃饭的时候不看，睡觉以前不看。把手机用来联系见不到的人，把眼睛和耳朵留给坐在对面的人，这样关系才会越来越近。",
+                    "vi": "Tôi cho rằng bản thân điện thoại không tốt không xấu, mấu chốt là ta dùng thế nào. Một mặt, điện thoại đúng là kéo gần người ở xa. Chẳng hạn chị tôi làm việc ở nước ngoài, cuối tuần nào chúng tôi cũng gọi video; tuy cách nhau mấy nghìn cây số nhưng tôi biết mỗi ngày chị ăn gì, bận gì. Không có điện thoại thì chắc chắn ít liên lạc hơn nhiều. Mặt khác, điện thoại cũng hay đẩy xa người bên cạnh. Đi ăn với bạn mà ai cũng cúi nhìn điện thoại thì người ngồi cùng nhau nhưng lòng không cùng nhau. Như người cha trong bài, ngày nào cũng gặp con gái mà không biết con đã đổi chỗ ngồi. Vì vậy tôi thấy nên đặt vài quy tắc cho điện thoại, ví dụ không xem khi ăn, không xem trước khi ngủ. Dùng điện thoại để liên lạc với người không gặp được, dành mắt và tai cho người ngồi đối diện, như thế quan hệ mới ngày càng gần."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "speak",
+          "groups": [
+            {
+              "heard": true,
+              "lines": [
+                {
+                  "hanzi": "大学毕业以后，有的年轻人选择留在大城市，他们认为那里机会多，发展空间大；也有越来越多的年轻人回到家乡的小城市，他们觉得那里生活节奏慢，压力小，离父母也更近。",
+                  "vi": "Sau khi tốt nghiệp đại học, có người trẻ chọn ở lại thành phố lớn, họ cho rằng ở đó nhiều cơ hội, không gian phát triển rộng; cũng ngày càng nhiều người trẻ trở về thành phố nhỏ ở quê, họ thấy ở đó nhịp sống chậm, ít áp lực, lại gần cha mẹ hơn."
+                }
+              ],
+              "questions": [
+                {
+                  "id": "hsk7-c2-98",
+                  "answer": null,
+                  "explanation": "",
+                  "seconds": 180,
+                  "lines": [
+                    {
+                      "hanzi": "如果是你，你会选择大城市还是小城市？请说明理由。",
+                      "vi": "Nếu là bạn, bạn sẽ chọn thành phố lớn hay thành phố nhỏ? Hãy nêu lý do."
+                    }
+                  ],
+                  "sample": {
+                    "hanzi": "如果让我选择，刚毕业的时候，我会先去大城市。第一个原因是机会。我学的是设计专业，好的设计公司大多集中在大城市，在那里我可以参加更有挑战性的项目，也能向有经验的人学习。年轻的时候，成长比舒服更重要。第二个原因是眼界。大城市里有来自各个地方的人，有看不完的展览和演出，跟不同的人打交道，会让我发现，原来生活有这么多种可能。当然，我也知道大城市的缺点：房租高，上班路上要花很长时间，加班也是常有的事。有时候在拥挤的地铁里，可能会觉得特别孤单。所以，我不认为留在大城市是唯一正确的答案。等我积累了足够的经验和存款，我很可能会回到家乡，开一间自己的工作室。现在网络这么发达，在小城市同样可以接到全国各地的工作，还能经常陪父母吃饭。其实，选择哪里并不是最重要的。有的人在大城市里天天抱怨，有的人在小城市里也能做出一番事业。最重要的是弄清楚自己现在需要什么，然后为自己的选择负责。城市有大有小，但是认真生活的人，在哪里都能找到自己的位置。",
+                    "vi": "Nếu được chọn, lúc mới tốt nghiệp tôi sẽ đến thành phố lớn trước. Lý do thứ nhất là cơ hội. Tôi học ngành thiết kế, công ty thiết kế tốt phần lớn tập trung ở thành phố lớn, ở đó tôi được tham gia dự án thử thách hơn và học hỏi người có kinh nghiệm. Khi còn trẻ, trưởng thành quan trọng hơn thoải mái. Lý do thứ hai là tầm nhìn. Thành phố lớn có người từ khắp nơi, có triển lãm và buổi diễn xem không hết, tiếp xúc với nhiều kiểu người sẽ khiến tôi nhận ra cuộc sống có biết bao khả năng. Tất nhiên tôi cũng biết nhược điểm của thành phố lớn: tiền thuê nhà cao, đi làm mất nhiều thời gian, tăng ca là chuyện thường. Có lúc giữa tàu điện ngầm chật chội có thể thấy rất cô đơn. Vì vậy tôi không cho rằng ở lại thành phố lớn là đáp án đúng duy nhất. Khi tích lũy đủ kinh nghiệm và tiền tiết kiệm, rất có thể tôi sẽ về quê mở một xưởng riêng. Nay mạng phát triển thế này, ở thành phố nhỏ vẫn nhận được việc từ khắp cả nước, lại thường xuyên ăn cơm cùng cha mẹ. Thật ra chọn nơi nào không phải điều quan trọng nhất. Có người ở thành phố lớn ngày nào cũng than phiền, có người ở thành phố nhỏ vẫn làm nên sự nghiệp. Quan trọng nhất là hiểu rõ hiện giờ mình cần gì, rồi chịu trách nhiệm với lựa chọn của mình. Thành phố có lớn có nhỏ, nhưng người sống nghiêm túc thì ở đâu cũng tìm được chỗ của mình."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
