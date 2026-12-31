@@ -14,6 +14,7 @@ import hsk5Second from "./hsk5-2.json";
 import hsk6 from "./hsk6.json";
 import hsk6Second from "./hsk6-2.json";
 import hsk7 from "./hsk7.json";
+import hsk7Second from "./hsk7-2.json";
 
 export const EXAMS = [
   hsk1,
@@ -29,6 +30,7 @@ export const EXAMS = [
   hsk6,
   hsk6Second,
   hsk7,
+  hsk7Second,
 ] as unknown as MockExam[];
 
 /** Papers of a level are numbered from 1; the number is the end of the id. */

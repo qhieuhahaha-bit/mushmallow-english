@@ -13,9 +13,6 @@ import type { ExamScene, ExamText } from "@/types/exam";
 
 import { pinyinMatches } from "../scripts/lib/pinyin.mjs";
 
-/** HSK 7–9 has one mock exam and no extra words yet. */
-const LOWER_LEVELS = HSK_LEVELS.filter((level) => level <= 6);
-
 describe("curriculum data", () => {
   it("has one stage per HSK level, adding up to 11,000 words", () => {
     expect(STAGES.flatMap((s) => s.level ?? [])).toEqual(HSK_LEVELS);
@@ -100,9 +97,9 @@ describe("curriculum data", () => {
     }
   });
 
-  it("has mock exams with the parts of the official paper: two for each of HSK 1–6, one for HSK 7–9", () => {
+  it("has two mock exams for each level with the parts of the official paper", () => {
     const counts = (paper: number) =>
-      LOWER_LEVELS.map((level) =>
+      HSK_LEVELS.map((level) =>
         getExam(level, paper)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length)),
       );
     const official = [
@@ -135,17 +132,17 @@ describe("curriculum data", () => {
         [10, 10, 20],
         [1, 1],
       ],
+      [
+        [10, 12, 18],
+        [28, 5, 14],
+        [1, 1],
+        [2, 2],
+        [1, 3, 1],
+      ],
     ];
     expect(counts(1)).toEqual(official);
     expect(counts(2)).toEqual(official);
-    expect(getExam(7)?.sections.map((section) => section.parts.map((part) => partQuestions(part).length))).toEqual([
-      [10, 12, 18],
-      [28, 5, 14],
-      [1, 1],
-      [2, 2],
-      [1, 3, 1],
-    ]);
-    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(LOWER_LEVELS.length * 2 + 1);
+    expect(new Set(EXAMS.map((exam) => exam.id)).size).toBe(HSK_LEVELS.length * 2);
     const minutes = [
       [12, 20],
       [17, 25, 10],

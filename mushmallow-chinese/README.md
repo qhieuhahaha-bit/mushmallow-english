@@ -66,8 +66,8 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 ## Ôn tập và thi thử
 
 - Lịch ôn nằm ở `src/lib/srs.ts` (SM-2 rút gọn, tính theo ngày). Thẻ bấm "Quên" quay lại ngay trong lượt đó.
-- Mỗi cấp HSK 1–6 có hai đề: `src/data/exams/hskN.json` và `hskN-2.json`, kiểu dữ liệu ở `src/types/exam.ts`. Số câu, dạng câu và số phút từng phần theo tài liệu [cấu trúc HSK mới cấp 1–6](https://confucio.unimc.it/it/certificazioni/HSK16.pdf) của đơn vị tổ chức thi, áp dụng từ 2026, và khớp với đề mẫu HSK 3.0 cấp 1–4 và câu mẫu HSK 5–6 do đơn vị này công bố.
-- HSK 7–9 có một đề (`hsk7.json`, 98 câu, 5 phần: nghe, đọc, viết, dịch, nói). Số câu, dạng câu và số phút theo [đề mẫu chính thức](https://www.chinesetest.cn/userfiles/file/HSK/level7-9/HSK7-9.pdf). Khác đề thật ở chỗ phần dịch lấy tiếng Việt làm ngôn ngữ nguồn.
+- Mỗi cấp có hai đề: `src/data/exams/hskN.json` và `hskN-2.json`, kiểu dữ liệu ở `src/types/exam.ts`. Số câu, dạng câu và số phút từng phần theo tài liệu [cấu trúc HSK mới cấp 1–6](https://confucio.unimc.it/it/certificazioni/HSK16.pdf) của đơn vị tổ chức thi, áp dụng từ 2026, và khớp với đề mẫu HSK 3.0 cấp 1–4 và câu mẫu HSK 5–6 do đơn vị này công bố.
+- Mỗi đề HSK 7–9 (`hsk7.json`, `hsk7-2.json`) có 98 câu, 5 phần: nghe, đọc, viết, dịch, nói. Số câu, dạng câu và số phút theo [đề mẫu chính thức](https://www.chinesetest.cn/userfiles/file/HSK/level7-9/HSK7-9.pdf). Khác đề thật ở chỗ phần dịch lấy tiếng Việt làm ngôn ngữ nguồn.
 - Câu trả lời ngắn (`maxChars`) được chấm đúng khi trùng đáp án hoặc một cách viết trong `accept`; cách viết khác do người học tự chấm. Bài nói được ghi âm trong bộ nhớ trình duyệt, không lưu và không gửi đi đâu.
 - Câu hỏi được soạn riêng cho ứng dụng, không phải đề HSK chính thức. Số lần phát phần nghe và mốc 60% là lựa chọn của ứng dụng, tài liệu trên không nêu.
 - `{}` là chỗ trống. Pinyin chỉ in ở HSK 1–2. Câu viết tự do (`answer: null`) do người học tự chấm theo bài mẫu.
