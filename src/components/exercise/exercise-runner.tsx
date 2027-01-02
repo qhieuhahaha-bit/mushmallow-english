@@ -236,7 +236,7 @@ export function QuestionCard({
   const locked = graded !== null;
   const labelId = `q-${q.key}`;
   return (
-    <Card className={cn("gap-4", graded && (graded.correct ? "border-sage" : "border-blush"))}>
+    <Card className={cn("@container gap-4", graded && (graded.correct ? "border-sage" : "border-blush"))}>
       <div className="flex items-start gap-3">
         <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-lavender-soft text-sm font-semibold text-lavender-ink">
           {index}
@@ -396,7 +396,7 @@ function QuestionInput({
         <div
           role="radiogroup"
           aria-labelledby={labelId}
-          className={cn("grid gap-2", q.type === "tfng" || q.type === "ynng" ? "sm:grid-cols-3" : "sm:grid-cols-2")}
+          className={cn("grid gap-2", q.type === "tfng" || q.type === "ynng" ? "@md:grid-cols-3" : "@md:grid-cols-2")}
         >
           {q.options.map((o) => {
             const chosen = value === o.id;

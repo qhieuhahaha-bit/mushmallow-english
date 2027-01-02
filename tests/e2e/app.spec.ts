@@ -459,6 +459,21 @@ test("a school test keeps answers and flags after a reload and asks before submi
   await expect(page.getByRole("button", { name: "Nộp luôn" })).toBeHidden();
 });
 
+test("a school test keeps the passage on the left of its questions on a wide screen", async ({ page }) => {
+  await page.setViewportSize({ width: 1160, height: 760 });
+  await page.goto("/tests/g6-midterm-1");
+  const passage = page.getByRole("article", { name: "Bài đọc" }).last();
+  const last = passage.locator("xpath=..").getByRole("listitem").last();
+  await last.scrollIntoViewIfNeeded();
+  const [text, question] = [await passage.boundingBox(), await last.boundingBox()];
+  expect(text!.x + text!.width).toBeLessThan(question!.x);
+  await expect(passage).toBeInViewport({ ratio: 0.5 });
+  await page.getByRole("button", { name: "Bảng câu hỏi" }).click();
+  await page.getByRole("button", { name: "Câu 1, chưa làm" }).click();
+  await expect(page.getByRole("button", { name: "Câu 1, chưa làm" })).toBeHidden();
+  await expect(page.locator("[id^=exam-g6]").first()).toBeInViewport();
+});
+
 test("personal test pages ask guests to sign in", async ({ page }) => {
   await page.goto("/tests/history");
   await expect(page).toHaveURL(/\/login\?next=%2Ftests%2Fhistory/);

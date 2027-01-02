@@ -209,100 +209,111 @@ export function ExamGroup({
   const printed = section !== "listening";
   const { bank, example, fixed, heard } = group;
   const used = example?.answer ?? fixed?.option;
+  // On a wide screen a shared text stays on the left while its questions scroll on the right.
+  const beside = printed && !heard && Boolean(group.lines);
   const passageBlanks = group.questions.map(questionNumber);
 
   return (
-    <div className="grid gap-6">
+    <div className={cn("grid gap-6", beside && "lg:grid-cols-2 lg:items-start")}>
       {heard && group.lines && <HeardLines lines={group.lines} label="Nghe tài liệu" />}
-      {printed && !heard && group.lines && <PrintedLines lines={group.lines} blanks={passageBlanks} />}
-      {bank && <Bank options={bank} used={used} />}
-      {fixed && (
-        <p className="rounded-lg bg-muted px-4 py-3 font-medium">
-          Đoạn {optionLetter(fixed.option)} đứng sẵn ở vị trí thứ {fixed.place}.
-        </p>
-      )}
-      {example && (
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-lg bg-muted px-4 py-3 text-muted-foreground">
-          <span className="font-semibold">Ví dụ</span>
-          {example.glyph && <Glyph glyph={example.glyph} />}
-          <PrintedLines lines={example.lines} />
-          <span className="font-semibold text-foreground">Đáp án: {optionLetter(example.answer)}</span>
+      {beside && group.lines && (
+        <div className="lg:sticky lg:top-32 lg:max-h-[calc(100dvh-10rem)] lg:overflow-y-auto">
+          <PrintedLines lines={group.lines} blanks={passageBlanks} />
         </div>
       )}
-      {group.questions.map((question, i) => {
-        const value = answers[question.id];
-        const choose = (answer: number | string) => onAnswer(question.id, answer);
-        const text = typeof value === "string" ? value : "";
-        return (
-          <div
-            key={question.id}
-            id={question.id}
-            className={cn(
-              "scroll-my-36 rounded-lg",
-              bank && "border-t pt-4",
-              playing === question.id && group.questions.length > 1 && "bg-accent p-3",
-            )}
-          >
-            <p className="mb-2 font-semibold tabular-nums">
-              Câu {questionNumber(question)}
-              {part.kind === "order" && `: đoạn thứ ${fixed && i + 1 >= fixed.place ? i + 2 : i + 1}`}
-            </p>
-            <div className="grid grid-cols-1 gap-4">
-              {question.glyph && (
-                <div className="flex items-center gap-4">
-                  <Glyph glyph={question.glyph} />
-                  <PrintedLines
-                    lines={question.lines.map(({ pinyin, ...line }) => maskGlyph(line, pinyin, question))}
-                  />
-                </div>
-              )}
-              {heard && question.lines.length > 0 && <HeardLines lines={question.lines} label="Nghe câu hỏi" />}
-              {question.prompt && <PrintedText text={question.prompt} />}
-              {question.source && <p className="max-w-prose text-lg leading-relaxed">{question.source}</p>}
-              {question.chart && <ExamChart chart={question.chart} />}
-              {printed && !heard && !question.glyph && question.lines.length > 0 && (
-                <PrintedLines lines={question.lines} blanks={question.hint ? [question.hint] : undefined} />
-              )}
-              {question.scene && (
-                <div className="flex flex-wrap items-center gap-6">
-                  <Scene scene={question.scene} className="h-32 max-w-full rounded-lg border bg-background px-6 py-4" />
-                  {question.word && <PrintedText text={question.word} className="text-2xl" />}
-                </div>
-              )}
-              {question.scenes && <SceneStrip scenes={question.scenes} />}
-              {question.options && <Options question={question} chosen={value} onChoose={choose} />}
-              {bank && (
-                <LetterPicker question={question} count={bank.length} used={used} chosen={value} onChoose={choose} />
-              )}
-              {part.kind === "character" && (
-                <CharacterInput
-                  id={`${question.id}-input`}
-                  answer={String(question.answer)}
-                  value={text}
-                  onChange={choose}
-                />
-              )}
-              {part.kind === "speak" && (
-                <SpeakAnswer
-                  questionId={question.id}
-                  seconds={question.seconds ?? 60}
-                  answered={text !== ""}
-                  onChange={choose}
-                />
-              )}
-              {(question.maxChars || ["sentence", "essay", "translate"].includes(part.kind)) && (
-                <TextInput
-                  label={`Bài viết câu ${questionNumber(question)}`}
-                  value={text}
-                  minChars={question.minChars}
-                  maxChars={question.maxChars}
-                  onChange={choose}
-                />
-              )}
-            </div>
+      <div className="grid min-w-0 gap-6">
+        {bank && <Bank options={bank} used={used} />}
+        {fixed && (
+          <p className="rounded-lg bg-muted px-4 py-3 font-medium">
+            Đoạn {optionLetter(fixed.option)} đứng sẵn ở vị trí thứ {fixed.place}.
+          </p>
+        )}
+        {example && (
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 rounded-lg bg-muted px-4 py-3 text-muted-foreground">
+            <span className="font-semibold">Ví dụ</span>
+            {example.glyph && <Glyph glyph={example.glyph} />}
+            <PrintedLines lines={example.lines} />
+            <span className="font-semibold text-foreground">Đáp án: {optionLetter(example.answer)}</span>
           </div>
-        );
-      })}
+        )}
+        {group.questions.map((question, i) => {
+          const value = answers[question.id];
+          const choose = (answer: number | string) => onAnswer(question.id, answer);
+          const text = typeof value === "string" ? value : "";
+          return (
+            <div
+              key={question.id}
+              id={question.id}
+              className={cn(
+                "scroll-my-36 rounded-lg",
+                bank && "border-t pt-4",
+                playing === question.id && group.questions.length > 1 && "bg-accent p-3",
+              )}
+            >
+              <p className="mb-2 font-semibold tabular-nums">
+                Câu {questionNumber(question)}
+                {part.kind === "order" && `: đoạn thứ ${fixed && i + 1 >= fixed.place ? i + 2 : i + 1}`}
+              </p>
+              <div className="grid grid-cols-1 gap-4">
+                {question.glyph && (
+                  <div className="flex items-center gap-4">
+                    <Glyph glyph={question.glyph} />
+                    <PrintedLines
+                      lines={question.lines.map(({ pinyin, ...line }) => maskGlyph(line, pinyin, question))}
+                    />
+                  </div>
+                )}
+                {heard && question.lines.length > 0 && <HeardLines lines={question.lines} label="Nghe câu hỏi" />}
+                {question.prompt && <PrintedText text={question.prompt} />}
+                {question.source && <p className="max-w-prose text-lg leading-relaxed">{question.source}</p>}
+                {question.chart && <ExamChart chart={question.chart} />}
+                {printed && !heard && !question.glyph && question.lines.length > 0 && (
+                  <PrintedLines lines={question.lines} blanks={question.hint ? [question.hint] : undefined} />
+                )}
+                {question.scene && (
+                  <div className="flex flex-wrap items-center gap-6">
+                    <Scene
+                      scene={question.scene}
+                      className="h-32 max-w-full rounded-lg border bg-background px-6 py-4"
+                    />
+                    {question.word && <PrintedText text={question.word} className="text-2xl" />}
+                  </div>
+                )}
+                {question.scenes && <SceneStrip scenes={question.scenes} />}
+                {question.options && <Options question={question} chosen={value} onChoose={choose} />}
+                {bank && (
+                  <LetterPicker question={question} count={bank.length} used={used} chosen={value} onChoose={choose} />
+                )}
+                {part.kind === "character" && (
+                  <CharacterInput
+                    id={`${question.id}-input`}
+                    answer={String(question.answer)}
+                    value={text}
+                    onChange={choose}
+                  />
+                )}
+                {part.kind === "speak" && (
+                  <SpeakAnswer
+                    questionId={question.id}
+                    seconds={question.seconds ?? 60}
+                    answered={text !== ""}
+                    onChange={choose}
+                  />
+                )}
+                {(question.maxChars || ["sentence", "essay", "translate"].includes(part.kind)) && (
+                  <TextInput
+                    label={`Bài viết câu ${questionNumber(question)}`}
+                    value={text}
+                    minChars={question.minChars}
+                    maxChars={question.maxChars}
+                    onChange={choose}
+                  />
+                )}
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }
