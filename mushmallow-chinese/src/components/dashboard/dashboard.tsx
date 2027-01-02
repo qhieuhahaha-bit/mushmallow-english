@@ -112,6 +112,16 @@ export function Dashboard({ units, chapters }: { units: UnitOutline[]; chapters:
   return (
     <div className="grid gap-6">
       <ContinueCard progress={progress} units={units} />
+      {progress && progress.lastPath === null && (
+        <GuideLink
+          href="/kiem-tra-dau-vao"
+          guide={{
+            title: "Đã học một ít rồi?",
+            mark: "测",
+            summary: "Làm bài kiểm tra đầu vào để biết nên bắt đầu từ HSK mấy.",
+          }}
+        />
+      )}
       <MushroomCard progress={progress} />
       <DailyGoals progress={progress} />
       <StoryCard progress={progress} chapters={chapters} />
