@@ -2,6 +2,7 @@ import type { HandbookGuide, HandbookOutline } from "@/types/handbook";
 
 import customs from "./van-hoa.json";
 import dialogues from "./hoi-thoai.json";
+import situationDialogues from "./hoi-thoai-tinh-huong.json";
 import workDialogues from "./hoi-thoai-hoc-lam.json";
 import grammar from "./ngu-phap.json";
 import idioms from "./thanh-ngu.json";
@@ -38,6 +39,7 @@ export const HANDBOOK: HandbookGuide[] = [
   phrases,
   dialogues,
   workDialogues,
+  situationDialogues,
   listeningHsk1,
   listeningHsk2,
   listeningHsk3,
