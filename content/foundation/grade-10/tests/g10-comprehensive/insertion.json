@@ -87,7 +87,11 @@
         "reading.sentence_completion"
       ],
       "difficulty": 2,
-      "group": "Chọn cụm từ hoặc mệnh đề thích hợp cho mỗi chỗ trống"
+      "group": "Chọn cụm từ hoặc mệnh đề thích hợp cho mỗi chỗ trống",
+      "evidence": {
+        "ref": "A",
+        "quote": "The Rainbow Orchestra has forty young players, (1) ___."
+      }
     },
     {
       "key": "g10-comprehensive-q24",
@@ -104,7 +108,11 @@
       "skillTags": [
         "reading.sentence_completion"
       ],
-      "difficulty": 2
+      "difficulty": 2,
+      "evidence": {
+        "ref": "B",
+        "quote": "Then a boy from Laos started to play a simple tune, (2) ___."
+      }
     },
     {
       "key": "g10-comprehensive-q25",
@@ -121,7 +129,11 @@
       "skillTags": [
         "reading.sentence_completion"
       ],
-      "difficulty": 2
+      "difficulty": 2,
+      "evidence": {
+        "ref": "C",
+        "quote": "Players stay with local families, (3) ___."
+      }
     },
     {
       "key": "g10-comprehensive-q26",
@@ -138,7 +150,11 @@
       "skillTags": [
         "reading.sentence_completion"
       ],
-      "difficulty": 2
+      "difficulty": 2,
+      "evidence": {
+        "ref": "D",
+        "quote": "However, they say that the orchestra taught them (4) ___, and that this skill is useful in any job."
+      }
     }
   ]
 }

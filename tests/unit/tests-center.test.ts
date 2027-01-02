@@ -18,6 +18,8 @@ describe("Test Center content", () => {
         expect(t.questionCount).toBe(50);
         expect(t.partFiles.filter((e) => e.listening)).toHaveLength(2);
         expect(t.units?.length).toBeGreaterThan(0);
+        for (const q of t.partFiles.flatMap((e) => (e.passage || e.listening ? e.questions : [])))
+          expect(q.evidence, `${t.slug}: ${q.key} points at the text`).toBeDefined();
         const types = new Set(t.partFiles.flatMap((e) => e.questions.map((q) => q.type)));
         for (const type of ["odd_pronunciation", "odd_stress", "word_form", "sentence_transformation"] as const)
           expect(types.has(type), `${t.slug}: ${type}`).toBe(true);
