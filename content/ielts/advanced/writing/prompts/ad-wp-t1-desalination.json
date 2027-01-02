@@ -1,0 +1,45 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "advanced",
+  "slug": "ad-wp-t1-desalination",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: Turning seawater into drinking water",
+  "position": 44,
+  "text": "The diagram shows how seawater is turned into drinking water at a desalination plant.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "process",
+    "caption": "Producing drinking water from seawater",
+    "steps": [
+      "Seawater drawn in through underwater pipe",
+      "Large objects and sea life held back by screens",
+      "Water stored in settling tank; sand sinks to bottom",
+      "Fine particles removed by filters",
+      "Water forced at high pressure through membranes that hold back salt",
+      "About 45% leaves as fresh water; about 55% remains as very salty water",
+      "Salty water diluted and returned to sea",
+      "Minerals and chlorine added to fresh water",
+      "Drinking water stored in reservoir",
+      "Water pumped to homes and factories"
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

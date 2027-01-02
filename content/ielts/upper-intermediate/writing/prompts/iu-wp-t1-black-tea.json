@@ -1,0 +1,44 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "upper-intermediate",
+  "slug": "iu-wp-t1-black-tea",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: How black tea is made",
+  "position": 44,
+  "text": "The diagram shows the process by which black tea is produced, from the field to the shop.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "process",
+    "caption": "Producing black tea",
+    "steps": [
+      "Top two leaves and bud picked by hand or machine",
+      "Leaves taken to factory within a few hours",
+      "Leaves spread on trays to lose water (12–18 hours)",
+      "Soft leaves rolled by machine to break the cells",
+      "Leaves left in cool, damp room until they turn brown (1–3 hours)",
+      "Leaves dried with hot air (about 90°C)",
+      "Dry tea passed through sieves and sorted by size",
+      "Tea tasted and mixed by experts",
+      "Tea packed in bags or boxes and sent to shops"
+    ]
+  },
+  "target": {
+    "min": 170,
+    "max": 220
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}
