@@ -13,9 +13,13 @@ const wordsOf = (chapter: (typeof chapters)[number]) =>
   chapter.lines.flatMap((line) => line.tokens).filter((token): token is StoryWord => typeof token !== "string");
 
 describe("story", () => {
-  it("has one chapter for each lesson of the levels it covers", () => {
+  it("has one chapter for each lesson of the levels it covers, in HSK 7–9 for about ten lessons", () => {
     for (const { level, chapters: part } of STORY_PARTS) {
-      expect(part.map(({ lesson }) => lesson.order)).toEqual(getUnits(level).map((unit) => unit.order));
+      const orders = getUnits(level).map((unit) => unit.order);
+      const last = orders.at(-1)!;
+      expect(part.map(({ lesson }) => lesson.order)).toEqual(
+        level === 7 ? orders.filter((order) => order === last || (order % 10 === 0 && order + 10 <= last)) : orders,
+      );
     }
     expect(STORY_OUTLINE.map(({ number }) => number)).toEqual(STORY_OUTLINE.map((_, i) => i + 1));
   });
@@ -34,17 +38,21 @@ describe("story", () => {
     }
   });
 
-  it("uses at least two words of its lesson, and few from outside the levels read so far", () => {
+  it("uses words of its lessons, and few from outside the levels read so far", () => {
     for (const chapter of chapters) {
       const { level, order } = chapter.lesson;
       const units = HSK_LEVELS.filter((l) => l <= level).flatMap(getUnits);
       const known = new Set(units.flatMap((unit) => [...unit.words, ...unit.extra].map((word) => word.hanzi)));
       const used = new Set(wordsOf(chapter).map((word) => word.hanzi));
-      const unit = getUnits(level).find((u) => u.order === order)!;
-      const taught = [...unit.words, ...unit.extra].filter((word) => used.has(word.hanzi));
-      expect(taught.length, `chapter ${chapter.number}`).toBeGreaterThanOrEqual(2);
+      const before =
+        chapters.findLast(({ lesson }) => lesson.level === level && lesson.order < order)?.lesson.order ?? 0;
+      const own = getUnits(level).filter((u) => u.order > before && u.order <= order);
+      const taught = own.flatMap((u) => [...u.words, ...u.extra]).filter((word) => used.has(word.hanzi));
+      expect(taught.length, `chapter ${chapter.number}`).toBeGreaterThanOrEqual(level === 7 ? 4 : 2);
       const outside = wordsOf(chapter).filter((word) => word.isAhead && !known.has(word.hanzi));
-      expect(new Set(outside.map((word) => word.hanzi)).size, `chapter ${chapter.number}`).toBeLessThanOrEqual(5);
+      expect(new Set(outside.map((word) => word.hanzi)).size, `chapter ${chapter.number}`).toBeLessThanOrEqual(
+        level === 7 ? 8 : 5,
+      );
     }
   });
 

@@ -85,7 +85,7 @@ Xem [docs/THEM-TU-VUNG.md](docs/THEM-TU-VUNG.md).
 
 ## Truyện
 
-- Mỗi cấp một phần, ở `src/data/stories/hskN.json`; nhân vật và tên riêng ở `cast.json`. Mỗi câu là danh sách `[chữ, pinyin]`, dấu câu để riêng. Nghĩa lấy từ kho từ vựng; nghĩa khác theo ngữ cảnh thì ghi thêm phần tử thứ ba, hoặc ở `glossary` cho cả phần. Từ nào không có nghĩa thì build sẽ báo lỗi.
+- Mỗi cấp một phần, mỗi bài một chương (HSK 7–9: khoảng mười bài một chương, ghi số của bài cuối), ở `src/data/stories/hskN.json`; nhân vật và tên riêng ở `cast.json`. Mỗi câu là danh sách `[chữ, pinyin]`, dấu câu để riêng. Nghĩa lấy từ kho từ vựng; nghĩa khác theo ngữ cảnh thì ghi thêm phần tử thứ ba, hoặc ở `glossary` cho cả phần. Từ nào không có nghĩa thì build sẽ báo lỗi.
 
 ## Quy ước
 

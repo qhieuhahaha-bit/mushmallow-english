@@ -12,7 +12,7 @@ export default function Page() {
     <>
       <PageHeader
         title={STORY_TITLE}
-        description="Truyện dài kỳ về cô du học sinh Việt Nam và chú mèo hay nằm trên sách. Mỗi chương đi cùng một bài học."
+        description="Truyện dài kỳ về cô du học sinh Việt Nam và chú mèo hay nằm trên sách. Mỗi chương đi cùng một bài học; ở HSK 7–9 là khoảng mười bài."
       />
       <div className="grid gap-10">
         {STORY_PARTS.map((part, i) => (

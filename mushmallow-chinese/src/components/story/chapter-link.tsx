@@ -6,7 +6,7 @@ import { chapterHref } from "@/lib/routes";
 import type { StoryOutline } from "@/types/story";
 
 /** Leads to a chapter of the story from a lesson or the home page. */
-export function ChapterLink({ chapter, label }: { chapter: StoryOutline; label?: string }) {
+export function ChapterLink({ chapter, label }: { chapter: StoryOutline; label: string }) {
   return (
     <Link
       href={chapterHref(chapter)}
@@ -14,7 +14,7 @@ export function ChapterLink({ chapter, label }: { chapter: StoryOutline; label?:
     >
       <GridMark char="猫" />
       <span className="min-w-0 flex-1">
-        <span className="block text-sm text-muted-foreground">{label ?? "Đọc truyện dùng từ của bài này"}</span>
+        <span className="block text-sm text-muted-foreground">{label}</span>
         <span className="block text-lg font-semibold">
           Chương {chapter.number}. {chapter.titleVi}{" "}
           {/* Hidden while a character is being written from memory: it may be the answer. */}
