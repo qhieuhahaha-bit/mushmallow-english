@@ -314,7 +314,13 @@ export function ExamResult({ exam, run }: { exam: MockExam; run: ExamRun }) {
               <h3 className="mb-3 text-lg font-semibold">{SECTION_TITLES[section.id]}</h3>
               <div className="grid grid-cols-1 gap-3">
                 {cards.map(({ group, shown }) => (
-                  <article key={shown[0]?.id} className="grid grid-cols-1 gap-6 rounded-xl border bg-card p-4 sm:p-6">
+                  <article
+                    key={shown[0]?.id}
+                    className={cn(
+                      "grid grid-cols-1 gap-6 rounded-xl border bg-card p-4 sm:p-6",
+                      group.lines && "lg:grid-cols-2 lg:items-start",
+                    )}
+                  >
                     {group.lines && (
                       <ReadText
                         lines={group.lines}
@@ -326,9 +332,11 @@ export function ExamResult({ exam, run }: { exam: MockExam; run: ExamRun }) {
                         })}
                       />
                     )}
-                    {shown.map((question) => (
-                      <QuestionReview key={question.id} exam={exam} run={run} group={group} question={question} />
-                    ))}
+                    <div className="grid min-w-0 grid-cols-1 gap-6">
+                      {shown.map((question) => (
+                        <QuestionReview key={question.id} exam={exam} run={run} group={group} question={question} />
+                      ))}
+                    </div>
                   </article>
                 ))}
               </div>

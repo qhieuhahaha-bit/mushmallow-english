@@ -14,7 +14,7 @@ import { speak } from "@/lib/speech";
 import { cn } from "@/lib/utils";
 
 import { gradeSet, QuestionPaper, usePractice } from "./practice";
-import type { EvidenceHandle } from "./reading-view";
+import { type EvidenceHandle, SIDE_PANEL } from "./reading-view";
 import { StudyNotes } from "./study-notes";
 
 const SPEEDS = [0.75, 0.9, 1, 1.15] as const;
@@ -36,14 +36,16 @@ export function ListeningPlayer({
   listening,
   graded,
   aside,
-  inline = false,
+  lockTranscript = false,
+  className,
   ref,
 }: {
   listening: Listening;
   graded: boolean;
   aside?: ReactNode;
-  /** In a one-page school test: scrolls with the page, and the transcript opens only after submitting. */
-  inline?: boolean;
+  /** In a school test the transcript opens only after submitting. */
+  lockTranscript?: boolean;
+  className?: string;
   ref?: Ref<EvidenceHandle>;
 }) {
   const supported = useSpeechSupported();
@@ -59,7 +61,7 @@ export function ListeningPlayer({
   const segments = listening.segments;
   // When the voice cannot play, reading the transcript is the only way to do the part.
   const [failed, setFailed] = useState(false);
-  const locked = inline && !graded && supported && !failed;
+  const locked = lockTranscript && !graded && supported && !failed;
 
   const starts: number[] = [];
   segments.reduce((t, seg, i) => {
@@ -131,10 +133,7 @@ export function ListeningPlayer({
   return (
     <section
       aria-label="Bài nghe"
-      className={cn(
-        "min-w-0 space-y-4 rounded-xl border bg-card p-5",
-        !inline && "lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto",
-      )}
+      className={cn("min-w-0 space-y-4 rounded-xl border bg-card p-5", SIDE_PANEL, className)}
     >
       <div className="flex flex-wrap items-start justify-between gap-2">
         <p className="text-sm leading-relaxed text-muted-foreground">{listening.contextVi}</p>

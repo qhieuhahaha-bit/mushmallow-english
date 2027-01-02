@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 
 import { ListeningPlayer } from "./listening-view";
 import { PaperBody } from "./practice";
-import { type EvidenceHandle, PassagePanel } from "./reading-view";
+import { type EvidenceHandle, PassagePanel, SIDE_PANEL_UNDER_BAR } from "./reading-view";
 import { StudyNotes } from "./study-notes";
 
 export interface TestPart {
@@ -107,8 +107,18 @@ function TestSitting({ slug, parts, timeLimitMin }: { slug: string; parts: TestP
       </div>
 
       <div className="grid gap-6 lg:grid-cols-2 lg:items-start" role="tabpanel" aria-label={partName(part)}>
-        {part.passage && <PassagePanel key={part.slug} ref={panel} passage={part.passage} />}
-        {part.listening && <ListeningPlayer key={part.slug} ref={panel} listening={part.listening} graded={graded} />}
+        {part.passage && (
+          <PassagePanel key={part.slug} ref={panel} passage={part.passage} className={SIDE_PANEL_UNDER_BAR} />
+        )}
+        {part.listening && (
+          <ListeningPlayer
+            key={part.slug}
+            ref={panel}
+            listening={part.listening}
+            graded={graded}
+            className={SIDE_PANEL_UNDER_BAR}
+          />
+        )}
         <section aria-labelledby="question-paper" className="min-w-0 space-y-4 rounded-xl border bg-card p-5">
           <h2 id="question-paper" className="font-semibold">
             {partName(part)} · Questions {starts[active]}–{end}

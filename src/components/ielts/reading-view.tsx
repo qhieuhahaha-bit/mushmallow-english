@@ -24,6 +24,11 @@ function WithQuote({ text, quote }: { text: string; quote: string | null }) {
   );
 }
 
+/** Keeps the text or the player in view, scrolling on its own, beside the questions. */
+export const SIDE_PANEL = "lg:sticky lg:top-20 lg:max-h-[calc(100dvh-6rem)] lg:overflow-y-auto";
+/** The same under the sticky bar of a test. */
+export const SIDE_PANEL_UNDER_BAR = "lg:top-38 lg:max-h-[calc(100dvh-10.5rem)]";
+
 export type EvidenceHandle = { show: (e: Evidence) => void; clear: () => void };
 
 /**
@@ -33,10 +38,14 @@ export type EvidenceHandle = { show: (e: Evidence) => void; clear: () => void };
 export function PassagePanel({
   passage,
   aside,
+  heading: Heading = "h2",
+  className,
   ref,
 }: {
   passage: Passage;
   aside?: ReactNode;
+  heading?: "h2" | "h3";
+  className?: string;
   ref?: Ref<EvidenceHandle>;
 }) {
   const [evidence, setEvidence] = useState<Evidence | null>(null);
@@ -54,12 +63,14 @@ export function PassagePanel({
       lang="en"
       aria-label="Bài đọc"
       data-highlightable
-      className="space-y-4 rounded-xl border bg-card p-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto"
+      className={cn("space-y-4 rounded-xl border bg-card p-5", SIDE_PANEL, className)}
     >
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 className="font-serif text-2xl font-semibold">{passage.title}</h2>
-        {aside}
-      </div>
+      {(passage.title || aside) && (
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          {passage.title && <Heading className="font-serif text-2xl font-semibold">{passage.title}</Heading>}
+          {aside}
+        </div>
+      )}
       {passage.introVi && (
         <p lang="vi" className="text-sm text-muted-foreground">
           {passage.introVi}
