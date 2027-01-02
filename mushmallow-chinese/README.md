@@ -51,11 +51,14 @@ Code tự ghép đường dẫn (ngoài `Link` của Next.js) phải thêm `NEXT
 - [x] Nội dung HSK 5 (đủ 1.600 từ, 100 bài)
 - [x] Nội dung HSK 6 (đủ 1.800 từ, 96 bài)
 - [x] Nội dung HSK 7–9: đủ 5.600/5.600 từ, 311 bài (trong mã nguồn là cấp 7)
-- [x] 3.741 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
+- [x] 4.683 từ mở rộng theo chủ đề từng bài, cùng trái nghĩa, gần nghĩa, lượng từ và từ cùng chữ
 - [x] 4 trò chơi, nhiệm vụ hằng ngày, điểm và huy hiệu
 - [x] Cây nấm đồng hành lớn theo tổng số ngày đã học (`src/lib/mushroom.ts`, lời nói ở `src/data/mushroom.json`)
-- [x] Truyện dài kỳ 355 chương đi cùng HSK 1–6
-- [x] Cẩm nang 23 chủ đề: mẹo Hán Việt, lỗi hay mắc, từ dễ nhầm, lượng từ, ngữ pháp, 100 câu luyện ngữ pháp theo cấp, mẫu câu, 20 hội thoại tình huống, 48 câu luyện nghe, 20 bài luyện đọc theo cấp, thành ngữ, văn hóa, khẩu ngữ
+- [x] Truyện dài kỳ 386 chương đi cùng HSK 1–9
+- [x] Tra từ (`src/lib/dictionary.ts`): tìm bằng chữ Hán, pinyin, tiếng Việt hoặc Hán Việt trong mọi từ của app
+- [x] Sổ câu sai: câu làm sai ở bài học, cẩm nang và thi thử, làm đúng lại thì tự rời sổ (`src/data/questions.ts`)
+- [x] Kiểm tra đầu vào: tối đa 32 câu, gợi ý cấp nên bắt đầu (`src/lib/placement.ts`)
+- [x] Cẩm nang 24 chủ đề: mẹo Hán Việt, lỗi hay mắc, từ dễ nhầm, lượng từ, ngữ pháp, 100 câu luyện ngữ pháp theo cấp, mẫu câu, 32 hội thoại tình huống có chế độ nhập vai, 48 câu luyện nghe, 20 bài luyện đọc theo cấp, thành ngữ, văn hóa, khẩu ngữ
 - [x] Đồng bộ giữa các thiết bị bằng tài khoản dùng chung với Mushmallow English. Cách bật: `docs/DONG-BO.md`
 - [x] Giai đoạn 5: kiểm tra tổng thể
 

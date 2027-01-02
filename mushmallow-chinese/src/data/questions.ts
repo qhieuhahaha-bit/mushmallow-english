@@ -29,8 +29,12 @@ export type SavedQuestion = {
 function* practiceQuestions(): Generator<SavedQuestion> {
   for (const unit of HSK_LEVELS.flatMap(getUnits)) {
     const from = { source: `${levelName(unit.level)}, bài ${unit.order}: ${unit.title}`, href: unitHref(unit) };
-    for (const pool of [unit.words, unit.extra]) {
-      for (const word of pool) {
+    const pools = [
+      [unit.words, unit.words],
+      [unit.extra, [...unit.extra, ...unit.words]],
+    ] as const;
+    for (const [asked, pool] of pools) {
+      for (const word of asked) {
         for (const type of ["meaning", "listening"] as const) {
           const build = (random: () => number) => makeChoice(type, word, pool, random);
           yield { ...from, id: `${type}-${word.id}`, kind: "practice", needsVoice: type === "listening", build };

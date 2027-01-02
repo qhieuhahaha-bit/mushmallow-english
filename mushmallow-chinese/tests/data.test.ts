@@ -47,11 +47,12 @@ describe("curriculum data", () => {
     }
   });
 
-  it("adds extra words to every unit of HSK 1–6, none of them from the list of its own level or an earlier one", () => {
+  it("adds extra words to every unit, none of them from the list of its own level or an earlier one", () => {
     const taughtAt = new Map(units.toReversed().flatMap((u) => u.words.map((w) => [w.hanzi, u.level] as const)));
     const extra = units.flatMap((u) => u.extra);
     for (const unit of units) {
-      if (unit.level <= 6) expect(unit.extra.length, unit.id).toBeGreaterThanOrEqual(8);
+      // The 311 units of HSK 7–9 are short, so they take fewer.
+      expect(unit.extra.length, unit.id).toBeGreaterThanOrEqual(unit.level <= 6 ? 8 : 3);
       for (const word of unit.extra) expect(word.id.startsWith(`plus${unit.level}-`), word.id).toBe(true);
     }
     const repeated = units.flatMap((u) => u.extra.filter((w) => (taughtAt.get(w.hanzi) ?? Infinity) <= u.level));

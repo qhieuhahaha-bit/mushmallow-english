@@ -90,9 +90,10 @@ export function buildSession(
       .slice(0, count)
       .map((word) => makeChoice(type, word, unit.words, random));
 
+  // A unit may have as few as three extra words, too few to fill the options by themselves.
   const extra = shuffle(unit.extra, random)
     .slice(0, EXTRA_COUNT)
-    .map((word) => makeChoice("meaning", word, unit.extra, random));
+    .map((word) => makeChoice("meaning", word, [...unit.extra, ...unit.words], random));
 
   return [
     ...choice("meaning", MEANING_COUNT),
