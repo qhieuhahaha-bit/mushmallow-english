@@ -54,7 +54,12 @@ export default async function UnitPage({ params }: PageProps<"/hsk/[level]/[unit
         <VoiceNotice />
       </div>
       <Lesson key={unit.id} unit={unit} notes={getUnitNotes(unit)} next={next} />
-      {chapter && <ChapterLink chapter={chapter} />}
+      {chapter && (
+        <ChapterLink
+          chapter={chapter}
+          label={unit.level === 7 ? "Đọc truyện dùng từ của các bài vừa học" : "Đọc truyện dùng từ của bài này"}
+        />
+      )}
     </>
   );
 }

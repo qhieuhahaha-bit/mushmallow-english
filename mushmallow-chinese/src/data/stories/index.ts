@@ -6,6 +6,7 @@ import hsk3 from "@/data/stories/hsk3.json";
 import hsk4 from "@/data/stories/hsk4.json";
 import hsk5 from "@/data/stories/hsk5.json";
 import hsk6 from "@/data/stories/hsk6.json";
+import hsk7 from "@/data/stories/hsk7.json";
 import { WORDS } from "@/data/words";
 import type { HskLevel } from "@/types/content";
 import type { StoryChapter, StoryOutline, StoryPart, StoryToken } from "@/types/story";
@@ -16,7 +17,7 @@ export const STORY_TITLE = "Linh và Nấm";
 type SourceToken = string | string[];
 
 interface SourceChapter {
-  /** The lesson it goes with. */
+  /** The lesson it goes with, or the last of them. */
   order: number;
   title: SourceToken[];
   titleVi: string;
@@ -34,7 +35,7 @@ interface Source {
   chapters: SourceChapter[];
 }
 
-/** One part for each level, one chapter for each lesson. */
+/** One part for each level, one chapter for each lesson; from HSK 7 on, one for about ten lessons. */
 const SOURCES: Source[] = [
   {
     level: 1,
@@ -73,6 +74,13 @@ const SOURCES: Source[] = [
     summary:
       "Chiếc radio cũ kể chuyện một chú rùa nhỏ rồi im bặt giữa chừng. Viên Viên bốn tuổi nhất định phải biết hồi kết.",
     ...hsk6,
+  },
+  {
+    level: 7,
+    title: "Con Nấm thứ chín",
+    summary:
+      "Sau bức tường hiệu sách có một căn phòng bị bỏ quên, trên tường vẽ tám chú mèo trắng đều tên Nấm. Ô thứ chín để trống.",
+    ...hsk7,
   },
 ];
 
