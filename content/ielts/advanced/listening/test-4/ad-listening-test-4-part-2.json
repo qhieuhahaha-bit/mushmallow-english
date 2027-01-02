@@ -1,0 +1,464 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "advanced",
+  "slug": "ad-listening-test-4-part-2",
+  "title": "Part 2: First Day on the Dig",
+  "focus": "listening",
+  "position": 52,
+  "instructions": "Part của đề thi thử, độ khó và cấu trúc theo đề IELTS thật. Đọc trước câu hỏi và chỉ nghe một lần.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Nhà khảo cổ học hướng dẫn nhóm tình nguyện viên mới tại khu khai quật.",
+    "speakers": [
+      {
+        "id": "speaker",
+        "name": "Dr Fiona Lennox (archaeologist)",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "speaker",
+        "text": "Good morning, and congratulations on finding us. I know that the track isn't marked. I'm Fiona Lennox, and I'm directing the excavation here at Thornbury Hill. Before anyone picks up a trowel, I'd like to tell you what we're looking for, and then walk you through the site plan."
+      },
+      {
+        "id": "s2",
+        "speaker": "speaker",
+        "text": "We've known since the nineteen thirties that there was something on this hill, when a farmer ploughed up some Roman tiles. For decades the accepted view was that it had been a fort, chiefly because of its position. We no longer believe that. There isn't a trace of the ditches that you'd expect, and we've found no weapons whatsoever."
+      },
+      {
+        "id": "s3",
+        "speaker": "speaker",
+        "text": "What we have found is rather more domestic. In the first season we uncovered a painted wall, which tells us that the owners had money to spend. And last summer, in the final week, as always seems to happen, a student came across a row of small ovens. They're far too numerous for one household. So we now think of this as a large country house whose owners were producing something for sale, most likely bread or malt for beer."
+      },
+      {
+        "id": "s4",
+        "speaker": "speaker",
+        "text": "I'm asked every year what we hope to achieve in the time remaining. We've funding for one more season after this. We should love to excavate the whole hill, but that would take about forty years. Nor, I'm sorry to say, can we put up a building over the remains so that the public can visit. So we've set ourselves two aims. One is to establish when the house was abandoned, for which we need coins, or wood that can be dated. The other is to find out how far the building extends to the north, because at the moment the walls simply disappear under the trees."
+      },
+      {
+        "id": "s5",
+        "speaker": "speaker",
+        "text": "Now, if you'd all look at the plan. North is at the top. We're standing at the entrance, which is at the bottom, in the south-west corner. A track runs from here along the southern edge to the car park, in the south-east. And from the entrance another path heads north, up the western side of the site. The house itself, or what's left of it, is the large rectangle in the centre."
+      },
+      {
+        "id": "s6",
+        "speaker": "speaker",
+        "text": "I'll begin with what matters most. The finds hut is where everything that you dig up must be taken at the end of each session, however dull it looks. Go up the path from the entrance, and it's the first thing that you'll come to, on your right, between the path and the house."
+      },
+      {
+        "id": "s7",
+        "speaker": "speaker",
+        "text": "If you carry on up the same path to the far end, you'll find the tool store in the north-west corner. It's locked at night, so please have everything back by five."
+      },
+      {
+        "id": "s8",
+        "speaker": "speaker",
+        "text": "The ovens I mentioned aren't inside the house, as you might suppose, but immediately behind it, that's to say just beyond the northern wall, about halfway along. We've put up a white tent over them to keep the rain off. Kindly don't walk on the ground there."
+      },
+      {
+        "id": "s9",
+        "speaker": "speaker",
+        "text": "The area where most of you will be working this week is the new trench. It's to the east of the house, and runs parallel to its eastern wall. We opened it only ten days ago, and we've high hopes of it."
+      },
+      {
+        "id": "s10",
+        "speaker": "speaker",
+        "text": "As for the heap of earth, or spoil heap, as we call it, everything that comes out of the trench goes onto that, once it's been sieved. You'll be pushing a good many wheelbarrows, so it's as near as we could safely put it. Go past the trench, and it's against the eastern fence."
+      },
+      {
+        "id": "s11",
+        "speaker": "speaker",
+        "text": "Lastly, and I've learned not to forget this, the kitchen tent. It used to be next to the car park, until we discovered that visitors were helping themselves to our biscuits. So it's now on the southern side of the house, between the house and the track. We break for coffee at eleven."
+      },
+      {
+        "id": "s12",
+        "speaker": "speaker",
+        "text": "One word about photographs. Take as many as you like of each other, but please don't post pictures of finds online until we've announced them ourselves. Two years ago we had people with metal detectors here within a day. Right, let's get you some gloves."
+      }
+    ]
+  },
+  "map": {
+    "title": "Plan of the Thornbury Hill site",
+    "description": "Plan with north at the top. The entrance is at the bottom, in the south-west corner. A track runs east from the entrance along the southern edge to the car park in the south-east. A path runs north from the entrance up the western side. The remains of the Roman house are the large rectangle in the centre. A fence runs along the eastern side. Eight places are marked with letters A to H.",
+    "height": 78,
+    "north": true,
+    "lines": [
+      {
+        "kind": "road",
+        "width": 4,
+        "points": [
+          [
+            8,
+            70
+          ],
+          [
+            78,
+            70
+          ]
+        ]
+      },
+      {
+        "kind": "road",
+        "width": 3,
+        "points": [
+          [
+            8,
+            70
+          ],
+          [
+            8,
+            14
+          ]
+        ]
+      },
+      {
+        "kind": "path",
+        "width": 1,
+        "points": [
+          [
+            97,
+            18
+          ],
+          [
+            97,
+            76
+          ]
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "kind": "building",
+        "x": 34,
+        "y": 28,
+        "w": 32,
+        "h": 20
+      },
+      {
+        "kind": "paved",
+        "x": 78,
+        "y": 64,
+        "w": 17,
+        "h": 11
+      }
+    ],
+    "labels": [
+      {
+        "text": "Roman house",
+        "x": 50,
+        "y": 39
+      },
+      {
+        "text": "Entrance",
+        "x": 11,
+        "y": 76
+      },
+      {
+        "text": "Car park",
+        "x": 86.5,
+        "y": 70.5
+      },
+      {
+        "text": "Fence",
+        "x": 90,
+        "y": 24
+      }
+    ],
+    "markers": [
+      {
+        "letter": "A",
+        "x": 10,
+        "y": 8
+      },
+      {
+        "letter": "B",
+        "x": 50,
+        "y": 21
+      },
+      {
+        "letter": "C",
+        "x": 21,
+        "y": 25
+      },
+      {
+        "letter": "D",
+        "x": 73,
+        "y": 38,
+        "h": 18
+      },
+      {
+        "letter": "E",
+        "x": 90,
+        "y": 38
+      },
+      {
+        "letter": "F",
+        "x": 21,
+        "y": 55
+      },
+      {
+        "letter": "G",
+        "x": 50,
+        "y": 58
+      },
+      {
+        "letter": "H",
+        "x": 76,
+        "y": 12
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "excavation",
+        "pos": "n",
+        "ipa": "/ˌekskəˈveɪʃn/",
+        "meaningVi": "cuộc khai quật",
+        "example": {
+          "ref": "s1",
+          "quote": "I'm directing the excavation here"
+        }
+      },
+      {
+        "term": "abandon",
+        "pos": "v",
+        "ipa": "/əˈbændən/",
+        "meaningVi": "bỏ hoang",
+        "example": {
+          "ref": "s4",
+          "quote": "when the house was abandoned"
+        }
+      },
+      {
+        "term": "numerous",
+        "pos": "adj",
+        "ipa": "/ˈnjuːmərəs/",
+        "meaningVi": "nhiều",
+        "example": {
+          "ref": "s3",
+          "quote": "They're far too numerous for one household"
+        }
+      },
+      {
+        "term": "parallel",
+        "pos": "adj",
+        "ipa": "/ˈpærəlel/",
+        "meaningVi": "song song",
+        "example": {
+          "ref": "s9",
+          "quote": "runs parallel to its eastern wall"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "however + adj + S + V",
+        "explanationVi": "Dù … đến đâu.",
+        "example": {
+          "ref": "s6",
+          "quote": "however dull it looks"
+        },
+        "moreEn": "However tired he is, he never complains.",
+        "mistakeVi": "Tính từ đứng ngay sau however."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo cấu trúc IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t4l-ad-l2-01",
+      "type": "multi_select",
+      "prompt": "Which TWO things have been found on the site so far?",
+      "options": [
+        "a number of weapons",
+        "protective ditches",
+        "signs of wealth",
+        "a collection of coins",
+        "equipment for preparing food or drink"
+      ],
+      "answer": "signs of wealth",
+      "explanationVi": "Trong bài: “we uncovered a painted wall, which tells us that the owners had money to spend”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s3",
+        "quote": "we uncovered a painted wall, which tells us that the owners had money to spend"
+      },
+      "difficulty": 4,
+      "group": "Questions 11 and 12: Choose TWO letters, A–E."
+    },
+    {
+      "key": "t4l-ad-l2-02",
+      "type": "multi_select",
+      "prompt": "Which TWO things have been found on the site so far?",
+      "options": [
+        "a number of weapons",
+        "protective ditches",
+        "signs of wealth",
+        "a collection of coins",
+        "equipment for preparing food or drink"
+      ],
+      "answer": "equipment for preparing food or drink",
+      "explanationVi": "Lò nướng để làm bánh mì hoặc mạch nha. Trong bài: “a student came across a row of small ovens”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s3",
+        "quote": "a student came across a row of small ovens"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t4l-ad-l2-03",
+      "type": "multi_select",
+      "prompt": "Which TWO aims does the team have for the remaining time?",
+      "options": [
+        "to open the remains to the public",
+        "to learn the full size of the house",
+        "to find out when people left the house",
+        "to excavate the entire hill",
+        "to discover who the owners were"
+      ],
+      "answer": "to find out when people left the house",
+      "explanationVi": "Trong bài: “establish when the house was abandoned”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s4",
+        "quote": "establish when the house was abandoned"
+      },
+      "difficulty": 4,
+      "group": "Questions 13 and 14: Choose TWO letters, A–E."
+    },
+    {
+      "key": "t4l-ad-l2-04",
+      "type": "multi_select",
+      "prompt": "Which TWO aims does the team have for the remaining time?",
+      "options": [
+        "to open the remains to the public",
+        "to learn the full size of the house",
+        "to find out when people left the house",
+        "to excavate the entire hill",
+        "to discover who the owners were"
+      ],
+      "answer": "to learn the full size of the house",
+      "explanationVi": "Trong bài: “find out how far the building extends to the north”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s4",
+        "quote": "find out how far the building extends to the north"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t4l-ad-l2-05",
+      "type": "map_labelling",
+      "prompt": "finds hut",
+      "answer": "F",
+      "explanationVi": "Đi lên phía bắc thì bên phải là phía đông. Trong bài: “it's the first thing that you'll come to, on your right, between the path and the house”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s6",
+        "quote": "it's the first thing that you'll come to, on your right, between the path and the house"
+      },
+      "difficulty": 4,
+      "group": "Questions 15–20: Label the plan. Write the correct letter, A–H."
+    },
+    {
+      "key": "t4l-ad-l2-06",
+      "type": "map_labelling",
+      "prompt": "tool store",
+      "answer": "A",
+      "explanationVi": "Trong bài: “you'll find the tool store in the north-west corner”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s7",
+        "quote": "you'll find the tool store in the north-west corner"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t4l-ad-l2-07",
+      "type": "map_labelling",
+      "prompt": "ovens",
+      "answer": "B",
+      "explanationVi": "Trong bài: “just beyond the northern wall, about halfway along”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s8",
+        "quote": "just beyond the northern wall, about halfway along"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t4l-ad-l2-08",
+      "type": "map_labelling",
+      "prompt": "new trench",
+      "answer": "D",
+      "explanationVi": "Trong bài: “It's to the east of the house, and runs parallel to its eastern wall”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s9",
+        "quote": "It's to the east of the house, and runs parallel to its eastern wall"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t4l-ad-l2-09",
+      "type": "map_labelling",
+      "prompt": "spoil heap",
+      "answer": "E",
+      "explanationVi": "Trong bài: “Go past the trench, and it's against the eastern fence”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s10",
+        "quote": "Go past the trench, and it's against the eastern fence"
+      },
+      "difficulty": 4
+    },
+    {
+      "key": "t4l-ad-l2-10",
+      "type": "map_labelling",
+      "prompt": "kitchen tent",
+      "answer": "G",
+      "explanationVi": "Trong bài: “on the southern side of the house, between the house and the track”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s11",
+        "quote": "on the southern side of the house, between the house and the track"
+      },
+      "difficulty": 4
+    }
+  ]
+}

@@ -18,12 +18,12 @@ const { bundle } = validateContent(loadContentFiles(join(process.cwd(), "content
 const mock = { listening: "l", reading: "r", writing: ["w1", "w2"], speaking: ["s1", "s2", "s3"] };
 
 describe("full mocks", () => {
-  it("gives each IELTS level three mocks that share no part", () => {
+  it("gives each IELTS level four mocks that share no part", () => {
     for (const level of ["beginner", "intermediate", "upper-intermediate", "advanced"]) {
       const mocks = bundle.mocks.filter((m) => m.level === level);
-      expect(mocks).toHaveLength(3);
+      expect(mocks).toHaveLength(4);
       const parts = mocks.flatMap((m) => [m.listening, m.reading, ...m.writing, ...m.speaking]);
-      expect(new Set(parts).size).toBe(21);
+      expect(new Set(parts).size).toBe(28);
     }
   });
 

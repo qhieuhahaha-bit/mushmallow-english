@@ -1,0 +1,61 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "prompt",
+  "level": "intermediate",
+  "slug": "ii-wp-t1-family-budget",
+  "skill": "writing",
+  "task": "task1",
+  "title": "Task 1: How families spent their money",
+  "position": 44,
+  "text": "The pie charts show how the average family in one country spent its money in 1985 and in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nYou should spend about 20 minutes on this task. Write at least 150 words.",
+  "visual": {
+    "type": "pie",
+    "caption": "Average family spending in one country",
+    "unit": "%",
+    "headers": [
+      "Use",
+      "1985",
+      "2020"
+    ],
+    "rows": [
+      [
+        "Food",
+        "38",
+        "20"
+      ],
+      [
+        "Housing",
+        "24",
+        "40"
+      ],
+      [
+        "Transport",
+        "16",
+        "18"
+      ],
+      [
+        "Other",
+        "22",
+        "22"
+      ]
+    ]
+  },
+  "target": {
+    "min": 150,
+    "max": 200
+  },
+  "timeLimitMin": 20,
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài viết gốc do Claude soạn cho Mushmallow, không trích từ đề thi thật"
+      },
+      {
+        "title": "IELTS – mô tả định dạng bài thi và tiêu chí chấm công khai",
+        "url": "https://ielts.org/"
+      }
+    ]
+  }
+}

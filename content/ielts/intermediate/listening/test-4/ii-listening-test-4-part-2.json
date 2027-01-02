@@ -1,0 +1,468 @@
+{
+  "$comment": "Bản nháp AI, chờ chủ dự án duyệt.",
+  "kind": "exercise",
+  "level": "intermediate",
+  "slug": "ii-listening-test-4-part-2",
+  "title": "Part 2: Welcome to the Greenfield Festival",
+  "focus": "listening",
+  "position": 52,
+  "instructions": "Part của đề thi thử, độ khó và cấu trúc theo đề IELTS thật. Đọc trước câu hỏi và chỉ nghe một lần.",
+  "timeLimitMin": 12,
+  "listening": {
+    "section": 2,
+    "contextVi": "Người tổ chức lễ hội âm nhạc hướng dẫn các tình nguyện viên trước ngày mở cửa.",
+    "speakers": [
+      {
+        "id": "speaker",
+        "name": "Priya (festival organiser)",
+        "gender": "female",
+        "accent": "en-GB"
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "speaker": "speaker",
+        "text": "Good afternoon, and thank you all for giving up your weekend. I'm Priya, and I'm in charge of volunteers at the Greenfield Festival. The gates open tomorrow at ten, so this is our only chance to talk properly. I'll begin with what's different this year, and then we'll look at the site."
+      },
+      {
+        "id": "s2",
+        "speaker": "speaker",
+        "text": "Some of you were here last summer, and you'll remember the rain. We had a field full of mud, and cars had to be pulled out by tractors. We've thought hard about how to avoid that. We couldn't move the festival to another month, because the farmer needs the land. We did consider asking people to leave their cars at home, but there's no railway station near here."
+      },
+      {
+        "id": "s3",
+        "speaker": "speaker",
+        "text": "So what have we done? Well, we've laid metal tracks across the car park, so nobody should get stuck. And we've cut the number of tickets. Last year there were nine thousand people on the site, and this year there'll be seven. It means less money for us, but shorter queues and a lot less damage to the grass."
+      },
+      {
+        "id": "s4",
+        "speaker": "speaker",
+        "text": "Now, your own jobs. Most of you will be working for four hours at a time, and you're free for the rest of the day. I'm often asked what volunteers get in return. You don't get paid, as you know, and I'm afraid we can't give you a second ticket for a friend. We used to provide a T-shirt, but people ended up with a drawer full of them."
+      },
+      {
+        "id": "s5",
+        "speaker": "speaker",
+        "text": "What you will get is a hot meal every day that you work. Just show your badge at the kitchen tent. And there's a separate camping area for volunteers. It's much quieter than the public one, and it has its own showers. Believe me, by Sunday you'll be glad of that."
+      },
+      {
+        "id": "s6",
+        "speaker": "speaker",
+        "text": "OK, let's look at the map. North is at the top. The main gate is at the bottom, in the middle, and a wide path runs from it straight up to the main stage at the top. You can't miss it. Halfway up, another path crosses it from west to east. Where the two paths meet, there's a big old oak tree. And along the eastern side of the site there's a river."
+      },
+      {
+        "id": "s7",
+        "speaker": "speaker",
+        "text": "The first place that you'll need is the volunteers' office. When you come in through the main gate, it's immediately on your left, before you get to anything else. That's where you collect your badge, and where you should go if you feel ill or if you have a problem."
+      },
+      {
+        "id": "s8",
+        "speaker": "speaker",
+        "text": "The first aid tent is on the other side of the main path, but it isn't next to the gate. Walk up towards the oak tree, and you'll see it on your right, in the corner just before the paths cross. It's got a green flag on top."
+      },
+      {
+        "id": "s9",
+        "speaker": "speaker",
+        "text": "If you turn left at the oak tree and walk to the very end of that path, you'll reach the children's area. We've put it as far as possible from the loud music. Please remember that no adult may go in there without a child."
+      },
+      {
+        "id": "s10",
+        "speaker": "speaker",
+        "text": "The food market is a new idea this year. Go past the oak tree, towards the main stage. The market's on the left-hand side of the path, about halfway between the tree and the stage. There are twenty stalls, and most of them are run by local people."
+      },
+      {
+        "id": "s11",
+        "speaker": "speaker",
+        "text": "The water point is important, especially if it's hot. We've put it in the east, where the cross path ends, right beside the river. Don't worry, the water doesn't come from the river! People can fill their own bottles there, and we don't sell plastic ones."
+      },
+      {
+        "id": "s12",
+        "speaker": "speaker",
+        "text": "Last of all, the lost property tent. People lose everything, from phones to shoes. Last year somebody lost a tooth. It's near the top of the site, just to the right of the main stage as you look at it from the gate. Anything that you find should be taken there straight away, please."
+      },
+      {
+        "id": "s13",
+        "speaker": "speaker",
+        "text": "That's everything for the moment. I'd like you to walk round the site in pairs before it gets dark, so that you can answer people's questions tomorrow. We'll meet back here at seven for some soup. Any questions?"
+      }
+    ]
+  },
+  "map": {
+    "title": "Greenfield Festival site",
+    "description": "Map with north at the top. The main gate is at the bottom, in the middle. A wide path runs north from the gate to the main stage at the top. Halfway up, a second path crosses it from west to east, and there is an oak tree where the paths meet. A river runs from north to south along the eastern side. Eight places are marked with letters A to H.",
+    "height": 78,
+    "north": true,
+    "lines": [
+      {
+        "kind": "river",
+        "width": 4,
+        "points": [
+          [
+            95,
+            0
+          ],
+          [
+            95,
+            78
+          ]
+        ]
+      },
+      {
+        "kind": "road",
+        "width": 4,
+        "points": [
+          [
+            50,
+            78
+          ],
+          [
+            50,
+            14
+          ]
+        ]
+      },
+      {
+        "kind": "road",
+        "width": 3,
+        "points": [
+          [
+            17,
+            42
+          ],
+          [
+            80,
+            42
+          ]
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "kind": "building",
+        "x": 38,
+        "y": 3,
+        "w": 24,
+        "h": 11
+      },
+      {
+        "kind": "green",
+        "x": 45,
+        "y": 37,
+        "w": 10,
+        "h": 10
+      }
+    ],
+    "labels": [
+      {
+        "text": "Main stage",
+        "x": 50,
+        "y": 9.5
+      },
+      {
+        "text": "Oak\ntree",
+        "x": 50,
+        "y": 41
+      },
+      {
+        "text": "Main gate",
+        "x": 61,
+        "y": 76
+      },
+      {
+        "text": "River",
+        "x": 87,
+        "y": 70
+      }
+    ],
+    "markers": [
+      {
+        "letter": "A",
+        "x": 22,
+        "y": 9
+      },
+      {
+        "letter": "B",
+        "x": 71,
+        "y": 9
+      },
+      {
+        "letter": "C",
+        "x": 39,
+        "y": 25
+      },
+      {
+        "letter": "D",
+        "x": 61,
+        "y": 25
+      },
+      {
+        "letter": "E",
+        "x": 11,
+        "y": 42
+      },
+      {
+        "letter": "F",
+        "x": 86,
+        "y": 42
+      },
+      {
+        "letter": "G",
+        "x": 61,
+        "y": 53
+      },
+      {
+        "letter": "H",
+        "x": 39,
+        "y": 69
+      }
+    ]
+  },
+  "study": {
+    "vocab": [
+      {
+        "term": "in charge of",
+        "pos": "adj",
+        "ipa": "/ɪn ˈtʃɑːdʒ əv/",
+        "meaningVi": "phụ trách",
+        "example": {
+          "ref": "s1",
+          "quote": "I'm in charge of volunteers"
+        }
+      },
+      {
+        "term": "mud",
+        "pos": "n",
+        "ipa": "/mʌd/",
+        "meaningVi": "bùn",
+        "example": {
+          "ref": "s2",
+          "quote": "a field full of mud"
+        }
+      },
+      {
+        "term": "queue",
+        "pos": "n",
+        "ipa": "/kjuː/",
+        "meaningVi": "hàng người chờ",
+        "example": {
+          "ref": "s3",
+          "quote": "shorter queues and a lot less damage"
+        }
+      },
+      {
+        "term": "badge",
+        "pos": "n",
+        "ipa": "/bædʒ/",
+        "meaningVi": "thẻ, huy hiệu",
+        "example": {
+          "ref": "s5",
+          "quote": "Just show your badge at the kitchen tent"
+        }
+      }
+    ],
+    "structures": [
+      {
+        "pattern": "end up with + N",
+        "explanationVi": "Rốt cuộc có, kết thúc với.",
+        "example": {
+          "ref": "s4",
+          "quote": "people ended up with a drawer full of them"
+        },
+        "moreEn": "We ended up with too much food.",
+        "mistakeVi": "Với động từ thì dùng end up + V-ing."
+      }
+    ]
+  },
+  "meta": {
+    "reviewStatus": "ai_draft",
+    "author": "Claude (bản nháp AI)",
+    "sources": [
+      {
+        "title": "Bài nghe mới do AI soạn theo cấu trúc IELTS Listening (không sao chép đề thật)"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "key": "t4l-ii-l2-01",
+      "type": "multi_select",
+      "prompt": "Which TWO changes have been made since last year?",
+      "options": [
+        "The festival is in a different month.",
+        "Fewer people will attend.",
+        "Visitors must come by train.",
+        "The surface of the car park is better.",
+        "The festival has moved to another farm."
+      ],
+      "answer": "The surface of the car park is better.",
+      "explanationVi": "Trong bài: “we've laid metal tracks across the car park”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s3",
+        "quote": "we've laid metal tracks across the car park"
+      },
+      "difficulty": 3,
+      "group": "Questions 11 and 12: Choose TWO letters, A–E."
+    },
+    {
+      "key": "t4l-ii-l2-02",
+      "type": "multi_select",
+      "prompt": "Which TWO changes have been made since last year?",
+      "options": [
+        "The festival is in a different month.",
+        "Fewer people will attend.",
+        "Visitors must come by train.",
+        "The surface of the car park is better.",
+        "The festival has moved to another farm."
+      ],
+      "answer": "Fewer people will attend.",
+      "explanationVi": "Giảm từ chín nghìn xuống bảy nghìn người. Trong bài: “this year there'll be seven”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s3",
+        "quote": "this year there'll be seven"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t4l-ii-l2-03",
+      "type": "multi_select",
+      "prompt": "Which TWO things will volunteers receive?",
+      "options": [
+        "free meals",
+        "a T-shirt",
+        "a ticket for a friend",
+        "a quiet place to camp",
+        "a small payment"
+      ],
+      "answer": "free meals",
+      "explanationVi": "Trong bài: “What you will get is a hot meal every day that you work”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s5",
+        "quote": "What you will get is a hot meal every day that you work"
+      },
+      "difficulty": 3,
+      "group": "Questions 13 and 14: Choose TWO letters, A–E."
+    },
+    {
+      "key": "t4l-ii-l2-04",
+      "type": "multi_select",
+      "prompt": "Which TWO things will volunteers receive?",
+      "options": [
+        "free meals",
+        "a T-shirt",
+        "a ticket for a friend",
+        "a quiet place to camp",
+        "a small payment"
+      ],
+      "answer": "a quiet place to camp",
+      "explanationVi": "Trong bài: “there's a separate camping area for volunteers”.",
+      "skillTags": [
+        "listening.multi"
+      ],
+      "evidence": {
+        "ref": "s5",
+        "quote": "there's a separate camping area for volunteers"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t4l-ii-l2-05",
+      "type": "map_labelling",
+      "prompt": "volunteers' office",
+      "answer": "H",
+      "explanationVi": "Vào cổng ở phía nam đi lên bắc thì bên trái là phía tây. Trong bài: “it's immediately on your left, before you get to anything else”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s7",
+        "quote": "it's immediately on your left, before you get to anything else"
+      },
+      "difficulty": 3,
+      "group": "Questions 15–20: Label the map. Write the correct letter, A–H."
+    },
+    {
+      "key": "t4l-ii-l2-06",
+      "type": "map_labelling",
+      "prompt": "first aid tent",
+      "answer": "G",
+      "explanationVi": "Trong bài: “you'll see it on your right, in the corner just before the paths cross”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s8",
+        "quote": "you'll see it on your right, in the corner just before the paths cross"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t4l-ii-l2-07",
+      "type": "map_labelling",
+      "prompt": "children's area",
+      "answer": "E",
+      "explanationVi": "Trong bài: “turn left at the oak tree and walk to the very end of that path”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s9",
+        "quote": "turn left at the oak tree and walk to the very end of that path"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t4l-ii-l2-08",
+      "type": "map_labelling",
+      "prompt": "food market",
+      "answer": "C",
+      "explanationVi": "Trong bài: “on the left-hand side of the path, about halfway between the tree and the stage”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s10",
+        "quote": "on the left-hand side of the path, about halfway between the tree and the stage"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t4l-ii-l2-09",
+      "type": "map_labelling",
+      "prompt": "water point",
+      "answer": "F",
+      "explanationVi": "Trong bài: “in the east, where the cross path ends, right beside the river”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s11",
+        "quote": "in the east, where the cross path ends, right beside the river"
+      },
+      "difficulty": 3
+    },
+    {
+      "key": "t4l-ii-l2-10",
+      "type": "map_labelling",
+      "prompt": "lost property tent",
+      "answer": "B",
+      "explanationVi": "Trong bài: “just to the right of the main stage as you look at it from the gate”.",
+      "skillTags": [
+        "listening.map"
+      ],
+      "evidence": {
+        "ref": "s12",
+        "quote": "just to the right of the main stage as you look at it from the gate"
+      },
+      "difficulty": 3
+    }
+  ]
+}
