@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, RotateCcw } from "lucide-react";
 
+import { Loading } from "@/components/layout/loading";
 import { ChoiceExercise } from "@/components/lesson/choice-exercise";
 import { OrderExercise } from "@/components/lesson/order-exercise";
 import { Button } from "@/components/ui/button";
@@ -87,7 +88,7 @@ export function Placement() {
   const [results, setResults] = useState<RoundResult[]>([]);
   const [round, setRound] = useState<Round | null>(null);
 
-  if (!getUnits) return <div className="min-h-80" aria-busy />;
+  if (!getUnits) return <Loading>Đang tải câu hỏi…</Loading>;
 
   const begin = (known: RoundResult[]) => {
     const step = place(known);

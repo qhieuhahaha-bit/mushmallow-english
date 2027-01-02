@@ -93,7 +93,7 @@ function RolePlay({
   const line = lines[at];
   return (
     <div className="mt-4">
-      <Lines lines={lines.slice(0, at)} />
+      {at > 0 && <Lines lines={lines.slice(0, at)} />}
       {line ? (
         <Turn
           key={at}

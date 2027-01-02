@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { QuizQuestion } from "@/components/handbook/quiz";
+import { Loading } from "@/components/layout/loading";
 import { EmptyState } from "@/components/layout/page-header";
 import { ChoiceExercise } from "@/components/lesson/choice-exercise";
 import { OrderExercise } from "@/components/lesson/order-exercise";
@@ -68,7 +69,7 @@ export function Notebook() {
   const voice = useVoiceStatus();
   const [session, setSession] = useState<Session | null>(null);
 
-  if (!progress || !questions) return <div className="min-h-80" aria-busy />;
+  if (!progress || !questions) return <Loading>Đang mở sổ…</Loading>;
 
   const open = openMistakes(progress).flatMap((id) => questions.get(id) ?? []);
   const silent = voice === "missing" || voice === "unsupported";
