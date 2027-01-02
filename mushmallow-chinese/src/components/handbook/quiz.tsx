@@ -9,6 +9,7 @@ import { MixedText } from "@/components/chinese/mixed-text";
 import { Lines } from "@/components/handbook/lines";
 import { Feedback } from "@/components/lesson/feedback";
 import { Button } from "@/components/ui/button";
+import { recordAnswers } from "@/lib/progress";
 import { cn } from "@/lib/utils";
 import type { HandbookQuestion } from "@/types/handbook";
 
@@ -18,37 +19,20 @@ function optionsOf({ answer, others }: HandbookQuestion, index: number) {
   return [...others.slice(0, at), answer, ...others.slice(at)];
 }
 
-export function Quiz({ questions }: { questions: HandbookQuestion[] }) {
-  const [index, setIndex] = useState(0);
+export function QuizQuestion({
+  question,
+  index,
+  onAnswer,
+}: {
+  question: HandbookQuestion;
+  /** Decides the place of the answer. */
+  index: number;
+  onAnswer: (right: boolean) => void;
+}) {
   const [chosen, setChosen] = useState<string | null>(null);
-  const [right, setRight] = useState(0);
-  const question = questions[index];
-
-  if (!question) {
-    return (
-      <div className="rounded-xl border bg-card p-4 sm:p-6">
-        <p role="status" className="mb-4 text-lg font-semibold">
-          Bạn đúng {right}/{questions.length} câu.
-        </p>
-        <Button
-          variant="secondary"
-          onClick={() => {
-            setIndex(0);
-            setRight(0);
-          }}
-        >
-          <RotateCcw /> Làm lại
-        </Button>
-      </div>
-    );
-  }
-
   const [before, after] = question.prompt.split("{}");
   return (
-    <div className="rounded-xl border bg-card p-4 sm:p-6">
-      <p className="text-sm text-muted-foreground tabular-nums">
-        Câu {index + 1}/{questions.length}
-      </p>
+    <>
       {question.audio && (
         <div className="mt-3 mb-4">
           <ListenButton
@@ -77,7 +61,7 @@ export function Quiz({ questions }: { questions: HandbookQuestion[] }) {
             disabled={chosen !== null}
             onClick={() => {
               setChosen(option);
-              if (option === question.answer) setRight(right + 1);
+              onAnswer(option === question.answer);
             }}
             className={cn(
               "min-h-14 rounded-lg border bg-card px-4 py-2 text-left text-xl font-medium transition-colors outline-none focus-visible:ring-[3px] focus-visible:ring-ring/60 enabled:hover:border-primary",
@@ -90,29 +74,73 @@ export function Quiz({ questions }: { questions: HandbookQuestion[] }) {
         ))}
       </div>
       {chosen !== null && (
-        <>
-          <Feedback right={chosen === question.answer}>
-            <ChineseSentence sentence={question.sentence} />
-            <p className="mt-3">
-              <MixedText>{question.why}</MixedText>
-            </p>
-            {question.audio && (
-              <>
-                <h3 className="mt-5 mb-3 font-semibold">Lời thoại</h3>
-                <Lines lines={question.audio} />
-              </>
-            )}
-          </Feedback>
-          <Button
-            className="mt-4"
-            onClick={() => {
-              setChosen(null);
-              setIndex(index + 1);
-            }}
-          >
-            {index + 1 < questions.length ? "Câu tiếp theo" : "Xem kết quả"} <ArrowRight />
-          </Button>
-        </>
+        <Feedback right={chosen === question.answer}>
+          <ChineseSentence sentence={question.sentence} />
+          <p className="mt-3">
+            <MixedText>{question.why}</MixedText>
+          </p>
+          {question.audio && (
+            <>
+              <h3 className="mt-5 mb-3 font-semibold">Lời thoại</h3>
+              <Lines lines={question.audio} />
+            </>
+          )}
+        </Feedback>
+      )}
+    </>
+  );
+}
+
+export function Quiz({ questions }: { questions: HandbookQuestion[] }) {
+  const [index, setIndex] = useState(0);
+  const [answered, setAnswered] = useState(false);
+  const [right, setRight] = useState(0);
+  const question = questions[index];
+
+  if (!question) {
+    return (
+      <div className="rounded-xl border bg-card p-4 sm:p-6">
+        <p role="status" className="mb-4 text-lg font-semibold">
+          Bạn đúng {right}/{questions.length} câu.
+        </p>
+        <Button
+          variant="secondary"
+          onClick={() => {
+            setIndex(0);
+            setRight(0);
+          }}
+        >
+          <RotateCcw /> Làm lại
+        </Button>
+      </div>
+    );
+  }
+
+  return (
+    <div className="rounded-xl border bg-card p-4 sm:p-6">
+      <p className="text-sm text-muted-foreground tabular-nums">
+        Câu {index + 1}/{questions.length}
+      </p>
+      <QuizQuestion
+        key={question.id}
+        question={question}
+        index={index}
+        onAnswer={(isRight) => {
+          setAnswered(true);
+          recordAnswers([{ id: question.id, right: isRight }]);
+          if (isRight) setRight(right + 1);
+        }}
+      />
+      {answered && (
+        <Button
+          className="mt-4"
+          onClick={() => {
+            setAnswered(false);
+            setIndex(index + 1);
+          }}
+        >
+          {index + 1 < questions.length ? "Câu tiếp theo" : "Xem kết quả"} <ArrowRight />
+        </Button>
       )}
     </div>
   );

@@ -8,7 +8,7 @@ import { OrderExercise } from "@/components/lesson/order-exercise";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { buildSession, type Question } from "@/lib/practice";
-import { recordPractice, useProgress } from "@/lib/progress";
+import { recordAnswers, recordPractice, useProgress } from "@/lib/progress";
 import { useVoiceStatus } from "@/lib/speech";
 import type { Unit } from "@/types/content";
 
@@ -84,6 +84,7 @@ export function PracticeTab({ unit }: { unit: Unit }) {
   const answer = (right: boolean) => {
     const next = [...results, right];
     setSession({ ...session, results: next });
+    recordAnswers([{ id: question.id, right }]);
     if (next.length === questions.length) {
       recordPractice(unit.id, Math.round((next.filter(Boolean).length / questions.length) * 100));
     }

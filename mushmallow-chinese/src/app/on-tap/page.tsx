@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { VoiceNotice } from "@/components/chinese/speak-button";
 import { PageHeader } from "@/components/layout/page-header";
+import { MistakesCard } from "@/components/mistakes/mistakes-card";
 import { Review } from "@/components/srs/review";
 
 export const metadata: Metadata = { title: "Ôn tập" };
@@ -14,6 +15,7 @@ export default function Page() {
         <VoiceNotice />
       </div>
       <Review />
+      <MistakesCard />
     </>
   );
 }

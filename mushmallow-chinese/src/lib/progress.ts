@@ -12,6 +12,7 @@ import type {
   ExamAttempt,
   GameId,
   LessonTab,
+  Mistake,
   ProgressState,
   SrsCard,
   SrsRating,
@@ -52,6 +53,10 @@ export function parseProgress(saved: unknown): ProgressState {
     exams: list(value.exams).filter(isExam) as ExamAttempt[],
     daily: entries(value.daily, isDay) as Record<DayKey, DailyCounts>,
     bestGames: entries(value.bestGames, Number.isFinite),
+    mistakes: entries(
+      value.mistakes,
+      (m) => isRecord(m) && typeof m.open === "boolean" && typeof m.at === "string",
+    ) as Record<string, Mistake>,
     stories: list(value.stories).filter((id): id is string => typeof id === "string"),
   };
 }
@@ -188,6 +193,29 @@ export function recordStory(chapterId: string) {
     withActivity(s.stories.includes(chapterId) ? s : { ...s, stories: [...s.stories, chapterId] }, todayKey()),
   );
 }
+
+/** Wrong answers open a question in the notebook of mistakes; a right one settles it. */
+export function withAnswers(
+  state: ProgressState,
+  answers: readonly { id: string; right: boolean }[],
+  at: string,
+): ProgressState {
+  const changed = answers.filter(({ id, right }) => !right || state.mistakes[id]?.open);
+  if (changed.length === 0) return state;
+  const mistakes = Object.fromEntries(changed.map(({ id, right }) => [id, { open: !right, at }]));
+  return { ...state, mistakes: { ...state.mistakes, ...mistakes } };
+}
+
+export function recordAnswers(answers: readonly { id: string; right: boolean }[]) {
+  progressStore.set((s) => withActivity(withAnswers(s, answers, now()), todayKey()));
+}
+
+/** Ids of the questions still to get right, the latest mistake first. */
+export const openMistakes = (state: ProgressState): string[] =>
+  Object.entries(state.mistakes)
+    .filter(([, mistake]) => mistake.open)
+    .sort(([, a], [, b]) => (a.at < b.at ? 1 : a.at > b.at ? -1 : 0))
+    .map(([id]) => id);
 
 /** Saving the same sitting again replaces it: two tabs can finish it, and marking the writing changes the score. */
 export function recordExam(attempt: ExamAttempt) {

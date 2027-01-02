@@ -63,6 +63,20 @@ function shuffleTokens(exercise: OrderingExercise, random: () => number): string
   return tokens;
 }
 
+export const makeChoice = (
+  type: ChoiceQuestion["type"],
+  word: Word,
+  pool: readonly Word[],
+  random: () => number,
+): ChoiceQuestion => ({ type, id: `${type}-${word.id}`, word, options: pickOptions(word, pool, random) });
+
+export const makeOrdering = (exercise: OrderingExercise, random: () => number): OrderingQuestion => ({
+  type: "ordering",
+  id: exercise.id,
+  exercise,
+  tokens: shuffleTokens(exercise, random),
+});
+
 /** One practice round. Listening is left out when the device cannot speak Chinese. */
 export function buildSession(
   unit: Pick<Unit, "words" | "extra" | "ordering">,
@@ -74,27 +88,17 @@ export function buildSession(
       random,
     )
       .slice(0, count)
-      .map((word) => ({ type, id: `${type}-${word.id}`, word, options: pickOptions(word, unit.words, random) }));
+      .map((word) => makeChoice(type, word, unit.words, random));
 
   const extra = shuffle(unit.extra, random)
     .slice(0, EXTRA_COUNT)
-    .map((word): ChoiceQuestion => ({
-      type: "meaning",
-      id: `meaning-${word.id}`,
-      word,
-      options: pickOptions(word, unit.extra, random),
-    }));
+    .map((word) => makeChoice("meaning", word, unit.extra, random));
 
   return [
     ...choice("meaning", MEANING_COUNT),
     ...extra,
     ...(audio ? choice("listening", LISTENING_COUNT) : []),
-    ...unit.ordering.map((exercise): OrderingQuestion => ({
-      type: "ordering",
-      id: exercise.id,
-      exercise,
-      tokens: shuffleTokens(exercise, random),
-    })),
+    ...unit.ordering.map((exercise) => makeOrdering(exercise, random)),
   ];
 }
 

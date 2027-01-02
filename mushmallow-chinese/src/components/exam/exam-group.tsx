@@ -195,6 +195,7 @@ export function ExamGroup({
   group,
   answers,
   playing,
+  only,
   onAnswer,
 }: {
   section: ExamSection["id"];
@@ -203,6 +204,8 @@ export function ExamGroup({
   answers: Answers;
   /** The question being read aloud. */
   playing: string | null;
+  /** Show this question alone; the others still number the blanks and places. */
+  only?: string;
   onAnswer: (questionId: string, answer: number | string) => void;
 }) {
   // What is heard must not be readable.
@@ -237,6 +240,7 @@ export function ExamGroup({
           </div>
         )}
         {group.questions.map((question, i) => {
+          if (only !== undefined && question.id !== only) return null;
           const value = answers[question.id];
           const choose = (answer: number | string) => onAnswer(question.id, answer);
           const text = typeof value === "string" ? value : "";
