@@ -1,0 +1,929 @@
+{
+  "id": "hoi-thoai-tinh-huong",
+  "title": "Hội thoại tình huống",
+  "mark": "演",
+  "summary": "Mười hai tình huống nữa: sân bay, ngân hàng, đặt món, mất đồ, cắt tóc, làm khách.",
+  "sections": [
+    {
+      "title": "Làm thủ tục ở sân bay",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "您好，请出示您的护照。",
+              "pinyin": "Nín hǎo, qǐng chūshì nín de hùzhào.",
+              "vi": "Chào anh, mời anh cho xem hộ chiếu."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "给您。我想要一个靠窗的座位。",
+              "pinyin": "Gěi nín. Wǒ xiǎng yào yí gè kàochuāng de zuòwèi.",
+              "vi": "Đây ạ. Tôi muốn một ghế cạnh cửa sổ."
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "好的。您有几件行李要托运？",
+              "pinyin": "Hǎo de. Nín yǒu jǐ jiàn xíngli yào tuōyùn?",
+              "vi": "Vâng. Anh có mấy kiện hành lý cần ký gửi?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "一件。这个小包我自己带。",
+              "pinyin": "Yí jiàn. Zhège xiǎo bāo wǒ zìjǐ dài.",
+              "vi": "Một kiện. Cái túi nhỏ này tôi tự mang."
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "行李里有充电宝吗？充电宝不能托运。",
+              "pinyin": "Xíngli li yǒu chōngdiànbǎo ma? Chōngdiànbǎo bù néng tuōyùn.",
+              "vi": "Trong hành lý có sạc dự phòng không? Sạc dự phòng không được ký gửi."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "没有，在我的包里。",
+              "pinyin": "Méiyǒu, zài wǒ de bāo li.",
+              "vi": "Không có, nó ở trong túi của tôi."
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "好，这是您的登机牌，十二号登机口，十点开始登机。",
+              "pinyin": "Hǎo, zhè shì nín de dēngjīpái, shí'èr hào dēngjīkǒu, shí diǎn kāishǐ dēngjī.",
+              "vi": "Được rồi, đây là thẻ lên máy bay của anh, cửa số 12, mười giờ bắt đầu lên máy bay."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "谢谢！安检在哪边？",
+              "pinyin": "Xièxie! Ānjiǎn zài nǎbiān?",
+              "vi": "Cảm ơn! Kiểm tra an ninh ở phía nào?"
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“托运” là gửi hành lý theo máy bay. Đồ cầm theo người gọi là “随身行李”.",
+          "samples": [
+            { "hanzi": "托运", "pinyin": "tuōyùn", "meaning": "gửi (hành lý)" },
+            { "hanzi": "登机牌", "pinyin": "dēngjīpái", "meaning": "thẻ lên máy bay" },
+            { "hanzi": "登机口", "pinyin": "dēngjīkǒu", "meaning": "cửa lên máy bay" },
+            { "hanzi": "安检", "pinyin": "ānjiǎn", "meaning": "kiểm tra an ninh" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mua vé tàu cao tốc",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Khách",
+              "hanzi": "你好，我要两张明天去上海的高铁票。",
+              "pinyin": "Nǐ hǎo, wǒ yào liǎng zhāng míngtiān qù Shànghǎi de gāotiě piào.",
+              "vi": "Chào chị, tôi muốn mua hai vé tàu cao tốc đi Thượng Hải ngày mai."
+            },
+            {
+              "speaker": "Người bán vé",
+              "hanzi": "上午的还是下午的？",
+              "pinyin": "Shàngwǔ de háishi xiàwǔ de?",
+              "vi": "Buổi sáng hay buổi chiều ạ?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "上午的。最早的一班是几点？",
+              "pinyin": "Shàngwǔ de. Zuì zǎo de yì bān shì jǐ diǎn?",
+              "vi": "Buổi sáng. Chuyến sớm nhất là mấy giờ?"
+            },
+            {
+              "speaker": "Người bán vé",
+              "hanzi": "七点的已经卖完了，八点半的还有票。",
+              "pinyin": "Qī diǎn de yǐjīng mài wán le, bā diǎn bàn de hái yǒu piào.",
+              "vi": "Chuyến bảy giờ đã bán hết, chuyến tám rưỡi còn vé."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "那就八点半吧。要坐多长时间？",
+              "pinyin": "Nà jiù bā diǎn bàn ba. Yào zuò duō cháng shíjiān?",
+              "vi": "Vậy lấy chuyến tám rưỡi. Đi mất bao lâu?"
+            },
+            {
+              "speaker": "Người bán vé",
+              "hanzi": "四个半小时。您要一等座还是二等座？",
+              "pinyin": "Sì gè bàn xiǎoshí. Nín yào yīděng zuò háishi èrděng zuò?",
+              "vi": "Bốn tiếng rưỡi. Anh lấy ghế hạng nhất hay hạng hai?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "二等座。能坐在一起吗？",
+              "pinyin": "Èrděng zuò. Néng zuò zài yìqǐ ma?",
+              "vi": "Hạng hai. Ngồi cạnh nhau được không?"
+            },
+            {
+              "speaker": "Người bán vé",
+              "hanzi": "可以。请给我看一下你们的护照。",
+              "pinyin": "Kěyǐ. Qǐng gěi wǒ kàn yíxià nǐmen de hùzhào.",
+              "vi": "Được ạ. Cho tôi xem hộ chiếu của hai người."
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“班” là lượng từ cho chuyến xe, tàu, máy bay chạy theo giờ: “最早的一班”.",
+          "samples": [
+            { "hanzi": "高铁票", "pinyin": "gāotiě piào", "meaning": "vé tàu cao tốc" },
+            { "hanzi": "一等座", "pinyin": "yīděng zuò", "meaning": "ghế hạng nhất" },
+            { "hanzi": "二等座", "pinyin": "èrděng zuò", "meaning": "ghế hạng hai" },
+            { "hanzi": "卖完了", "pinyin": "mài wán le", "meaning": "bán hết rồi" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đổi tiền ở ngân hàng",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "您好，请问您办理什么业务？",
+              "pinyin": "Nín hǎo, qǐngwèn nín bànlǐ shénme yèwù?",
+              "vi": "Chào chị, chị cần làm dịch vụ gì ạ?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "我想把美元换成人民币。",
+              "pinyin": "Wǒ xiǎng bǎ měiyuán huànchéng rénmínbì.",
+              "vi": "Tôi muốn đổi đô la Mỹ sang nhân dân tệ."
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "您要换多少？",
+              "pinyin": "Nín yào huàn duōshao?",
+              "vi": "Chị muốn đổi bao nhiêu?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "五百美元。今天的汇率是多少？",
+              "pinyin": "Wǔ bǎi měiyuán. Jīntiān de huìlǜ shì duōshao?",
+              "vi": "Năm trăm đô. Tỉ giá hôm nay là bao nhiêu?"
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "在那边的屏幕上。请先填一下这张表。",
+              "pinyin": "Zài nàbiān de píngmù shang. Qǐng xiān tián yíxià zhè zhāng biǎo.",
+              "vi": "Ở trên màn hình đằng kia. Mời chị điền tờ đơn này trước."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "这里要写什么？",
+              "pinyin": "Zhèlǐ yào xiě shénme?",
+              "vi": "Chỗ này phải viết gì?"
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "写您的姓名和护照号码，然后在这儿签字。",
+              "pinyin": "Xiě nín de xìngmíng hé hùzhào hàomǎ, ránhòu zài zhèr qiānzì.",
+              "vi": "Viết họ tên và số hộ chiếu, rồi ký vào đây."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "好了。能给我一些零钱吗？",
+              "pinyin": "Hǎo le. Néng gěi wǒ yìxiē língqián ma?",
+              "vi": "Xong rồi. Cho tôi ít tiền lẻ được không?"
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“把 A 换成 B” là đổi A thành B, dùng cho tiền, hàng và cả lời nói.",
+          "samples": [
+            { "hanzi": "办理", "pinyin": "bànlǐ", "meaning": "làm (thủ tục)" },
+            { "hanzi": "汇率", "pinyin": "huìlǜ", "meaning": "tỉ giá" },
+            { "hanzi": "签字", "pinyin": "qiānzì", "meaning": "ký tên" },
+            { "hanzi": "零钱", "pinyin": "língqián", "meaning": "tiền lẻ" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mua sim điện thoại",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Khách",
+              "hanzi": "你好，我想办一张手机卡。",
+              "pinyin": "Nǐ hǎo, wǒ xiǎng bàn yì zhāng shǒujī kǎ.",
+              "vi": "Chào anh, tôi muốn làm một cái sim điện thoại."
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "您在中国待多久？",
+              "pinyin": "Nín zài Zhōngguó dài duō jiǔ?",
+              "vi": "Chị ở Trung Quốc bao lâu?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "三个月。我主要用来上网。",
+              "pinyin": "Sān gè yuè. Wǒ zhǔyào yònglái shàngwǎng.",
+              "vi": "Ba tháng. Tôi chủ yếu dùng để lên mạng."
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "这个套餐每个月五十块，流量很多，不用担心。",
+              "pinyin": "Zhège tàocān měi gè yuè wǔshí kuài, liúliàng hěn duō, búyòng dānxīn.",
+              "vi": "Gói này mỗi tháng năm mươi tệ, dữ liệu nhiều, chị không phải lo."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "可以打电话吗？",
+              "pinyin": "Kěyǐ dǎ diànhuà ma?",
+              "vi": "Gọi điện được không?"
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "可以，每个月送一百分钟。",
+              "pinyin": "Kěyǐ, měi gè yuè sòng yì bǎi fēnzhōng.",
+              "vi": "Được, mỗi tháng tặng một trăm phút."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "好，就办这个。流量用完了怎么办？",
+              "pinyin": "Hǎo, jiù bàn zhège. Liúliàng yòng wán le zěnme bàn?",
+              "vi": "Được, làm gói này. Hết dữ liệu thì làm thế nào?"
+            },
+            {
+              "speaker": "Nhân viên",
+              "hanzi": "在手机上充值就行。请您先选一个号码。",
+              "pinyin": "Zài shǒujī shang chōngzhí jiù xíng. Qǐng nín xiān xuǎn yí gè hàomǎ.",
+              "vi": "Nạp tiền trên điện thoại là được. Mời chị chọn số trước."
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“流量” là dung lượng mạng. Hỏi “有无线网吗？” để xin dùng Wi-Fi.",
+          "samples": [
+            { "hanzi": "手机卡", "pinyin": "shǒujī kǎ", "meaning": "sim điện thoại" },
+            { "hanzi": "套餐", "pinyin": "tàocān", "meaning": "gói cước; suất ăn" },
+            { "hanzi": "流量", "pinyin": "liúliàng", "meaning": "dữ liệu mạng" },
+            { "hanzi": "充值", "pinyin": "chōngzhí", "meaning": "nạp tiền" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đặt bàn qua điện thoại",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Nhà hàng",
+              "hanzi": "您好，这里是老北京饭店。",
+              "pinyin": "Nín hǎo, zhèlǐ shì Lǎo Běijīng Fàndiàn.",
+              "vi": "Xin chào, đây là nhà hàng Lão Bắc Kinh."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "你好，我想订一张今天晚上的桌子。",
+              "pinyin": "Nǐ hǎo, wǒ xiǎng dìng yì zhāng jīntiān wǎnshang de zhuōzi.",
+              "vi": "Chào chị, tôi muốn đặt một bàn tối nay."
+            },
+            {
+              "speaker": "Nhà hàng",
+              "hanzi": "请问几位？几点到？",
+              "pinyin": "Qǐngwèn jǐ wèi? Jǐ diǎn dào?",
+              "vi": "Cho hỏi mấy người, mấy giờ đến ạ?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "六个人，七点左右。有包间吗？",
+              "pinyin": "Liù gè rén, qī diǎn zuǒyòu. Yǒu bāojiān ma?",
+              "vi": "Sáu người, khoảng bảy giờ. Có phòng riêng không?"
+            },
+            {
+              "speaker": "Nhà hàng",
+              "hanzi": "对不起，包间已经订满了，大厅还有位子。",
+              "pinyin": "Duìbuqǐ, bāojiān yǐjīng dìng mǎn le, dàtīng hái yǒu wèizi.",
+              "vi": "Xin lỗi, phòng riêng đã kín chỗ, sảnh lớn vẫn còn bàn."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "那就大厅吧。请给我们安静一点儿的位子。",
+              "pinyin": "Nà jiù dàtīng ba. Qǐng gěi wǒmen ānjìng yìdiǎnr de wèizi.",
+              "vi": "Vậy ngồi sảnh. Cho chúng tôi chỗ yên tĩnh một chút."
+            },
+            {
+              "speaker": "Nhà hàng",
+              "hanzi": "好的。请留一下您的姓名和电话。",
+              "pinyin": "Hǎo de. Qǐng liú yíxià nín de xìngmíng hé diànhuà.",
+              "vi": "Vâng. Xin anh để lại họ tên và số điện thoại."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "我姓王。如果我们晚到一会儿，位子能留多久？",
+              "pinyin": "Wǒ xìng Wáng. Rúguǒ wǒmen wǎn dào yíhuìr, wèizi néng liú duō jiǔ?",
+              "vi": "Tôi họ Vương. Nếu chúng tôi đến muộn một chút thì giữ chỗ được bao lâu?"
+            },
+            {
+              "speaker": "Nhà hàng",
+              "hanzi": "可以留二十分钟。",
+              "pinyin": "Kěyǐ liú èrshí fēnzhōng.",
+              "vi": "Giữ được hai mươi phút ạ."
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“订满了” là đã kín chỗ. “留” vừa là giữ lại, vừa là để lại: “留位子”, “留电话”.",
+          "samples": [
+            { "hanzi": "包间", "pinyin": "bāojiān", "meaning": "phòng riêng" },
+            { "hanzi": "大厅", "pinyin": "dàtīng", "meaning": "sảnh lớn" },
+            { "hanzi": "订满", "pinyin": "dìng mǎn", "meaning": "kín chỗ" },
+            { "hanzi": "位子", "pinyin": "wèizi", "meaning": "chỗ ngồi" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gọi đồ ăn giao tận nơi",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Người giao",
+              "hanzi": "喂，您好，您的外卖到了。",
+              "pinyin": "Wèi, nín hǎo, nín de wàimài dào le.",
+              "vi": "A lô, chào chị, đồ ăn của chị đến rồi."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "你好，你在哪儿？",
+              "pinyin": "Nǐ hǎo, nǐ zài nǎr?",
+              "vi": "Chào anh, anh đang ở đâu?"
+            },
+            {
+              "speaker": "Người giao",
+              "hanzi": "我在小区门口，保安不让我进去。",
+              "pinyin": "Wǒ zài xiǎoqū ménkǒu, bǎo'ān bú ràng wǒ jìnqù.",
+              "vi": "Tôi ở cổng khu nhà, bảo vệ không cho vào."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "不好意思，麻烦你放在门口的架子上，我马上下来。",
+              "pinyin": "Bù hǎoyìsi, máfan nǐ fàng zài ménkǒu de jiàzi shang, wǒ mǎshàng xiàlái.",
+              "vi": "Ngại quá, phiền anh để lên giá ở cổng, tôi xuống ngay."
+            },
+            {
+              "speaker": "Người giao",
+              "hanzi": "好的。您的手机号最后四位是多少？",
+              "pinyin": "Hǎo de. Nín de shǒujī hào zuìhòu sì wèi shì duōshao?",
+              "vi": "Vâng. Bốn số cuối điện thoại của chị là bao nhiêu?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "六八二九。里面有筷子吗？",
+              "pinyin": "Liù bā èr jiǔ. Lǐmiàn yǒu kuàizi ma?",
+              "vi": "Sáu tám hai chín. Bên trong có đũa không?"
+            },
+            {
+              "speaker": "Người giao",
+              "hanzi": "有两双。汤有点儿烫，您小心拿。",
+              "pinyin": "Yǒu liǎng shuāng. Tāng yǒudiǎnr tàng, nín xiǎoxīn ná.",
+              "vi": "Có hai đôi. Canh hơi nóng, chị cầm cẩn thận."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "知道了，辛苦了！",
+              "pinyin": "Zhīdào le, xīnkǔ le!",
+              "vi": "Tôi biết rồi, anh vất vả quá!"
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“辛苦了” là câu cảm ơn người vừa làm việc giúp mình, rất hay dùng với người giao hàng.",
+          "samples": [
+            { "hanzi": "外卖", "pinyin": "wàimài", "meaning": "đồ ăn giao tận nơi" },
+            { "hanzi": "小区", "pinyin": "xiǎoqū", "meaning": "khu nhà ở" },
+            { "hanzi": "保安", "pinyin": "bǎo'ān", "meaning": "bảo vệ" },
+            { "hanzi": "烫", "pinyin": "tàng", "meaning": "nóng bỏng" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cắt tóc",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Thợ cắt tóc",
+              "hanzi": "你好，想怎么剪？",
+              "pinyin": "Nǐ hǎo, xiǎng zěnme jiǎn?",
+              "vi": "Chào em, muốn cắt thế nào?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "剪短一点儿，别太短。",
+              "pinyin": "Jiǎn duǎn yìdiǎnr, bié tài duǎn.",
+              "vi": "Cắt ngắn một chút, đừng ngắn quá."
+            },
+            {
+              "speaker": "Thợ cắt tóc",
+              "hanzi": "前面的头发要留吗？",
+              "pinyin": "Qiánmiàn de tóufa yào liú ma?",
+              "vi": "Tóc phía trước có để lại không?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "要留，到眉毛就行。这是我想要的样子。",
+              "pinyin": "Yào liú, dào méimao jiù xíng. Zhè shì wǒ xiǎng yào de yàngzi.",
+              "vi": "Có để, đến lông mày là được. Đây là kiểu em muốn."
+            },
+            {
+              "speaker": "Thợ cắt tóc",
+              "hanzi": "这个发型很适合你。要不要染一下？",
+              "pinyin": "Zhège fàxíng hěn shìhé nǐ. Yào bu yào rǎn yíxià?",
+              "vi": "Kiểu tóc này rất hợp với em. Có muốn nhuộm không?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "今天不染了。洗剪一共多少钱？",
+              "pinyin": "Jīntiān bù rǎn le. Xǐ jiǎn yígòng duōshao qián?",
+              "vi": "Hôm nay em không nhuộm. Gội và cắt hết bao nhiêu tiền?"
+            },
+            {
+              "speaker": "Thợ cắt tóc",
+              "hanzi": "六十。办卡的话打八折。",
+              "pinyin": "Liùshí. Bàn kǎ dehuà dǎ bā zhé.",
+              "vi": "Sáu mươi. Làm thẻ thì giảm hai mươi phần trăm."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "不用了，谢谢。我先试试看。",
+              "pinyin": "Búyòng le, xièxie. Wǒ xiān shìshi kàn.",
+              "vi": "Thôi ạ, cảm ơn anh. Em cắt thử xem đã."
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "Các tiệm hay mời “办卡” (làm thẻ thành viên). Không muốn thì nói “不用了，谢谢”.",
+          "samples": [
+            { "hanzi": "剪", "pinyin": "jiǎn", "meaning": "cắt (bằng kéo)" },
+            { "hanzi": "发型", "pinyin": "fàxíng", "meaning": "kiểu tóc" },
+            { "hanzi": "染", "pinyin": "rǎn", "meaning": "nhuộm" },
+            { "hanzi": "眉毛", "pinyin": "méimao", "meaning": "lông mày" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sửa điện thoại",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Khách",
+              "hanzi": "师傅，我的手机摔坏了，能修吗？",
+              "pinyin": "Shīfu, wǒ de shǒujī shuāi huài le, néng xiū ma?",
+              "vi": "Anh ơi, điện thoại của tôi rơi hỏng rồi, sửa được không?"
+            },
+            {
+              "speaker": "Thợ sửa",
+              "hanzi": "我看看。屏幕碎了，别的地方没问题。",
+              "pinyin": "Wǒ kànkan. Píngmù suì le, biéde dìfang méi wèntí.",
+              "vi": "Để tôi xem. Màn hình vỡ rồi, chỗ khác không sao."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "换一个屏幕要多少钱？",
+              "pinyin": "Huàn yí gè píngmù yào duōshao qián?",
+              "vi": "Thay màn hình hết bao nhiêu tiền?"
+            },
+            {
+              "speaker": "Thợ sửa",
+              "hanzi": "原装的八百，普通的四百。",
+              "pinyin": "Yuánzhuāng de bā bǎi, pǔtōng de sì bǎi.",
+              "vi": "Hàng chính hãng tám trăm, loại thường bốn trăm."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "它们有什么区别？",
+              "pinyin": "Tāmen yǒu shénme qūbié?",
+              "vi": "Hai loại khác nhau thế nào?"
+            },
+            {
+              "speaker": "Thợ sửa",
+              "hanzi": "原装的颜色更好，保修一年。普通的只保修三个月。",
+              "pinyin": "Yuánzhuāng de yánsè gèng hǎo, bǎoxiū yì nián. Pǔtōng de zhǐ bǎoxiū sān gè yuè.",
+              "vi": "Loại chính hãng màu đẹp hơn, bảo hành một năm. Loại thường chỉ bảo hành ba tháng."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "那换原装的吧。里面的照片会不会丢？",
+              "pinyin": "Nà huàn yuánzhuāng de ba. Lǐmiàn de zhàopiàn huì bu huì diū?",
+              "vi": "Vậy thay loại chính hãng. Ảnh bên trong có mất không?"
+            },
+            {
+              "speaker": "Thợ sửa",
+              "hanzi": "不会。你一个小时以后来拿。",
+              "pinyin": "Bú huì. Nǐ yí gè xiǎoshí yǐhòu lái ná.",
+              "vi": "Không đâu. Một tiếng nữa anh đến lấy."
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "Gọi thợ, tài xế, đầu bếp là “师傅” vừa lịch sự vừa tự nhiên.",
+          "samples": [
+            { "hanzi": "摔坏", "pinyin": "shuāi huài", "meaning": "rơi hỏng" },
+            { "hanzi": "屏幕", "pinyin": "píngmù", "meaning": "màn hình" },
+            { "hanzi": "原装", "pinyin": "yuánzhuāng", "meaning": "hàng chính hãng" },
+            { "hanzi": "保修", "pinyin": "bǎoxiū", "meaning": "bảo hành" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đổi và trả hàng",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Khách",
+              "hanzi": "你好，这件毛衣我昨天买的，想换一下。",
+              "pinyin": "Nǐ hǎo, zhè jiàn máoyī wǒ zuótiān mǎi de, xiǎng huàn yíxià.",
+              "vi": "Chào chị, cái áo len này tôi mua hôm qua, tôi muốn đổi."
+            },
+            {
+              "speaker": "Người bán",
+              "hanzi": "有什么问题吗？",
+              "pinyin": "Yǒu shénme wèntí ma?",
+              "vi": "Có vấn đề gì ạ?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "太小了，我穿着不舒服。有大一号的吗？",
+              "pinyin": "Tài xiǎo le, wǒ chuānzhe bù shūfu. Yǒu dà yí hào de ma?",
+              "vi": "Chật quá, tôi mặc không thoải mái. Có cỡ to hơn một số không?"
+            },
+            {
+              "speaker": "Người bán",
+              "hanzi": "我找一下。对不起，大号的没有了。",
+              "pinyin": "Wǒ zhǎo yíxià. Duìbuqǐ, dàhào de méiyǒu le.",
+              "vi": "Để tôi tìm. Xin lỗi, cỡ lớn hết rồi."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "那可以退吗？",
+              "pinyin": "Nà kěyǐ tuì ma?",
+              "vi": "Vậy trả lại được không?"
+            },
+            {
+              "speaker": "Người bán",
+              "hanzi": "七天以内可以退。您带小票了吗？",
+              "pinyin": "Qī tiān yǐnèi kěyǐ tuì. Nín dài xiǎopiào le ma?",
+              "vi": "Trong vòng bảy ngày thì được. Anh có mang hóa đơn không?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "带了，在这儿。标签也没剪。",
+              "pinyin": "Dài le, zài zhèr. Biāoqiān yě méi jiǎn.",
+              "vi": "Có mang, đây. Nhãn cũng chưa cắt."
+            },
+            {
+              "speaker": "Người bán",
+              "hanzi": "好的，钱会退到您的手机上。",
+              "pinyin": "Hǎo de, qián huì tuì dào nín de shǒujī shang.",
+              "vi": "Vâng, tiền sẽ hoàn về điện thoại của anh."
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“换” là đổi lấy món khác, “退” là trả hàng lấy lại tiền.",
+          "samples": [
+            { "hanzi": "退", "pinyin": "tuì", "meaning": "trả lại (hàng)" },
+            { "hanzi": "大一号", "pinyin": "dà yí hào", "meaning": "to hơn một số" },
+            { "hanzi": "小票", "pinyin": "xiǎopiào", "meaning": "hóa đơn mua hàng" },
+            { "hanzi": "标签", "pinyin": "biāoqiān", "meaning": "nhãn, mác" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mất đồ và báo cảnh sát",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Khách",
+              "hanzi": "警察同志，我的钱包丢了！",
+              "pinyin": "Jǐngchá tóngzhì, wǒ de qiánbāo diū le!",
+              "vi": "Đồng chí cảnh sát, tôi mất ví rồi!"
+            },
+            {
+              "speaker": "Cảnh sát",
+              "hanzi": "别着急，慢慢说。什么时候丢的？",
+              "pinyin": "Bié zháojí, mànmàn shuō. Shénme shíhou diū de?",
+              "vi": "Đừng cuống, cứ nói từ từ. Mất lúc nào?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "大概半个小时以前，在地铁上。",
+              "pinyin": "Dàgài bàn gè xiǎoshí yǐqián, zài dìtiě shang.",
+              "vi": "Khoảng nửa tiếng trước, trên tàu điện ngầm."
+            },
+            {
+              "speaker": "Cảnh sát",
+              "hanzi": "钱包是什么样的？里面有什么？",
+              "pinyin": "Qiánbāo shì shénmeyàng de? Lǐmiàn yǒu shénme?",
+              "vi": "Ví trông thế nào? Bên trong có gì?"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "黑色的，不大。里面有现金、银行卡，还有护照。",
+              "pinyin": "Hēisè de, bú dà. Lǐmiàn yǒu xiànjīn, yínhángkǎ, háiyǒu hùzhào.",
+              "vi": "Màu đen, không to. Bên trong có tiền mặt, thẻ ngân hàng, cả hộ chiếu nữa."
+            },
+            {
+              "speaker": "Cảnh sát",
+              "hanzi": "先给银行打电话，把卡停了。护照要去大使馆补办。",
+              "pinyin": "Xiān gěi yínháng dǎ diànhuà, bǎ kǎ tíng le. Hùzhào yào qù dàshǐguǎn bǔbàn.",
+              "vi": "Gọi cho ngân hàng khóa thẻ trước đã. Hộ chiếu thì phải đến đại sứ quán làm lại."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "好。如果有人找到了，怎么通知我？",
+              "pinyin": "Hǎo. Rúguǒ yǒu rén zhǎodào le, zěnme tōngzhī wǒ?",
+              "vi": "Vâng. Nếu có người nhặt được thì báo cho tôi thế nào?"
+            },
+            {
+              "speaker": "Cảnh sát",
+              "hanzi": "请在这里写下你的联系方式。",
+              "pinyin": "Qǐng zài zhèlǐ xiěxià nǐ de liánxì fāngshì.",
+              "vi": "Mời chị viết cách liên lạc vào đây."
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "Ở Trung Quốc gọi cảnh sát số 110, cấp cứu số 120, cứu hỏa số 119.",
+          "samples": [
+            { "hanzi": "丢", "pinyin": "diū", "meaning": "mất" },
+            { "hanzi": "大使馆", "pinyin": "dàshǐguǎn", "meaning": "đại sứ quán" },
+            { "hanzi": "补办", "pinyin": "bǔbàn", "meaning": "làm lại (giấy tờ)" },
+            { "hanzi": "联系方式", "pinyin": "liánxì fāngshì", "meaning": "cách liên lạc" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đến nhà bạn chơi",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Chủ nhà",
+              "hanzi": "欢迎欢迎！快请进！",
+              "pinyin": "Huānyíng huānyíng! Kuài qǐng jìn!",
+              "vi": "Chào mừng, chào mừng! Mời vào nhà!"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "阿姨好！这是我从越南带来的咖啡，一点儿小心意。",
+              "pinyin": "Āyí hǎo! Zhè shì wǒ cóng Yuènán dài lái de kāfēi, yìdiǎnr xiǎo xīnyì.",
+              "vi": "Cháu chào cô! Đây là cà phê cháu mang từ Việt Nam sang, chút lòng thành ạ."
+            },
+            {
+              "speaker": "Chủ nhà",
+              "hanzi": "你太客气了，来就来，还带什么东西！",
+              "pinyin": "Nǐ tài kèqi le, lái jiù lái, hái dài shénme dōngxi!",
+              "vi": "Cháu khách sáo quá, đến chơi là được rồi, còn mang quà làm gì!"
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "要换鞋吗？",
+              "pinyin": "Yào huàn xié ma?",
+              "vi": "Có phải thay giày không ạ?"
+            },
+            {
+              "speaker": "Chủ nhà",
+              "hanzi": "换这双拖鞋吧。你先坐，饭马上就好。",
+              "pinyin": "Huàn zhè shuāng tuōxié ba. Nǐ xiān zuò, fàn mǎshàng jiù hǎo.",
+              "vi": "Cháu đi đôi dép này nhé. Cháu ngồi chơi, cơm xong ngay đây."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "我来帮您吧。哇，做了这么多菜！",
+              "pinyin": "Wǒ lái bāng nín ba. Wā, zuò le zhème duō cài!",
+              "vi": "Để cháu giúp cô. Ôi, cô nấu nhiều món thế!"
+            },
+            {
+              "speaker": "Chủ nhà",
+              "hanzi": "都是家常菜。别客气，多吃点儿。",
+              "pinyin": "Dōu shì jiāchángcài. Bié kèqi, duō chī diǎnr.",
+              "vi": "Toàn món nhà thôi. Đừng khách sáo, ăn nhiều vào."
+            },
+            {
+              "speaker": "Khách",
+              "hanzi": "真好吃！时间不早了，我该回去了。今天太麻烦您了。",
+              "pinyin": "Zhēn hǎochī! Shíjiān bù zǎo le, wǒ gāi huíqù le. Jīntiān tài máfan nín le.",
+              "vi": "Ngon thật ạ! Muộn rồi, cháu phải về thôi. Hôm nay làm phiền cô quá."
+            },
+            {
+              "speaker": "Chủ nhà",
+              "hanzi": "哪里哪里，有空常来玩儿！",
+              "pinyin": "Nǎli nǎli, yǒu kòng cháng lái wánr!",
+              "vi": "Có gì đâu, lúc nào rảnh cứ đến chơi!"
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "Chủ nhà nói “来就来，还带什么东西” là để tỏ ra thân thiết, không phải trách. Cứ cười và đưa quà.",
+          "samples": [
+            { "hanzi": "心意", "pinyin": "xīnyì", "meaning": "tấm lòng" },
+            { "hanzi": "拖鞋", "pinyin": "tuōxié", "meaning": "dép đi trong nhà" },
+            { "hanzi": "家常菜", "pinyin": "jiāchángcài", "meaning": "món ăn gia đình" },
+            { "hanzi": "哪里哪里", "pinyin": "nǎli nǎli", "meaning": "có gì đâu (đáp lời khen, lời cảm ơn)" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giới thiệu về Việt Nam",
+      "entries": [
+        {
+          "examples": [
+            {
+              "speaker": "Bạn Trung Quốc",
+              "hanzi": "听说你是越南人。越南哪儿最好玩儿？",
+              "pinyin": "Tīngshuō nǐ shì Yuènánrén. Yuènán nǎr zuìhǎo wánr?",
+              "vi": "Nghe nói bạn là người Việt Nam. Việt Nam chỗ nào chơi vui nhất?"
+            },
+            {
+              "speaker": "Bạn Việt Nam",
+              "hanzi": "好玩儿的地方很多。喜欢海，可以去岘港。",
+              "pinyin": "Hǎowánr de dìfang hěn duō. Xǐhuan hǎi, kěyǐ qù Xiàngǎng.",
+              "vi": "Nhiều chỗ chơi vui lắm. Thích biển thì có thể đi Đà Nẵng."
+            },
+            {
+              "speaker": "Bạn Trung Quốc",
+              "hanzi": "下龙湾怎么样？",
+              "pinyin": "Xiàlóng Wān zěnmeyàng?",
+              "vi": "Vịnh Hạ Long thế nào?"
+            },
+            {
+              "speaker": "Bạn Việt Nam",
+              "hanzi": "风景特别美，坐船看最好。",
+              "pinyin": "Fēngjǐng tèbié měi, zuò chuán kàn zuìhǎo.",
+              "vi": "Phong cảnh cực đẹp, đi thuyền ngắm là tuyệt nhất."
+            },
+            {
+              "speaker": "Bạn Trung Quốc",
+              "hanzi": "什么季节去比较合适？",
+              "pinyin": "Shénme jìjié qù bǐjiào héshì?",
+              "vi": "Đi mùa nào thì hợp?"
+            },
+            {
+              "speaker": "Bạn Việt Nam",
+              "hanzi": "北方秋天最舒服，不冷也不热。",
+              "pinyin": "Běifāng qiūtiān zuì shūfu, bù lěng yě bú rè.",
+              "vi": "Miền Bắc thì mùa thu dễ chịu nhất, không lạnh cũng không nóng."
+            },
+            {
+              "speaker": "Bạn Trung Quốc",
+              "hanzi": "有什么好吃的？",
+              "pinyin": "Yǒu shénme hǎochī de?",
+              "vi": "Có món gì ngon?"
+            },
+            {
+              "speaker": "Bạn Việt Nam",
+              "hanzi": "一定要尝尝河粉，还有越南咖啡。",
+              "pinyin": "Yídìng yào chángchang héfěn, háiyǒu Yuènán kāfēi.",
+              "vi": "Nhất định phải nếm thử phở, và cả cà phê Việt Nam nữa."
+            },
+            {
+              "speaker": "Bạn Trung Quốc",
+              "hanzi": "太好了，到时候你给我当导游吧！",
+              "pinyin": "Tài hǎo le, dào shíhou nǐ gěi wǒ dāng dǎoyóu ba!",
+              "vi": "Tuyệt quá, lúc đó bạn làm hướng dẫn viên cho tôi nhé!"
+            }
+          ]
+        },
+        {
+          "title": "Từ cần biết",
+          "note": "“河粉” thường dùng để gọi phở. Muốn nói rõ thì thêm “越南”: “越南河粉”.",
+          "samples": [
+            { "hanzi": "岘港", "pinyin": "Xiàngǎng", "meaning": "Đà Nẵng" },
+            { "hanzi": "下龙湾", "pinyin": "Xiàlóng Wān", "meaning": "vịnh Hạ Long" },
+            { "hanzi": "河粉", "pinyin": "héfěn", "meaning": "phở, bánh phở" },
+            { "hanzi": "导游", "pinyin": "dǎoyóu", "meaning": "hướng dẫn viên du lịch" }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "hoi-thoai-tinh-huong-1",
+      "prompt": "您有几件行李要{}？",
+      "answer": "托运",
+      "others": ["登机", "安检"],
+      "sentence": {
+        "hanzi": "您有几件行李要托运？",
+        "pinyin": "Nín yǒu jǐ jiàn xíngli yào tuōyùn?",
+        "vi": "Anh có mấy kiện hành lý cần ký gửi?"
+      },
+      "why": "“托运” là gửi hành lý theo máy bay. “登机” là lên máy bay, “安检” là kiểm tra an ninh."
+    },
+    {
+      "id": "hoi-thoai-tinh-huong-2",
+      "prompt": "七点的已经卖{}了，八点半的还有票。",
+      "answer": "完",
+      "others": ["好", "到"],
+      "sentence": {
+        "hanzi": "七点的已经卖完了，八点半的还有票。",
+        "pinyin": "Qī diǎn de yǐjīng mài wán le, bā diǎn bàn de hái yǒu piào.",
+        "vi": "Chuyến bảy giờ đã bán hết, chuyến tám rưỡi còn vé."
+      },
+      "why": "“卖完” là bán hết. “完” đứng sau động từ để nói không còn gì nữa."
+    },
+    {
+      "id": "hoi-thoai-tinh-huong-3",
+      "prompt": "我想把美元换{}人民币。",
+      "answer": "成",
+      "others": ["给", "在"],
+      "sentence": {
+        "hanzi": "我想把美元换成人民币。",
+        "pinyin": "Wǒ xiǎng bǎ měiyuán huànchéng rénmínbì.",
+        "vi": "Tôi muốn đổi đô la Mỹ sang nhân dân tệ."
+      },
+      "why": "Đổi thứ này thành thứ kia nói “把 A 换成 B”."
+    },
+    {
+      "id": "hoi-thoai-tinh-huong-4",
+      "prompt": "包间已经{}满了，大厅还有位子。",
+      "answer": "订",
+      "others": ["退", "修"],
+      "sentence": {
+        "hanzi": "包间已经订满了，大厅还有位子。",
+        "pinyin": "Bāojiān yǐjīng dìng mǎn le, dàtīng hái yǒu wèizi.",
+        "vi": "Phòng riêng đã kín chỗ, sảnh lớn vẫn còn bàn."
+      },
+      "why": "“订满了” là đã được đặt hết. “退” là trả lại, “修” là sửa."
+    },
+    {
+      "id": "hoi-thoai-tinh-huong-5",
+      "prompt": "剪短一点儿，{}太短。",
+      "answer": "别",
+      "others": ["没", "不"],
+      "sentence": {
+        "hanzi": "剪短一点儿，别太短。",
+        "pinyin": "Jiǎn duǎn yìdiǎnr, bié tài duǎn.",
+        "vi": "Cắt ngắn một chút, đừng ngắn quá."
+      },
+      "why": "Khuyên hoặc nhờ người khác đừng làm gì thì dùng “别”."
+    },
+    {
+      "id": "hoi-thoai-tinh-huong-6",
+      "prompt": "太小了，有大一{}的吗？",
+      "answer": "号",
+      "others": ["张", "次"],
+      "sentence": {
+        "hanzi": "太小了，有大一号的吗？",
+        "pinyin": "Tài xiǎo le, yǒu dà yí hào de ma?",
+        "vi": "Chật quá, có cỡ to hơn một số không?"
+      },
+      "why": "Cỡ quần áo, giày dép tính bằng “号”."
+    },
+    {
+      "id": "hoi-thoai-tinh-huong-7",
+      "prompt": "先给银行打电话，{}卡停了。",
+      "answer": "把",
+      "others": ["被", "让"],
+      "sentence": {
+        "hanzi": "先给银行打电话，把卡停了。",
+        "pinyin": "Xiān gěi yínháng dǎ diànhuà, bǎ kǎ tíng le.",
+        "vi": "Gọi cho ngân hàng khóa thẻ trước đã."
+      },
+      "why": "“把 + đồ vật + động từ + 了” nói làm gì với đồ vật đó. “被” dùng khi bị ai đó làm."
+    },
+    {
+      "id": "hoi-thoai-tinh-huong-8",
+      "prompt": "来就来，还带什么{}！",
+      "answer": "东西",
+      "others": ["心意", "客气"],
+      "sentence": {
+        "hanzi": "来就来，还带什么东西！",
+        "pinyin": "Lái jiù lái, hái dài shénme dōngxi!",
+        "vi": "Đến chơi là được rồi, còn mang quà làm gì!"
+      },
+      "why": "Câu chủ nhà hay nói khi khách mang quà. “带东西” là mang theo đồ."
+    }
+  ],
+  "intro": "Nghe một lượt, rồi bấm “Nhập vai” và tự nói một vai."
+}

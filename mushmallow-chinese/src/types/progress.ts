@@ -50,6 +50,14 @@ export interface DailyCounts {
   games: number;
 }
 
+/** A question answered wrong, until it is answered right. */
+export interface Mistake {
+  /** Settled ones are kept, so that another device does not bring them back. */
+  open: boolean;
+  /** ISO time of the last change. */
+  at: string;
+}
+
 export interface ProgressState {
   /** Raised when the stored shape changes, so old data can be migrated. */
   version: 1;
@@ -69,6 +77,8 @@ export interface ProgressState {
   bestGames: Partial<Record<GameId, number>>;
   /** Ids of the story chapters read to the end. */
   stories: string[];
+  /** By question id; `src/data/questions.ts` finds the question. */
+  mistakes: Record<string, Mistake>;
 }
 
 export interface ExamAttempt {

@@ -1,5 +1,5 @@
-import { scoreQuestions, sectionQuestions, type Answers, type Marks } from "@/lib/exam";
-import { recordExam } from "@/lib/progress";
+import { isAnswered, isCorrect, scoreQuestions, sectionQuestions, type Answers, type Marks } from "@/lib/exam";
+import { recordAnswers, recordExam } from "@/lib/progress";
 import { createPersistentStore, useStoredValue } from "@/lib/storage";
 import type { ExamSection, MockExam } from "@/types/exam";
 
@@ -37,6 +37,13 @@ export function parseRuns(saved: unknown): Record<string, ExamRun> {
     ExamRun
   >;
 }
+
+/** What the notebook of mistakes learns from a sitting: questions that were answered and can be checked by the app. */
+export const checkedAnswers = (exam: MockExam, run: ExamRun) =>
+  runSections(exam, run)
+    .flatMap(sectionQuestions)
+    .filter((question) => question.answer !== null && isAnswered(question, run.answers))
+    .map((question) => ({ id: question.id, right: isCorrect(question, run.answers, run.marks) === true }));
 
 const runStore = createPersistentStore("mushmallow-chinese:exam-runs", parseRuns);
 
@@ -91,7 +98,9 @@ function change(exam: MockExam, update: (run: ExamRun) => ExamRun) {
   const before = runStore.get()[exam.id];
   if (!before || before.finishedAt !== null) return;
   const after = update(applyClock(exam, before, Date.now()));
-  if (after !== before) save(exam, after);
+  if (after === before) return;
+  save(exam, after);
+  if (after.finishedAt !== null) recordAnswers(checkedAnswers(exam, after));
 }
 
 export function startExam(exam: MockExam, withListening: boolean) {

@@ -72,6 +72,7 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
       .flatMap((key) => exams[key] ?? []),
     daily: mergeRecords(a.daily, b.daily, mergeDays),
     stories: [...new Set([...a.stories, ...b.stories])].sort(),
+    mistakes: mergeRecords(a.mistakes, b.mistakes, (x, y) => latest(x, y, (mistake) => mistake.at)),
     bestGames: mergeRecords<number>(a.bestGames, b.bestGames, Math.max),
   };
 }

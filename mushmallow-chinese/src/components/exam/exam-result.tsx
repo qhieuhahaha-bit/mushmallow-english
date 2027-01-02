@@ -29,6 +29,8 @@ import type { ExamGroup, ExamLine, ExamOption, ExamQuestion, ExamText, MockExam 
 /** Chrome cuts a single reading off after about 15 seconds, so longer texts are read sentence by sentence. */
 const LONG_TEXT = 60;
 
+type Answered = Pick<ExamRun, "answers" | "marks">;
+
 /** Text with translation and audio, its blanks filled in. */
 function ReadText({ lines, fills }: { lines: ExamLine[]; fills: ExamText[] }) {
   const hanzi = (line: ExamText) =>
@@ -109,7 +111,7 @@ function OptionChip({
   );
 }
 
-function WritingReview({ exam, run, question }: { exam: MockExam; run: ExamRun; question: ExamQuestion }) {
+function WritingReview({ exam, run, question }: { exam: MockExam; run: Answered; question: ExamQuestion }) {
   const text = String(run.answers[question.id] ?? "").trim();
   const passed = run.marks[question.id];
   const recognised = question.maxChars !== undefined && passed === undefined && isCorrect(question, run.answers, {});
@@ -173,14 +175,14 @@ function WritingReview({ exam, run, question }: { exam: MockExam; run: ExamRun; 
   );
 }
 
-function QuestionReview({
+export function QuestionReview({
   exam,
   run,
   group,
   question,
 }: {
   exam: MockExam;
-  run: ExamRun;
+  run: Answered;
   group: ExamGroup;
   question: ExamQuestion;
 }) {

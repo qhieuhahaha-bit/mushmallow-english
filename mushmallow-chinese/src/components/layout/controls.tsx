@@ -1,6 +1,7 @@
 "use client";
 
-import { Moon, Sun } from "lucide-react";
+import Link from "next/link";
+import { Moon, Search, Sun } from "lucide-react";
 
 import { AccountLink } from "@/components/account/account-link";
 import { Button } from "@/components/ui/button";
@@ -12,7 +13,13 @@ import { cn } from "@/lib/utils";
 export function Controls() {
   const { showPinyin, speechRate } = useSettings();
   return (
-    <div className="flex items-center gap-1.5">
+    <div className="flex items-center gap-1.5 max-sm:gap-0.5">
+      {/* Too narrow for it on the smallest phones; the home page leads there too. */}
+      <Button asChild variant="ghost" size="icon" className="max-[374px]:hidden lg:hidden">
+        <Link href="/tra-tu" aria-label="Tra từ">
+          <Search />
+        </Link>
+      </Button>
       <Button
         variant="outline"
         size="sm"

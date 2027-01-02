@@ -112,6 +112,16 @@ export function Dashboard({ units, chapters }: { units: UnitOutline[]; chapters:
   return (
     <div className="grid gap-6">
       <ContinueCard progress={progress} units={units} />
+      {progress && progress.lastPath === null && (
+        <GuideLink
+          href="/kiem-tra-dau-vao"
+          guide={{
+            title: "Đã học một ít rồi?",
+            mark: "测",
+            summary: "Làm bài kiểm tra đầu vào để biết nên bắt đầu từ HSK mấy.",
+          }}
+        />
+      )}
       <MushroomCard progress={progress} />
       <DailyGoals progress={progress} />
       <StoryCard progress={progress} chapters={chapters} />
@@ -121,6 +131,14 @@ export function Dashboard({ units, chapters }: { units: UnitOutline[]; chapters:
           title: "Cẩm nang",
           mark: "典",
           summary: "Từ dễ nhầm, lỗi hay mắc, mẹo Hán Việt, mẫu câu giao tiếp, thành ngữ và văn hóa.",
+        }}
+      />
+      <GuideLink
+        href="/tra-tu"
+        guide={{
+          title: "Tra từ",
+          mark: "查",
+          summary: "Gõ chữ Hán, pinyin hoặc tiếng Việt để xem nghĩa, câu ví dụ và bài dạy từ đó.",
         }}
       />
       <Stats progress={progress} />
