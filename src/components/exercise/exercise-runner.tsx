@@ -578,7 +578,10 @@ function Feedback({
       <p className="text-foreground/90">{graded.explanation}</p>
       {graded.evidence && (
         <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <span className="font-semibold">Bằng chứng:</span>
+          <span className="font-semibold">
+            {/* In a cloze passage the quote is the sentence around the gap. */}
+            {graded.evidence.quote.includes("___") ? "Chỗ trống nằm ở:" : "Bằng chứng:"}
+          </span>
           <span lang="en" className="italic">
             “{graded.evidence.quote}”
           </span>
