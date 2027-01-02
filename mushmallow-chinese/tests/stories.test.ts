@@ -6,6 +6,7 @@ import { HSK_LEVELS } from "@/data/hsk-levels";
 import { mergeProgress } from "@/lib/merge";
 import { parseProgress } from "@/lib/progress";
 import { syllables } from "@/lib/pinyin";
+import { toChunks } from "@/lib/story-chunks";
 import type { StoryWord } from "@/types/story";
 
 const chapters = STORY_OUTLINE.map(({ number }) => getChapter(number)!);
@@ -69,5 +70,16 @@ describe("story", () => {
   it("keeps chapters read on either device", () => {
     const merged = mergeProgress(parseProgress({ stories: ["hsk1-2", 5] }), parseProgress({ stories: ["hsk1-1"] }));
     expect(merged.stories).toEqual(["hsk1-1", "hsk1-2"]);
+  });
+
+  it("keeps each mark on the row of its word", () => {
+    const word = (hanzi: string) => ({ hanzi, pinyin: "", meaning: "", isAhead: false });
+    const rows = (...tokens: (string | ReturnType<typeof word>)[]) =>
+      toChunks(tokens).map((chunk) =>
+        chunk.map(({ token }) => (typeof token === "string" ? token : token.hanzi)).join(""),
+      );
+    expect(rows(word("她"), word("说"), "：", "“", word("好"), "。", "”")).toEqual(["她", "说：", "“好。”"]);
+    expect(rows(word("写"), "：“", word("猫"), word("来"), "？", "”")).toEqual(["写：“猫", "来？”"]);
+    expect(rows("……", word("这"), word("是"), "，", "nấm", "！")).toEqual(["……", "这", "是，", "nấm！"]);
   });
 });

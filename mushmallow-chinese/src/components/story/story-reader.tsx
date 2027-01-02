@@ -13,6 +13,7 @@ import { levelName } from "@/data/hsk-levels";
 import { recordStory, useProgress } from "@/lib/progress";
 import { chapterHref, unitHref } from "@/lib/routes";
 import { useSettings } from "@/lib/settings";
+import { toChunks } from "@/lib/story-chunks";
 import { cn } from "@/lib/utils";
 import type { StoryChapter, StoryLine, StoryOutline, StoryWord } from "@/types/story";
 
@@ -68,15 +69,19 @@ function Line({
       <div className="min-w-0">
         {line.speaker && <p className="text-sm text-muted-foreground">{line.speaker.name}</p>}
         <div className="-ml-1 flex flex-wrap items-end gap-y-1">
-          {line.tokens.map((token, i) =>
-            typeof token === "string" ? (
-              <span key={i} lang="zh-CN" className="pb-0.5 text-2xl leading-8">
-                {token}
-              </span>
-            ) : (
-              <Word key={i} word={token} isOpen={open === i} onOpen={() => onOpen(open === i ? null : i)} />
-            ),
-          )}
+          {toChunks(line.tokens).map((chunk) => (
+            <span key={chunk[0]?.i} className="inline-flex items-end">
+              {chunk.map(({ token, i }) =>
+                typeof token === "string" ? (
+                  <span key={i} lang="zh-CN" className="pb-0.5 text-2xl leading-8">
+                    {token}
+                  </span>
+                ) : (
+                  <Word key={i} word={token} isOpen={open === i} onOpen={() => onOpen(open === i ? null : i)} />
+                ),
+              )}
+            </span>
+          ))}
           <SpeakButton
             text={plain(line)}
             label={`Nghe câu: ${plain(line)}`}
