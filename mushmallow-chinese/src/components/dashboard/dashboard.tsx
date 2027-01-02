@@ -123,6 +123,14 @@ export function Dashboard({ units, chapters }: { units: UnitOutline[]; chapters:
           summary: "Từ dễ nhầm, lỗi hay mắc, mẹo Hán Việt, mẫu câu giao tiếp, thành ngữ và văn hóa.",
         }}
       />
+      <GuideLink
+        href="/tra-tu"
+        guide={{
+          title: "Tra từ",
+          mark: "查",
+          summary: "Gõ chữ Hán, pinyin hoặc tiếng Việt để xem nghĩa, câu ví dụ và bài dạy từ đó.",
+        }}
+      />
       <Stats progress={progress} />
       <div className="mt-4 grid gap-10">
         <Path progress={progress} />

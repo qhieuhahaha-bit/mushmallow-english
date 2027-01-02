@@ -9,6 +9,7 @@ import {
   Gamepad2,
   House,
   Layers,
+  Search,
   SpellCheck2,
   Timer,
   type LucideIcon,
@@ -24,6 +25,7 @@ const NAV: { href: string; label: string; icon: LucideIcon; wideOnly?: boolean }
   // Six entries fill the bottom bar on phones; there the wide-only ones are reached from the home page.
   { href: "/truyen", label: "Truyện", icon: BookHeart, wideOnly: true },
   { href: "/cam-nang", label: "Cẩm nang", icon: BookMarked, wideOnly: true },
+  { href: "/tra-tu", label: "Tra từ", icon: Search, wideOnly: true },
   { href: "/on-tap", label: "Ôn tập", icon: Layers },
   { href: "/tro-choi", label: "Trò chơi", icon: Gamepad2 },
   { href: "/thi-thu", label: "Thi thử", icon: Timer },

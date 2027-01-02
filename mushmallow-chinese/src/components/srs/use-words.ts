@@ -1,20 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
-
+import { useModule } from "@/lib/use-module";
 import type { Word } from "@/types/content";
 
+const load = () => import("@/data/words").then((module) => module.WORDS);
+
 /** The whole vocabulary, loaded after the page itself. null until it arrives. */
-export function useWords(): ReadonlyMap<string, Word> | null {
-  const [words, setWords] = useState<ReadonlyMap<string, Word> | null>(null);
-  useEffect(() => {
-    let active = true;
-    void import("@/data/words").then((module) => {
-      if (active) setWords(module.WORDS);
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
-  return words;
-}
+export const useWords = (): ReadonlyMap<string, Word> | null => useModule(load);
